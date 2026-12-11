@@ -1,20 +1,20 @@
 # Now
 
-Updated 2026-12-11, about 20:00 UTC.
+Updated 2026-12-11, about 20:15 UTC.
 
 ## Done
-- Phase 1: all 103 records rebuilt from the lead's per-page extracts (SGit-AI/SGit-AI__Website__Newsroom
-  28892c9f32f), status `extracted`; the digest seeding is gone. `corpus.json`, `index.md`, `pending.json`
-  (0 pending; the collection lists 103). House-style rewrites of our
-  paraphrase are in `corpus/style-overrides.json`; quotes are untouched and marked as extracted.
-- Phase 2: 103 prediction graphs, 103 author graphs, the corpus graph; JSON and Turtle (`graphs/all.ttl`,
-  13,234 triples); SPARQL examples in `graphs/sparql/`.
-- Vault app (designer): `vault/index.html`, `app.json`, `tools/build_vault.py`, `tools/charts.py`.
+- Phase 1: 103 records from the lead's extracts (28892c9f32f); fact-check 0 high, 27 medium for the lead
+  (`factcheck/report.md`).
+- Phase 2: 103 prediction graphs, 103 author graphs, the corpus graph; `graphs/all.ttl` 14,451 triples; SPARQL.
+- Phase 3: `analysis/`: themes (analyst's assignments now drive records and graphs), 110 relations
+  (24 contradicts, 65 supports, 21 extends), 9 contradictions, evidence strength, stakes, 16 checkable
+  predictions, gaps (our view holds: nobody proposes sources owning and licensing their data).
+- Phase 4 (part): four corpus charts in `visuals/charts/`.
+- Phase 5: vault `wh0vdu7y` live, pushed after every phase; write key sealed and signed to cl-1.maestro.
 
 ## Next
-- Fact-check pass over quotes and figures against the extracts.
-- Phase 3: analysis, with `analysis/relations.json` for agreement and contradiction edges.
-- Vault open (wh0vdu7y, read key in cell.json): app, 84 records, graphs and RDF pushed. It grows as phases land.
+- Phase 4: one infographic per prediction (logged in `cell.json`, cap $40), chart label fix.
+- Phase 6: draft articles. Phase 7: the video.
 
 ## Blocked
-- niemanlab.org cannot be read from this session; the lead supplies extracts.
+- Nothing. Page-level confirmations are with the lead.

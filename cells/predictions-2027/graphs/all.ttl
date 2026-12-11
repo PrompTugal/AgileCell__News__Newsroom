@@ -689,7 +689,7 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "Newsrooms will use simulation intelligence to predict audience behavior"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/swapneel-mehta> ;
     pred:built-from "extracted" ;
-    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim-1>,
@@ -5159,7 +5159,7 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "News orgs will think about how to not get Bricked"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/nisha-chittal> ;
     pred:built-from "extracted" ;
-    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim>,
         <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim-1>,
@@ -9600,7 +9600,7 @@ pred:summary a owl:DatatypeProperty ;
     pred:authored-by <https://promptugal.news/id/pred/person/cindy-royal> ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/calmatters> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#claim>,
         <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#claim-1>,
@@ -9962,8 +9962,7 @@ pred:summary a owl:DatatypeProperty ;
     pred:authored-by <https://promptugal.news/id/pred/person/ariel-zirulnick> ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/claude-anthropic> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay>,
-        <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
     pred:extends <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim>,
@@ -10062,8 +10061,7 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "Nostalgic consumption of magazines"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/joanne-mcneil> ;
     pred:built-from "extracted" ;
-    pred:example-of <https://promptugal.news/id/pred/theme/business-models>,
-        <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim>,
         <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim-1>,
@@ -10568,7 +10566,7 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "To survive AI, newsrooms build community offline"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/larry-ryckman> ;
     pred:built-from "extracted" ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/#claim>,
         <https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/#claim-1>,
@@ -10657,7 +10655,7 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "When the border is everywhere, border journalism needs particular care"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/kavitha-rajagopalan> ;
     pred:built-from "extracted" ;
-    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim>,
         <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim-1>,
@@ -10712,7 +10710,7 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "Young reporters will find their sources outside the journalism bubble"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/mallory-johns> ;
     pred:built-from "extracted" ;
-    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim>,
         <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim-1>,
@@ -10968,7 +10966,7 @@ pred:summary a owl:DatatypeProperty ;
     pred:cites <https://promptugal.news/id/pred/org/associated-press>,
         <https://promptugal.news/id/pred/org/columbia-journalism-review>,
         <https://promptugal.news/id/pred/org/objective> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#claim>,
         <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#claim-1>,
@@ -11078,8 +11076,7 @@ pred:summary a owl:DatatypeProperty ;
     pred:authored-by <https://promptugal.news/id/pred/person/p-kim-bui> ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/tiny-news-collective> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models>,
-        <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#claim>,
         <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#claim-1>,
@@ -11150,8 +11147,7 @@ pred:summary a owl:DatatypeProperty ;
     pred:cites <https://promptugal.news/id/pred/org/economist>,
         <https://promptugal.news/id/pred/org/itroms> ;
     pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
-        <https://promptugal.news/id/pred/theme/ai-must-pay>,
-        <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+        <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim>,
         <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-1>,
@@ -11224,7 +11220,7 @@ pred:summary a owl:DatatypeProperty ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/atlantic> ;
     pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models>,
-        <https://promptugal.news/id/pred/theme/business-models> ;
+        <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
     pred:extends <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#piece> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim>,
@@ -11280,8 +11276,7 @@ pred:summary a owl:DatatypeProperty ;
     pred:built-from "extracted" ;
     pred:contradicts <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#piece>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
-        <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/reality-bites/#claim>,
         <https://www.niemanlab.org/2026/12/reality-bites/#claim-1>,
@@ -11302,8 +11297,7 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "Social media is in the media business, so why isn't the media in the social media business?"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/danielle-c-belton> ;
     pred:built-from "extracted" ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay>,
-        <https://promptugal.news/id/pred/theme/builders-and-open-models>,
+    pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models>,
         <https://promptugal.news/id/pred/theme/business-models> ;
     pred:extends <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     pred:kind "piece" ;
@@ -11327,8 +11321,8 @@ pred:summary a owl:DatatypeProperty ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/wikipedia> ;
     pred:contradicts <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay>,
-        <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
+        <https://promptugal.news/id/pred/theme/ai-must-pay> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim>,
         <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-1>,
@@ -11369,7 +11363,7 @@ pred:summary a owl:DatatypeProperty ;
     pred:authored-by <https://promptugal.news/id/pred/person/lance-knobel> ;
     pred:built-from "extracted" ;
     pred:contradicts <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim>,
         <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim-1>,
@@ -11582,8 +11576,7 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "Cooperation is the new competition"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/alexandra-borchardt> ;
     pred:built-from "extracted" ;
-    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
-        <https://promptugal.news/id/pred/theme/ai-must-pay>,
+    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay>,
         <https://promptugal.news/id/pred/theme/builders-and-open-models> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim>,
@@ -11612,7 +11605,8 @@ pred:summary a owl:DatatypeProperty ;
     pred:cites <https://promptugal.news/id/pred/org/chartbeat>,
         <https://promptugal.news/id/pred/org/facebook>,
         <https://promptugal.news/id/pred/org/google> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay>,
+        <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim>,
         <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-1>,
@@ -11657,7 +11651,7 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "Let journalism play. We’re allowed to enjoy this."@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/maritza-l-felix> ;
     pred:built-from "extracted" ;
-    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim>,
         <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim-1>,
@@ -11834,7 +11828,7 @@ pred:summary a owl:DatatypeProperty ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/youtube> ;
     pred:contradicts <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#claim>,
         <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#claim-1>,
@@ -12026,8 +12020,7 @@ pred:summary a owl:DatatypeProperty ;
     pred:authored-by <https://promptugal.news/id/pred/person/gretel-kahn> ;
     pred:built-from "extracted" ;
     pred:contradicts <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human>,
-        <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim>,
         <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim-1>,
@@ -12148,8 +12141,7 @@ pred:summary a owl:DatatypeProperty ;
     pred:authored-by <https://promptugal.news/id/pred/person/matt-karolian> ;
     pred:built-from "extracted" ;
     pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay>,
-        <https://promptugal.news/id/pred/theme/business-models>,
-        <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+        <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#claim>,
         <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#claim-1>,
@@ -12219,7 +12211,7 @@ pred:summary a owl:DatatypeProperty ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/cnn>,
         <https://promptugal.news/id/pred/org/reuters-institute> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim>,
         <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim-1>,
@@ -12504,8 +12496,7 @@ pred:summary a owl:DatatypeProperty ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/chicago-public-media>,
         <https://promptugal.news/id/pred/org/current> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/business-models>,
-        <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#claim>,
         <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#claim-1>,
@@ -12559,7 +12550,6 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece>,
         <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
-        <https://promptugal.news/id/pred/theme/ai-must-pay>,
         <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim>,
@@ -12682,7 +12672,7 @@ pred:Theme a owl:Class ;
         <https://promptugal.news/id/pred/org/wall-street-journal>,
         <https://promptugal.news/id/pred/org/washington-post> ;
     pred:contradicts <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim>,
         <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim-1>,
@@ -12718,8 +12708,7 @@ pred:Theme a owl:Class ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/objective>,
         <https://promptugal.news/id/pred/org/openai> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay>,
-        <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim>,
         <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim-1>,
@@ -12770,8 +12759,7 @@ pred:Theme a owl:Class ;
     pred:cites <https://promptugal.news/id/pred/org/google> ;
     pred:contradicts <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
-        <https://promptugal.news/id/pred/theme/ai-must-pay>,
-        <https://promptugal.news/id/pred/theme/business-models> ;
+        <https://promptugal.news/id/pred/theme/ai-must-pay> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim>,
         <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim-1>,
@@ -12849,7 +12837,8 @@ pred:Theme a owl:Class ;
     rdfs:label "We'll adapt to an audience that is unlearning how to read"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/daniel-trielli> ;
     pred:built-from "extracted" ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
+        <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#claim>,
         <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#claim-1>,
@@ -12898,6 +12887,11 @@ pred:Theme a owl:Class ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
+<https://promptugal.news/id/pred/theme/ai-must-pay> a pred:Theme ;
+    rdfs:label "AI must pay"@en ;
+    pred:kind "theme" ;
+    pred:summary "AI companies should pay for, license or stop taking journalism."@en .
+
 <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#claim> a pred:Claim ;
     rdfs:label "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#org-boston-globe>,
@@ -12915,8 +12909,7 @@ pred:Theme a owl:Class ;
     pred:cites <https://promptugal.news/id/pred/org/google>,
         <https://promptugal.news/id/pred/org/propublica> ;
     pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
-        <https://promptugal.news/id/pred/theme/ai-must-pay>,
-        <https://promptugal.news/id/pred/theme/builders-and-open-models> ;
+        <https://promptugal.news/id/pred/theme/ai-must-pay> ;
     pred:extends <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim>,
@@ -12945,7 +12938,7 @@ pred:Theme a owl:Class ;
         <https://promptugal.news/id/pred/org/platia>,
         <https://promptugal.news/id/pred/org/reuters-institute>,
         <https://promptugal.news/id/pred/org/wall-street-journal> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
     pred:extends <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim>,
@@ -13073,7 +13066,7 @@ pred:Theme a owl:Class ;
     rdfs:label "Newsrooms will go offline to AI-proof their audience strategy"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/rachel-glickhouse> ;
     pred:built-from "extracted" ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim-1>,
@@ -13161,8 +13154,7 @@ pred:Theme a owl:Class ;
     pred:built-from "extracted" ;
     pred:contradicts <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece>,
         <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
-        <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim>,
         <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim-1>,
@@ -13595,8 +13587,7 @@ pred:Theme a owl:Class ;
         <https://promptugal.news/id/pred/org/meta>,
         <https://promptugal.news/id/pred/org/new-york-times>,
         <https://promptugal.news/id/pred/org/openai> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay>,
-        <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim>,
         <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim-1>,
@@ -13715,11 +13706,6 @@ pred:Theme a owl:Class ;
     rdfs:label "Agents as readers"@en ;
     pred:kind "theme" ;
     pred:summary "Software agents become a reading audience and a distribution channel."@en .
-
-<https://promptugal.news/id/pred/theme/sceptics-and-offline> a pred:Theme ;
-    rdfs:label "Sceptics and going offline"@en ;
-    pred:kind "theme" ;
-    pred:summary "Doubts about AI and platforms, and a turn to offline and in-person work."@en .
 
 <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim> a pred:Claim ;
     rdfs:label "Krewson argues that California's new journalist tax credit, which requires recipients to…"@en ;
@@ -14186,8 +14172,7 @@ pred:Theme a owl:Class ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/mcclatchy>,
         <https://promptugal.news/id/pred/org/pew-research-center> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/business-models>,
-        <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human>,
+    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human>,
         <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#claim>,
@@ -14254,7 +14239,7 @@ pred:Theme a owl:Class ;
         <https://promptugal.news/id/pred/org/itroms>,
         <https://promptugal.news/id/pred/org/meta> ;
     pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models>,
-        <https://promptugal.news/id/pred/theme/business-models> ;
+        <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim>,
         <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim-1>,
@@ -14496,10 +14481,15 @@ pred:Theme a owl:Class ;
     pred:kind "organisation" ;
     pred:summary "Named in 5 pieces."@en .
 
-<https://promptugal.news/id/pred/theme/the-rest> a pred:Theme ;
-    rdfs:label "The rest"@en ;
+<https://promptugal.news/id/pred/theme/builders-and-open-models> a pred:Theme ;
+    rdfs:label "Builders and open models"@en ;
     pred:kind "theme" ;
-    pred:summary "Pieces outside the six main themes."@en .
+    pred:summary "Newsrooms build their own tools, often on open models."@en .
+
+<https://promptugal.news/id/pred/theme/sceptics-and-offline> a pred:Theme ;
+    rdfs:label "Sceptics and going offline"@en ;
+    pred:kind "theme" ;
+    pred:summary "Doubts about AI and platforms, and a turn to offline and in-person work."@en .
 
 <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim> a pred:Claim ;
     rdfs:label "Kellett argues that as free attention wanes, publishers should borrow from consumer…"@en ;
@@ -14598,16 +14588,6 @@ pred:Theme a owl:Class ;
     pred:kind "organisation" ;
     pred:summary "Named in 6 pieces."@en .
 
-<https://promptugal.news/id/pred/theme/ai-must-pay> a pred:Theme ;
-    rdfs:label "AI must pay"@en ;
-    pred:kind "theme" ;
-    pred:summary "AI companies should pay for, license or stop taking journalism."@en .
-
-<https://promptugal.news/id/pred/theme/builders-and-open-models> a pred:Theme ;
-    rdfs:label "Builders and open models"@en ;
-    pred:kind "theme" ;
-    pred:summary "Newsrooms build their own tools, often on open models."@en .
-
 <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> a pred:Claim ;
     rdfs:label "Kodner argues that unbundling, selling smaller products separately, is a proven revenue…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#org-beehiiv>,
@@ -14621,30 +14601,35 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#prediction-2>,
         <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#prediction-3> .
 
-<https://promptugal.news/ns/pred> a owl:Ontology ;
-    rdfs:label "Predictions 2027 graph vocabulary"@en ;
-    owl:versionInfo "1.0.0" .
+<https://promptugal.news/id/pred/theme/the-rest> a pred:Theme ;
+    rdfs:label "The rest"@en ;
+    pred:kind "theme" ;
+    pred:summary "Pieces outside the six main themes."@en .
 
 <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> a pred:Theme ;
     rdfs:label "Provenance and proof of human"@en ;
     pred:kind "theme" ;
     pred:summary "Showing where content comes from and that people made it."@en .
 
+<https://promptugal.news/ns/pred> a owl:Ontology ;
+    rdfs:label "Predictions 2027 graph vocabulary"@en ;
+    owl:versionInfo "1.0.0" .
+
 <https://promptugal.news/id/pred/org/new-york-times> a pred:Organisation ;
     rdfs:label "The New York Times"@en ;
     pred:kind "organisation" ;
     pred:summary "Named in 9 pieces."@en .
+
+<https://promptugal.news/id/pred/theme/business-models> a pred:Theme ;
+    rdfs:label "Business models"@en ;
+    pred:kind "theme" ;
+    pred:summary "How journalism is paid for: subscriptions, philanthropy, partnerships, creators."@en .
 
 pred:extends a owl:ObjectProperty ;
     rdfs:label "extends"@en ;
     rdfs:comment "The source builds on the target and goes further. Joins: claim to claim; prediction to prediction; prediction to claim; recommendation to recommendation; piece to piece; person to person."@en ;
     rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
     rdfs:seeAlso schema:isBasedOn .
-
-<https://promptugal.news/id/pred/theme/business-models> a pred:Theme ;
-    rdfs:label "Business models"@en ;
-    pred:kind "theme" ;
-    pred:summary "How journalism is paid for: subscriptions, philanthropy, partnerships, creators."@en .
 
 pred:contradicts a owl:ObjectProperty ;
     rdfs:label "contradicts"@en ;

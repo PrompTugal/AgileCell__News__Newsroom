@@ -4,7 +4,7 @@
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#piece> a pred:Piece ;
     rdfs:label "Newsrooms will use simulation intelligence to predict audience behavior"@en ;
-    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:summary "Mehta argues that 'simulation intelligence', using digital twins of people run many times to estimate responses, is a more useful frame than superintelligence. Drawing on its history in physics, economics and robotics, he predicts newsrooms will adopt LLM-based simulations to model audience responses, while warning that changing conditions limit such predictions. Quote: \"newsrooms will warm up to audience response modeling using predictive simulations.\""@en .
 
@@ -45,7 +45,7 @@
 
 <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#piece> a pred:Piece ;
     rdfs:label "News orgs will think about how to not get Bricked"@en ;
-    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
     pred:kind "piece" ;
     pred:summary "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. She argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives. Quote: \"Every minute that people spend consuming our journalism must feel worthwhile.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> .
@@ -97,7 +97,7 @@
 <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#piece> a pred:Piece ;
     rdfs:label "Journalism and mass communication degrees morph into content creation and product management programs"@en ;
     pred:cites <https://promptugal.news/id/pred/org/calmatters> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:summary "Royal predicts that media-related degrees will shift towards content creation and product management, though slowly. Content creation is a natural fit already reflected in new courses, while product management is harder, requiring coding, AI and product strategy skills. She argues for one integrated, flexible curriculum rather than new degrees for every technological shift. Quote: \"We need to craft programs that are current, flexible and adaptable.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#piece> .
@@ -114,16 +114,14 @@
 <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#piece> a pred:Piece ;
     rdfs:label "Newsrooms bridge the gap between “good enough” and an answer users can trust"@en ;
     pred:cites <https://promptugal.news/id/pred/org/claude-anthropic> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay>,
-        <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
     pred:extends <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
     pred:kind "piece" ;
     pred:summary "People increasingly start with LLMs or social feeds, getting answers that are good enough for straightforward questions but unreliable for high-stakes local decisions. Zirulnick predicts some local newsrooms in 2027 will stop acting as the first stop for information and become the trusted second stop, where people verify what they have heard. Quote: \"Notice where they didn’t go: to a journalist.\""@en .
 
 <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#piece> a pred:Piece ;
     rdfs:label "Nostalgic consumption of magazines"@en ;
-    pred:example-of <https://promptugal.news/id/pred/theme/business-models>,
-        <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
     pred:kind "piece" ;
     pred:summary "McNeil argues physical media is enduring, valued now for quality and durability rather than trendiness. As online content becomes more formulaic and AI-generated, she expects renewed interest in print magazines, including vintage issues, and in the cohesive vision of well-edited titles, particularly among younger readers used to consuming media piecemeal. Quote: \"Physical media hasn't gone away.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece>,
@@ -156,7 +154,7 @@
 
 <https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/#piece> a pred:Piece ;
     rdfs:label "To survive AI, newsrooms build community offline"@en ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
     pred:kind "piece" ;
     pred:summary "As AI summaries erode search traffic, newsrooms must focus on what AI cannot do: explaining why and how things happen, taking readers to the scene and meeting people face to face. Ryckman predicts The Colorado Sun and other newsrooms will be far more visible in person in 2027, building real community where readers help set the agenda. Quote: \"That's not something AI can take away from us.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#piece>,
@@ -164,7 +162,7 @@
 
 <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#piece> a pred:Piece ;
     rdfs:label "When the border is everywhere, border journalism needs particular care"@en ;
-    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:summary "Immigration enforcement has spread well beyond the border zone, putting immigrant, exiled and in-language journalists under surveillance and threat nationwide. Rajagopalan argues that border journalists, long overlooked by a national crisis narrative, have built resilient hyperlocal and cross-border networks, and the wider news ecosystem should learn from and invest in them. Quote: \"The country as a whole has zoomed out from the border itself.\""@en .
 
@@ -178,7 +176,7 @@
 
 <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#piece> a pred:Piece ;
     rdfs:label "Young reporters will find their sources outside the journalism bubble"@en ;
-    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:summary "As AI absorbs entry-level tasks and newsrooms cut internships, travel and conferences, the apprenticeship path for young reporters is collapsing. Johns predicts early-career journalists will instead learn sourcing at issue-specific gatherings, community meetings and legislatures, and argues funders and outlets should deliberately pay for this, since trusted human source networks cannot be automated. Quote: \"The real-life sourcing network is the part of our jobs that can't be automated.\""@en .
 
@@ -210,7 +208,7 @@
     pred:cites <https://promptugal.news/id/pred/org/associated-press>,
         <https://promptugal.news/id/pred/org/columbia-journalism-review>,
         <https://promptugal.news/id/pred/org/objective> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:summary "The modest diversity commitments newsrooms made after George Floyd's murder in 2020 have been quietly abandoned. Schneider argues that in 2027 leaders preoccupied with revenue and new formats will act as if those promises were never made, and that equity requires sustained investment and continued outside pressure. Quote: \"DEI is not a buzzword.\""@en .
 
@@ -252,8 +250,7 @@
 <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#piece> a pred:Piece ;
     rdfs:label "Let’s stop waiting for good journalism to save journalism"@en ;
     pred:cites <https://promptugal.news/id/pred/org/tiny-news-collective> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models>,
-        <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
     pred:summary "Bui argues that quality reporting alone will not keep small and solo newsrooms alive; what they lack is operational infrastructure such as payroll, bookkeeping, fundraising, succession planning and staff benefits. She calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants. Quote: \"Good journalism isn’t going to save journalism.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece>,
@@ -280,8 +277,7 @@
     pred:cites <https://promptugal.news/id/pred/org/economist>,
         <https://promptugal.news/id/pred/org/itroms> ;
     pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
-        <https://promptugal.news/id/pred/theme/ai-must-pay>,
-        <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+        <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
     pred:summary "Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. She predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide. Quote: \"2027 will bring more examples like this and help us build sustainable news businesses.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#piece> .
@@ -306,7 +302,7 @@
     rdfs:label "Our journalism should outlive us"@en ;
     pred:cites <https://promptugal.news/id/pred/org/atlantic> ;
     pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models>,
-        <https://promptugal.news/id/pred/theme/business-models> ;
+        <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
     pred:extends <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#piece> ;
     pred:kind "piece" ;
     pred:summary "Having seen much of her own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. She urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content. Quote: \"We should start having these conversations now.\""@en ;
@@ -325,16 +321,14 @@
     rdfs:label "Reality bites"@en ;
     pred:contradicts <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#piece>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
-        <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers> ;
     pred:kind "piece" ;
     pred:summary "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly. Quote: \"AI has become pretty good at some of the things journalists do.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> .
 
 <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> a pred:Piece ;
     rdfs:label "Social media is in the media business, so why isn't the media in the social media business?"@en ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay>,
-        <https://promptugal.news/id/pred/theme/builders-and-open-models>,
+    pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models>,
         <https://promptugal.news/id/pred/theme/business-models> ;
     pred:extends <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     pred:kind "piece" ;
@@ -344,8 +338,8 @@
     rdfs:label "Stronger together with a people-first internet"@en ;
     pred:cites <https://promptugal.news/id/pred/org/wikipedia> ;
     pred:contradicts <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay>,
-        <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
+        <https://promptugal.news/id/pred/theme/ai-must-pay> ;
     pred:kind "piece" ;
     pred:summary "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. She predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one. Quote: \"The promise of artificial intelligence should be to make human-produced knowledge more valuable, not less.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> .
@@ -353,7 +347,7 @@
 <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> a pred:Piece ;
     rdfs:label "We're going to tackle the proximity paradox"@en ;
     pred:contradicts <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
     pred:summary "A Cityside survey in Marin County found people overwhelmingly value local news yet find it harder to get information the closer to home it is, a pattern called the proximity paradox. Knobel argues local newsrooms, which will never return to past staffing levels, must be ruthlessly selective, exploit their physical closeness to communities and invest as much in audience development as in reporting. Quote: \"The closer to home, the tougher it is to find news and information.\""@en .
 
@@ -559,8 +553,7 @@
 
 <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#piece> a pred:Piece ;
     rdfs:label "Cooperation is the new competition"@en ;
-    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
-        <https://promptugal.news/id/pred/theme/ai-must-pay>,
+    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay>,
         <https://promptugal.news/id/pred/theme/builders-and-open-models> ;
     pred:kind "piece" ;
     pred:summary "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish. Quote: \"In the AI age, connection will likely be the new reach.\""@en ;
@@ -572,7 +565,8 @@
     pred:cites <https://promptugal.news/id/pred/org/chartbeat>,
         <https://promptugal.news/id/pred/org/facebook>,
         <https://promptugal.news/id/pred/org/google> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay>,
+        <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
     pred:summary "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms bending to Google's search rules, Google has prioritised AI Overviews that keep users on its own pages and cut publisher traffic sharply. Having seen Facebook do the same, publishers should stop waiting for platforms and invest in loyal, direct audiences in 2027. Quote: \"It's not us, Google. It's you.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> .
@@ -589,7 +583,7 @@
 
 <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#piece> a pred:Piece ;
     rdfs:label "Let journalism play. We’re allowed to enjoy this."@en ;
-    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:summary "After years of survival mode driven by attacks on immigrants, Félix argues journalism should rediscover play: prototyping, failing quickly and enjoying storytelling. Play needs explicit time, budget and permission from leaders, and should extend to collaboration, curiosity and rest rather than being measured only by output. Quote: \"Play can make failing hurt a little less.\""@en .
 
@@ -658,7 +652,7 @@
     rdfs:label "The podcast industry stops arguing with the future"@en ;
     pred:cites <https://promptugal.news/id/pred/org/youtube> ;
     pred:contradicts <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:summary "Reflecting on the 2026 Resonate Podcast Festival, Deutsch argues that fears about AI, video and clips need not make podcasting less human or less audio-centred. Video improves accessibility and reach, AI recommendations and video metadata aid discovery, and ethically used AI tools free time for creativity, so podcasters who embrace these changes will succeed in 2027. Quote: \"So long as editorial guardrails are enacted, AI won’t replace human creativity.\""@en .
 
@@ -714,8 +708,7 @@
 <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> a pred:Piece ;
     rdfs:label "Journalists will have to prove they're human"@en ;
     pred:contradicts <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human>,
-        <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
     pred:kind "piece" ;
     pred:summary "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story. Quote: \"Audiences will want to know that there is an actual person behind the words.\""@en .
 
@@ -756,8 +749,7 @@
 <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#piece> a pred:Piece ;
     rdfs:label "Own the immaculate bit"@en ;
     pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay>,
-        <https://promptugal.news/id/pred/theme/business-models>,
-        <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+        <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
     pred:summary "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. He predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs. Quote: \"Nobody else makes immaculate bits at our scale.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> .
@@ -784,7 +776,7 @@
     rdfs:label "The next j-school class already has millions of followers"@en ;
     pred:cites <https://promptugal.news/id/pred/org/cnn>,
         <https://promptugal.news/id/pred/org/reuters-institute> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:summary "Werkmeister observes that more journalism students already run their own content channels, so 2027 cohorts will collectively command far bigger followings than before. He argues schools should build one-to-one creator coaching into traditional degrees rather than spin off separate programmes, since journalism training still offers story skills, ethics and a trust signal. The line between content and journalism now depends on the individual post, not on credentials. Quote: \"Creators can cross that journalism line from one post to the next.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> .
@@ -844,8 +836,7 @@
     rdfs:label "Civic media becomes a field of its own"@en ;
     pred:cites <https://promptugal.news/id/pred/org/chicago-public-media>,
         <https://promptugal.news/id/pred/org/current> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/business-models>,
-        <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:summary "The collapse of local news is one symptom of Americans disconnecting from one another and from shared civic institutions. Anand predicts 2027 will be the year civic media is recognised as a distinct field, combining journalism, democracy work and community development to rebuild civic life, much as public health and accounting emerged from adjacent fields. Quote: \"New fields are created all the time out of necessity.\""@en .
 
@@ -864,7 +855,6 @@
         <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece>,
         <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
-        <https://promptugal.news/id/pred/theme/ai-must-pay>,
         <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
     pred:summary "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""@en .
@@ -894,7 +884,7 @@
         <https://promptugal.news/id/pred/org/wall-street-journal>,
         <https://promptugal.news/id/pred/org/washington-post> ;
     pred:contradicts <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
     pred:summary "Gendron argues that while brands and newsrooms have embraced storytelling, stories are no longer scarce; closeness through direct, ongoing conversation with audiences is. Creator roles and comment sections have not delivered it, but community infrastructure such as Substack Chat has, and media firms that treat audiences as peers will prove more resilient. Quote: \"While storytelling isn't scarce, closeness is.\""@en .
 
@@ -902,8 +892,7 @@
     rdfs:label "Newsrooms stop accepting generative AI as the solution to the industry's problems"@en ;
     pred:cites <https://promptugal.news/id/pred/org/objective>,
         <https://promptugal.news/id/pred/org/openai> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay>,
-        <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
     pred:kind "piece" ;
     pred:summary "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. He predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix. Quote: \"Publishers should be experimenting as much as possible.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> .
@@ -913,8 +902,7 @@
     pred:cites <https://promptugal.news/id/pred/org/google> ;
     pred:contradicts <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
-        <https://promptugal.news/id/pred/theme/ai-must-pay>,
-        <https://promptugal.news/id/pred/theme/business-models> ;
+        <https://promptugal.news/id/pred/theme/ai-must-pay> ;
     pred:kind "piece" ;
     pred:summary "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms. Quote: \"AI isn’t a threat. It’s simply how people consume information today.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> .
@@ -930,7 +918,8 @@
 
 <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> a pred:Piece ;
     rdfs:label "We'll adapt to an audience that is unlearning how to read"@en ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
+        <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
     pred:kind "piece" ;
     pred:summary "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but he cautions against simply satisfying readers, since journalism should provoke and help people ask better questions. Quote: \"Rather than provide simple answers, we might prefer to help our readers ask better questions.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> .
@@ -989,13 +978,17 @@
     pred:kind "organisation" ;
     pred:summary "Named in 4 pieces."@en .
 
+<https://promptugal.news/id/pred/theme/ai-must-pay> a pred:Theme ;
+    rdfs:label "AI must pay"@en ;
+    pred:kind "theme" ;
+    pred:summary "AI companies should pay for, license or stop taking journalism."@en .
+
 <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> a pred:Piece ;
     rdfs:label "Another AI future is possible"@en ;
     pred:cites <https://promptugal.news/id/pred/org/google>,
         <https://promptugal.news/id/pred/org/propublica> ;
     pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
-        <https://promptugal.news/id/pred/theme/ai-must-pay>,
-        <https://promptugal.news/id/pred/theme/builders-and-open-models> ;
+        <https://promptugal.news/id/pred/theme/ai-must-pay> ;
     pred:extends <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
     pred:kind "piece" ;
     pred:summary "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it. Quote: \"The real crisis is the power asymmetry with AI companies.\""@en ;
@@ -1008,7 +1001,7 @@
         <https://promptugal.news/id/pred/org/platia>,
         <https://promptugal.news/id/pred/org/reuters-institute>,
         <https://promptugal.news/id/pred/org/wall-street-journal> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
     pred:extends <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;
     pred:kind "piece" ;
     pred:summary "Audience work has become dominated by tracking data, click metrics and platform referrals, while news creators now redistribute journalism in ways newsrooms cannot measure or monetise. Dooling argues that young people are not rejecting information but rejecting algorithmic news, and that audience teams should judge success by real-world community impact rather than analytics. Quote: \"Creators read newspapers, websites, and newsletters and distill complicated topics for fringe communities.\""@en .
@@ -1049,7 +1042,7 @@
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> a pred:Piece ;
     rdfs:label "Newsrooms will go offline to AI-proof their audience strategy"@en ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
     pred:kind "piece" ;
     pred:summary "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. She surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix. Quote: \"Sometimes, all it takes is an experiment.\""@en .
 
@@ -1063,8 +1056,7 @@
     rdfs:label "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it"@en ;
     pred:contradicts <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece>,
         <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
-        <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers> ;
     pred:kind "piece" ;
     pred:summary "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI. Quote: \"The real battle is not to keep the AI tech out of newsrooms.\""@en .
 
@@ -1121,8 +1113,7 @@
         <https://promptugal.news/id/pred/org/meta>,
         <https://promptugal.news/id/pred/org/new-york-times>,
         <https://promptugal.news/id/pred/org/openai> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay>,
-        <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
     pred:kind "piece" ;
     pred:summary "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and she urges the industry not to be divided by Big Tech's familiar tactics. Quote: \"Its recipe is to sow discord and exploit rivalries.\""@en .
 
@@ -1130,11 +1121,6 @@
     rdfs:label "Agents as readers"@en ;
     pred:kind "theme" ;
     pred:summary "Software agents become a reading audience and a distribution channel."@en .
-
-<https://promptugal.news/id/pred/theme/sceptics-and-offline> a pred:Theme ;
-    rdfs:label "Sceptics and going offline"@en ;
-    pred:kind "theme" ;
-    pred:summary "Doubts about AI and platforms, and a turn to offline and in-person work."@en .
 
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> a pred:Piece ;
     rdfs:label "Now we will all build"@en ;
@@ -1162,8 +1148,7 @@
     rdfs:label "Artisanal, organic, all-natural news"@en ;
     pred:cites <https://promptugal.news/id/pred/org/mcclatchy>,
         <https://promptugal.news/id/pred/org/pew-research-center> ;
-    pred:example-of <https://promptugal.news/id/pred/theme/business-models>,
-        <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human>,
+    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human>,
         <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
     pred:kind "piece" ;
     pred:summary "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. He acknowledges this is expensive and unproven as a business. Quote: \"It is not enough to merely meet audiences where they are.\""@en ;
@@ -1175,7 +1160,7 @@
         <https://promptugal.news/id/pred/org/itroms>,
         <https://promptugal.news/id/pred/org/meta> ;
     pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models>,
-        <https://promptugal.news/id/pred/theme/business-models> ;
+        <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
     pred:kind "piece" ;
     pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. He predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration. Quote: \"Running open models on hardware inside the newsroom is key to journalistic independence.\""@en .
 
@@ -1189,10 +1174,15 @@
     pred:kind "piece" ;
     pred:summary "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. She argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges. Quote: \"Bias is allowed, but hiding it is not.\""@en .
 
-<https://promptugal.news/id/pred/theme/the-rest> a pred:Theme ;
-    rdfs:label "The rest"@en ;
+<https://promptugal.news/id/pred/theme/builders-and-open-models> a pred:Theme ;
+    rdfs:label "Builders and open models"@en ;
     pred:kind "theme" ;
-    pred:summary "Pieces outside the six main themes."@en .
+    pred:summary "Newsrooms build their own tools, often on open models."@en .
+
+<https://promptugal.news/id/pred/theme/sceptics-and-offline> a pred:Theme ;
+    rdfs:label "Sceptics and going offline"@en ;
+    pred:kind "theme" ;
+    pred:summary "Doubts about AI and platforms, and a turn to offline and in-person work."@en .
 
 <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> a pred:Piece ;
     rdfs:label "We can't keep trying to reach audiences where they are"@en ;
@@ -1206,15 +1196,10 @@
     pred:kind "organisation" ;
     pred:summary "Named in 9 pieces."@en .
 
-<https://promptugal.news/id/pred/theme/ai-must-pay> a pred:Theme ;
-    rdfs:label "AI must pay"@en ;
+<https://promptugal.news/id/pred/theme/the-rest> a pred:Theme ;
+    rdfs:label "The rest"@en ;
     pred:kind "theme" ;
-    pred:summary "AI companies should pay for, license or stop taking journalism."@en .
-
-<https://promptugal.news/id/pred/theme/builders-and-open-models> a pred:Theme ;
-    rdfs:label "Builders and open models"@en ;
-    pred:kind "theme" ;
-    pred:summary "Newsrooms build their own tools, often on open models."@en .
+    pred:summary "Pieces outside the six main themes."@en .
 
 <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> a pred:Theme ;
     rdfs:label "Provenance and proof of human"@en ;

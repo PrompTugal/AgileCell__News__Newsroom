@@ -23,6 +23,9 @@ def slugify(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
+_themes = HERE / "analysis" / "themes.json"
+THEME_ASSIGNMENTS = json.load(open(_themes)).get("assignments", {}) if _themes.exists() else {}  # the analyst's judgement wins over the tag map
+
 STYLE = json.load(open(HERE / "corpus" / "style-overrides.json"))
 
 def raw(s):
@@ -72,7 +75,7 @@ def convert(d, commit):
         nums.append(n)
     figs = [n["value"] for n in nums]
     c = lambda t: clean(t, figs)
-    themes = sorted({TAG_THEMES[t] for t in d.get("tags", []) if t in TAG_THEMES}) or ["the-rest"]
+    themes = THEME_ASSIGNMENTS.get(d["slug"]) or sorted({TAG_THEMES[t] for t in d.get("tags", []) if t in TAG_THEMES}) or ["the-rest"]
     preds = []
     for p in d.get("predictions", []):
         checkable = "(checkable)" in p

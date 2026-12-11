@@ -1023,12 +1023,12 @@
     },
     {
       "from": "ai-isnt-just-a-tool-its-a-team-sport/piece",
-      "to": "theme:ai-must-pay",
+      "to": "theme:builders-and-open-models",
       "rel": "example-of"
     },
     {
       "from": "ai-isnt-just-a-tool-its-a-team-sport/piece",
-      "to": "theme:builders-and-open-models",
+      "to": "theme:ai-must-pay",
       "rel": "example-of"
     },
     {
@@ -1057,18 +1057,8 @@
       "rel": "example-of"
     },
     {
-      "from": "another-ai-future-is-possible/piece",
-      "to": "theme:builders-and-open-models",
-      "rel": "example-of"
-    },
-    {
       "from": "another-year-of-pretending-newsrooms-never-promised-to-diversify/piece",
-      "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "artisanal-organic-all-natural-news/piece",
-      "to": "theme:business-models",
+      "to": "theme:the-rest",
       "rel": "example-of"
     },
     {
@@ -1083,7 +1073,7 @@
     },
     {
       "from": "audience-development-starts-to-get-interesting/piece",
-      "to": "theme:the-rest",
+      "to": "theme:sceptics-and-offline",
       "rel": "example-of"
     },
     {
@@ -1108,17 +1098,7 @@
     },
     {
       "from": "civic-media-becomes-a-field-of-its-own/piece",
-      "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "civic-media-becomes-a-field-of-its-own/piece",
-      "to": "theme:provenance-and-proof-of-human",
-      "rel": "example-of"
-    },
-    {
-      "from": "cooperation-is-the-new-competition/piece",
-      "to": "theme:agents-as-readers",
+      "to": "theme:the-rest",
       "rel": "example-of"
     },
     {
@@ -1157,6 +1137,11 @@
       "rel": "example-of"
     },
     {
+      "from": "dear-google-can-we-talk/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
       "from": "establishment-media-will-court-the-right/piece",
       "to": "theme:provenance-and-proof-of-human",
       "rel": "example-of"
@@ -1168,12 +1153,12 @@
     },
     {
       "from": "humans-will-wrest-editorial-power-from-platforms/piece",
-      "to": "theme:business-models",
+      "to": "theme:sceptics-and-offline",
       "rel": "example-of"
     },
     {
       "from": "humans-will-wrest-editorial-power-from-platforms/piece",
-      "to": "theme:sceptics-and-offline",
+      "to": "theme:business-models",
       "rel": "example-of"
     },
     {
@@ -1188,7 +1173,7 @@
     },
     {
       "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
-      "to": "theme:builders-and-open-models",
+      "to": "theme:the-rest",
       "rel": "example-of"
     },
     {
@@ -1198,7 +1183,7 @@
     },
     {
       "from": "journalism-escapes-the-ai-subsidy-trap/piece",
-      "to": "theme:business-models",
+      "to": "theme:sceptics-and-offline",
       "rel": "example-of"
     },
     {
@@ -1242,18 +1227,8 @@
       "rel": "example-of"
     },
     {
-      "from": "journalists-will-have-to-prove-theyre-human/piece",
-      "to": "theme:sceptics-and-offline",
-      "rel": "example-of"
-    },
-    {
       "from": "let-journalism-play-were-allowed-to-enjoy-this/piece",
-      "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
-      "to": "theme:builders-and-open-models",
+      "to": "theme:the-rest",
       "rel": "example-of"
     },
     {
@@ -1293,7 +1268,7 @@
     },
     {
       "from": "media-companies-move-past-storytelling-to-the-next-level-closeness/piece",
-      "to": "theme:the-rest",
+      "to": "theme:business-models",
       "rel": "example-of"
     },
     {
@@ -1313,17 +1288,12 @@
     },
     {
       "from": "news-organizations-will-finally-understand-the-value-of-what-they-produce/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "news-organizations-will-finally-understand-the-value-of-what-they-produce/piece",
       "to": "theme:agents-as-readers",
-      "rel": "example-of"
-    },
-    {
-      "from": "news-organizations-will-finally-understand-the-value-of-what-they-produce/piece",
-      "to": "theme:ai-must-pay",
-      "rel": "example-of"
-    },
-    {
-      "from": "news-organizations-will-finally-understand-the-value-of-what-they-produce/piece",
-      "to": "theme:provenance-and-proof-of-human",
       "rel": "example-of"
     },
     {
@@ -1337,13 +1307,8 @@
       "rel": "example-of"
     },
     {
-      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
-      "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
       "from": "news-orgs-will-think-about-how-to-not-get-bricked/piece",
-      "to": "theme:the-rest",
+      "to": "theme:sceptics-and-offline",
       "rel": "example-of"
     },
     {
@@ -1363,17 +1328,7 @@
     },
     {
       "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
-      "to": "theme:ai-must-pay",
-      "rel": "example-of"
-    },
-    {
-      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
       "to": "theme:provenance-and-proof-of-human",
-      "rel": "example-of"
-    },
-    {
-      "from": "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/piece",
-      "to": "theme:ai-must-pay",
       "rel": "example-of"
     },
     {
@@ -1388,7 +1343,7 @@
     },
     {
       "from": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
-      "to": "theme:ai-must-pay",
+      "to": "theme:sceptics-and-offline",
       "rel": "example-of"
     },
     {
@@ -1398,17 +1353,12 @@
     },
     {
       "from": "newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/piece",
-      "to": "theme:agents-as-readers",
+      "to": "theme:the-rest",
       "rel": "example-of"
     },
     {
       "from": "no-more-gates/piece",
       "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "nostalgic-consumption-of-magazines/piece",
-      "to": "theme:business-models",
       "rel": "example-of"
     },
     {
@@ -1428,7 +1378,7 @@
     },
     {
       "from": "our-journalism-should-outlive-us/piece",
-      "to": "theme:business-models",
+      "to": "theme:provenance-and-proof-of-human",
       "rel": "example-of"
     },
     {
@@ -1439,11 +1389,6 @@
     {
       "from": "own-the-immaculate-bit/piece",
       "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "own-the-immaculate-bit/piece",
-      "to": "theme:provenance-and-proof-of-human",
       "rel": "example-of"
     },
     {
@@ -1468,27 +1413,17 @@
     },
     {
       "from": "publishers-will-start-seeing-bots-as-customers/piece",
-      "to": "theme:agents-as-readers",
-      "rel": "example-of"
-    },
-    {
-      "from": "publishers-will-start-seeing-bots-as-customers/piece",
       "to": "theme:ai-must-pay",
       "rel": "example-of"
     },
     {
       "from": "publishers-will-start-seeing-bots-as-customers/piece",
-      "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "reality-bites/piece",
       "to": "theme:agents-as-readers",
       "rel": "example-of"
     },
     {
       "from": "reality-bites/piece",
-      "to": "theme:ai-must-pay",
+      "to": "theme:agents-as-readers",
       "rel": "example-of"
     },
     {
@@ -1503,17 +1438,12 @@
     },
     {
       "from": "small-newsrooms-will-redefine-what-ai-literacy-means-for-them/piece",
-      "to": "theme:builders-and-open-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "small-newsrooms-will-redefine-what-ai-literacy-means-for-them/piece",
       "to": "theme:provenance-and-proof-of-human",
       "rel": "example-of"
     },
     {
-      "from": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/piece",
-      "to": "theme:ai-must-pay",
+      "from": "small-newsrooms-will-redefine-what-ai-literacy-means-for-them/piece",
+      "to": "theme:builders-and-open-models",
       "rel": "example-of"
     },
     {
@@ -1538,17 +1468,12 @@
     },
     {
       "from": "stronger-together-with-a-people-first-internet/piece",
-      "to": "theme:provenance-and-proof-of-human",
-      "rel": "example-of"
-    },
-    {
-      "from": "subscriptions-in-a-world-of-agents/piece",
       "to": "theme:agents-as-readers",
       "rel": "example-of"
     },
     {
       "from": "subscriptions-in-a-world-of-agents/piece",
-      "to": "theme:ai-must-pay",
+      "to": "theme:agents-as-readers",
       "rel": "example-of"
     },
     {
@@ -1598,22 +1523,17 @@
     },
     {
       "from": "the-next-j-school-class-already-has-millions-of-followers/piece",
-      "to": "theme:provenance-and-proof-of-human",
+      "to": "theme:the-rest",
       "rel": "example-of"
     },
     {
       "from": "the-podcast-industry-stops-arguing-with-the-future/piece",
-      "to": "theme:ai-must-pay",
+      "to": "theme:the-rest",
       "rel": "example-of"
     },
     {
       "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
       "to": "theme:agents-as-readers",
-      "rel": "example-of"
-    },
-    {
-      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
-      "to": "theme:sceptics-and-offline",
       "rel": "example-of"
     },
     {
@@ -1643,7 +1563,7 @@
     },
     {
       "from": "to-survive-ai-newsrooms-build-community-offline/piece",
-      "to": "theme:ai-must-pay",
+      "to": "theme:sceptics-and-offline",
       "rel": "example-of"
     },
     {
@@ -1663,17 +1583,22 @@
     },
     {
       "from": "we-move-past-the-attention-economy/piece",
-      "to": "theme:agents-as-readers",
-      "rel": "example-of"
-    },
-    {
-      "from": "we-move-past-the-attention-economy/piece",
       "to": "theme:business-models",
       "rel": "example-of"
     },
     {
+      "from": "we-move-past-the-attention-economy/piece",
+      "to": "theme:agents-as-readers",
+      "rel": "example-of"
+    },
+    {
       "from": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
-      "to": "theme:ai-must-pay",
+      "to": "theme:agents-as-readers",
+      "rel": "example-of"
+    },
+    {
+      "from": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
+      "to": "theme:sceptics-and-offline",
       "rel": "example-of"
     },
     {
@@ -1683,12 +1608,12 @@
     },
     {
       "from": "were-going-to-tackle-the-proximity-paradox/piece",
-      "to": "theme:the-rest",
+      "to": "theme:business-models",
       "rel": "example-of"
     },
     {
       "from": "when-the-border-is-everywhere-border-journalism-needs-particular-care/piece",
-      "to": "theme:business-models",
+      "to": "theme:the-rest",
       "rel": "example-of"
     },
     {
@@ -1698,7 +1623,7 @@
     },
     {
       "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
-      "to": "theme:business-models",
+      "to": "theme:the-rest",
       "rel": "example-of"
     },
     {
