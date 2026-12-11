@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/PrompTugal/AgileCell__News__Newsroom/cells/predictions-2027/schema/record.schema.json",
+  "title": "Prediction record (one Nieman Lab Predictions 2027 piece)",
+  "type": "object",
+  "required": ["slug", "url", "author", "headline", "thesis", "numbers", "entities", "quote", "tags", "themes", "verification"],
+  "additionalProperties": false,
+  "properties": {
+    "slug": {"type": "string", "pattern": "^[a-z0-9-]+$", "description": "The URL slug, also the record file name."},
+    "url": {"type": "string", "pattern": "^https://www\\.niemanlab\\.org/"},
+    "author": {
+      "type": "object",
+      "required": ["name", "role", "organisation"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {"type": "string"},
+        "id": {"type": "string", "pattern": "^[a-z0-9-]+$", "description": "Slug of the name, for author graphs."},
+        "role": {"type": ["string", "null"], "description": "Role as stated on the page, nothing else."},
+        "organisation": {"type": ["string", "null"]}
+      }
+    },
+    "headline": {"type": ["string", "null"]},
+    "thesis": {"type": ["string", "null"], "description": "Our paraphrase, one to three sentences. Never copied text."},
+    "numbers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["value", "measures", "source"],
+        "additionalProperties": false,
+        "properties": {
+          "value": {"type": "string", "description": "As written, e.g. '8%', '$87M', '1 in 200'."},
+          "measures": {"type": "string"},
+          "source": {"type": "string", "description": "The study or body the piece cites, or 'the author' when the figure is the author's own."},
+          "as_cited_by": {"type": "string", "description": "The author, when the figure is a citation."},
+          "illustrative": {"type": "boolean", "default": false}
+        }
+      }
+    },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "kind", "said"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {"type": "string"},
+          "kind": {"enum": ["organisation", "product"]},
+          "said": {"type": "string", "description": "What the piece says about it, paraphrased."}
+        }
+      }
+    },
+    "quote": {"type": ["string", "null"], "description": "Verbatim, 20 words or fewer."},
+    "recommendations": {"type": "array", "items": {"type": "string"}},
+    "predictions": {"type": "array", "items": {"type": "object", "required": ["text"], "properties": {"text": {"type": "string"}, "checkable": {"type": "boolean"}, "by": {"type": "string"}}}},
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "themes": {"type": "array", "items": {"enum": ["ai-must-pay", "agents-as-readers", "builders-and-open-models", "provenance-and-proof-of-human", "sceptics-and-offline", "business-models", "the-rest"]}},
+    "verification": {
+      "type": "object",
+      "required": ["status"],
+      "additionalProperties": false,
+      "properties": {
+        "status": {"enum": ["unverified-digest", "read", "fact-checked"], "description": "unverified-digest: seeded from the lead's digest only, never shipped as fact. read: built from the page. fact-checked: quote and numbers checked against the page."},
+        "read_at": {"type": ["string", "null"]},
+        "checked_at": {"type": ["string", "null"]},
+        "notes": {"type": "string"}
+      }
+    }
+  }
+}
