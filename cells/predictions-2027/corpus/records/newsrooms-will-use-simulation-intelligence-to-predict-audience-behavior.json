@@ -1,0 +1,96 @@
+{
+  "slug": "newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior",
+  "url": "https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/",
+  "author": {
+    "name": "Swapneel Mehta",
+    "id": "swapneel-mehta",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Swapneel Mehta is executive director and co-founder of SimPPL, a nonprofit research lab focused on rebuilding digital trust."
+  },
+  "headline": "Newsrooms will use simulation intelligence to predict audience behavior",
+  "thesis": "Mehta argues that 'simulation intelligence', using digital twins of people run many times to estimate responses, is a more useful frame than superintelligence. Drawing on its history in physics, economics and robotics, he predicts newsrooms will adopt LLM-based simulations to model audience responses, while warning that changing conditions limit such predictions.",
+  "claims": [
+    "Simulation intelligence uses stochastic digital twins run repeatedly to produce more confident estimates.",
+    "Simulation-based prediction dates to the 1950s Simulmatics Corporation, and a wave of startups now works in the field.",
+    "Simulations are already central to physics, economics testbeds and agent testing, with population models at very large scale.",
+    "Robotics firms train in simulation and transfer policies to the real world (Sim2Real).",
+    "Simulations cannot assume conditions stay the same, which remains a key challenge."
+  ],
+  "numbers": [
+    {
+      "value": "8-billion-agent",
+      "measures": "scale of large population model simulations",
+      "source": "arXiv paper 2608.04205",
+      "source_url": "https://arxiv.org/abs/2608.04205",
+      "as_cited_by": "Swapneel Mehta"
+    },
+    {
+      "value": "1950s",
+      "measures": "era of the Simulmatics Corporation and early agent-based models",
+      "source": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Simulmatics_Corporation",
+      "as_cited_by": "Swapneel Mehta"
+    }
+  ],
+  "entities": [
+    {
+      "name": "SimPPL",
+      "kind": "organisation",
+      "said": "Author's nonprofit lab building civic decision-making simulation tools."
+    },
+    {
+      "name": "Simulmatics Corporation",
+      "kind": "organisation",
+      "said": "1950s origin of simulation-based prediction."
+    },
+    {
+      "name": "Cambridge Analytica",
+      "kind": "organisation",
+      "said": "Cited as a case about control rather than prediction."
+    },
+    {
+      "name": "Pasteur Labs, CulturePulse, Simile, Aaru, Listen Labs, Artificial Societies, Epochal",
+      "kind": "organisation",
+      "said": "Recent companies in the simulation space."
+    },
+    {
+      "name": "CERN",
+      "kind": "organisation",
+      "said": "Where the author worked on physics simulators."
+    },
+    {
+      "name": "Salesforce, MIT Media Lab, Google Research",
+      "kind": "organisation",
+      "said": "Linked examples of economics testbeds, population models and Sim2Real research."
+    }
+  ],
+  "quote": "newsrooms will warm up to audience response modeling using predictive simulations.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Explore simulation tools to anticipate audience responses, calibrated with survey and interview data.",
+    "Treat outputs as probabilistic and account for changing conditions."
+  ],
+  "predictions": [
+    {
+      "text": "Newsrooms will warm to audience response modelling using LLM-based predictive simulations.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "audience",
+    "ai-in-newsroom",
+    "agents"
+  ],
+  "themes": [
+    "agents-as-readers"
+  ],
+  "evidence_strength": "opinion",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

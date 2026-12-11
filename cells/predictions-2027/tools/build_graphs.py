@@ -28,7 +28,7 @@ import jsonschema
 CELL = Path(__file__).resolve().parent.parent
 SCHEMA = CELL / "schema"
 COLLECTION_URL = "https://www.niemanlab.org/collection/predictions-2027/"
-STATUS_ORDER = ["unverified-digest", "read", "fact-checked"]
+STATUS_ORDER = ["unverified-digest", "extracted", "read", "fact-checked"]
 PIECE_RELS = {"supports", "contradicts", "extends"}
 
 
@@ -155,6 +155,12 @@ def build_prediction(rec):
     claim_label = short(thesis) if thesis else title
     g.node("claim", claim_label, "claim", thesis or f"Thesis not yet recorded; headline: {title}")
     g.edge("piece", "states", "claim")
+
+    # supporting claims
+    for i, text in enumerate(rec.get("claims") or [], 1):
+        nid = g.node(f"claim-{i}", short(text), "claim", text)
+        g.edge("piece", "states", nid)
+        g.edge(nid, "supports", "claim")
 
     # organisations and products named in the piece
     ent_ids = {}

@@ -1,0 +1,106 @@
+{
+  "slug": "the-podcast-industry-stops-arguing-with-the-future",
+  "url": "https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/",
+  "author": {
+    "name": "Joni Deutsch",
+    "id": "joni-deutsch",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Joni Deutsch is senior vice president of podcast marketing and audience development at The Podglomerate."
+  },
+  "headline": "The podcast industry stops arguing with the future",
+  "thesis": "Reflecting on the 2026 Resonate Podcast Festival, Deutsch argues that fears about AI, video and clips need not make podcasting less human or less audio-centred. Video improves accessibility and reach, AI recommendations and video metadata aid discovery, and ethically used AI tools free time for creativity, so podcasters who embrace these changes will succeed in 2027.",
+  "claims": [
+    "Video podcasts, especially on YouTube, reach younger listeners and captions help many audiences.",
+    "AI chatbot recommendations, YouTube search and streaming platform expansion improve discoverability.",
+    "Ethically used AI tools can handle repetitive work and repurpose one episode into a month of promotion.",
+    "With editorial guardrails, AI will not replace human creativity."
+  ],
+  "numbers": [
+    {
+      "value": "57%",
+      "measures": "Americans who watched podcasts in 2026",
+      "source": "Edison Research, The Infinite Dial 2026",
+      "source_url": "https://www.edisonresearch.com/wp-content/uploads/2026/03/The-Infinite-Dial-2026-Presentation.pdf",
+      "as_cited_by": "Joni Deutsch"
+    },
+    {
+      "value": "73%",
+      "measures": "Gen Z podcast consumers who use video captions",
+      "source": "Morning Consult",
+      "source_url": "https://pro.morningconsult.com/analysis/subtitle-use-preferences-by-generation",
+      "as_cited_by": "Joni Deutsch"
+    },
+    {
+      "value": "52%",
+      "measures": "Americans using at least one AI chatbot weekly",
+      "source": "Edison Research, The Infinite Dial 2026",
+      "source_url": "https://www.edisonresearch.com/wp-content/uploads/2026/03/The-Infinite-Dial-2026-Presentation.pdf",
+      "as_cited_by": "Joni Deutsch"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Resonate Podcast Festival",
+      "kind": "organisation",
+      "said": "Richmond festival whose 2026 themes frame the piece."
+    },
+    {
+      "name": "YouTube",
+      "kind": "organisation",
+      "said": "A leading US platform for podcast consumption and valuable for search."
+    },
+    {
+      "name": "Netflix, Disney+, Apple TV",
+      "kind": "organisation",
+      "said": "Streaming platforms podcasts are expanding onto."
+    },
+    {
+      "name": "Edison Research",
+      "kind": "organisation",
+      "said": "Source of podcast viewing and chatbot use data."
+    },
+    {
+      "name": "Morning Consult",
+      "kind": "organisation",
+      "said": "Source of caption-use figure."
+    },
+    {
+      "name": "The Podglomerate",
+      "kind": "organisation",
+      "said": "Author's employer."
+    }
+  ],
+  "quote": "So long as editorial guardrails are enacted, AI won’t replace human creativity.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Embrace video and captions for accessibility and younger audiences.",
+    "Optimise for discovery via chatbots, YouTube search and video metadata.",
+    "Use AI ethically, with editorial guardrails, for repetitive tasks.",
+    "Focus on authentic perspective and compelling storytelling."
+  ],
+  "predictions": [
+    {
+      "text": "Podcasters who adopt AI and video rather than resisting them will succeed in 2027.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "creators",
+    "ai-in-newsroom",
+    "ai-visibility",
+    "platforms",
+    "audience"
+  ],
+  "themes": [
+    "ai-must-pay"
+  ],
+  "evidence_strength": "mixed",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/the-podcast-industry-stops-arguing-with-the-future.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

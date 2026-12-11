@@ -1,0 +1,126 @@
+{
+  "slug": "were-going-to-tackle-the-proximity-paradox",
+  "url": "https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/",
+  "author": {
+    "name": "Lance Knobel",
+    "id": "lance-knobel",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "CEO of Cityside Journalism Initiative"
+  },
+  "headline": "We're going to tackle the proximity paradox",
+  "thesis": "A Cityside survey in Marin County found people overwhelmingly value local news yet find it harder to get information the closer to home it is, a pattern called the proximity paradox. Knobel argues local newsrooms, which will never return to past staffing levels, must be ruthlessly selective, exploit their physical closeness to communities and invest as much in audience development as in reporting.",
+  "claims": [
+    "The majority of surveyed residents value staying informed locally, rebutting the idea that nobody cares about local news.",
+    "Residents find local information harder to obtain than state or national information.",
+    "Local journalism has shrunk drastically and doing it well is inherently resource intensive; AI tools help only modestly.",
+    "Newsrooms should drop easily automated commodity content in favour of distinctive, useful reporting.",
+    "Good reporting will not close the gap unless people can find it."
+  ],
+  "numbers": [
+    {
+      "value": "832",
+      "measures": "adults surveyed in Marin County in spring 2026",
+      "source": "Cityside and Civic Information Needs Census survey",
+      "source_url": null,
+      "as_cited_by": "Lance Knobel"
+    },
+    {
+      "value": "96%",
+      "measures": "respondents saying staying informed about their city or town is important or somewhat important",
+      "source": "Cityside and Civic Information Needs Census survey",
+      "source_url": null,
+      "as_cited_by": "Lance Knobel"
+    },
+    {
+      "value": "about one-fifth",
+      "measures": "respondents finding national information difficult to get",
+      "source": "Cityside and Civic Information Needs Census survey",
+      "source_url": null,
+      "as_cited_by": "Lance Knobel"
+    },
+    {
+      "value": "a little more than a quarter",
+      "measures": "respondents finding California information difficult to get",
+      "source": "Cityside and Civic Information Needs Census survey",
+      "source_url": null,
+      "as_cited_by": "Lance Knobel"
+    },
+    {
+      "value": "over half",
+      "measures": "respondents finding it hard to learn what is happening locally",
+      "source": "Cityside and Civic Information Needs Census survey",
+      "source_url": null,
+      "as_cited_by": "Lance Knobel"
+    },
+    {
+      "value": "nine",
+      "measures": "editors and reporters at Oaklandside, the largest newsroom in the 45th-largest US city",
+      "source": "author, unsourced",
+      "source_url": null
+    },
+    {
+      "value": "hundreds",
+      "measures": "reporters at the Oakland Tribune when sold in 1992",
+      "source": "author, unsourced",
+      "source_url": null
+    }
+  ],
+  "entities": [
+    {
+      "name": "Cityside Journalism Initiative",
+      "kind": "organisation",
+      "said": "author's organisation; ran the Marin survey and is considering expansion there"
+    },
+    {
+      "name": "Civic Information Needs Census project",
+      "kind": "organisation",
+      "said": "survey partner"
+    },
+    {
+      "name": "Civic News Company",
+      "kind": "organisation",
+      "said": "Andrew Golis coined the term proximity paradox"
+    },
+    {
+      "name": "Oaklandside",
+      "kind": "organisation",
+      "said": "small newsroom illustrating reduced local capacity"
+    },
+    {
+      "name": "The Oakland Tribune",
+      "kind": "organisation",
+      "said": "historic comparison of much larger newsroom"
+    }
+  ],
+  "quote": "The closer to home, the tougher it is to find news and information.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Be more selective and avoid commodity content that can be automated.",
+    "Produce work that helps people understand and use their city.",
+    "Attend public meetings, host events and be visible locally.",
+    "Invest in audience development across newsletters, social and websites as seriously as in reporting."
+  ],
+  "predictions": [
+    {
+      "text": "The nonprofit model will win out for local news in the majority of places, partly because outlets keep their work free (general belief, not dated).",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "local-news",
+    "audience",
+    "ai-in-newsroom"
+  ],
+  "themes": [
+    "the-rest"
+  ],
+  "evidence_strength": "data",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/were-going-to-tackle-the-proximity-paradox.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

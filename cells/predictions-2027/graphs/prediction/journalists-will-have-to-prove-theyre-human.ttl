@@ -1,0 +1,114 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> a pred:Piece ;
+    rdfs:label "Journalists will have to prove they're human"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/gretel-kahn> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim>,
+        <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim-1>,
+        <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim-2>,
+        <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim-3>,
+        <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim-4>,
+        <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim-5>,
+        <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#recommendation-3> ;
+    pred:summary "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story. Quote: \"Audiences will want to know that there is an actual person behind the words.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/> .
+
+<https://promptugal.news/id/pred/person/gretel-kahn> a pred:Person ;
+    rdfs:label "Gretel Kahn"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim-1> a pred:Claim ;
+    rdfs:label "Users on platforms like Reddit increasingly accuse one another of being bots or using AI"@en ;
+    pred:kind "claim" ;
+    pred:summary "Users on platforms like Reddit increasingly accuse one another of being bots or using AI."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim-2> a pred:Claim ;
+    rdfs:label "As human and AI writing become harder to distinguish, audiences will favour content that…"@en ;
+    pred:kind "claim" ;
+    pred:summary "As human and AI writing become harder to distinguish, audiences will favour content that shows its creator's humanity."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim-3> a pred:Claim ;
+    rdfs:label "Creators, personal newsletter writers and columnists show that personality drives appeal"@en ;
+    pred:kind "claim" ;
+    pred:summary "Creators, personal newsletter writers and columnists show that personality drives appeal."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim-4> a pred:Claim ;
+    rdfs:label "AI can mimic writing styles, so a human voice alone is not proof of a human author"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI can mimic writing styles, so a human voice alone is not proof of a human author."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim-5> a pred:Claim ;
+    rdfs:label "Journalism's habit of keeping reporters out of stories must be balanced against making…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalism's habit of keeping reporters out of stories must be balanced against making human involvement visible."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#org-reddit> a pred:Organisation ;
+    rdfs:label "Reddit"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/reddit> ;
+    pred:kind "organisation" ;
+    pred:summary "Platform where the author saw users accusing each other of being bots."@en .
+
+<https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#org-reuters-institute-for-the-study-of-journalism> a pred:Organisation ;
+    rdfs:label "Reuters Institute for the Study of Journalism"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/reuters-institute-for-the-study-of-journalism> ;
+    pred:kind "organisation" ;
+    pred:summary "Author's employer."@en .
+
+<https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Encourage journalists to show their individual voices and personalities"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Encourage journalists to show their individual voices and personalities."@en .
+
+<https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Consider technical ways to verify that authors are who they claim and are human"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Consider technical ways to verify that authors are who they claim and are human."@en .
+
+<https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Build direct, human-to-human relationships with audiences as platform traffic falls"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Build direct, human-to-human relationships with audiences as platform traffic falls."@en .
+
+<https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#prediction-1> a pred:Prediction ;
+    rdfs:label "Journalists will increasingly have to prove a human is behind their work"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Journalists will increasingly have to prove a human is behind their work."@en .
+
+<https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#prediction-2> a pred:Prediction ;
+    rdfs:label "More newsrooms will encourage journalists to show individual voice and personality"@en ;
+    pred:kind "prediction" ;
+    pred:summary "More newsrooms will encourage journalists to show individual voice and personality."@en .
+
+<https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#prediction-3> a pred:Prediction ;
+    rdfs:label "Interest will grow in tools that authenticate the human authorship of writing, similar to…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Interest will grow in tools that authenticate the human authorship of writing, similar to verified accounts."@en .
+
+<https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim> a pred:Claim ;
+    rdfs:label "Kahn argues that as bots and AI-generated writing spread into every corner of the…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#org-reddit>,
+        <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#org-reuters-institute-for-the-study-of-journalism> ;
+    pred:kind "claim" ;
+    pred:summary "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#prediction-3> .
+

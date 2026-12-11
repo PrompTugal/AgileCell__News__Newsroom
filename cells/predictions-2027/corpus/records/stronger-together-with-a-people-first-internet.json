@@ -5,26 +5,66 @@
     "name": "Bernadette Meehan",
     "id": "bernadette-meehan",
     "role": null,
-    "organisation": "Wikimedia"
+    "organisation": null,
+    "role_as_stated": "Bernadette Meehan is CEO of the Wikimedia Foundation."
   },
-  "headline": null,
-  "thesis": "Calls for shared standards on attribution, consent and compensation for a people-first internet.",
+  "headline": "Stronger together with a people-first internet",
+  "thesis": "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. She predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one.",
+  "claims": [
+    "Content is scraped without permission or credit and chatbots do not send users back to sources.",
+    "Wikipedia's pageviews are falling as search referrals decline, despite it being a major AI training resource.",
+    "Publisher paywalls and blocking, though understandable, shrink the open web.",
+    "AI companies depend on a healthy knowledge commons, since models trained on a degraded internet will suffer.",
+    "Working alone is not succeeding for knowledge producers."
+  ],
   "numbers": [],
-  "entities": [],
-  "quote": null,
+  "entities": [
+    {
+      "name": "Wikimedia Foundation",
+      "kind": "organisation",
+      "said": "Author's organisation, sharing lessons on verification, attribution and licensing."
+    },
+    {
+      "name": "Wikipedia",
+      "kind": "organisation",
+      "said": "Seeing pageview declines while serving as a key AI training dataset."
+    }
+  ],
+  "quote": "The promise of artificial intelligence should be to make human-produced knowledge more valuable, not less.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Share practical lessons on verification, attribution and licensing across institutions.",
+    "Set shared standards for attribution, consent and compensation.",
+    "Advocate together in policy debates.",
+    "Press AI developers to invest in open knowledge."
+  ],
+  "predictions": [
+    {
+      "text": "In 2027 those who believe in a people-first internet will act collectively.",
+      "checkable": false
+    },
+    {
+      "text": "More people will recognise that the agentic internet should serve the human internet.",
+      "checkable": false
+    }
+  ],
   "tags": [
-    "attribution",
-    "consent",
-    "compensation",
-    "standards"
+    "ai-bots-payment",
+    "ai-visibility",
+    "provenance-trust",
+    "data-and-archives",
+    "policy-politics"
   ],
   "themes": [
-    "ai-must-pay"
+    "ai-must-pay",
+    "provenance-and-proof-of-human"
   ],
+  "evidence_strength": "opinion",
   "verification": {
-    "status": "unverified-digest",
-    "read_at": null,
+    "status": "extracted",
+    "read_at": "2026-12-11",
     "checked_at": null,
-    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell."
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/stronger-together-with-a-people-first-internet.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

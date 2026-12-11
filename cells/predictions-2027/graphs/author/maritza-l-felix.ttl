@@ -1,0 +1,116 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#piece> a pred:Piece ;
+    rdfs:label "Let journalism play. We’re allowed to enjoy this."@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/maritza-l-felix> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim>,
+        <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim-1>,
+        <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim-2>,
+        <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim-3>,
+        <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim-4>,
+        <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim-5>,
+        <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#recommendation-4>,
+        <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#recommendation-5>,
+        <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#recommendation-6> ;
+    pred:summary "After years of survival mode driven by attacks on immigrants, Félix argues journalism should rediscover play: prototyping, failing quickly and enjoying storytelling. Play needs explicit time, budget and permission from leaders, and should extend to collaboration, curiosity and rest rather than being measured only by output. Quote: \"Play can make failing hurt a little less.\""@en .
+
+<https://promptugal.news/id/pred/person/maritza-l-felix> a pred:Person ;
+    rdfs:label "Maritza L. Félix"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim-1> a pred:Claim ;
+    rdfs:label "Play helped build Conecta Arizona during the pandemic, but recent hostility towards…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Play helped build Conecta Arizona during the pandemic, but recent hostility towards immigrants pushed journalists into survival mode."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim> .
+
+<https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim-2> a pred:Claim ;
+    rdfs:label "Sharing ideas early and failing fast saves time and makes failure hurt less, without…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Sharing ideas early and failing fast saves time and makes failure hurt less, without compromising facts or public trust."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim> .
+
+<https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim-3> a pred:Claim ;
+    rdfs:label "Experimentation only happens when leaders allocate dedicated time and budget and stop…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Experimentation only happens when leaders allocate dedicated time and budget and stop penalising unpublished attempts."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim> .
+
+<https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim-4> a pred:Claim ;
+    rdfs:label "Journalists should step away from screens and include outsiders early so they can reshape…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalists should step away from screens and include outsiders early so they can reshape the questions."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim> .
+
+<https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim-5> a pred:Claim ;
+    rdfs:label "Joining existing efforts and collaborating without controlling is often better than…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Joining existing efforts and collaborating without controlling is often better than starting something new."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim> .
+
+<https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#org-conecta-arizona> a pred:Organisation ;
+    rdfs:label "Conecta Arizona"@en ;
+    pred:kind "organisation" ;
+    pred:summary "author's Spanish-language news service, born during the pandemic"@en .
+
+<https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#org-immigrant-news-coalition> a pred:Organisation ;
+    rdfs:label "Immigrant News Coalition"@en ;
+    pred:kind "organisation" ;
+    pred:summary "author is a founding member; praised for pushing funders and newsrooms beyond familiar circles"@en .
+
+<https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Ask what colleagues have in mind before asking what it costs"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Ask what colleagues have in mind before asking what it costs."@en .
+
+<https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Budget time and money for experimentation and do not penalise attempts that go…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Budget time and money for experimentation and do not penalise attempts that go unpublished."@en .
+
+<https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Prototype quickly and discuss failures honestly"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Prototype quickly and discuss failures honestly."@en .
+
+<https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Invite outsiders in from the start and seek out overlooked colleagues' curiosity"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Invite outsiders in from the start and seek out overlooked colleagues' curiosity."@en .
+
+<https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#recommendation-5> a pred:Recommendation ;
+    rdfs:label "Funders should look beyond familiar circles; organisations should share contacts and join…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Funders should look beyond familiar circles; organisations should share contacts and join existing efforts."@en .
+
+<https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#recommendation-6> a pred:Recommendation ;
+    rdfs:label "Respect rest and do not measure play solely by output"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Respect rest and do not measure play solely by output."@en .
+
+<https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#prediction-1> a pred:Prediction ;
+    rdfs:label "2027 will be a year in which play, experimentation and joy in storytelling return to…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "2027 will be a year in which play, experimentation and joy in storytelling return to journalism."@en .
+
+<https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim> a pred:Claim ;
+    rdfs:label "After years of survival mode driven by attacks on immigrants, Félix argues journalism…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#org-conecta-arizona>,
+        <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#org-immigrant-news-coalition> ;
+    pred:kind "claim" ;
+    pred:summary "After years of survival mode driven by attacks on immigrants, Félix argues journalism should rediscover play: prototyping, failing quickly and enjoying storytelling. Play needs explicit time, budget and permission from leaders, and should extend to collaboration, curiosity and rest rather than being measured only by output."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#prediction-1> .
+

@@ -1,0 +1,117 @@
+{
+  "slug": "subscriptions-stop-being-about-access",
+  "url": "https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/",
+  "author": {
+    "name": "Madeleine White",
+    "id": "madeleine-white",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Madeleine White is cofounder of Audiencers."
+  },
+  "headline": "Subscriptions stop being about access",
+  "thesis": "White argues that news subscriptions have been sold nearly entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. She expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers.",
+  "claims": [
+    "The majority of paywalls frame the reader's choice around access, typically a prompt to continue reading.",
+    "The Washington Post's micropayment test reaches a distinct, more transactional audience arriving from search and social.",
+    "Condé Nast treats subscription as the transactional tier and membership as a higher, two-way relationship tier that is far more valuable.",
+    "SFGATE kept its free website and launched a premium app rather than paywalling the site.",
+    "The Economist's Play tier splits content by format (audio and video) rather than free versus paid."
+  ],
+  "numbers": [
+    {
+      "value": "more than 270",
+      "measures": "paywalls reviewed",
+      "source": "Audiencers review",
+      "source_url": null,
+      "as_cited_by": "Madeleine White"
+    },
+    {
+      "value": "about 85%",
+      "measures": "share of reviewed paywalls framing the ask around access",
+      "source": "Audiencers review",
+      "source_url": null,
+      "as_cited_by": "Madeleine White"
+    },
+    {
+      "value": "50% vs 30%",
+      "measures": "Washington Post micropayment buyers using Apple Pay versus standard subscribers",
+      "source": "Audiencers article on The Washington Post",
+      "source_url": "https://theaudiencers.com/the-washington-post-tests-flexible-access-models-addressing-the-gap-between-willingness-to-pay-and-willingness-to-commit/",
+      "as_cited_by": "Madeleine White"
+    },
+    {
+      "value": "up to 50x",
+      "measures": "lifetime value of a Condé Nast member relative to a subscriber",
+      "source": "Audiencers article on Condé Nast",
+      "source_url": "https://theaudiencers.com/when-is-a-subscriber-more-than-a-subscriber-how-conde-nast-is-evolving-its-audience-strategy-with-membership/",
+      "as_cited_by": "Madeleine White"
+    },
+    {
+      "value": "1.5 times",
+      "measures": "likelihood of members staying compared with subscribers",
+      "source": "Audiencers article on Condé Nast",
+      "source_url": "https://theaudiencers.com/when-is-a-subscriber-more-than-a-subscriber-how-conde-nast-is-evolving-its-audience-strategy-with-membership/",
+      "as_cited_by": "Madeleine White"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Audiencers",
+      "kind": "organisation",
+      "said": "Author's company; reviewed more than 270 paywalls."
+    },
+    {
+      "name": "The Washington Post",
+      "kind": "organisation",
+      "said": "Testing micropayments and flexible access."
+    },
+    {
+      "name": "Condé Nast",
+      "kind": "organisation",
+      "said": "Building a membership tier above subscriptions."
+    },
+    {
+      "name": "Hearst / SFGATE",
+      "kind": "organisation",
+      "said": "Launched the Friends of SFGATE premium app instead of a paywall."
+    },
+    {
+      "name": "The Economist",
+      "kind": "organisation",
+      "said": "Testing Play, an audio and video only subscription tier, alongside other products."
+    }
+  ],
+  "quote": "Subscription is one-way and built for volume, while membership is two-way",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Reframe subscriptions around relationships and value rather than access.",
+    "Consider layers such as micropayments, membership tiers, premium apps or format-specific tiers.",
+    "Keep free experiences that built the audience while offering paid extras."
+  ],
+  "predictions": [
+    {
+      "text": "In 2027 the subscription launches worth watching will not be paywalls.",
+      "checkable": false
+    },
+    {
+      "text": "Publishers will build products below, above and beside the core subscription rather than gating content.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "subscriptions",
+    "funding-business-model",
+    "audience"
+  ],
+  "themes": [
+    "business-models"
+  ],
+  "evidence_strength": "mixed",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/subscriptions-stop-being-about-access.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

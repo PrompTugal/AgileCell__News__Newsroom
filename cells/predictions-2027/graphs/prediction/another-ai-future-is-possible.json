@@ -1,51 +1,147 @@
 {
   "id": "another-ai-future-is-possible",
   "kind": "prediction",
-  "title": "Scott Klein: prediction for 2027",
+  "title": "Another AI future is possible",
   "source_url": "https://www.niemanlab.org/2026/12/another-ai-future-is-possible/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "piece",
-      "label": "Scott Klein: prediction for 2027",
+      "label": "Another AI future is possible",
       "kind": "piece",
-      "summary": "Licensing deals and blocking are not enough; newsrooms should run their own agents that talk to chatbots through open protocols such as A2A and MCP."
+      "summary": "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it. Quote: \"The real crisis is the power asymmetry with AI companies.\""
     },
     {
       "id": "person:scott-klein",
       "label": "Scott Klein",
       "kind": "person",
-      "summary": "Envoy"
+      "summary": "Author of the piece."
     },
     {
       "id": "claim",
-      "label": "Licensing deals and blocking are not enough; newsrooms should run their own agents that…",
+      "label": "Klein contrasts two AI futures: one where general chatbots answer local questions from…",
       "kind": "claim",
-      "summary": "Licensing deals and blocking are not enough; newsrooms should run their own agents that talk to chatbots through open protocols such as A2A and MCP."
+      "summary": "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it."
     },
     {
-      "id": "prod-a2a",
-      "label": "A2A",
-      "kind": "product",
-      "summary": "agent-to-agent protocol newsroom agents could use"
+      "id": "claim-1",
+      "label": "Agent-to-agent protocols such as Google's A2A, now governed by an independent foundation…",
+      "kind": "claim",
+      "summary": "Agent-to-agent protocols such as Google's A2A, now governed by an independent foundation, already make a decentralised network of newsroom agents technically possible."
     },
     {
-      "id": "prod-mcp",
-      "label": "MCP",
-      "kind": "product",
-      "summary": "protocol newsroom agents could use to talk to chatbots"
+      "id": "claim-2",
+      "label": "Without intervention, chatbots will give adequate but shallow answers on local topics…",
+      "kind": "claim",
+      "summary": "Without intervention, chatbots will give adequate but shallow answers on local topics while newsrooms never learn who asked and lose readers and revenue."
+    },
+    {
+      "id": "claim-3",
+      "label": "Current tools such as MCP need fiddly manual installation, which limits adoption by…",
+      "kind": "claim",
+      "summary": "Current tools such as MCP need fiddly manual installation, which limits adoption by ordinary users."
+    },
+    {
+      "id": "claim-4",
+      "label": "Licensing deals pay only for past content and leave AI companies owning the audience…",
+      "kind": "claim",
+      "summary": "Licensing deals pay only for past content and leave AI companies owning the audience relationship."
+    },
+    {
+      "id": "claim-5",
+      "label": "Bot blocking, metadata and generative engine optimisation only postpone the problem…",
+      "kind": "claim",
+      "summary": "Bot blocking, metadata and generative engine optimisation only postpone the problem rather than solving it."
+    },
+    {
+      "id": "claim-6",
+      "label": "Newsrooms' verification expertise addresses chatbots' errors, and their leverage is at a…",
+      "kind": "claim",
+      "summary": "Newsrooms' verification expertise addresses chatbots' errors, and their leverage is at a peak now."
+    },
+    {
+      "id": "org-google",
+      "label": "Google",
+      "kind": "organisation",
+      "summary": "Created the A2A agent protocol, now run by an independent foundation."
+    },
+    {
+      "id": "org-linux-foundation",
+      "label": "Linux Foundation",
+      "kind": "organisation",
+      "summary": "Cited for the count of organisations backing A2A."
+    },
+    {
+      "id": "org-german-public-broadcasters",
+      "label": "German public broadcasters",
+      "kind": "organisation",
+      "summary": "Commissioned a study mapping four possible news futures for 2035."
+    },
+    {
+      "id": "org-ietf",
+      "label": "IETF",
+      "kind": "organisation",
+      "summary": "Standards body meeting to discuss AI interoperability."
+    },
+    {
+      "id": "org-propublica",
+      "label": "ProPublica",
+      "kind": "organisation",
+      "summary": "Author's former employer."
     },
     {
       "id": "org-envoy",
       "label": "Envoy",
       "kind": "organisation",
-      "summary": "The author's organisation, as stated on the page."
+      "summary": "Author's project, prototyped with a colleague, to help newsrooms publish AI agents."
+    },
+    {
+      "id": "prediction-1",
+      "label": "The agent-based local news future will not arrive by 2027 and may never arrive unless…",
+      "kind": "prediction",
+      "summary": "The agent-based local news future will not arrive by 2027 and may never arrive unless people push for it."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Without action by policymakers and industry, the platform-controlled outcome is the…",
+      "kind": "prediction",
+      "summary": "Without action by policymakers and industry, the platform-controlled outcome is the likely default."
     },
     {
       "id": "evidence-1",
-      "label": "150+",
+      "label": "more than 150 organizations",
       "kind": "evidence",
-      "summary": "Organisations supporting the A2A protocol. Source: not named in the digest, as cited by Scott Klein."
+      "summary": "Organisations supporting the A2A protocol. Source: Linux Foundation press release, as cited by Scott Klein."
+    },
+    {
+      "id": "evidence-2",
+      "label": "four futures",
+      "kind": "evidence",
+      "summary": "Scenarios for news in 2035. Source: study commissioned by German public broadcasters, as cited by Scott Klein."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Use seats at the negotiating table with AI companies to demand more than licensing fees…",
+      "kind": "recommendation",
+      "summary": "Use seats at the negotiating table with AI companies to demand more than licensing fees, including connections between audiences and newsroom agents."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Take part in shaping emerging interoperability standards for AI agents",
+      "kind": "recommendation",
+      "summary": "Take part in shaping emerging interoperability standards for AI agents."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Keep using bot blocking, metadata and GEO, but do not treat them as sufficient",
+      "kind": "recommendation",
+      "summary": "Keep using bot blocking, metadata and GEO, but do not treat them as sufficient."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Build newsroom agents that can supply context and receive feedback and payments",
+      "kind": "recommendation",
+      "summary": "Build newsroom agents that can supply context and receive feedback and payments."
     }
   ],
   "edges": [
@@ -60,24 +156,174 @@
       "rel": "states"
     },
     {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-6",
+      "rel": "states"
+    },
+    {
+      "from": "claim-6",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
       "from": "claim",
-      "to": "prod-a2a",
+      "to": "org-google",
       "rel": "cites"
     },
     {
       "from": "claim",
-      "to": "prod-mcp",
+      "to": "org-linux-foundation",
       "rel": "cites"
     },
     {
-      "from": "person:scott-klein",
+      "from": "claim",
+      "to": "org-german-public-broadcasters",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-ietf",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-propublica",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
       "to": "org-envoy",
-      "rel": "affiliated-with"
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
     },
     {
       "from": "evidence-1",
       "to": "claim",
       "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "org-linux-foundation",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "org-german-public-broadcasters",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
     }
   ]
 }

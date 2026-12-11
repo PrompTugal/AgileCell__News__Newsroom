@@ -1,0 +1,108 @@
+{
+  "slug": "creators-will-write-their-own-rules",
+  "url": "https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/",
+  "author": {
+    "name": "Julia Angwin",
+    "id": "julia-angwin",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Knight Chair in Audience Engagement and Trust at the Walter Cronkite School of Journalism and Mass Communication at Arizona State University"
+  },
+  "headline": "Creators will write their own rules",
+  "thesis": "Platforms have long decided what content is amplified, but news creators now want to define their own standards of quality. Angwin describes creator-led efforts, including a working group of evidence-informed creators, a proposed Creator Constitution and funding disclosure experiments, aimed at distinguishing them from a wave of undisclosed paid influencer scandals.",
+  "claims": [
+    "Tech platforms have decided what content is promoted, affecting journalism and especially creators.",
+    "Evidence-informed creators are defining shared standards to set themselves apart.",
+    "Conflict-of-interest scandals involving paid influencers, including government and campaign-funded ones, are becoming common.",
+    "Some creators are experimenting with transparency, such as publishing annual funding reports.",
+    "These efforts are led by creators themselves rather than platforms."
+  ],
+  "numbers": [
+    {
+      "value": "about 30",
+      "measures": "evidence-informed creators in Angwin's working group",
+      "source": "author, unsourced",
+      "source_url": null
+    },
+    {
+      "value": "52 million",
+      "measures": "combined audience of that group",
+      "source": "author, unsourced",
+      "source_url": null
+    },
+    {
+      "value": "nearly 1 million",
+      "measures": "Dave Jorgensen's followers across platforms",
+      "source": "author, unsourced",
+      "source_url": null
+    },
+    {
+      "value": "ten",
+      "measures": "creators in a credibility research cohort",
+      "source": "Trusting News",
+      "source_url": "https://trustingnews.org/meet-the-10-creator-journalists-selected-to-join-trusting-news-creator-credibility-cohort/",
+      "as_cited_by": "Julia Angwin"
+    }
+  ],
+  "entities": [
+    {
+      "name": "The Wall Street Journal",
+      "kind": "organisation",
+      "said": "reported on corporate and foreign interests paying influencers"
+    },
+    {
+      "name": "The Washington Post",
+      "kind": "organisation",
+      "said": "reported the Pentagon hired veteran influencers to amplify Hegseth's messaging"
+    },
+    {
+      "name": "The New York Times",
+      "kind": "organisation",
+      "said": "investigated undisclosed campaign payments to influencers"
+    },
+    {
+      "name": "Trusting News",
+      "kind": "organisation",
+      "said": "runs a creator credibility cohort"
+    },
+    {
+      "name": "LNI Media",
+      "kind": "organisation",
+      "said": "publishes Jorgensen's annual transparency report"
+    },
+    {
+      "name": "Twitter",
+      "kind": "organisation",
+      "said": "past example of platform-awarded trust badges creators no longer rely on"
+    }
+  ],
+  "quote": "Today, creators are looking to own their own ethics and the narratives around them.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Creators should adopt shared voluntary standards (implied).",
+    "Disclose funding sources openly (implied).",
+    "Test ways to communicate credibility to audiences (implied)."
+  ],
+  "predictions": [
+    {
+      "text": "Creators will set their own rules for what counts as high-quality content.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "creators",
+    "provenance-trust",
+    "platforms"
+  ],
+  "themes": [
+    "provenance-and-proof-of-human"
+  ],
+  "evidence_strength": "mixed",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/creators-will-write-their-own-rules.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

@@ -5,47 +5,100 @@
     "name": "Karina Montoya",
     "id": "karina-montoya",
     "role": null,
-    "organisation": "Open Markets"
+    "organisation": null,
+    "role_as_stated": "Karina Montoya is a journalist and a program manager at the Open Markets Institute."
   },
-  "headline": null,
-  "thesis": "News organisations can steer AI away from big tech capture, pointing to regulatory action such as the CMA's obligations on Google, CADE, an injunction in Norway and Meta pausing its terms.",
-  "numbers": [],
-  "entities": [
+  "headline": "News orgs steer AI development away from Big Tech's capture",
+  "thesis": "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and she urges the industry not to be divided by Big Tech's familiar tactics.",
+  "claims": [
+    "AI products such as Google's AI Overviews reduce clicks to publishers, hitting advertising and subscription revenue.",
+    "Referral value from bilateral AI licensing deals has already eroded, and copyright remains unsettled pending The New York Times v. OpenAI.",
+    "Publisher pushback led Meta to delay using business-account content for AI after a Norwegian injunction, action in Brazil and a UK CMA investigation.",
+    "The UK CMA's requirement that Google offer an AI opt-out and share AI click data came from news and civil society input, though it does not end unfair value extraction.",
+    "Brazil's CADE reopened its Google probe to include AI Overviews, and a bill to strengthen it awaits a vote.",
+    "Big Tech defeats fair-compensation rules by sowing discord and exploiting rivalries among publishers."
+  ],
+  "numbers": [
     {
-      "name": "CMA",
-      "kind": "organisation",
-      "said": "placed obligations on Google covering an AI opt-out and click data"
-    },
+      "value": "40 (in linked article address)",
+      "measures": "reported cut in clicks from Google AI Overviews, referenced only via a link",
+      "source": "TechPolicy.press",
+      "source_url": null,
+      "as_cited_by": "Karina Montoya"
+    }
+  ],
+  "entities": [
     {
       "name": "Google",
       "kind": "organisation",
-      "said": "subject of CMA obligations on AI opt-out and click data"
-    },
-    {
-      "name": "CADE",
-      "kind": "organisation",
-      "said": "named among regulators acting"
+      "said": "AI Overviews cut clicks; ordered by the CMA to offer an AI opt-out and share click data; under renewed CADE investigation."
     },
     {
       "name": "Meta",
       "kind": "organisation",
-      "said": "its terms were paused"
+      "said": "Delayed a plan to use business-account content for AI after legal and regulatory pushback."
+    },
+    {
+      "name": "OpenAI",
+      "kind": "organisation",
+      "said": "Defendant in The New York Times copyright case."
+    },
+    {
+      "name": "The New York Times",
+      "kind": "organisation",
+      "said": "Plaintiff in a pivotal copyright case."
+    },
+    {
+      "name": "Competition and Markets Authority (UK)",
+      "kind": "organisation",
+      "said": "Investigated Meta and imposed obligations on Google."
+    },
+    {
+      "name": "CADE (Brazil)",
+      "kind": "organisation",
+      "said": "Reopened its Google investigation to include AI Overviews."
+    },
+    {
+      "name": "Open Markets Institute",
+      "kind": "organisation",
+      "said": "Author's employer; among organisations that gave input to CADE."
     }
   ],
-  "quote": null,
+  "quote": "Its recipe is to sow discord and exploit rivalries.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Advocate collectively and at scale that a good AI future requires sustainable journalism.",
+    "Feed into regulators' processes, such as the CMA's ongoing Google work.",
+    "Support legislation and enforcement like Brazil's CADE reforms.",
+    "Stay clear-eyed about Big Tech's interests and resist being divided."
+  ],
+  "predictions": [
+    {
+      "text": "News organisations will either collectively steer AI policy or face further erosion of the open web.",
+      "checkable": false
+    },
+    {
+      "text": "Regulatory processes such as the CMA's review of the Google remedy and Brazil's CADE reforms will remain key battlegrounds .",
+      "checkable": true
+    }
+  ],
   "tags": [
-    "regulation",
-    "competition",
-    "big-tech",
-    "opt-out"
+    "policy-politics",
+    "platforms",
+    "ai-visibility",
+    "ai-bots-payment",
+    "funding-business-model"
   ],
   "themes": [
-    "ai-must-pay"
+    "ai-must-pay",
+    "business-models"
   ],
+  "evidence_strength": "mixed",
   "verification": {
-    "status": "unverified-digest",
-    "read_at": null,
+    "status": "extracted",
+    "read_at": "2026-12-11",
     "checked_at": null,
-    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell."
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/news-orgs-steer-ai-development-away-from-big-techs-capture.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

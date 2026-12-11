@@ -3,28 +3,105 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/reality-bites/#piece> a pred:Piece ;
-    rdfs:label "Ole Reissmann: prediction for 2027"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/ole-reissmann> ;
-    pred:built-from "unverified-digest" ;
+    rdfs:label "Reality bites"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ole-reimann> ;
+    pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/reality-bites/#claim> ;
-    pred:summary "Personal agents will push explainers to people, so publishers need to get into the AI layer. Quote: \"AI layer\""@en ;
+    pred:states <https://www.niemanlab.org/2026/12/reality-bites/#claim>,
+        <https://www.niemanlab.org/2026/12/reality-bites/#claim-1>,
+        <https://www.niemanlab.org/2026/12/reality-bites/#claim-2>,
+        <https://www.niemanlab.org/2026/12/reality-bites/#claim-3>,
+        <https://www.niemanlab.org/2026/12/reality-bites/#claim-4>,
+        <https://www.niemanlab.org/2026/12/reality-bites/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/reality-bites/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/reality-bites/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/reality-bites/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/reality-bites/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/reality-bites/#recommendation-3> ;
+    pred:summary "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly. Quote: \"AI has become pretty good at some of the things journalists do.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/reality-bites/> .
 
-<https://promptugal.news/id/pred/person/ole-reissmann> a pred:Person ;
-    rdfs:label "Ole Reissmann"@en ;
-    pred:affiliated-with <https://www.niemanlab.org/2026/12/reality-bites/#org-spiegel> ;
+<https://promptugal.news/id/pred/person/ole-reimann> a pred:Person ;
+    rdfs:label "Ole Reißmann"@en ;
     pred:kind "person" ;
-    pred:summary "Spiegel"@en .
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/reality-bites/#claim-1> a pred:Claim ;
+    rdfs:label "Many newsrooms complacently treat AI as limited text prediction with errors and weak…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Many newsrooms complacently treat AI as limited text prediction with errors and weak style."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/reality-bites/#claim> .
+
+<https://www.niemanlab.org/2026/12/reality-bites/#claim-2> a pred:Claim ;
+    rdfs:label "Recent models can build interactive news sites, visual explainers and data breakdowns…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Recent models can build interactive news sites, visual explainers and data breakdowns from a single prompt, with sub-agents checking facts."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/reality-bites/#claim> .
+
+<https://www.niemanlab.org/2026/12/reality-bites/#claim-3> a pred:Claim ;
+    rdfs:label "The output is not yet publishable as is, but capability is improving rapidly and work…"@en ;
+    pred:kind "claim" ;
+    pred:summary "The output is not yet publishable as is, but capability is improving rapidly and work that took teams days now takes minutes."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/reality-bites/#claim> .
+
+<https://www.niemanlab.org/2026/12/reality-bites/#claim-4> a pred:Claim ;
+    rdfs:label "Knowledge of readers' questions and context now sits in the AI layer, not on publishers'…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Knowledge of readers' questions and context now sits in the AI layer, not on publishers' homepages."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/reality-bites/#claim> .
+
+<https://www.niemanlab.org/2026/12/reality-bites/#org-spiegel-group> a pred:Organisation ;
+    rdfs:label "Spiegel Group"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/spiegel-group> ;
+    pred:kind "organisation" ;
+    pred:summary "author's employer"@en .
+
+<https://www.niemanlab.org/2026/12/reality-bites/#org-thefuture> a pred:Organisation ;
+    rdfs:label "THEFUTURE"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/thefuture> ;
+    pred:kind "organisation" ;
+    pred:summary "author's newsletter"@en .
+
+<https://www.niemanlab.org/2026/12/reality-bites/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Test the latest models on real journalistic tasks rather than relying on old assumptions"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/reality-bites/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Test the latest models on real journalistic tasks rather than relying on old assumptions."@en .
+
+<https://www.niemanlab.org/2026/12/reality-bites/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Find a way into the AI layer where user interactions now happen"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/reality-bites/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Find a way into the AI layer where user interactions now happen."@en .
+
+<https://www.niemanlab.org/2026/12/reality-bites/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Alternatively, identify what AI does poorly and become very good at that"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/reality-bites/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Alternatively, identify what AI does poorly and become very good at that."@en .
+
+<https://www.niemanlab.org/2026/12/reality-bites/#prediction-1> a pred:Prediction ;
+    rdfs:label "AI systems will proactively serve users rather than waiting for prompts"@en ;
+    pred:kind "prediction" ;
+    pred:summary "AI systems will proactively serve users rather than waiting for prompts."@en .
+
+<https://www.niemanlab.org/2026/12/reality-bites/#prediction-2> a pred:Prediction ;
+    rdfs:label "Personal agents will deliver custom audio briefings and explainers based on information…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Personal agents will deliver custom audio briefings and explainers based on information users shared earlier."@en .
+
+<https://www.niemanlab.org/2026/12/reality-bites/#prediction-3> a pred:Prediction ;
+    rdfs:label "These outputs will not need to be flawless, only more useful than visiting a news site"@en ;
+    pred:kind "prediction" ;
+    pred:summary "These outputs will not need to be flawless, only more useful than visiting a news site."@en .
 
 <https://www.niemanlab.org/2026/12/reality-bites/#claim> a pred:Claim ;
-    rdfs:label "Personal agents will push explainers to people, so publishers need to get into the AI…"@en ;
+    rdfs:label "Newsrooms that think they have AI figured out with summary buttons and guidelines…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/reality-bites/#org-spiegel-group>,
+        <https://www.niemanlab.org/2026/12/reality-bites/#org-thefuture> ;
     pred:kind "claim" ;
-    pred:summary "Personal agents will push explainers to people, so publishers need to get into the AI layer."@en .
-
-<https://www.niemanlab.org/2026/12/reality-bites/#org-spiegel> a pred:Organisation ;
-    rdfs:label "Spiegel"@en ;
-    rdfs:seeAlso <https://promptugal.news/id/pred/org/spiegel> ;
-    pred:kind "organisation" ;
-    pred:summary "The author's organisation, as stated on the page."@en .
+    pred:summary "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/reality-bites/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/reality-bites/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/reality-bites/#prediction-3> .
 

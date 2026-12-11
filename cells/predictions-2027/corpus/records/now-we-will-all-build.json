@@ -5,50 +5,90 @@
     "name": "Burt Herman",
     "id": "burt-herman",
     "role": null,
-    "organisation": "Hacks/Hackers"
+    "organisation": null,
+    "role_as_stated": "Burt Herman is co-founder and principal of Hacks/Hackers."
   },
-  "headline": null,
-  "thesis": "Journalists will all build their own tools, and builders take on maintenance, security and bots.",
+  "headline": "Now we will all build",
+  "thesis": "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight.",
+  "claims": [
+    "Planet Detroit's founder built AI-assisted tools that cut newsletter work and added civic features.",
+    "Small newsrooms can move faster because they avoid the politics and red tape of large organisations.",
+    "Journalists at vibe-coding sessions are building tools such as story budgets, traffic-camera dashboards and voter guides.",
+    "AI-built tools need ongoing testing and security upkeep, as bot sign-ups to a form showed.",
+    "Each tool built makes later projects easier because infrastructure and data feeds can be reused."
+  ],
   "numbers": [
     {
-      "value": "4h",
-      "measures": "time to produce the Planet Detroit newsletter before its tool",
-      "source": "not named in the digest",
-      "as_cited_by": "Burt Herman"
+      "value": "four hours to about 30 minutes",
+      "measures": "newsletter production time saved by an AI-built tool at Planet Detroit",
+      "source": "author, unsourced",
+      "source_url": null
     },
     {
-      "value": "~30 min",
-      "measures": "time to produce the Planet Detroit newsletter with its tool",
-      "source": "not named in the digest",
-      "as_cited_by": "Burt Herman"
+      "value": "five-person staff",
+      "measures": "Planet Detroit staff size",
+      "source": "author, unsourced",
+      "source_url": null
     }
   ],
   "entities": [
     {
       "name": "Planet Detroit",
       "kind": "organisation",
-      "said": "built a newsletter tool"
+      "said": "Small outlet whose founder builds AI-assisted tools including a voter guide."
     },
     {
-      "name": "SF Public Press",
+      "name": "Hacks/Hackers",
       "kind": "organisation",
-      "said": "built a budgeting tool"
+      "said": "Author's organisation; hosts vibe-coding show-and-tell sessions."
+    },
+    {
+      "name": "San Francisco Public Press",
+      "kind": "organisation",
+      "said": "Co-founder built a story-budgeting tool with ChatGPT Codex."
+    },
+    {
+      "name": "Spectrum News",
+      "kind": "organisation",
+      "said": "Producer built a Kentucky traffic-camera dashboard."
+    },
+    {
+      "name": "Anthropic",
+      "kind": "organisation",
+      "said": "Cited for a study on how AI is changing work."
     }
   ],
-  "quote": null,
+  "quote": "Coding agents are generally good at helping people think of potential edge cases",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Let journalists build tools for their own problems with AI coding assistants.",
+    "Test, secure and monitor AI-built tools for edge cases.",
+    "Reuse infrastructure across projects; large organisations should bring tech closer to problems."
+  ],
+  "predictions": [
+    {
+      "text": "Staff at small outlets will drive news innovation starting in 2027.",
+      "checkable": false
+    },
+    {
+      "text": "Everyone in journalism will be building their own tools.",
+      "checkable": false
+    }
+  ],
   "tags": [
     "builders",
-    "tools",
-    "maintenance",
-    "security"
+    "ai-in-newsroom",
+    "local-news"
   ],
   "themes": [
     "builders-and-open-models"
   ],
+  "evidence_strength": "anecdote",
   "verification": {
-    "status": "unverified-digest",
-    "read_at": null,
+    "status": "extracted",
+    "read_at": "2026-12-11",
     "checked_at": null,
-    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell."
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/now-we-will-all-build.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

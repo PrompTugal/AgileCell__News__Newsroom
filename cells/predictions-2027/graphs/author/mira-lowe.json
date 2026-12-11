@@ -1,0 +1,194 @@
+{
+  "id": "mira-lowe",
+  "kind": "author",
+  "title": "Mira Lowe: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "journalism-will-rebuild-the-apprenticeship-ladder/piece",
+      "label": "Journalism will rebuild the apprenticeship ladder",
+      "kind": "piece",
+      "summary": "Lowe argues that AI now completes routine tasks like archive and records searches in moments, freeing time but removing the learning those tasks once carried, such as patience, verification and news judgement. With fewer editors and coaches and rising expectations of young journalists, she predicts 2027's debate will move from whether trainees use AI to how mentorship and experience are preserved, and calls for a new apprenticeship pathway rather than a rebuilt old one. Quote: \"We don’t need to recreate the old ladder.\""
+    },
+    {
+      "id": "person:mira-lowe",
+      "label": "Mira Lowe",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "journalism-will-rebuild-the-apprenticeship-ladder/claim",
+      "label": "Lowe argues that AI now completes routine tasks like archive and records searches in…",
+      "kind": "claim",
+      "summary": "Lowe argues that AI now completes routine tasks like archive and records searches in moments, freeing time but removing the learning those tasks once carried, such as patience, verification and news judgement. With fewer editors and coaches and rising expectations of young journalists, she predicts 2027's debate will move from whether trainees use AI to how mentorship and experience are preserved, and calls for a new apprenticeship pathway rather than a rebuilt old one."
+    },
+    {
+      "id": "journalism-will-rebuild-the-apprenticeship-ladder/claim-1",
+      "label": "Journalists traditionally learned the craft through routine tasks that AI now speeds up",
+      "kind": "claim",
+      "summary": "Journalists traditionally learned the craft through routine tasks that AI now speeds up."
+    },
+    {
+      "id": "journalism-will-rebuild-the-apprenticeship-ladder/claim-2",
+      "label": "Those tasks taught patience, verification and news judgement that may now be lost",
+      "kind": "claim",
+      "summary": "Those tasks taught patience, verification and news judgement that may now be lost."
+    },
+    {
+      "id": "journalism-will-rebuild-the-apprenticeship-ladder/claim-3",
+      "label": "Newsroom restructuring has left fewer editors and coaches while expectations on young…",
+      "kind": "claim",
+      "summary": "Newsroom restructuring has left fewer editors and coaches while expectations on young journalists rise."
+    },
+    {
+      "id": "journalism-will-rebuild-the-apprenticeship-ladder/claim-4",
+      "label": "AI tools must be learned but do not replace professional development",
+      "kind": "claim",
+      "summary": "AI tools must be learned but do not replace professional development."
+    },
+    {
+      "id": "journalism-will-rebuild-the-apprenticeship-ladder/org-florida-a-m-university",
+      "label": "Florida A&M University",
+      "kind": "organisation",
+      "summary": "Author's institution."
+    },
+    {
+      "id": "journalism-will-rebuild-the-apprenticeship-ladder/prediction-1",
+      "label": "The debate will shift from whether emerging journalists should use AI to how their…",
+      "kind": "prediction",
+      "summary": "The debate will shift from whether emerging journalists should use AI to how their learning and mentorship are preserved."
+    },
+    {
+      "id": "journalism-will-rebuild-the-apprenticeship-ladder/prediction-2",
+      "label": "Building a new apprenticeship ladder will be one of journalism's key challenges in 2027",
+      "kind": "prediction",
+      "summary": "Building a new apprenticeship ladder will be one of journalism's key challenges in 2027."
+    },
+    {
+      "id": "journalism-will-rebuild-the-apprenticeship-ladder/recommendation-1",
+      "label": "Deliberately give young reporters time, mentorship, community experience and room to make…",
+      "kind": "recommendation",
+      "summary": "Deliberately give young reporters time, mentorship, community experience and room to make mistakes."
+    },
+    {
+      "id": "journalism-will-rebuild-the-apprenticeship-ladder/recommendation-2",
+      "label": "Share responsibility between journalism schools and newsrooms via internships…",
+      "kind": "recommendation",
+      "summary": "Share responsibility between journalism schools and newsrooms via internships, fellowships and entry-level roles."
+    },
+    {
+      "id": "journalism-will-rebuild-the-apprenticeship-ladder/recommendation-3",
+      "label": "Design a new apprenticeship pathway rather than recreating the old one",
+      "kind": "recommendation",
+      "summary": "Design a new apprenticeship pathway rather than recreating the old one."
+    }
+  ],
+  "edges": [
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/piece",
+      "to": "person:mira-lowe",
+      "rel": "authored-by"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/piece",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/claim",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/piece",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/claim-1",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/piece",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/claim-2",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/piece",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/claim-3",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/piece",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/claim-4",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/claim",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/org-florida-a-m-university",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/piece",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/claim",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/piece",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/claim",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/piece",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/recommendation-1",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/piece",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/recommendation-2",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/piece",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/recommendation-3",
+      "to": "journalism-will-rebuild-the-apprenticeship-ladder/claim",
+      "rel": "answers"
+    }
+  ]
+}

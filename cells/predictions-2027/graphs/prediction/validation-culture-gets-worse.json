@@ -1,0 +1,226 @@
+{
+  "id": "validation-culture-gets-worse",
+  "kind": "prediction",
+  "title": "Validation culture gets worse",
+  "source_url": "https://www.niemanlab.org/2026/12/validation-culture-gets-worse/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Validation culture gets worse",
+      "kind": "piece",
+      "summary": "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. He predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans. Quote: \"Anyone with an IP address these days can claim to be a journalist.\""
+    },
+    {
+      "id": "person:jon-ralston",
+      "label": "Jon Ralston",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as…",
+      "kind": "claim",
+      "summary": "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. He predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans."
+    },
+    {
+      "id": "claim-1",
+      "label": "Nearly anyone online can claim to be a journalist",
+      "kind": "claim",
+      "summary": "Nearly anyone online can claim to be a journalist."
+    },
+    {
+      "id": "claim-2",
+      "label": "Distinguishing fact from fabricated or slanted content is getting harder",
+      "kind": "claim",
+      "summary": "Distinguishing fact from fabricated or slanted content is getting harder."
+    },
+    {
+      "id": "claim-3",
+      "label": "Algorithms feed people what they want rather than what they need",
+      "kind": "claim",
+      "summary": "Algorithms feed people what they want rather than what they need."
+    },
+    {
+      "id": "claim-4",
+      "label": "News organisations should help readers make sense of a chaotic world",
+      "kind": "claim",
+      "summary": "News organisations should help readers make sense of a chaotic world."
+    },
+    {
+      "id": "org-nevada-independent",
+      "label": "The Nevada Independent",
+      "kind": "organisation",
+      "summary": "Author's nonprofit outlet, which aims to help readers make sense of a chaotic world."
+    },
+    {
+      "id": "prediction-1",
+      "label": "Partisan sites posing as news and using AI to manipulate will multiply",
+      "kind": "prediction",
+      "summary": "Partisan sites posing as news and using AI to manipulate will multiply."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Validation culture, consuming only bias-confirming content, will worsen",
+      "kind": "prediction",
+      "summary": "Validation culture, consuming only bias-confirming content, will worsen."
+    },
+    {
+      "id": "prediction-3",
+      "label": "Newsrooms will face more competing inputs, especially as young people turn to social…",
+      "kind": "prediction",
+      "summary": "Newsrooms will face more competing inputs, especially as young people turn to social media."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Demonstrate adaptability",
+      "kind": "recommendation",
+      "summary": "Demonstrate adaptability."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Find new ways to connect with readers and viewers",
+      "kind": "recommendation",
+      "summary": "Find new ways to connect with readers and viewers."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Use social platforms while keeping journalistic principles",
+      "kind": "recommendation",
+      "summary": "Use social platforms while keeping journalistic principles."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Confront poseurs and charlatans harming the industry",
+      "kind": "recommendation",
+      "summary": "Confront poseurs and charlatans harming the industry."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:jon-ralston",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-nevada-independent",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

@@ -2,14 +2,14 @@
   "id": "lance-knobel",
   "kind": "author",
   "title": "Lance Knobel: predictions for 2027",
-  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "source_url": "https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/",
+  "built_from": "extracted",
   "nodes": [
     {
-      "id": "tbc-knobel/piece",
-      "label": "Lance Knobel: prediction for 2027",
+      "id": "were-going-to-tackle-the-proximity-paradox/piece",
+      "label": "We're going to tackle the proximity paradox",
       "kind": "piece",
-      "summary": "A proximity paradox: people value local news but find local information hard to get."
+      "summary": "A Cityside survey in Marin County found people overwhelmingly value local news yet find it harder to get information the closer to home it is, a pattern called the proximity paradox. Knobel argues local newsrooms, which will never return to past staffing levels, must be ruthlessly selective, exploit their physical closeness to communities and invest as much in audience development as in reporting. Quote: \"The closer to home, the tougher it is to find news and information.\""
     },
     {
       "id": "person:lance-knobel",
@@ -18,55 +18,314 @@
       "summary": "Author of the piece."
     },
     {
-      "id": "tbc-knobel/claim",
-      "label": "A proximity paradox: people value local news but find local information hard to get",
+      "id": "were-going-to-tackle-the-proximity-paradox/claim",
+      "label": "A Cityside survey in Marin County found people overwhelmingly value local news yet find…",
       "kind": "claim",
-      "summary": "A proximity paradox: people value local news but find local information hard to get."
+      "summary": "A Cityside survey in Marin County found people overwhelmingly value local news yet find it harder to get information the closer to home it is, a pattern called the proximity paradox. Knobel argues local newsrooms, which will never return to past staffing levels, must be ruthlessly selective, exploit their physical closeness to communities and invest as much in audience development as in reporting."
     },
     {
-      "id": "tbc-knobel/evidence-1",
+      "id": "were-going-to-tackle-the-proximity-paradox/claim-1",
+      "label": "The majority of surveyed residents value staying informed locally, rebutting the idea…",
+      "kind": "claim",
+      "summary": "The majority of surveyed residents value staying informed locally, rebutting the idea that nobody cares about local news."
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/claim-2",
+      "label": "Residents find local information harder to obtain than state or national information",
+      "kind": "claim",
+      "summary": "Residents find local information harder to obtain than state or national information."
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/claim-3",
+      "label": "Local journalism has shrunk drastically and doing it well is inherently resource…",
+      "kind": "claim",
+      "summary": "Local journalism has shrunk drastically and doing it well is inherently resource intensive; AI tools help only modestly."
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/claim-4",
+      "label": "Newsrooms should drop easily automated commodity content in favour of distinctive, useful…",
+      "kind": "claim",
+      "summary": "Newsrooms should drop easily automated commodity content in favour of distinctive, useful reporting."
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/claim-5",
+      "label": "Good reporting will not close the gap unless people can find it",
+      "kind": "claim",
+      "summary": "Good reporting will not close the gap unless people can find it."
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/org-cityside-journalism-initiative",
+      "label": "Cityside Journalism Initiative",
+      "kind": "organisation",
+      "summary": "author's organisation; ran the Marin survey and is considering expansion there"
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/org-civic-information-needs-census-project",
+      "label": "Civic Information Needs Census project",
+      "kind": "organisation",
+      "summary": "survey partner"
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/org-civic-news-company",
+      "label": "Civic News Company",
+      "kind": "organisation",
+      "summary": "Andrew Golis coined the term proximity paradox"
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/org-oaklandside",
+      "label": "Oaklandside",
+      "kind": "organisation",
+      "summary": "small newsroom illustrating reduced local capacity"
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/org-oakland-tribune",
+      "label": "The Oakland Tribune",
+      "kind": "organisation",
+      "summary": "historic comparison of much larger newsroom"
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/prediction-1",
+      "label": "The nonprofit model will win out for local news in the majority of places, partly because…",
+      "kind": "prediction",
+      "summary": "The nonprofit model will win out for local news in the majority of places, partly because outlets keep their work free (general belief, not dated)."
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/evidence-1",
       "label": "832",
       "kind": "evidence",
-      "summary": "Adults surveyed in Marin. Source: Marin survey, as cited by Lance Knobel."
+      "summary": "Adults surveyed in Marin County in spring 2026. Source: Cityside and Civic Information Needs Census survey, as cited by Lance Knobel."
     },
     {
-      "id": "tbc-knobel/evidence-2",
+      "id": "were-going-to-tackle-the-proximity-paradox/evidence-2",
       "label": "96%",
       "kind": "evidence",
-      "summary": "Of surveyed adults who value local news. Source: Marin survey, as cited by Lance Knobel."
+      "summary": "Respondents saying staying informed about their city or town is important or somewhat important. Source: Cityside and Civic Information Needs Census survey, as cited by Lance Knobel."
     },
     {
-      "id": "tbc-knobel/evidence-3",
+      "id": "were-going-to-tackle-the-proximity-paradox/evidence-3",
+      "label": "about one-fifth",
+      "kind": "evidence",
+      "summary": "Respondents finding national information difficult to get. Source: Cityside and Civic Information Needs Census survey, as cited by Lance Knobel."
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/evidence-4",
+      "label": "a little more than a quarter",
+      "kind": "evidence",
+      "summary": "Respondents finding California information difficult to get. Source: Cityside and Civic Information Needs Census survey, as cited by Lance Knobel."
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/evidence-5",
       "label": "over half",
       "kind": "evidence",
-      "summary": "Of surveyed adults who find local information hard to find. Source: Marin survey, as cited by Lance Knobel."
+      "summary": "Respondents finding it hard to learn what is happening locally. Source: Cityside and Civic Information Needs Census survey, as cited by Lance Knobel."
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/evidence-6",
+      "label": "nine",
+      "kind": "evidence",
+      "summary": "Editors and reporters at Oaklandside, the largest newsroom in the 45th-largest US city. Source: author, unsourced."
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/evidence-7",
+      "label": "hundreds",
+      "kind": "evidence",
+      "summary": "Reporters at the Oakland Tribune when sold in 1992. Source: author, unsourced."
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/recommendation-1",
+      "label": "Be more selective and avoid commodity content that can be automated",
+      "kind": "recommendation",
+      "summary": "Be more selective and avoid commodity content that can be automated."
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/recommendation-2",
+      "label": "Produce work that helps people understand and use their city",
+      "kind": "recommendation",
+      "summary": "Produce work that helps people understand and use their city."
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/recommendation-3",
+      "label": "Attend public meetings, host events and be visible locally",
+      "kind": "recommendation",
+      "summary": "Attend public meetings, host events and be visible locally."
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/recommendation-4",
+      "label": "Invest in audience development across newsletters, social and websites as seriously as in…",
+      "kind": "recommendation",
+      "summary": "Invest in audience development across newsletters, social and websites as seriously as in reporting."
     }
   ],
   "edges": [
     {
-      "from": "tbc-knobel/piece",
+      "from": "were-going-to-tackle-the-proximity-paradox/piece",
       "to": "person:lance-knobel",
       "rel": "authored-by"
     },
     {
-      "from": "tbc-knobel/piece",
-      "to": "tbc-knobel/claim",
+      "from": "were-going-to-tackle-the-proximity-paradox/piece",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim",
       "rel": "states"
     },
     {
-      "from": "tbc-knobel/evidence-1",
-      "to": "tbc-knobel/claim",
+      "from": "were-going-to-tackle-the-proximity-paradox/piece",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/claim-1",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim",
       "rel": "supports"
     },
     {
-      "from": "tbc-knobel/evidence-2",
-      "to": "tbc-knobel/claim",
+      "from": "were-going-to-tackle-the-proximity-paradox/piece",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/claim-2",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim",
       "rel": "supports"
     },
     {
-      "from": "tbc-knobel/evidence-3",
-      "to": "tbc-knobel/claim",
+      "from": "were-going-to-tackle-the-proximity-paradox/piece",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/claim-3",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim",
       "rel": "supports"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/piece",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/claim-4",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/piece",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/claim-5",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/claim",
+      "to": "were-going-to-tackle-the-proximity-paradox/org-cityside-journalism-initiative",
+      "rel": "cites"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/claim",
+      "to": "were-going-to-tackle-the-proximity-paradox/org-civic-information-needs-census-project",
+      "rel": "cites"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/claim",
+      "to": "were-going-to-tackle-the-proximity-paradox/org-civic-news-company",
+      "rel": "cites"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/claim",
+      "to": "were-going-to-tackle-the-proximity-paradox/org-oaklandside",
+      "rel": "cites"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/claim",
+      "to": "were-going-to-tackle-the-proximity-paradox/org-oakland-tribune",
+      "rel": "cites"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/piece",
+      "to": "were-going-to-tackle-the-proximity-paradox/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/claim",
+      "to": "were-going-to-tackle-the-proximity-paradox/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/evidence-1",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/evidence-2",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/evidence-3",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/evidence-4",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/evidence-5",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/evidence-6",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/evidence-7",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/piece",
+      "to": "were-going-to-tackle-the-proximity-paradox/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/recommendation-1",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/piece",
+      "to": "were-going-to-tackle-the-proximity-paradox/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/recommendation-2",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/piece",
+      "to": "were-going-to-tackle-the-proximity-paradox/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/recommendation-3",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/piece",
+      "to": "were-going-to-tackle-the-proximity-paradox/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/recommendation-4",
+      "to": "were-going-to-tackle-the-proximity-paradox/claim",
+      "rel": "answers"
     }
   ]
 }

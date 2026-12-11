@@ -1,0 +1,141 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#evidence-1> a pred:Evidence ;
+    rdfs:label "five full-time equivalents"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Median staff size of INN network newsrooms. Source: INN Index 2026, as cited by Kerri Hoffman."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim> .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> a pred:Piece ;
+    rdfs:label "Independence needs a new definition"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/kerri-hoffman> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-1>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-2>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-3>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-4>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-5>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#recommendation-3> ;
+    pred:summary "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/> .
+
+<https://promptugal.news/id/pred/person/kerri-hoffman> a pred:Person ;
+    rdfs:label "Kerri Hoffman"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-1> a pred:Claim ;
+    rdfs:label "Independence means freedom, not doing everything alone"@en ;
+    pred:kind "claim" ;
+    pred:summary "Independence means freedom, not doing everything alone."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim> .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-2> a pred:Claim ;
+    rdfs:label "Editorial, institutional, operational and financial independence overlap and can conflict…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Editorial, institutional, operational and financial independence overlap and can conflict with one another."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim> .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-3> a pred:Claim ;
+    rdfs:label "Nonprofit outlets are growing in number but the majority are very small, exposing gaps in…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Nonprofit outlets are growing in number but the majority are very small, exposing gaps in talent, security and viability."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim> .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-4> a pred:Claim ;
+    rdfs:label "Mergers, combined operations and shared back-end services are already under way in public…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Mergers, combined operations and shared back-end services are already under way in public and nonprofit media."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim> .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-5> a pred:Claim ;
+    rdfs:label "Over-consolidation driven by finance over mission is a real risk, as hedge fund ownership…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Over-consolidation driven by finance over mission is a real risk, as hedge fund ownership of newspapers showed."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim> .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#org-alden-global-capital> a pred:Organisation ;
+    rdfs:label "Alden Global Capital"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/alden-global-capital> ;
+    pred:kind "organisation" ;
+    pred:summary "Cautionary example of finance-driven consolidation."@en .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#org-chicago-public-media-and-chicago-sun-times> a pred:Organisation ;
+    rdfs:label "Chicago Public Media and Chicago Sun-Times"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/chicago-public-media-and-chicago-sun-times> ;
+    pred:kind "organisation" ;
+    pred:summary "Merger reshaping both organisations and creating Chicago.com."@en .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#org-institute-for-nonprofit-news> a pred:Organisation ;
+    rdfs:label "Institute for Nonprofit News"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/institute-for-nonprofit-news> ;
+    pred:kind "organisation" ;
+    pred:summary "Its 2026 Index shows growth in small nonprofit outlets."@en .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#org-kera> a pred:Organisation ;
+    rdfs:label "KERA"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/kera> ;
+    pred:kind "organisation" ;
+    pred:summary "Acquired the Denton Record-Chronicle and shares arts reporting with the Dallas Morning News."@en .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#org-national-trust-for-local-news-public-media-bridge-fund-public-media-infrastructure> a pred:Organisation ;
+    rdfs:label "National Trust for Local News, Public Media Bridge Fund, Public Media Infrastructure"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/national-trust-for-local-news-public-media-bridge-fund-public-media-infrastructure> ;
+    pred:kind "organisation" ;
+    pred:summary "Examples of shared services and investment in vulnerable outlets."@en .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#org-press-forward> a pred:Organisation ;
+    rdfs:label "Press Forward"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/press-forward> ;
+    pred:kind "organisation" ;
+    pred:summary "Example of pooled funding and support for support organisations."@en .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#org-texas-public-radio-and-san-antonio-report> a pred:Organisation ;
+    rdfs:label "Texas Public Radio and San Antonio Report"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/texas-public-radio-and-san-antonio-report> ;
+    pred:kind "organisation" ;
+    pred:summary "Combined operations while keeping distinct brands."@en .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Separate editorial independence from operational independence when planning"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Separate editorial independence from operational independence when planning."@en .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Consider mergers, shared services, shared technical infrastructure and pooled funding"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Consider mergers, shared services, shared technical infrastructure and pooled funding."@en .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Research the costs of independence, funder bias, governance barriers and the link between…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Research the costs of independence, funder bias, governance barriers and the link between trust and independence."@en .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#prediction-1> a pred:Prediction ;
+    rdfs:label "2027 will begin a new phase of radical collaborative experiments questioning governance…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "2027 will begin a new phase of radical collaborative experiments questioning governance, brand and operations."@en .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim> a pred:Claim ;
+    rdfs:label "Hoffman argues that financial pressure has led news organisations to conflate editorial…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#org-alden-global-capital>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#org-chicago-public-media-and-chicago-sun-times>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#org-institute-for-nonprofit-news>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#org-kera>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#org-national-trust-for-local-news-public-media-bridge-fund-public-media-infrastructure>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#org-press-forward>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#org-texas-public-radio-and-san-antonio-report> ;
+    pred:kind "claim" ;
+    pred:summary "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#prediction-1> .
+

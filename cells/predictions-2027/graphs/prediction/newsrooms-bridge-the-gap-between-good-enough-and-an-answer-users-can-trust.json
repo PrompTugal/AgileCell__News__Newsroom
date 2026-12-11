@@ -1,0 +1,297 @@
+{
+  "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust",
+  "kind": "prediction",
+  "title": "Newsrooms bridge the gap between “good enough” and an answer users can trust",
+  "source_url": "https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Newsrooms bridge the gap between “good enough” and an answer users can trust",
+      "kind": "piece",
+      "summary": "People increasingly start with LLMs or social feeds, getting answers that are good enough for straightforward questions but unreliable for high-stakes local decisions. Zirulnick predicts some local newsrooms in 2027 will stop acting as the first stop for information and become the trusted second stop, where people verify what they have heard. Quote: \"Notice where they didn’t go: to a journalist.\""
+    },
+    {
+      "id": "person:ariel-zirulnick",
+      "label": "Ariel Zirulnick",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "People increasingly start with LLMs or social feeds, getting answers that are good enough…",
+      "kind": "claim",
+      "summary": "People increasingly start with LLMs or social feeds, getting answers that are good enough for straightforward questions but unreliable for high-stakes local decisions. Zirulnick predicts some local newsrooms in 2027 will stop acting as the first stop for information and become the trusted second stop, where people verify what they have heard."
+    },
+    {
+      "id": "claim-1",
+      "label": "Miami-Dade parents moved from spreadsheets and group chats to ChatGPT, but found its…",
+      "kind": "claim",
+      "summary": "Miami-Dade parents moved from spreadsheets and group chats to ChatGPT, but found its answers missed options and contained critical errors."
+    },
+    {
+      "id": "claim-2",
+      "label": "Newsrooms never adapted when social media became the first place people heard news, and…",
+      "kind": "claim",
+      "summary": "Newsrooms never adapted when social media became the first place people heard news, and LLMs now displace explainers and service journalism."
+    },
+    {
+      "id": "claim-3",
+      "label": "High-stakes local questions require reachable human sources who can explain how they know…",
+      "kind": "claim",
+      "summary": "High-stakes local questions require reachable human sources who can explain how they know an answer is right."
+    },
+    {
+      "id": "claim-4",
+      "label": "Students used their campus paper to verify rumours, showing demand for…",
+      "kind": "claim",
+      "summary": "Students used their campus paper to verify rumours, showing demand for close-to-the-ground verification."
+    },
+    {
+      "id": "claim-5",
+      "label": "Outlets reported a Miami schools under-review list accurately but failed to provide the…",
+      "kind": "claim",
+      "summary": "Outlets reported a Miami schools under-review list accurately but failed to provide the clarifying headline parents needed."
+    },
+    {
+      "id": "org-bell",
+      "label": "The Bell",
+      "kind": "organisation",
+      "summary": "author's Miami school news outlet launching in 2027"
+    },
+    {
+      "id": "org-chatgpt-openai",
+      "label": "ChatGPT (OpenAI)",
+      "kind": "organisation",
+      "summary": "where parents began research, but answers were unreliable for decisions"
+    },
+    {
+      "id": "org-claude-anthropic",
+      "label": "Claude (Anthropic)",
+      "kind": "organisation",
+      "summary": "used by the author to check a California LLC fee"
+    },
+    {
+      "id": "org-whatsapp-and-instagram",
+      "label": "WhatsApp and Instagram",
+      "kind": "organisation",
+      "summary": "channels where parents shared information and misinformation"
+    },
+    {
+      "id": "org-miami-dade-school-district",
+      "label": "Miami-Dade school district",
+      "kind": "organisation",
+      "summary": "released a schools under-review list that caused confusion"
+    },
+    {
+      "id": "prediction-1",
+      "label": "Some local newsrooms will claim the role of the second stop for verification in 2027",
+      "kind": "prediction",
+      "summary": "Some local newsrooms will claim the role of the second stop for verification in 2027."
+    },
+    {
+      "id": "prediction-2",
+      "label": "The majority of newsrooms will keep acting as if they are the first stop",
+      "kind": "prediction",
+      "summary": "The majority of newsrooms will keep acting as if they are the first stop."
+    },
+    {
+      "id": "prediction-3",
+      "label": "The Bell will launch in Miami in 2027 ",
+      "kind": "prediction",
+      "summary": "The Bell will launch in Miami in 2027  (checkable)."
+    },
+    {
+      "id": "evidence-1",
+      "label": "about 12 hours",
+      "kind": "evidence",
+      "summary": "Lag of scheduled newsletters behind viral Instagram posts. Source: author, unsourced."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Start from what people have already heard",
+      "kind": "recommendation",
+      "summary": "Start from what people have already heard."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Answer questions simply enough to spread through group chats",
+      "kind": "recommendation",
+      "summary": "Answer questions simply enough to spread through group chats."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Name reachable people readers can contact with follow-up questions",
+      "kind": "recommendation",
+      "summary": "Name reachable people readers can contact with follow-up questions."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Treat rumours as breaking news moments in their own right",
+      "kind": "recommendation",
+      "summary": "Treat rumours as breaking news moments in their own right."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:ariel-zirulnick",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-bell",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-chatgpt-openai",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-claude-anthropic",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-whatsapp-and-instagram",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-miami-dade-school-district",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "journalism-will-rebuild-the-apprenticeship-ladder",
+  "url": "https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/",
+  "author": {
+    "name": "Mira Lowe",
+    "id": "mira-lowe",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Mira Lowe is dean of the School of Journalism & Graphic Communication at Florida A&M University."
+  },
+  "headline": "Journalism will rebuild the apprenticeship ladder",
+  "thesis": "Lowe argues that AI now completes routine tasks like archive and records searches in moments, freeing time but removing the learning those tasks once carried, such as patience, verification and news judgement. With fewer editors and coaches and rising expectations of young journalists, she predicts 2027's debate will move from whether trainees use AI to how mentorship and experience are preserved, and calls for a new apprenticeship pathway rather than a rebuilt old one.",
+  "claims": [
+    "Journalists traditionally learned the craft through routine tasks that AI now speeds up.",
+    "Those tasks taught patience, verification and news judgement that may now be lost.",
+    "Newsroom restructuring has left fewer editors and coaches while expectations on young journalists rise.",
+    "AI tools must be learned but do not replace professional development."
+  ],
+  "numbers": [],
+  "entities": [
+    {
+      "name": "Florida A&M University",
+      "kind": "organisation",
+      "said": "Author's institution."
+    }
+  ],
+  "quote": "We don’t need to recreate the old ladder.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Deliberately give young reporters time, mentorship, community experience and room to make mistakes.",
+    "Share responsibility between journalism schools and newsrooms via internships, fellowships and entry-level roles.",
+    "Design a new apprenticeship pathway rather than recreating the old one."
+  ],
+  "predictions": [
+    {
+      "text": "The debate will shift from whether emerging journalists should use AI to how their learning and mentorship are preserved.",
+      "checkable": false
+    },
+    {
+      "text": "Building a new apprenticeship ladder will be one of journalism's key challenges in 2027.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "education-talent",
+    "ai-in-newsroom"
+  ],
+  "themes": [
+    "the-rest"
+  ],
+  "evidence_strength": "opinion",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/journalism-will-rebuild-the-apprenticeship-ladder.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

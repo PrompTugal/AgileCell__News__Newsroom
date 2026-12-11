@@ -3,41 +3,133 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> a pred:Piece ;
-    rdfs:label "M. Scott Havens: prediction for 2027"@en ;
+    rdfs:label "Subscriptions in a world of agents"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/m-scott-havens> ;
-    pred:built-from "unverified-digest" ;
+    pred:built-from "extracted" ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim>,
-        <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prediction-1> ;
-    pred:summary "Agents will act for readers through MCP, and subscriptions will have to work in that world."@en ;
+        <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim-1>,
+        <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim-2>,
+        <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim-3>,
+        <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim-4>,
+        <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim-5>,
+        <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#recommendation-4>,
+        <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#recommendation-5> ;
+    pred:summary "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/> .
 
 <https://promptugal.news/id/pred/person/m-scott-havens> a pred:Person ;
     rdfs:label "M. Scott Havens"@en ;
-    pred:affiliated-with <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#org-dow-jones> ;
     pred:kind "person" ;
-    pred:summary "Dow Jones"@en .
+    pred:summary "Author of the piece."@en .
 
-<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim> a pred:Claim ;
-    rdfs:label "Agents will act for readers through MCP, and subscriptions will have to work in that…"@en ;
-    pred:cites <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prod-mcp> ;
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim-1> a pred:Claim ;
+    rdfs:label "The model of readers finding publishers through search and converting to subscribers is…"@en ;
     pred:kind "claim" ;
-    pred:summary "Agents will act for readers through MCP, and subscriptions will have to work in that world."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prediction-1> .
+    pred:summary "The model of readers finding publishers through search and converting to subscribers is dying fast."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim> .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim-2> a pred:Claim ;
+    rdfs:label "Dow Jones is rebuilding parts of its business for much lower search traffic despite loyal…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Dow Jones is rebuilding parts of its business for much lower search traffic despite loyal direct audiences."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim> .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim-3> a pred:Claim ;
+    rdfs:label "Younger readers increasingly start with AI assistants, where a free summary or a short…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Younger readers increasingly start with AI assistants, where a free summary or a short list of recommended publications may suffice."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim> .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim-4> a pred:Claim ;
+    rdfs:label "Agents will not just summarise content but use publishers' products on readers' behalf…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Agents will not just summarise content but use publishers' products on readers' behalf, with MCP as a key connection point."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim> .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim-5> a pred:Claim ;
+    rdfs:label "Platforms could again disintermediate publishers by controlling data, engagement and…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Platforms could again disintermediate publishers by controlling data, engagement and money, as search and social did."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim> .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#org-barron-s-marketwatch-investor-s-business-daily> a pred:Organisation ;
+    rdfs:label "Barron's, MarketWatch, Investor's Business Daily"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/barron-s-marketwatch-investor-s-business-daily> ;
+    pred:kind "organisation" ;
+    pred:summary "other Dow Jones brands with direct audiences"@en .
 
 <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#org-dow-jones> a pred:Organisation ;
     rdfs:label "Dow Jones"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/dow-jones> ;
     pred:kind "organisation" ;
-    pred:summary "The author's organisation, as stated on the page."@en .
+    pred:summary "author's employer; rebuilding for lower search traffic"@en .
 
-<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prod-mcp> a pred:Product ;
-    rdfs:label "MCP"@en ;
-    pred:kind "product" ;
-    pred:summary "the protocol agents use to act for readers"@en .
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#org-mcp-model-context-protocol> a pred:Organisation ;
+    rdfs:label "MCP (Model Context Protocol)"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/mcp-model-context-protocol> ;
+    pred:kind "organisation" ;
+    pred:summary "protocol letting agents connect to outside services and act"@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#org-wall-street-journal> a pred:Organisation ;
+    rdfs:label "The Wall Street Journal"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/wall-street-journal> ;
+    pred:kind "organisation" ;
+    pred:summary "Dow Jones brand with loyal direct audience that chatbots might recommend"@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Be open to partnerships and integrations that bring new readers"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Be open to partnerships and integrations that bring new readers."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Guard the direct customer relationship carefully"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Guard the direct customer relationship carefully."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Make products available where customers spend their time, including agent environments"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Make products available where customers spend their time, including agent environments."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Keep investing in proprietary journalism, products, data and events"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Keep investing in proprietary journalism, products, data and events."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#recommendation-5> a pred:Recommendation ;
+    rdfs:label "Rethink how content, products and subscriptions work when agents are the users"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Rethink how content, products and subscriptions work when agents are the users."@en .
 
 <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prediction-1> a pred:Prediction ;
-    rdfs:label "By the end of 2027 a major publisher gets a significant channel through agent…"@en ;
+    rdfs:label "AI will materially affect news subscription acquisition in 2027"@en ;
     pred:kind "prediction" ;
-    pred:summary "By the end of 2027 a major publisher gets a significant channel through agent integrations (checkable, by 2027-12-31)."@en .
+    pred:summary "AI will materially affect news subscription acquisition in 2027."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prediction-2> a pred:Prediction ;
+    rdfs:label "By the end of 2027, at least one major news publisher will have built a significant new…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "By the end of 2027, at least one major news publisher will have built a significant new distribution channel through agent and AI platform integrations  (checkable)."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim> a pred:Claim ;
+    rdfs:label "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#org-barron-s-marketwatch-investor-s-business-daily>,
+        <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#org-dow-jones>,
+        <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#org-mcp-model-context-protocol>,
+        <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#org-wall-street-journal> ;
+    pred:kind "claim" ;
+    pred:summary "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prediction-2> .
 

@@ -1,0 +1,94 @@
+{
+  "slug": "local-will-really-mean-local",
+  "url": "https://www.niemanlab.org/2026/12/local-will-really-mean-local/",
+  "author": {
+    "name": "Donna Ladd",
+    "id": "donna-ladd",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Donna Ladd is CEO, executive editor, and founder of the Mississippi Free Press."
+  },
+  "headline": "\"Local\" will really mean local",
+  "thesis": "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide outlets often cover only the capital and serve political or advertising interests rather than residents. Truly local coverage must start with listening to communities about the problems they want solved, and she expects demand for genuinely local news to grow in 2027.",
+  "claims": [
+    "Outlets claiming statewide reach often focus on capital-city crime and legislative coverage disconnected from the majority of residents.",
+    "Arrest-focused coverage portrayed Black Jacksonians unfairly, motivating a nonprofit statewide local model.",
+    "A regional bureau model can be reworked into an equitable approach serving all 82 counties.",
+    "Community 'Solutions Circles' surface differing regional priorities, such as violence prevention, data centres and voter access.",
+    "Partnering with legacy newsrooms works better than competing for scoops."
+  ],
+  "numbers": [
+    {
+      "value": "82 counties",
+      "measures": "Mississippi counties the newsroom aims to serve",
+      "source": "author, unsourced",
+      "source_url": null
+    },
+    {
+      "value": "eight regions",
+      "measures": "planned bureau structure of the Mississippi Free Press",
+      "source": "author, unsourced",
+      "source_url": null
+    }
+  ],
+  "entities": [
+    {
+      "name": "Mississippi Free Press",
+      "kind": "organisation",
+      "said": "Author's nonprofit statewide newsroom building regional bureaus."
+    },
+    {
+      "name": "Jackson Free Press",
+      "kind": "organisation",
+      "said": "Author's earlier for-profit Jackson weekly."
+    },
+    {
+      "name": "Gannett-owned daily (unnamed)",
+      "kind": "organisation",
+      "said": "Claimed statewide reach but focused on Jackson crime."
+    },
+    {
+      "name": "Report for America",
+      "kind": "organisation",
+      "said": "Credited with helping the newsroom grow."
+    },
+    {
+      "name": "Newsgeist",
+      "kind": "organisation",
+      "said": "Gathering where the author raised the question of statewide versus local."
+    }
+  ],
+  "quote": "We have to shut up and listen.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Listen to residents first about what they want solved before designing coverage.",
+    "Replace expert panels with community listening sessions.",
+    "Embed reporters regionally and collaborate with legacy outlets.",
+    "Prove local commitment rather than merely claiming it."
+  ],
+  "predictions": [
+    {
+      "text": "Demand for genuinely local news will increase in 2027.",
+      "checkable": false
+    },
+    {
+      "text": "Residents will judge whether newsrooms are truly serving them.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "local-news",
+    "audience"
+  ],
+  "themes": [
+    "the-rest"
+  ],
+  "evidence_strength": "anecdote",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/local-will-really-mean-local.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

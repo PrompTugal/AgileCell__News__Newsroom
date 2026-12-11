@@ -3,31 +3,115 @@
   "kind": "author",
   "title": "Nina Ignaczak: predictions for 2027",
   "source_url": "https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "local-news-learns-to-finish-the-job/piece",
-      "label": "Nina Ignaczak: prediction for 2027",
+      "label": "Local news learns to finish the job",
       "kind": "piece",
-      "summary": "Local news will finish the job by acting as civic pathway providers."
+      "summary": "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on her planning background and Tom Rosenstiel's argument that journalism should help people improve communities, she predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox. Quote: \"Journalism has a last-mile problem.\""
     },
     {
       "id": "person:nina-ignaczak",
       "label": "Nina Ignaczak",
       "kind": "person",
-      "summary": "Planet Detroit"
+      "summary": "Author of the piece."
     },
     {
       "id": "local-news-learns-to-finish-the-job/claim",
-      "label": "Local news will finish the job by acting as civic pathway providers",
+      "label": "Ignaczak argues journalism has a last-mile problem: stories explain important local…",
       "kind": "claim",
-      "summary": "Local news will finish the job by acting as civic pathway providers."
+      "summary": "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on her planning background and Tom Rosenstiel's argument that journalism should help people improve communities, she predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox."
+    },
+    {
+      "id": "local-news-learns-to-finish-the-job/claim-1",
+      "label": "Stories often describe decisions without telling readers when meetings are, how to…",
+      "kind": "claim",
+      "summary": "Stories often describe decisions without telling readers when meetings are, how to comment or whom to contact."
+    },
+    {
+      "id": "local-news-learns-to-finish-the-job/claim-2",
+      "label": "Readers are more receptive to acting right after learning about an issue",
+      "kind": "claim",
+      "summary": "Readers are more receptive to acting right after learning about an issue."
+    },
+    {
+      "id": "local-news-learns-to-finish-the-job/claim-3",
+      "label": "Comment sections and social media largely channel outrage and deepen distrust",
+      "kind": "claim",
+      "summary": "Comment sections and social media largely channel outrage and deepen distrust."
+    },
+    {
+      "id": "local-news-learns-to-finish-the-job/claim-4",
+      "label": "Providing neutral participation information is good journalism, not advocacy",
+      "kind": "claim",
+      "summary": "Providing neutral participation information is good journalism, not advocacy."
+    },
+    {
+      "id": "local-news-learns-to-finish-the-job/claim-5",
+      "label": "AI eases access to structured data but adds overload, making explanatory reporting more…",
+      "kind": "claim",
+      "summary": "AI eases access to structured data but adds overload, making explanatory reporting more important."
+    },
+    {
+      "id": "local-news-learns-to-finish-the-job/claim-6",
+      "label": "Readers of a Planet Detroit ozone-hearing story used its participation list to attend…",
+      "kind": "claim",
+      "summary": "Readers of a Planet Detroit ozone-hearing story used its participation list to attend meetings and comment."
     },
     {
       "id": "local-news-learns-to-finish-the-job/org-planet-detroit",
       "label": "Planet Detroit",
       "kind": "organisation",
-      "summary": "The author's organisation, as stated on the page."
+      "summary": "Author's outlet; built the Civic Action Toolbox and ran the ozone-hearing story."
+    },
+    {
+      "id": "local-news-learns-to-finish-the-job/org-civic-action-toolbox",
+      "label": "Civic Action Toolbox",
+      "kind": "organisation",
+      "summary": "Tool offering meeting calendars, official contacts and engagement tips, now being built for other newsrooms."
+    },
+    {
+      "id": "local-news-learns-to-finish-the-job/prediction-1",
+      "label": "More local newsrooms will act as civic pathway providers while continuing strong…",
+      "kind": "prediction",
+      "summary": "More local newsrooms will act as civic pathway providers while continuing strong investigations and profiles."
+    },
+    {
+      "id": "local-news-learns-to-finish-the-job/evidence-1",
+      "label": "dozens",
+      "kind": "evidence",
+      "summary": "Readers who used the ozone-hearing story's participation list. Source: author, unsourced."
+    },
+    {
+      "id": "local-news-learns-to-finish-the-job/recommendation-1",
+      "label": "Keep producing compelling reporting that makes people care",
+      "kind": "recommendation",
+      "summary": "Keep producing compelling reporting that makes people care."
+    },
+    {
+      "id": "local-news-learns-to-finish-the-job/recommendation-2",
+      "label": "Add practical civic information: decision-makers, contacts, upcoming meetings, related…",
+      "kind": "recommendation",
+      "summary": "Add practical civic information: decision-makers, contacts, upcoming meetings, related organisations."
+    },
+    {
+      "id": "local-news-learns-to-finish-the-job/recommendation-3",
+      "label": "Treat reader outrage as an opening for constructive participation",
+      "kind": "recommendation",
+      "summary": "Treat reader outrage as an opening for constructive participation."
+    },
+    {
+      "id": "local-news-learns-to-finish-the-job/recommendation-4",
+      "label": "Build or adopt tools like the Civic Action Toolbox",
+      "kind": "recommendation",
+      "summary": "Build or adopt tools like the Civic Action Toolbox."
+    },
+    {
+      "id": "local-news-learns-to-finish-the-job/recommendation-5",
+      "label": "Present participation pathways neutrally",
+      "kind": "recommendation",
+      "summary": "Present participation pathways neutrally."
     }
   ],
   "edges": [
@@ -42,9 +126,139 @@
       "rel": "states"
     },
     {
-      "from": "person:nina-ignaczak",
+      "from": "local-news-learns-to-finish-the-job/piece",
+      "to": "local-news-learns-to-finish-the-job/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/claim-1",
+      "to": "local-news-learns-to-finish-the-job/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/piece",
+      "to": "local-news-learns-to-finish-the-job/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/claim-2",
+      "to": "local-news-learns-to-finish-the-job/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/piece",
+      "to": "local-news-learns-to-finish-the-job/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/claim-3",
+      "to": "local-news-learns-to-finish-the-job/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/piece",
+      "to": "local-news-learns-to-finish-the-job/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/claim-4",
+      "to": "local-news-learns-to-finish-the-job/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/piece",
+      "to": "local-news-learns-to-finish-the-job/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/claim-5",
+      "to": "local-news-learns-to-finish-the-job/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/piece",
+      "to": "local-news-learns-to-finish-the-job/claim-6",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/claim-6",
+      "to": "local-news-learns-to-finish-the-job/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/claim",
       "to": "local-news-learns-to-finish-the-job/org-planet-detroit",
-      "rel": "affiliated-with"
+      "rel": "cites"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/claim",
+      "to": "local-news-learns-to-finish-the-job/org-civic-action-toolbox",
+      "rel": "cites"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/piece",
+      "to": "local-news-learns-to-finish-the-job/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/claim",
+      "to": "local-news-learns-to-finish-the-job/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/evidence-1",
+      "to": "local-news-learns-to-finish-the-job/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/piece",
+      "to": "local-news-learns-to-finish-the-job/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/recommendation-1",
+      "to": "local-news-learns-to-finish-the-job/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/piece",
+      "to": "local-news-learns-to-finish-the-job/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/recommendation-2",
+      "to": "local-news-learns-to-finish-the-job/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/piece",
+      "to": "local-news-learns-to-finish-the-job/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/recommendation-3",
+      "to": "local-news-learns-to-finish-the-job/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/piece",
+      "to": "local-news-learns-to-finish-the-job/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/recommendation-4",
+      "to": "local-news-learns-to-finish-the-job/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/piece",
+      "to": "local-news-learns-to-finish-the-job/recommendation-5",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/recommendation-5",
+      "to": "local-news-learns-to-finish-the-job/claim",
+      "rel": "answers"
     }
   ]
 }

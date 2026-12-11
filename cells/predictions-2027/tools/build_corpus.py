@@ -62,19 +62,19 @@ def main():
     }
     (CORPUS / "corpus.json").write_text(json.dumps(corpus, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
-    unverified = status_counts.get("unverified-digest", 0)
-    placeholders = sum(r["slug"].startswith("tbc-") for r in records)
+    pending_f = CORPUS / "pending.json"
+    pending_n = len(json.loads(pending_f.read_text())["pending"]) if pending_f.exists() else 0
     lines = [
         "# Predictions for Journalism 2027: corpus index",
         "",
         f"Source: <{SOURCE}>. Built {built_at}. {len(records)} records.",
         "",
-        f"**{unverified} of {len(records)} records are unverified.** Unverified records were seeded from the "
-        "lead's first-pass digest of 11 December 2026, not from the article pages. Treat their theses, "
-        "figures and quotes as leads to check, not as fact, until the cell has read each page.",
+        "Records are built from the lead's per-page extracts (fetched 11 December 2026), one per piece. "
+        "Theses, claims and recommendations are paraphrase. Quotes are as extracted (near-verbatim, 20 words "
+        "or fewer) and are used only with a link to the original. Figures the page does not link carry the "
+        "label `author, unsourced`. Status `fact-checked` means the quote and figures were checked again.",
         "",
-        f"{placeholders} records have a placeholder slug (`tbc-...`) because the digest gave no slug; "
-        "their links point to the collection page until the article is found.",
+        f"Pieces listed on the collection page but not yet extracted: {pending_n} (see `pending.json`).",
         "",
         "Status counts: " + ", ".join(f"{k}: {v}" for k, v in sorted(status_counts.items())) + ".",
         "",

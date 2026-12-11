@@ -1,0 +1,134 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#evidence-1> a pred:Evidence ;
+    rdfs:label "2012"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Year Rewire began covering reproductive health, access and justice. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim> .
+
+<https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#piece> a pred:Piece ;
+    rdfs:label "Young reporters will find their sources outside the journalism bubble"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/mallory-johns> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim>,
+        <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim-1>,
+        <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim-2>,
+        <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim-3>,
+        <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim-4>,
+        <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim-5>,
+        <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#recommendation-3> ;
+    pred:summary "As AI absorbs entry-level tasks and newsrooms cut internships, travel and conferences, the apprenticeship path for young reporters is collapsing. Johns predicts early-career journalists will instead learn sourcing at issue-specific gatherings, community meetings and legislatures, and argues funders and outlets should deliberately pay for this, since trusted human source networks cannot be automated. Quote: \"The real-life sourcing network is the part of our jobs that can't be automated.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/> .
+
+<https://promptugal.news/id/pred/person/mallory-johns> a pred:Person ;
+    rdfs:label "Mallory Johns"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim-1> a pred:Claim ;
+    rdfs:label "AI is absorbing the apprenticeship-style tasks young journalists once learned on"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI is absorbing the apprenticeship-style tasks young journalists once learned on."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim> .
+
+<https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim-2> a pred:Claim ;
+    rdfs:label "Paid internships, staff jobs and travel budgets are shrinking, and unpaid work is being…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Paid internships, staff jobs and travel budgets are shrinking, and unpaid work is being promoted as normal."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim> .
+
+<https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim-3> a pred:Claim ;
+    rdfs:label "Journalism organisations are cancelling conferences and cutting staff as event costs rise"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalism organisations are cancelling conferences and cutting staff as event costs rise."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim> .
+
+<https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim-4> a pred:Claim ;
+    rdfs:label "Journalism conferences largely connect journalists with each other, whereas issue…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalism conferences largely connect journalists with each other, whereas issue conferences put reporters in rooms with sources."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim> .
+
+<https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim-5> a pred:Claim ;
+    rdfs:label "Building trust with sources, especially those facing legal risk, takes time and cannot be…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Building trust with sources, especially those facing legal risk, takes time and cannot be automated."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim> .
+
+<https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#org-cut> a pred:Organisation ;
+    rdfs:label "The Cut"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/cut> ;
+    pred:kind "organisation" ;
+    pred:summary "linked for discourse on unpaid internships"@en .
+
+<https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#org-nieman-lab> a pred:Organisation ;
+    rdfs:label "Nieman Lab"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/nieman-lab> ;
+    pred:kind "organisation" ;
+    pred:summary "cited for reporting on conference cancellations and staff cuts"@en .
+
+<https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#org-rewire-news-group> a pred:Organisation ;
+    rdfs:label "Rewire News Group"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/rewire-news-group> ;
+    pred:kind "organisation" ;
+    pred:summary "author's organisation; maintains and plans to expand a professional development fund"@en .
+
+<https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#org-william-flora-hewlett-foundation> a pred:Organisation ;
+    rdfs:label "William & Flora Hewlett Foundation"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/william-flora-hewlett-foundation> ;
+    pred:kind "organisation" ;
+    pred:summary "model for convenings with fellow tracks"@en .
+
+<https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Fund travel for early-career reporters to field and movement gatherings, not just…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Fund travel for early-career reporters to field and movement gatherings, not just journalism conferences."@en .
+
+<https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Pair such trips with senior editors so they work as apprenticeships"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Pair such trips with senior editors so they work as apprenticeships."@en .
+
+<https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Convening organisers should create press and early-career fellow tracks"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Convening organisers should create press and early-career fellow tracks."@en .
+
+<https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#prediction-1> a pred:Prediction ;
+    rdfs:label "Early-career reporters will increasingly learn sourcing at issue-specific conferences…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Early-career reporters will increasingly learn sourcing at issue-specific conferences, community board meetings and legislative sessions rather than in newsrooms."@en .
+
+<https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#prediction-2> a pred:Prediction ;
+    rdfs:label "Funders and outlets that recognise this shift will begin paying for it deliberately"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Funders and outlets that recognise this shift will begin paying for it deliberately."@en .
+
+<https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#prediction-3> a pred:Prediction ;
+    rdfs:label "Rewire News Group will expand its professional development fund "@en ;
+    pred:kind "prediction" ;
+    pred:summary "Rewire News Group will expand its professional development fund  (checkable)."@en .
+
+<https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim> a pred:Claim ;
+    rdfs:label "As AI absorbs entry-level tasks and newsrooms cut internships, travel and conferences…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#org-cut>,
+        <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#org-nieman-lab>,
+        <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#org-rewire-news-group>,
+        <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#org-william-flora-hewlett-foundation> ;
+    pred:kind "claim" ;
+    pred:summary "As AI absorbs entry-level tasks and newsrooms cut internships, travel and conferences, the apprenticeship path for young reporters is collapsing. Johns predicts early-career journalists will instead learn sourcing at issue-specific gatherings, community meetings and legislatures, and argues funders and outlets should deliberately pay for this, since trusted human source networks cannot be automated."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#prediction-3> .
+

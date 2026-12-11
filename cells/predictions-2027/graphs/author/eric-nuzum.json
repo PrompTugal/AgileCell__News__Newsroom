@@ -1,0 +1,232 @@
+{
+  "id": "eric-nuzum",
+  "kind": "author",
+  "title": "Eric Nuzum: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
+      "label": "Media companies will realize podcasting's purpose is still to get people to listen",
+      "kind": "piece",
+      "summary": "As podcasting has shifted towards video, the industry has split between video advocates and audio purists. Nuzum argues both miss the point: the purpose is to get people to listen, which he frames as an attentive state of mind rather than a medium, and video is useful only when it deepens that connection. Quote: \"Listening isn’t an audio experience; listening is a state of mind.\""
+    },
+    {
+      "id": "person:eric-nuzum",
+      "label": "Eric Nuzum",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim",
+      "label": "As podcasting has shifted towards video, the industry has split between video advocates…",
+      "kind": "claim",
+      "summary": "As podcasting has shifted towards video, the industry has split between video advocates and audio purists. Nuzum argues both miss the point: the purpose is to get people to listen, which he frames as an attentive state of mind rather than a medium, and video is useful only when it deepens that connection."
+    },
+    {
+      "id": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim-1",
+      "label": "Podcasting has embraced video over the past two years, changing even its vocabulary from…",
+      "kind": "claim",
+      "summary": "Podcasting has embraced video over the past two years, changing even its vocabulary from listeners to audience."
+    },
+    {
+      "id": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim-2",
+      "label": "Both video advocates and audio defenders are missing the real question of what the work…",
+      "kind": "claim",
+      "summary": "Both video advocates and audio defenders are missing the real question of what the work should achieve."
+    },
+    {
+      "id": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim-3",
+      "label": "Listening is an active, focused state of mind that can change minds, not merely an audio…",
+      "kind": "claim",
+      "summary": "Listening is an active, focused state of mind that can change minds, not merely an audio experience."
+    },
+    {
+      "id": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim-4",
+      "label": "Audio was always a means to connection rather than the goal itself",
+      "kind": "claim",
+      "summary": "Audio was always a means to connection rather than the goal itself."
+    },
+    {
+      "id": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim-5",
+      "label": "Video can sometimes deepen connection, but not always",
+      "kind": "claim",
+      "summary": "Video can sometimes deepen connection, but not always."
+    },
+    {
+      "id": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/org-magnificent-noise",
+      "label": "Magnificent Noise",
+      "kind": "organisation",
+      "summary": "production company co-founded by the author"
+    },
+    {
+      "id": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/org-audio-insurgent",
+      "label": "The Audio Insurgent",
+      "kind": "organisation",
+      "summary": "author's newsletter"
+    },
+    {
+      "id": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/prediction-1",
+      "label": "Podcasters who succeed in 2027 will understand the difference between getting people to…",
+      "kind": "prediction",
+      "summary": "Podcasters who succeed in 2027 will understand the difference between getting people to look and getting them to listen."
+    },
+    {
+      "id": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/evidence-1",
+      "label": "past two years",
+      "kind": "evidence",
+      "summary": "Period over which podcasting has embraced video. Source: author, unsourced."
+    },
+    {
+      "id": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/recommendation-1",
+      "label": "Decide what the work is meant to achieve before choosing a format",
+      "kind": "recommendation",
+      "summary": "Decide what the work is meant to achieve before choosing a format."
+    },
+    {
+      "id": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/recommendation-2",
+      "label": "Treat listening as the goal across audio and video",
+      "kind": "recommendation",
+      "summary": "Treat listening as the goal across audio and video."
+    },
+    {
+      "id": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/recommendation-3",
+      "label": "Use visuals only when they deepen connection",
+      "kind": "recommendation",
+      "summary": "Use visuals only when they deepen connection."
+    },
+    {
+      "id": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/recommendation-4",
+      "label": "Embrace new skills because the extra reach is worth it",
+      "kind": "recommendation",
+      "summary": "Embrace new skills because the extra reach is worth it."
+    }
+  ],
+  "edges": [
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
+      "to": "person:eric-nuzum",
+      "rel": "authored-by"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim",
+      "rel": "states"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim-1",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim-2",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim-3",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim-4",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim-5",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/org-magnificent-noise",
+      "rel": "cites"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/org-audio-insurgent",
+      "rel": "cites"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/evidence-1",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/recommendation-1",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/recommendation-2",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/recommendation-3",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/recommendation-4",
+      "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim",
+      "rel": "answers"
+    }
+  ]
+}

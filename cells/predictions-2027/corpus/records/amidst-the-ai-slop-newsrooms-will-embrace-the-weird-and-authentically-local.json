@@ -1,0 +1,72 @@
+{
+  "slug": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local",
+  "url": "https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/",
+  "author": {
+    "name": "Emily Sweeney",
+    "id": "emily-sweeney",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Emily Sweeney is a social video journalist at The Boston Globe."
+  },
+  "headline": "Amid the AI slop, newsrooms will embrace the weird and authentically local",
+  "thesis": "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on her own path to becoming the Globe's first social video journalist after a viral video, she predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards.",
+  "claims": [
+    "Audiences overwhelmed by AI content will value authenticity and identifiable human voices.",
+    "A viral, accent-heavy video led the Globe to create a social video role for the author.",
+    "Introducing audiences to reporters and showing how stories are edited and checked builds trust.",
+    "Transparency about personal views need not compromise journalistic integrity."
+  ],
+  "numbers": [],
+  "entities": [
+    {
+      "name": "The Boston Globe",
+      "kind": "organisation",
+      "said": "Author's employer; created her social video role after audience demand."
+    },
+    {
+      "name": "Instagram, TikTok, YouTube",
+      "kind": "organisation",
+      "said": "Platforms where her Globe videos appear."
+    }
+  ],
+  "quote": "It also lets viewers know that you’re human.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Introduce journalists to audiences and show the editing and fact-checking process.",
+    "Be more creative with short- and long-form video.",
+    "Where appropriate, disclose personal views clearly rather than hiding them."
+  ],
+  "predictions": [
+    {
+      "text": "More outlets will make personal, behind-the-scenes video featuring their journalists.",
+      "checkable": false
+    },
+    {
+      "text": "Newsrooms will loosen video formats and let journalists show personality without changing standards.",
+      "checkable": false
+    },
+    {
+      "text": "Being genuine and rooted in place will be treated as an advantage.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "audience",
+    "local-news",
+    "creators",
+    "provenance-trust",
+    "ai-skepticism"
+  ],
+  "themes": [
+    "provenance-and-proof-of-human",
+    "sceptics-and-offline"
+  ],
+  "evidence_strength": "anecdote",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

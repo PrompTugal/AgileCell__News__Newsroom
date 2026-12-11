@@ -2,49 +2,242 @@
   "id": "yinka-adegoke",
   "kind": "author",
   "title": "Yinka Adegoke: predictions for 2027",
-  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "source_url": "https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/",
+  "built_from": "extracted",
   "nodes": [
     {
-      "id": "tbc-adegoke/piece",
-      "label": "Yinka Adegoke: prediction for 2027",
+      "id": "make-another-bet-on-visual-journalism/piece",
+      "label": "Make another bet on visual journalism",
       "kind": "piece",
-      "summary": "Visual evidence will help rebuild trust."
+      "summary": "Adegoke argues that visual journalism has grown more slowly than expected, but audiences are now there and AI-made cheap content makes credibility and memorability more valuable. Visuals built on original reporting and proprietary data should be central to reporting, helping explain what text cannot and rebuild trust by showing how journalists know what they report. Quote: \"Visual journalism is not just about making journalism easier to consume.\""
     },
     {
       "id": "person:yinka-adegoke",
       "label": "Yinka Adegoke",
       "kind": "person",
-      "summary": "Semafor"
+      "summary": "Author of the piece."
     },
     {
-      "id": "tbc-adegoke/claim",
-      "label": "Visual evidence will help rebuild trust",
+      "id": "make-another-bet-on-visual-journalism/claim",
+      "label": "Adegoke argues that visual journalism has grown more slowly than expected, but audiences…",
       "kind": "claim",
-      "summary": "Visual evidence will help rebuild trust."
+      "summary": "Adegoke argues that visual journalism has grown more slowly than expected, but audiences are now there and AI-made cheap content makes credibility and memorability more valuable. Visuals built on original reporting and proprietary data should be central to reporting, helping explain what text cannot and rebuild trust by showing how journalists know what they report."
     },
     {
-      "id": "tbc-adegoke/org-semafor",
+      "id": "make-another-bet-on-visual-journalism/claim-1",
+      "label": "Social media and video networks have overtaken publishers' own sites and apps as routes…",
+      "kind": "claim",
+      "summary": "Social media and video networks have overtaken publishers' own sites and apps as routes to online news."
+    },
+    {
+      "id": "make-another-bet-on-visual-journalism/claim-2",
+      "label": "Cheap AI content raises the value of credible, memorable visual work",
+      "kind": "claim",
+      "summary": "Cheap AI content raises the value of credible, memorable visual work."
+    },
+    {
+      "id": "make-another-bet-on-visual-journalism/claim-3",
+      "label": "Projects such as Semafor's animated Ukraine reconstruction and Bloomberg's graphic-novel…",
+      "kind": "claim",
+      "summary": "Projects such as Semafor's animated Ukraine reconstruction and Bloomberg's graphic-novel investigation explain what text cannot."
+    },
+    {
+      "id": "make-another-bet-on-visual-journalism/claim-4",
+      "label": "Visual evidence can help rebuild trust by showing how journalists know what they know",
+      "kind": "claim",
+      "summary": "Visual evidence can help rebuild trust by showing how journalists know what they know."
+    },
+    {
+      "id": "make-another-bet-on-visual-journalism/claim-5",
+      "label": "Visual work grounded in original reporting and proprietary data is hard to copy",
+      "kind": "claim",
+      "summary": "Visual work grounded in original reporting and proprietary data is hard to copy."
+    },
+    {
+      "id": "make-another-bet-on-visual-journalism/org-semafor",
       "label": "Semafor",
       "kind": "organisation",
-      "summary": "The author's organisation, as stated on the page."
+      "summary": "Author's employer; published an AI-assisted animated Ukraine reconstruction in 2022."
+    },
+    {
+      "id": "make-another-bet-on-visual-journalism/org-bloomberg",
+      "label": "Bloomberg",
+      "kind": "organisation",
+      "summary": "Its trAPPed graphic-novel investigation won the 2026 Pulitzer for Illustrated Reporting."
+    },
+    {
+      "id": "make-another-bet-on-visual-journalism/org-reuters-institute",
+      "label": "Reuters Institute",
+      "kind": "organisation",
+      "summary": "Source of findings on online news routes."
+    },
+    {
+      "id": "make-another-bet-on-visual-journalism/prediction-1",
+      "label": "In 2027 visuals will become more central to reporting rather than decoration",
+      "kind": "prediction",
+      "summary": "In 2027 visuals will become more central to reporting rather than decoration."
+    },
+    {
+      "id": "make-another-bet-on-visual-journalism/evidence-1",
+      "label": "for the first time",
+      "kind": "evidence",
+      "summary": "Social and video networks overtaking publishers' sites and apps as online news routes. Source: Reuters Institute Digital News Report 2026, as cited by Yinka Adegoke."
+    },
+    {
+      "id": "make-another-bet-on-visual-journalism/evidence-2",
+      "label": "three in four people",
+      "kind": "evidence",
+      "summary": "People consuming online news videos weekly. Source: author, unsourced."
+    },
+    {
+      "id": "make-another-bet-on-visual-journalism/recommendation-1",
+      "label": "Make visuals core to reporting, using photos, data, maps, video, illustration and…",
+      "kind": "recommendation",
+      "summary": "Make visuals core to reporting, using photos, data, maps, video, illustration and interactivity."
+    },
+    {
+      "id": "make-another-bet-on-visual-journalism/recommendation-2",
+      "label": "Ground visual work in original reporting and proprietary data",
+      "kind": "recommendation",
+      "summary": "Ground visual work in original reporting and proprietary data."
+    },
+    {
+      "id": "make-another-bet-on-visual-journalism/recommendation-3",
+      "label": "Make journalism more visual and accessible without reducing rigour",
+      "kind": "recommendation",
+      "summary": "Make journalism more visual and accessible without reducing rigour."
     }
   ],
   "edges": [
     {
-      "from": "tbc-adegoke/piece",
+      "from": "make-another-bet-on-visual-journalism/piece",
       "to": "person:yinka-adegoke",
       "rel": "authored-by"
     },
     {
-      "from": "tbc-adegoke/piece",
-      "to": "tbc-adegoke/claim",
+      "from": "make-another-bet-on-visual-journalism/piece",
+      "to": "make-another-bet-on-visual-journalism/claim",
       "rel": "states"
     },
     {
-      "from": "person:yinka-adegoke",
-      "to": "tbc-adegoke/org-semafor",
-      "rel": "affiliated-with"
+      "from": "make-another-bet-on-visual-journalism/piece",
+      "to": "make-another-bet-on-visual-journalism/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/claim-1",
+      "to": "make-another-bet-on-visual-journalism/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/piece",
+      "to": "make-another-bet-on-visual-journalism/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/claim-2",
+      "to": "make-another-bet-on-visual-journalism/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/piece",
+      "to": "make-another-bet-on-visual-journalism/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/claim-3",
+      "to": "make-another-bet-on-visual-journalism/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/piece",
+      "to": "make-another-bet-on-visual-journalism/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/claim-4",
+      "to": "make-another-bet-on-visual-journalism/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/piece",
+      "to": "make-another-bet-on-visual-journalism/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/claim-5",
+      "to": "make-another-bet-on-visual-journalism/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/claim",
+      "to": "make-another-bet-on-visual-journalism/org-semafor",
+      "rel": "cites"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/claim",
+      "to": "make-another-bet-on-visual-journalism/org-bloomberg",
+      "rel": "cites"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/claim",
+      "to": "make-another-bet-on-visual-journalism/org-reuters-institute",
+      "rel": "cites"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/piece",
+      "to": "make-another-bet-on-visual-journalism/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/claim",
+      "to": "make-another-bet-on-visual-journalism/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/evidence-1",
+      "to": "make-another-bet-on-visual-journalism/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/evidence-1",
+      "to": "make-another-bet-on-visual-journalism/org-reuters-institute",
+      "rel": "cites"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/evidence-2",
+      "to": "make-another-bet-on-visual-journalism/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/piece",
+      "to": "make-another-bet-on-visual-journalism/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/recommendation-1",
+      "to": "make-another-bet-on-visual-journalism/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/piece",
+      "to": "make-another-bet-on-visual-journalism/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/recommendation-2",
+      "to": "make-another-bet-on-visual-journalism/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/piece",
+      "to": "make-another-bet-on-visual-journalism/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/recommendation-3",
+      "to": "make-another-bet-on-visual-journalism/claim",
+      "rel": "answers"
     }
   ]
 }

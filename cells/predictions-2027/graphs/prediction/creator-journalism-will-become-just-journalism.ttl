@@ -1,0 +1,134 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#evidence-1> a pred:Evidence ;
+    rdfs:label "more than 100"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Creators who applied for Trusting News's latest research cohort. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim> .
+
+<https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> a pred:Piece ;
+    rdfs:label "Creator journalism will become just journalism"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/joy-mayer> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim>,
+        <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim-1>,
+        <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim-2>,
+        <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim-3>,
+        <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim-4>,
+        <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim-5>,
+        <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#recommendation-4> ;
+    pred:summary "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. She hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks. Quote: \"Let's stop pretending creators are a different species of communicators.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/> .
+
+<https://promptugal.news/id/pred/person/joy-mayer> a pred:Person ;
+    rdfs:label "Joy Mayer"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim-1> a pred:Claim ;
+    rdfs:label "Arguments over who counts as a journalist echo earlier debates about bloggers and figures…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Arguments over who counts as a journalist echo earlier debates about bloggers and figures like Ed Yong."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim> .
+
+<https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim-2> a pred:Claim ;
+    rdfs:label "Credibility depends on a messenger's goals, ethics, verification and funding, not…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Credibility depends on a messenger's goals, ethics, verification and funding, not industry approval."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim> .
+
+<https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim-3> a pred:Claim ;
+    rdfs:label "Traditional outlets' responses to creators range from investment to hostility"@en ;
+    pred:kind "claim" ;
+    pred:summary "Traditional outlets' responses to creators range from investment to hostility."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim> .
+
+<https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim-4> a pred:Claim ;
+    rdfs:label "Audiences are already signalling which formats keep them informed"@en ;
+    pred:kind "claim" ;
+    pred:summary "Audiences are already signalling which formats keep them informed."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim> .
+
+<https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim-5> a pred:Claim ;
+    rdfs:label "Journalism's openness, with no required degree or credential, is a strength of American…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalism's openness, with no required degree or credential, is a strength of American journalism."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim> .
+
+<https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#org-atlantic> a pred:Organisation ;
+    rdfs:label "The Atlantic"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/atlantic> ;
+    pred:kind "organisation" ;
+    pred:summary "Published Ed Yong's Pulitzer-winning Covid coverage."@en .
+
+<https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#org-national-geographic> a pred:Organisation ;
+    rdfs:label "National Geographic"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/national-geographic> ;
+    pred:kind "organisation" ;
+    pred:summary "Published Ed Yong's essay on whether he counted as a science journalist."@en .
+
+<https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#org-project-c-and-news-creator-corps> a pred:Organisation ;
+    rdfs:label "Project C and News Creator Corps"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/project-c-and-news-creator-corps> ;
+    pred:kind "organisation" ;
+    pred:summary "Partners with Trusting News on creator ethics standards."@en .
+
+<https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#org-tiktok> a pred:Organisation ;
+    rdfs:label "TikTok"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/tiktok> ;
+    pred:kind "organisation" ;
+    pred:summary "Platform where newsroom-grade expertise also exists."@en .
+
+<https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#org-trusting-news> a pred:Organisation ;
+    rdfs:label "Trusting News"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/trusting-news> ;
+    pred:kind "organisation" ;
+    pred:summary "Author's organisation; runs a creator credibility cohort, ethics standards work and TrustKits."@en .
+
+<https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Accept that responsible journalism can exist on any platform or format"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Accept that responsible journalism can exist on any platform or format."@en .
+
+<https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Recommit to useful, actionable journalism that meets people where they are"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Recommit to useful, actionable journalism that meets people where they are."@en .
+
+<https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Support creators with updated ethical frameworks"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Support creators with updated ethical frameworks."@en .
+
+<https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Make newsrooms' own credibility more visible to build trust and news literacy"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Make newsrooms' own credibility more visible to build trust and news literacy."@en .
+
+<https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#prediction-1> a pred:Prediction ;
+    rdfs:label "The author hopes 2027 will be the year journalists stop dismissing the creator ecosystem"@en ;
+    pred:kind "prediction" ;
+    pred:summary "The author hopes 2027 will be the year journalists stop dismissing the creator ecosystem."@en .
+
+<https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim> a pred:Claim ;
+    rdfs:label "Mayer argues that today's debates over whether creators count as journalists repeat tired…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#org-atlantic>,
+        <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#org-national-geographic>,
+        <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#org-project-c-and-news-creator-corps>,
+        <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#org-tiktok>,
+        <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#org-trusting-news> ;
+    pred:kind "claim" ;
+    pred:summary "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. She hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#prediction-1> .
+

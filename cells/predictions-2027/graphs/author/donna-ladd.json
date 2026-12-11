@@ -1,0 +1,292 @@
+{
+  "id": "donna-ladd",
+  "kind": "author",
+  "title": "Donna Ladd: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/local-will-really-mean-local/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "local-will-really-mean-local/piece",
+      "label": "\"Local\" will really mean local",
+      "kind": "piece",
+      "summary": "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide outlets often cover only the capital and serve political or advertising interests rather than residents. Truly local coverage must start with listening to communities about the problems they want solved, and she expects demand for genuinely local news to grow in 2027. Quote: \"We have to shut up and listen.\""
+    },
+    {
+      "id": "person:donna-ladd",
+      "label": "Donna Ladd",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "local-will-really-mean-local/claim",
+      "label": "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide…",
+      "kind": "claim",
+      "summary": "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide outlets often cover only the capital and serve political or advertising interests rather than residents. Truly local coverage must start with listening to communities about the problems they want solved, and she expects demand for genuinely local news to grow in 2027."
+    },
+    {
+      "id": "local-will-really-mean-local/claim-1",
+      "label": "Outlets claiming statewide reach often focus on capital-city crime and legislative…",
+      "kind": "claim",
+      "summary": "Outlets claiming statewide reach often focus on capital-city crime and legislative coverage disconnected from the majority of residents."
+    },
+    {
+      "id": "local-will-really-mean-local/claim-2",
+      "label": "Arrest-focused coverage portrayed Black Jacksonians unfairly, motivating a nonprofit…",
+      "kind": "claim",
+      "summary": "Arrest-focused coverage portrayed Black Jacksonians unfairly, motivating a nonprofit statewide local model."
+    },
+    {
+      "id": "local-will-really-mean-local/claim-3",
+      "label": "A regional bureau model can be reworked into an equitable approach serving all 82…",
+      "kind": "claim",
+      "summary": "A regional bureau model can be reworked into an equitable approach serving all 82 counties."
+    },
+    {
+      "id": "local-will-really-mean-local/claim-4",
+      "label": "Community 'Solutions Circles' surface differing regional priorities, such as violence…",
+      "kind": "claim",
+      "summary": "Community 'Solutions Circles' surface differing regional priorities, such as violence prevention, data centres and voter access."
+    },
+    {
+      "id": "local-will-really-mean-local/claim-5",
+      "label": "Partnering with legacy newsrooms works better than competing for scoops",
+      "kind": "claim",
+      "summary": "Partnering with legacy newsrooms works better than competing for scoops."
+    },
+    {
+      "id": "local-will-really-mean-local/org-mississippi-free-press",
+      "label": "Mississippi Free Press",
+      "kind": "organisation",
+      "summary": "Author's nonprofit statewide newsroom building regional bureaus."
+    },
+    {
+      "id": "local-will-really-mean-local/org-jackson-free-press",
+      "label": "Jackson Free Press",
+      "kind": "organisation",
+      "summary": "Author's earlier for-profit Jackson weekly."
+    },
+    {
+      "id": "local-will-really-mean-local/org-gannett-owned-daily-unnamed",
+      "label": "Gannett-owned daily (unnamed)",
+      "kind": "organisation",
+      "summary": "Claimed statewide reach but focused on Jackson crime."
+    },
+    {
+      "id": "local-will-really-mean-local/org-report-for-america",
+      "label": "Report for America",
+      "kind": "organisation",
+      "summary": "Credited with helping the newsroom grow."
+    },
+    {
+      "id": "local-will-really-mean-local/org-newsgeist",
+      "label": "Newsgeist",
+      "kind": "organisation",
+      "summary": "Gathering where the author raised the question of statewide versus local."
+    },
+    {
+      "id": "local-will-really-mean-local/prediction-1",
+      "label": "Demand for genuinely local news will increase in 2027",
+      "kind": "prediction",
+      "summary": "Demand for genuinely local news will increase in 2027."
+    },
+    {
+      "id": "local-will-really-mean-local/prediction-2",
+      "label": "Residents will judge whether newsrooms are truly serving them",
+      "kind": "prediction",
+      "summary": "Residents will judge whether newsrooms are truly serving them."
+    },
+    {
+      "id": "local-will-really-mean-local/evidence-1",
+      "label": "82 counties",
+      "kind": "evidence",
+      "summary": "Mississippi counties the newsroom aims to serve. Source: author, unsourced."
+    },
+    {
+      "id": "local-will-really-mean-local/evidence-2",
+      "label": "eight regions",
+      "kind": "evidence",
+      "summary": "Planned bureau structure of the Mississippi Free Press. Source: author, unsourced."
+    },
+    {
+      "id": "local-will-really-mean-local/recommendation-1",
+      "label": "Listen to residents first about what they want solved before designing coverage",
+      "kind": "recommendation",
+      "summary": "Listen to residents first about what they want solved before designing coverage."
+    },
+    {
+      "id": "local-will-really-mean-local/recommendation-2",
+      "label": "Replace expert panels with community listening sessions",
+      "kind": "recommendation",
+      "summary": "Replace expert panels with community listening sessions."
+    },
+    {
+      "id": "local-will-really-mean-local/recommendation-3",
+      "label": "Embed reporters regionally and collaborate with legacy outlets",
+      "kind": "recommendation",
+      "summary": "Embed reporters regionally and collaborate with legacy outlets."
+    },
+    {
+      "id": "local-will-really-mean-local/recommendation-4",
+      "label": "Prove local commitment rather than merely claiming it",
+      "kind": "recommendation",
+      "summary": "Prove local commitment rather than merely claiming it."
+    }
+  ],
+  "edges": [
+    {
+      "from": "local-will-really-mean-local/piece",
+      "to": "person:donna-ladd",
+      "rel": "authored-by"
+    },
+    {
+      "from": "local-will-really-mean-local/piece",
+      "to": "local-will-really-mean-local/claim",
+      "rel": "states"
+    },
+    {
+      "from": "local-will-really-mean-local/piece",
+      "to": "local-will-really-mean-local/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "local-will-really-mean-local/claim-1",
+      "to": "local-will-really-mean-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-will-really-mean-local/piece",
+      "to": "local-will-really-mean-local/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "local-will-really-mean-local/claim-2",
+      "to": "local-will-really-mean-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-will-really-mean-local/piece",
+      "to": "local-will-really-mean-local/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "local-will-really-mean-local/claim-3",
+      "to": "local-will-really-mean-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-will-really-mean-local/piece",
+      "to": "local-will-really-mean-local/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "local-will-really-mean-local/claim-4",
+      "to": "local-will-really-mean-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-will-really-mean-local/piece",
+      "to": "local-will-really-mean-local/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "local-will-really-mean-local/claim-5",
+      "to": "local-will-really-mean-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-will-really-mean-local/claim",
+      "to": "local-will-really-mean-local/org-mississippi-free-press",
+      "rel": "cites"
+    },
+    {
+      "from": "local-will-really-mean-local/claim",
+      "to": "local-will-really-mean-local/org-jackson-free-press",
+      "rel": "cites"
+    },
+    {
+      "from": "local-will-really-mean-local/claim",
+      "to": "local-will-really-mean-local/org-gannett-owned-daily-unnamed",
+      "rel": "cites"
+    },
+    {
+      "from": "local-will-really-mean-local/claim",
+      "to": "local-will-really-mean-local/org-report-for-america",
+      "rel": "cites"
+    },
+    {
+      "from": "local-will-really-mean-local/claim",
+      "to": "local-will-really-mean-local/org-newsgeist",
+      "rel": "cites"
+    },
+    {
+      "from": "local-will-really-mean-local/piece",
+      "to": "local-will-really-mean-local/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "local-will-really-mean-local/claim",
+      "to": "local-will-really-mean-local/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "local-will-really-mean-local/piece",
+      "to": "local-will-really-mean-local/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "local-will-really-mean-local/claim",
+      "to": "local-will-really-mean-local/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "local-will-really-mean-local/evidence-1",
+      "to": "local-will-really-mean-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-will-really-mean-local/evidence-2",
+      "to": "local-will-really-mean-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-will-really-mean-local/piece",
+      "to": "local-will-really-mean-local/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "local-will-really-mean-local/recommendation-1",
+      "to": "local-will-really-mean-local/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "local-will-really-mean-local/piece",
+      "to": "local-will-really-mean-local/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "local-will-really-mean-local/recommendation-2",
+      "to": "local-will-really-mean-local/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "local-will-really-mean-local/piece",
+      "to": "local-will-really-mean-local/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "local-will-really-mean-local/recommendation-3",
+      "to": "local-will-really-mean-local/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "local-will-really-mean-local/piece",
+      "to": "local-will-really-mean-local/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "local-will-really-mean-local/recommendation-4",
+      "to": "local-will-really-mean-local/claim",
+      "rel": "answers"
+    }
+  ]
+}

@@ -2,14 +2,14 @@
   "id": "julia-angwin",
   "kind": "author",
   "title": "Julia Angwin: predictions for 2027",
-  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "source_url": "https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/",
+  "built_from": "extracted",
   "nodes": [
     {
-      "id": "tbc-angwin/piece",
-      "label": "Julia Angwin: prediction for 2027",
+      "id": "creators-will-write-their-own-rules/piece",
+      "label": "Creators will write their own rules",
       "kind": "piece",
-      "summary": "Julia Angwin: prediction for 2027"
+      "summary": "Platforms have long decided what content is amplified, but news creators now want to define their own standards of quality. Angwin describes creator-led efforts, including a working group of evidence-informed creators, a proposed Creator Constitution and funding disclosure experiments, aimed at distinguishing them from a wave of undisclosed paid influencer scandals. Quote: \"Today, creators are looking to own their own ethics and the narratives around them.\""
     },
     {
       "id": "person:julia-angwin",
@@ -18,22 +18,281 @@
       "summary": "Author of the piece."
     },
     {
-      "id": "tbc-angwin/claim",
-      "label": "Julia Angwin: prediction for 2027",
+      "id": "creators-will-write-their-own-rules/claim",
+      "label": "Platforms have long decided what content is amplified, but news creators now want to…",
       "kind": "claim",
-      "summary": "Thesis not yet recorded; headline: Julia Angwin: prediction for 2027"
+      "summary": "Platforms have long decided what content is amplified, but news creators now want to define their own standards of quality. Angwin describes creator-led efforts, including a working group of evidence-informed creators, a proposed Creator Constitution and funding disclosure experiments, aimed at distinguishing them from a wave of undisclosed paid influencer scandals."
+    },
+    {
+      "id": "creators-will-write-their-own-rules/claim-1",
+      "label": "Tech platforms have decided what content is promoted, affecting journalism and especially…",
+      "kind": "claim",
+      "summary": "Tech platforms have decided what content is promoted, affecting journalism and especially creators."
+    },
+    {
+      "id": "creators-will-write-their-own-rules/claim-2",
+      "label": "Evidence-informed creators are defining shared standards to set themselves apart",
+      "kind": "claim",
+      "summary": "Evidence-informed creators are defining shared standards to set themselves apart."
+    },
+    {
+      "id": "creators-will-write-their-own-rules/claim-3",
+      "label": "Conflict-of-interest scandals involving paid influencers, including government and…",
+      "kind": "claim",
+      "summary": "Conflict-of-interest scandals involving paid influencers, including government and campaign-funded ones, are becoming common."
+    },
+    {
+      "id": "creators-will-write-their-own-rules/claim-4",
+      "label": "Some creators are experimenting with transparency, such as publishing annual funding…",
+      "kind": "claim",
+      "summary": "Some creators are experimenting with transparency, such as publishing annual funding reports."
+    },
+    {
+      "id": "creators-will-write-their-own-rules/claim-5",
+      "label": "These efforts are led by creators themselves rather than platforms",
+      "kind": "claim",
+      "summary": "These efforts are led by creators themselves rather than platforms."
+    },
+    {
+      "id": "creators-will-write-their-own-rules/org-wall-street-journal",
+      "label": "The Wall Street Journal",
+      "kind": "organisation",
+      "summary": "reported on corporate and foreign interests paying influencers"
+    },
+    {
+      "id": "creators-will-write-their-own-rules/org-washington-post",
+      "label": "The Washington Post",
+      "kind": "organisation",
+      "summary": "reported the Pentagon hired veteran influencers to amplify Hegseth's messaging"
+    },
+    {
+      "id": "creators-will-write-their-own-rules/org-new-york-times",
+      "label": "The New York Times",
+      "kind": "organisation",
+      "summary": "investigated undisclosed campaign payments to influencers"
+    },
+    {
+      "id": "creators-will-write-their-own-rules/org-trusting-news",
+      "label": "Trusting News",
+      "kind": "organisation",
+      "summary": "runs a creator credibility cohort"
+    },
+    {
+      "id": "creators-will-write-their-own-rules/org-lni-media",
+      "label": "LNI Media",
+      "kind": "organisation",
+      "summary": "publishes Jorgensen's annual transparency report"
+    },
+    {
+      "id": "creators-will-write-their-own-rules/org-twitter",
+      "label": "Twitter",
+      "kind": "organisation",
+      "summary": "past example of platform-awarded trust badges creators no longer rely on"
+    },
+    {
+      "id": "creators-will-write-their-own-rules/prediction-1",
+      "label": "Creators will set their own rules for what counts as high-quality content",
+      "kind": "prediction",
+      "summary": "Creators will set their own rules for what counts as high-quality content."
+    },
+    {
+      "id": "creators-will-write-their-own-rules/evidence-1",
+      "label": "about 30",
+      "kind": "evidence",
+      "summary": "Evidence-informed creators in Angwin's working group. Source: author, unsourced."
+    },
+    {
+      "id": "creators-will-write-their-own-rules/evidence-2",
+      "label": "52 million",
+      "kind": "evidence",
+      "summary": "Combined audience of that group. Source: author, unsourced."
+    },
+    {
+      "id": "creators-will-write-their-own-rules/evidence-3",
+      "label": "nearly 1 million",
+      "kind": "evidence",
+      "summary": "Dave Jorgensen's followers across platforms. Source: author, unsourced."
+    },
+    {
+      "id": "creators-will-write-their-own-rules/evidence-4",
+      "label": "ten",
+      "kind": "evidence",
+      "summary": "Creators in a credibility research cohort. Source: Trusting News, as cited by Julia Angwin."
+    },
+    {
+      "id": "creators-will-write-their-own-rules/recommendation-1",
+      "label": "Creators should adopt shared voluntary standards (implied)",
+      "kind": "recommendation",
+      "summary": "Creators should adopt shared voluntary standards (implied)."
+    },
+    {
+      "id": "creators-will-write-their-own-rules/recommendation-2",
+      "label": "Disclose funding sources openly (implied)",
+      "kind": "recommendation",
+      "summary": "Disclose funding sources openly (implied)."
+    },
+    {
+      "id": "creators-will-write-their-own-rules/recommendation-3",
+      "label": "Test ways to communicate credibility to audiences (implied)",
+      "kind": "recommendation",
+      "summary": "Test ways to communicate credibility to audiences (implied)."
     }
   ],
   "edges": [
     {
-      "from": "tbc-angwin/piece",
+      "from": "creators-will-write-their-own-rules/piece",
       "to": "person:julia-angwin",
       "rel": "authored-by"
     },
     {
-      "from": "tbc-angwin/piece",
-      "to": "tbc-angwin/claim",
+      "from": "creators-will-write-their-own-rules/piece",
+      "to": "creators-will-write-their-own-rules/claim",
       "rel": "states"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/piece",
+      "to": "creators-will-write-their-own-rules/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/claim-1",
+      "to": "creators-will-write-their-own-rules/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/piece",
+      "to": "creators-will-write-their-own-rules/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/claim-2",
+      "to": "creators-will-write-their-own-rules/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/piece",
+      "to": "creators-will-write-their-own-rules/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/claim-3",
+      "to": "creators-will-write-their-own-rules/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/piece",
+      "to": "creators-will-write-their-own-rules/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/claim-4",
+      "to": "creators-will-write-their-own-rules/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/piece",
+      "to": "creators-will-write-their-own-rules/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/claim-5",
+      "to": "creators-will-write-their-own-rules/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/claim",
+      "to": "creators-will-write-their-own-rules/org-wall-street-journal",
+      "rel": "cites"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/claim",
+      "to": "creators-will-write-their-own-rules/org-washington-post",
+      "rel": "cites"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/claim",
+      "to": "creators-will-write-their-own-rules/org-new-york-times",
+      "rel": "cites"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/claim",
+      "to": "creators-will-write-their-own-rules/org-trusting-news",
+      "rel": "cites"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/claim",
+      "to": "creators-will-write-their-own-rules/org-lni-media",
+      "rel": "cites"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/claim",
+      "to": "creators-will-write-their-own-rules/org-twitter",
+      "rel": "cites"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/piece",
+      "to": "creators-will-write-their-own-rules/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/claim",
+      "to": "creators-will-write-their-own-rules/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/evidence-1",
+      "to": "creators-will-write-their-own-rules/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/evidence-2",
+      "to": "creators-will-write-their-own-rules/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/evidence-3",
+      "to": "creators-will-write-their-own-rules/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/evidence-4",
+      "to": "creators-will-write-their-own-rules/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/evidence-4",
+      "to": "creators-will-write-their-own-rules/org-trusting-news",
+      "rel": "cites"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/piece",
+      "to": "creators-will-write-their-own-rules/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/recommendation-1",
+      "to": "creators-will-write-their-own-rules/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/piece",
+      "to": "creators-will-write-their-own-rules/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/recommendation-2",
+      "to": "creators-will-write-their-own-rules/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/piece",
+      "to": "creators-will-write-their-own-rules/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/recommendation-3",
+      "to": "creators-will-write-their-own-rules/claim",
+      "rel": "answers"
     }
   ]
 }

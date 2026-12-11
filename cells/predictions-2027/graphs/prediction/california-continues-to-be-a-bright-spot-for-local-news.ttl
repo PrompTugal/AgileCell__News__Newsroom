@@ -1,0 +1,148 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#evidence-1> a pred:Evidence ;
+    rdfs:label "$1 to more than $100"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#org-unesco> ;
+    pred:kind "evidence" ;
+    pred:summary "Public savings per dollar spent on journalism. Source: UNESCO, as cited by Doris Truong."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim> .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#evidence-2> a pred:Evidence ;
+    rdfs:label "seven-month"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#org-maynard-institute> ;
+    pred:kind "evidence" ;
+    pred:summary "Length of the Fire Up entrepreneurship programme. Source: Maynard Institute, as cited by Doris Truong."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim> .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#evidence-3> a pred:Evidence ;
+    rdfs:label "doubled"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Donations at one outlet after nudging towards one-time gifts. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim> .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#piece> a pred:Piece ;
+    rdfs:label "California continues to be a bright spot for local news"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/doris-truong> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim>,
+        <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim-1>,
+        <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim-2>,
+        <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim-3>,
+        <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim-4>,
+        <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim-5>,
+        <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#recommendation-3> ;
+    pred:summary "Amid contraction and AI disruption, California stands out because state investment funds journalism for diverse communities and pays for reporters on local issues. Truong argues that pairing such funding with business training, like the Fire Up programme, helps outlets experiment and grow, and that other states should copy California's budget priorities. Quote: \"But one beacon for local news shines bright: California.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/> .
+
+<https://promptugal.news/id/pred/person/doris-truong> a pred:Person ;
+    rdfs:label "Doris Truong"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim-1> a pred:Claim ;
+    rdfs:label "State programmes such as the Propel Local News Initiative and the Community NEWS Act fund…"@en ;
+    pred:kind "claim" ;
+    pred:summary "State programmes such as the Propel Local News Initiative and the Community NEWS Act fund quality journalism for diverse audiences and local reporting jobs."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim> .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim-2> a pred:Claim ;
+    rdfs:label "Funded outlets serve communities including the Afghan diaspora, Spanish speakers, Black…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Funded outlets serve communities including the Afghan diaspora, Spanish speakers, Black audiences and millennials."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim> .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim-3> a pred:Claim ;
+    rdfs:label "Rapid prototyping helped outlets rediscover print advertising, refocus on loyal platforms…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Rapid prototyping helped outlets rediscover print advertising, refocus on loyal platforms and use behavioural economics to change donation behaviour."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim> .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim-4> a pred:Claim ;
+    rdfs:label "News deserts are spreading and TV stations are losing institutional knowledge"@en ;
+    pred:kind "claim" ;
+    pred:summary "News deserts are spreading and TV stations are losing institutional knowledge."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim> .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim-5> a pred:Claim ;
+    rdfs:label "Spending on journalism delivers large public savings"@en ;
+    pred:kind "claim" ;
+    pred:summary "Spending on journalism delivers large public savings."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim> .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#org-community-news-act> a pred:Organisation ;
+    rdfs:label "Community NEWS Act"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/community-news-act> ;
+    pred:kind "organisation" ;
+    pred:summary "state funding mechanism for journalism"@en .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#org-medill-northwestern> a pred:Organisation ;
+    rdfs:label "Medill (Northwestern)"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/medill-northwestern> ;
+    pred:kind "organisation" ;
+    pred:summary "linked research on news deserts"@en .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#org-nowruz-media-el-informador-del-valle-latinocc-ogn-sc-daylight-san-diego-local-news-matters-mindsite-news> a pred:Organisation ;
+    rdfs:label "Nowruz Media, El Informador del Valle, LatinoCC, OGN SC, Daylight San Diego, Local News Matters, Mindsite News"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/nowruz-media-el-informador-del-valle-latinocc-ogn-sc-daylight-san-diego-local-news-matters-mindsite-news> ;
+    pred:kind "organisation" ;
+    pred:summary "outlets serving diverse California audiences that benefit from the funding"@en .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#org-press-forward-and-american-journalism-project> a pred:Organisation ;
+    rdfs:label "Press Forward and American Journalism Project"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/press-forward-and-american-journalism-project> ;
+    pred:kind "organisation" ;
+    pred:summary "named as champions of local news investment"@en .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#org-propel-local-news-initiative> a pred:Organisation ;
+    rdfs:label "Propel Local News Initiative"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/propel-local-news-initiative> ;
+    pred:kind "organisation" ;
+    pred:summary "state-supported investment in local news"@en .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Lawmakers nationwide should model California's budget priorities for local news"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Lawmakers nationwide should model California's budget priorities for local news."@en .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Scale business-skills training for journalists to match public investment"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Scale business-skills training for journalists to match public investment."@en .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Use quick experiments to test assumptions about revenue and audience"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Use quick experiments to test assumptions about revenue and audience."@en .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#org-maynard-institute> a pred:Organisation ;
+    rdfs:label "Maynard Institute"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/maynard-institute> ;
+    pred:kind "organisation" ;
+    pred:summary "runs the Fire Up programme the author directs"@en .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#org-unesco> a pred:Organisation ;
+    rdfs:label "UNESCO"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/unesco> ;
+    pred:kind "organisation" ;
+    pred:summary "source of the return-on-journalism finding"@en .
+
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim> a pred:Claim ;
+    rdfs:label "Amid contraction and AI disruption, California stands out because state investment funds…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#org-community-news-act>,
+        <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#org-maynard-institute>,
+        <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#org-medill-northwestern>,
+        <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#org-nowruz-media-el-informador-del-valle-latinocc-ogn-sc-daylight-san-diego-local-news-matters-mindsite-news>,
+        <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#org-press-forward-and-american-journalism-project>,
+        <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#org-propel-local-news-initiative>,
+        <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#org-unesco> ;
+    pred:kind "claim" ;
+    pred:summary "Amid contraction and AI disruption, California stands out because state investment funds journalism for diverse communities and pays for reporters on local issues. Truong argues that pairing such funding with business training, like the Fire Up programme, helps outlets experiment and grow, and that other states should copy California's budget priorities."@en .
+

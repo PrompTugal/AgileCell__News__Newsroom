@@ -1,26 +1,114 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://promptugal.news/id/pred/piece/tbc-adegoke#piece> a pred:Piece ;
-    rdfs:label "Yinka Adegoke: prediction for 2027"@en ;
+<https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#evidence-1> a pred:Evidence ;
+    rdfs:label "for the first time"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#org-reuters-institute> ;
+    pred:kind "evidence" ;
+    pred:summary "Social and video networks overtaking publishers' sites and apps as online news routes. Source: Reuters Institute Digital News Report 2026, as cited by Yinka Adegoke."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim> .
+
+<https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#evidence-2> a pred:Evidence ;
+    rdfs:label "three in four people"@en ;
+    pred:kind "evidence" ;
+    pred:summary "People consuming online news videos weekly. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim> .
+
+<https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#piece> a pred:Piece ;
+    rdfs:label "Make another bet on visual journalism"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/yinka-adegoke> ;
     pred:kind "piece" ;
-    pred:states <https://promptugal.news/id/pred/piece/tbc-adegoke#claim> ;
-    pred:summary "Visual evidence will help rebuild trust."@en .
+    pred:states <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim>,
+        <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim-1>,
+        <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim-2>,
+        <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim-3>,
+        <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim-4>,
+        <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim-5>,
+        <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#recommendation-3> ;
+    pred:summary "Adegoke argues that visual journalism has grown more slowly than expected, but audiences are now there and AI-made cheap content makes credibility and memorability more valuable. Visuals built on original reporting and proprietary data should be central to reporting, helping explain what text cannot and rebuild trust by showing how journalists know what they report. Quote: \"Visual journalism is not just about making journalism easier to consume.\""@en .
 
 <https://promptugal.news/id/pred/person/yinka-adegoke> a pred:Person ;
     rdfs:label "Yinka Adegoke"@en ;
-    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-adegoke#org-semafor> ;
     pred:kind "person" ;
-    pred:summary "Semafor"@en .
+    pred:summary "Author of the piece."@en .
 
-<https://promptugal.news/id/pred/piece/tbc-adegoke#claim> a pred:Claim ;
-    rdfs:label "Visual evidence will help rebuild trust"@en ;
+<https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim-1> a pred:Claim ;
+    rdfs:label "Social media and video networks have overtaken publishers' own sites and apps as routes…"@en ;
     pred:kind "claim" ;
-    pred:summary "Visual evidence will help rebuild trust."@en .
+    pred:summary "Social media and video networks have overtaken publishers' own sites and apps as routes to online news."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim> .
 
-<https://promptugal.news/id/pred/piece/tbc-adegoke#org-semafor> a pred:Organisation ;
+<https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim-2> a pred:Claim ;
+    rdfs:label "Cheap AI content raises the value of credible, memorable visual work"@en ;
+    pred:kind "claim" ;
+    pred:summary "Cheap AI content raises the value of credible, memorable visual work."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim> .
+
+<https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim-3> a pred:Claim ;
+    rdfs:label "Projects such as Semafor's animated Ukraine reconstruction and Bloomberg's graphic-novel…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Projects such as Semafor's animated Ukraine reconstruction and Bloomberg's graphic-novel investigation explain what text cannot."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim> .
+
+<https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim-4> a pred:Claim ;
+    rdfs:label "Visual evidence can help rebuild trust by showing how journalists know what they know"@en ;
+    pred:kind "claim" ;
+    pred:summary "Visual evidence can help rebuild trust by showing how journalists know what they know."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim> .
+
+<https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim-5> a pred:Claim ;
+    rdfs:label "Visual work grounded in original reporting and proprietary data is hard to copy"@en ;
+    pred:kind "claim" ;
+    pred:summary "Visual work grounded in original reporting and proprietary data is hard to copy."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim> .
+
+<https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#org-bloomberg> a pred:Organisation ;
+    rdfs:label "Bloomberg"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Its trAPPed graphic-novel investigation won the 2026 Pulitzer for Illustrated Reporting."@en .
+
+<https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#org-semafor> a pred:Organisation ;
     rdfs:label "Semafor"@en ;
     pred:kind "organisation" ;
-    pred:summary "The author's organisation, as stated on the page."@en .
+    pred:summary "Author's employer; published an AI-assisted animated Ukraine reconstruction in 2022."@en .
+
+<https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Make visuals core to reporting, using photos, data, maps, video, illustration and…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Make visuals core to reporting, using photos, data, maps, video, illustration and interactivity."@en .
+
+<https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Ground visual work in original reporting and proprietary data"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Ground visual work in original reporting and proprietary data."@en .
+
+<https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Make journalism more visual and accessible without reducing rigour"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Make journalism more visual and accessible without reducing rigour."@en .
+
+<https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#org-reuters-institute> a pred:Organisation ;
+    rdfs:label "Reuters Institute"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Source of findings on online news routes."@en .
+
+<https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#prediction-1> a pred:Prediction ;
+    rdfs:label "In 2027 visuals will become more central to reporting rather than decoration"@en ;
+    pred:kind "prediction" ;
+    pred:summary "In 2027 visuals will become more central to reporting rather than decoration."@en .
+
+<https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim> a pred:Claim ;
+    rdfs:label "Adegoke argues that visual journalism has grown more slowly than expected, but audiences…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#org-bloomberg>,
+        <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#org-reuters-institute>,
+        <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#org-semafor> ;
+    pred:kind "claim" ;
+    pred:summary "Adegoke argues that visual journalism has grown more slowly than expected, but audiences are now there and AI-made cheap content makes credibility and memorability more valuable. Visuals built on original reporting and proprietary data should be central to reporting, helping explain what text cannot and rebuild trust by showing how journalists know what they report."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#prediction-1> .
 

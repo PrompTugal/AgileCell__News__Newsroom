@@ -1,0 +1,104 @@
+{
+  "slug": "california-continues-to-be-a-bright-spot-for-local-news",
+  "url": "https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/",
+  "author": {
+    "name": "Doris Truong",
+    "id": "doris-truong",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "director of the Fire Up Entrepreneurship Program for the Maynard Institute"
+  },
+  "headline": "California continues to be a bright spot for local news",
+  "thesis": "Amid contraction and AI disruption, California stands out because state investment funds journalism for diverse communities and pays for reporters on local issues. Truong argues that pairing such funding with business training, like the Fire Up programme, helps outlets experiment and grow, and that other states should copy California's budget priorities.",
+  "claims": [
+    "State programmes such as the Propel Local News Initiative and the Community NEWS Act fund quality journalism for diverse audiences and local reporting jobs.",
+    "Funded outlets serve communities including the Afghan diaspora, Spanish speakers, Black audiences and millennials.",
+    "Rapid prototyping helped outlets rediscover print advertising, refocus on loyal platforms and use behavioural economics to change donation behaviour.",
+    "News deserts are spreading and TV stations are losing institutional knowledge.",
+    "Spending on journalism delivers large public savings."
+  ],
+  "numbers": [
+    {
+      "value": "$1 to more than $100",
+      "measures": "public savings per dollar spent on journalism",
+      "source": "UNESCO",
+      "source_url": "https://unesdoc.unesco.org/ark:/48223/pf0000398492",
+      "as_cited_by": "Doris Truong"
+    },
+    {
+      "value": "seven-month",
+      "measures": "length of the Fire Up entrepreneurship programme",
+      "source": "Maynard Institute",
+      "source_url": "https://mije.org/the-propel-initiative/the-propel-initiative-fire-up-program/",
+      "as_cited_by": "Doris Truong"
+    },
+    {
+      "value": "doubled",
+      "measures": "donations at one outlet after nudging towards one-time gifts",
+      "source": "author, unsourced",
+      "source_url": null
+    }
+  ],
+  "entities": [
+    {
+      "name": "Maynard Institute",
+      "kind": "organisation",
+      "said": "runs the Fire Up programme the author directs"
+    },
+    {
+      "name": "Propel Local News Initiative",
+      "kind": "organisation",
+      "said": "state-supported investment in local news"
+    },
+    {
+      "name": "Community NEWS Act",
+      "kind": "organisation",
+      "said": "state funding mechanism for journalism"
+    },
+    {
+      "name": "Nowruz Media, El Informador del Valle, LatinoCC, OGN SC, Daylight San Diego, Local News Matters, Mindsite News",
+      "kind": "organisation",
+      "said": "outlets serving diverse California audiences that benefit from the funding"
+    },
+    {
+      "name": "Press Forward and American Journalism Project",
+      "kind": "organisation",
+      "said": "named as champions of local news investment"
+    },
+    {
+      "name": "UNESCO",
+      "kind": "organisation",
+      "said": "source of the return-on-journalism finding"
+    },
+    {
+      "name": "Medill (Northwestern)",
+      "kind": "organisation",
+      "said": "linked research on news deserts"
+    }
+  ],
+  "quote": "But one beacon for local news shines bright: California.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Lawmakers nationwide should model California's budget priorities for local news.",
+    "Scale business-skills training for journalists to match public investment.",
+    "Use quick experiments to test assumptions about revenue and audience."
+  ],
+  "predictions": [],
+  "tags": [
+    "local-news",
+    "policy-politics",
+    "funding-business-model",
+    "education-talent"
+  ],
+  "themes": [
+    "business-models"
+  ],
+  "evidence_strength": "mixed",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/california-continues-to-be-a-bright-spot-for-local-news.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

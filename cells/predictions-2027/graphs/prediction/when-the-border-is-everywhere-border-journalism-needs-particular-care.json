@@ -1,0 +1,282 @@
+{
+  "id": "when-the-border-is-everywhere-border-journalism-needs-particular-care",
+  "kind": "prediction",
+  "title": "When the border is everywhere, border journalism needs particular care",
+  "source_url": "https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "When the border is everywhere, border journalism needs particular care",
+      "kind": "piece",
+      "summary": "Immigration enforcement has spread well beyond the border zone, putting immigrant, exiled and in-language journalists under surveillance and threat nationwide. Rajagopalan argues that border journalists, long overlooked by a national crisis narrative, have built resilient hyperlocal and cross-border networks, and the wider news ecosystem should learn from and invest in them. Quote: \"The country as a whole has zoomed out from the border itself.\""
+    },
+    {
+      "id": "person:kavitha-rajagopalan",
+      "label": "Kavitha Rajagopalan",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Immigration enforcement has spread well beyond the border zone, putting immigrant, exiled…",
+      "kind": "claim",
+      "summary": "Immigration enforcement has spread well beyond the border zone, putting immigrant, exiled and in-language journalists under surveillance and threat nationwide. Rajagopalan argues that border journalists, long overlooked by a national crisis narrative, have built resilient hyperlocal and cross-border networks, and the wider news ecosystem should learn from and invest in them."
+    },
+    {
+      "id": "claim-1",
+      "label": "Immigration enforcement now reaches cities far from the 100-mile border zone, and…",
+      "kind": "claim",
+      "summary": "Immigration enforcement now reaches cities far from the 100-mile border zone, and immigrant journalists face state violence and surveillance despite constitutional protections."
+    },
+    {
+      "id": "claim-2",
+      "label": "National coverage has zoomed out from the border, reducing it to a security and…",
+      "kind": "claim",
+      "summary": "National coverage has zoomed out from the border, reducing it to a security and enforcement crisis story that ignores local, Indigenous and cross-border communities."
+    },
+    {
+      "id": "claim-3",
+      "label": "Border journalists face militarised enforcement, racial profiling, press freedom…",
+      "kind": "claim",
+      "summary": "Border journalists face militarised enforcement, racial profiling, press freedom violations and scarce resources, with lethal risks on the Mexican side."
+    },
+    {
+      "id": "claim-4",
+      "label": "Border communities have built hyperlocal, in-language and cross-border news networks…",
+      "kind": "claim",
+      "summary": "Border communities have built hyperlocal, in-language and cross-border news networks despite losing legacy papers."
+    },
+    {
+      "id": "claim-5",
+      "label": "These networks are fragile: some trusted newsletters have closed for lack of funding and…",
+      "kind": "claim",
+      "summary": "These networks are fragile: some trusted newsletters have closed for lack of funding and creators are sometimes the only in-language source."
+    },
+    {
+      "id": "org-department-of-homeland-security",
+      "label": "Department of Homeland Security",
+      "kind": "organisation",
+      "summary": "source of record enforcement figures"
+    },
+    {
+      "id": "org-center-for-community-media-cuny",
+      "label": "Center for Community Media (CUNY)",
+      "kind": "organisation",
+      "summary": "author's employer"
+    },
+    {
+      "id": "org-tohono-o-odham-and-cocopah-nations",
+      "label": "Tohono O'odham and Cocopah nations",
+      "kind": "organisation",
+      "summary": "Indigenous nations bisected by the border, served by cross-border news networks"
+    },
+    {
+      "id": "prediction-1",
+      "label": "Harsh immigration enforcement tactics will continue through the coming year",
+      "kind": "prediction",
+      "summary": "Harsh immigration enforcement tactics will continue through the coming year."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Immigrant and other vulnerable journalists across the country will increasingly need…",
+      "kind": "prediction",
+      "summary": "Immigrant and other vulnerable journalists across the country will increasingly need lessons from border journalists."
+    },
+    {
+      "id": "evidence-1",
+      "label": "record number",
+      "kind": "evidence",
+      "summary": "People caught in detention and deportation operations in the past fiscal year. Source: DHS, as cited by Kavitha Rajagopalan."
+    },
+    {
+      "id": "evidence-2",
+      "label": "100-mile",
+      "kind": "evidence",
+      "summary": "Border enforcement zone. Source: Southern Border Communities Coalition (linked), as cited by Kavitha Rajagopalan."
+    },
+    {
+      "id": "evidence-3",
+      "label": "nearly 2,000 miles",
+      "kind": "evidence",
+      "summary": "Length of the border region. Source: author, unsourced."
+    },
+    {
+      "id": "evidence-4",
+      "label": "about 30 years",
+      "kind": "evidence",
+      "summary": "Period of intensifying military and law enforcement presence at the border. Source: author, unsourced."
+    },
+    {
+      "id": "evidence-5",
+      "label": "more than 180",
+      "kind": "evidence",
+      "summary": "Journalists killed on the southern side of the border. Source: author, unsourced."
+    },
+    {
+      "id": "evidence-6",
+      "label": "an estimated 50",
+      "kind": "evidence",
+      "summary": "Journalists disappeared. Source: author, unsourced."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Look to local, in-language and community-based border journalists to understand…",
+      "kind": "recommendation",
+      "summary": "Look to local, in-language and community-based border journalists to understand cross-border cultures, economies and information networks."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Invest in immigrant border journalists and their outlets",
+      "kind": "recommendation",
+      "summary": "Invest in immigrant border journalists and their outlets."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:kavitha-rajagopalan",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-department-of-homeland-security",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-center-for-community-media-cuny",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-tohono-o-odham-and-cocopah-nations",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-6",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

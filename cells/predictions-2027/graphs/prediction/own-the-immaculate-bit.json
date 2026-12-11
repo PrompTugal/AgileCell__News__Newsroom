@@ -1,39 +1,105 @@
 {
   "id": "own-the-immaculate-bit",
   "kind": "prediction",
-  "title": "Matt Karolian: prediction for 2027",
+  "title": "Own the immaculate bit",
   "source_url": "https://www.niemanlab.org/2026/12/own-the-immaculate-bit/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "piece",
-      "label": "Matt Karolian: prediction for 2027",
+      "label": "Own the immaculate bit",
       "kind": "piece",
-      "summary": "The first digital record of an event is scarce and valuable; publishers will become information companies that license knowledge graphs to enterprises."
+      "summary": "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. He predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs. Quote: \"Nobody else makes immaculate bits at our scale.\""
     },
     {
       "id": "person:matt-karolian",
       "label": "Matt Karolian",
       "kind": "person",
-      "summary": "Boston Globe"
+      "summary": "Author of the piece."
     },
     {
       "id": "claim",
-      "label": "The first digital record of an event is scarce and valuable; publishers will become…",
+      "label": "Karolian argues that the first digital record of a real-world event, the immaculate bit…",
       "kind": "claim",
-      "summary": "The first digital record of an event is scarce and valuable; publishers will become information companies that license knowledge graphs to enterprises."
+      "summary": "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. He predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs."
+    },
+    {
+      "id": "claim-1",
+      "label": "Original first-hand records of events are the scarcest input for AI",
+      "kind": "claim",
+      "summary": "Original first-hand records of events are the scarcest input for AI."
+    },
+    {
+      "id": "claim-2",
+      "label": "Publishers have sold articles, not the underlying facts that AI now demands",
+      "kind": "claim",
+      "summary": "Publishers have sold articles, not the underlying facts that AI now demands."
+    },
+    {
+      "id": "claim-3",
+      "label": "Digital transformation has largely meant moving print content to screens",
+      "kind": "claim",
+      "summary": "Digital transformation has largely meant moving print content to screens."
+    },
+    {
+      "id": "claim-4",
+      "label": "Facts cannot be owned but can be gathered, structured, verified and protected through…",
+      "kind": "claim",
+      "summary": "Facts cannot be owned but can be gathered, structured, verified and protected through controlled access."
+    },
+    {
+      "id": "claim-5",
+      "label": "Others, including search, social and early LLM developers, profited from publishers'…",
+      "kind": "claim",
+      "summary": "Others, including search, social and early LLM developers, profited from publishers' content in the past."
+    },
+    {
+      "id": "org-boston-globe-media",
+      "label": "Boston Globe Media",
+      "kind": "organisation",
+      "summary": "Author's employer."
     },
     {
       "id": "org-appliedxl",
       "label": "AppliedXL",
       "kind": "organisation",
-      "summary": "cited, with Francesco Marconi, as a model for licensing structured information"
+      "summary": "Hosts Francesco Marconi's research arguing that originating facts is journalism's scarce half, cited approvingly."
     },
     {
-      "id": "org-boston-globe",
-      "label": "Boston Globe",
-      "kind": "organisation",
-      "summary": "The author's organisation, as stated on the page."
+      "id": "prediction-1",
+      "label": "A small group of the strongest publishers will reorganise as information companies in…",
+      "kind": "prediction",
+      "summary": "A small group of the strongest publishers will reorganise as information companies in 2027."
+    },
+    {
+      "id": "prediction-2",
+      "label": "These publishers will build structured knowledge graphs to power their own products and…",
+      "kind": "prediction",
+      "summary": "These publishers will build structured knowledge graphs to power their own products and license to enterprise customers."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Sell the underlying facts as well as the article",
+      "kind": "recommendation",
+      "summary": "Sell the underlying facts as well as the article."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Build continuously updated knowledge graphs from original reporting",
+      "kind": "recommendation",
+      "summary": "Build continuously updated knowledge graphs from original reporting."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Use those graphs for consumer products and enterprise revenue",
+      "kind": "recommendation",
+      "summary": "Use those graphs for consumer products and enterprise revenue."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Control access to structured facts rather than repeating past mistakes with platforms",
+      "kind": "recommendation",
+      "summary": "Control access to structured facts rather than repeating past mistakes with platforms."
     }
   ],
   "edges": [
@@ -48,14 +114,124 @@
       "rel": "states"
     },
     {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-boston-globe-media",
+      "rel": "cites"
+    },
+    {
       "from": "claim",
       "to": "org-appliedxl",
       "rel": "cites"
     },
     {
-      "from": "person:matt-karolian",
-      "to": "org-boston-globe",
-      "rel": "affiliated-with"
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
     }
   ]
 }

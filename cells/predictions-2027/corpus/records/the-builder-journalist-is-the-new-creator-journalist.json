@@ -5,24 +5,86 @@
     "name": "Jaemark Tordecilla",
     "id": "jaemark-tordecilla",
     "role": null,
-    "organisation": null
+    "organisation": null,
+    "role_as_stated": "a journalist, technologist, and media advisor based in Manila"
   },
-  "headline": null,
-  "thesis": "The builder-journalist is becoming what the creator-journalist was.",
-  "numbers": [],
-  "entities": [],
-  "quote": null,
+  "headline": "The builder-journalist is the new creator-journalist",
+  "thesis": "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators.",
+  "claims": [
+    "Journalists have always adopted new tools, from personal computers to data journalism and now AI.",
+    "Coding agents let builder-journalists ship products at a scale that once needed a team, and journalistic expertise improves their design.",
+    "Pre-AI publishing systems and tech teams resist journalist-built tools over security, paywall complexity and not-invented-here attitudes.",
+    "Building a data dashboard now takes about as long as making a short-form video, so frustrated builders may go independent.",
+    "Dedicated product and technical staff will still be needed."
+  ],
+  "numbers": [
+    {
+      "value": "thousands",
+      "measures": "local government audit reports analysed with AI in a Rappler collaboration",
+      "source": "author, unsourced",
+      "source_url": null
+    }
+  ],
+  "entities": [
+    {
+      "name": "Rappler",
+      "kind": "organisation",
+      "said": "partnered with the author on an AI-assisted audit investigation, providing editorial, technical support and audience"
+    },
+    {
+      "name": "The Atlantic",
+      "kind": "organisation",
+      "said": "published James Fallows's 1982 personal computer review"
+    },
+    {
+      "name": "MIT Sloan Management Review",
+      "kind": "organisation",
+      "said": "source of the not-invented-here concept"
+    },
+    {
+      "name": "TikTok and Instagram",
+      "kind": "organisation",
+      "said": "short-form video platforms used in the creator comparison"
+    }
+  ],
+  "quote": "We’ve always had builders inside the newsroom.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Large organisations should embed product specialists and forward-deployed engineers in editorial teams under editorial management.",
+    "Small outlets should give journalists space to experiment while managing technical risk.",
+    "Industry networks should support upskilling, shared security and quality standards and common building blocks.",
+    "Define data sharing, ownership and maintenance terms for collaborations with independent builders.",
+    "Avoid repeating the elitism shown towards creator-journalists."
+  ],
+  "predictions": [
+    {
+      "text": "The number of independent builder-journalists will rise in 2027.",
+      "checkable": false
+    },
+    {
+      "text": "Media outlets will need to work out how to collaborate with independent builders.",
+      "checkable": false
+    },
+    {
+      "text": "More builders will fill unmet audience needs.",
+      "checkable": false
+    }
+  ],
   "tags": [
     "builders",
-    "creators"
+    "creators",
+    "ai-in-newsroom",
+    "education-talent"
   ],
   "themes": [
     "builders-and-open-models"
   ],
+  "evidence_strength": "anecdote",
   "verification": {
-    "status": "unverified-digest",
-    "read_at": null,
+    "status": "extracted",
+    "read_at": "2026-12-11",
     "checked_at": null,
-    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell. No note in the digest; thesis paraphrased from the slug only."
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/the-builder-journalist-is-the-new-creator-journalist.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

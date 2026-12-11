@@ -1,0 +1,270 @@
+{
+  "id": "mallory-johns",
+  "kind": "author",
+  "title": "Mallory Johns: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "label": "Young reporters will find their sources outside the journalism bubble",
+      "kind": "piece",
+      "summary": "As AI absorbs entry-level tasks and newsrooms cut internships, travel and conferences, the apprenticeship path for young reporters is collapsing. Johns predicts early-career journalists will instead learn sourcing at issue-specific gatherings, community meetings and legislatures, and argues funders and outlets should deliberately pay for this, since trusted human source networks cannot be automated. Quote: \"The real-life sourcing network is the part of our jobs that can't be automated.\""
+    },
+    {
+      "id": "person:mallory-johns",
+      "label": "Mallory Johns",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim",
+      "label": "As AI absorbs entry-level tasks and newsrooms cut internships, travel and conferences…",
+      "kind": "claim",
+      "summary": "As AI absorbs entry-level tasks and newsrooms cut internships, travel and conferences, the apprenticeship path for young reporters is collapsing. Johns predicts early-career journalists will instead learn sourcing at issue-specific gatherings, community meetings and legislatures, and argues funders and outlets should deliberately pay for this, since trusted human source networks cannot be automated."
+    },
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim-1",
+      "label": "AI is absorbing the apprenticeship-style tasks young journalists once learned on",
+      "kind": "claim",
+      "summary": "AI is absorbing the apprenticeship-style tasks young journalists once learned on."
+    },
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim-2",
+      "label": "Paid internships, staff jobs and travel budgets are shrinking, and unpaid work is being…",
+      "kind": "claim",
+      "summary": "Paid internships, staff jobs and travel budgets are shrinking, and unpaid work is being promoted as normal."
+    },
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim-3",
+      "label": "Journalism organisations are cancelling conferences and cutting staff as event costs rise",
+      "kind": "claim",
+      "summary": "Journalism organisations are cancelling conferences and cutting staff as event costs rise."
+    },
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim-4",
+      "label": "Journalism conferences largely connect journalists with each other, whereas issue…",
+      "kind": "claim",
+      "summary": "Journalism conferences largely connect journalists with each other, whereas issue conferences put reporters in rooms with sources."
+    },
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim-5",
+      "label": "Building trust with sources, especially those facing legal risk, takes time and cannot be…",
+      "kind": "claim",
+      "summary": "Building trust with sources, especially those facing legal risk, takes time and cannot be automated."
+    },
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/org-rewire-news-group",
+      "label": "Rewire News Group",
+      "kind": "organisation",
+      "summary": "author's organisation; maintains and plans to expand a professional development fund"
+    },
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/org-nieman-lab",
+      "label": "Nieman Lab",
+      "kind": "organisation",
+      "summary": "cited for reporting on conference cancellations and staff cuts"
+    },
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/org-william-flora-hewlett-foundation",
+      "label": "William & Flora Hewlett Foundation",
+      "kind": "organisation",
+      "summary": "model for convenings with fellow tracks"
+    },
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/org-cut",
+      "label": "The Cut",
+      "kind": "organisation",
+      "summary": "linked for discourse on unpaid internships"
+    },
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/prediction-1",
+      "label": "Early-career reporters will increasingly learn sourcing at issue-specific conferences…",
+      "kind": "prediction",
+      "summary": "Early-career reporters will increasingly learn sourcing at issue-specific conferences, community board meetings and legislative sessions rather than in newsrooms."
+    },
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/prediction-2",
+      "label": "Funders and outlets that recognise this shift will begin paying for it deliberately",
+      "kind": "prediction",
+      "summary": "Funders and outlets that recognise this shift will begin paying for it deliberately."
+    },
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/prediction-3",
+      "label": "Rewire News Group will expand its professional development fund ",
+      "kind": "prediction",
+      "summary": "Rewire News Group will expand its professional development fund  (checkable)."
+    },
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/evidence-1",
+      "label": "2012",
+      "kind": "evidence",
+      "summary": "Year Rewire began covering reproductive health, access and justice. Source: author, unsourced."
+    },
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/recommendation-1",
+      "label": "Fund travel for early-career reporters to field and movement gatherings, not just…",
+      "kind": "recommendation",
+      "summary": "Fund travel for early-career reporters to field and movement gatherings, not just journalism conferences."
+    },
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/recommendation-2",
+      "label": "Pair such trips with senior editors so they work as apprenticeships",
+      "kind": "recommendation",
+      "summary": "Pair such trips with senior editors so they work as apprenticeships."
+    },
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/recommendation-3",
+      "label": "Convening organisers should create press and early-career fellow tracks",
+      "kind": "recommendation",
+      "summary": "Convening organisers should create press and early-career fellow tracks."
+    }
+  ],
+  "edges": [
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "to": "person:mallory-johns",
+      "rel": "authored-by"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim",
+      "rel": "states"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim-1",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim-2",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim-3",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim-4",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim-5",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/org-rewire-news-group",
+      "rel": "cites"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/org-nieman-lab",
+      "rel": "cites"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/org-william-flora-hewlett-foundation",
+      "rel": "cites"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/org-cut",
+      "rel": "cites"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/evidence-1",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/recommendation-1",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/recommendation-2",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/recommendation-3",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim",
+      "rel": "answers"
+    }
+  ]
+}

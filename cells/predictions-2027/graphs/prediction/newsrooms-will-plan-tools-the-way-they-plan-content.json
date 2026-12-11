@@ -1,15 +1,15 @@
 {
   "id": "newsrooms-will-plan-tools-the-way-they-plan-content",
   "kind": "prediction",
-  "title": "Dmitry Shishkin: prediction for 2027",
+  "title": "Newsrooms will plan tools the way they plan content",
   "source_url": "https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "piece",
-      "label": "Dmitry Shishkin: prediction for 2027",
+      "label": "Newsrooms will plan tools the way they plan content",
       "kind": "piece",
-      "summary": "Newsrooms will plan their tools in the way they plan content."
+      "summary": "Shishkin predicts newsrooms will add services and tools as a third pillar alongside commodity and original reporting, building on the trust they have earned in each topic. Tools should be planned on a regular calendar like content, after user-needs strategy, taxonomy and data are sorted, with audience participation making them hard to copy. Quote: \"Creativity multiplied by helpfulness equals media’s indispensability.\""
     },
     {
       "id": "person:dmitry-shishkin",
@@ -19,9 +19,93 @@
     },
     {
       "id": "claim",
-      "label": "Newsrooms will plan their tools in the way they plan content",
+      "label": "Shishkin predicts newsrooms will add services and tools as a third pillar alongside…",
       "kind": "claim",
-      "summary": "Newsrooms will plan their tools in the way they plan content."
+      "summary": "Shishkin predicts newsrooms will add services and tools as a third pillar alongside commodity and original reporting, building on the trust they have earned in each topic. Tools should be planned on a regular calendar like content, after user-needs strategy, taxonomy and data are sorted, with audience participation making them hard to copy."
+    },
+    {
+      "id": "claim-1",
+      "label": "Content alone is just coverage; topic-linked services make an outlet's offer more…",
+      "kind": "claim",
+      "summary": "Content alone is just coverage; topic-linked services make an outlet's offer more original and useful."
+    },
+    {
+      "id": "claim-2",
+      "label": "Tools help newsrooms clarify their purpose topic by topic",
+      "kind": "claim",
+      "summary": "Tools help newsrooms clarify their purpose topic by topic."
+    },
+    {
+      "id": "claim-3",
+      "label": "The Do axis of the user-needs model will matter more as other axes become commoditised",
+      "kind": "claim",
+      "summary": "The Do axis of the user-needs model will matter more as other axes become commoditised."
+    },
+    {
+      "id": "claim-4",
+      "label": "Useful public tools already exist outside media, such as an emergency supply calculator…",
+      "kind": "claim",
+      "summary": "Useful public tools already exist outside media, such as an emergency supply calculator and a school catchment guide."
+    },
+    {
+      "id": "claim-5",
+      "label": "Measuring the success of services remains a challenge",
+      "kind": "claim",
+      "summary": "Measuring the success of services remains a challenge."
+    },
+    {
+      "id": "org-buytosurvive-co-uk",
+      "label": "buytosurvive.co.uk",
+      "kind": "organisation",
+      "summary": "non-media example of an emergency supply calculator"
+    },
+    {
+      "id": "prediction-1",
+      "label": "Many newsrooms will routinely add services and tools as a third content pillar",
+      "kind": "prediction",
+      "summary": "Many newsrooms will routinely add services and tools as a third content pillar."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Newsrooms will plan tools on an annual calendar of monthly releases",
+      "kind": "prediction",
+      "summary": "Newsrooms will plan tools on an annual calendar of monthly releases."
+    },
+    {
+      "id": "prediction-3",
+      "label": "The Do user need will grow in importance",
+      "kind": "prediction",
+      "summary": "The Do user need will grow in importance."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Build a service or tool for each topic or niche the outlet wants to own",
+      "kind": "recommendation",
+      "summary": "Build a service or tool for each topic or niche the outlet wants to own."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Produce tools regularly rather than as one-offs, planned annually",
+      "kind": "recommendation",
+      "summary": "Produce tools regularly rather than as one-offs, planned annually."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Prioritise tools after establishing a user-needs strategy, fixing taxonomy and cleaning…",
+      "kind": "recommendation",
+      "summary": "Prioritise tools after establishing a user-needs strategy, fixing taxonomy and cleaning data."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Use audience input to make tools original and hard to copy",
+      "kind": "recommendation",
+      "summary": "Use audience input to make tools original and hard to copy."
+    },
+    {
+      "id": "recommendation-5",
+      "label": "Work out how to measure their success",
+      "kind": "recommendation",
+      "summary": "Work out how to measure their success."
     }
   ],
   "edges": [
@@ -34,6 +118,141 @@
       "from": "piece",
       "to": "claim",
       "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-buytosurvive-co-uk",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-5",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-5",
+      "to": "claim",
+      "rel": "answers"
     }
   ]
 }

@@ -1,0 +1,122 @@
+{
+  "slug": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business",
+  "url": "https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/",
+  "author": {
+    "name": "Danielle C. Belton",
+    "id": "danielle-c-belton",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "former editor-in-chief of HuffPost and The Root and currently author of The Black Snob"
+  },
+  "headline": "Social media is in the media business, so why isn't the media in the social media business?",
+  "thesis": "News organisations surrendered distribution to platforms that later turned against them, while AI search answers now drain traffic. Belton argues publishers should stop waiting for platforms or government and jointly build a link-friendly, news-centred social network run by an independent nonprofit, giving the industry back control over how audiences find its work.",
+  "claims": [
+    "Publishers gave away control of distribution and content, relying on ads, SEO and social platforms.",
+    "Facebook pushed publishers into video, then deprioritised and dropped news links.",
+    "Google's AI answers are cannibalising traffic to news sites, and newsletters have plateaued.",
+    "Outlets without large subscriber bases or major revenue events are in danger.",
+    "No government, Silicon Valley or billionaire rescue is coming."
+  ],
+  "numbers": [
+    {
+      "value": "more than 500",
+      "measures": "rubber bands in BuzzFeed's 2016 Facebook Live watermelon stunt",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2016/04/08/entertainment/buzzfeed-exploding-watermelon-irpt",
+      "as_cited_by": "Danielle C. Belton"
+    },
+    {
+      "value": "2018",
+      "measures": "year Facebook began suppressing news links",
+      "source": "Vice",
+      "source_url": "https://www.vice.com/en/article/facebook-algorithm-news-feed-change/",
+      "as_cited_by": "Danielle C. Belton"
+    },
+    {
+      "value": "2023",
+      "measures": "year Meta's retreat from news accelerated",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com/2024/01/22/metas-retreat-from-news-accelerated-in-2023-leaving-media-scrambling.html",
+      "as_cited_by": "Danielle C. Belton"
+    },
+    {
+      "value": "plateau (no figure)",
+      "measures": "newsletter growth",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a",
+      "as_cited_by": "Danielle C. Belton"
+    },
+    {
+      "value": "decline (no figure)",
+      "measures": "search referrals to news sites amid AI search",
+      "source": "Axios",
+      "source_url": "https://www.axios.com/media-trends-membership/2026/09/19/ai-search-traffic-referrals-news-sites",
+      "as_cited_by": "Danielle C. Belton"
+    }
+  ],
+  "entities": [
+    {
+      "name": "International Women's Media Foundation",
+      "kind": "organisation",
+      "said": "hosted the Courage in Journalism Awards that frame the piece"
+    },
+    {
+      "name": "Facebook/Meta",
+      "kind": "organisation",
+      "said": "pushed video then dropped news publishers"
+    },
+    {
+      "name": "Google Search",
+      "kind": "organisation",
+      "said": "AI answers pulling traffic away from news sites"
+    },
+    {
+      "name": "BuzzFeed",
+      "kind": "organisation",
+      "said": "watermelon stunt that spurred publisher investment in Facebook video"
+    },
+    {
+      "name": "Substack, X, TikTok, Instagram, Threads",
+      "kind": "organisation",
+      "said": "platforms a publisher-built network would compete with"
+    },
+    {
+      "name": "Minnesota Reformer",
+      "kind": "organisation",
+      "said": "source for the Georgia Fort court case"
+    }
+  ],
+  "quote": "No one is coming to save us.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Publishers should jointly build a news-focused, link-friendly social network resistant to bots, AI slop and disinformation.",
+    "Run it as an independent nonprofit seeded by publishers and foundations, with no single owner.",
+    "Restore chronological, friends-and-family sharing.",
+    "Compete with platforms rather than petition them, and act while leverage remains."
+  ],
+  "predictions": [
+    {
+      "text": "The tide could turn towards news outlets regaining control over distribution if publishers act collectively.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "platforms",
+    "ai-visibility",
+    "funding-business-model",
+    "builders"
+  ],
+  "themes": [
+    "ai-must-pay",
+    "builders-and-open-models",
+    "business-models"
+  ],
+  "evidence_strength": "mixed",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

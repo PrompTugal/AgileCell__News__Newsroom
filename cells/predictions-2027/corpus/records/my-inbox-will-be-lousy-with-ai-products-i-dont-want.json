@@ -1,0 +1,77 @@
+{
+  "slug": "my-inbox-will-be-lousy-with-ai-products-i-dont-want",
+  "url": "https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/",
+  "author": {
+    "name": "Christiaan Mader",
+    "id": "christiaan-mader",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Christiaan Mader is the editor-in-chief of The Current in Lafayette, La."
+  },
+  "headline": "My inbox will be lousy with AI products I don’t want",
+  "thesis": "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do.",
+  "claims": [
+    "Many journalism AI products feel clumsy and could be replaced by general-purpose agents.",
+    "The majority of vendor pitches focus on increasing reporters' output, likely written by AI themselves.",
+    "Some AI work is valuable, such as investigative tools and Google's Pinpoint.",
+    "AI agents will make routine reporting such as box scores obsolete.",
+    "The pursuit of maximum reach is fading, so AI tools to revive it waste resources."
+  ],
+  "numbers": [],
+  "entities": [
+    {
+      "name": "The Current",
+      "kind": "organisation",
+      "said": "Author's Lafayette newsroom, building community through lunches."
+    },
+    {
+      "name": "Google Pinpoint",
+      "kind": "organisation",
+      "said": "Useful investigative tool the newsroom uses often."
+    },
+    {
+      "name": "Big Local News, MuckRock, Latent Trace",
+      "kind": "organisation",
+      "said": "Earnest contributors to AI tools for investigative journalism."
+    },
+    {
+      "name": "Claude",
+      "kind": "organisation",
+      "said": "Helpful for some newsroom tasks."
+    }
+  ],
+  "quote": "Instead of chasing scale, smart publishers will prioritize deepening relationships with their communities and audiences.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Do not compete with AI-native outlets on volume.",
+    "Meet audiences in person, for example through informal lunches.",
+    "Use AI selectively for investigative and support tasks."
+  ],
+  "predictions": [
+    {
+      "text": "His inbox will fill with AI product pitches he does not want.",
+      "checkable": false
+    },
+    {
+      "text": "Smart publishers will prioritise deeper community relationships over scale.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "ai-skepticism",
+    "ai-in-newsroom",
+    "local-news",
+    "audience"
+  ],
+  "themes": [
+    "sceptics-and-offline"
+  ],
+  "evidence_strength": "opinion",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/my-inbox-will-be-lousy-with-ai-products-i-dont-want.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

@@ -1,0 +1,155 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#evidence-1> a pred:Evidence ;
+    rdfs:label "68%"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Recent Latino immigrants who prefer news in Spanish. Source: Pew Research Center, as cited by Amanda Zamora."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim> .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#evidence-2> a pred:Evidence ;
+    rdfs:label "56%"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Recent Latino immigrants who largely get news in Spanish. Source: Pew Research Center, as cited by Amanda Zamora."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim> .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#evidence-3> a pred:Evidence ;
+    rdfs:label "52%"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Spanish-language podcast listeners wanting more shows in Spanish. Source: Edison Research, via Radio Ink, as cited by Amanda Zamora."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim> .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#evidence-4> a pred:Evidence ;
+    rdfs:label "38%"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Latino listeners overall wanting more Spanish-language shows. Source: Edison Research, via Radio Ink, as cited by Amanda Zamora."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim> .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#evidence-5> a pred:Evidence ;
+    rdfs:label "more than 90 union jobs across 17 publications"@en ;
+    pred:kind "evidence" ;
+    pred:summary "McClatchy's September cuts. Source: Objective Journalism, as cited by Amanda Zamora."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim> .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#piece> a pred:Piece ;
+    rdfs:label "Without investment, the Spanish-language gap will widen"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/amanda-zamora> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim>,
+        <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim-1>,
+        <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim-2>,
+        <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim-3>,
+        <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim-4>,
+        <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim-5>,
+        <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#recommendation-3> ;
+    pred:summary "There is clear unmet demand for Spanish-language news and podcasts, yet legacy publishers are cutting Spanish-language staff and leaning on AI translation. Zamora predicts the supply gap will widen in 2027 without more investment, and argues Spanish-first journalism must start from community questions, not translation, backed by multiyear funding and partnerships. Quote: \"As Spanish-first outlets know best, translation alone isn't an audience strategy.\""@en .
+
+<https://promptugal.news/id/pred/person/amanda-zamora> a pred:Person ;
+    rdfs:label "Amanda Zamora"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim-1> a pred:Claim ;
+    rdfs:label "Latino media leaders consistently cite insufficient resources for Spanish-first…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Latino media leaders consistently cite insufficient resources for Spanish-first journalism."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim> .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim-2> a pred:Claim ;
+    rdfs:label "Audience data shows strong unmet demand for Spanish-language news and podcasts"@en ;
+    pred:kind "claim" ;
+    pred:summary "Audience data shows strong unmet demand for Spanish-language news and podcasts."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim> .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim-3> a pred:Claim ;
+    rdfs:label "McClatchy's cuts eliminated Spanish-language newsrooms and reporters in several…"@en ;
+    pred:kind "claim" ;
+    pred:summary "McClatchy's cuts eliminated Spanish-language newsrooms and reporters in several communities."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim> .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim-4> a pred:Claim ;
+    rdfs:label "AI translation and cheaper workflows are not a substitute for an audience strategy"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI translation and cheaper workflows are not a substitute for an audience strategy."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim> .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim-5> a pred:Claim ;
+    rdfs:label "Spanish-serving outlets are doing the work but lack operating runway to grow"@en ;
+    pred:kind "claim" ;
+    pred:summary "Spanish-serving outlets are doing the work but lack operating runway to grow."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim> .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#org-agencia-media> a pred:Organisation ;
+    rdfs:label "Agencia Media"@en ;
+    pred:kind "organisation" ;
+    pred:summary "author's consultancy"@en .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#org-altavoz-lab> a pred:Organisation ;
+    rdfs:label "Altavoz Lab"@en ;
+    pred:kind "organisation" ;
+    pred:summary "invests in individual journalists trusted by their communities"@en .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#org-el-nuevo-herald> a pred:Organisation ;
+    rdfs:label "El Nuevo Herald"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Miami newsroom eliminated"@en .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#org-enlace-latino-nc-conecta-arizona-la-esquina-tx-2puntos-planeta-venus> a pred:Organisation ;
+    rdfs:label "Enlace Latino NC, Conecta Arizona, La Esquina TX, 2Puntos, Planeta Venus"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Spanish-serving outlets needing more runway"@en .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#org-factchequeado> a pred:Organisation ;
+    rdfs:label "Factchequeado"@en ;
+    pred:kind "organisation" ;
+    pred:summary "fights Spanish-language misinformation through media allies; an Agencia Media client"@en .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#org-mcclatchy> a pred:Organisation ;
+    rdfs:label "McClatchy"@en ;
+    pred:kind "organisation" ;
+    pred:summary "cut Spanish-language staff in September"@en .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#org-vida-en-el-valle> a pred:Organisation ;
+    rdfs:label "Vida en el Valle"@en ;
+    pred:kind "organisation" ;
+    pred:summary "last remaining employee cut"@en .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Give Spanish-first outlets unrestricted, multiyear grants supporting diversified revenue"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Give Spanish-first outlets unrestricted, multiyear grants supporting diversified revenue."@en .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Legacy newsrooms should partner with Spanish-first outlets to share resources and expand…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Legacy newsrooms should partner with Spanish-first outlets to share resources and expand coverage."@en .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Fund individuals serving Spanish-speaking audiences, whether in newsrooms, independent…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Fund individuals serving Spanish-speaking audiences, whether in newsrooms, independent channels or freelance."@en .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#prediction-1> a pred:Prediction ;
+    rdfs:label "The gap between supply of and demand for Spanish-language journalism will widen in 2027…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "The gap between supply of and demand for Spanish-language journalism will widen in 2027 without greater investment."@en .
+
+<https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#claim> a pred:Claim ;
+    rdfs:label "There is clear unmet demand for Spanish-language news and podcasts, yet legacy publishers…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#org-agencia-media>,
+        <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#org-altavoz-lab>,
+        <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#org-el-nuevo-herald>,
+        <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#org-enlace-latino-nc-conecta-arizona-la-esquina-tx-2puntos-planeta-venus>,
+        <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#org-factchequeado>,
+        <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#org-mcclatchy>,
+        <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#org-vida-en-el-valle> ;
+    pred:kind "claim" ;
+    pred:summary "There is clear unmet demand for Spanish-language news and podcasts, yet legacy publishers are cutting Spanish-language staff and leaning on AI translation. Zamora predicts the supply gap will widen in 2027 without more investment, and argues Spanish-first journalism must start from community questions, not translation, backed by multiyear funding and partnerships."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#prediction-1> .
+

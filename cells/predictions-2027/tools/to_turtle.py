@@ -31,7 +31,7 @@ ANNOTATIONS = {
     "summary": "A one or two sentence summary of the node, in our paraphrase.",
     "kind": "The node kind as written in the graph JSON (claim, evidence, ...).",
     "note": "Free text on an edge, such as why two pieces agree or disagree; attached to an rdf:Statement.",
-    "built-from": "The verification status of the record a piece node was built from: unverified-digest, read or fact-checked.",
+    "built-from": "The verification status of the record a piece node was built from: unverified-digest, extracted, read or fact-checked.",
 }
 
 

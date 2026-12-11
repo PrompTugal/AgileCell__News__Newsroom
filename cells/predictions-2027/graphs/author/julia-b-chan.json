@@ -1,0 +1,292 @@
+{
+  "id": "julia-b-chan",
+  "kind": "author",
+  "title": "Julia B. Chan: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "something-wild-needs-to-happen/piece",
+      "label": "Something wild needs to happen",
+      "kind": "piece",
+      "summary": "Chan argues that journalism's slow, tradition-bound habits mean new ideas go unfunded while AI races ahead, so newsrooms default to cost cutting rather than learning what audiences need. She calls on wealthy tech figures to pool multiyear, risk-tolerant funding for audience-led experiments, pointing to outlets that grew by serving community needs. Quote: \"Journalism has never had that kind of risk capital (or tolerance).\""
+    },
+    {
+      "id": "person:julia-b-chan",
+      "label": "Julia B. Chan",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "something-wild-needs-to-happen/claim",
+      "label": "Chan argues that journalism's slow, tradition-bound habits mean new ideas go unfunded…",
+      "kind": "claim",
+      "summary": "Chan argues that journalism's slow, tradition-bound habits mean new ideas go unfunded while AI races ahead, so newsrooms default to cost cutting rather than learning what audiences need. She calls on wealthy tech figures to pool multiyear, risk-tolerant funding for audience-led experiments, pointing to outlets that grew by serving community needs."
+    },
+    {
+      "id": "something-wild-needs-to-happen/claim-1",
+      "label": "Recent moves such as shifts to Substack and AI-enabled layoffs at McClatchy aim to save…",
+      "kind": "claim",
+      "summary": "Recent moves such as shifts to Substack and AI-enabled layoffs at McClatchy aim to save money rather than serve readers."
+    },
+    {
+      "id": "something-wild-needs-to-happen/claim-2",
+      "label": "Media and tech both assume they know what people want without checking",
+      "kind": "claim",
+      "summary": "Media and tech both assume they know what people want without checking."
+    },
+    {
+      "id": "something-wild-needs-to-happen/claim-3",
+      "label": "Funders favour proven models, and the established nonprofit news sector is showing strain",
+      "kind": "claim",
+      "summary": "Funders favour proven models, and the established nonprofit news sector is showing strain."
+    },
+    {
+      "id": "something-wild-needs-to-happen/claim-4",
+      "label": "Tech wealth tends to buy existing outlets or build tech-controlled products rather than…",
+      "kind": "claim",
+      "summary": "Tech wealth tends to buy existing outlets or build tech-controlled products rather than meet information needs."
+    },
+    {
+      "id": "something-wild-needs-to-happen/claim-5",
+      "label": "Journalism has never had the risk capital or tolerance for failure that built the tech…",
+      "kind": "claim",
+      "summary": "Journalism has never had the risk capital or tolerance for failure that built the tech industry."
+    },
+    {
+      "id": "something-wild-needs-to-happen/claim-6",
+      "label": "Outlets such as Sahan Journal and The 19th grew by understanding and serving specific…",
+      "kind": "claim",
+      "summary": "Outlets such as Sahan Journal and The 19th grew by understanding and serving specific community needs."
+    },
+    {
+      "id": "something-wild-needs-to-happen/org-mcclatchy",
+      "label": "McClatchy",
+      "kind": "organisation",
+      "summary": "Laid off journalists and is rebuilding around AI, framed as cost cutting."
+    },
+    {
+      "id": "something-wild-needs-to-happen/org-ringer",
+      "label": "The Ringer",
+      "kind": "organisation",
+      "summary": "Moved to Substack's network over its own site."
+    },
+    {
+      "id": "something-wild-needs-to-happen/org-sinclair",
+      "label": "Sinclair",
+      "kind": "organisation",
+      "summary": "Launching a Substack video podcast sourced from its local stations."
+    },
+    {
+      "id": "something-wild-needs-to-happen/org-sahan-journal",
+      "label": "Sahan Journal",
+      "kind": "organisation",
+      "summary": "Minneapolis nonprofit that grew by serving community needs, gaining subscribers and donors."
+    },
+    {
+      "id": "something-wild-needs-to-happen/org-19th",
+      "label": "The 19th",
+      "kind": "organisation",
+      "summary": "Author's outlet; used past election data to focus midterm coverage."
+    },
+    {
+      "id": "something-wild-needs-to-happen/org-block-club-chicago-capital-b",
+      "label": "Block Club Chicago, Capital B",
+      "kind": "organisation",
+      "summary": "Examples of outlets that matched community needs with funder priorities."
+    },
+    {
+      "id": "something-wild-needs-to-happen/prediction-1",
+      "label": "More newsrooms in 2027 will pursue AI-driven cost cutting over audience research unless…",
+      "kind": "prediction",
+      "summary": "More newsrooms in 2027 will pursue AI-driven cost cutting over audience research unless alternatives are funded."
+    },
+    {
+      "id": "something-wild-needs-to-happen/evidence-1",
+      "label": "more than 90",
+      "kind": "evidence",
+      "summary": "Journalists laid off by McClatchy in September. Source: author, unsourced (nearby link to Nieman Lab report on McClatchy)."
+    },
+    {
+      "id": "something-wild-needs-to-happen/evidence-2",
+      "label": "roughly tripled",
+      "kind": "evidence",
+      "summary": "Sahan Journal's coverage output during immigration enforcement in Minneapolis. Source: author, unsourced."
+    },
+    {
+      "id": "something-wild-needs-to-happen/recommendation-1",
+      "label": "Wealthy tech figures should pool money into multiyear funding for experiments grounded in…",
+      "kind": "recommendation",
+      "summary": "Wealthy tech figures should pool money into multiyear funding for experiments grounded in audience needs."
+    },
+    {
+      "id": "something-wild-needs-to-happen/recommendation-2",
+      "label": "Run more rigorous experiments to learn what people actually want",
+      "kind": "recommendation",
+      "summary": "Run more rigorous experiments to learn what people actually want."
+    },
+    {
+      "id": "something-wild-needs-to-happen/recommendation-3",
+      "label": "Use audience data and community needs to shape coverage priorities",
+      "kind": "recommendation",
+      "summary": "Use audience data and community needs to shape coverage priorities."
+    }
+  ],
+  "edges": [
+    {
+      "from": "something-wild-needs-to-happen/piece",
+      "to": "person:julia-b-chan",
+      "rel": "authored-by"
+    },
+    {
+      "from": "something-wild-needs-to-happen/piece",
+      "to": "something-wild-needs-to-happen/claim",
+      "rel": "states"
+    },
+    {
+      "from": "something-wild-needs-to-happen/piece",
+      "to": "something-wild-needs-to-happen/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "something-wild-needs-to-happen/claim-1",
+      "to": "something-wild-needs-to-happen/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "something-wild-needs-to-happen/piece",
+      "to": "something-wild-needs-to-happen/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "something-wild-needs-to-happen/claim-2",
+      "to": "something-wild-needs-to-happen/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "something-wild-needs-to-happen/piece",
+      "to": "something-wild-needs-to-happen/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "something-wild-needs-to-happen/claim-3",
+      "to": "something-wild-needs-to-happen/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "something-wild-needs-to-happen/piece",
+      "to": "something-wild-needs-to-happen/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "something-wild-needs-to-happen/claim-4",
+      "to": "something-wild-needs-to-happen/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "something-wild-needs-to-happen/piece",
+      "to": "something-wild-needs-to-happen/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "something-wild-needs-to-happen/claim-5",
+      "to": "something-wild-needs-to-happen/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "something-wild-needs-to-happen/piece",
+      "to": "something-wild-needs-to-happen/claim-6",
+      "rel": "states"
+    },
+    {
+      "from": "something-wild-needs-to-happen/claim-6",
+      "to": "something-wild-needs-to-happen/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "something-wild-needs-to-happen/claim",
+      "to": "something-wild-needs-to-happen/org-mcclatchy",
+      "rel": "cites"
+    },
+    {
+      "from": "something-wild-needs-to-happen/claim",
+      "to": "something-wild-needs-to-happen/org-ringer",
+      "rel": "cites"
+    },
+    {
+      "from": "something-wild-needs-to-happen/claim",
+      "to": "something-wild-needs-to-happen/org-sinclair",
+      "rel": "cites"
+    },
+    {
+      "from": "something-wild-needs-to-happen/claim",
+      "to": "something-wild-needs-to-happen/org-sahan-journal",
+      "rel": "cites"
+    },
+    {
+      "from": "something-wild-needs-to-happen/claim",
+      "to": "something-wild-needs-to-happen/org-19th",
+      "rel": "cites"
+    },
+    {
+      "from": "something-wild-needs-to-happen/claim",
+      "to": "something-wild-needs-to-happen/org-block-club-chicago-capital-b",
+      "rel": "cites"
+    },
+    {
+      "from": "something-wild-needs-to-happen/piece",
+      "to": "something-wild-needs-to-happen/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "something-wild-needs-to-happen/claim",
+      "to": "something-wild-needs-to-happen/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "something-wild-needs-to-happen/evidence-1",
+      "to": "something-wild-needs-to-happen/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "something-wild-needs-to-happen/evidence-1",
+      "to": "something-wild-needs-to-happen/org-mcclatchy",
+      "rel": "cites"
+    },
+    {
+      "from": "something-wild-needs-to-happen/evidence-2",
+      "to": "something-wild-needs-to-happen/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "something-wild-needs-to-happen/piece",
+      "to": "something-wild-needs-to-happen/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "something-wild-needs-to-happen/recommendation-1",
+      "to": "something-wild-needs-to-happen/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "something-wild-needs-to-happen/piece",
+      "to": "something-wild-needs-to-happen/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "something-wild-needs-to-happen/recommendation-2",
+      "to": "something-wild-needs-to-happen/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "something-wild-needs-to-happen/piece",
+      "to": "something-wild-needs-to-happen/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "something-wild-needs-to-happen/recommendation-3",
+      "to": "something-wild-needs-to-happen/claim",
+      "rel": "answers"
+    }
+  ]
+}

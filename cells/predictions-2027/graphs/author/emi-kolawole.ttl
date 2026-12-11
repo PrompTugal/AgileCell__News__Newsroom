@@ -1,20 +1,130 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://promptugal.news/id/pred/piece/tbc-kolawole#piece> a pred:Piece ;
-    rdfs:label "Emi Kolawole: prediction for 2027"@en ;
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#evidence-1> a pred:Evidence ;
+    rdfs:label "roughly a third"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Share of staff The Washington Post cut in early 2026. Source: NPR, as cited by Emi Kolawole."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#evidence-2> a pred:Evidence ;
+    rdfs:label "2023"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Year Meta, Amazon and Alphabet cut trust and safety teams. Source: CNBC, as cited by Emi Kolawole."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#evidence-3> a pred:Evidence ;
+    rdfs:label "seven"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#org-anthropic> ;
+    pred:kind "evidence" ;
+    pred:summary "Number of Anthropic cofounders, one with a journalism background. Source: Anthropic leadership page, as cited by Emi Kolawole."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#piece> a pred:Piece ;
+    rdfs:label "Journalists team up with responsible AI talent to co-author AI's next chapter"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/emi-kolawole> ;
     pred:kind "piece" ;
-    pred:states <https://promptugal.news/id/pred/piece/tbc-kolawole#claim> ;
-    pred:summary "Journalists will co-found companies building responsible AI."@en .
+    pred:states <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim>,
+        <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim-1>,
+        <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim-2>,
+        <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim-3>,
+        <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim-4>,
+        <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim-5>,
+        <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#prediction-2> ;
+    pred:summary "Kolawole predicts that by December 2027 former journalists will partner with laid-off responsible AI engineers to found a new wave of user-centred AI companies focused on safety, usefulness, user control and sustainable profit. Both newsrooms and tech firms are shedding trust experts, and pairing journalists' content trust skills with engineers' product trust skills creates value, though funding will be hard. Quote: \"An unaffordable luxury in one segment of an industry spells opportunity in another.\""@en .
 
 <https://promptugal.news/id/pred/person/emi-kolawole> a pred:Person ;
     rdfs:label "Emi Kolawole"@en ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
-<https://promptugal.news/id/pred/piece/tbc-kolawole#claim> a pred:Claim ;
-    rdfs:label "Journalists will co-found companies building responsible AI"@en ;
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim-1> a pred:Claim ;
+    rdfs:label "Newsrooms and tech companies are both cutting experts, including newsroom staff and trust…"@en ;
     pred:kind "claim" ;
-    pred:summary "Journalists will co-found companies building responsible AI."@en .
+    pred:summary "Newsrooms and tech companies are both cutting experts, including newsroom staff and trust and safety teams."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim-2> a pred:Claim ;
+    rdfs:label "Responsible AI specialists build trust into products while journalists build trust into…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Responsible AI specialists build trust into products while journalists build trust into content."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim-3> a pred:Claim ;
+    rdfs:label "Technical founders should see journalists as cofounders, not just communications hires"@en ;
+    pred:kind "claim" ;
+    pred:summary "Technical founders should see journalists as cofounders, not just communications hires."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim-4> a pred:Claim ;
+    rdfs:label "With LLMs handling routine coding and reporting, pairing narrative and ethical expertise…"@en ;
+    pred:kind "claim" ;
+    pred:summary "With LLMs handling routine coding and reporting, pairing narrative and ethical expertise may matter more than traditional skills."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim-5> a pred:Claim ;
+    rdfs:label "Venture finance may not suit these companies, though they can still be sustainable"@en ;
+    pred:kind "claim" ;
+    pred:summary "Venture finance may not suit these companies, though they can still be sustainable."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#org-bureau-of-investigative-journalism> a pred:Organisation ;
+    rdfs:label "The Bureau of Investigative Journalism"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Published an anonymous AI leader's warning that safety is no longer taken seriously."@en .
+
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#org-forum-ai> a pred:Organisation ;
+    rdfs:label "Forum AI"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Cofounded by Campbell Brown and Robbie Goldfarb to tackle AI model bias; example of the trend."@en .
+
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#org-meta-amazon-alphabet> a pred:Organisation ;
+    rdfs:label "Meta, Amazon, Alphabet"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Cut trust and safety teams in 2023."@en .
+
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#org-sublimate> a pred:Organisation ;
+    rdfs:label "Sublimate"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Author's company, aiming to reduce deepfakes and slop."@en .
+
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#org-washington-post> a pred:Organisation ;
+    rdfs:label "The Washington Post"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Author's former employer; cut about a third of staff in 2026."@en .
+
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#org-your-assignment-desk> a pred:Organisation ;
+    rdfs:label "Your Assignment Desk"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Founded by journalist Eli Rosenberg without a technical cofounder."@en .
+
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#org-anthropic> a pred:Organisation ;
+    rdfs:label "Anthropic"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Cofounder Jack Clark cited as having a journalism background."@en .
+
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#prediction-1> a pred:Prediction ;
+    rdfs:label "By December 2027, former journalists and responsible AI engineers will co-found a new…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "By December 2027, former journalists and responsible AI engineers will co-found a new wave of user-centred AI companies."@en .
+
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#prediction-2> a pred:Prediction ;
+    rdfs:label "Three to five announced partnerships between notable journalists and former big-tech…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Three to five announced partnerships between notable journalists and former big-tech responsible AI specialists will appear within a year  (checkable)."@en .
+
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim> a pred:Claim ;
+    rdfs:label "Kolawole predicts that by December 2027 former journalists will partner with laid-off…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#org-anthropic>,
+        <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#org-bureau-of-investigative-journalism>,
+        <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#org-forum-ai>,
+        <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#org-meta-amazon-alphabet>,
+        <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#org-sublimate>,
+        <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#org-washington-post>,
+        <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#org-your-assignment-desk> ;
+    pred:kind "claim" ;
+    pred:summary "Kolawole predicts that by December 2027 former journalists will partner with laid-off responsible AI engineers to found a new wave of user-centred AI companies focused on safety, usefulness, user control and sustainable profit. Both newsrooms and tech firms are shedding trust experts, and pairing journalists' content trust skills with engineers' product trust skills creates value, though funding will be hard."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#prediction-2> .
 

@@ -1,0 +1,76 @@
+{
+  "slug": "the-future-of-data-visualization-is-hand-drawn",
+  "url": "https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/",
+  "author": {
+    "name": "Annie Rudd",
+    "id": "annie-rudd",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Annie Rudd is an associate professor at the University of Calgary and author of the upcoming Candid: A History of Unposed Photography."
+  },
+  "headline": "The future of data visualization is hand-drawn",
+  "thesis": "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially oriented form, as audiences tire of misleading AI visuals and distrust claims of objectivity. Pointing to Mona Chalabi's appointment as New York City's first public artist-in-residence and to W.E.B. Du Bois's hand-drawn data portraits, she frames this as a return to earlier practice.",
+  "claims": [
+    "Chalabi's NYC appointment recognises hand-drawn, public-interest infographics.",
+    "Polished, technocratic data graphics, as at FiveThirtyEight, hide uncertainty and human authorship.",
+    "Data are always shaped by interpretive choices about what is collected and whose lives count.",
+    "AI-generated infographics are often misleading.",
+    "People crave the natural and unmediated when technology makes life feel artificial."
+  ],
+  "numbers": [
+    {
+      "value": "99 out of 100",
+      "measures": "AI-generated infographics containing at least one misleading element",
+      "source": "unnamed recent peer-reviewed study",
+      "source_url": null,
+      "as_cited_by": "Annie Rudd"
+    }
+  ],
+  "entities": [
+    {
+      "name": "NYC Mayor's Office",
+      "kind": "organisation",
+      "said": "Named Mona Chalabi its first public artist-in-residence in December 2026."
+    },
+    {
+      "name": "FiveThirtyEight",
+      "kind": "organisation",
+      "said": "Defunct outlet representing slick, technocratic data visualisation."
+    },
+    {
+      "name": "University of Calgary",
+      "kind": "organisation",
+      "said": "Author's employer."
+    }
+  ],
+  "quote": "Most infographics we encounter today feel a bit like the place where humanness and truth go to die.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Make data visualisation that shows uncertainty and human authorship.",
+    "Treat data as social and interpretive rather than presenting it as neutral."
+  ],
+  "predictions": [
+    {
+      "text": "Socially oriented, human-made data visualisation will spread in 2027 as audiences tire of AI visuals.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "ai-skepticism",
+    "provenance-trust",
+    "data-and-archives",
+    "other"
+  ],
+  "themes": [
+    "provenance-and-proof-of-human",
+    "sceptics-and-offline"
+  ],
+  "evidence_strength": "opinion",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/the-future-of-data-visualization-is-hand-drawn.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

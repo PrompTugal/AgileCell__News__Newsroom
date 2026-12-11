@@ -1,0 +1,265 @@
+{
+  "id": "creator-journalism-will-become-just-journalism",
+  "kind": "prediction",
+  "title": "Creator journalism will become just journalism",
+  "source_url": "https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Creator journalism will become just journalism",
+      "kind": "piece",
+      "summary": "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. She hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks. Quote: \"Let's stop pretending creators are a different species of communicators.\""
+    },
+    {
+      "id": "person:joy-mayer",
+      "label": "Joy Mayer",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Mayer argues that today's debates over whether creators count as journalists repeat tired…",
+      "kind": "claim",
+      "summary": "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. She hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks."
+    },
+    {
+      "id": "claim-1",
+      "label": "Arguments over who counts as a journalist echo earlier debates about bloggers and figures…",
+      "kind": "claim",
+      "summary": "Arguments over who counts as a journalist echo earlier debates about bloggers and figures like Ed Yong."
+    },
+    {
+      "id": "claim-2",
+      "label": "Credibility depends on a messenger's goals, ethics, verification and funding, not…",
+      "kind": "claim",
+      "summary": "Credibility depends on a messenger's goals, ethics, verification and funding, not industry approval."
+    },
+    {
+      "id": "claim-3",
+      "label": "Traditional outlets' responses to creators range from investment to hostility",
+      "kind": "claim",
+      "summary": "Traditional outlets' responses to creators range from investment to hostility."
+    },
+    {
+      "id": "claim-4",
+      "label": "Audiences are already signalling which formats keep them informed",
+      "kind": "claim",
+      "summary": "Audiences are already signalling which formats keep them informed."
+    },
+    {
+      "id": "claim-5",
+      "label": "Journalism's openness, with no required degree or credential, is a strength of American…",
+      "kind": "claim",
+      "summary": "Journalism's openness, with no required degree or credential, is a strength of American journalism."
+    },
+    {
+      "id": "org-trusting-news",
+      "label": "Trusting News",
+      "kind": "organisation",
+      "summary": "Author's organisation; runs a creator credibility cohort, ethics standards work and TrustKits."
+    },
+    {
+      "id": "org-national-geographic",
+      "label": "National Geographic",
+      "kind": "organisation",
+      "summary": "Published Ed Yong's essay on whether he counted as a science journalist."
+    },
+    {
+      "id": "org-atlantic",
+      "label": "The Atlantic",
+      "kind": "organisation",
+      "summary": "Published Ed Yong's Pulitzer-winning Covid coverage."
+    },
+    {
+      "id": "org-project-c-and-news-creator-corps",
+      "label": "Project C and News Creator Corps",
+      "kind": "organisation",
+      "summary": "Partners with Trusting News on creator ethics standards."
+    },
+    {
+      "id": "org-tiktok",
+      "label": "TikTok",
+      "kind": "organisation",
+      "summary": "Platform where newsroom-grade expertise also exists."
+    },
+    {
+      "id": "prediction-1",
+      "label": "The author hopes 2027 will be the year journalists stop dismissing the creator ecosystem",
+      "kind": "prediction",
+      "summary": "The author hopes 2027 will be the year journalists stop dismissing the creator ecosystem."
+    },
+    {
+      "id": "evidence-1",
+      "label": "more than 100",
+      "kind": "evidence",
+      "summary": "Creators who applied for Trusting News's latest research cohort. Source: author, unsourced."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Accept that responsible journalism can exist on any platform or format",
+      "kind": "recommendation",
+      "summary": "Accept that responsible journalism can exist on any platform or format."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Recommit to useful, actionable journalism that meets people where they are",
+      "kind": "recommendation",
+      "summary": "Recommit to useful, actionable journalism that meets people where they are."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Support creators with updated ethical frameworks",
+      "kind": "recommendation",
+      "summary": "Support creators with updated ethical frameworks."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Make newsrooms' own credibility more visible to build trust and news literacy",
+      "kind": "recommendation",
+      "summary": "Make newsrooms' own credibility more visible to build trust and news literacy."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:joy-mayer",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-trusting-news",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-national-geographic",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-atlantic",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-project-c-and-news-creator-corps",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-tiktok",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

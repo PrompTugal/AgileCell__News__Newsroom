@@ -1,0 +1,168 @@
+{
+  "id": "nisha-chittal",
+  "kind": "author",
+  "title": "Nisha Chittal: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "news-orgs-will-think-about-how-to-not-get-bricked/piece",
+      "label": "News orgs will think about how to not get Bricked",
+      "kind": "piece",
+      "summary": "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. She argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives. Quote: \"Every minute that people spend consuming our journalism must feel worthwhile.\""
+    },
+    {
+      "id": "person:nisha-chittal",
+      "label": "Nisha Chittal",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "news-orgs-will-think-about-how-to-not-get-bricked/claim",
+      "label": "Chittal observes growing interest in cutting screen time through app blockers, dumbphones…",
+      "kind": "claim",
+      "summary": "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. She argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives."
+    },
+    {
+      "id": "news-orgs-will-think-about-how-to-not-get-bricked/claim-1",
+      "label": "App blockers such as Brick, dumbphones and phone-free events are rising in popularity",
+      "kind": "claim",
+      "summary": "App blockers such as Brick, dumbphones and phone-free events are rising in popularity."
+    },
+    {
+      "id": "news-orgs-will-think-about-how-to-not-get-bricked/claim-2",
+      "label": "Digital outlets depend on audiences increasingly wary of screens",
+      "kind": "claim",
+      "summary": "Digital outlets depend on audiences increasingly wary of screens."
+    },
+    {
+      "id": "news-orgs-will-think-about-how-to-not-get-bricked/claim-3",
+      "label": "Journalism should be judged by whether it is a good use of limited screen time rather…",
+      "kind": "claim",
+      "summary": "Journalism should be judged by whether it is a good use of limited screen time rather than more endless scrolling."
+    },
+    {
+      "id": "news-orgs-will-think-about-how-to-not-get-bricked/org-brick-opal-foqos-bepresent",
+      "label": "Brick, Opal, Foqos, BePresent",
+      "kind": "organisation",
+      "summary": "Screen-time blocking apps rising in popularity."
+    },
+    {
+      "id": "news-orgs-will-think-about-how-to-not-get-bricked/org-new-york-times-marketplace-vox",
+      "label": "The New York Times, Marketplace, Vox",
+      "kind": "organisation",
+      "summary": "Linked sources on app blockers, dumbphones and phone-free events."
+    },
+    {
+      "id": "news-orgs-will-think-about-how-to-not-get-bricked/org-vox",
+      "label": "Vox",
+      "kind": "organisation",
+      "summary": "Author's employer."
+    },
+    {
+      "id": "news-orgs-will-think-about-how-to-not-get-bricked/prediction-1",
+      "label": "News organisations will confront the screen-time backlash this year and rethink content…",
+      "kind": "prediction",
+      "summary": "News organisations will confront the screen-time backlash this year and rethink content value accordingly."
+    },
+    {
+      "id": "news-orgs-will-think-about-how-to-not-get-bricked/recommendation-1",
+      "label": "Judge each story by whether it is worth the audience's limited screen time",
+      "kind": "recommendation",
+      "summary": "Judge each story by whether it is worth the audience's limited screen time."
+    },
+    {
+      "id": "news-orgs-will-think-about-how-to-not-get-bricked/recommendation-2",
+      "label": "Ensure work meets a real audience need and leaves people better informed",
+      "kind": "recommendation",
+      "summary": "Ensure work meets a real audience need and leaves people better informed."
+    }
+  ],
+  "edges": [
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/piece",
+      "to": "person:nisha-chittal",
+      "rel": "authored-by"
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/piece",
+      "to": "news-orgs-will-think-about-how-to-not-get-bricked/claim",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/piece",
+      "to": "news-orgs-will-think-about-how-to-not-get-bricked/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/claim-1",
+      "to": "news-orgs-will-think-about-how-to-not-get-bricked/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/piece",
+      "to": "news-orgs-will-think-about-how-to-not-get-bricked/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/claim-2",
+      "to": "news-orgs-will-think-about-how-to-not-get-bricked/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/piece",
+      "to": "news-orgs-will-think-about-how-to-not-get-bricked/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/claim-3",
+      "to": "news-orgs-will-think-about-how-to-not-get-bricked/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/claim",
+      "to": "news-orgs-will-think-about-how-to-not-get-bricked/org-brick-opal-foqos-bepresent",
+      "rel": "cites"
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/claim",
+      "to": "news-orgs-will-think-about-how-to-not-get-bricked/org-new-york-times-marketplace-vox",
+      "rel": "cites"
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/claim",
+      "to": "news-orgs-will-think-about-how-to-not-get-bricked/org-vox",
+      "rel": "cites"
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/piece",
+      "to": "news-orgs-will-think-about-how-to-not-get-bricked/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/claim",
+      "to": "news-orgs-will-think-about-how-to-not-get-bricked/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/piece",
+      "to": "news-orgs-will-think-about-how-to-not-get-bricked/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/recommendation-1",
+      "to": "news-orgs-will-think-about-how-to-not-get-bricked/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/piece",
+      "to": "news-orgs-will-think-about-how-to-not-get-bricked/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/recommendation-2",
+      "to": "news-orgs-will-think-about-how-to-not-get-bricked/claim",
+      "rel": "answers"
+    }
+  ]
+}

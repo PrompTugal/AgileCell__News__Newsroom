@@ -1,0 +1,237 @@
+{
+  "id": "journalists-will-have-to-prove-theyre-human",
+  "kind": "prediction",
+  "title": "Journalists will have to prove they're human",
+  "source_url": "https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Journalists will have to prove they're human",
+      "kind": "piece",
+      "summary": "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story. Quote: \"Audiences will want to know that there is an actual person behind the words.\""
+    },
+    {
+      "id": "person:gretel-kahn",
+      "label": "Gretel Kahn",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Kahn argues that as bots and AI-generated writing spread into every corner of the…",
+      "kind": "claim",
+      "summary": "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story."
+    },
+    {
+      "id": "claim-1",
+      "label": "Users on platforms like Reddit increasingly accuse one another of being bots or using AI",
+      "kind": "claim",
+      "summary": "Users on platforms like Reddit increasingly accuse one another of being bots or using AI."
+    },
+    {
+      "id": "claim-2",
+      "label": "As human and AI writing become harder to distinguish, audiences will favour content that…",
+      "kind": "claim",
+      "summary": "As human and AI writing become harder to distinguish, audiences will favour content that shows its creator's humanity."
+    },
+    {
+      "id": "claim-3",
+      "label": "Creators, personal newsletter writers and columnists show that personality drives appeal",
+      "kind": "claim",
+      "summary": "Creators, personal newsletter writers and columnists show that personality drives appeal."
+    },
+    {
+      "id": "claim-4",
+      "label": "AI can mimic writing styles, so a human voice alone is not proof of a human author",
+      "kind": "claim",
+      "summary": "AI can mimic writing styles, so a human voice alone is not proof of a human author."
+    },
+    {
+      "id": "claim-5",
+      "label": "Journalism's habit of keeping reporters out of stories must be balanced against making…",
+      "kind": "claim",
+      "summary": "Journalism's habit of keeping reporters out of stories must be balanced against making human involvement visible."
+    },
+    {
+      "id": "org-reddit",
+      "label": "Reddit",
+      "kind": "organisation",
+      "summary": "Platform where the author saw users accusing each other of being bots."
+    },
+    {
+      "id": "org-reuters-institute-for-the-study-of-journalism",
+      "label": "Reuters Institute for the Study of Journalism",
+      "kind": "organisation",
+      "summary": "Author's employer."
+    },
+    {
+      "id": "prediction-1",
+      "label": "Journalists will increasingly have to prove a human is behind their work",
+      "kind": "prediction",
+      "summary": "Journalists will increasingly have to prove a human is behind their work."
+    },
+    {
+      "id": "prediction-2",
+      "label": "More newsrooms will encourage journalists to show individual voice and personality",
+      "kind": "prediction",
+      "summary": "More newsrooms will encourage journalists to show individual voice and personality."
+    },
+    {
+      "id": "prediction-3",
+      "label": "Interest will grow in tools that authenticate the human authorship of writing, similar to…",
+      "kind": "prediction",
+      "summary": "Interest will grow in tools that authenticate the human authorship of writing, similar to verified accounts."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Encourage journalists to show their individual voices and personalities",
+      "kind": "recommendation",
+      "summary": "Encourage journalists to show their individual voices and personalities."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Consider technical ways to verify that authors are who they claim and are human",
+      "kind": "recommendation",
+      "summary": "Consider technical ways to verify that authors are who they claim and are human."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Build direct, human-to-human relationships with audiences as platform traffic falls",
+      "kind": "recommendation",
+      "summary": "Build direct, human-to-human relationships with audiences as platform traffic falls."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:gretel-kahn",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-reddit",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-reuters-institute-for-the-study-of-journalism",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "something-wild-needs-to-happen",
+  "url": "https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/",
+  "author": {
+    "name": "Julia B. Chan",
+    "id": "julia-b-chan",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Julia B. Chan is editor-in-chief of The 19th."
+  },
+  "headline": "Something wild needs to happen",
+  "thesis": "Chan argues that journalism's slow, tradition-bound habits mean new ideas go unfunded while AI races ahead, so newsrooms default to cost cutting rather than learning what audiences need. She calls on wealthy tech figures to pool multiyear, risk-tolerant funding for audience-led experiments, pointing to outlets that grew by serving community needs.",
+  "claims": [
+    "Recent moves such as shifts to Substack and AI-enabled layoffs at McClatchy aim to save money rather than serve readers.",
+    "Media and tech both assume they know what people want without checking.",
+    "Funders favour proven models, and the established nonprofit news sector is showing strain.",
+    "Tech wealth tends to buy existing outlets or build tech-controlled products rather than meet information needs.",
+    "Journalism has never had the risk capital or tolerance for failure that built the tech industry.",
+    "Outlets such as Sahan Journal and The 19th grew by understanding and serving specific community needs."
+  ],
+  "numbers": [
+    {
+      "value": "more than 90",
+      "measures": "journalists laid off by McClatchy in September",
+      "source": "author, unsourced (nearby link to Nieman Lab report on McClatchy)",
+      "source_url": "https://www.niemanlab.org/2026/11/after-gutting-newsrooms-mcclatchy-plans-to-rebuild-itself-around-ai/"
+    },
+    {
+      "value": "roughly tripled",
+      "measures": "Sahan Journal's coverage output during immigration enforcement in Minneapolis",
+      "source": "author, unsourced",
+      "source_url": null
+    }
+  ],
+  "entities": [
+    {
+      "name": "McClatchy",
+      "kind": "organisation",
+      "said": "Laid off journalists and is rebuilding around AI, framed as cost cutting."
+    },
+    {
+      "name": "The Ringer",
+      "kind": "organisation",
+      "said": "Moved to Substack's network over its own site."
+    },
+    {
+      "name": "Sinclair",
+      "kind": "organisation",
+      "said": "Launching a Substack video podcast sourced from its local stations."
+    },
+    {
+      "name": "Sahan Journal",
+      "kind": "organisation",
+      "said": "Minneapolis nonprofit that grew by serving community needs, gaining subscribers and donors."
+    },
+    {
+      "name": "The 19th",
+      "kind": "organisation",
+      "said": "Author's outlet; used past election data to focus midterm coverage."
+    },
+    {
+      "name": "Block Club Chicago, Capital B",
+      "kind": "organisation",
+      "said": "Examples of outlets that matched community needs with funder priorities."
+    }
+  ],
+  "quote": "Journalism has never had that kind of risk capital (or tolerance).",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Wealthy tech figures should pool money into multiyear funding for experiments grounded in audience needs.",
+    "Run more rigorous experiments to learn what people actually want.",
+    "Use audience data and community needs to shape coverage priorities."
+  ],
+  "predictions": [
+    {
+      "text": "More newsrooms in 2027 will pursue AI-driven cost cutting over audience research unless alternatives are funded.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "funding-business-model",
+    "audience",
+    "ai-in-newsroom",
+    "local-news"
+  ],
+  "themes": [
+    "business-models"
+  ],
+  "evidence_strength": "anecdote",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/something-wild-needs-to-happen.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

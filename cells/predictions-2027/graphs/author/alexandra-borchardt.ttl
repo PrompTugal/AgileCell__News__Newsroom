@@ -2,31 +2,177 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#evidence-1> a pred:Evidence ;
-    rdfs:label "~30"@en ;
+    rdfs:label "hundreds of thousands"@en ;
     pred:kind "evidence" ;
-    pred:summary "German regional publishers pooling data in DRIVE. Source: not named in the digest, as cited by Alexandra Borchardt."@en ;
+    pred:summary "Protesters in Prague against Czech public media reform. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#evidence-2> a pred:Evidence ;
+    rdfs:label "thousands"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Marchers in Istanbul for press freedom. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#evidence-3> a pred:Evidence ;
+    rdfs:label "25-year low"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-reporters-without-borders> ;
+    pred:kind "evidence" ;
+    pred:summary "Global press freedom in 2026. Source: Reporters Without Borders, as cited by Alexandra Borchardt."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#evidence-4> a pred:Evidence ;
+    rdfs:label "about 30"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Regional publishers in Germany's DRIVE data-pooling initiative. Source: author, unsourced."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> .
 
 <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#piece> a pred:Piece ;
-    rdfs:label "Alexandra Borchardt: prediction for 2027"@en ;
+    rdfs:label "Cooperation is the new competition"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/alexandra-borchardt> ;
     pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> ;
-    pred:summary "Publishers will cooperate rather than compete, pooling data, because AI agents need journalism that machines can read. Quote: \"connection will likely be the new reach\""@en .
+    pred:states <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-1>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-2>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-3>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-4>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-5>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-4>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#recommendation-4> ;
+    pred:summary "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish. Quote: \"In the AI age, connection will likely be the new reach.\""@en .
 
 <https://promptugal.news/id/pred/person/alexandra-borchardt> a pred:Person ;
     rdfs:label "Alexandra Borchardt"@en ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-1> a pred:Claim ;
+    rdfs:label "Protests in Prague, Bern and Istanbul show renewed solidarity around journalism"@en ;
+    pred:kind "claim" ;
+    pred:summary "Protests in Prague, Bern and Istanbul show renewed solidarity around journalism."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-2> a pred:Claim ;
+    rdfs:label "Press freedom is at a low and populism rising, yet startups often grow under such…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Press freedom is at a low and populism rising, yet startups often grow under such pressure."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-3> a pred:Claim ;
+    rdfs:label "Tech companies use copyrighted work and strike deals only with large publishers…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Tech companies use copyrighted work and strike deals only with large publishers, prompting unusual coalitions such as the News Integrity Initiative and SPUR."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-4> a pred:Claim ;
+    rdfs:label "AI agents require machine-readable journalism and stronger human skills, which publishers…"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI agents require machine-readable journalism and stronger human skills, which publishers cannot afford to build alone."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-5> a pred:Claim ;
+    rdfs:label "Shared initiatives such as DRIVE, Nordic AI Journalism and We.Publish are emerging"@en ;
+    pred:kind "claim" ;
+    pred:summary "Shared initiatives such as DRIVE, Nordic AI Journalism and We.Publish are emerging."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-capital-stacks-of-journalism-study> a pred:Organisation ;
+    rdfs:label "Capital Stacks of Journalism study"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Predicted a threat model of media investment would spread."@en .
+
 <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-drive> a pred:Organisation ;
     rdfs:label "DRIVE"@en ;
     pred:kind "organisation" ;
-    pred:summary "a pool of German regional publishers sharing data"@en .
+    pred:summary "German regional publishers pooling data and insights."@en .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-nordic-ai-journalism> a pred:Organisation ;
+    rdfs:label "Nordic AI Journalism"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Network building knowledge on AI in newsrooms."@en .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-spur-coalition> a pred:Organisation ;
+    rdfs:label "SPUR coalition"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Coalition formed in 2026 by media companies to press their interests in the AI economy."@en .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-wan-ifra-and-ebu> a pred:Organisation ;
+    rdfs:label "WAN-IFRA and EBU"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Partnered on the News Integrity Initiative to press demands on AI companies."@en .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-we-publish> a pred:Organisation ;
+    rdfs:label "We.Publish"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Swiss foundation-backed initiative around content management systems."@en .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Build alliances with the public and investors"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Build alliances with the public and investors."@en .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Join or form collective efforts on AI policy"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Join or form collective efforts on AI policy."@en .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Share technology and training capacity rather than duplicating it"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Share technology and training capacity rather than duplicating it."@en .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Develop human-to-human skills alongside machine-readable content"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Develop human-to-human skills alongside machine-readable content."@en .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-reporters-without-borders> a pred:Organisation ;
+    rdfs:label "Reporters Without Borders"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Found press freedom at a 25-year low."@en .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-1> a pred:Prediction ;
+    rdfs:label "Connection will become the new reach in the AI age"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Connection will become the new reach in the AI age."@en .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-2> a pred:Prediction ;
+    rdfs:label "More media companies will seek allies among the public, investors and former competitors"@en ;
+    pred:kind "prediction" ;
+    pred:summary "More media companies will seek allies among the public, investors and former competitors."@en .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-3> a pred:Prediction ;
+    rdfs:label "Many more organisations will join coalitions such as SPUR "@en ;
+    pred:kind "prediction" ;
+    pred:summary "Many more organisations will join coalitions such as SPUR  (checkable)."@en .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-4> a pred:Prediction ;
+    rdfs:label "Winner-take-all dynamics will persist in English-language media"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Winner-take-all dynamics will persist in English-language media."@en .
 
 <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> a pred:Claim ;
-    rdfs:label "Publishers will cooperate rather than compete, pooling data, because AI agents need…"@en ;
-    pred:cites <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-drive> ;
+    rdfs:label "Borchardt argues that political, technological and capability pressures are making it…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-capital-stacks-of-journalism-study>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-drive>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-nordic-ai-journalism>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-reporters-without-borders>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-spur-coalition>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-wan-ifra-and-ebu>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-we-publish> ;
     pred:kind "claim" ;
-    pred:summary "Publishers will cooperate rather than compete, pooling data, because AI agents need journalism that machines can read."@en .
+    pred:summary "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-4> .
 

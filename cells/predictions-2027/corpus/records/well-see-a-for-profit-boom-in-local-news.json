@@ -1,0 +1,86 @@
+{
+  "slug": "well-see-a-for-profit-boom-in-local-news",
+  "url": "https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/",
+  "author": {
+    "name": "Julia Turner",
+    "id": "julia-turner",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Julia Turner is co-founder and editor-in-chief of L.A. Material."
+  },
+  "headline": "We'll see a for-profit boom in local news",
+  "thesis": "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, she rejects the resignation she heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants.",
+  "claims": [
+    "Local news has been in crisis for decades.",
+    "Funders focused on sustainable news often dislike paywalls because they want content free to all.",
+    "Some nonprofit leaders lacked the tools to build self-sustaining revenue, and others had given up on it.",
+    "L.A. Material's for-profit, newsletter and podcast first subscription model has thousands of paying subscribers after eight months alongside ad, event, merchandise and grant income.",
+    "Major funders are beginning to invest in for-profit news."
+  ],
+  "numbers": [
+    {
+      "value": "$21 million",
+      "measures": "Knight and MacArthur support for the Local News Impact Investment Fund",
+      "source": "Local News Impact Investment Fund announcement",
+      "source_url": "https://socialfinance.org/work/local-news-impact-investment-fund/",
+      "as_cited_by": "Julia Turner"
+    },
+    {
+      "value": "thousands",
+      "measures": "L.A. Material paying subscribers after eight months",
+      "source": "author, unsourced",
+      "source_url": null
+    }
+  ],
+  "entities": [
+    {
+      "name": "L.A. Material",
+      "kind": "organisation",
+      "said": "Author's for-profit local outlet launched in 2026."
+    },
+    {
+      "name": "Knight Foundation",
+      "kind": "organisation",
+      "said": "Invested in for-profit outlets in 2026 and co-backed the investment fund."
+    },
+    {
+      "name": "MacArthur Foundation",
+      "kind": "organisation",
+      "said": "Co-backed the $21 million Local News Impact Investment Fund."
+    },
+    {
+      "name": "Puck, Feed Me, The Bulwark",
+      "kind": "organisation",
+      "said": "Newsletter and podcast first models that inspired L.A. Material."
+    }
+  ],
+  "quote": "Local news remains in crisis, as it has been now for decades.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Pursue self-sustaining revenue rather than accepting permanent subsidy.",
+    "Diversify income across subscriptions, advertising, events, merchandise and grants.",
+    "Experiment with business structures, including for-profit ones."
+  ],
+  "predictions": [
+    {
+      "text": "More local outlets will experiment with for-profit and hybrid models in 2027 .",
+      "checkable": true
+    }
+  ],
+  "tags": [
+    "local-news",
+    "funding-business-model",
+    "subscriptions"
+  ],
+  "themes": [
+    "business-models"
+  ],
+  "evidence_strength": "anecdote",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/well-see-a-for-profit-boom-in-local-news.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

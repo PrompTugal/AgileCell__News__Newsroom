@@ -3,7 +3,7 @@
   "kind": "corpus",
   "title": "Nieman Lab Predictions for Journalism 2027, mapped",
   "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "theme:ai-must-pay",
@@ -48,550 +48,794 @@
       "summary": "Pieces outside the six main themes."
     },
     {
-      "id": "ai-isnt-just-a-tool-its-a-team-sport/piece",
-      "label": "Duy Nguyen: prediction for 2027",
+      "id": "a-critical-year-for-keeping-the-opposition-honest/piece",
+      "label": "A critical year for keeping the opposition honest",
       "kind": "piece",
-      "summary": "AI work in newsrooms is a team effort: the Epstein Files Engine involved hundreds of journalists and fed dozens of stories, and ProPublica has open-sourced tools."
+      "summary": "Tofel argues Trump's dominance of US politics is beginning to end and rising forces, notably Democrats, now need scrutiny too. With genuinely open nomination contests in both parties for 2028, 2027 is a critical year for political journalism, which should apply proportionate, sceptical but not cynical scrutiny to the opposition while not easing off corruption coverage. Quote: \"Corruption has been concentrated recently in one party, and even more in one extended family.\""
+    },
+    {
+      "id": "a-watergate-moment-for-sports-journalism/piece",
+      "label": "A Watergate moment for sports journalism",
+      "kind": "piece",
+      "summary": "Moritz argues that Pablo Torre's podcast investigation into the LA Clippers, which led the NBA to suspend owner Steve Ballmer and fine the team, could do for sports journalism what Watergate did for earlier generations. What will inspire students is not the video podcast format but that the reporting held a billionaire accountable, and there is ample new ground for investigative sports work. Quote: \"A billionaire was held accountable.\""
+    },
+    {
+      "id": "a-year-of-scrappy-innovations-and-experiments/piece",
+      "label": "A year of scrappy innovations and experiments",
+      "kind": "piece",
+      "summary": "Public media stations without federal funding, along with commercial media, face instability from consolidation, AI-generated content and deteriorating platforms. Artley argues this turbulence is also a catalyst, predicting 2027 will be full of scrappy experiments, and that strong demand for trusted human-made local journalism gives cause for hope. Quote: \"But this instability is also a terrific catalyst for change.\""
+    },
+    {
+      "id": "ai-isnt-just-a-tool-its-a-team-sport/piece",
+      "label": "AI isn't just a tool. It's a team sport.",
+      "kind": "piece",
+      "summary": "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice. Citing peers worldwide, he calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms. Quote: \"AI can be a canvas for radical collaboration.\""
+    },
+    {
+      "id": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "label": "Amid the AI slop, newsrooms will embrace the weird and authentically local",
+      "kind": "piece",
+      "summary": "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on her own path to becoming the Globe's first social video journalist after a viral video, she predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards. Quote: \"It also lets viewers know that you’re human.\""
     },
     {
       "id": "another-ai-future-is-possible/piece",
-      "label": "Scott Klein: prediction for 2027",
+      "label": "Another AI future is possible",
       "kind": "piece",
-      "summary": "Licensing deals and blocking are not enough; newsrooms should run their own agents that talk to chatbots through open protocols such as A2A and MCP."
+      "summary": "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it. Quote: \"The real crisis is the power asymmetry with AI companies.\""
+    },
+    {
+      "id": "another-year-of-pretending-newsrooms-never-promised-to-diversify/piece",
+      "label": "Another year of pretending newsrooms never promised to diversify",
+      "kind": "piece",
+      "summary": "The modest diversity commitments newsrooms made after George Floyd's murder in 2020 have been quietly abandoned. Schneider argues that in 2027 leaders preoccupied with revenue and new formats will act as if those promises were never made, and that equity requires sustained investment and continued outside pressure. Quote: \"DEI is not a buzzword.\""
+    },
+    {
+      "id": "audience-development-starts-to-get-interesting/piece",
+      "label": "Audience development starts to get interesting",
+      "kind": "piece",
+      "summary": "Audience work has become dominated by tracking data, click metrics and platform referrals, while news creators now redistribute journalism in ways newsrooms cannot measure or monetise. Dooling argues that young people are not rejecting information but rejecting algorithmic news, and that audience teams should judge success by real-world community impact rather than analytics. Quote: \"Creators read newspapers, websites, and newsletters and distill complicated topics for fringe communities.\""
+    },
+    {
+      "id": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
+      "label": "Behold, a new cottage industry of journalism entrepreneurs",
+      "kind": "piece",
+      "summary": "Branch argues that newsrooms always had the expertise and ideas to build problem-solving products for their communities but lacked the money. AI has cut the cost of building, so small newsrooms can now create and license specialised tools to peers, turning journalists into small product developers by 2027. Quote: \"It was never our imagination that was the problem. It was the bottom line.\""
+    },
+    {
+      "id": "california-continues-to-be-a-bright-spot-for-local-news/piece",
+      "label": "California continues to be a bright spot for local news",
+      "kind": "piece",
+      "summary": "Amid contraction and AI disruption, California stands out because state investment funds journalism for diverse communities and pays for reporters on local issues. Truong argues that pairing such funding with business training, like the Fire Up programme, helps outlets experiment and grow, and that other states should copy California's budget priorities. Quote: \"But one beacon for local news shines bright: California.\""
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/piece",
+      "label": "Civic media becomes a field of its own",
+      "kind": "piece",
+      "summary": "The collapse of local news is one symptom of Americans disconnecting from one another and from shared civic institutions. Anand predicts 2027 will be the year civic media is recognised as a distinct field, combining journalism, democracy work and community development to rebuild civic life, much as public health and accounting emerged from adjacent fields. Quote: \"New fields are created all the time out of necessity.\""
     },
     {
       "id": "cooperation-is-the-new-competition/piece",
-      "label": "Alexandra Borchardt: prediction for 2027",
+      "label": "Cooperation is the new competition",
       "kind": "piece",
-      "summary": "Publishers will cooperate rather than compete, pooling data, because AI agents need journalism that machines can read. Quote: \"connection will likely be the new reach\""
+      "summary": "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish. Quote: \"In the AI age, connection will likely be the new reach.\""
+    },
+    {
+      "id": "corruption-reporting-roars-back-into-style/piece",
+      "label": "Corruption reporting roars back into style",
+      "kind": "piece",
+      "summary": "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting his own earlier predictions about democracy-focused coverage missed, he expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers. Quote: \"The public cares deeply about corruption.\""
+    },
+    {
+      "id": "creator-journalism-will-become-just-journalism/piece",
+      "label": "Creator journalism will become just journalism",
+      "kind": "piece",
+      "summary": "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. She hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks. Quote: \"Let's stop pretending creators are a different species of communicators.\""
+    },
+    {
+      "id": "creators-will-write-their-own-rules/piece",
+      "label": "Creators will write their own rules",
+      "kind": "piece",
+      "summary": "Platforms have long decided what content is amplified, but news creators now want to define their own standards of quality. Angwin describes creator-led efforts, including a working group of evidence-informed creators, a proposed Creator Constitution and funding disclosure experiments, aimed at distinguishing them from a wave of undisclosed paid influencer scandals. Quote: \"Today, creators are looking to own their own ethics and the narratives around them.\""
     },
     {
       "id": "dear-google-can-we-talk/piece",
-      "label": "Sumi Aggarwal: prediction for 2027",
+      "label": "Dear Google: Can we talk?",
       "kind": "piece",
-      "summary": "An open appeal to Google as the traffic it sends to publishers falls sharply."
+      "summary": "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms bending to Google's search rules, Google has prioritised AI Overviews that keep users on its own pages and cut publisher traffic sharply. Having seen Facebook do the same, publishers should stop waiting for platforms and invest in loyal, direct audiences in 2027. Quote: \"It's not us, Google. It's you.\""
+    },
+    {
+      "id": "establishment-media-will-court-the-right/piece",
+      "label": "Establishment media will court the right",
+      "kind": "piece",
+      "summary": "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, he wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed. Quote: \"Much distrust of media is downstream of partisanship\""
+    },
+    {
+      "id": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
+      "label": "Everyone will try to credential news creators in 2027. Nobody should.",
+      "kind": "piece",
+      "summary": "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. She argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges. Quote: \"Bias is allowed, but hiding it is not.\""
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "label": "Humans will wrest editorial power from platforms",
+      "kind": "piece",
+      "summary": "Kings argues that new extractive technologies have historically concentrated wealth and power and provoked uprisings, and that the AI boom is such a moment. Media owners repeating the social media playbook with AI firms will produce algorithm-pleasing products that audiences neither trust nor pay for. Against this, a worker-led wave of largely nonprofit, storytelling-driven experiments is moving editorial power back to direct human relationships. Quote: \"This is a worker-led revolution, accountable to communities across the world.\""
+    },
+    {
+      "id": "independence-needs-a-new-definition/piece",
+      "label": "Independence needs a new definition",
+      "kind": "piece",
+      "summary": "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""
+    },
+    {
+      "id": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "label": "Journalism and mass communication degrees morph into content creation and product management programs",
+      "kind": "piece",
+      "summary": "Royal predicts that media-related degrees will shift towards content creation and product management, though slowly. Content creation is a natural fit already reflected in new courses, while product management is harder, requiring coding, AI and product strategy skills. She argues for one integrated, flexible curriculum rather than new degrees for every technological shift. Quote: \"We need to craft programs that are current, flexible and adaptable.\""
     },
     {
       "id": "journalism-escapes-the-ai-subsidy-trap/piece",
-      "label": "Stale Grut: prediction for 2027",
+      "label": "Journalism escapes the AI subsidy trap",
       "kind": "piece",
-      "summary": "Today's flat-rate AI prices are subsidised; journalism should plan for metered pricing and turn to open-weight local models. Quote: \"as little as a few percent\""
+      "summary": "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. He predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration. Quote: \"Running open models on hardware inside the newsroom is key to journalistic independence.\""
+    },
+    {
+      "id": "journalism-exits-the-safe-zone/piece",
+      "label": "Journalism exits the safe zone",
+      "kind": "piece",
+      "summary": "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. She calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027. Quote: \"It means no longer staying in the safe zone.\""
+    },
+    {
+      "id": "journalism-will-confront-its-crisis-of-imagination/piece",
+      "label": "Journalism will confront its crisis of imagination",
+      "kind": "piece",
+      "summary": "Workneh argues that rising news avoidance is partly self-inflicted: a crisis-driven, negative news agenda leaves people discouraged and powerless. She predicts newsrooms will rethink where they direct editorial attention, giving more weight to responses to problems and the conditions for progress, especially as AI makes editorial judgment journalism's core value. Quote: \"So what if journalism’s crisis of audience engagement is, in part, a crisis of our own editorial imagination?\""
+    },
+    {
+      "id": "journalism-will-rebuild-the-apprenticeship-ladder/piece",
+      "label": "Journalism will rebuild the apprenticeship ladder",
+      "kind": "piece",
+      "summary": "Lowe argues that AI now completes routine tasks like archive and records searches in moments, freeing time but removing the learning those tasks once carried, such as patience, verification and news judgement. With fewer editors and coaches and rising expectations of young journalists, she predicts 2027's debate will move from whether trainees use AI to how mentorship and experience are preserved, and calls for a new apprenticeship pathway rather than a rebuilt old one. Quote: \"We don’t need to recreate the old ladder.\""
+    },
+    {
+      "id": "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/piece",
+      "label": "Journalists team up with responsible AI talent to co-author AI's next chapter",
+      "kind": "piece",
+      "summary": "Kolawole predicts that by December 2027 former journalists will partner with laid-off responsible AI engineers to found a new wave of user-centred AI companies focused on safety, usefulness, user control and sustainable profit. Both newsrooms and tech firms are shedding trust experts, and pairing journalists' content trust skills with engineers' product trust skills creates value, though funding will be hard. Quote: \"An unaffordable luxury in one segment of an industry spells opportunity in another.\""
+    },
+    {
+      "id": "journalists-will-have-to-prove-theyre-human/piece",
+      "label": "Journalists will have to prove they're human",
+      "kind": "piece",
+      "summary": "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story. Quote: \"Audiences will want to know that there is an actual person behind the words.\""
+    },
+    {
+      "id": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "label": "Let journalism play. We’re allowed to enjoy this.",
+      "kind": "piece",
+      "summary": "After years of survival mode driven by attacks on immigrants, Félix argues journalism should rediscover play: prototyping, failing quickly and enjoying storytelling. Play needs explicit time, budget and permission from leaders, and should extend to collaboration, curiosity and rest rather than being measured only by output. Quote: \"Play can make failing hurt a little less.\""
+    },
+    {
+      "id": "local-news-funding-builds-learning-in/piece",
+      "label": "Local news funding builds learning in",
+      "kind": "piece",
+      "summary": "Darr argues that local news produces wide civic benefits, from crowdfunding success to lower loneliness and fairer mortgage lending, that clicks and pageviews cannot capture. As funders and policymakers increasingly treat local news as civic infrastructure, they will want evidence of civic return. He urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms. Quote: \"Randomization, when feasible, is the gold standard.\""
+    },
+    {
+      "id": "local-news-funding-goes-local/piece",
+      "label": "Local news funding goes…local",
+      "kind": "piece",
+      "summary": "Anglin argues that support for local news is broadening from national foundations to local donors, with Press Forward chapters across 50 regions and states pooling money for newsrooms. She predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity. Quote: \"Your newsroom's next funder could be your neighbor.\""
     },
     {
       "id": "local-news-learns-to-finish-the-job/piece",
-      "label": "Nina Ignaczak: prediction for 2027",
+      "label": "Local news learns to finish the job",
       "kind": "piece",
-      "summary": "Local news will finish the job by acting as civic pathway providers."
+      "summary": "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on her planning background and Tom Rosenstiel's argument that journalism should help people improve communities, she predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox. Quote: \"Journalism has a last-mile problem.\""
+    },
+    {
+      "id": "local-will-really-mean-local/piece",
+      "label": "\"Local\" will really mean local",
+      "kind": "piece",
+      "summary": "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide outlets often cover only the capital and serve political or advertising interests rather than residents. Truly local coverage must start with listening to communities about the problems they want solved, and she expects demand for genuinely local news to grow in 2027. Quote: \"We have to shut up and listen.\""
+    },
+    {
+      "id": "make-another-bet-on-visual-journalism/piece",
+      "label": "Make another bet on visual journalism",
+      "kind": "piece",
+      "summary": "Adegoke argues that visual journalism has grown more slowly than expected, but audiences are now there and AI-made cheap content makes credibility and memorability more valuable. Visuals built on original reporting and proprietary data should be central to reporting, helping explain what text cannot and rebuild trust by showing how journalists know what they report. Quote: \"Visual journalism is not just about making journalism easier to consume.\""
+    },
+    {
+      "id": "media-companies-move-past-storytelling-to-the-next-level-closeness/piece",
+      "label": "Media companies move past \"storytelling\" to the next level: closeness",
+      "kind": "piece",
+      "summary": "Gendron argues that while brands and newsrooms have embraced storytelling, stories are no longer scarce; closeness through direct, ongoing conversation with audiences is. Creator roles and comment sections have not delivered it, but community infrastructure such as Substack Chat has, and media firms that treat audiences as peers will prove more resilient. Quote: \"While storytelling isn't scarce, closeness is.\""
+    },
+    {
+      "id": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
+      "label": "Media companies will realize podcasting's purpose is still to get people to listen",
+      "kind": "piece",
+      "summary": "As podcasting has shifted towards video, the industry has split between video advocates and audio purists. Nuzum argues both miss the point: the purpose is to get people to listen, which he frames as an attentive state of mind rather than a medium, and video is useful only when it deepens that connection. Quote: \"Listening isn’t an audio experience; listening is a state of mind.\""
+    },
+    {
+      "id": "my-inbox-will-be-lousy-with-ai-products-i-dont-want/piece",
+      "label": "My inbox will be lousy with AI products I don’t want",
+      "kind": "piece",
+      "summary": "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do. Quote: \"Instead of chasing scale, smart publishers will prioritize deepening relationships with their communities and audiences.\""
     },
     {
       "id": "news-organizations-will-finally-understand-the-value-of-what-they-produce/piece",
-      "label": "Sonali Verma: prediction for 2027",
+      "label": "News organizations will finally understand the value of what they produce",
       "kind": "piece",
-      "summary": "News organisations will come to value what they produce; the problem is focus, not money. Quote: \"News doesn't have a finance problem, it has a focus problem.\""
+      "summary": "Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. She predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide. Quote: \"2027 will bring more examples like this and help us build sustainable news businesses.\""
+    },
+    {
+      "id": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "label": "News orgs find new ways to get more doers",
+      "kind": "piece",
+      "summary": "Good ideas in news organisations stall because stretched staff lack capacity to test them. Myers predicts that in 2027 newsrooms will bring in embedded, hands-on doers, fractional, temporary or shared across organisations, who build systems and test products before permanent commitment, supported by new forms of catalytic capital. Quote: \"Coaching imparts a method; consultants advise on a project.\""
     },
     {
       "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
-      "label": "Karina Montoya: prediction for 2027",
+      "label": "News orgs steer AI development away from Big Tech's capture",
       "kind": "piece",
-      "summary": "News organisations can steer AI away from big tech capture, pointing to regulatory action such as the CMA's obligations on Google, CADE, an injunction in Norway and Meta pausing its terms."
+      "summary": "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and she urges the industry not to be divided by Big Tech's familiar tactics. Quote: \"Its recipe is to sow discord and exploit rivalries.\""
+    },
+    {
+      "id": "news-orgs-will-think-about-how-to-not-get-bricked/piece",
+      "label": "News orgs will think about how to not get Bricked",
+      "kind": "piece",
+      "summary": "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. She argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives. Quote: \"Every minute that people spend consuming our journalism must feel worthwhile.\""
     },
     {
       "id": "newsroom-ai-agents-should-help-people-talk-about-the-news/piece",
-      "label": "Robin Kwong: prediction for 2027",
+      "label": "Newsroom AI agents should help people talk about the news",
       "kind": "piece",
-      "summary": "Newsroom agents should work proactively in community forums to help people discuss the news, drawing on the history of the Farm Radio Forum."
+      "summary": "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. He predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre. Quote: \"We create products for news to be consumed, rather than socialized and passed on.\""
+    },
+    {
+      "id": "newsrooms-bad-romance-with-prediction-markets/piece",
+      "label": "Newsrooms' bad romance with prediction markets",
+      "kind": "piece",
+      "summary": "Usher argues that news organisations' 2026 partnerships with prediction markets such as Kalshi and Polymarket repeat a familiar pattern of courting tech firms for reach and revenue, then being discarded once those firms have gained legitimacy. The deals lend credibility to companies with questionable ties and practices while giving newsrooms modest income, and they risk eroding public trust further. Quote: \"People lie with money all the time, and news organizations should stop being duped.\""
+    },
+    {
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "label": "Newsrooms bridge the gap between “good enough” and an answer users can trust",
+      "kind": "piece",
+      "summary": "People increasingly start with LLMs or social feeds, getting answers that are good enough for straightforward questions but unreliable for high-stakes local decisions. Zirulnick predicts some local newsrooms in 2027 will stop acting as the first stop for information and become the trusted second stop, where people verify what they have heard. Quote: \"Notice where they didn’t go: to a journalist.\""
+    },
+    {
+      "id": "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/piece",
+      "label": "Newsrooms stop accepting generative AI as the solution to the industry's problems",
+      "kind": "piece",
+      "summary": "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. He predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix. Quote: \"Publishers should be experimenting as much as possible.\""
     },
     {
       "id": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
-      "label": "Aimee Rinehart: prediction for 2027",
+      "label": "Newsrooms will choose open AI models that do less",
       "kind": "piece",
-      "summary": "Newsrooms will choose open, smaller AI models that do less but run locally and cost less. Quote: \"your information never has to leave the building\""
+      "summary": "Rinehart predicts that by 2027 even small newsrooms will test open-source models, some running them locally, driven chiefly by cost pressure from finance departments. Narrower, customised models stabilise output and spending, keep data in-house and avoid vendor lock-in, and newsrooms are already favouring tools with fewer, approved functions. Quote: \"If you’re running a model locally, your information never has to leave the building.\""
+    },
+    {
+      "id": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
+      "label": "Newsrooms will go offline to AI-proof their audience strategy",
+      "kind": "piece",
+      "summary": "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. She surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix. Quote: \"Sometimes, all it takes is an experiment.\""
     },
     {
       "id": "newsrooms-will-plan-tools-the-way-they-plan-content/piece",
-      "label": "Dmitry Shishkin: prediction for 2027",
+      "label": "Newsrooms will plan tools the way they plan content",
       "kind": "piece",
-      "summary": "Newsrooms will plan their tools in the way they plan content."
+      "summary": "Shishkin predicts newsrooms will add services and tools as a third pillar alongside commodity and original reporting, building on the trust they have earned in each topic. Tools should be planned on a regular calendar like content, after user-needs strategy, taxonomy and data are sorted, with audience participation making them hard to copy. Quote: \"Creativity multiplied by helpfulness equals media’s indispensability.\""
+    },
+    {
+      "id": "newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/piece",
+      "label": "Newsrooms will use simulation intelligence to predict audience behavior",
+      "kind": "piece",
+      "summary": "Mehta argues that 'simulation intelligence', using digital twins of people run many times to estimate responses, is a more useful frame than superintelligence. Drawing on its history in physics, economics and robotics, he predicts newsrooms will adopt LLM-based simulations to model audience responses, while warning that changing conditions limit such predictions. Quote: \"newsrooms will warm up to audience response modeling using predictive simulations.\""
     },
     {
       "id": "now-we-will-all-build/piece",
-      "label": "Burt Herman: prediction for 2027",
+      "label": "Now we will all build",
       "kind": "piece",
-      "summary": "Journalists will all build their own tools, and builders take on maintenance, security and bots."
+      "summary": "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight. Quote: \"Coding agents are generally good at helping people think of potential edge cases\""
     },
     {
       "id": "own-the-immaculate-bit/piece",
-      "label": "Matt Karolian: prediction for 2027",
+      "label": "Own the immaculate bit",
       "kind": "piece",
-      "summary": "The first digital record of an event is scarce and valuable; publishers will become information companies that license knowledge graphs to enterprises."
+      "summary": "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. He predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs. Quote: \"Nobody else makes immaculate bits at our scale.\""
+    },
+    {
+      "id": "partisan-media-will-compete-to-narrate-american-discontent/piece",
+      "label": "Partisan media will compete to narrate American discontent",
+      "kind": "piece",
+      "summary": "Nadler argues that after the 2026 midterms American discontent is widespread but politically unformed, and voters are dealigning rather than simply polarising. As traditional political homes such as local news, unions and churches erode, online political voices fill the gap, and partisan media on both sides will fight to give that discontent meaning. Progressives have momentum, but the Right's media power is underestimated. Quote: \"Trust in institutions will remain low and cynicism high.\""
+    },
+    {
+      "id": "public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/piece",
+      "label": "Public media and nonprofit news outlets will increase their partnerships",
+      "kind": "piece",
+      "summary": "Nonprofit newsrooms and public media already collaborate heavily on editorial work, sharing a strong mission alignment. Rundlet predicts that 2027 will bring a broader definition of public media and deeper strategic partnerships beyond editorial, including mergers, joint fundraising and policy coalitions, with legacy public media treating nonprofits as equals. Quote: \"2027 is the year we’ll see a more expansive definition of who counts as public media.\""
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "label": "Publishers build a creator army to defend their subs business",
+      "kind": "piece",
+      "summary": "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition. Quote: \"The reality is that the days of free attention are waning\""
     },
     {
       "id": "publishers-will-start-seeing-bots-as-customers/piece",
-      "label": "Pete Pachal: prediction for 2027",
+      "label": "Publishers will start seeing bots as customers",
       "kind": "piece",
-      "summary": "Publishers will treat AI bots as paying customers, because AI summaries cut click-through and bot traffic is climbing fast relative to human visits. Quote: \"you can't take AI visibility to the bank and cash it\""
+      "summary": "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms. Quote: \"AI isn’t a threat. It’s simply how people consume information today.\""
     },
     {
       "id": "reality-bites/piece",
-      "label": "Ole Reissmann: prediction for 2027",
+      "label": "Reality bites",
       "kind": "piece",
-      "summary": "Personal agents will push explainers to people, so publishers need to get into the AI layer. Quote: \"AI layer\""
+      "summary": "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly. Quote: \"AI has become pretty good at some of the things journalists do.\""
+    },
+    {
+      "id": "regional-ai-powers-on-the-rise/piece",
+      "label": "Regional AI powers on the rise",
+      "kind": "piece",
+      "summary": "Kung argues that AI is becoming a political and economic weapon, pushing nations towards domestic technologies. He predicts this regional tribalism will slow journalists' adoption of useful AI tools and hinder cross-border sharing, and calls for an equitable global approach to AI adoption in news. Quote: \"AI is being positioned as a political and economic weapon.\""
+    },
+    {
+      "id": "shattered-is-a-choice/piece",
+      "label": "Shattered is a choice",
+      "kind": "piece",
+      "summary": "Revisiting his bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech. Media owners who complied early with the administration will not become defenders of journalism, so journalists and independent institutions must band together and refuse to treat the damage as permanent. Quote: \"Bad actors have spent two years shattering norms.\""
+    },
+    {
+      "id": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/piece",
+      "label": "Social media is in the media business, so why isn't the media in the social media business?",
+      "kind": "piece",
+      "summary": "News organisations surrendered distribution to platforms that later turned against them, while AI search answers now drain traffic. Belton argues publishers should stop waiting for platforms or government and jointly build a link-friendly, news-centred social network run by an independent nonprofit, giving the industry back control over how audiences find its work. Quote: \"No one is coming to save us.\""
+    },
+    {
+      "id": "something-wild-needs-to-happen/piece",
+      "label": "Something wild needs to happen",
+      "kind": "piece",
+      "summary": "Chan argues that journalism's slow, tradition-bound habits mean new ideas go unfunded while AI races ahead, so newsrooms default to cost cutting rather than learning what audiences need. She calls on wealthy tech figures to pool multiyear, risk-tolerant funding for audience-led experiments, pointing to outlets that grew by serving community needs. Quote: \"Journalism has never had that kind of risk capital (or tolerance).\""
     },
     {
       "id": "stronger-together-with-a-people-first-internet/piece",
-      "label": "Bernadette Meehan: prediction for 2027",
+      "label": "Stronger together with a people-first internet",
       "kind": "piece",
-      "summary": "Calls for shared standards on attribution, consent and compensation for a people-first internet."
+      "summary": "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. She predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one. Quote: \"The promise of artificial intelligence should be to make human-produced knowledge more valuable, not less.\""
     },
     {
       "id": "subscriptions-in-a-world-of-agents/piece",
-      "label": "M. Scott Havens: prediction for 2027",
+      "label": "Subscriptions in a world of agents",
       "kind": "piece",
-      "summary": "Agents will act for readers through MCP, and subscriptions will have to work in that world."
+      "summary": "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""
     },
     {
-      "id": "tbc-adair/piece",
-      "label": "Adair: prediction for 2027",
+      "id": "subscriptions-stop-being-about-access/piece",
+      "label": "Subscriptions stop being about access",
       "kind": "piece",
-      "summary": "Adair: prediction for 2027"
+      "summary": "White argues that news subscriptions have been sold nearly entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. She expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers. Quote: \"Subscription is one-way and built for volume, while membership is two-way\""
     },
     {
-      "id": "tbc-adegoke/piece",
-      "label": "Yinka Adegoke: prediction for 2027",
+      "id": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "label": "The backlash against AI slop is just getting started",
       "kind": "piece",
-      "summary": "Visual evidence will help rebuild trust."
-    },
-    {
-      "id": "tbc-allison/piece",
-      "label": "Allison: prediction for 2027",
-      "kind": "piece",
-      "summary": "Allison: prediction for 2027"
-    },
-    {
-      "id": "tbc-anand/piece",
-      "label": "Anika Anand: prediction for 2027",
-      "kind": "piece",
-      "summary": "Civic media will become a field of its own."
-    },
-    {
-      "id": "tbc-anglin/piece",
-      "label": "Dale Anglin: prediction for 2027",
-      "kind": "piece",
-      "summary": "Dale Anglin: prediction for 2027"
-    },
-    {
-      "id": "tbc-angwin/piece",
-      "label": "Julia Angwin: prediction for 2027",
-      "kind": "piece",
-      "summary": "Julia Angwin: prediction for 2027"
-    },
-    {
-      "id": "tbc-artley/piece",
-      "label": "Meredith Artley: prediction for 2027",
-      "kind": "piece",
-      "summary": "Meredith Artley: prediction for 2027"
-    },
-    {
-      "id": "tbc-beckett/piece",
-      "label": "Charlie Beckett: prediction for 2027",
-      "kind": "piece",
-      "summary": "AI will move into revenue-raising, and newsrooms should build human-centred services that compete with agentic AI. Quote: \"revenue-raising\""
-    },
-    {
-      "id": "tbc-belton/piece",
-      "label": "Danielle Belton: prediction for 2027",
-      "kind": "piece",
-      "summary": "Publishers will jointly build a nonprofit social network that keeps bots out."
-    },
-    {
-      "id": "tbc-brown/piece",
-      "label": "Tracy Brown: prediction for 2027",
-      "kind": "piece",
-      "summary": "Tracy Brown: prediction for 2027"
-    },
-    {
-      "id": "tbc-chan/piece",
-      "label": "Chan: prediction for 2027",
-      "kind": "piece",
-      "summary": "Chan: prediction for 2027"
-    },
-    {
-      "id": "tbc-chittal/piece",
-      "label": "Chittal: prediction for 2027",
-      "kind": "piece",
-      "summary": "Chittal: prediction for 2027"
-    },
-    {
-      "id": "tbc-darr/piece",
-      "label": "Darr: prediction for 2027",
-      "kind": "piece",
-      "summary": "Darr: prediction for 2027"
-    },
-    {
-      "id": "tbc-deutsch/piece",
-      "label": "Deutsch: prediction for 2027",
-      "kind": "piece",
-      "summary": "Deutsch: prediction for 2027"
-    },
-    {
-      "id": "tbc-donohue/piece",
-      "label": "Donohue: prediction for 2027",
-      "kind": "piece",
-      "summary": "Donohue: prediction for 2027"
-    },
-    {
-      "id": "tbc-dooling/piece",
-      "label": "Annemarie Dooling: prediction for 2027",
-      "kind": "piece",
-      "summary": "Annemarie Dooling: prediction for 2027"
-    },
-    {
-      "id": "tbc-felix/piece",
-      "label": "Felix: prediction for 2027",
-      "kind": "piece",
-      "summary": "Felix: prediction for 2027"
-    },
-    {
-      "id": "tbc-gendron/piece",
-      "label": "Gendron: prediction for 2027",
-      "kind": "piece",
-      "summary": "Gendron: prediction for 2027"
-    },
-    {
-      "id": "tbc-glickhouse/piece",
-      "label": "Rachel Glickhouse: prediction for 2027",
-      "kind": "piece",
-      "summary": "Rachel Glickhouse: prediction for 2027"
-    },
-    {
-      "id": "tbc-green/piece",
-      "label": "Melanie Green: prediction for 2027",
-      "kind": "piece",
-      "summary": "Melanie Green: prediction for 2027"
-    },
-    {
-      "id": "tbc-headlee/piece",
-      "label": "Headlee: prediction for 2027",
-      "kind": "piece",
-      "summary": "Headlee: prediction for 2027"
-    },
-    {
-      "id": "tbc-hoffman/piece",
-      "label": "Kerri Hoffman: prediction for 2027",
-      "kind": "piece",
-      "summary": "Kerri Hoffman: prediction for 2027"
-    },
-    {
-      "id": "tbc-holcomb/piece",
-      "label": "Holcomb: prediction for 2027",
-      "kind": "piece",
-      "summary": "Holcomb: prediction for 2027"
-    },
-    {
-      "id": "tbc-johns/piece",
-      "label": "Johns: prediction for 2027",
-      "kind": "piece",
-      "summary": "Johns: prediction for 2027"
-    },
-    {
-      "id": "tbc-johnson/piece",
-      "label": "Johnson: prediction for 2027",
-      "kind": "piece",
-      "summary": "Johnson: prediction for 2027"
-    },
-    {
-      "id": "tbc-kahn/piece",
-      "label": "Gretel Kahn: prediction for 2027",
-      "kind": "piece",
-      "summary": "Journalists will have to show that they are human."
-    },
-    {
-      "id": "tbc-kellett/piece",
-      "label": "Ryan Kellett: prediction for 2027",
-      "kind": "piece",
-      "summary": "Publishers will build armies of creators on revenue shares."
-    },
-    {
-      "id": "tbc-kelly-nelson/piece",
-      "label": "Liz Kelly Nelson: prediction for 2027",
-      "kind": "piece",
-      "summary": "Liz Kelly Nelson: prediction for 2027"
-    },
-    {
-      "id": "tbc-kings/piece",
-      "label": "Sipho Kings: prediction for 2027",
-      "kind": "piece",
-      "summary": "Journalism should be worker-led and independent of platforms; the piece criticises Anthropic."
-    },
-    {
-      "id": "tbc-knobel/piece",
-      "label": "Lance Knobel: prediction for 2027",
-      "kind": "piece",
-      "summary": "A proximity paradox: people value local news but find local information hard to get."
-    },
-    {
-      "id": "tbc-kodner/piece",
-      "label": "Lior Kodner: prediction for 2027",
-      "kind": "piece",
-      "summary": "Unbundled, paid newsletters can find payers quickly, and people pay for more than news."
-    },
-    {
-      "id": "tbc-kolawole/piece",
-      "label": "Emi Kolawole: prediction for 2027",
-      "kind": "piece",
-      "summary": "Journalists will co-found companies building responsible AI."
-    },
-    {
-      "id": "tbc-krewson/piece",
-      "label": "Chris Krewson: prediction for 2027",
-      "kind": "piece",
-      "summary": "Chris Krewson: prediction for 2027"
-    },
-    {
-      "id": "tbc-kung/piece",
-      "label": "Ernest Kung: prediction for 2027",
-      "kind": "piece",
-      "summary": "AI use will split along regional, tribal lines."
-    },
-    {
-      "id": "tbc-ladd/piece",
-      "label": "Ladd: prediction for 2027",
-      "kind": "piece",
-      "summary": "Ladd: prediction for 2027"
-    },
-    {
-      "id": "tbc-lobdell/piece",
-      "label": "Rachel Lobdell: prediction for 2027",
-      "kind": "piece",
-      "summary": "Rachel Lobdell: prediction for 2027"
-    },
-    {
-      "id": "tbc-lowe/piece",
-      "label": "Lowe: prediction for 2027",
-      "kind": "piece",
-      "summary": "Lowe: prediction for 2027"
-    },
-    {
-      "id": "tbc-mader/piece",
-      "label": "Christiaan Mader: prediction for 2027",
-      "kind": "piece",
-      "summary": "AI products will disappoint. Quote: \"janky and underwhelming\""
-    },
-    {
-      "id": "tbc-mayer/piece",
-      "label": "Joy Mayer: prediction for 2027",
-      "kind": "piece",
-      "summary": "Joy Mayer: prediction for 2027"
-    },
-    {
-      "id": "tbc-mehta/piece",
-      "label": "Swapneel Mehta: prediction for 2027",
-      "kind": "piece",
-      "summary": "Newsrooms will use simulation and digital twins of their audiences."
-    },
-    {
-      "id": "tbc-mintz/piece",
-      "label": "Sam Mintz: prediction for 2027",
-      "kind": "piece",
-      "summary": "AI detectors will become a routine part of the work."
-    },
-    {
-      "id": "tbc-moritz/piece",
-      "label": "Moritz: prediction for 2027",
-      "kind": "piece",
-      "summary": "Moritz: prediction for 2027"
-    },
-    {
-      "id": "tbc-myers/piece",
-      "label": "Kate Myers: prediction for 2027",
-      "kind": "piece",
-      "summary": "Newsrooms will have in-house doers, possibly fractional or shared between organisations."
-    },
-    {
-      "id": "tbc-nadler/piece",
-      "label": "Nadler: prediction for 2027",
-      "kind": "piece",
-      "summary": "Nadler: prediction for 2027"
-    },
-    {
-      "id": "tbc-nash/piece",
-      "label": "Amalie Nash: prediction for 2027",
-      "kind": "piece",
-      "summary": "Local news is becoming investable."
-    },
-    {
-      "id": "tbc-nuzum/piece",
-      "label": "Nuzum: prediction for 2027",
-      "kind": "piece",
-      "summary": "Nuzum: prediction for 2027"
-    },
-    {
-      "id": "tbc-pressman/piece",
-      "label": "Pressman: prediction for 2027",
-      "kind": "piece",
-      "summary": "Pressman: prediction for 2027"
-    },
-    {
-      "id": "tbc-rajagopalan/piece",
-      "label": "Rajagopalan: prediction for 2027",
-      "kind": "piece",
-      "summary": "Rajagopalan: prediction for 2027"
-    },
-    {
-      "id": "tbc-ralston/piece",
-      "label": "Jon Ralston: prediction for 2027",
-      "kind": "piece",
-      "summary": "The culture of seeking validation will get worse."
-    },
-    {
-      "id": "tbc-rispoli/piece",
-      "label": "Mike Rispoli: prediction for 2027",
-      "kind": "piece",
-      "summary": "Mike Rispoli: prediction for 2027"
-    },
-    {
-      "id": "tbc-royal/piece",
-      "label": "Cindy Royal: prediction for 2027",
-      "kind": "piece",
-      "summary": "Journalism school degrees will shift towards content creation and product management."
-    },
-    {
-      "id": "tbc-rudd/piece",
-      "label": "Annie Rudd: prediction for 2027",
-      "kind": "piece",
-      "summary": "AI-made infographics mislead, so hand-drawn graphics will return."
-    },
-    {
-      "id": "tbc-rundlet/piece",
-      "label": "Karen Rundlet: prediction for 2027",
-      "kind": "piece",
-      "summary": "Karen Rundlet: prediction for 2027"
-    },
-    {
-      "id": "tbc-ryckman/piece",
-      "label": "Larry Ryckman: prediction for 2027",
-      "kind": "piece",
-      "summary": "Larry Ryckman: prediction for 2027"
-    },
-    {
-      "id": "tbc-salanga/piece",
-      "label": "James Salanga: prediction for 2027",
-      "kind": "piece",
-      "summary": "Newsrooms need an ethical wall and should disclose grants and deal money from AI companies."
-    },
-    {
-      "id": "tbc-schneider/piece",
-      "label": "Schneider: prediction for 2027",
-      "kind": "piece",
-      "summary": "Schneider: prediction for 2027"
-    },
-    {
-      "id": "tbc-smith-galer/piece",
-      "label": "Smith Galer: prediction for 2027",
-      "kind": "piece",
-      "summary": "Smith Galer: prediction for 2027"
-    },
-    {
-      "id": "tbc-sweeney/piece",
-      "label": "Emily Sweeney: prediction for 2027",
-      "kind": "piece",
-      "summary": "Emily Sweeney: prediction for 2027"
-    },
-    {
-      "id": "tbc-tofel/piece",
-      "label": "Tofel: prediction for 2027",
-      "kind": "piece",
-      "summary": "Tofel: prediction for 2027"
-    },
-    {
-      "id": "tbc-toff/piece",
-      "label": "Benjamin Toff: prediction for 2027",
-      "kind": "piece",
-      "summary": "Benjamin Toff: prediction for 2027"
-    },
-    {
-      "id": "tbc-trielli/piece",
-      "label": "Daniel Trielli: prediction for 2027",
-      "kind": "piece",
-      "summary": "Readers will expect to have a conversation with the news."
-    },
-    {
-      "id": "tbc-truong/piece",
-      "label": "Truong: prediction for 2027",
-      "kind": "piece",
-      "summary": "Truong: prediction for 2027"
-    },
-    {
-      "id": "tbc-turner-wick/piece",
-      "label": "Julia Turner / Julia Wick: prediction for 2027",
-      "kind": "piece",
-      "summary": "For-profit local news can work."
-    },
-    {
-      "id": "tbc-usher/piece",
-      "label": "Usher: prediction for 2027",
-      "kind": "piece",
-      "summary": "Usher: prediction for 2027"
-    },
-    {
-      "id": "tbc-werkmeister/piece",
-      "label": "Tristan Werkmeister: prediction for 2027",
-      "kind": "piece",
-      "summary": "Tristan Werkmeister: prediction for 2027"
-    },
-    {
-      "id": "tbc-white/piece",
-      "label": "Madeleine White: prediction for 2027",
-      "kind": "piece",
-      "summary": "Paywalls are framed around access; micropayments and membership offer other routes."
-    },
-    {
-      "id": "tbc-woods-branch/piece",
-      "label": "Ashley Woods Branch: prediction for 2027",
-      "kind": "piece",
-      "summary": "A new cottage industry of newsroom-built tools could earn revenue, shown by the Civic Action Toolbox. Quote: \"Claude does a lot of heavy lifting\""
-    },
-    {
-      "id": "tbc-workneh/piece",
-      "label": "Lilly Workneh: prediction for 2027",
-      "kind": "piece",
-      "summary": "News avoidance keeps rising."
-    },
-    {
-      "id": "tbc-zamora/piece",
-      "label": "Zamora: prediction for 2027",
-      "kind": "piece",
-      "summary": "Zamora: prediction for 2027"
-    },
-    {
-      "id": "tbc-zirulnick/piece",
-      "label": "Ariel Zirulnick: prediction for 2027",
-      "kind": "piece",
-      "summary": "Newsrooms should be the second stop where people go to check what a chatbot told them. Quote: \"second stop\""
+      "summary": "Green makes two predictions: public backlash against low-quality AI content will persist even as the technology improves, creating demand for authentic, community-building local journalism; and journalism, higher education and funders will form new partnerships supporting local reporting and young people. Both rest on people's enduring need for human connection and meaning. Quote: \"Even amid the tidal wave of AI-generated content, people still value the human element.\""
     },
     {
       "id": "the-builder-journalist-is-the-new-creator-journalist/piece",
-      "label": "Jaemark Tordecilla: prediction for 2027",
+      "label": "The builder-journalist is the new creator-journalist",
       "kind": "piece",
-      "summary": "The builder-journalist is becoming what the creator-journalist was."
+      "summary": "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators. Quote: \"We’ve always had builders inside the newsroom.\""
+    },
+    {
+      "id": "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/piece",
+      "label": "The Covid-cautious lesbian bar story shows where local news is headed",
+      "kind": "piece",
+      "summary": "Wick holds up a Boston Globe feature about a western Massachusetts bar's pandemic masking dispute as proof that delightful, specific local storytelling can pay off commercially. She predicts more local outlets in 2027 will pair accountability reporting with vivid storytelling and humour. Quote: \"Still, it can sometimes feel like all vegetables and no dessert.\""
+    },
+    {
+      "id": "the-future-of-data-visualization-is-hand-drawn/piece",
+      "label": "The future of data visualization is hand-drawn",
+      "kind": "piece",
+      "summary": "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially oriented form, as audiences tire of misleading AI visuals and distrust claims of objectivity. Pointing to Mona Chalabi's appointment as New York City's first public artist-in-residence and to W.E.B. Du Bois's hand-drawn data portraits, she frames this as a return to earlier practice. Quote: \"Most infographics we encounter today feel a bit like the place where humanness and truth go to die.\""
+    },
+    {
+      "id": "the-future-of-news-is-funnier/piece",
+      "label": "The future of news is funnier",
+      "kind": "piece",
+      "summary": "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must rethink delivery, and predicts that in 2027 more will use humour deliberately to build readership and loyalty. Drawing on satire's long history and Poynter's own meme experience, she says humour attracts people who would scroll past news and can speak truth to power. Quote: \"Humor offers audiences and journalists catharsis, and also connection.\""
+    },
+    {
+      "id": "the-next-j-school-class-already-has-millions-of-followers/piece",
+      "label": "The next j-school class already has millions of followers",
+      "kind": "piece",
+      "summary": "Werkmeister observes that more journalism students already run their own content channels, so 2027 cohorts will collectively command far bigger followings than before. He argues schools should build one-to-one creator coaching into traditional degrees rather than spin off separate programmes, since journalism training still offers story skills, ethics and a trust signal. The line between content and journalism now depends on the individual post, not on credentials. Quote: \"Creators can cross that journalism line from one post to the next.\""
+    },
+    {
+      "id": "the-podcast-industry-stops-arguing-with-the-future/piece",
+      "label": "The podcast industry stops arguing with the future",
+      "kind": "piece",
+      "summary": "Reflecting on the 2026 Resonate Podcast Festival, Deutsch argues that fears about AI, video and clips need not make podcasting less human or less audio-centred. Video improves accessibility and reach, AI recommendations and video metadata aid discovery, and ethically used AI tools free time for creativity, so podcasters who embrace these changes will succeed in 2027. Quote: \"So long as editorial guardrails are enacted, AI won’t replace human creativity.\""
+    },
+    {
+      "id": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "label": "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it",
+      "kind": "piece",
+      "summary": "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI. Quote: \"The real battle is not to keep the AI tech out of newsrooms.\""
     },
     {
       "id": "the-year-ai-upends-the-natural-order/piece",
-      "label": "Gina Chua: prediction for 2027",
+      "label": "The year AI upends the natural order",
       "kind": "piece",
-      "summary": "AI will upend the established order in news, with Semafor's bots reading the news budget and agentic newsrooms such as Mizal."
+      "summary": "Chua argues that while attention has focused on the rapid release cycle of AI capabilities, AI has already been quietly overturning established structures, and 2027 is when this becomes visible. Cheap AI changes who gets hacked, moves misinformation upstream into AI systems, makes preliminary investigation of anyone nearly free and shifts audiences from attention to intent. Transformative uses will arrive far faster than with past technologies, so newsrooms need broader imagination. Quote: \"2027 will be the year when the rules change.\""
+    },
+    {
+      "id": "the-year-of-public-medias-revival/piece",
+      "label": "The year of public media's revival",
+      "kind": "piece",
+      "summary": "After the closure of the Corporation for Public Broadcasting, Rispoli argues the moment calls not for restoration but for reinventing public media for a post-broadcast era. He predicts 2027 will begin a revival built on an alliance between public media and a growing civic media field, linking state funding campaigns to federal action. Quote: \"In 2027, this possibility will begin turning into reality.\""
+    },
+    {
+      "id": "the-year-that-local-news-becomes-an-investable-asset/piece",
+      "label": "The year that local news becomes an investable asset",
+      "kind": "piece",
+      "summary": "Local news is widely seen as a poor investment after decades of decline, leaving outlets with few ways to raise growth capital. Nash argues that impact investment tools beyond grants, such as Knight's forgivable loan to Indiegraf, its stake in Village Media and the Local News Impact Investment Fund, are beginning to reframe local news as worth investing in, with returns recycled into more newsrooms. Quote: \"Philanthropy alone can’t address the local news crisis.\""
+    },
+    {
+      "id": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/piece",
+      "label": "The year we learn to stop worrying and love audience capture",
+      "kind": "piece",
+      "summary": "Journalists have long feared that pandering to audiences undermines independent news judgment, a worry now labelled audience capture. Pressman argues the concern is old, that subscription fatigue and niche media make audience responsiveness unavoidable, and that knowing and serving the audience should be seen as adaptation rather than capitulation. Quote: \"Knowing what your audience wants and trying to give it to them isn't a bad thing.\""
+    },
+    {
+      "id": "to-survive-ai-newsrooms-build-community-offline/piece",
+      "label": "To survive AI, newsrooms build community offline",
+      "kind": "piece",
+      "summary": "As AI summaries erode search traffic, newsrooms must focus on what AI cannot do: explaining why and how things happen, taking readers to the scene and meeting people face to face. Ryckman predicts The Colorado Sun and other newsrooms will be far more visible in person in 2027, building real community where readers help set the agenda. Quote: \"That's not something AI can take away from us.\""
+    },
+    {
+      "id": "transparency-goes-mainstream/piece",
+      "label": "Transparency goes mainstream",
+      "kind": "piece",
+      "summary": "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. She sees creator standards moving from neutrality towards transparency about bias. Quote: \"Creators have an audience that decides, post by post, whether to keep believing them.\""
+    },
+    {
+      "id": "validation-culture-gets-worse/piece",
+      "label": "Validation culture gets worse",
+      "kind": "piece",
+      "summary": "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. He predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans. Quote: \"Anyone with an IP address these days can claim to be a journalist.\""
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "label": "We can't keep trying to reach audiences where they are",
+      "kind": "piece",
+      "summary": "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come. Quote: \"And if we build it, the audience will come.\""
+    },
+    {
+      "id": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
+      "label": "We'll adapt to an audience that is unlearning how to read",
+      "kind": "piece",
+      "summary": "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but he cautions against simply satisfying readers, since journalism should provoke and help people ask better questions. Quote: \"Rather than provide simple answers, we might prefer to help our readers ask better questions.\""
+    },
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/piece",
+      "label": "We'll see a for-profit boom in local news",
+      "kind": "piece",
+      "summary": "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, she rejects the resignation she heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants. Quote: \"Local news remains in crisis, as it has been now for decades.\""
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/piece",
+      "label": "We're going to tackle the proximity paradox",
+      "kind": "piece",
+      "summary": "A Cityside survey in Marin County found people overwhelmingly value local news yet find it harder to get information the closer to home it is, a pattern called the proximity paradox. Knobel argues local newsrooms, which will never return to past staffing levels, must be ruthlessly selective, exploit their physical closeness to communities and invest as much in audience development as in reporting. Quote: \"The closer to home, the tougher it is to find news and information.\""
+    },
+    {
+      "id": "when-the-border-is-everywhere-border-journalism-needs-particular-care/piece",
+      "label": "When the border is everywhere, border journalism needs particular care",
+      "kind": "piece",
+      "summary": "Immigration enforcement has spread well beyond the border zone, putting immigrant, exiled and in-language journalists under surveillance and threat nationwide. Rajagopalan argues that border journalists, long overlooked by a national crisis narrative, have built resilient hyperlocal and cross-border networks, and the wider news ecosystem should learn from and invest in them. Quote: \"The country as a whole has zoomed out from the border itself.\""
+    },
+    {
+      "id": "without-investment-the-spanish-language-gap-will-widen/piece",
+      "label": "Without investment, the Spanish-language gap will widen",
+      "kind": "piece",
+      "summary": "There is clear unmet demand for Spanish-language news and podcasts, yet legacy publishers are cutting Spanish-language staff and leaning on AI translation. Zamora predicts the supply gap will widen in 2027 without more investment, and argues Spanish-first journalism must start from community questions, not translation, backed by multiyear funding and partnerships. Quote: \"As Spanish-first outlets know best, translation alone isn't an audience strategy.\""
+    },
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "label": "Young reporters will find their sources outside the journalism bubble",
+      "kind": "piece",
+      "summary": "As AI absorbs entry-level tasks and newsrooms cut internships, travel and conferences, the apprenticeship path for young reporters is collapsing. Johns predicts early-career journalists will instead learn sourcing at issue-specific gatherings, community meetings and legislatures, and argues funders and outlets should deliberately pay for this, since trusted human source networks cannot be automated. Quote: \"The real-life sourcing network is the part of our jobs that can't be automated.\""
+    },
+    {
+      "id": "org:anthropic",
+      "label": "Anthropic",
+      "kind": "organisation",
+      "summary": "Named in 4 pieces."
+    },
+    {
+      "id": "org:associated-press",
+      "label": "Associated Press",
+      "kind": "organisation",
+      "summary": "Named in 4 pieces."
+    },
+    {
+      "id": "org:atlantic",
+      "label": "The Atlantic",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:boston-globe",
+      "label": "Boston Globe",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:calmatters",
+      "label": "CalMatters",
+      "kind": "organisation",
+      "summary": "Named in 3 pieces."
+    },
+    {
+      "id": "org:chicago-public-media",
+      "label": "Chicago Public Media",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:civic-action-toolbox",
+      "label": "Civic Action Toolbox",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:claude-anthropic",
+      "label": "Claude (Anthropic)",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:cnn",
+      "label": "CNN",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:columbia-journalism-review",
+      "label": "Columbia Journalism Review",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:corporation-for-public-broadcasting",
+      "label": "Corporation for Public Broadcasting",
+      "kind": "organisation",
+      "summary": "Named in 3 pieces."
+    },
+    {
+      "id": "org:current",
+      "label": "Current",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:economist",
+      "label": "The Economist",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:facebook",
+      "label": "Facebook",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
     },
     {
       "id": "org:google",
       "label": "Google",
       "kind": "organisation",
+      "summary": "Named in 4 pieces."
+    },
+    {
+      "id": "org:independent-journalism-atlas",
+      "label": "Independent Journalism Atlas",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:institute-for-nonprofit-news",
+      "label": "Institute for Nonprofit News",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:itroms",
+      "label": "iTromsø",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:knight-foundation",
+      "label": "Knight Foundation",
+      "kind": "organisation",
       "summary": "Named in 3 pieces."
+    },
+    {
+      "id": "org:l-a-material",
+      "label": "L.A. Material",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:local-news-international",
+      "label": "Local News International",
+      "kind": "organisation",
+      "summary": "Named in 3 pieces."
+    },
+    {
+      "id": "org:macarthur-foundation",
+      "label": "MacArthur Foundation",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:mcclatchy",
+      "label": "McClatchy",
+      "kind": "organisation",
+      "summary": "Named in 3 pieces."
+    },
+    {
+      "id": "org:meta",
+      "label": "Meta",
+      "kind": "organisation",
+      "summary": "Named in 3 pieces."
+    },
+    {
+      "id": "org:new-york-times",
+      "label": "The New York Times",
+      "kind": "organisation",
+      "summary": "Named in 7 pieces."
+    },
+    {
+      "id": "org:news-creator-corps",
+      "label": "News Creator Corps",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:nvidia",
+      "label": "Nvidia",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:objective",
+      "label": "The Objective",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:openai",
+      "label": "OpenAI",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:pew-research-center",
+      "label": "Pew Research Center",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:planet-detroit",
+      "label": "Planet Detroit",
+      "kind": "organisation",
+      "summary": "Named in 3 pieces."
+    },
+    {
+      "id": "org:press-forward",
+      "label": "Press Forward",
+      "kind": "organisation",
+      "summary": "Named in 4 pieces."
+    },
+    {
+      "id": "org:propublica",
+      "label": "ProPublica",
+      "kind": "organisation",
+      "summary": "Named in 3 pieces."
+    },
+    {
+      "id": "org:rappler",
+      "label": "Rappler",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:reuters-institute",
+      "label": "Reuters Institute",
+      "kind": "organisation",
+      "summary": "Named in 4 pieces."
+    },
+    {
+      "id": "org:semafor",
+      "label": "Semafor",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:trusting-news",
+      "label": "Trusting News",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:us-congress",
+      "label": "US Congress",
+      "kind": "organisation",
+      "summary": "Named in 2 pieces."
+    },
+    {
+      "id": "org:wall-street-journal",
+      "label": "The Wall Street Journal",
+      "kind": "organisation",
+      "summary": "Named in 4 pieces."
+    },
+    {
+      "id": "org:washington-post",
+      "label": "The Washington Post",
+      "kind": "organisation",
+      "summary": "Named in 5 pieces."
     }
   ],
   "edges": [
     {
+      "from": "a-critical-year-for-keeping-the-opposition-honest/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "a-watergate-moment-for-sports-journalism/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "a-year-of-scrappy-innovations-and-experiments/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "a-year-of-scrappy-innovations-and-experiments/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "ai-isnt-just-a-tool-its-a-team-sport/piece",
+      "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
       "from": "ai-isnt-just-a-tool-its-a-team-sport/piece",
       "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "to": "theme:sceptics-and-offline",
+      "rel": "example-of"
+    },
+    {
+      "from": "another-ai-future-is-possible/piece",
+      "to": "theme:agents-as-readers",
       "rel": "example-of"
     },
     {
@@ -600,8 +844,73 @@
       "rel": "example-of"
     },
     {
+      "from": "another-ai-future-is-possible/piece",
+      "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "another-year-of-pretending-newsrooms-never-promised-to-diversify/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "audience-development-starts-to-get-interesting/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
+      "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "california-continues-to-be-a-bright-spot-for-local-news/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "theme:agents-as-readers",
+      "rel": "example-of"
+    },
+    {
       "from": "cooperation-is-the-new-competition/piece",
       "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "corruption-reporting-roars-back-into-style/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "creator-journalism-will-become-just-journalism/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/piece",
+      "to": "theme:provenance-and-proof-of-human",
       "rel": "example-of"
     },
     {
@@ -610,8 +919,93 @@
       "rel": "example-of"
     },
     {
+      "from": "establishment-media-will-court-the-right/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "to": "theme:sceptics-and-offline",
+      "rel": "example-of"
+    },
+    {
+      "from": "independence-needs-a-new-definition/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
       "from": "journalism-escapes-the-ai-subsidy-trap/piece",
       "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "journalism-escapes-the-ai-subsidy-trap/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/piece",
+      "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
+      "to": "theme:sceptics-and-offline",
+      "rel": "example-of"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "local-news-funding-builds-learning-in/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "local-news-funding-goes-local/piece",
+      "to": "theme:business-models",
       "rel": "example-of"
     },
     {
@@ -620,8 +1014,48 @@
       "rel": "example-of"
     },
     {
+      "from": "local-will-really-mean-local/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "media-companies-move-past-storytelling-to-the-next-level-closeness/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "my-inbox-will-be-lousy-with-ai-products-i-dont-want/piece",
+      "to": "theme:sceptics-and-offline",
+      "rel": "example-of"
+    },
+    {
+      "from": "news-organizations-will-finally-understand-the-value-of-what-they-produce/piece",
+      "to": "theme:agents-as-readers",
+      "rel": "example-of"
+    },
+    {
       "from": "news-organizations-will-finally-understand-the-value-of-what-they-produce/piece",
       "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
+      "from": "news-organizations-will-finally-understand-the-value-of-what-they-produce/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "to": "theme:business-models",
       "rel": "example-of"
     },
     {
@@ -630,8 +1064,48 @@
       "rel": "example-of"
     },
     {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
       "from": "newsroom-ai-agents-should-help-people-talk-about-the-news/piece",
       "to": "theme:agents-as-readers",
+      "rel": "example-of"
+    },
+    {
+      "from": "newsrooms-bad-romance-with-prediction-markets/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "newsrooms-bad-romance-with-prediction-markets/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/piece",
+      "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
+      "from": "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/piece",
+      "to": "theme:sceptics-and-offline",
       "rel": "example-of"
     },
     {
@@ -640,8 +1114,18 @@
       "rel": "example-of"
     },
     {
+      "from": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
+      "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
       "from": "newsrooms-will-plan-tools-the-way-they-plan-content/piece",
       "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/piece",
+      "to": "theme:agents-as-readers",
       "rel": "example-of"
     },
     {
@@ -655,8 +1139,43 @@
       "rel": "example-of"
     },
     {
+      "from": "own-the-immaculate-bit/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "own-the-immaculate-bit/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "partisan-media-will-compete-to-narrate-american-discontent/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "theme:agents-as-readers",
+      "rel": "example-of"
+    },
+    {
       "from": "publishers-will-start-seeing-bots-as-customers/piece",
       "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "theme:business-models",
       "rel": "example-of"
     },
     {
@@ -665,8 +1184,48 @@
       "rel": "example-of"
     },
     {
+      "from": "reality-bites/piece",
+      "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
+      "from": "regional-ai-powers-on-the-rise/piece",
+      "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "shattered-is-a-choice/piece",
+      "to": "theme:sceptics-and-offline",
+      "rel": "example-of"
+    },
+    {
+      "from": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/piece",
+      "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
+      "from": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/piece",
+      "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "something-wild-needs-to-happen/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
       "from": "stronger-together-with-a-people-first-internet/piece",
       "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/piece",
+      "to": "theme:provenance-and-proof-of-human",
       "rel": "example-of"
     },
     {
@@ -675,353 +1234,23 @@
       "rel": "example-of"
     },
     {
-      "from": "tbc-adair/piece",
-      "to": "theme:the-rest",
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "theme:ai-must-pay",
       "rel": "example-of"
     },
     {
-      "from": "tbc-adegoke/piece",
-      "to": "theme:provenance-and-proof-of-human",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-allison/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-anand/piece",
+      "from": "subscriptions-in-a-world-of-agents/piece",
       "to": "theme:business-models",
       "rel": "example-of"
     },
     {
-      "from": "tbc-anglin/piece",
+      "from": "subscriptions-stop-being-about-access/piece",
       "to": "theme:business-models",
       "rel": "example-of"
     },
     {
-      "from": "tbc-angwin/piece",
-      "to": "theme:provenance-and-proof-of-human",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-artley/piece",
-      "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-beckett/piece",
-      "to": "theme:agents-as-readers",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-belton/piece",
-      "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-brown/piece",
-      "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-chan/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-chittal/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-darr/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-deutsch/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-donohue/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-dooling/piece",
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/piece",
       "to": "theme:sceptics-and-offline",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-felix/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-gendron/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-glickhouse/piece",
-      "to": "theme:sceptics-and-offline",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-green/piece",
-      "to": "theme:sceptics-and-offline",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-headlee/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-hoffman/piece",
-      "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-holcomb/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-johns/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-johnson/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-kahn/piece",
-      "to": "theme:provenance-and-proof-of-human",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-kellett/piece",
-      "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-kelly-nelson/piece",
-      "to": "theme:provenance-and-proof-of-human",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-kings/piece",
-      "to": "theme:sceptics-and-offline",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-knobel/piece",
-      "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-kodner/piece",
-      "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-kolawole/piece",
-      "to": "theme:builders-and-open-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-krewson/piece",
-      "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-kung/piece",
-      "to": "theme:sceptics-and-offline",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-ladd/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-lobdell/piece",
-      "to": "theme:provenance-and-proof-of-human",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-lowe/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-mader/piece",
-      "to": "theme:sceptics-and-offline",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-mayer/piece",
-      "to": "theme:provenance-and-proof-of-human",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-mehta/piece",
-      "to": "theme:agents-as-readers",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-mintz/piece",
-      "to": "theme:provenance-and-proof-of-human",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-moritz/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-myers/piece",
-      "to": "theme:builders-and-open-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-nadler/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-nash/piece",
-      "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-nuzum/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-pressman/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-rajagopalan/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-ralston/piece",
-      "to": "theme:provenance-and-proof-of-human",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-rispoli/piece",
-      "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-royal/piece",
-      "to": "theme:builders-and-open-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-rudd/piece",
-      "to": "theme:provenance-and-proof-of-human",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-rundlet/piece",
-      "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-ryckman/piece",
-      "to": "theme:sceptics-and-offline",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-salanga/piece",
-      "to": "theme:sceptics-and-offline",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-schneider/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-smith-galer/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-sweeney/piece",
-      "to": "theme:sceptics-and-offline",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-tofel/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-toff/piece",
-      "to": "theme:sceptics-and-offline",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-trielli/piece",
-      "to": "theme:agents-as-readers",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-truong/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-turner-wick/piece",
-      "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-usher/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-werkmeister/piece",
-      "to": "theme:provenance-and-proof-of-human",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-white/piece",
-      "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-woods-branch/piece",
-      "to": "theme:builders-and-open-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-workneh/piece",
-      "to": "theme:business-models",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-zamora/piece",
-      "to": "theme:the-rest",
-      "rel": "example-of"
-    },
-    {
-      "from": "tbc-zirulnick/piece",
-      "to": "theme:agents-as-readers",
       "rel": "example-of"
     },
     {
@@ -1030,27 +1259,767 @@
       "rel": "example-of"
     },
     {
+      "from": "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/piece",
+      "to": "theme:sceptics-and-offline",
+      "rel": "example-of"
+    },
+    {
+      "from": "the-future-of-news-is-funnier/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "the-next-j-school-class-already-has-millions-of-followers/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "the-podcast-industry-stops-arguing-with-the-future/piece",
+      "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "to": "theme:agents-as-readers",
+      "rel": "example-of"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "to": "theme:sceptics-and-offline",
+      "rel": "example-of"
+    },
+    {
       "from": "the-year-ai-upends-the-natural-order/piece",
       "to": "theme:agents-as-readers",
       "rel": "example-of"
     },
     {
+      "from": "the-year-ai-upends-the-natural-order/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "the-year-of-public-medias-revival/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "the-year-that-local-news-becomes-an-investable-asset/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "to-survive-ai-newsrooms-build-community-offline/piece",
+      "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
+      "from": "transparency-goes-mainstream/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "validation-culture-gets-worse/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
+      "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "when-the-border-is-everywhere-border-journalism-needs-particular-care/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "without-investment-the-spanish-language-gap-will-widen/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "to": "org:anthropic",
+      "rel": "cites",
+      "note": "Cited as listing and minting millionaires during the author's San Francisco visit, and as an example of AI firms built on taking digital human knowledge."
+    },
+    {
+      "from": "journalism-escapes-the-ai-subsidy-trap/piece",
+      "to": "org:anthropic",
+      "rel": "cites",
+      "note": "Cut worldwide access to new models after a US export-control directive, restoring it weeks later largely on metered billing."
+    },
+    {
+      "from": "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/piece",
+      "to": "org:anthropic",
+      "rel": "cites",
+      "note": "Cofounder Jack Clark cited as having a journalism background."
+    },
+    {
+      "from": "now-we-will-all-build/piece",
+      "to": "org:anthropic",
+      "rel": "cites",
+      "note": "Cited for a study on how AI is changing work."
+    },
+    {
+      "from": "another-year-of-pretending-newsrooms-never-promised-to-diversify/piece",
+      "to": "org:associated-press",
+      "rel": "cites",
+      "note": "cited for a 2020 headline about the officer who knelt on Floyd's neck"
+    },
+    {
+      "from": "newsrooms-bad-romance-with-prediction-markets/piece",
+      "to": "org:associated-press",
+      "rel": "cites",
+      "note": "Licensed election data to Kalshi."
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "to": "org:associated-press",
+      "rel": "cites",
+      "note": "Moved its photo department to Capture One with limited approved functions."
+    },
+    {
+      "from": "regional-ai-powers-on-the-rise/piece",
+      "to": "org:associated-press",
+      "rel": "cites",
+      "note": "Author's employer; views stated as not reflecting the AP's."
+    },
+    {
+      "from": "creator-journalism-will-become-just-journalism/piece",
+      "to": "org:atlantic",
+      "rel": "cites",
+      "note": "Published Ed Yong's Pulitzer-winning Covid coverage."
+    },
+    {
+      "from": "the-builder-journalist-is-the-new-creator-journalist/piece",
+      "to": "org:atlantic",
+      "rel": "cites",
+      "note": "published James Fallows's 1982 personal computer review"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "to": "org:boston-globe",
+      "rel": "cites",
+      "note": "Author's employer; created her social video role after audience demand."
+    },
+    {
+      "from": "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/piece",
+      "to": "org:boston-globe",
+      "rel": "cites",
+      "note": "Published Annalisa Quinn's feature, its top performer of the year."
+    },
+    {
+      "from": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
+      "to": "org:calmatters",
+      "rel": "cites",
+      "note": "Example of a purpose-built product helping unhoused people."
+    },
+    {
+      "from": "corruption-reporting-roars-back-into-style/piece",
+      "to": "org:calmatters",
+      "rel": "cites",
+      "note": "Author's employer."
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "to": "org:calmatters",
+      "rel": "cites",
+      "note": "Its director of product, Andrew Losowsky, is quoted on storytelling's role."
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/piece",
+      "to": "org:chicago-public-media",
+      "rel": "cites",
+      "note": "runs a neighbourhood steward programme for chicago.com, paying residents to act as community connectors"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "org:chicago-public-media",
+      "rel": "cites",
+      "note": "Author's employer."
+    },
+    {
+      "from": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
+      "to": "org:civic-action-toolbox",
+      "rel": "cites",
+      "note": "Platform built by the author and Nina Ignaczak collecting civic meeting and legislation information."
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/piece",
+      "to": "org:civic-action-toolbox",
+      "rel": "cites",
+      "note": "Tool offering meeting calendars, official contacts and engagement tips, now being built for other newsrooms."
+    },
+    {
+      "from": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
+      "to": "org:claude-anthropic",
+      "rel": "cites",
+      "note": "Does much of the heavy lifting in building the Toolbox."
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "to": "org:claude-anthropic",
+      "rel": "cites",
+      "note": "used by the author to check a California LLC fee"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/piece",
+      "to": "org:cnn",
+      "rel": "cites",
+      "note": "Banned from the White House by the president."
+    },
+    {
+      "from": "the-next-j-school-class-already-has-millions-of-followers/piece",
+      "to": "org:cnn",
+      "rel": "cites",
+      "note": "Author's employer."
+    },
+    {
+      "from": "another-year-of-pretending-newsrooms-never-promised-to-diversify/piece",
+      "to": "org:columbia-journalism-review",
+      "rel": "cites",
+      "note": "source for reporting on grant cuts to movement journalism outlets such as Prism and Scalawag"
+    },
+    {
+      "from": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/piece",
+      "to": "org:columbia-journalism-review",
+      "rel": "cites",
+      "note": "linked feature on influencer-style news"
+    },
+    {
+      "from": "a-year-of-scrappy-innovations-and-experiments/piece",
+      "to": "org:corporation-for-public-broadcasting",
+      "rel": "cites",
+      "note": "described as having collapsed after defunding"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "org:corporation-for-public-broadcasting",
+      "rel": "cites",
+      "note": "Dissolved in 2025, ending federal support for public media."
+    },
+    {
+      "from": "the-year-of-public-medias-revival/piece",
+      "to": "org:corporation-for-public-broadcasting",
+      "rel": "cites",
+      "note": "closed after 60 years"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/piece",
+      "to": "org:current",
+      "rel": "cites",
+      "note": "published an opinion piece urging public media to adapt to a civic media movement"
+    },
+    {
+      "from": "my-inbox-will-be-lousy-with-ai-products-i-dont-want/piece",
+      "to": "org:current",
+      "rel": "cites",
+      "note": "Author's Lafayette newsroom, building community through lunches."
+    },
+    {
+      "from": "news-organizations-will-finally-understand-the-value-of-what-they-produce/piece",
+      "to": "org:economist",
+      "rel": "cites",
+      "note": "now foregrounds named editors in newsletters and video podcasts"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/piece",
+      "to": "org:economist",
+      "rel": "cites",
+      "note": "Testing Play, an audio and video only subscription tier, alongside other products."
+    },
+    {
+      "from": "dear-google-can-we-talk/piece",
+      "to": "org:facebook",
+      "rel": "cites",
+      "note": "Earlier platform that harmed publishers."
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "org:facebook",
+      "rel": "cites",
+      "note": "example of a platform whose content people come to doubt"
+    },
+    {
+      "from": "another-ai-future-is-possible/piece",
+      "to": "org:google",
+      "rel": "cites",
+      "note": "Created the A2A agent protocol, now run by an independent foundation."
+    },
+    {
       "from": "dear-google-can-we-talk/piece",
       "to": "org:google",
       "rel": "cites",
-      "note": "sending far fewer visitors to publishers"
+      "note": "Criticised for prioritising AI Overviews and cutting publisher traffic."
     },
     {
       "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
       "to": "org:google",
       "rel": "cites",
-      "note": "subject of CMA obligations on AI opt-out and click data"
+      "note": "AI Overviews cut clicks; ordered by the CMA to offer an AI opt-out and share click data; under renewed CADE investigation."
     },
     {
       "from": "publishers-will-start-seeing-bots-as-customers/piece",
       "to": "org:google",
       "rel": "cites",
-      "note": "named for payments to publishers"
+      "note": "AI summaries cut clicks; experimenting with paying publishers for AI features."
+    },
+    {
+      "from": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
+      "to": "org:independent-journalism-atlas",
+      "rel": "cites",
+      "note": "Co-founded by the author; resource on local news creators."
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "to": "org:independent-journalism-atlas",
+      "rel": "cites",
+      "note": "Author's organisation helping publishers find creators."
+    },
+    {
+      "from": "independence-needs-a-new-definition/piece",
+      "to": "org:institute-for-nonprofit-news",
+      "rel": "cites",
+      "note": "Its 2026 Index shows growth in small nonprofit outlets."
+    },
+    {
+      "from": "public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/piece",
+      "to": "org:institute-for-nonprofit-news",
+      "rel": "cites",
+      "note": "author's organisation; hosted INN Days 2025 and produces the INN Index"
+    },
+    {
+      "from": "journalism-escapes-the-ai-subsidy-trap/piece",
+      "to": "org:itroms",
+      "rel": "cites",
+      "note": "Local Norwegian paper whose fully in-house AI assistant NicolAI won an innovation award."
+    },
+    {
+      "from": "news-organizations-will-finally-understand-the-value-of-what-they-produce/piece",
+      "to": "org:itroms",
+      "rel": "cites",
+      "note": "AI agents ask writers what the content will help readers do"
+    },
+    {
+      "from": "local-news-funding-builds-learning-in/piece",
+      "to": "org:knight-foundation",
+      "rel": "cites",
+      "note": "Former president Alberto Ibargüen cited as framing journalism as civic infrastructure."
+    },
+    {
+      "from": "the-year-that-local-news-becomes-an-investable-asset/piece",
+      "to": "org:knight-foundation",
+      "rel": "cites",
+      "note": "author's organisation; expanding from grants into loans and equity"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/piece",
+      "to": "org:knight-foundation",
+      "rel": "cites",
+      "note": "Invested in for-profit outlets in 2026 and co-backed the investment fund."
+    },
+    {
+      "from": "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/piece",
+      "to": "org:l-a-material",
+      "rel": "cites",
+      "note": "Author's employer."
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/piece",
+      "to": "org:l-a-material",
+      "rel": "cites",
+      "note": "Author's for-profit local outlet launched in 2026."
+    },
+    {
+      "from": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
+      "to": "org:local-news-international",
+      "rel": "cites",
+      "note": "Cited as a model of visible corrections practice."
+    },
+    {
+      "from": "media-companies-move-past-storytelling-to-the-next-level-closeness/piece",
+      "to": "org:local-news-international",
+      "rel": "cites",
+      "note": "Jorgenson's new company after leaving the Post."
+    },
+    {
+      "from": "the-future-of-news-is-funnier/piece",
+      "to": "org:local-news-international",
+      "rel": "cites",
+      "note": "Dave Jorgenson's sketch-based news project"
+    },
+    {
+      "from": "the-year-that-local-news-becomes-an-investable-asset/piece",
+      "to": "org:macarthur-foundation",
+      "rel": "cites",
+      "note": "anchor funder of the Fund"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/piece",
+      "to": "org:macarthur-foundation",
+      "rel": "cites",
+      "note": "Co-backed the $21 million Local News Impact Investment Fund."
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "to": "org:mcclatchy",
+      "rel": "cites",
+      "note": "Latest example of a publisher stripping out humans in hope that AI output draws clicks."
+    },
+    {
+      "from": "something-wild-needs-to-happen/piece",
+      "to": "org:mcclatchy",
+      "rel": "cites",
+      "note": "Laid off journalists and is rebuilding around AI, framed as cost cutting."
+    },
+    {
+      "from": "without-investment-the-spanish-language-gap-will-widen/piece",
+      "to": "org:mcclatchy",
+      "rel": "cites",
+      "note": "cut Spanish-language staff in September"
+    },
+    {
+      "from": "audience-development-starts-to-get-interesting/piece",
+      "to": "org:meta",
+      "rel": "cites",
+      "note": "referral source whose click timing shapes newsroom decisions"
+    },
+    {
+      "from": "journalism-escapes-the-ai-subsidy-trap/piece",
+      "to": "org:meta",
+      "rel": "cites",
+      "note": "Removed news in Canada; example of platform dependence."
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "org:meta",
+      "rel": "cites",
+      "note": "Delayed a plan to use business-account content for AI after legal and regulatory pushback."
+    },
+    {
+      "from": "ai-isnt-just-a-tool-its-a-team-sport/piece",
+      "to": "org:new-york-times",
+      "rel": "cites",
+      "note": "built the Epstein Files Engine and AI News Labs"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/piece",
+      "to": "org:new-york-times",
+      "rel": "cites",
+      "note": "investigated undisclosed campaign payments to influencers"
+    },
+    {
+      "from": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
+      "to": "org:new-york-times",
+      "rel": "cites",
+      "note": "Cited for Ezra Klein's columns and a report on ethics questions around a creator."
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "org:new-york-times",
+      "rel": "cites",
+      "note": "Plaintiff in a pivotal copyright case."
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "to": "org:new-york-times",
+      "rel": "cites",
+      "note": "AI editor reported overspending on large models; built News Agent on LibreChat; warned photographers about Photoshop AI."
+    },
+    {
+      "from": "partisan-media-will-compete-to-narrate-american-discontent/piece",
+      "to": "org:new-york-times",
+      "rel": "cites",
+      "note": "Linked for a profile of podcaster Benny Johnson."
+    },
+    {
+      "from": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/piece",
+      "to": "org:new-york-times",
+      "rel": "cites",
+      "note": "its Sunday editor Lester Markel warned in 1962 about news as entertainment"
+    },
+    {
+      "from": "audience-development-starts-to-get-interesting/piece",
+      "to": "org:news-creator-corps",
+      "rel": "cites",
+      "note": "author's employer, runs the Trusted Creator program; cited for work on rural creators"
+    },
+    {
+      "from": "transparency-goes-mainstream/piece",
+      "to": "org:news-creator-corps",
+      "rel": "cites",
+      "note": "Author's organisation, whose observations of creators inform the piece."
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "to": "org:nvidia",
+      "rel": "cites",
+      "note": "Cited as an example of tech excess in the same week."
+    },
+    {
+      "from": "shattered-is-a-choice/piece",
+      "to": "org:nvidia",
+      "rel": "cites",
+      "note": "described as AI's central bank and facing a possible reckoning"
+    },
+    {
+      "from": "another-year-of-pretending-newsrooms-never-promised-to-diversify/piece",
+      "to": "org:objective",
+      "rel": "cites",
+      "note": "author's organisation"
+    },
+    {
+      "from": "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/piece",
+      "to": "org:objective",
+      "rel": "cites",
+      "note": "Author's national nonprofit newsroom."
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "org:openai",
+      "rel": "cites",
+      "note": "Defendant in The New York Times copyright case."
+    },
+    {
+      "from": "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/piece",
+      "to": "org:openai",
+      "rel": "cites",
+      "note": "Its media partnerships head urges publishers to experiment; offers grants to newsrooms."
+    },
+    {
+      "from": "a-year-of-scrappy-innovations-and-experiments/piece",
+      "to": "org:pew-research-center",
+      "rel": "cites",
+      "note": "source for rising trust in news"
+    },
+    {
+      "from": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
+      "to": "org:pew-research-center",
+      "rel": "cites",
+      "note": "Source of social media news use figure."
+    },
+    {
+      "from": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
+      "to": "org:planet-detroit",
+      "rel": "cites",
+      "note": "Author's newsroom; had a record audience and revenue year."
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/piece",
+      "to": "org:planet-detroit",
+      "rel": "cites",
+      "note": "Author's outlet; built the Civic Action Toolbox and ran the ozone-hearing story."
+    },
+    {
+      "from": "now-we-will-all-build/piece",
+      "to": "org:planet-detroit",
+      "rel": "cites",
+      "note": "Small outlet whose founder builds AI-assisted tools including a voter guide."
+    },
+    {
+      "from": "independence-needs-a-new-definition/piece",
+      "to": "org:press-forward",
+      "rel": "cites",
+      "note": "Example of pooled funding and support for support organisations."
+    },
+    {
+      "from": "local-news-funding-builds-learning-in/piece",
+      "to": "org:press-forward",
+      "rel": "cites",
+      "note": "Its impact report calls local news essential civic infrastructure."
+    },
+    {
+      "from": "local-news-funding-goes-local/piece",
+      "to": "org:press-forward",
+      "rel": "cites",
+      "note": "Author's organisation with local funding chapters."
+    },
+    {
+      "from": "the-year-that-local-news-becomes-an-investable-asset/piece",
+      "to": "org:press-forward",
+      "rel": "cites",
+      "note": "investor in the Fund"
+    },
+    {
+      "from": "a-critical-year-for-keeping-the-opposition-honest/piece",
+      "to": "org:propublica",
+      "rel": "cites",
+      "note": "Author's former employer."
+    },
+    {
+      "from": "a-watergate-moment-for-sports-journalism/piece",
+      "to": "org:propublica",
+      "rel": "cites",
+      "note": "Cited for reporting on sportsbook practices."
+    },
+    {
+      "from": "another-ai-future-is-possible/piece",
+      "to": "org:propublica",
+      "rel": "cites",
+      "note": "Author's former employer."
+    },
+    {
+      "from": "ai-isnt-just-a-tool-its-a-team-sport/piece",
+      "to": "org:rappler",
+      "rel": "cites",
+      "note": "crowdsources tips on MUNI and serves reporting via its own chatbot"
+    },
+    {
+      "from": "the-builder-journalist-is-the-new-creator-journalist/piece",
+      "to": "org:rappler",
+      "rel": "cites",
+      "note": "partnered with the author on an AI-assisted audit investigation, providing editorial, technical support and audience"
+    },
+    {
+      "from": "audience-development-starts-to-get-interesting/piece",
+      "to": "org:reuters-institute",
+      "rel": "cites",
+      "note": "linked for research on news avoidance"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/piece",
+      "to": "org:reuters-institute",
+      "rel": "cites",
+      "note": "source of news avoidance and interest data"
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/piece",
+      "to": "org:reuters-institute",
+      "rel": "cites",
+      "note": "Source of findings on online news routes."
+    },
+    {
+      "from": "the-next-j-school-class-already-has-millions-of-followers/piece",
+      "to": "org:reuters-institute",
+      "rel": "cites",
+      "note": "Its 2026 Digital News Report is cited on creator trust."
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/piece",
+      "to": "org:semafor",
+      "rel": "cites",
+      "note": "Author's employer; published an AI-assisted animated Ukraine reconstruction in 2022."
+    },
+    {
+      "from": "the-year-ai-upends-the-natural-order/piece",
+      "to": "org:semafor",
+      "rel": "cites",
+      "note": "Uses bots to read the news budget and flag stories to editors, a new role."
+    },
+    {
+      "from": "creator-journalism-will-become-just-journalism/piece",
+      "to": "org:trusting-news",
+      "rel": "cites",
+      "note": "Author's organisation; runs a creator credibility cohort, ethics standards work and TrustKits."
+    },
+    {
+      "from": "creators-will-write-their-own-rules/piece",
+      "to": "org:trusting-news",
+      "rel": "cites",
+      "note": "runs a creator credibility cohort"
+    },
+    {
+      "from": "corruption-reporting-roars-back-into-style/piece",
+      "to": "org:us-congress",
+      "rel": "cites",
+      "note": "Venue of Simon's 2009 testimony on the decline of local newspapers."
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "org:us-congress",
+      "rel": "cites",
+      "note": "A possible Democratic majority is seen as a chance to restore funding."
+    },
+    {
+      "from": "audience-development-starts-to-get-interesting/piece",
+      "to": "org:wall-street-journal",
+      "rel": "cites",
+      "note": "cited for reporting that newsletter subscriber growth has slowed"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/piece",
+      "to": "org:wall-street-journal",
+      "rel": "cites",
+      "note": "reported on corporate and foreign interests paying influencers"
+    },
+    {
+      "from": "media-companies-move-past-storytelling-to-the-next-level-closeness/piece",
+      "to": "org:wall-street-journal",
+      "rel": "cites",
+      "note": "Published a viral piece on companies hiring storytellers."
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "org:wall-street-journal",
+      "rel": "cites",
+      "note": "Dow Jones brand with loyal direct audience that chatbots might recommend"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/piece",
+      "to": "org:washington-post",
+      "rel": "cites",
+      "note": "reported the Pentagon hired veteran influencers to amplify Hegseth's messaging"
+    },
+    {
+      "from": "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/piece",
+      "to": "org:washington-post",
+      "rel": "cites",
+      "note": "Author's former employer; cut about a third of staff in 2026."
+    },
+    {
+      "from": "media-companies-move-past-storytelling-to-the-next-level-closeness/piece",
+      "to": "org:washington-post",
+      "rel": "cites",
+      "note": "Built a TikTok audience through Dave Jorgenson."
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "to": "org:washington-post",
+      "rel": "cites",
+      "note": "Created a Washington Post Creator division; author previously worked on its subscriptions."
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/piece",
+      "to": "org:washington-post",
+      "rel": "cites",
+      "note": "Testing micropayments and flexible access."
     }
   ]
 }

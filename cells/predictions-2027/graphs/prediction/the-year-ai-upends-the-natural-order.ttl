@@ -3,41 +3,133 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#piece> a pred:Piece ;
-    rdfs:label "Gina Chua: prediction for 2027"@en ;
+    rdfs:label "The year AI upends the natural order"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/gina-chua> ;
-    pred:built-from "unverified-digest" ;
+    pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim> ;
-    pred:summary "AI will upend the established order in news, with Semafor's bots reading the news budget and agentic newsrooms such as Mizal."@en ;
+    pred:states <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-1>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-2>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-3>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-4>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-5>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-6>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#recommendation-2> ;
+    pred:summary "Chua argues that while attention has focused on the rapid release cycle of AI capabilities, AI has already been quietly overturning established structures, and 2027 is when this becomes visible. Cheap AI changes who gets hacked, moves misinformation upstream into AI systems, makes preliminary investigation of anyone nearly free and shifts audiences from attention to intent. Transformative uses will arrive far faster than with past technologies, so newsrooms need broader imagination. Quote: \"2027 will be the year when the rules change.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/> .
 
 <https://promptugal.news/id/pred/person/gina-chua> a pred:Person ;
     rdfs:label "Gina Chua"@en ;
-    pred:affiliated-with <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-tow-knight-semafor> ;
     pred:kind "person" ;
-    pred:summary "Tow-Knight/Semafor"@en .
+    pred:summary "Author of the piece."@en .
 
-<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim> a pred:Claim ;
-    rdfs:label "AI will upend the established order in news, with Semafor's bots reading the news budget…"@en ;
-    pred:cites <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-semafor>,
-        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prod-mizal> ;
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-1> a pred:Claim ;
+    rdfs:label "Cheap AI-driven hacking makes previously low-value targets worth attacking, as with…"@en ;
     pred:kind "claim" ;
-    pred:summary "AI will upend the established order in news, with Semafor's bots reading the news budget and agentic newsrooms such as Mizal."@en .
+    pred:summary "Cheap AI-driven hacking makes previously low-value targets worth attacking, as with grocery fridges and France's blood service."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-2> a pred:Claim ;
+    rdfs:label "Misinformation now targets AI systems that ingest content and lend it credibility, rather…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Misinformation now targets AI systems that ingest content and lend it credibility, rather than trusted human channels."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-3> a pred:Claim ;
+    rdfs:label "AI is first used to do existing tasks better but will reach transformative uses much…"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI is first used to do existing tasks better but will reach transformative uses much faster than electricity or networking did."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-4> a pred:Claim ;
+    rdfs:label "Current capabilities are strong enough to trigger a burst of new use cases, good and bad"@en ;
+    pred:kind "claim" ;
+    pred:summary "Current capabilities are strong enough to trigger a burst of new use cases, good and bad."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-5> a pred:Claim ;
+    rdfs:label "Preliminary investigation of anyone becomes nearly free, letting newsrooms cover far more…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Preliminary investigation of anyone becomes nearly free, letting newsrooms cover far more people."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-6> a pred:Claim ;
+    rdfs:label "Audiences are moving from attention capture to stated intent, with AI answering specific…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Audiences are moving from attention capture to stated intent, with AI answering specific questions on the fly."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-cnbc-and-the-guardian> a pred:Organisation ;
+    rdfs:label "CNBC and The Guardian"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/cnbc-and-the-guardian> ;
+    pred:kind "organisation" ;
+    pred:summary "Sources for the hacking examples."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-france-s-national-blood-service> a pred:Organisation ;
+    rdfs:label "France's national blood service"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/france-s-national-blood-service> ;
+    pred:kind "organisation" ;
+    pred:summary "Target of a reported hack."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-mizal> a pred:Organisation ;
+    rdfs:label "Mizal"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/mizal> ;
+    pred:kind "organisation" ;
+    pred:summary "Florent Daudens is building an agentic newsroom staffed by bots."@en .
 
 <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-semafor> a pred:Organisation ;
     rdfs:label "Semafor"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/semafor> ;
     pred:kind "organisation" ;
-    pred:summary "has bots that read the news budget"@en .
+    pred:summary "Uses bots to read the news budget and flag stories to editors, a new role."@en .
 
-<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-tow-knight-semafor> a pred:Organisation ;
-    rdfs:label "Tow-Knight/Semafor"@en ;
-    rdfs:seeAlso <https://promptugal.news/id/pred/org/tow-knight-semafor> ;
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-tow-knight-center-newmark-j-school-at-cuny> a pred:Organisation ;
+    rdfs:label "Tow-Knight Center, Newmark J-School at CUNY"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/tow-knight-center-newmark-j-school-at-cuny> ;
     pred:kind "organisation" ;
-    pred:summary "The author's organisation, as stated on the page."@en .
+    pred:summary "Author's affiliation; produced the Three-Layer Cake report."@en .
 
-<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prod-mizal> a pred:Product ;
-    rdfs:label "Mizal"@en ;
-    pred:kind "product" ;
-    pred:summary "Florent Daudens' agentic newsroom"@en .
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Explore new uses of AI rather than only optimising current workflows (implied)"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Explore new uses of AI rather than only optimising current workflows (implied)."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Imagine what the landscape could become, not what newsrooms would prefer (implied)"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Imagine what the landscape could become, not what newsrooms would prefer (implied)."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-1> a pred:Prediction ;
+    rdfs:label "2027 will be the year the rules visibly change as AI's disruption of existing order…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "2027 will be the year the rules visibly change as AI's disruption of existing order becomes apparent."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-2> a pred:Prediction ;
+    rdfs:label "A Cambrian explosion of AI use cases, good and bad, will occur"@en ;
+    pred:kind "prediction" ;
+    pred:summary "A Cambrian explosion of AI use cases, good and bad, will occur."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-3> a pred:Prediction ;
+    rdfs:label "Change will not be linear"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Change will not be linear."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim> a pred:Claim ;
+    rdfs:label "Chua argues that while attention has focused on the rapid release cycle of AI…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-cnbc-and-the-guardian>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-france-s-national-blood-service>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-mizal>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-semafor>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-tow-knight-center-newmark-j-school-at-cuny> ;
+    pred:kind "claim" ;
+    pred:summary "Chua argues that while attention has focused on the rapid release cycle of AI capabilities, AI has already been quietly overturning established structures, and 2027 is when this becomes visible. Cheap AI changes who gets hacked, moves misinformation upstream into AI systems, makes preliminary investigation of anyone nearly free and shifts audiences from attention to intent. Transformative uses will arrive far faster than with past technologies, so newsrooms need broader imagination."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-3> .
 

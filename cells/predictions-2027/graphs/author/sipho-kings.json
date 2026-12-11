@@ -2,60 +2,330 @@
   "id": "sipho-kings",
   "kind": "author",
   "title": "Sipho Kings: predictions for 2027",
-  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "source_url": "https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/",
+  "built_from": "extracted",
   "nodes": [
     {
-      "id": "tbc-kings/piece",
-      "label": "Sipho Kings: prediction for 2027",
+      "id": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "label": "Humans will wrest editorial power from platforms",
       "kind": "piece",
-      "summary": "Journalism should be worker-led and independent of platforms; the piece criticises Anthropic."
+      "summary": "Kings argues that new extractive technologies have historically concentrated wealth and power and provoked uprisings, and that the AI boom is such a moment. Media owners repeating the social media playbook with AI firms will produce algorithm-pleasing products that audiences neither trust nor pay for. Against this, a worker-led wave of largely nonprofit, storytelling-driven experiments is moving editorial power back to direct human relationships. Quote: \"This is a worker-led revolution, accountable to communities across the world.\""
     },
     {
       "id": "person:sipho-kings",
       "label": "Sipho Kings",
       "kind": "person",
-      "summary": "The Continent"
+      "summary": "Author of the piece."
     },
     {
-      "id": "tbc-kings/claim",
-      "label": "Journalism should be worker-led and independent of platforms; the piece criticises…",
+      "id": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "label": "Kings argues that new extractive technologies have historically concentrated wealth and…",
       "kind": "claim",
-      "summary": "Journalism should be worker-led and independent of platforms; the piece criticises Anthropic."
+      "summary": "Kings argues that new extractive technologies have historically concentrated wealth and power and provoked uprisings, and that the AI boom is such a moment. Media owners repeating the social media playbook with AI firms will produce algorithm-pleasing products that audiences neither trust nor pay for. Against this, a worker-led wave of largely nonprofit, storytelling-driven experiments is moving editorial power back to direct human relationships."
     },
     {
-      "id": "tbc-kings/org-anthropic",
+      "id": "humans-will-wrest-editorial-power-from-platforms/claim-1",
+      "label": "Waves of resistance tend to follow technologies that concentrate wealth and power, and AI…",
+      "kind": "claim",
+      "summary": "Waves of resistance tend to follow technologies that concentrate wealth and power, and AI is the current example."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/claim-2",
+      "label": "AI companies were built on taking the digital record of human knowledge, bought political…",
+      "kind": "claim",
+      "summary": "AI companies were built on taking the digital record of human knowledge, bought political cover to limit oversight, and in practice serve surveillance and degrade the internet."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/claim-3",
+      "label": "Media owners are embracing AI firms in the same way they embraced social media platforms…",
+      "kind": "claim",
+      "summary": "Media owners are embracing AI firms in the same way they embraced social media platforms, and replacing staff with AI output, as at McClatchy, will fail."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/claim-4",
+      "label": "Content made to please algorithms is distrusted by audiences, who will not pay for it",
+      "kind": "claim",
+      "summary": "Content made to please algorithms is distrusted by audiences, who will not pay for it."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/claim-5",
+      "label": "Journalists worldwide are building alternatives (print, PDFs, in-person gatherings…",
+      "kind": "claim",
+      "summary": "Journalists worldwide are building alternatives (print, PDFs, in-person gatherings, subscriber products) that rely on direct relationships and skilled storytelling."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/org-anthropic",
       "label": "Anthropic",
       "kind": "organisation",
-      "summary": "criticised in the piece"
+      "summary": "Cited as listing and minting millionaires during the author's San Francisco visit, and as an example of AI firms built on taking digital human knowledge."
     },
     {
-      "id": "tbc-kings/org-continent",
-      "label": "The Continent",
+      "id": "humans-will-wrest-editorial-power-from-platforms/org-nvidia",
+      "label": "Nvidia",
       "kind": "organisation",
-      "summary": "The author's organisation, as stated on the page."
+      "summary": "Cited as an example of tech excess in the same week."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/org-mcclatchy",
+      "label": "McClatchy",
+      "kind": "organisation",
+      "summary": "Latest example of a publisher stripping out humans in hope that AI output draws clicks."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/org-republic-nigeria",
+      "label": "The Republic (Nigeria)",
+      "kind": "organisation",
+      "summary": "Publishes a quarterly print magazine; cited as an alternative model."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/org-european-correspondent",
+      "label": "The European Correspondent",
+      "kind": "organisation",
+      "summary": "Publishes a pocketbook-sized newspaper."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/org-capital-b",
+      "label": "Capital B",
+      "kind": "organisation",
+      "summary": "Printed a $2 newspaper for a community with low internet access."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/org-el-surti-paraguay",
+      "label": "El Surti (Paraguay)",
+      "kind": "organisation",
+      "summary": "Gathers people to discuss their community while colouring original artwork."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/org-himal-sri-lanka",
+      "label": "Himal (Sri Lanka)",
+      "kind": "organisation",
+      "summary": "Made a reimagined world map for subscribers."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/org-atar-sudan",
+      "label": "Atar (Sudan)",
+      "kind": "organisation",
+      "summary": "Produces a digital PDF."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/org-continent-and-the-atlas",
+      "label": "The Continent and The Atlas",
+      "kind": "organisation",
+      "summary": "Africa-focused newspapers that have grown organic subscriber bases."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/prediction-1",
+      "label": "Editorial power will shift away from platforms towards direct human-to-human…",
+      "kind": "prediction",
+      "summary": "Editorial power will shift away from platforms towards direct human-to-human relationships between newsrooms and audiences."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/prediction-2",
+      "label": "Newsrooms that swap people for AI content to chase clicks will not succeed",
+      "kind": "prediction",
+      "summary": "Newsrooms that swap people for AI content to chase clicks will not succeed."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/evidence-1",
+      "label": "a fifth of people",
+      "kind": "evidence",
+      "summary": "Share of people without internet access in a community where Capital B distributed a newspaper. Source: author, unsourced."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/evidence-2",
+      "label": "$2",
+      "kind": "evidence",
+      "summary": "Cover price of Capital B's printed newspaper. Source: author, unsourced."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/recommendation-1",
+      "label": "Build direct relationships with audiences rather than relying on platforms (implied)",
+      "kind": "recommendation",
+      "summary": "Build direct relationships with audiences rather than relying on platforms (implied)."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/recommendation-2",
+      "label": "Experiment with formats such as print, PDFs and in-person events (implied)",
+      "kind": "recommendation",
+      "summary": "Experiment with formats such as print, PDFs and in-person events (implied)."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/recommendation-3",
+      "label": "Invest in skilled human storytelling (implied)",
+      "kind": "recommendation",
+      "summary": "Invest in skilled human storytelling (implied)."
     }
   ],
   "edges": [
     {
-      "from": "tbc-kings/piece",
+      "from": "humans-will-wrest-editorial-power-from-platforms/piece",
       "to": "person:sipho-kings",
       "rel": "authored-by"
     },
     {
-      "from": "tbc-kings/piece",
-      "to": "tbc-kings/claim",
+      "from": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "to": "humans-will-wrest-editorial-power-from-platforms/claim",
       "rel": "states"
     },
     {
-      "from": "tbc-kings/claim",
-      "to": "tbc-kings/org-anthropic",
+      "from": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "to": "humans-will-wrest-editorial-power-from-platforms/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/claim-1",
+      "to": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "to": "humans-will-wrest-editorial-power-from-platforms/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/claim-2",
+      "to": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "to": "humans-will-wrest-editorial-power-from-platforms/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/claim-3",
+      "to": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "to": "humans-will-wrest-editorial-power-from-platforms/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/claim-4",
+      "to": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "to": "humans-will-wrest-editorial-power-from-platforms/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/claim-5",
+      "to": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "to": "humans-will-wrest-editorial-power-from-platforms/org-anthropic",
       "rel": "cites"
     },
     {
-      "from": "person:sipho-kings",
-      "to": "tbc-kings/org-continent",
-      "rel": "affiliated-with"
+      "from": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "to": "humans-will-wrest-editorial-power-from-platforms/org-nvidia",
+      "rel": "cites"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "to": "humans-will-wrest-editorial-power-from-platforms/org-mcclatchy",
+      "rel": "cites"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "to": "humans-will-wrest-editorial-power-from-platforms/org-republic-nigeria",
+      "rel": "cites"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "to": "humans-will-wrest-editorial-power-from-platforms/org-european-correspondent",
+      "rel": "cites"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "to": "humans-will-wrest-editorial-power-from-platforms/org-capital-b",
+      "rel": "cites"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "to": "humans-will-wrest-editorial-power-from-platforms/org-el-surti-paraguay",
+      "rel": "cites"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "to": "humans-will-wrest-editorial-power-from-platforms/org-himal-sri-lanka",
+      "rel": "cites"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "to": "humans-will-wrest-editorial-power-from-platforms/org-atar-sudan",
+      "rel": "cites"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "to": "humans-will-wrest-editorial-power-from-platforms/org-continent-and-the-atlas",
+      "rel": "cites"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "to": "humans-will-wrest-editorial-power-from-platforms/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "to": "humans-will-wrest-editorial-power-from-platforms/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "to": "humans-will-wrest-editorial-power-from-platforms/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "to": "humans-will-wrest-editorial-power-from-platforms/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/evidence-1",
+      "to": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/evidence-2",
+      "to": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "to": "humans-will-wrest-editorial-power-from-platforms/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/recommendation-1",
+      "to": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "to": "humans-will-wrest-editorial-power-from-platforms/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/recommendation-2",
+      "to": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "to": "humans-will-wrest-editorial-power-from-platforms/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/recommendation-3",
+      "to": "humans-will-wrest-editorial-power-from-platforms/claim",
+      "rel": "answers"
     }
   ]
 }

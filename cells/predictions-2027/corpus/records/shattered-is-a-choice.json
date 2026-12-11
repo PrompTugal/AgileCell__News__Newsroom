@@ -1,0 +1,80 @@
+{
+  "slug": "shattered-is-a-choice",
+  "url": "https://www.niemanlab.org/2026/12/shattered-is-a-choice/",
+  "author": {
+    "name": "David Sleight",
+    "id": "david-sleight",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "principal of Stuntbox LLC, a design and media consultancy"
+  },
+  "headline": "Shattered is a choice",
+  "thesis": "Revisiting his bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech. Media owners who complied early with the administration will not become defenders of journalism, so journalists and independent institutions must band together and refuse to treat the damage as permanent.",
+  "claims": [
+    "The local news outlook remains bleak with only a few bright spots.",
+    "Both investor enthusiasm for AI everywhere and labour's blanket resistance to it are mistaken.",
+    "Newsrooms continue to cede technical leadership to Big Tech firms whose interests diverge from journalism's.",
+    "Newsrooms depend on corporate parents that answer to profit or to pleasing a constituency, recently the government.",
+    "The Gilded Age to Progressive Era parallel has become more apt after shifts in congressional leadership."
+  ],
+  "numbers": [],
+  "entities": [
+    {
+      "name": "Stuntbox LLC",
+      "kind": "organisation",
+      "said": "author's consultancy"
+    },
+    {
+      "name": "Nvidia",
+      "kind": "organisation",
+      "said": "described as AI's central bank and facing a possible reckoning"
+    },
+    {
+      "name": "The Atlantic and The Wall Street Journal",
+      "kind": "organisation",
+      "said": "cited on AI corporate leadership and Nvidia's role"
+    }
+  ],
+  "quote": "Bad actors have spent two years shattering norms.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Journalists and aligned independent institutions should band together to build collective strength.",
+    "Share work and methods across the industry and with the public.",
+    "Expect normal friction during progress and do not mistake it for disaster.",
+    "Do not accept the damage to norms as permanent."
+  ],
+  "predictions": [
+    {
+      "text": "Established media owners' pushback against executive overreach will be halting and uneven.",
+      "checkable": false
+    },
+    {
+      "text": "The administration will remain powerful and erratic despite being weakened.",
+      "checkable": false
+    },
+    {
+      "text": "Owners who obeyed in advance will not become defenders of journalism.",
+      "checkable": false
+    },
+    {
+      "text": "AI overinvestment is heading towards a reckoning, timing uncertain.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "policy-politics",
+    "ai-skepticism",
+    "local-news"
+  ],
+  "themes": [
+    "sceptics-and-offline"
+  ],
+  "evidence_strength": "opinion",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/shattered-is-a-choice.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

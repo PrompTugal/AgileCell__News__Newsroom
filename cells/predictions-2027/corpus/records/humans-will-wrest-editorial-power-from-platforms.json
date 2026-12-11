@@ -1,0 +1,122 @@
+{
+  "slug": "humans-will-wrest-editorial-power-from-platforms",
+  "url": "https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/",
+  "author": {
+    "name": "Sipho Kings",
+    "id": "sipho-kings",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Sipho Kings is the publisher of The Continent."
+  },
+  "headline": "Humans will wrest editorial power from platforms",
+  "thesis": "Kings argues that new extractive technologies have historically concentrated wealth and power and provoked uprisings, and that the AI boom is such a moment. Media owners repeating the social media playbook with AI firms will produce algorithm-pleasing products that audiences neither trust nor pay for. Against this, a worker-led wave of largely nonprofit, storytelling-driven experiments is moving editorial power back to direct human relationships.",
+  "claims": [
+    "Waves of resistance tend to follow technologies that concentrate wealth and power, and AI is the current example.",
+    "AI companies were built on taking the digital record of human knowledge, bought political cover to limit oversight, and in practice serve surveillance and degrade the internet.",
+    "Media owners are embracing AI firms in the same way they embraced social media platforms, and replacing staff with AI output, as at McClatchy, will fail.",
+    "Content made to please algorithms is distrusted by audiences, who will not pay for it.",
+    "Journalists worldwide are building alternatives (print, PDFs, in-person gatherings, subscriber products) that rely on direct relationships and skilled storytelling."
+  ],
+  "numbers": [
+    {
+      "value": "a fifth of people",
+      "measures": "share of people without internet access in a community where Capital B distributed a newspaper",
+      "source": "author, unsourced",
+      "source_url": null
+    },
+    {
+      "value": "$2",
+      "measures": "cover price of Capital B's printed newspaper",
+      "source": "author, unsourced",
+      "source_url": null
+    }
+  ],
+  "entities": [
+    {
+      "name": "Anthropic",
+      "kind": "organisation",
+      "said": "Cited as listing and minting millionaires during the author's San Francisco visit, and as an example of AI firms built on taking digital human knowledge."
+    },
+    {
+      "name": "Nvidia",
+      "kind": "organisation",
+      "said": "Cited as an example of tech excess in the same week."
+    },
+    {
+      "name": "McClatchy",
+      "kind": "organisation",
+      "said": "Latest example of a publisher stripping out humans in hope that AI output draws clicks."
+    },
+    {
+      "name": "The Republic (Nigeria)",
+      "kind": "organisation",
+      "said": "Publishes a quarterly print magazine; cited as an alternative model."
+    },
+    {
+      "name": "The European Correspondent",
+      "kind": "organisation",
+      "said": "Publishes a pocketbook-sized newspaper."
+    },
+    {
+      "name": "Capital B",
+      "kind": "organisation",
+      "said": "Printed a $2 newspaper for a community with low internet access."
+    },
+    {
+      "name": "El Surti (Paraguay)",
+      "kind": "organisation",
+      "said": "Gathers people to discuss their community while colouring original artwork."
+    },
+    {
+      "name": "Himal (Sri Lanka)",
+      "kind": "organisation",
+      "said": "Made a reimagined world map for subscribers."
+    },
+    {
+      "name": "Atar (Sudan)",
+      "kind": "organisation",
+      "said": "Produces a digital PDF."
+    },
+    {
+      "name": "The Continent and The Atlas",
+      "kind": "organisation",
+      "said": "Africa-focused newspapers that have grown organic subscriber bases."
+    }
+  ],
+  "quote": "This is a worker-led revolution, accountable to communities across the world.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Build direct relationships with audiences rather than relying on platforms (implied).",
+    "Experiment with formats such as print, PDFs and in-person events (implied).",
+    "Invest in skilled human storytelling (implied)."
+  ],
+  "predictions": [
+    {
+      "text": "Editorial power will shift away from platforms towards direct human-to-human relationships between newsrooms and audiences.",
+      "checkable": false
+    },
+    {
+      "text": "Newsrooms that swap people for AI content to chase clicks will not succeed.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "platforms",
+    "ai-skepticism",
+    "audience",
+    "creators",
+    "funding-business-model"
+  ],
+  "themes": [
+    "business-models",
+    "sceptics-and-offline"
+  ],
+  "evidence_strength": "anecdote",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/humans-will-wrest-editorial-power-from-platforms.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

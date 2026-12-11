@@ -1,0 +1,243 @@
+{
+  "id": "my-inbox-will-be-lousy-with-ai-products-i-dont-want",
+  "kind": "prediction",
+  "title": "My inbox will be lousy with AI products I don’t want",
+  "source_url": "https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "My inbox will be lousy with AI products I don’t want",
+      "kind": "piece",
+      "summary": "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do. Quote: \"Instead of chasing scale, smart publishers will prioritize deepening relationships with their communities and audiences.\""
+    },
+    {
+      "id": "person:christiaan-mader",
+      "label": "Christiaan Mader",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Mader argues that the majority of AI products pitched to newsrooms aim to boost output…",
+      "kind": "claim",
+      "summary": "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do."
+    },
+    {
+      "id": "claim-1",
+      "label": "Many journalism AI products feel clumsy and could be replaced by general-purpose agents",
+      "kind": "claim",
+      "summary": "Many journalism AI products feel clumsy and could be replaced by general-purpose agents."
+    },
+    {
+      "id": "claim-2",
+      "label": "The majority of vendor pitches focus on increasing reporters' output, likely written by…",
+      "kind": "claim",
+      "summary": "The majority of vendor pitches focus on increasing reporters' output, likely written by AI themselves."
+    },
+    {
+      "id": "claim-3",
+      "label": "Some AI work is valuable, such as investigative tools and Google's Pinpoint",
+      "kind": "claim",
+      "summary": "Some AI work is valuable, such as investigative tools and Google's Pinpoint."
+    },
+    {
+      "id": "claim-4",
+      "label": "AI agents will make routine reporting such as box scores obsolete",
+      "kind": "claim",
+      "summary": "AI agents will make routine reporting such as box scores obsolete."
+    },
+    {
+      "id": "claim-5",
+      "label": "The pursuit of maximum reach is fading, so AI tools to revive it waste resources",
+      "kind": "claim",
+      "summary": "The pursuit of maximum reach is fading, so AI tools to revive it waste resources."
+    },
+    {
+      "id": "org-current",
+      "label": "The Current",
+      "kind": "organisation",
+      "summary": "Author's Lafayette newsroom, building community through lunches."
+    },
+    {
+      "id": "org-google-pinpoint",
+      "label": "Google Pinpoint",
+      "kind": "organisation",
+      "summary": "Useful investigative tool the newsroom uses often."
+    },
+    {
+      "id": "org-big-local-news-muckrock-latent-trace",
+      "label": "Big Local News, MuckRock, Latent Trace",
+      "kind": "organisation",
+      "summary": "Earnest contributors to AI tools for investigative journalism."
+    },
+    {
+      "id": "org-claude",
+      "label": "Claude",
+      "kind": "organisation",
+      "summary": "Helpful for some newsroom tasks."
+    },
+    {
+      "id": "prediction-1",
+      "label": "His inbox will fill with AI product pitches he does not want",
+      "kind": "prediction",
+      "summary": "His inbox will fill with AI product pitches he does not want."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Smart publishers will prioritise deeper community relationships over scale",
+      "kind": "prediction",
+      "summary": "Smart publishers will prioritise deeper community relationships over scale."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Do not compete with AI-native outlets on volume",
+      "kind": "recommendation",
+      "summary": "Do not compete with AI-native outlets on volume."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Meet audiences in person, for example through informal lunches",
+      "kind": "recommendation",
+      "summary": "Meet audiences in person, for example through informal lunches."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Use AI selectively for investigative and support tasks",
+      "kind": "recommendation",
+      "summary": "Use AI selectively for investigative and support tasks."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:christiaan-mader",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-current",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-google-pinpoint",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-big-local-news-muckrock-latent-trace",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-claude",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

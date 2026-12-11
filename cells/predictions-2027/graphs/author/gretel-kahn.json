@@ -2,49 +2,236 @@
   "id": "gretel-kahn",
   "kind": "author",
   "title": "Gretel Kahn: predictions for 2027",
-  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "source_url": "https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/",
+  "built_from": "extracted",
   "nodes": [
     {
-      "id": "tbc-kahn/piece",
-      "label": "Gretel Kahn: prediction for 2027",
+      "id": "journalists-will-have-to-prove-theyre-human/piece",
+      "label": "Journalists will have to prove they're human",
       "kind": "piece",
-      "summary": "Journalists will have to show that they are human."
+      "summary": "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story. Quote: \"Audiences will want to know that there is an actual person behind the words.\""
     },
     {
       "id": "person:gretel-kahn",
       "label": "Gretel Kahn",
       "kind": "person",
-      "summary": "Reuters Institute"
+      "summary": "Author of the piece."
     },
     {
-      "id": "tbc-kahn/claim",
-      "label": "Journalists will have to show that they are human",
+      "id": "journalists-will-have-to-prove-theyre-human/claim",
+      "label": "Kahn argues that as bots and AI-generated writing spread into every corner of the…",
       "kind": "claim",
-      "summary": "Journalists will have to show that they are human."
+      "summary": "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story."
     },
     {
-      "id": "tbc-kahn/org-reuters-institute",
-      "label": "Reuters Institute",
+      "id": "journalists-will-have-to-prove-theyre-human/claim-1",
+      "label": "Users on platforms like Reddit increasingly accuse one another of being bots or using AI",
+      "kind": "claim",
+      "summary": "Users on platforms like Reddit increasingly accuse one another of being bots or using AI."
+    },
+    {
+      "id": "journalists-will-have-to-prove-theyre-human/claim-2",
+      "label": "As human and AI writing become harder to distinguish, audiences will favour content that…",
+      "kind": "claim",
+      "summary": "As human and AI writing become harder to distinguish, audiences will favour content that shows its creator's humanity."
+    },
+    {
+      "id": "journalists-will-have-to-prove-theyre-human/claim-3",
+      "label": "Creators, personal newsletter writers and columnists show that personality drives appeal",
+      "kind": "claim",
+      "summary": "Creators, personal newsletter writers and columnists show that personality drives appeal."
+    },
+    {
+      "id": "journalists-will-have-to-prove-theyre-human/claim-4",
+      "label": "AI can mimic writing styles, so a human voice alone is not proof of a human author",
+      "kind": "claim",
+      "summary": "AI can mimic writing styles, so a human voice alone is not proof of a human author."
+    },
+    {
+      "id": "journalists-will-have-to-prove-theyre-human/claim-5",
+      "label": "Journalism's habit of keeping reporters out of stories must be balanced against making…",
+      "kind": "claim",
+      "summary": "Journalism's habit of keeping reporters out of stories must be balanced against making human involvement visible."
+    },
+    {
+      "id": "journalists-will-have-to-prove-theyre-human/org-reddit",
+      "label": "Reddit",
       "kind": "organisation",
-      "summary": "The author's organisation, as stated on the page."
+      "summary": "Platform where the author saw users accusing each other of being bots."
+    },
+    {
+      "id": "journalists-will-have-to-prove-theyre-human/org-reuters-institute-for-the-study-of-journalism",
+      "label": "Reuters Institute for the Study of Journalism",
+      "kind": "organisation",
+      "summary": "Author's employer."
+    },
+    {
+      "id": "journalists-will-have-to-prove-theyre-human/prediction-1",
+      "label": "Journalists will increasingly have to prove a human is behind their work",
+      "kind": "prediction",
+      "summary": "Journalists will increasingly have to prove a human is behind their work."
+    },
+    {
+      "id": "journalists-will-have-to-prove-theyre-human/prediction-2",
+      "label": "More newsrooms will encourage journalists to show individual voice and personality",
+      "kind": "prediction",
+      "summary": "More newsrooms will encourage journalists to show individual voice and personality."
+    },
+    {
+      "id": "journalists-will-have-to-prove-theyre-human/prediction-3",
+      "label": "Interest will grow in tools that authenticate the human authorship of writing, similar to…",
+      "kind": "prediction",
+      "summary": "Interest will grow in tools that authenticate the human authorship of writing, similar to verified accounts."
+    },
+    {
+      "id": "journalists-will-have-to-prove-theyre-human/recommendation-1",
+      "label": "Encourage journalists to show their individual voices and personalities",
+      "kind": "recommendation",
+      "summary": "Encourage journalists to show their individual voices and personalities."
+    },
+    {
+      "id": "journalists-will-have-to-prove-theyre-human/recommendation-2",
+      "label": "Consider technical ways to verify that authors are who they claim and are human",
+      "kind": "recommendation",
+      "summary": "Consider technical ways to verify that authors are who they claim and are human."
+    },
+    {
+      "id": "journalists-will-have-to-prove-theyre-human/recommendation-3",
+      "label": "Build direct, human-to-human relationships with audiences as platform traffic falls",
+      "kind": "recommendation",
+      "summary": "Build direct, human-to-human relationships with audiences as platform traffic falls."
     }
   ],
   "edges": [
     {
-      "from": "tbc-kahn/piece",
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
       "to": "person:gretel-kahn",
       "rel": "authored-by"
     },
     {
-      "from": "tbc-kahn/piece",
-      "to": "tbc-kahn/claim",
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
+      "to": "journalists-will-have-to-prove-theyre-human/claim",
       "rel": "states"
     },
     {
-      "from": "person:gretel-kahn",
-      "to": "tbc-kahn/org-reuters-institute",
-      "rel": "affiliated-with"
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
+      "to": "journalists-will-have-to-prove-theyre-human/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/claim-1",
+      "to": "journalists-will-have-to-prove-theyre-human/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
+      "to": "journalists-will-have-to-prove-theyre-human/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/claim-2",
+      "to": "journalists-will-have-to-prove-theyre-human/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
+      "to": "journalists-will-have-to-prove-theyre-human/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/claim-3",
+      "to": "journalists-will-have-to-prove-theyre-human/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
+      "to": "journalists-will-have-to-prove-theyre-human/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/claim-4",
+      "to": "journalists-will-have-to-prove-theyre-human/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
+      "to": "journalists-will-have-to-prove-theyre-human/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/claim-5",
+      "to": "journalists-will-have-to-prove-theyre-human/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/claim",
+      "to": "journalists-will-have-to-prove-theyre-human/org-reddit",
+      "rel": "cites"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/claim",
+      "to": "journalists-will-have-to-prove-theyre-human/org-reuters-institute-for-the-study-of-journalism",
+      "rel": "cites"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
+      "to": "journalists-will-have-to-prove-theyre-human/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/claim",
+      "to": "journalists-will-have-to-prove-theyre-human/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
+      "to": "journalists-will-have-to-prove-theyre-human/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/claim",
+      "to": "journalists-will-have-to-prove-theyre-human/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
+      "to": "journalists-will-have-to-prove-theyre-human/prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/claim",
+      "to": "journalists-will-have-to-prove-theyre-human/prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
+      "to": "journalists-will-have-to-prove-theyre-human/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/recommendation-1",
+      "to": "journalists-will-have-to-prove-theyre-human/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
+      "to": "journalists-will-have-to-prove-theyre-human/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/recommendation-2",
+      "to": "journalists-will-have-to-prove-theyre-human/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
+      "to": "journalists-will-have-to-prove-theyre-human/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/recommendation-3",
+      "to": "journalists-will-have-to-prove-theyre-human/claim",
+      "rel": "answers"
     }
   ]
 }

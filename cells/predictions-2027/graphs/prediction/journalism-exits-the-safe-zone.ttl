@@ -1,0 +1,120 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#evidence-1> a pred:Evidence ;
+    rdfs:label "nearly six decades"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Length of federal funding commitment to public media before it ended in 2025. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#piece> a pred:Piece ;
+    rdfs:label "Journalism exits the safe zone"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/tracy-l-brown> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim>,
+        <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim-1>,
+        <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim-2>,
+        <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim-3>,
+        <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim-4>,
+        <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#recommendation-4> ;
+    pred:summary "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. She calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027. Quote: \"It means no longer staying in the safe zone.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/> .
+
+<https://promptugal.news/id/pred/person/tracy-l-brown> a pred:Person ;
+    rdfs:label "Tracy L. Brown"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim-1> a pred:Claim ;
+    rdfs:label "The industry is changing at record speed, with some outlets moving ahead and others…"@en ;
+    pred:kind "claim" ;
+    pred:summary "The industry is changing at record speed, with some outlets moving ahead and others falling behind."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim-2> a pred:Claim ;
+    rdfs:label "Public media lost its federal funding in 2025 when the Corporation for Public…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Public media lost its federal funding in 2025 when the Corporation for Public Broadcasting was dissolved."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim-3> a pred:Claim ;
+    rdfs:label "AI and tech giants further weakened the press in 2026"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI and tech giants further weakened the press in 2026."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim-4> a pred:Claim ;
+    rdfs:label "A change in congressional control could open a path to restoring public media funding and…"@en ;
+    pred:kind "claim" ;
+    pred:summary "A change in congressional control could open a path to restoring public media funding and slowing AI."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#org-chicago-public-media> a pred:Organisation ;
+    rdfs:label "Chicago Public Media"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/chicago-public-media> ;
+    pred:kind "organisation" ;
+    pred:summary "Author's employer."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#org-corporation-for-public-broadcasting> a pred:Organisation ;
+    rdfs:label "Corporation for Public Broadcasting"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/corporation-for-public-broadcasting> ;
+    pred:kind "organisation" ;
+    pred:summary "Dissolved in 2025, ending federal support for public media."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#org-us-congress> a pred:Organisation ;
+    rdfs:label "US Congress"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/us-congress> ;
+    pred:kind "organisation" ;
+    pred:summary "A possible Democratic majority is seen as a chance to restore funding."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Leave the safe zone and stop staying quiet"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Leave the safe zone and stop staying quiet."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Stand together against attacks on the press and against platform terms that reduce…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Stand together against attacks on the press and against platform terms that reduce publishers' control of content."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Help creators and influencers establish credibility standards"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Help creators and influencers establish credibility standards."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Collaborate on investigations, fundraising, new revenue models, community ventures and…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Collaborate on investigations, fundraising, new revenue models, community ventures and DEI work."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#prediction-1> a pred:Prediction ;
+    rdfs:label "2027 will show the consequences of both the funding loss and AI pressures"@en ;
+    pred:kind "prediction" ;
+    pred:summary "2027 will show the consequences of both the funding loss and AI pressures."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#prediction-2> a pred:Prediction ;
+    rdfs:label "The majority of news organisations will pursue collective action and collaboration in the…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "The majority of news organisations will pursue collective action and collaboration in the coming year."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim> a pred:Claim ;
+    rdfs:label "Brown argues that while journalism's core purpose of independent, fact-based reporting is…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#org-chicago-public-media>,
+        <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#org-corporation-for-public-broadcasting>,
+        <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#org-us-congress> ;
+    pred:kind "claim" ;
+    pred:summary "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. She calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#prediction-2> .
+

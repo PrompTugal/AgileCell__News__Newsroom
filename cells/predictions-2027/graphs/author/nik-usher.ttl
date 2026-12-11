@@ -1,0 +1,152 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#evidence-1> a pred:Evidence ;
+    rdfs:label "3000 BCE"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Approximate start of human sports betting. Source: Human Kinetics, as cited by Nik Usher."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#evidence-2> a pred:Evidence ;
+    rdfs:label "2024"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Year Polymarket founder's apartment was raided, with no charges. Source: Axios, as cited by Nik Usher."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#piece> a pred:Piece ;
+    rdfs:label "Newsrooms' bad romance with prediction markets"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/nik-usher> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim-2>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim-3>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim-4>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim-5>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim-6>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#recommendation-3> ;
+    pred:summary "Usher argues that news organisations' 2026 partnerships with prediction markets such as Kalshi and Polymarket repeat a familiar pattern of courting tech firms for reach and revenue, then being discarded once those firms have gained legitimacy. The deals lend credibility to companies with questionable ties and practices while giving newsrooms modest income, and they risk eroding public trust further. Quote: \"People lie with money all the time, and news organizations should stop being duped.\""@en .
+
+<https://promptugal.news/id/pred/person/nik-usher> a pred:Person ;
+    rdfs:label "Nik Usher"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim-1> a pred:Claim ;
+    rdfs:label "Prediction markets gained prominence in 2026 through deals with major outlets and the AP"@en ;
+    pred:kind "claim" ;
+    pred:summary "Prediction markets gained prominence in 2026 through deals with major outlets and the AP."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim-2> a pred:Claim ;
+    rdfs:label "Newsrooms lend these companies legitimacy in exchange for limited revenue, as with…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Newsrooms lend these companies legitimacy in exchange for limited revenue, as with earlier platform partnerships."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim-3> a pred:Claim ;
+    rdfs:label "The markets have close ties to regulators and political figures, and insider advantage is…"@en ;
+    pred:kind "claim" ;
+    pred:summary "The markets have close ties to regulators and political figures, and insider advantage is hard to prevent."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim-4> a pred:Claim ;
+    rdfs:label "Market promotion on social media can spread misinformation, and bets on deaths have…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Market promotion on social media can spread misinformation, and bets on deaths have occurred despite rules."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim-5> a pred:Claim ;
+    rdfs:label "Adopting the industry term 'event contracts' obscures that people are gambling"@en ;
+    pred:kind "claim" ;
+    pred:summary "Adopting the industry term 'event contracts' obscures that people are gambling."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim-6> a pred:Claim ;
+    rdfs:label "Treating market odds as public opinion is a logical error because the majority of people…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Treating market odds as public opinion is a logical error because the majority of people do not trade."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#org-associated-press> a pred:Organisation ;
+    rdfs:label "Associated Press"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Licensed election data to Kalshi."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#org-cftc> a pred:Organisation ;
+    rdfs:label "CFTC"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Regulator described as too close to prediction markets."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#org-cnn-cnbc-dow-jones-fox-cbs> a pred:Organisation ;
+    rdfs:label "CNN, CNBC, Dow Jones, Fox, CBS"@en ;
+    pred:kind "organisation" ;
+    pred:summary "News organisations with 2026 prediction market deals."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#org-founders-fund> a pred:Organisation ;
+    rdfs:label "Founders Fund"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Backed Polymarket's election betting."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#org-kalshi> a pred:Organisation ;
+    rdfs:label "Kalshi"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Prediction market partnered with CNN, CNBC and others and licensing AP election data; criticised for regulatory and political ties."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#org-polymarket> a pred:Organisation ;
+    rdfs:label "Polymarket"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Prediction market partnered with Dow Jones; linked to insider trading and misinformation concerns."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Avoid or exit partnerships with prediction markets"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Avoid or exit partnerships with prediction markets."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Do not adopt the industry's 'event contracts' language; call it gambling"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Do not adopt the industry's 'event contracts' language; call it gambling."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Do not present market odds as a measure of public opinion"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Do not present market odds as a measure of public opinion."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#prediction-1> a pred:Prediction ;
+    rdfs:label "The relationship between newsrooms and prediction markets will sour in 2027"@en ;
+    pred:kind "prediction" ;
+    pred:summary "The relationship between newsrooms and prediction markets will sour in 2027."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#prediction-2> a pred:Prediction ;
+    rdfs:label "Prediction markets will become independent of news partners once their legitimacy is…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Prediction markets will become independent of news partners once their legitimacy is established."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#prediction-3> a pred:Prediction ;
+    rdfs:label "These partnerships will further erode public trust in the media"@en ;
+    pred:kind "prediction" ;
+    pred:summary "These partnerships will further erode public trust in the media."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim> a pred:Claim ;
+    rdfs:label "Usher argues that news organisations' 2026 partnerships with prediction markets such as…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#org-associated-press>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#org-cftc>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#org-cnn-cnbc-dow-jones-fox-cbs>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#org-founders-fund>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#org-kalshi>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#org-polymarket> ;
+    pred:kind "claim" ;
+    pred:summary "Usher argues that news organisations' 2026 partnerships with prediction markets such as Kalshi and Polymarket repeat a familiar pattern of courting tech firms for reach and revenue, then being discarded once those firms have gained legitimacy. The deals lend credibility to companies with questionable ties and practices while giving newsrooms modest income, and they risk eroding public trust further."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#prediction-3> .
+

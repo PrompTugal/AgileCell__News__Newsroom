@@ -1,45 +1,195 @@
 {
   "id": "ai-isnt-just-a-tool-its-a-team-sport",
   "kind": "prediction",
-  "title": "Duy Nguyen: prediction for 2027",
+  "title": "AI isn't just a tool. It's a team sport.",
   "source_url": "https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "piece",
-      "label": "Duy Nguyen: prediction for 2027",
+      "label": "AI isn't just a tool. It's a team sport.",
       "kind": "piece",
-      "summary": "AI work in newsrooms is a team effort: the Epstein Files Engine involved hundreds of journalists and fed dozens of stories, and ProPublica has open-sourced tools."
+      "summary": "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice. Citing peers worldwide, he calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms. Quote: \"AI can be a canvas for radical collaboration.\""
     },
     {
       "id": "person:duy-nguyen",
       "label": "Duy Nguyen",
       "kind": "person",
-      "summary": "NYT"
+      "summary": "Author of the piece."
     },
     {
       "id": "claim",
-      "label": "AI work in newsrooms is a team effort: the Epstein Files Engine involved hundreds of…",
+      "label": "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's…",
       "kind": "claim",
-      "summary": "AI work in newsrooms is a team effort: the Epstein Files Engine involved hundreds of journalists and fed dozens of stories, and ProPublica has open-sourced tools."
+      "summary": "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice. Citing peers worldwide, he calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms."
     },
     {
-      "id": "prod-epstein-files-engine",
-      "label": "Epstein Files Engine",
-      "kind": "product",
-      "summary": "used by hundreds of journalists for dozens of stories"
+      "id": "claim-1",
+      "label": "The Times built AI search tools for the DOJ's Epstein release, and its main tool was a…",
+      "kind": "claim",
+      "summary": "The Times built AI search tools for the DOJ's Epstein release, and its main tool was a chatbot rather than a search engine."
     },
     {
-      "id": "org-propublica",
-      "label": "ProPublica",
+      "id": "claim-2",
+      "label": "A shared document of colleagues' questions became a hub that drove training and…",
+      "kind": "claim",
+      "summary": "A shared document of colleagues' questions became a hub that drove training and responsible use."
+    },
+    {
+      "id": "claim-3",
+      "label": "Newsrooms worldwide are building shared AI practice through prompt clinics, labs…",
+      "kind": "claim",
+      "summary": "Newsrooms worldwide are building shared AI practice through prompt clinics, labs, open-source tools and community platforms."
+    },
+    {
+      "id": "claim-4",
+      "label": "Tech companies building AI have little incentive to produce information, accountability…",
+      "kind": "claim",
+      "summary": "Tech companies building AI have little incentive to produce information, accountability and connection, so journalism must."
+    },
+    {
+      "id": "claim-5",
+      "label": "Journalism needs to rethink how it serves AI platforms, as it once reinvented…",
+      "kind": "claim",
+      "summary": "Journalism needs to rethink how it serves AI platforms, as it once reinvented storytelling online."
+    },
+    {
+      "id": "org-new-york-times",
+      "label": "The New York Times",
       "kind": "organisation",
-      "summary": "open-sourced its tools"
+      "summary": "built the Epstein Files Engine and AI News Labs"
     },
     {
-      "id": "org-nyt",
-      "label": "NYT",
+      "id": "org-us-department-of-justice",
+      "label": "US Department of Justice",
       "kind": "organisation",
-      "summary": "The author's organisation, as stated on the page."
+      "summary": "released the Epstein files"
+    },
+    {
+      "id": "org-radio-canada",
+      "label": "Radio-Canada",
+      "kind": "organisation",
+      "summary": "ran prompt clinics"
+    },
+    {
+      "id": "org-aftonbladet",
+      "label": "Aftonbladet",
+      "kind": "organisation",
+      "summary": "set up a shared AI experimentation space"
+    },
+    {
+      "id": "org-lenfest-institute-and-propublica",
+      "label": "Lenfest Institute and ProPublica",
+      "kind": "organisation",
+      "summary": "AI fellows open-sourced a spreadsheet extension and tip analysis tool"
+    },
+    {
+      "id": "org-city-bureau",
+      "label": "City Bureau",
+      "kind": "organisation",
+      "summary": "builds resident briefings from Documenters observations"
+    },
+    {
+      "id": "org-cofacts",
+      "label": "Cofacts",
+      "kind": "organisation",
+      "summary": "Taiwanese community fact-checking platform using AI to triage messages"
+    },
+    {
+      "id": "org-rappler",
+      "label": "Rappler",
+      "kind": "organisation",
+      "summary": "crowdsources tips on MUNI and serves reporting via its own chatbot"
+    },
+    {
+      "id": "org-scroll-in",
+      "label": "Scroll.in",
+      "kind": "organisation",
+      "summary": "rallying publishers around structured news for AI assistants"
+    },
+    {
+      "id": "org-outlier-media",
+      "label": "Outlier Media",
+      "kind": "organisation",
+      "summary": "founder quoted on journalism's core products"
+    },
+    {
+      "id": "prediction-1",
+      "label": "AI will become a place where teamwork happens and communities form",
+      "kind": "prediction",
+      "summary": "AI will become a place where teamwork happens and communities form."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Journalism will need radical collaborations in 2027 and to rethink how it supplies its…",
+      "kind": "prediction",
+      "summary": "Journalism will need radical collaborations in 2027 and to rethink how it supplies its products to AI."
+    },
+    {
+      "id": "evidence-1",
+      "label": "millions",
+      "kind": "evidence",
+      "summary": "Epstein files released by the DOJ on 30 January. Source: author, unsourced."
+    },
+    {
+      "id": "evidence-2",
+      "label": "hundreds",
+      "kind": "evidence",
+      "summary": "Times journalists who used the Epstein Files Engine. Source: author, unsourced."
+    },
+    {
+      "id": "evidence-3",
+      "label": "dozens",
+      "kind": "evidence",
+      "summary": "Stories supported by the Engine. Source: author, unsourced."
+    },
+    {
+      "id": "evidence-4",
+      "label": "1-million-character",
+      "kind": "evidence",
+      "summary": "Limit reached by the shared question document in May. Source: author, unsourced."
+    },
+    {
+      "id": "evidence-5",
+      "label": "11",
+      "kind": "evidence",
+      "summary": "Newsrooms sponsored by the Lenfest Institute to hire AI fellows in 2024. Source: Lenfest Institute, as cited by Duy Nguyen."
+    },
+    {
+      "id": "evidence-6",
+      "label": "15,000",
+      "kind": "evidence",
+      "summary": "Public meeting observations summarised by City Bureau from its Documenters network. Source: City Bureau, as cited by Duy Nguyen."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Create shared spaces for AI experimentation and training",
+      "kind": "recommendation",
+      "summary": "Create shared spaces for AI experimentation and training."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Run collaborative sessions such as prompt clinics",
+      "kind": "recommendation",
+      "summary": "Run collaborative sessions such as prompt clinics."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Open-source useful tools",
+      "kind": "recommendation",
+      "summary": "Open-source useful tools."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Pursue radical collaboration across newsrooms and communities",
+      "kind": "recommendation",
+      "summary": "Pursue radical collaboration across newsrooms and communities."
+    },
+    {
+      "id": "recommendation-5",
+      "label": "Adopt structured news approaches for AI assistants",
+      "kind": "recommendation",
+      "summary": "Adopt structured news approaches for AI assistants."
     }
   ],
   "edges": [
@@ -54,19 +204,209 @@
       "rel": "states"
     },
     {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
       "from": "claim",
-      "to": "prod-epstein-files-engine",
+      "to": "org-new-york-times",
       "rel": "cites"
     },
     {
       "from": "claim",
-      "to": "org-propublica",
+      "to": "org-us-department-of-justice",
       "rel": "cites"
     },
     {
-      "from": "person:duy-nguyen",
-      "to": "org-nyt",
-      "rel": "affiliated-with"
+      "from": "claim",
+      "to": "org-radio-canada",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-aftonbladet",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-lenfest-institute-and-propublica",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-city-bureau",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-cofacts",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-rappler",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-scroll-in",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-outlier-media",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-6",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-6",
+      "to": "org-city-bureau",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-5",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-5",
+      "to": "claim",
+      "rel": "answers"
     }
   ]
 }

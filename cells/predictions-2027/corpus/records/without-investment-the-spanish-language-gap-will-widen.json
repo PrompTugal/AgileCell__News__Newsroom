@@ -1,0 +1,124 @@
+{
+  "slug": "without-investment-the-spanish-language-gap-will-widen",
+  "url": "https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/",
+  "author": {
+    "name": "Amanda Zamora",
+    "id": "amanda-zamora",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "founder and principal of Agencia Media, an audience strategy consultancy"
+  },
+  "headline": "Without investment, the Spanish-language gap will widen",
+  "thesis": "There is clear unmet demand for Spanish-language news and podcasts, yet legacy publishers are cutting Spanish-language staff and leaning on AI translation. Zamora predicts the supply gap will widen in 2027 without more investment, and argues Spanish-first journalism must start from community questions, not translation, backed by multiyear funding and partnerships.",
+  "claims": [
+    "Latino media leaders consistently cite insufficient resources for Spanish-first journalism.",
+    "Audience data shows strong unmet demand for Spanish-language news and podcasts.",
+    "McClatchy's cuts eliminated Spanish-language newsrooms and reporters in several communities.",
+    "AI translation and cheaper workflows are not a substitute for an audience strategy.",
+    "Spanish-serving outlets are doing the work but lack operating runway to grow."
+  ],
+  "numbers": [
+    {
+      "value": "68%",
+      "measures": "recent Latino immigrants who prefer news in Spanish",
+      "source": "Pew Research Center",
+      "source_url": "https://www.pewresearch.org/journalism/2024/03/19/english-and-spanish-language-news-consumption-among-hispanics/",
+      "as_cited_by": "Amanda Zamora"
+    },
+    {
+      "value": "56%",
+      "measures": "recent Latino immigrants who largely get news in Spanish",
+      "source": "Pew Research Center",
+      "source_url": "https://www.pewresearch.org/journalism/2024/03/19/english-and-spanish-language-news-consumption-among-hispanics/",
+      "as_cited_by": "Amanda Zamora"
+    },
+    {
+      "value": "52%",
+      "measures": "Spanish-language podcast listeners wanting more shows in Spanish",
+      "source": "Edison Research, via Radio Ink",
+      "source_url": "https://radioink.com/2025/09/19/edison-cultural-stories-and-spanish-hosts-drive-latino-listening/",
+      "as_cited_by": "Amanda Zamora"
+    },
+    {
+      "value": "38%",
+      "measures": "Latino listeners overall wanting more Spanish-language shows",
+      "source": "Edison Research, via Radio Ink",
+      "source_url": "https://radioink.com/2025/09/19/edison-cultural-stories-and-spanish-hosts-drive-latino-listening/",
+      "as_cited_by": "Amanda Zamora"
+    },
+    {
+      "value": "more than 90 union jobs across 17 publications",
+      "measures": "McClatchy's September cuts",
+      "source": "Objective Journalism",
+      "source_url": "https://www.objectivejournalism.org/p/mcclatchy-layoffs-cause-end-of-an-era-for-some-spanish-language-papers",
+      "as_cited_by": "Amanda Zamora"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Agencia Media",
+      "kind": "organisation",
+      "said": "author's consultancy"
+    },
+    {
+      "name": "McClatchy",
+      "kind": "organisation",
+      "said": "cut Spanish-language staff in September"
+    },
+    {
+      "name": "El Nuevo Herald",
+      "kind": "organisation",
+      "said": "Miami newsroom eliminated"
+    },
+    {
+      "name": "Vida en el Valle",
+      "kind": "organisation",
+      "said": "last remaining employee cut"
+    },
+    {
+      "name": "Enlace Latino NC, Conecta Arizona, La Esquina TX, 2Puntos, Planeta Venus",
+      "kind": "organisation",
+      "said": "Spanish-serving outlets needing more runway"
+    },
+    {
+      "name": "Altavoz Lab",
+      "kind": "organisation",
+      "said": "invests in individual journalists trusted by their communities"
+    },
+    {
+      "name": "Factchequeado",
+      "kind": "organisation",
+      "said": "fights Spanish-language misinformation through media allies; an Agencia Media client"
+    }
+  ],
+  "quote": "As Spanish-first outlets know best, translation alone isn't an audience strategy.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Give Spanish-first outlets unrestricted, multiyear grants supporting diversified revenue.",
+    "Legacy newsrooms should partner with Spanish-first outlets to share resources and expand coverage.",
+    "Fund individuals serving Spanish-speaking audiences, whether in newsrooms, independent channels or freelance."
+  ],
+  "predictions": [
+    {
+      "text": "The gap between supply of and demand for Spanish-language journalism will widen in 2027 without greater investment.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "audience",
+    "local-news",
+    "funding-business-model",
+    "ai-in-newsroom"
+  ],
+  "themes": [
+    "business-models"
+  ],
+  "evidence_strength": "data",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/without-investment-the-spanish-language-gap-will-widen.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

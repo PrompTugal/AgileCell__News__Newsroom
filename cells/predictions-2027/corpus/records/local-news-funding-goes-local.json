@@ -1,0 +1,100 @@
+{
+  "slug": "local-news-funding-goes-local",
+  "url": "https://www.niemanlab.org/2026/12/local-news-funding-goes-local/",
+  "author": {
+    "name": "Dale R. Anglin",
+    "id": "dale-r-anglin",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Dale Anglin is executive director of Press Forward."
+  },
+  "headline": "Local news funding goes…local",
+  "thesis": "Anglin argues that support for local news is broadening from national foundations to local donors, with Press Forward chapters across 50 regions and states pooling money for newsrooms. She predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity.",
+  "claims": [
+    "Local leaders in 50 regions and states have formed Press Forward chapters to fund local news.",
+    "The model began about a decade ago in Denver with what became the Colorado Media Project.",
+    "Chicago foundations pooled money for immigration reporting, and Iowa's chapter is pursuing local news endowments in every county.",
+    "Local donors understand their communities and stay committed beyond short-term crises.",
+    "Recruiting local donors is hard, which is partly why chapters exist."
+  ],
+  "numbers": [
+    {
+      "value": "50 regions and states",
+      "measures": "areas with Press Forward local chapters",
+      "source": "Press Forward",
+      "source_url": "https://pressforward.news/locals",
+      "as_cited_by": "Dale R. Anglin"
+    },
+    {
+      "value": "$87 million",
+      "measures": "total invested over three years",
+      "source": "Press Forward impact report",
+      "source_url": "https://www.pressforward.news/impact2026/",
+      "as_cited_by": "Dale R. Anglin"
+    },
+    {
+      "value": "$53 million",
+      "measures": "amount invested in the last year",
+      "source": "Press Forward impact report",
+      "source_url": "https://www.pressforward.news/impact2026/",
+      "as_cited_by": "Dale R. Anglin"
+    },
+    {
+      "value": "10 local foundations",
+      "measures": "Chicago funders pooling money for immigration reporting, two new to journalism",
+      "source": "Press Forward Chicago article",
+      "source_url": "https://www.pressforward.news/press-forward-chicago-moved-quickly-to-support-immigration-reporting-when-it-mattered-most/",
+      "as_cited_by": "Dale R. Anglin"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Press Forward",
+      "kind": "organisation",
+      "said": "Author's organisation with local funding chapters."
+    },
+    {
+      "name": "Colorado Media Project",
+      "kind": "organisation",
+      "said": "Denver-born pooled funding effort still closing coverage gaps."
+    },
+    {
+      "name": "Democracy Fund",
+      "kind": "organisation",
+      "said": "Helped establish the Colorado Media Project."
+    },
+    {
+      "name": "Iowa Press Forward chapter",
+      "kind": "organisation",
+      "said": "Working towards local news endowments in every county."
+    }
+  ],
+  "quote": "Your newsroom's next funder could be your neighbor.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Build local donor bases alongside national funders.",
+    "Show how coverage improves community well-being.",
+    "Invest in fundraising capacity, including staff and board-led introductions and asks."
+  ],
+  "predictions": [
+    {
+      "text": "More local foundations will fund local news for the first time in 2027 .",
+      "checkable": true
+    }
+  ],
+  "tags": [
+    "local-news",
+    "funding-business-model"
+  ],
+  "themes": [
+    "business-models"
+  ],
+  "evidence_strength": "mixed",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/local-news-funding-goes-local.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

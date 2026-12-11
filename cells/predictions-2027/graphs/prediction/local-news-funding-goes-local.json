@@ -1,0 +1,291 @@
+{
+  "id": "local-news-funding-goes-local",
+  "kind": "prediction",
+  "title": "Local news funding goes…local",
+  "source_url": "https://www.niemanlab.org/2026/12/local-news-funding-goes-local/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Local news funding goes…local",
+      "kind": "piece",
+      "summary": "Anglin argues that support for local news is broadening from national foundations to local donors, with Press Forward chapters across 50 regions and states pooling money for newsrooms. She predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity. Quote: \"Your newsroom's next funder could be your neighbor.\""
+    },
+    {
+      "id": "person:dale-r-anglin",
+      "label": "Dale R. Anglin",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Anglin argues that support for local news is broadening from national foundations to…",
+      "kind": "claim",
+      "summary": "Anglin argues that support for local news is broadening from national foundations to local donors, with Press Forward chapters across 50 regions and states pooling money for newsrooms. She predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity."
+    },
+    {
+      "id": "claim-1",
+      "label": "Local leaders in 50 regions and states have formed Press Forward chapters to fund local…",
+      "kind": "claim",
+      "summary": "Local leaders in 50 regions and states have formed Press Forward chapters to fund local news."
+    },
+    {
+      "id": "claim-2",
+      "label": "The model began about a decade ago in Denver with what became the Colorado Media Project",
+      "kind": "claim",
+      "summary": "The model began about a decade ago in Denver with what became the Colorado Media Project."
+    },
+    {
+      "id": "claim-3",
+      "label": "Chicago foundations pooled money for immigration reporting, and Iowa's chapter is…",
+      "kind": "claim",
+      "summary": "Chicago foundations pooled money for immigration reporting, and Iowa's chapter is pursuing local news endowments in every county."
+    },
+    {
+      "id": "claim-4",
+      "label": "Local donors understand their communities and stay committed beyond short-term crises",
+      "kind": "claim",
+      "summary": "Local donors understand their communities and stay committed beyond short-term crises."
+    },
+    {
+      "id": "claim-5",
+      "label": "Recruiting local donors is hard, which is partly why chapters exist",
+      "kind": "claim",
+      "summary": "Recruiting local donors is hard, which is partly why chapters exist."
+    },
+    {
+      "id": "org-press-forward",
+      "label": "Press Forward",
+      "kind": "organisation",
+      "summary": "Author's organisation with local funding chapters."
+    },
+    {
+      "id": "org-colorado-media-project",
+      "label": "Colorado Media Project",
+      "kind": "organisation",
+      "summary": "Denver-born pooled funding effort still closing coverage gaps."
+    },
+    {
+      "id": "org-democracy-fund",
+      "label": "Democracy Fund",
+      "kind": "organisation",
+      "summary": "Helped establish the Colorado Media Project."
+    },
+    {
+      "id": "org-iowa-press-forward-chapter",
+      "label": "Iowa Press Forward chapter",
+      "kind": "organisation",
+      "summary": "Working towards local news endowments in every county."
+    },
+    {
+      "id": "prediction-1",
+      "label": "More local foundations will fund local news for the first time in 2027 ",
+      "kind": "prediction",
+      "summary": "More local foundations will fund local news for the first time in 2027  (checkable)."
+    },
+    {
+      "id": "evidence-1",
+      "label": "50 regions and states",
+      "kind": "evidence",
+      "summary": "Areas with Press Forward local chapters. Source: Press Forward, as cited by Dale R. Anglin."
+    },
+    {
+      "id": "evidence-2",
+      "label": "$87 million",
+      "kind": "evidence",
+      "summary": "Total invested over three years. Source: Press Forward impact report, as cited by Dale R. Anglin."
+    },
+    {
+      "id": "evidence-3",
+      "label": "$53 million",
+      "kind": "evidence",
+      "summary": "Amount invested in the last year. Source: Press Forward impact report, as cited by Dale R. Anglin."
+    },
+    {
+      "id": "evidence-4",
+      "label": "10 local foundations",
+      "kind": "evidence",
+      "summary": "Chicago funders pooling money for immigration reporting, two new to journalism. Source: Press Forward Chicago article, as cited by Dale R. Anglin."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Build local donor bases alongside national funders",
+      "kind": "recommendation",
+      "summary": "Build local donor bases alongside national funders."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Show how coverage improves community well-being",
+      "kind": "recommendation",
+      "summary": "Show how coverage improves community well-being."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Invest in fundraising capacity, including staff and board-led introductions and asks",
+      "kind": "recommendation",
+      "summary": "Invest in fundraising capacity, including staff and board-led introductions and asks."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:dale-r-anglin",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-press-forward",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-colorado-media-project",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-democracy-fund",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-iowa-press-forward-chapter",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "org-press-forward",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "org-press-forward",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-3",
+      "to": "org-press-forward",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-4",
+      "to": "org-press-forward",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

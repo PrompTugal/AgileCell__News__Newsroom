@@ -1,57 +1,129 @@
 {
   "id": "now-we-will-all-build",
   "kind": "prediction",
-  "title": "Burt Herman: prediction for 2027",
+  "title": "Now we will all build",
   "source_url": "https://www.niemanlab.org/2026/12/now-we-will-all-build/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "piece",
-      "label": "Burt Herman: prediction for 2027",
+      "label": "Now we will all build",
       "kind": "piece",
-      "summary": "Journalists will all build their own tools, and builders take on maintenance, security and bots."
+      "summary": "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight. Quote: \"Coding agents are generally good at helping people think of potential edge cases\""
     },
     {
       "id": "person:burt-herman",
       "label": "Burt Herman",
       "kind": "person",
-      "summary": "Hacks/Hackers"
+      "summary": "Author of the piece."
     },
     {
       "id": "claim",
-      "label": "Journalists will all build their own tools, and builders take on maintenance, security…",
+      "label": "Herman argues that AI-assisted coding is turning journalists without technical…",
       "kind": "claim",
-      "summary": "Journalists will all build their own tools, and builders take on maintenance, security and bots."
+      "summary": "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight."
+    },
+    {
+      "id": "claim-1",
+      "label": "Planet Detroit's founder built AI-assisted tools that cut newsletter work and added civic…",
+      "kind": "claim",
+      "summary": "Planet Detroit's founder built AI-assisted tools that cut newsletter work and added civic features."
+    },
+    {
+      "id": "claim-2",
+      "label": "Small newsrooms can move faster because they avoid the politics and red tape of large…",
+      "kind": "claim",
+      "summary": "Small newsrooms can move faster because they avoid the politics and red tape of large organisations."
+    },
+    {
+      "id": "claim-3",
+      "label": "Journalists at vibe-coding sessions are building tools such as story budgets…",
+      "kind": "claim",
+      "summary": "Journalists at vibe-coding sessions are building tools such as story budgets, traffic-camera dashboards and voter guides."
+    },
+    {
+      "id": "claim-4",
+      "label": "AI-built tools need ongoing testing and security upkeep, as bot sign-ups to a form showed",
+      "kind": "claim",
+      "summary": "AI-built tools need ongoing testing and security upkeep, as bot sign-ups to a form showed."
+    },
+    {
+      "id": "claim-5",
+      "label": "Each tool built makes later projects easier because infrastructure and data feeds can be…",
+      "kind": "claim",
+      "summary": "Each tool built makes later projects easier because infrastructure and data feeds can be reused."
     },
     {
       "id": "org-planet-detroit",
       "label": "Planet Detroit",
       "kind": "organisation",
-      "summary": "built a newsletter tool"
-    },
-    {
-      "id": "org-sf-public-press",
-      "label": "SF Public Press",
-      "kind": "organisation",
-      "summary": "built a budgeting tool"
+      "summary": "Small outlet whose founder builds AI-assisted tools including a voter guide."
     },
     {
       "id": "org-hacks-hackers",
       "label": "Hacks/Hackers",
       "kind": "organisation",
-      "summary": "The author's organisation, as stated on the page."
+      "summary": "Author's organisation; hosts vibe-coding show-and-tell sessions."
+    },
+    {
+      "id": "org-san-francisco-public-press",
+      "label": "San Francisco Public Press",
+      "kind": "organisation",
+      "summary": "Co-founder built a story-budgeting tool with ChatGPT Codex."
+    },
+    {
+      "id": "org-spectrum-news",
+      "label": "Spectrum News",
+      "kind": "organisation",
+      "summary": "Producer built a Kentucky traffic-camera dashboard."
+    },
+    {
+      "id": "org-anthropic",
+      "label": "Anthropic",
+      "kind": "organisation",
+      "summary": "Cited for a study on how AI is changing work."
+    },
+    {
+      "id": "prediction-1",
+      "label": "Staff at small outlets will drive news innovation starting in 2027",
+      "kind": "prediction",
+      "summary": "Staff at small outlets will drive news innovation starting in 2027."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Everyone in journalism will be building their own tools",
+      "kind": "prediction",
+      "summary": "Everyone in journalism will be building their own tools."
     },
     {
       "id": "evidence-1",
-      "label": "4h",
+      "label": "four hours to about 30 minutes",
       "kind": "evidence",
-      "summary": "Time to produce the Planet Detroit newsletter before its tool. Source: not named in the digest, as cited by Burt Herman."
+      "summary": "Newsletter production time saved by an AI-built tool at Planet Detroit. Source: author, unsourced."
     },
     {
       "id": "evidence-2",
-      "label": "~30 min",
+      "label": "five-person staff",
       "kind": "evidence",
-      "summary": "Time to produce the Planet Detroit newsletter with its tool. Source: not named in the digest, as cited by Burt Herman."
+      "summary": "Planet Detroit staff size. Source: author, unsourced."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Let journalists build tools for their own problems with AI coding assistants",
+      "kind": "recommendation",
+      "summary": "Let journalists build tools for their own problems with AI coding assistants."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Test, secure and monitor AI-built tools for edge cases",
+      "kind": "recommendation",
+      "summary": "Test, secure and monitor AI-built tools for edge cases."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Reuse infrastructure across projects; large organisations should bring tech closer to…",
+      "kind": "recommendation",
+      "summary": "Reuse infrastructure across projects; large organisations should bring tech closer to problems."
     }
   ],
   "edges": [
@@ -66,19 +138,99 @@
       "rel": "states"
     },
     {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
       "from": "claim",
       "to": "org-planet-detroit",
       "rel": "cites"
     },
     {
       "from": "claim",
-      "to": "org-sf-public-press",
+      "to": "org-hacks-hackers",
       "rel": "cites"
     },
     {
-      "from": "person:burt-herman",
-      "to": "org-hacks-hackers",
-      "rel": "affiliated-with"
+      "from": "claim",
+      "to": "org-san-francisco-public-press",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-spectrum-news",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-anthropic",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
     },
     {
       "from": "evidence-1",
@@ -89,6 +241,36 @@
       "from": "evidence-2",
       "to": "claim",
       "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
     }
   ]
 }

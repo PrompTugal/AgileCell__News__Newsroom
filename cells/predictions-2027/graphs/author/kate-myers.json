@@ -2,14 +2,14 @@
   "id": "kate-myers",
   "kind": "author",
   "title": "Kate Myers: predictions for 2027",
-  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "source_url": "https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/",
+  "built_from": "extracted",
   "nodes": [
     {
-      "id": "tbc-myers/piece",
-      "label": "Kate Myers: prediction for 2027",
+      "id": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "label": "News orgs find new ways to get more doers",
       "kind": "piece",
-      "summary": "Newsrooms will have in-house doers, possibly fractional or shared between organisations."
+      "summary": "Good ideas in news organisations stall because stretched staff lack capacity to test them. Myers predicts that in 2027 newsrooms will bring in embedded, hands-on doers, fractional, temporary or shared across organisations, who build systems and test products before permanent commitment, supported by new forms of catalytic capital. Quote: \"Coaching imparts a method; consultants advise on a project.\""
     },
     {
       "id": "person:kate-myers",
@@ -18,22 +18,225 @@
       "summary": "Author of the piece."
     },
     {
-      "id": "tbc-myers/claim",
-      "label": "Newsrooms will have in-house doers, possibly fractional or shared between organisations",
+      "id": "news-orgs-find-new-ways-to-get-more-doers/claim",
+      "label": "Good ideas in news organisations stall because stretched staff lack capacity to test them",
       "kind": "claim",
-      "summary": "Newsrooms will have in-house doers, possibly fractional or shared between organisations."
+      "summary": "Good ideas in news organisations stall because stretched staff lack capacity to test them. Myers predicts that in 2027 newsrooms will bring in embedded, hands-on doers, fractional, temporary or shared across organisations, who build systems and test products before permanent commitment, supported by new forms of catalytic capital."
+    },
+    {
+      "id": "news-orgs-find-new-ways-to-get-more-doers/claim-1",
+      "label": "Innovative leaders are overloaded, leading to burnout and stalled ideas",
+      "kind": "claim",
+      "summary": "Innovative leaders are overloaded, leading to burnout and stalled ideas."
+    },
+    {
+      "id": "news-orgs-find-new-ways-to-get-more-doers/claim-2",
+      "label": "Coaches change what leaders know, but embedded doers change how organisations actually…",
+      "kind": "claim",
+      "summary": "Coaches change what leaders know, but embedded doers change how organisations actually operate."
+    },
+    {
+      "id": "news-orgs-find-new-ways-to-get-more-doers/claim-3",
+      "label": "Embedded experts can build products and revenue before an organisation commits to…",
+      "kind": "claim",
+      "summary": "Embedded experts can build products and revenue before an organisation commits to permanent hires, or show an idea should be dropped."
+    },
+    {
+      "id": "news-orgs-find-new-ways-to-get-more-doers/claim-4",
+      "label": "Sharing senior roles such as a chief revenue officer across outlets makes fair pay for…",
+      "kind": "claim",
+      "summary": "Sharing senior roles such as a chief revenue officer across outlets makes fair pay for top talent affordable."
+    },
+    {
+      "id": "news-orgs-find-new-ways-to-get-more-doers/claim-5",
+      "label": "Journalism needs stronger operational infrastructure",
+      "kind": "claim",
+      "summary": "Journalism needs stronger operational infrastructure."
+    },
+    {
+      "id": "news-orgs-find-new-ways-to-get-more-doers/org-purple-pen-labs",
+      "label": "Purple Pen Labs",
+      "kind": "organisation",
+      "summary": "author's company"
+    },
+    {
+      "id": "news-orgs-find-new-ways-to-get-more-doers/prediction-1",
+      "label": "News organisations will increasingly use embedded fractional, temporary or shared staff…",
+      "kind": "prediction",
+      "summary": "News organisations will increasingly use embedded fractional, temporary or shared staff in 2027."
+    },
+    {
+      "id": "news-orgs-find-new-ways-to-get-more-doers/prediction-2",
+      "label": "New funding tools such as loans, impact investment and other catalytic capital may open…",
+      "kind": "prediction",
+      "summary": "New funding tools such as loans, impact investment and other catalytic capital may open up."
+    },
+    {
+      "id": "news-orgs-find-new-ways-to-get-more-doers/recommendation-1",
+      "label": "Bring in hands-on embedded resources rather than relying only on coaches or consultants",
+      "kind": "recommendation",
+      "summary": "Bring in hands-on embedded resources rather than relying only on coaches or consultants."
+    },
+    {
+      "id": "news-orgs-find-new-ways-to-get-more-doers/recommendation-2",
+      "label": "Have embedded staff build durable systems and hand them to permanent teams",
+      "kind": "recommendation",
+      "summary": "Have embedded staff build durable systems and hand them to permanent teams."
+    },
+    {
+      "id": "news-orgs-find-new-ways-to-get-more-doers/recommendation-3",
+      "label": "Test new products and revenue lines with embedded experts before hiring permanently",
+      "kind": "recommendation",
+      "summary": "Test new products and revenue lines with embedded experts before hiring permanently."
+    },
+    {
+      "id": "news-orgs-find-new-ways-to-get-more-doers/recommendation-4",
+      "label": "Share the cost of senior roles across partner organisations",
+      "kind": "recommendation",
+      "summary": "Share the cost of senior roles across partner organisations."
+    },
+    {
+      "id": "news-orgs-find-new-ways-to-get-more-doers/recommendation-5",
+      "label": "Borrow shared-services and fractional staffing models from other industries",
+      "kind": "recommendation",
+      "summary": "Borrow shared-services and fractional staffing models from other industries."
     }
   ],
   "edges": [
     {
-      "from": "tbc-myers/piece",
+      "from": "news-orgs-find-new-ways-to-get-more-doers/piece",
       "to": "person:kate-myers",
       "rel": "authored-by"
     },
     {
-      "from": "tbc-myers/piece",
-      "to": "tbc-myers/claim",
+      "from": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/claim",
       "rel": "states"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/claim-1",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/claim-2",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/claim-3",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/claim-4",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/claim-5",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/claim",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/org-purple-pen-labs",
+      "rel": "cites"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/claim",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/claim",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/recommendation-1",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/recommendation-2",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/recommendation-3",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/recommendation-4",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/recommendation-5",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/recommendation-5",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/claim",
+      "rel": "answers"
     }
   ]
 }

@@ -1,0 +1,80 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#piece> a pred:Piece ;
+    rdfs:label "News orgs will think about how to not get Bricked"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/nisha-chittal> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim>,
+        <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim-1>,
+        <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim-2>,
+        <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim-3>,
+        <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#recommendation-2> ;
+    pred:summary "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. She argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives. Quote: \"Every minute that people spend consuming our journalism must feel worthwhile.\""@en .
+
+<https://promptugal.news/id/pred/person/nisha-chittal> a pred:Person ;
+    rdfs:label "Nisha Chittal"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim-1> a pred:Claim ;
+    rdfs:label "App blockers such as Brick, dumbphones and phone-free events are rising in popularity"@en ;
+    pred:kind "claim" ;
+    pred:summary "App blockers such as Brick, dumbphones and phone-free events are rising in popularity."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim> .
+
+<https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim-2> a pred:Claim ;
+    rdfs:label "Digital outlets depend on audiences increasingly wary of screens"@en ;
+    pred:kind "claim" ;
+    pred:summary "Digital outlets depend on audiences increasingly wary of screens."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim> .
+
+<https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim-3> a pred:Claim ;
+    rdfs:label "Journalism should be judged by whether it is a good use of limited screen time rather…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalism should be judged by whether it is a good use of limited screen time rather than more endless scrolling."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim> .
+
+<https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#org-brick-opal-foqos-bepresent> a pred:Organisation ;
+    rdfs:label "Brick, Opal, Foqos, BePresent"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Screen-time blocking apps rising in popularity."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#org-new-york-times-marketplace-vox> a pred:Organisation ;
+    rdfs:label "The New York Times, Marketplace, Vox"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Linked sources on app blockers, dumbphones and phone-free events."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#org-vox> a pred:Organisation ;
+    rdfs:label "Vox"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Author's employer."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Judge each story by whether it is worth the audience's limited screen time"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Judge each story by whether it is worth the audience's limited screen time."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Ensure work meets a real audience need and leaves people better informed"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Ensure work meets a real audience need and leaves people better informed."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#prediction-1> a pred:Prediction ;
+    rdfs:label "News organisations will confront the screen-time backlash this year and rethink content…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "News organisations will confront the screen-time backlash this year and rethink content value accordingly."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim> a pred:Claim ;
+    rdfs:label "Chittal observes growing interest in cutting screen time through app blockers, dumbphones…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#org-brick-opal-foqos-bepresent>,
+        <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#org-new-york-times-marketplace-vox>,
+        <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#org-vox> ;
+    pred:kind "claim" ;
+    pred:summary "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. She argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#prediction-1> .
+

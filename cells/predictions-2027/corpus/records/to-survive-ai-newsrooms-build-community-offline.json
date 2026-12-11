@@ -1,0 +1,64 @@
+{
+  "slug": "to-survive-ai-newsrooms-build-community-offline",
+  "url": "https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/",
+  "author": {
+    "name": "Larry Ryckman",
+    "id": "larry-ryckman",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "publisher and co-founder of The Colorado Sun"
+  },
+  "headline": "To survive AI, newsrooms build community offline",
+  "thesis": "As AI summaries erode search traffic, newsrooms must focus on what AI cannot do: explaining why and how things happen, taking readers to the scene and meeting people face to face. Ryckman predicts The Colorado Sun and other newsrooms will be far more visible in person in 2027, building real community where readers help set the agenda.",
+  "claims": [
+    "AI will play a bigger role in journalism, and AI summaries are already shrinking search traffic to digital outlets.",
+    "Newsrooms must identify what they do better than AI and distinguish themselves from operators chasing cheap page views.",
+    "Humans retain an edge in analysis, explanation and scene-based reporting.",
+    "Readers want face-to-face contact with each other and with journalists, which AI cannot replace.",
+    "Engagement must be measured beyond page views and homepage visits, which AI threatens."
+  ],
+  "numbers": [],
+  "entities": [
+    {
+      "name": "The Colorado Sun",
+      "kind": "organisation",
+      "said": "author's outlet; reviewing AI policy and planning more in-person events and listening sessions"
+    }
+  ],
+  "quote": "That's not something AI can take away from us.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Prioritise the why, the how and what comes next over bare facts.",
+    "Use vivid, on-the-scene storytelling.",
+    "Hold in-person events and listening sessions and let readers help shape coverage.",
+    "Cover marginalised communities better and be more available and transparent.",
+    "Develop ethical AI uses and keep AI policies updated."
+  ],
+  "predictions": [
+    {
+      "text": "The Colorado Sun's journalists will be far more visible in person across Colorado in 2027 .",
+      "checkable": true
+    },
+    {
+      "text": "Other newsrooms will follow with more in-person events and listening sessions.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "audience",
+    "local-news",
+    "ai-visibility",
+    "ai-in-newsroom"
+  ],
+  "themes": [
+    "ai-must-pay"
+  ],
+  "evidence_strength": "opinion",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/to-survive-ai-newsrooms-build-community-offline.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

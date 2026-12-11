@@ -1,0 +1,80 @@
+{
+  "slug": "journalism-exits-the-safe-zone",
+  "url": "https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/",
+  "author": {
+    "name": "Tracy L. Brown",
+    "id": "tracy-l-brown",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Tracy L. Brown is chief partnerships officer of Chicago Public Media."
+  },
+  "headline": "Journalism exits the safe zone",
+  "thesis": "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. She calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027.",
+  "claims": [
+    "The industry is changing at record speed, with some outlets moving ahead and others falling behind.",
+    "Public media lost its federal funding in 2025 when the Corporation for Public Broadcasting was dissolved.",
+    "AI and tech giants further weakened the press in 2026.",
+    "A change in congressional control could open a path to restoring public media funding and slowing AI."
+  ],
+  "numbers": [
+    {
+      "value": "nearly six decades",
+      "measures": "length of federal funding commitment to public media before it ended in 2025",
+      "source": "author, unsourced",
+      "source_url": null
+    }
+  ],
+  "entities": [
+    {
+      "name": "Corporation for Public Broadcasting",
+      "kind": "organisation",
+      "said": "Dissolved in 2025, ending federal support for public media."
+    },
+    {
+      "name": "Chicago Public Media",
+      "kind": "organisation",
+      "said": "Author's employer."
+    },
+    {
+      "name": "US Congress",
+      "kind": "organisation",
+      "said": "A possible Democratic majority is seen as a chance to restore funding."
+    }
+  ],
+  "quote": "It means no longer staying in the safe zone.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Leave the safe zone and stop staying quiet.",
+    "Stand together against attacks on the press and against platform terms that reduce publishers' control of content.",
+    "Help creators and influencers establish credibility standards.",
+    "Collaborate on investigations, fundraising, new revenue models, community ventures and DEI work."
+  ],
+  "predictions": [
+    {
+      "text": "2027 will show the consequences of both the funding loss and AI pressures.",
+      "checkable": false
+    },
+    {
+      "text": "The majority of news organisations will pursue collective action and collaboration in the coming year.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "public-media",
+    "policy-politics",
+    "creators",
+    "funding-business-model",
+    "platforms"
+  ],
+  "themes": [
+    "business-models"
+  ],
+  "evidence_strength": "opinion",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/journalism-exits-the-safe-zone.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

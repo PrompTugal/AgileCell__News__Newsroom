@@ -1,26 +1,124 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://promptugal.news/id/pred/piece/tbc-mehta#piece> a pred:Piece ;
-    rdfs:label "Swapneel Mehta: prediction for 2027"@en ;
+<https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#evidence-1> a pred:Evidence ;
+    rdfs:label "8-billion-agent"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Scale of large population model simulations. Source: arXiv paper 2608.04205, as cited by Swapneel Mehta."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#evidence-2> a pred:Evidence ;
+    rdfs:label "1950s"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Era of the Simulmatics Corporation and early agent-based models. Source: Wikipedia, as cited by Swapneel Mehta."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#piece> a pred:Piece ;
+    rdfs:label "Newsrooms will use simulation intelligence to predict audience behavior"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/swapneel-mehta> ;
     pred:kind "piece" ;
-    pred:states <https://promptugal.news/id/pred/piece/tbc-mehta#claim> ;
-    pred:summary "Newsrooms will use simulation and digital twins of their audiences."@en .
+    pred:states <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim-2>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim-3>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim-4>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim-5>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#recommendation-2> ;
+    pred:summary "Mehta argues that 'simulation intelligence', using digital twins of people run many times to estimate responses, is a more useful frame than superintelligence. Drawing on its history in physics, economics and robotics, he predicts newsrooms will adopt LLM-based simulations to model audience responses, while warning that changing conditions limit such predictions. Quote: \"newsrooms will warm up to audience response modeling using predictive simulations.\""@en .
 
 <https://promptugal.news/id/pred/person/swapneel-mehta> a pred:Person ;
     rdfs:label "Swapneel Mehta"@en ;
-    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-mehta#org-simppl> ;
     pred:kind "person" ;
-    pred:summary "SimPPL"@en .
+    pred:summary "Author of the piece."@en .
 
-<https://promptugal.news/id/pred/piece/tbc-mehta#claim> a pred:Claim ;
-    rdfs:label "Newsrooms will use simulation and digital twins of their audiences"@en ;
+<https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim-1> a pred:Claim ;
+    rdfs:label "Simulation intelligence uses stochastic digital twins run repeatedly to produce more…"@en ;
     pred:kind "claim" ;
-    pred:summary "Newsrooms will use simulation and digital twins of their audiences."@en .
+    pred:summary "Simulation intelligence uses stochastic digital twins run repeatedly to produce more confident estimates."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim> .
 
-<https://promptugal.news/id/pred/piece/tbc-mehta#org-simppl> a pred:Organisation ;
+<https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim-2> a pred:Claim ;
+    rdfs:label "Simulation-based prediction dates to the 1950s Simulmatics Corporation, and a wave of…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Simulation-based prediction dates to the 1950s Simulmatics Corporation, and a wave of startups now works in the field."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim-3> a pred:Claim ;
+    rdfs:label "Simulations are already central to physics, economics testbeds and agent testing, with…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Simulations are already central to physics, economics testbeds and agent testing, with population models at very large scale."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim-4> a pred:Claim ;
+    rdfs:label "Robotics firms train in simulation and transfer policies to the real world (Sim2Real)"@en ;
+    pred:kind "claim" ;
+    pred:summary "Robotics firms train in simulation and transfer policies to the real world (Sim2Real)."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim-5> a pred:Claim ;
+    rdfs:label "Simulations cannot assume conditions stay the same, which remains a key challenge"@en ;
+    pred:kind "claim" ;
+    pred:summary "Simulations cannot assume conditions stay the same, which remains a key challenge."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#org-cambridge-analytica> a pred:Organisation ;
+    rdfs:label "Cambridge Analytica"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Cited as a case about control rather than prediction."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#org-cern> a pred:Organisation ;
+    rdfs:label "CERN"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Where the author worked on physics simulators."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#org-pasteur-labs-culturepulse-simile-aaru-listen-labs-artificial-societies-epochal> a pred:Organisation ;
+    rdfs:label "Pasteur Labs, CulturePulse, Simile, Aaru, Listen Labs, Artificial Societies, Epochal"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Recent companies in the simulation space."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#org-salesforce-mit-media-lab-google-research> a pred:Organisation ;
+    rdfs:label "Salesforce, MIT Media Lab, Google Research"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Linked examples of economics testbeds, population models and Sim2Real research."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#org-simppl> a pred:Organisation ;
     rdfs:label "SimPPL"@en ;
     pred:kind "organisation" ;
-    pred:summary "The author's organisation, as stated on the page."@en .
+    pred:summary "Author's nonprofit lab building civic decision-making simulation tools."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#org-simulmatics-corporation> a pred:Organisation ;
+    rdfs:label "Simulmatics Corporation"@en ;
+    pred:kind "organisation" ;
+    pred:summary "1950s origin of simulation-based prediction."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Explore simulation tools to anticipate audience responses, calibrated with survey and…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Explore simulation tools to anticipate audience responses, calibrated with survey and interview data."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Treat outputs as probabilistic and account for changing conditions"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Treat outputs as probabilistic and account for changing conditions."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#prediction-1> a pred:Prediction ;
+    rdfs:label "Newsrooms will warm to audience response modelling using LLM-based predictive simulations"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Newsrooms will warm to audience response modelling using LLM-based predictive simulations."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim> a pred:Claim ;
+    rdfs:label "Mehta argues that 'simulation intelligence', using digital twins of people run many times…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#org-cambridge-analytica>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#org-cern>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#org-pasteur-labs-culturepulse-simile-aaru-listen-labs-artificial-societies-epochal>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#org-salesforce-mit-media-lab-google-research>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#org-simppl>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#org-simulmatics-corporation> ;
+    pred:kind "claim" ;
+    pred:summary "Mehta argues that 'simulation intelligence', using digital twins of people run many times to estimate responses, is a more useful frame than superintelligence. Drawing on its history in physics, economics and robotics, he predicts newsrooms will adopt LLM-based simulations to model audience responses, while warning that changing conditions limit such predictions."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#prediction-1> .
 

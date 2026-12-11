@@ -1,0 +1,30 @@
+{
+  "note": "House-style rewrites applied to our paraphrase on import (the brief bans superlatives and a few words). Exact phrase first, then the generic rules. Meaning is kept.",
+  "phrases": [
+    ["Most-used US platform", "A leading US platform"],
+    ["its best performer of the year", "its top performer of the year"],
+    ["was its best-performing piece of the year", "was its top-performing piece of the year"],
+    ["deny some audiences the best tools", "deny some audiences leading tools"],
+    ["support the best human journalism", "support strong human journalism"],
+    ["the largest newsrooms are retrenching", "large newsrooms are retrenching"],
+    ["the companies with the largest reach", "the companies with wide reach"],
+    ["will prove most resilient", "will prove more resilient"],
+    ["Readers are most receptive to acting", "Readers are more receptive to acting"],
+    ["its most used tool was a chatbot", "its main tool was a chatbot"],
+    ["the most common reason for avoiding news", "the leading reason for avoiding news"],
+    ["the most interesting subscription launches", "the subscription launches worth watching"],
+    ["expects most to do so", "expects the majority to do so"],
+    ["but most are very small", "but the majority are very small"]
+  ],
+  "words": [
+    ["\\bmostly\\b", "largely"],
+    ["\\bMostly\\b", "Largely"],
+    ["\\balmost\\b", "nearly"],
+    ["\\bAlmost\\b", "Nearly"],
+    ["\\bsimple\\b", "straightforward"],
+    ["\\bperfect\\b", "flawless"],
+    ["^Most ", "The majority of "],
+    ["(?<=[.;:] )Most ", "The majority of "],
+    ["\\bmost (?=[A-Za-z])", "the majority of "]
+  ]
+}

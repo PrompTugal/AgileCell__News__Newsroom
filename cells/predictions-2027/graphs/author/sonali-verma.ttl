@@ -1,26 +1,184 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#evidence-1> a pred:Evidence ;
+    rdfs:label "25%"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-inma> ;
+    pred:kind "evidence" ;
+    pred:summary "Cut in content production at The Times UK, which reported record traffic and engagement. Source: INMA, as cited by Sonali Verma."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#evidence-2> a pred:Evidence ;
+    rdfs:label "about 35 shows in 10 years; 150 to nearly 1,000 attendees"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Diario Vivo live shows and audience growth. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#evidence-3> a pred:Evidence ;
+    rdfs:label "40% / 30% / 20% / 10%"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-inma> ;
+    pred:kind "evidence" ;
+    pred:summary "Nation Media Group budget split across high-impact stories, enterprise, daily news and format experiments. Source: INMA, as cited by Sonali Verma."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> .
+
 <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#piece> a pred:Piece ;
-    rdfs:label "Sonali Verma: prediction for 2027"@en ;
+    rdfs:label "News organizations will finally understand the value of what they produce"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/sonali-verma> ;
     pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> ;
-    pred:summary "News organisations will come to value what they produce; the problem is focus, not money. Quote: \"News doesn't have a finance problem, it has a focus problem.\""@en .
+    pred:states <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-1>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-2>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-3>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-4>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-5>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-4>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-5> ;
+    pred:summary "Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. She predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide. Quote: \"2027 will bring more examples like this and help us build sustainable news businesses.\""@en .
 
 <https://promptugal.news/id/pred/person/sonali-verma> a pred:Person ;
     rdfs:label "Sonali Verma"@en ;
-    pred:affiliated-with <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-inma> ;
     pred:kind "person" ;
-    pred:summary "INMA"@en .
+    pred:summary "Author of the piece."@en .
 
-<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> a pred:Claim ;
-    rdfs:label "News organisations will come to value what they produce; the problem is focus, not money"@en ;
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-1> a pred:Claim ;
+    rdfs:label "Newsrooms produce what they think is a good idea rather than what users need, and often…"@en ;
     pred:kind "claim" ;
-    pred:summary "News organisations will come to value what they produce; the problem is focus, not money."@en .
+    pred:summary "Newsrooms produce what they think is a good idea rather than what users need, and often ignore their own audience data."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-2> a pred:Claim ;
+    rdfs:label "AI answer engines are popular because they are useful"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI answer engines are popular because they are useful."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-3> a pred:Claim ;
+    rdfs:label "Featuring human journalists and showing reporting process differentiates news from AI and…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Featuring human journalists and showing reporting process differentiates news from AI and builds trust."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-4> a pred:Claim ;
+    rdfs:label "Value lies in underlying knowledge, processes and unpublished material, not only in…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Value lies in underlying knowledge, processes and unpublished material, not only in published articles."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-5> a pred:Claim ;
+    rdfs:label "Newsrooms worldwide are already doing less but better, opening editorial meetings and…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Newsrooms worldwide are already doing less but better, opening editorial meetings and letting readers query source material."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-chicago-public-media-chicago-com> a pred:Organisation ;
+    rdfs:label "Chicago Public Media (Chicago.com)"@en ;
+    pred:kind "organisation" ;
+    pred:summary "hyperlocal community platform with events, guides and forums"@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-diario-vivo> a pred:Organisation ;
+    rdfs:label "Diario Vivo"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Spanish live, unrecorded journalism theatre shows"@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-economist> a pred:Organisation ;
+    rdfs:label "The Economist"@en ;
+    pred:kind "organisation" ;
+    pred:summary "now foregrounds named editors in newsletters and video podcasts"@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-every> a pred:Organisation ;
+    rdfs:label "Every"@en ;
+    pred:kind "organisation" ;
+    pred:summary "lets readers query articles and sources, and lets subscribers' AI agents access reporting"@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-itroms> a pred:Organisation ;
+    rdfs:label "iTromsø"@en ;
+    pred:kind "organisation" ;
+    pred:summary "AI agents ask writers what the content will help readers do"@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-mediacorp-the-inquirer-san-francisco-standard> a pred:Organisation ;
+    rdfs:label "Mediacorp, The Inquirer, San Francisco Standard"@en ;
+    pred:kind "organisation" ;
+    pred:summary "examples of needs-focused audience strategy and granular personalisation"@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-nation-media-group> a pred:Organisation ;
+    rdfs:label "Nation Media Group"@en ;
+    pred:kind "organisation" ;
+    pred:summary "uses AI to flag overcovered and promising angles; allocates budget by story impact"@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-times-uk> a pred:Organisation ;
+    rdfs:label "The Times UK"@en ;
+    pred:kind "organisation" ;
+    pred:summary "cut output by 25% and gained traffic by focusing on exclusive journalism"@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-tortoise-media> a pred:Organisation ;
+    rdfs:label "Tortoise Media"@en ;
+    pred:kind "organisation" ;
+    pred:summary "invites readers into editorial meetings"@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Define what is distinctive and stop producing everything else"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Define what is distinctive and stop producing everything else."@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Feature the human journalists behind the work"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Feature the human journalists behind the work."@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Show the reporting process to demonstrate verification"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Show the reporting process to demonstrate verification."@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Identify which user needs content meets and shape it to be useful"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Identify which user needs content meets and shape it to be useful."@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-5> a pred:Recommendation ;
+    rdfs:label "Treat underlying knowledge and unpublished material as core value, including making it…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Treat underlying knowledge and unpublished material as core value, including making it accessible to readers' own AI agents."@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#prediction-1> a pred:Prediction ;
+    rdfs:label "News organisations will come to understand the value of their work by focusing on…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "News organisations will come to understand the value of their work by focusing on audience needs."@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#prediction-2> a pred:Prediction ;
+    rdfs:label "More examples of focused, needs-driven newsrooms will emerge in 2027 and support…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "More examples of focused, needs-driven newsrooms will emerge in 2027 and support sustainable businesses."@en .
 
 <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-inma> a pred:Organisation ;
     rdfs:label "INMA"@en ;
     pred:kind "organisation" ;
-    pred:summary "The author's organisation, as stated on the page."@en .
+    pred:summary "author's employer and source for several examples"@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> a pred:Claim ;
+    rdfs:label "Verma argues news suffers from a lack of focus rather than money, trying to serve too…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-chicago-public-media-chicago-com>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-diario-vivo>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-economist>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-every>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-inma>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-itroms>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-mediacorp-the-inquirer-san-francisco-standard>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-nation-media-group>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-times-uk>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-tortoise-media> ;
+    pred:kind "claim" ;
+    pred:summary "Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. She predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#prediction-2> .
 

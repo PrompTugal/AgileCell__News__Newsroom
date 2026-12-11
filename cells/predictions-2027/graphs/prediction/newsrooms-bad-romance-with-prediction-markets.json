@@ -1,0 +1,319 @@
+{
+  "id": "newsrooms-bad-romance-with-prediction-markets",
+  "kind": "prediction",
+  "title": "Newsrooms' bad romance with prediction markets",
+  "source_url": "https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Newsrooms' bad romance with prediction markets",
+      "kind": "piece",
+      "summary": "Usher argues that news organisations' 2026 partnerships with prediction markets such as Kalshi and Polymarket repeat a familiar pattern of courting tech firms for reach and revenue, then being discarded once those firms have gained legitimacy. The deals lend credibility to companies with questionable ties and practices while giving newsrooms modest income, and they risk eroding public trust further. Quote: \"People lie with money all the time, and news organizations should stop being duped.\""
+    },
+    {
+      "id": "person:nik-usher",
+      "label": "Nik Usher",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Usher argues that news organisations' 2026 partnerships with prediction markets such as…",
+      "kind": "claim",
+      "summary": "Usher argues that news organisations' 2026 partnerships with prediction markets such as Kalshi and Polymarket repeat a familiar pattern of courting tech firms for reach and revenue, then being discarded once those firms have gained legitimacy. The deals lend credibility to companies with questionable ties and practices while giving newsrooms modest income, and they risk eroding public trust further."
+    },
+    {
+      "id": "claim-1",
+      "label": "Prediction markets gained prominence in 2026 through deals with major outlets and the AP",
+      "kind": "claim",
+      "summary": "Prediction markets gained prominence in 2026 through deals with major outlets and the AP."
+    },
+    {
+      "id": "claim-2",
+      "label": "Newsrooms lend these companies legitimacy in exchange for limited revenue, as with…",
+      "kind": "claim",
+      "summary": "Newsrooms lend these companies legitimacy in exchange for limited revenue, as with earlier platform partnerships."
+    },
+    {
+      "id": "claim-3",
+      "label": "The markets have close ties to regulators and political figures, and insider advantage is…",
+      "kind": "claim",
+      "summary": "The markets have close ties to regulators and political figures, and insider advantage is hard to prevent."
+    },
+    {
+      "id": "claim-4",
+      "label": "Market promotion on social media can spread misinformation, and bets on deaths have…",
+      "kind": "claim",
+      "summary": "Market promotion on social media can spread misinformation, and bets on deaths have occurred despite rules."
+    },
+    {
+      "id": "claim-5",
+      "label": "Adopting the industry term 'event contracts' obscures that people are gambling",
+      "kind": "claim",
+      "summary": "Adopting the industry term 'event contracts' obscures that people are gambling."
+    },
+    {
+      "id": "claim-6",
+      "label": "Treating market odds as public opinion is a logical error because the majority of people…",
+      "kind": "claim",
+      "summary": "Treating market odds as public opinion is a logical error because the majority of people do not trade."
+    },
+    {
+      "id": "org-kalshi",
+      "label": "Kalshi",
+      "kind": "organisation",
+      "summary": "Prediction market partnered with CNN, CNBC and others and licensing AP election data; criticised for regulatory and political ties."
+    },
+    {
+      "id": "org-polymarket",
+      "label": "Polymarket",
+      "kind": "organisation",
+      "summary": "Prediction market partnered with Dow Jones; linked to insider trading and misinformation concerns."
+    },
+    {
+      "id": "org-associated-press",
+      "label": "Associated Press",
+      "kind": "organisation",
+      "summary": "Licensed election data to Kalshi."
+    },
+    {
+      "id": "org-cnn-cnbc-dow-jones-fox-cbs",
+      "label": "CNN, CNBC, Dow Jones, Fox, CBS",
+      "kind": "organisation",
+      "summary": "News organisations with 2026 prediction market deals."
+    },
+    {
+      "id": "org-cftc",
+      "label": "CFTC",
+      "kind": "organisation",
+      "summary": "Regulator described as too close to prediction markets."
+    },
+    {
+      "id": "org-founders-fund",
+      "label": "Founders Fund",
+      "kind": "organisation",
+      "summary": "Backed Polymarket's election betting."
+    },
+    {
+      "id": "prediction-1",
+      "label": "The relationship between newsrooms and prediction markets will sour in 2027",
+      "kind": "prediction",
+      "summary": "The relationship between newsrooms and prediction markets will sour in 2027."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Prediction markets will become independent of news partners once their legitimacy is…",
+      "kind": "prediction",
+      "summary": "Prediction markets will become independent of news partners once their legitimacy is established."
+    },
+    {
+      "id": "prediction-3",
+      "label": "These partnerships will further erode public trust in the media",
+      "kind": "prediction",
+      "summary": "These partnerships will further erode public trust in the media."
+    },
+    {
+      "id": "evidence-1",
+      "label": "3000 BCE",
+      "kind": "evidence",
+      "summary": "Approximate start of human sports betting. Source: Human Kinetics, as cited by Nik Usher."
+    },
+    {
+      "id": "evidence-2",
+      "label": "2024",
+      "kind": "evidence",
+      "summary": "Year Polymarket founder's apartment was raided, with no charges. Source: Axios, as cited by Nik Usher."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Avoid or exit partnerships with prediction markets",
+      "kind": "recommendation",
+      "summary": "Avoid or exit partnerships with prediction markets."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Do not adopt the industry's 'event contracts' language; call it gambling",
+      "kind": "recommendation",
+      "summary": "Do not adopt the industry's 'event contracts' language; call it gambling."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Do not present market odds as a measure of public opinion",
+      "kind": "recommendation",
+      "summary": "Do not present market odds as a measure of public opinion."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:nik-usher",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-6",
+      "rel": "states"
+    },
+    {
+      "from": "claim-6",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-kalshi",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-polymarket",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-associated-press",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-cnn-cnbc-dow-jones-fox-cbs",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-cftc",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-founders-fund",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

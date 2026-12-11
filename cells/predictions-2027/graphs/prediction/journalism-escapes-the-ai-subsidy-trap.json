@@ -1,39 +1,171 @@
 {
   "id": "journalism-escapes-the-ai-subsidy-trap",
   "kind": "prediction",
-  "title": "Stale Grut: prediction for 2027",
+  "title": "Journalism escapes the AI subsidy trap",
   "source_url": "https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "piece",
-      "label": "Stale Grut: prediction for 2027",
+      "label": "Journalism escapes the AI subsidy trap",
       "kind": "piece",
-      "summary": "Today's flat-rate AI prices are subsidised; journalism should plan for metered pricing and turn to open-weight local models. Quote: \"as little as a few percent\""
+      "summary": "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. He predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration. Quote: \"Running open models on hardware inside the newsroom is key to journalistic independence.\""
     },
     {
       "id": "person:stale-grut",
-      "label": "Stale Grut",
+      "label": "Ståle Grut",
       "kind": "person",
-      "summary": "Fritt Ord"
+      "summary": "Author of the piece."
     },
     {
       "id": "claim",
-      "label": "Today's flat-rate AI prices are subsidised; journalism should plan for metered pricing…",
+      "label": "Grut argues that newsrooms' AI use is currently subsidised by AI companies through…",
       "kind": "claim",
-      "summary": "Today's flat-rate AI prices are subsidised; journalism should plan for metered pricing and turn to open-weight local models."
+      "summary": "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. He predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration."
     },
     {
-      "id": "prod-copilot",
-      "label": "Copilot",
-      "kind": "product",
-      "summary": "moving to usage-based billing"
+      "id": "claim-1",
+      "label": "Flat-rate AI subscriptions charge heavy users a small fraction of list-price costs, which…",
+      "kind": "claim",
+      "summary": "Flat-rate AI subscriptions charge heavy users a small fraction of list-price costs, which is unsustainable."
     },
     {
-      "id": "org-fritt-ord",
-      "label": "Fritt Ord",
+      "id": "claim-2",
+      "label": "Donated credits and AI partnerships with newsrooms are time-limited and set on the…",
+      "kind": "claim",
+      "summary": "Donated credits and AI partnerships with newsrooms are time-limited and set on the companies' terms."
+    },
+    {
+      "id": "claim-3",
+      "label": "AI firms' priorities may change after IPOs, and pricing is already shifting to…",
+      "kind": "claim",
+      "summary": "AI firms' priorities may change after IPOs, and pricing is already shifting to usage-based billing, as with GitHub Copilot."
+    },
+    {
+      "id": "claim-4",
+      "label": "Government export controls can abruptly cut access to models, as happened with…",
+      "kind": "claim",
+      "summary": "Government export controls can abruptly cut access to models, as happened with Anthropic's models before access was restored on metered billing."
+    },
+    {
+      "id": "claim-5",
+      "label": "Open-weight models trail frontier models by only months and can run locally, protecting…",
+      "kind": "claim",
+      "summary": "Open-weight models trail frontier models by only months and can run locally, protecting sources and data."
+    },
+    {
+      "id": "claim-6",
+      "label": "Independence means being able to pay one's own bills",
+      "kind": "claim",
+      "summary": "Independence means being able to pay one's own bills."
+    },
+    {
+      "id": "org-github",
+      "label": "GitHub",
       "kind": "organisation",
-      "summary": "The author's organisation, as stated on the page."
+      "summary": "Moved Copilot to usage-based billing in June."
+    },
+    {
+      "id": "org-anthropic",
+      "label": "Anthropic",
+      "kind": "organisation",
+      "summary": "Cut worldwide access to new models after a US export-control directive, restoring it weeks later largely on metered billing."
+    },
+    {
+      "id": "org-meta",
+      "label": "Meta",
+      "kind": "organisation",
+      "summary": "Removed news in Canada; example of platform dependence."
+    },
+    {
+      "id": "org-schibsted",
+      "label": "Schibsted",
+      "kind": "organisation",
+      "summary": "Its late owner Tinius Nagell-Erichsen is cited on independence meaning paying one's bills."
+    },
+    {
+      "id": "org-itroms",
+      "label": "iTromsø",
+      "kind": "organisation",
+      "summary": "Local Norwegian paper whose fully in-house AI assistant NicolAI won an innovation award."
+    },
+    {
+      "id": "org-fritt-ord-foundation",
+      "label": "Fritt Ord Foundation",
+      "kind": "organisation",
+      "summary": "Author's employer."
+    },
+    {
+      "id": "org-ada-lovelace-institute",
+      "label": "Ada Lovelace Institute",
+      "kind": "organisation",
+      "summary": "Cited on financial pressures from the AI boom."
+    },
+    {
+      "id": "prediction-1",
+      "label": "Newsrooms will recognise they need a credible plan to move off subsidised AI rates and…",
+      "kind": "prediction",
+      "summary": "Newsrooms will recognise they need a credible plan to move off subsidised AI rates and terms."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Journalism will begin escaping the AI subsidy trap in 2027",
+      "kind": "prediction",
+      "summary": "Journalism will begin escaping the AI subsidy trap in 2027."
+    },
+    {
+      "id": "prediction-3",
+      "label": "Locally run open-weight models will become the main path to journalistic independence",
+      "kind": "prediction",
+      "summary": "Locally run open-weight models will become the main path to journalistic independence."
+    },
+    {
+      "id": "prediction-4",
+      "label": "A shared AI-methods baseline will emerge and revive open-source tool collaboration",
+      "kind": "prediction",
+      "summary": "A shared AI-methods baseline will emerge and revive open-source tool collaboration."
+    },
+    {
+      "id": "evidence-1",
+      "label": "as little as a few percent",
+      "kind": "evidence",
+      "summary": "What heavy flat-rate AI subscribers pay relative to list-price cost of their usage. Source: Tom's Hardware, as cited by Ståle Grut."
+    },
+    {
+      "id": "evidence-2",
+      "label": "a year or two at a time",
+      "kind": "evidence",
+      "summary": "Typical duration of AI companies' donated credits and newsroom deals. Source: author, unsourced."
+    },
+    {
+      "id": "evidence-3",
+      "label": "mere months",
+      "kind": "evidence",
+      "summary": "How far open-weight models lag frontier models. Source: Financial Times, as cited by Ståle Grut."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Run open models on in-house hardware to protect data, sources and independence",
+      "kind": "recommendation",
+      "summary": "Run open models on in-house hardware to protect data, sources and independence."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Build robust systems before a crisis rather than after",
+      "kind": "recommendation",
+      "summary": "Build robust systems before a crisis rather than after."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Use local models for transcription, summarisation and document search",
+      "kind": "recommendation",
+      "summary": "Use local models for transcription, summarisation and document search."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Collaborate on and share open-source tools across the industry",
+      "kind": "recommendation",
+      "summary": "Collaborate on and share open-source tools across the industry."
     }
   ],
   "edges": [
@@ -48,14 +180,194 @@
       "rel": "states"
     },
     {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-6",
+      "rel": "states"
+    },
+    {
+      "from": "claim-6",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
       "from": "claim",
-      "to": "prod-copilot",
+      "to": "org-github",
       "rel": "cites"
     },
     {
-      "from": "person:stale-grut",
-      "to": "org-fritt-ord",
-      "rel": "affiliated-with"
+      "from": "claim",
+      "to": "org-anthropic",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-meta",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-schibsted",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-itroms",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-fritt-ord-foundation",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-ada-lovelace-institute",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-4",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
     }
   ]
 }

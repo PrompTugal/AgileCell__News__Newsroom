@@ -1,45 +1,123 @@
 {
   "id": "the-year-ai-upends-the-natural-order",
   "kind": "prediction",
-  "title": "Gina Chua: prediction for 2027",
+  "title": "The year AI upends the natural order",
   "source_url": "https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "piece",
-      "label": "Gina Chua: prediction for 2027",
+      "label": "The year AI upends the natural order",
       "kind": "piece",
-      "summary": "AI will upend the established order in news, with Semafor's bots reading the news budget and agentic newsrooms such as Mizal."
+      "summary": "Chua argues that while attention has focused on the rapid release cycle of AI capabilities, AI has already been quietly overturning established structures, and 2027 is when this becomes visible. Cheap AI changes who gets hacked, moves misinformation upstream into AI systems, makes preliminary investigation of anyone nearly free and shifts audiences from attention to intent. Transformative uses will arrive far faster than with past technologies, so newsrooms need broader imagination. Quote: \"2027 will be the year when the rules change.\""
     },
     {
       "id": "person:gina-chua",
       "label": "Gina Chua",
       "kind": "person",
-      "summary": "Tow-Knight/Semafor"
+      "summary": "Author of the piece."
     },
     {
       "id": "claim",
-      "label": "AI will upend the established order in news, with Semafor's bots reading the news budget…",
+      "label": "Chua argues that while attention has focused on the rapid release cycle of AI…",
       "kind": "claim",
-      "summary": "AI will upend the established order in news, with Semafor's bots reading the news budget and agentic newsrooms such as Mizal."
+      "summary": "Chua argues that while attention has focused on the rapid release cycle of AI capabilities, AI has already been quietly overturning established structures, and 2027 is when this becomes visible. Cheap AI changes who gets hacked, moves misinformation upstream into AI systems, makes preliminary investigation of anyone nearly free and shifts audiences from attention to intent. Transformative uses will arrive far faster than with past technologies, so newsrooms need broader imagination."
+    },
+    {
+      "id": "claim-1",
+      "label": "Cheap AI-driven hacking makes previously low-value targets worth attacking, as with…",
+      "kind": "claim",
+      "summary": "Cheap AI-driven hacking makes previously low-value targets worth attacking, as with grocery fridges and France's blood service."
+    },
+    {
+      "id": "claim-2",
+      "label": "Misinformation now targets AI systems that ingest content and lend it credibility, rather…",
+      "kind": "claim",
+      "summary": "Misinformation now targets AI systems that ingest content and lend it credibility, rather than trusted human channels."
+    },
+    {
+      "id": "claim-3",
+      "label": "AI is first used to do existing tasks better but will reach transformative uses much…",
+      "kind": "claim",
+      "summary": "AI is first used to do existing tasks better but will reach transformative uses much faster than electricity or networking did."
+    },
+    {
+      "id": "claim-4",
+      "label": "Current capabilities are strong enough to trigger a burst of new use cases, good and bad",
+      "kind": "claim",
+      "summary": "Current capabilities are strong enough to trigger a burst of new use cases, good and bad."
+    },
+    {
+      "id": "claim-5",
+      "label": "Preliminary investigation of anyone becomes nearly free, letting newsrooms cover far more…",
+      "kind": "claim",
+      "summary": "Preliminary investigation of anyone becomes nearly free, letting newsrooms cover far more people."
+    },
+    {
+      "id": "claim-6",
+      "label": "Audiences are moving from attention capture to stated intent, with AI answering specific…",
+      "kind": "claim",
+      "summary": "Audiences are moving from attention capture to stated intent, with AI answering specific questions on the fly."
     },
     {
       "id": "org-semafor",
       "label": "Semafor",
       "kind": "organisation",
-      "summary": "has bots that read the news budget"
+      "summary": "Uses bots to read the news budget and flag stories to editors, a new role."
     },
     {
-      "id": "prod-mizal",
+      "id": "org-mizal",
       "label": "Mizal",
-      "kind": "product",
-      "summary": "Florent Daudens' agentic newsroom"
+      "kind": "organisation",
+      "summary": "Florent Daudens is building an agentic newsroom staffed by bots."
     },
     {
-      "id": "org-tow-knight-semafor",
-      "label": "Tow-Knight/Semafor",
+      "id": "org-tow-knight-center-newmark-j-school-at-cuny",
+      "label": "Tow-Knight Center, Newmark J-School at CUNY",
       "kind": "organisation",
-      "summary": "The author's organisation, as stated on the page."
+      "summary": "Author's affiliation; produced the Three-Layer Cake report."
+    },
+    {
+      "id": "org-france-s-national-blood-service",
+      "label": "France's national blood service",
+      "kind": "organisation",
+      "summary": "Target of a reported hack."
+    },
+    {
+      "id": "org-cnbc-and-the-guardian",
+      "label": "CNBC and The Guardian",
+      "kind": "organisation",
+      "summary": "Sources for the hacking examples."
+    },
+    {
+      "id": "prediction-1",
+      "label": "2027 will be the year the rules visibly change as AI's disruption of existing order…",
+      "kind": "prediction",
+      "summary": "2027 will be the year the rules visibly change as AI's disruption of existing order becomes apparent."
+    },
+    {
+      "id": "prediction-2",
+      "label": "A Cambrian explosion of AI use cases, good and bad, will occur",
+      "kind": "prediction",
+      "summary": "A Cambrian explosion of AI use cases, good and bad, will occur."
+    },
+    {
+      "id": "prediction-3",
+      "label": "Change will not be linear",
+      "kind": "prediction",
+      "summary": "Change will not be linear."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Explore new uses of AI rather than only optimising current workflows (implied)",
+      "kind": "recommendation",
+      "summary": "Explore new uses of AI rather than only optimising current workflows (implied)."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Imagine what the landscape could become, not what newsrooms would prefer (implied)",
+      "kind": "recommendation",
+      "summary": "Imagine what the landscape could become, not what newsrooms would prefer (implied)."
     }
   ],
   "edges": [
@@ -54,19 +132,139 @@
       "rel": "states"
     },
     {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-6",
+      "rel": "states"
+    },
+    {
+      "from": "claim-6",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
       "from": "claim",
       "to": "org-semafor",
       "rel": "cites"
     },
     {
       "from": "claim",
-      "to": "prod-mizal",
+      "to": "org-mizal",
       "rel": "cites"
     },
     {
-      "from": "person:gina-chua",
-      "to": "org-tow-knight-semafor",
-      "rel": "affiliated-with"
+      "from": "claim",
+      "to": "org-tow-knight-center-newmark-j-school-at-cuny",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-france-s-national-blood-service",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-cnbc-and-the-guardian",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
     }
   ]
 }

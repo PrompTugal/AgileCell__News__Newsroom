@@ -1,0 +1,59 @@
+{
+  "slug": "well-adapt-to-an-audience-that-is-unlearning-how-to-read",
+  "url": "https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/",
+  "author": {
+    "name": "Daniel Trielli",
+    "id": "daniel-trielli",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Daniel Trielli is an assistant professor of media and democracy at the University of Maryland's Philip Merrill College of Journalism."
+  },
+  "headline": "We'll adapt to an audience that is unlearning how to read",
+  "thesis": "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but he cautions against simply satisfying readers, since journalism should provoke and help people ask better questions.",
+  "claims": [
+    "Fears that new media threaten reading are long-standing, from TV to vertical video.",
+    "News has relied on readers accepting a story's gaps and drawing their own conclusions.",
+    "Readers now use chatbots to ask their own questions, even though answers may be wrong.",
+    "News organisations are adding AI summaries, chatbots and chatbot sourcing partnerships."
+  ],
+  "numbers": [],
+  "entities": [
+    {
+      "name": "University of Maryland Philip Merrill College of Journalism",
+      "kind": "organisation",
+      "said": "Author's employer."
+    }
+  ],
+  "quote": "Rather than provide simple answers, we might prefer to help our readers ask better questions.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Avoid simply giving readers everything they want; keep journalism provocative.",
+    "Help readers ask better questions rather than only supplying straightforward answers."
+  ],
+  "predictions": [
+    {
+      "text": "News organisations' AI summaries, chatbots and platform partnerships will grow in 2027, bringing benefits and risks.",
+      "checkable": false
+    },
+    {
+      "text": "A market will exist for AI-free 'artisanal' news.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "audience",
+    "ai-in-newsroom",
+    "ai-visibility"
+  ],
+  "themes": [
+    "ai-must-pay"
+  ],
+  "evidence_strength": "opinion",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/well-adapt-to-an-audience-that-is-unlearning-how-to-read.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

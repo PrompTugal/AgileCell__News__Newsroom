@@ -1,0 +1,249 @@
+{
+  "id": "jesse-holcomb",
+  "kind": "author",
+  "title": "Jesse Holcomb: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "establishment-media-will-court-the-right/piece",
+      "label": "Establishment media will court the right",
+      "kind": "piece",
+      "summary": "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, he wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed. Quote: \"Much distrust of media is downstream of partisanship\""
+    },
+    {
+      "id": "person:jesse-holcomb",
+      "label": "Jesse Holcomb",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "establishment-media-will-court-the-right/claim",
+      "label": "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but…",
+      "kind": "claim",
+      "summary": "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, he wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed."
+    },
+    {
+      "id": "establishment-media-will-court-the-right/claim-1",
+      "label": "At least two 2026 national surveys showed trust in news media rising, including among…",
+      "kind": "claim",
+      "summary": "At least two 2026 national surveys showed trust in news media rising, including among Republicans."
+    },
+    {
+      "id": "establishment-media-will-court-the-right/claim-2",
+      "label": "Long-term declining trust is shaped by broad forces beyond the industry's control, though…",
+      "kind": "claim",
+      "summary": "Long-term declining trust is shaped by broad forces beyond the industry's control, though journalists have sometimes fallen short."
+    },
+    {
+      "id": "establishment-media-will-court-the-right/claim-3",
+      "label": "Many outlets already practise transparency, community engagement, diversity and bias…",
+      "kind": "claim",
+      "summary": "Many outlets already practise transparency, community engagement, diversity and bias correction."
+    },
+    {
+      "id": "establishment-media-will-court-the-right/claim-4",
+      "label": "Much media distrust stems from partisan media figures who taught audiences to suspect…",
+      "kind": "claim",
+      "summary": "Much media distrust stems from partisan media figures who taught audiences to suspect mainstream outlets."
+    },
+    {
+      "id": "establishment-media-will-court-the-right/claim-5",
+      "label": "Right-leaning media profits from discrediting mainstream outlets, but there are moments…",
+      "kind": "claim",
+      "summary": "Right-leaning media profits from discrediting mainstream outlets, but there are moments of common ground, such as a joint pool coverage suspension."
+    },
+    {
+      "id": "establishment-media-will-court-the-right/org-fox-news",
+      "label": "Fox News",
+      "kind": "organisation",
+      "summary": "Joined other outlets in suspending White House pool coverage after CNN was banned, cited as common ground."
+    },
+    {
+      "id": "establishment-media-will-court-the-right/org-cnn",
+      "label": "CNN",
+      "kind": "organisation",
+      "summary": "Banned from the White House by the president."
+    },
+    {
+      "id": "establishment-media-will-court-the-right/org-pew-research-center-and-gallup",
+      "label": "Pew Research Center and Gallup",
+      "kind": "organisation",
+      "summary": "Linked surveys showing rising trust."
+    },
+    {
+      "id": "establishment-media-will-court-the-right/org-calvin-university",
+      "label": "Calvin University",
+      "kind": "organisation",
+      "summary": "Author's employer."
+    },
+    {
+      "id": "establishment-media-will-court-the-right/prediction-1",
+      "label": "Well-funded national outlets may begin soft diplomacy with conservative opinion leaders…",
+      "kind": "prediction",
+      "summary": "Well-funded national outlets may begin soft diplomacy with conservative opinion leaders and influencers."
+    },
+    {
+      "id": "establishment-media-will-court-the-right/prediction-2",
+      "label": "Such outreach is unlikely to yield strong results",
+      "kind": "prediction",
+      "summary": "Such outreach is unlikely to yield strong results."
+    },
+    {
+      "id": "establishment-media-will-court-the-right/evidence-1",
+      "label": "at least two national surveys",
+      "kind": "evidence",
+      "summary": "Rising trust in news media in 2026, including among Republicans. Source: Pew Research Center, as cited by Jesse Holcomb."
+    },
+    {
+      "id": "establishment-media-will-court-the-right/evidence-2",
+      "label": "at least two national surveys",
+      "kind": "evidence",
+      "summary": "Trust in news media edging higher in 2026. Source: Gallup, as cited by Jesse Holcomb."
+    },
+    {
+      "id": "establishment-media-will-court-the-right/recommendation-1",
+      "label": "Promote existing trust-building work to right-leaning leaders without compromising…",
+      "kind": "recommendation",
+      "summary": "Promote existing trust-building work to right-leaning leaders without compromising journalistic values."
+    },
+    {
+      "id": "establishment-media-will-court-the-right/recommendation-2",
+      "label": "Appear in right-leaning media spaces to show audiences who journalists are",
+      "kind": "recommendation",
+      "summary": "Appear in right-leaning media spaces to show audiences who journalists are."
+    }
+  ],
+  "edges": [
+    {
+      "from": "establishment-media-will-court-the-right/piece",
+      "to": "person:jesse-holcomb",
+      "rel": "authored-by"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/piece",
+      "to": "establishment-media-will-court-the-right/claim",
+      "rel": "states"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/piece",
+      "to": "establishment-media-will-court-the-right/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/claim-1",
+      "to": "establishment-media-will-court-the-right/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/piece",
+      "to": "establishment-media-will-court-the-right/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/claim-2",
+      "to": "establishment-media-will-court-the-right/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/piece",
+      "to": "establishment-media-will-court-the-right/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/claim-3",
+      "to": "establishment-media-will-court-the-right/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/piece",
+      "to": "establishment-media-will-court-the-right/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/claim-4",
+      "to": "establishment-media-will-court-the-right/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/piece",
+      "to": "establishment-media-will-court-the-right/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/claim-5",
+      "to": "establishment-media-will-court-the-right/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/claim",
+      "to": "establishment-media-will-court-the-right/org-fox-news",
+      "rel": "cites"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/claim",
+      "to": "establishment-media-will-court-the-right/org-cnn",
+      "rel": "cites"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/claim",
+      "to": "establishment-media-will-court-the-right/org-pew-research-center-and-gallup",
+      "rel": "cites"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/claim",
+      "to": "establishment-media-will-court-the-right/org-calvin-university",
+      "rel": "cites"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/piece",
+      "to": "establishment-media-will-court-the-right/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/claim",
+      "to": "establishment-media-will-court-the-right/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/piece",
+      "to": "establishment-media-will-court-the-right/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/claim",
+      "to": "establishment-media-will-court-the-right/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/evidence-1",
+      "to": "establishment-media-will-court-the-right/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/evidence-2",
+      "to": "establishment-media-will-court-the-right/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/piece",
+      "to": "establishment-media-will-court-the-right/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/recommendation-1",
+      "to": "establishment-media-will-court-the-right/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/piece",
+      "to": "establishment-media-will-court-the-right/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/recommendation-2",
+      "to": "establishment-media-will-court-the-right/claim",
+      "rel": "answers"
+    }
+  ]
+}

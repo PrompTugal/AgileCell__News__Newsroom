@@ -1,20 +1,141 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#evidence-1> a pred:Evidence ;
+    rdfs:label "thousands"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Local government audit reports analysed with AI in a Rappler collaboration. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> .
+
 <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#piece> a pred:Piece ;
-    rdfs:label "Jaemark Tordecilla: prediction for 2027"@en ;
+    rdfs:label "The builder-journalist is the new creator-journalist"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/jaemark-tordecilla> ;
     pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> ;
-    pred:summary "The builder-journalist is becoming what the creator-journalist was."@en .
+    pred:states <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim>,
+        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim-1>,
+        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim-2>,
+        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim-3>,
+        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim-4>,
+        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim-5>,
+        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#recommendation-4>,
+        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#recommendation-5> ;
+    pred:summary "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators. Quote: \"We’ve always had builders inside the newsroom.\""@en .
 
 <https://promptugal.news/id/pred/person/jaemark-tordecilla> a pred:Person ;
     rdfs:label "Jaemark Tordecilla"@en ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
-<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> a pred:Claim ;
-    rdfs:label "The builder-journalist is becoming what the creator-journalist was"@en ;
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim-1> a pred:Claim ;
+    rdfs:label "Journalists have always adopted new tools, from personal computers to data journalism and…"@en ;
     pred:kind "claim" ;
-    pred:summary "The builder-journalist is becoming what the creator-journalist was."@en .
+    pred:summary "Journalists have always adopted new tools, from personal computers to data journalism and now AI."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim-2> a pred:Claim ;
+    rdfs:label "Coding agents let builder-journalists ship products at a scale that once needed a team…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Coding agents let builder-journalists ship products at a scale that once needed a team, and journalistic expertise improves their design."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim-3> a pred:Claim ;
+    rdfs:label "Pre-AI publishing systems and tech teams resist journalist-built tools over security…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Pre-AI publishing systems and tech teams resist journalist-built tools over security, paywall complexity and not-invented-here attitudes."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim-4> a pred:Claim ;
+    rdfs:label "Building a data dashboard now takes about as long as making a short-form video, so…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Building a data dashboard now takes about as long as making a short-form video, so frustrated builders may go independent."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim-5> a pred:Claim ;
+    rdfs:label "Dedicated product and technical staff will still be needed"@en ;
+    pred:kind "claim" ;
+    pred:summary "Dedicated product and technical staff will still be needed."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#org-atlantic> a pred:Organisation ;
+    rdfs:label "The Atlantic"@en ;
+    pred:kind "organisation" ;
+    pred:summary "published James Fallows's 1982 personal computer review"@en .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#org-mit-sloan-management-review> a pred:Organisation ;
+    rdfs:label "MIT Sloan Management Review"@en ;
+    pred:kind "organisation" ;
+    pred:summary "source of the not-invented-here concept"@en .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#org-rappler> a pred:Organisation ;
+    rdfs:label "Rappler"@en ;
+    pred:kind "organisation" ;
+    pred:summary "partnered with the author on an AI-assisted audit investigation, providing editorial, technical support and audience"@en .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#org-tiktok-and-instagram> a pred:Organisation ;
+    rdfs:label "TikTok and Instagram"@en ;
+    pred:kind "organisation" ;
+    pred:summary "short-form video platforms used in the creator comparison"@en .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Large organisations should embed product specialists and forward-deployed engineers in…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Large organisations should embed product specialists and forward-deployed engineers in editorial teams under editorial management."@en .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Small outlets should give journalists space to experiment while managing technical risk"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Small outlets should give journalists space to experiment while managing technical risk."@en .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Industry networks should support upskilling, shared security and quality standards and…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Industry networks should support upskilling, shared security and quality standards and common building blocks."@en .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Define data sharing, ownership and maintenance terms for collaborations with independent…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Define data sharing, ownership and maintenance terms for collaborations with independent builders."@en .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#recommendation-5> a pred:Recommendation ;
+    rdfs:label "Avoid repeating the elitism shown towards creator-journalists"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Avoid repeating the elitism shown towards creator-journalists."@en .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#prediction-1> a pred:Prediction ;
+    rdfs:label "The number of independent builder-journalists will rise in 2027"@en ;
+    pred:kind "prediction" ;
+    pred:summary "The number of independent builder-journalists will rise in 2027."@en .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#prediction-2> a pred:Prediction ;
+    rdfs:label "Media outlets will need to work out how to collaborate with independent builders"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Media outlets will need to work out how to collaborate with independent builders."@en .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#prediction-3> a pred:Prediction ;
+    rdfs:label "More builders will fill unmet audience needs"@en ;
+    pred:kind "prediction" ;
+    pred:summary "More builders will fill unmet audience needs."@en .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> a pred:Claim ;
+    rdfs:label "Coding agents let individual journalists build and ship products that once required whole…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#org-atlantic>,
+        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#org-mit-sloan-management-review>,
+        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#org-rappler>,
+        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#org-tiktok-and-instagram> ;
+    pred:kind "claim" ;
+    pred:summary "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#prediction-3> .
 

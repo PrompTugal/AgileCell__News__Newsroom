@@ -1,0 +1,242 @@
+{
+  "id": "to-survive-ai-newsrooms-build-community-offline",
+  "kind": "prediction",
+  "title": "To survive AI, newsrooms build community offline",
+  "source_url": "https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "To survive AI, newsrooms build community offline",
+      "kind": "piece",
+      "summary": "As AI summaries erode search traffic, newsrooms must focus on what AI cannot do: explaining why and how things happen, taking readers to the scene and meeting people face to face. Ryckman predicts The Colorado Sun and other newsrooms will be far more visible in person in 2027, building real community where readers help set the agenda. Quote: \"That's not something AI can take away from us.\""
+    },
+    {
+      "id": "person:larry-ryckman",
+      "label": "Larry Ryckman",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "As AI summaries erode search traffic, newsrooms must focus on what AI cannot do…",
+      "kind": "claim",
+      "summary": "As AI summaries erode search traffic, newsrooms must focus on what AI cannot do: explaining why and how things happen, taking readers to the scene and meeting people face to face. Ryckman predicts The Colorado Sun and other newsrooms will be far more visible in person in 2027, building real community where readers help set the agenda."
+    },
+    {
+      "id": "claim-1",
+      "label": "AI will play a bigger role in journalism, and AI summaries are already shrinking search…",
+      "kind": "claim",
+      "summary": "AI will play a bigger role in journalism, and AI summaries are already shrinking search traffic to digital outlets."
+    },
+    {
+      "id": "claim-2",
+      "label": "Newsrooms must identify what they do better than AI and distinguish themselves from…",
+      "kind": "claim",
+      "summary": "Newsrooms must identify what they do better than AI and distinguish themselves from operators chasing cheap page views."
+    },
+    {
+      "id": "claim-3",
+      "label": "Humans retain an edge in analysis, explanation and scene-based reporting",
+      "kind": "claim",
+      "summary": "Humans retain an edge in analysis, explanation and scene-based reporting."
+    },
+    {
+      "id": "claim-4",
+      "label": "Readers want face-to-face contact with each other and with journalists, which AI cannot…",
+      "kind": "claim",
+      "summary": "Readers want face-to-face contact with each other and with journalists, which AI cannot replace."
+    },
+    {
+      "id": "claim-5",
+      "label": "Engagement must be measured beyond page views and homepage visits, which AI threatens",
+      "kind": "claim",
+      "summary": "Engagement must be measured beyond page views and homepage visits, which AI threatens."
+    },
+    {
+      "id": "org-colorado-sun",
+      "label": "The Colorado Sun",
+      "kind": "organisation",
+      "summary": "author's outlet; reviewing AI policy and planning more in-person events and listening sessions"
+    },
+    {
+      "id": "prediction-1",
+      "label": "The Colorado Sun's journalists will be far more visible in person across Colorado in 2027…",
+      "kind": "prediction",
+      "summary": "The Colorado Sun's journalists will be far more visible in person across Colorado in 2027  (checkable)."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Other newsrooms will follow with more in-person events and listening sessions",
+      "kind": "prediction",
+      "summary": "Other newsrooms will follow with more in-person events and listening sessions."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Prioritise the why, the how and what comes next over bare facts",
+      "kind": "recommendation",
+      "summary": "Prioritise the why, the how and what comes next over bare facts."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Use vivid, on-the-scene storytelling",
+      "kind": "recommendation",
+      "summary": "Use vivid, on-the-scene storytelling."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Hold in-person events and listening sessions and let readers help shape coverage",
+      "kind": "recommendation",
+      "summary": "Hold in-person events and listening sessions and let readers help shape coverage."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Cover marginalised communities better and be more available and transparent",
+      "kind": "recommendation",
+      "summary": "Cover marginalised communities better and be more available and transparent."
+    },
+    {
+      "id": "recommendation-5",
+      "label": "Develop ethical AI uses and keep AI policies updated",
+      "kind": "recommendation",
+      "summary": "Develop ethical AI uses and keep AI policies updated."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:larry-ryckman",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-colorado-sun",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-5",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-5",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

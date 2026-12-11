@@ -5,38 +5,78 @@
     "name": "M. Scott Havens",
     "id": "m-scott-havens",
     "role": null,
-    "organisation": "Dow Jones"
+    "organisation": null,
+    "role_as_stated": "chief growth officer and global head of consumer for Dow Jones"
   },
-  "headline": null,
-  "thesis": "Agents will act for readers through MCP, and subscriptions will have to work in that world.",
+  "headline": "Subscriptions in a world of agents",
+  "thesis": "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships.",
+  "claims": [
+    "The model of readers finding publishers through search and converting to subscribers is dying fast.",
+    "Dow Jones is rebuilding parts of its business for much lower search traffic despite loyal direct audiences.",
+    "Younger readers increasingly start with AI assistants, where a free summary or a short list of recommended publications may suffice.",
+    "Agents will not just summarise content but use publishers' products on readers' behalf, with MCP as a key connection point.",
+    "Platforms could again disintermediate publishers by controlling data, engagement and money, as search and social did."
+  ],
   "numbers": [],
   "entities": [
     {
-      "name": "MCP",
-      "kind": "product",
-      "said": "the protocol agents use to act for readers"
+      "name": "Dow Jones",
+      "kind": "organisation",
+      "said": "author's employer; rebuilding for lower search traffic"
+    },
+    {
+      "name": "The Wall Street Journal",
+      "kind": "organisation",
+      "said": "Dow Jones brand with loyal direct audience that chatbots might recommend"
+    },
+    {
+      "name": "Barron's, MarketWatch, Investor's Business Daily",
+      "kind": "organisation",
+      "said": "other Dow Jones brands with direct audiences"
+    },
+    {
+      "name": "MCP (Model Context Protocol)",
+      "kind": "organisation",
+      "said": "protocol letting agents connect to outside services and act"
     }
   ],
-  "quote": null,
+  "quote": "To no one’s surprise in media, that model has been dying fast.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Be open to partnerships and integrations that bring new readers.",
+    "Guard the direct customer relationship carefully.",
+    "Make products available where customers spend their time, including agent environments.",
+    "Keep investing in proprietary journalism, products, data and events.",
+    "Rethink how content, products and subscriptions work when agents are the users."
+  ],
+  "predictions": [
+    {
+      "text": "AI will materially affect news subscription acquisition in 2027.",
+      "checkable": false
+    },
+    {
+      "text": "By the end of 2027, at least one major news publisher will have built a significant new distribution channel through agent and AI platform integrations .",
+      "checkable": true
+    }
+  ],
   "tags": [
     "agents",
     "subscriptions",
-    "mcp"
+    "ai-visibility",
+    "platforms",
+    "ai-bots-payment"
   ],
   "themes": [
-    "agents-as-readers"
+    "agents-as-readers",
+    "ai-must-pay",
+    "business-models"
   ],
+  "evidence_strength": "opinion",
   "verification": {
-    "status": "unverified-digest",
-    "read_at": null,
+    "status": "extracted",
+    "read_at": "2026-12-11",
     "checked_at": null,
-    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell."
-  },
-  "predictions": [
-    {
-      "text": "By the end of 2027 a major publisher gets a significant channel through agent integrations.",
-      "checkable": true,
-      "by": "2027-12-31"
-    }
-  ]
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/subscriptions-in-a-world-of-agents.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
 }

@@ -1,0 +1,249 @@
+{
+  "id": "julia-turner",
+  "kind": "author",
+  "title": "Julia Turner: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/piece",
+      "label": "We'll see a for-profit boom in local news",
+      "kind": "piece",
+      "summary": "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, she rejects the resignation she heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants. Quote: \"Local news remains in crisis, as it has been now for decades.\""
+    },
+    {
+      "id": "person:julia-turner",
+      "label": "Julia Turner",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/claim",
+      "label": "Turner predicts more local outlets will try for-profit and hybrid models in 2027",
+      "kind": "claim",
+      "summary": "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, she rejects the resignation she heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants."
+    },
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/claim-1",
+      "label": "Local news has been in crisis for decades",
+      "kind": "claim",
+      "summary": "Local news has been in crisis for decades."
+    },
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/claim-2",
+      "label": "Funders focused on sustainable news often dislike paywalls because they want content free…",
+      "kind": "claim",
+      "summary": "Funders focused on sustainable news often dislike paywalls because they want content free to all."
+    },
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/claim-3",
+      "label": "Some nonprofit leaders lacked the tools to build self-sustaining revenue, and others had…",
+      "kind": "claim",
+      "summary": "Some nonprofit leaders lacked the tools to build self-sustaining revenue, and others had given up on it."
+    },
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/claim-4",
+      "label": "L.A",
+      "kind": "claim",
+      "summary": "L.A. Material's for-profit, newsletter and podcast first subscription model has thousands of paying subscribers after eight months alongside ad, event, merchandise and grant income."
+    },
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/claim-5",
+      "label": "Major funders are beginning to invest in for-profit news",
+      "kind": "claim",
+      "summary": "Major funders are beginning to invest in for-profit news."
+    },
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/org-l-a-material",
+      "label": "L.A. Material",
+      "kind": "organisation",
+      "summary": "Author's for-profit local outlet launched in 2026."
+    },
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/org-knight-foundation",
+      "label": "Knight Foundation",
+      "kind": "organisation",
+      "summary": "Invested in for-profit outlets in 2026 and co-backed the investment fund."
+    },
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/org-macarthur-foundation",
+      "label": "MacArthur Foundation",
+      "kind": "organisation",
+      "summary": "Co-backed the $21 million Local News Impact Investment Fund."
+    },
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/org-puck-feed-me-the-bulwark",
+      "label": "Puck, Feed Me, The Bulwark",
+      "kind": "organisation",
+      "summary": "Newsletter and podcast first models that inspired L.A. Material."
+    },
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/prediction-1",
+      "label": "More local outlets will experiment with for-profit and hybrid models in 2027 ",
+      "kind": "prediction",
+      "summary": "More local outlets will experiment with for-profit and hybrid models in 2027  (checkable)."
+    },
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/evidence-1",
+      "label": "$21 million",
+      "kind": "evidence",
+      "summary": "Knight and MacArthur support for the Local News Impact Investment Fund. Source: Local News Impact Investment Fund announcement, as cited by Julia Turner."
+    },
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/evidence-2",
+      "label": "thousands",
+      "kind": "evidence",
+      "summary": "L.A. Material paying subscribers after eight months. Source: author, unsourced."
+    },
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/recommendation-1",
+      "label": "Pursue self-sustaining revenue rather than accepting permanent subsidy",
+      "kind": "recommendation",
+      "summary": "Pursue self-sustaining revenue rather than accepting permanent subsidy."
+    },
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/recommendation-2",
+      "label": "Diversify income across subscriptions, advertising, events, merchandise and grants",
+      "kind": "recommendation",
+      "summary": "Diversify income across subscriptions, advertising, events, merchandise and grants."
+    },
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/recommendation-3",
+      "label": "Experiment with business structures, including for-profit ones",
+      "kind": "recommendation",
+      "summary": "Experiment with business structures, including for-profit ones."
+    }
+  ],
+  "edges": [
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/piece",
+      "to": "person:julia-turner",
+      "rel": "authored-by"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/piece",
+      "to": "well-see-a-for-profit-boom-in-local-news/claim",
+      "rel": "states"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/piece",
+      "to": "well-see-a-for-profit-boom-in-local-news/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/claim-1",
+      "to": "well-see-a-for-profit-boom-in-local-news/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/piece",
+      "to": "well-see-a-for-profit-boom-in-local-news/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/claim-2",
+      "to": "well-see-a-for-profit-boom-in-local-news/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/piece",
+      "to": "well-see-a-for-profit-boom-in-local-news/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/claim-3",
+      "to": "well-see-a-for-profit-boom-in-local-news/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/piece",
+      "to": "well-see-a-for-profit-boom-in-local-news/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/claim-4",
+      "to": "well-see-a-for-profit-boom-in-local-news/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/piece",
+      "to": "well-see-a-for-profit-boom-in-local-news/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/claim-5",
+      "to": "well-see-a-for-profit-boom-in-local-news/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/claim",
+      "to": "well-see-a-for-profit-boom-in-local-news/org-l-a-material",
+      "rel": "cites"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/claim",
+      "to": "well-see-a-for-profit-boom-in-local-news/org-knight-foundation",
+      "rel": "cites"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/claim",
+      "to": "well-see-a-for-profit-boom-in-local-news/org-macarthur-foundation",
+      "rel": "cites"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/claim",
+      "to": "well-see-a-for-profit-boom-in-local-news/org-puck-feed-me-the-bulwark",
+      "rel": "cites"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/piece",
+      "to": "well-see-a-for-profit-boom-in-local-news/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/claim",
+      "to": "well-see-a-for-profit-boom-in-local-news/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/evidence-1",
+      "to": "well-see-a-for-profit-boom-in-local-news/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/evidence-2",
+      "to": "well-see-a-for-profit-boom-in-local-news/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/piece",
+      "to": "well-see-a-for-profit-boom-in-local-news/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/recommendation-1",
+      "to": "well-see-a-for-profit-boom-in-local-news/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/piece",
+      "to": "well-see-a-for-profit-boom-in-local-news/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/recommendation-2",
+      "to": "well-see-a-for-profit-boom-in-local-news/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/piece",
+      "to": "well-see-a-for-profit-boom-in-local-news/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/recommendation-3",
+      "to": "well-see-a-for-profit-boom-in-local-news/claim",
+      "rel": "answers"
+    }
+  ]
+}

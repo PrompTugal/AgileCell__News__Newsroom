@@ -3,55 +3,145 @@
   "kind": "author",
   "title": "Karina Montoya: predictions for 2027",
   "source_url": "https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
-      "label": "Karina Montoya: prediction for 2027",
+      "label": "News orgs steer AI development away from Big Tech's capture",
       "kind": "piece",
-      "summary": "News organisations can steer AI away from big tech capture, pointing to regulatory action such as the CMA's obligations on Google, CADE, an injunction in Norway and Meta pausing its terms."
+      "summary": "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and she urges the industry not to be divided by Big Tech's familiar tactics. Quote: \"Its recipe is to sow discord and exploit rivalries.\""
     },
     {
       "id": "person:karina-montoya",
       "label": "Karina Montoya",
       "kind": "person",
-      "summary": "Open Markets"
+      "summary": "Author of the piece."
     },
     {
       "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
-      "label": "News organisations can steer AI away from big tech capture, pointing to regulatory action…",
+      "label": "Montoya argues that in 2027 news organisations face a choice between collectively shaping…",
       "kind": "claim",
-      "summary": "News organisations can steer AI away from big tech capture, pointing to regulatory action such as the CMA's obligations on Google, CADE, an injunction in Norway and Meta pausing its terms."
+      "summary": "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and she urges the industry not to be divided by Big Tech's familiar tactics."
     },
     {
-      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-cma",
-      "label": "CMA",
-      "kind": "organisation",
-      "summary": "placed obligations on Google covering an AI opt-out and click data"
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim-1",
+      "label": "AI products such as Google's AI Overviews reduce clicks to publishers, hitting…",
+      "kind": "claim",
+      "summary": "AI products such as Google's AI Overviews reduce clicks to publishers, hitting advertising and subscription revenue."
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim-2",
+      "label": "Referral value from bilateral AI licensing deals has already eroded, and copyright…",
+      "kind": "claim",
+      "summary": "Referral value from bilateral AI licensing deals has already eroded, and copyright remains unsettled pending The New York Times v. OpenAI."
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim-3",
+      "label": "Publisher pushback led Meta to delay using business-account content for AI after a…",
+      "kind": "claim",
+      "summary": "Publisher pushback led Meta to delay using business-account content for AI after a Norwegian injunction, action in Brazil and a UK CMA investigation."
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim-4",
+      "label": "The UK CMA's requirement that Google offer an AI opt-out and share AI click data came…",
+      "kind": "claim",
+      "summary": "The UK CMA's requirement that Google offer an AI opt-out and share AI click data came from news and civil society input, though it does not end unfair value extraction."
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim-5",
+      "label": "Brazil's CADE reopened its Google probe to include AI Overviews, and a bill to strengthen…",
+      "kind": "claim",
+      "summary": "Brazil's CADE reopened its Google probe to include AI Overviews, and a bill to strengthen it awaits a vote."
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim-6",
+      "label": "Big Tech defeats fair-compensation rules by sowing discord and exploiting rivalries among…",
+      "kind": "claim",
+      "summary": "Big Tech defeats fair-compensation rules by sowing discord and exploiting rivalries among publishers."
     },
     {
       "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-google",
       "label": "Google",
       "kind": "organisation",
-      "summary": "subject of CMA obligations on AI opt-out and click data"
-    },
-    {
-      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-cade",
-      "label": "CADE",
-      "kind": "organisation",
-      "summary": "named among regulators acting"
+      "summary": "AI Overviews cut clicks; ordered by the CMA to offer an AI opt-out and share click data; under renewed CADE investigation."
     },
     {
       "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-meta",
       "label": "Meta",
       "kind": "organisation",
-      "summary": "its terms were paused"
+      "summary": "Delayed a plan to use business-account content for AI after legal and regulatory pushback."
     },
     {
-      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-open-markets",
-      "label": "Open Markets",
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-openai",
+      "label": "OpenAI",
       "kind": "organisation",
-      "summary": "The author's organisation, as stated on the page."
+      "summary": "Defendant in The New York Times copyright case."
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-new-york-times",
+      "label": "The New York Times",
+      "kind": "organisation",
+      "summary": "Plaintiff in a pivotal copyright case."
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-competition-and-markets-authority-uk",
+      "label": "Competition and Markets Authority (UK)",
+      "kind": "organisation",
+      "summary": "Investigated Meta and imposed obligations on Google."
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-cade-brazil",
+      "label": "CADE (Brazil)",
+      "kind": "organisation",
+      "summary": "Reopened its Google investigation to include AI Overviews."
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-open-markets-institute",
+      "label": "Open Markets Institute",
+      "kind": "organisation",
+      "summary": "Author's employer; among organisations that gave input to CADE."
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/prediction-1",
+      "label": "News organisations will either collectively steer AI policy or face further erosion of…",
+      "kind": "prediction",
+      "summary": "News organisations will either collectively steer AI policy or face further erosion of the open web."
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/prediction-2",
+      "label": "Regulatory processes such as the CMA's review of the Google remedy and Brazil's CADE…",
+      "kind": "prediction",
+      "summary": "Regulatory processes such as the CMA's review of the Google remedy and Brazil's CADE reforms will remain key battlegrounds  (checkable)."
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/evidence-1",
+      "label": "40 (in linked article address)",
+      "kind": "evidence",
+      "summary": "Reported cut in clicks from Google AI Overviews, referenced only via a link. Source: TechPolicy.press, as cited by Karina Montoya."
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/recommendation-1",
+      "label": "Advocate collectively and at scale that a good AI future requires sustainable journalism",
+      "kind": "recommendation",
+      "summary": "Advocate collectively and at scale that a good AI future requires sustainable journalism."
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/recommendation-2",
+      "label": "Feed into regulators' processes, such as the CMA's ongoing Google work",
+      "kind": "recommendation",
+      "summary": "Feed into regulators' processes, such as the CMA's ongoing Google work."
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/recommendation-3",
+      "label": "Support legislation and enforcement like Brazil's CADE reforms",
+      "kind": "recommendation",
+      "summary": "Support legislation and enforcement like Brazil's CADE reforms."
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/recommendation-4",
+      "label": "Stay clear-eyed about Big Tech's interests and resist being divided",
+      "kind": "recommendation",
+      "summary": "Stay clear-eyed about Big Tech's interests and resist being divided."
     }
   ],
   "edges": [
@@ -66,9 +156,64 @@
       "rel": "states"
     },
     {
-      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
-      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-cma",
-      "rel": "cites"
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim-1",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim-2",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim-3",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim-4",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim-5",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim-6",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim-6",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "rel": "supports"
     },
     {
       "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
@@ -77,18 +222,98 @@
     },
     {
       "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
-      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-cade",
-      "rel": "cites"
-    },
-    {
-      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
       "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-meta",
       "rel": "cites"
     },
     {
-      "from": "person:karina-montoya",
-      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-open-markets",
-      "rel": "affiliated-with"
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-openai",
+      "rel": "cites"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-new-york-times",
+      "rel": "cites"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-competition-and-markets-authority-uk",
+      "rel": "cites"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-cade-brazil",
+      "rel": "cites"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-open-markets-institute",
+      "rel": "cites"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/evidence-1",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/recommendation-1",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/recommendation-2",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/recommendation-3",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/recommendation-4",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "rel": "answers"
     }
   ]
 }

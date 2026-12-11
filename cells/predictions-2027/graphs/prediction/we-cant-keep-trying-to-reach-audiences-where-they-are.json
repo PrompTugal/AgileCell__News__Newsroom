@@ -1,0 +1,227 @@
+{
+  "id": "we-cant-keep-trying-to-reach-audiences-where-they-are",
+  "kind": "prediction",
+  "title": "We can't keep trying to reach audiences where they are",
+  "source_url": "https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "We can't keep trying to reach audiences where they are",
+      "kind": "piece",
+      "summary": "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come. Quote: \"And if we build it, the audience will come.\""
+    },
+    {
+      "id": "person:simon-allison",
+      "label": "Simon Allison",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Allison rejects the industry mantra of meeting audiences where they are, arguing that…",
+      "kind": "claim",
+      "summary": "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come."
+    },
+    {
+      "id": "claim-1",
+      "label": "The belief that journalism fails because it does not reach audiences on their platforms…",
+      "kind": "claim",
+      "summary": "The belief that journalism fails because it does not reach audiences on their platforms is fundamentally wrong."
+    },
+    {
+      "id": "claim-2",
+      "label": "Platform chasing has made outlets bend their work to opaque, unaccountable algorithms",
+      "kind": "claim",
+      "summary": "Platform chasing has made outlets bend their work to opaque, unaccountable algorithms."
+    },
+    {
+      "id": "claim-3",
+      "label": "Outlets supply free content that grows harmful platforms and lends them credibility while…",
+      "kind": "claim",
+      "summary": "Outlets supply free content that grows harmful platforms and lends them credibility while the wealthy control information flows."
+    },
+    {
+      "id": "claim-4",
+      "label": "The industry has failed to build its own destination to offer when audiences lose trust…",
+      "kind": "claim",
+      "summary": "The industry has failed to build its own destination to offer when audiences lose trust in social feeds."
+    },
+    {
+      "id": "claim-5",
+      "label": "A trusted space would guarantee accurate quotes and authentic photos and videos, free of…",
+      "kind": "claim",
+      "summary": "A trusted space would guarantee accurate quotes and authentic photos and videos, free of deepfakes and AI inventions."
+    },
+    {
+      "id": "org-coda-story",
+      "label": "Coda Story",
+      "kind": "organisation",
+      "summary": "author is editor-in-chief"
+    },
+    {
+      "id": "org-atlas",
+      "label": "The Atlas",
+      "kind": "organisation",
+      "summary": "co-founded by the author"
+    },
+    {
+      "id": "org-continent",
+      "label": "The Continent",
+      "kind": "organisation",
+      "summary": "co-founded by the author"
+    },
+    {
+      "id": "org-facebook",
+      "label": "Facebook",
+      "kind": "organisation",
+      "summary": "example of a platform whose content people come to doubt"
+    },
+    {
+      "id": "prediction-1",
+      "label": "If journalism builds a trustworthy destination, audiences will come (not tied to a date)",
+      "kind": "prediction",
+      "summary": "If journalism builds a trustworthy destination, audiences will come (not tied to a date)."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Stop orienting strategy around reaching audiences on third-party platforms",
+      "kind": "recommendation",
+      "summary": "Stop orienting strategy around reaching audiences on third-party platforms."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Build journalism's own trusted destination that does verification work for readers",
+      "kind": "recommendation",
+      "summary": "Build journalism's own trusted destination that does verification work for readers."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Ask what a fully trustworthy information space would feel like, then build it",
+      "kind": "recommendation",
+      "summary": "Ask what a fully trustworthy information space would feel like, then build it."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:simon-allison",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-coda-story",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-atlas",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-continent",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-facebook",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

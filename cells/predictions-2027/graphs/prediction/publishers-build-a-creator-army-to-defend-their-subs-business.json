@@ -1,0 +1,325 @@
+{
+  "id": "publishers-build-a-creator-army-to-defend-their-subs-business",
+  "kind": "prediction",
+  "title": "Publishers build a creator army to defend their subs business",
+  "source_url": "https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Publishers build a creator army to defend their subs business",
+      "kind": "piece",
+      "summary": "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition. Quote: \"The reality is that the days of free attention are waning\""
+    },
+    {
+      "id": "person:ryan-kellett",
+      "label": "Ryan Kellett",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Kellett argues that as free attention wanes, publishers should borrow from consumer…",
+      "kind": "claim",
+      "summary": "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition."
+    },
+    {
+      "id": "claim-1",
+      "label": "Free attention is disappearing even for news sites that once had plenty",
+      "kind": "claim",
+      "summary": "Free attention is disappearing even for news sites that once had plenty."
+    },
+    {
+      "id": "claim-2",
+      "label": "Many smaller creator accounts can reach audiences more effectively than a few big…",
+      "kind": "claim",
+      "summary": "Many smaller creator accounts can reach audiences more effectively than a few big influencers."
+    },
+    {
+      "id": "claim-3",
+      "label": "Revenue sharing is what moves marketing teams from tests to full-scale creator programmes",
+      "kind": "claim",
+      "summary": "Revenue sharing is what moves marketing teams from tests to full-scale creator programmes."
+    },
+    {
+      "id": "claim-4",
+      "label": "Clear, automated compensation rules let creators work freely within boundaries",
+      "kind": "claim",
+      "summary": "Clear, automated compensation rules let creators work freely within boundaries."
+    },
+    {
+      "id": "claim-5",
+      "label": "Audiences accept sponsored messages when creators lend credibility authentically",
+      "kind": "claim",
+      "summary": "Audiences accept sponsored messages when creators lend credibility authentically."
+    },
+    {
+      "id": "claim-6",
+      "label": "Subscription work has focused on acquisition and neglected retention",
+      "kind": "claim",
+      "summary": "Subscription work has focused on acquisition and neglected retention."
+    },
+    {
+      "id": "org-unilever",
+      "label": "Unilever",
+      "kind": "organisation",
+      "summary": "Model for a large, revenue-sharing creator network."
+    },
+    {
+      "id": "org-wispr-flow",
+      "label": "Wispr Flow",
+      "kind": "organisation",
+      "summary": "Startup whose creator affiliate programme is a published case study."
+    },
+    {
+      "id": "org-washington-post",
+      "label": "The Washington Post",
+      "kind": "organisation",
+      "summary": "Created a Washington Post Creator division; author previously worked on its subscriptions."
+    },
+    {
+      "id": "org-guardian-and-bbc",
+      "label": "The Guardian and BBC",
+      "kind": "organisation",
+      "summary": "Non-news studio arms are early sources of creator efforts."
+    },
+    {
+      "id": "org-wall-street-journal-and-propublica",
+      "label": "The Wall Street Journal and ProPublica",
+      "kind": "organisation",
+      "summary": "Imagined as candidates to scale subscription affiliate programmes."
+    },
+    {
+      "id": "org-independent-journalism-atlas",
+      "label": "Independent Journalism Atlas",
+      "kind": "organisation",
+      "summary": "Author's organisation helping publishers find creators."
+    },
+    {
+      "id": "prediction-1",
+      "label": "Leading publishers will build creator affiliate programmes first, often from non-news…",
+      "kind": "prediction",
+      "summary": "Leading publishers will build creator affiliate programmes first, often from non-news divisions."
+    },
+    {
+      "id": "evidence-1",
+      "label": "over 500,000",
+      "kind": "evidence",
+      "summary": "Creators in Unilever's network. Source: Adweek, as cited by Ryan Kellett."
+    },
+    {
+      "id": "evidence-2",
+      "label": "15%",
+      "kind": "evidence",
+      "summary": "Share of sales paid to creators in one Unilever programme. Source: Digiday, as cited by Ryan Kellett."
+    },
+    {
+      "id": "evidence-3",
+      "label": "500-600 per month",
+      "kind": "evidence",
+      "summary": "Paid ads produced by Wispr Flow's 50-creator group. Source: Sundae Collective, as cited by Ryan Kellett."
+    },
+    {
+      "id": "evidence-4",
+      "label": "7%",
+      "kind": "evidence",
+      "summary": "Share paid back to creators in the Wispr Flow programme. Source: Sundae Collective, as cited by Ryan Kellett."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Recruit large numbers of everyday, trusted creators rather than a few big names",
+      "kind": "recommendation",
+      "summary": "Recruit large numbers of everyday, trusted creators rather than a few big names."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Use revenue-sharing with clear, automated rules",
+      "kind": "recommendation",
+      "summary": "Use revenue-sharing with clear, automated rules."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Make programmes cut across internal teams",
+      "kind": "recommendation",
+      "summary": "Make programmes cut across internal teams."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Use creators, including loyal subscribers as affiliates, to support retention before…",
+      "kind": "recommendation",
+      "summary": "Use creators, including loyal subscribers as affiliates, to support retention before acquisition."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:ryan-kellett",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-6",
+      "rel": "states"
+    },
+    {
+      "from": "claim-6",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-unilever",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-wispr-flow",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-washington-post",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-guardian-and-bbc",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-wall-street-journal-and-propublica",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-independent-journalism-atlas",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

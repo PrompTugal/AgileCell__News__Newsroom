@@ -3,31 +3,103 @@
   "kind": "author",
   "title": "Bernadette Meehan: predictions for 2027",
   "source_url": "https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "stronger-together-with-a-people-first-internet/piece",
-      "label": "Bernadette Meehan: prediction for 2027",
+      "label": "Stronger together with a people-first internet",
       "kind": "piece",
-      "summary": "Calls for shared standards on attribution, consent and compensation for a people-first internet."
+      "summary": "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. She predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one. Quote: \"The promise of artificial intelligence should be to make human-produced knowledge more valuable, not less.\""
     },
     {
       "id": "person:bernadette-meehan",
       "label": "Bernadette Meehan",
       "kind": "person",
-      "summary": "Wikimedia"
+      "summary": "Author of the piece."
     },
     {
       "id": "stronger-together-with-a-people-first-internet/claim",
-      "label": "Calls for shared standards on attribution, consent and compensation for a people-first…",
+      "label": "Meehan argues that AI condenses the open web into single answers, shifting value to AI…",
       "kind": "claim",
-      "summary": "Calls for shared standards on attribution, consent and compensation for a people-first internet."
+      "summary": "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. She predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one."
     },
     {
-      "id": "stronger-together-with-a-people-first-internet/org-wikimedia",
-      "label": "Wikimedia",
+      "id": "stronger-together-with-a-people-first-internet/claim-1",
+      "label": "Content is scraped without permission or credit and chatbots do not send users back to…",
+      "kind": "claim",
+      "summary": "Content is scraped without permission or credit and chatbots do not send users back to sources."
+    },
+    {
+      "id": "stronger-together-with-a-people-first-internet/claim-2",
+      "label": "Wikipedia's pageviews are falling as search referrals decline, despite it being a major…",
+      "kind": "claim",
+      "summary": "Wikipedia's pageviews are falling as search referrals decline, despite it being a major AI training resource."
+    },
+    {
+      "id": "stronger-together-with-a-people-first-internet/claim-3",
+      "label": "Publisher paywalls and blocking, though understandable, shrink the open web",
+      "kind": "claim",
+      "summary": "Publisher paywalls and blocking, though understandable, shrink the open web."
+    },
+    {
+      "id": "stronger-together-with-a-people-first-internet/claim-4",
+      "label": "AI companies depend on a healthy knowledge commons, since models trained on a degraded…",
+      "kind": "claim",
+      "summary": "AI companies depend on a healthy knowledge commons, since models trained on a degraded internet will suffer."
+    },
+    {
+      "id": "stronger-together-with-a-people-first-internet/claim-5",
+      "label": "Working alone is not succeeding for knowledge producers",
+      "kind": "claim",
+      "summary": "Working alone is not succeeding for knowledge producers."
+    },
+    {
+      "id": "stronger-together-with-a-people-first-internet/org-wikimedia-foundation",
+      "label": "Wikimedia Foundation",
       "kind": "organisation",
-      "summary": "The author's organisation, as stated on the page."
+      "summary": "Author's organisation, sharing lessons on verification, attribution and licensing."
+    },
+    {
+      "id": "stronger-together-with-a-people-first-internet/org-wikipedia",
+      "label": "Wikipedia",
+      "kind": "organisation",
+      "summary": "Seeing pageview declines while serving as a key AI training dataset."
+    },
+    {
+      "id": "stronger-together-with-a-people-first-internet/prediction-1",
+      "label": "In 2027 those who believe in a people-first internet will act collectively",
+      "kind": "prediction",
+      "summary": "In 2027 those who believe in a people-first internet will act collectively."
+    },
+    {
+      "id": "stronger-together-with-a-people-first-internet/prediction-2",
+      "label": "More people will recognise that the agentic internet should serve the human internet",
+      "kind": "prediction",
+      "summary": "More people will recognise that the agentic internet should serve the human internet."
+    },
+    {
+      "id": "stronger-together-with-a-people-first-internet/recommendation-1",
+      "label": "Share practical lessons on verification, attribution and licensing across institutions",
+      "kind": "recommendation",
+      "summary": "Share practical lessons on verification, attribution and licensing across institutions."
+    },
+    {
+      "id": "stronger-together-with-a-people-first-internet/recommendation-2",
+      "label": "Set shared standards for attribution, consent and compensation",
+      "kind": "recommendation",
+      "summary": "Set shared standards for attribution, consent and compensation."
+    },
+    {
+      "id": "stronger-together-with-a-people-first-internet/recommendation-3",
+      "label": "Advocate together in policy debates",
+      "kind": "recommendation",
+      "summary": "Advocate together in policy debates."
+    },
+    {
+      "id": "stronger-together-with-a-people-first-internet/recommendation-4",
+      "label": "Press AI developers to invest in open knowledge",
+      "kind": "recommendation",
+      "summary": "Press AI developers to invest in open knowledge."
     }
   ],
   "edges": [
@@ -42,9 +114,124 @@
       "rel": "states"
     },
     {
-      "from": "person:bernadette-meehan",
-      "to": "stronger-together-with-a-people-first-internet/org-wikimedia",
-      "rel": "affiliated-with"
+      "from": "stronger-together-with-a-people-first-internet/piece",
+      "to": "stronger-together-with-a-people-first-internet/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/claim-1",
+      "to": "stronger-together-with-a-people-first-internet/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/piece",
+      "to": "stronger-together-with-a-people-first-internet/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/claim-2",
+      "to": "stronger-together-with-a-people-first-internet/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/piece",
+      "to": "stronger-together-with-a-people-first-internet/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/claim-3",
+      "to": "stronger-together-with-a-people-first-internet/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/piece",
+      "to": "stronger-together-with-a-people-first-internet/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/claim-4",
+      "to": "stronger-together-with-a-people-first-internet/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/piece",
+      "to": "stronger-together-with-a-people-first-internet/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/claim-5",
+      "to": "stronger-together-with-a-people-first-internet/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/claim",
+      "to": "stronger-together-with-a-people-first-internet/org-wikimedia-foundation",
+      "rel": "cites"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/claim",
+      "to": "stronger-together-with-a-people-first-internet/org-wikipedia",
+      "rel": "cites"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/piece",
+      "to": "stronger-together-with-a-people-first-internet/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/claim",
+      "to": "stronger-together-with-a-people-first-internet/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/piece",
+      "to": "stronger-together-with-a-people-first-internet/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/claim",
+      "to": "stronger-together-with-a-people-first-internet/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/piece",
+      "to": "stronger-together-with-a-people-first-internet/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/recommendation-1",
+      "to": "stronger-together-with-a-people-first-internet/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/piece",
+      "to": "stronger-together-with-a-people-first-internet/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/recommendation-2",
+      "to": "stronger-together-with-a-people-first-internet/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/piece",
+      "to": "stronger-together-with-a-people-first-internet/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/recommendation-3",
+      "to": "stronger-together-with-a-people-first-internet/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/piece",
+      "to": "stronger-together-with-a-people-first-internet/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/recommendation-4",
+      "to": "stronger-together-with-a-people-first-internet/claim",
+      "rel": "answers"
     }
   ]
 }

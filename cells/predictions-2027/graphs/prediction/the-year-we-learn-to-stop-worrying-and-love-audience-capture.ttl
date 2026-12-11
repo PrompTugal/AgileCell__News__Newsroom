@@ -1,0 +1,133 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#evidence-1> a pred:Evidence ;
+    rdfs:label "1962"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Date of Lester Markel's critique of entertainment-driven newspapers. Source: Harper's, as cited by Matthew Pressman."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#evidence-2> a pred:Evidence ;
+    rdfs:label "2008"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Date of the Orlando Sentinel reporter's exchange with Sam Zell. Source: YouTube video, as cited by Matthew Pressman."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#evidence-3> a pred:Evidence ;
+    rdfs:label "no figure"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#org-editor-publisher> ;
+    pred:kind "evidence" ;
+    pred:summary "Subscription fatigue among news consumers. Source: Editor & Publisher (on a Pew study), as cited by Matthew Pressman."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#piece> a pred:Piece ;
+    rdfs:label "The year we learn to stop worrying and love audience capture"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/matthew-pressman> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim>,
+        <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim-1>,
+        <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim-2>,
+        <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim-3>,
+        <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim-4>,
+        <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim-5>,
+        <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#recommendation-2> ;
+    pred:summary "Journalists have long feared that pandering to audiences undermines independent news judgment, a worry now labelled audience capture. Pressman argues the concern is old, that subscription fatigue and niche media make audience responsiveness unavoidable, and that knowing and serving the audience should be seen as adaptation rather than capitulation. Quote: \"Knowing what your audience wants and trying to give it to them isn't a bad thing.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/> .
+
+<https://promptugal.news/id/pred/person/matthew-pressman> a pred:Person ;
+    rdfs:label "Matthew Pressman"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim-1> a pred:Claim ;
+    rdfs:label "Journalists prize independence, and audience capture is often framed as a threat to it"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalists prize independence, and audience capture is often framed as a threat to it."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim-2> a pred:Claim ;
+    rdfs:label "The worry predates the term, with editors warning about entertainment-driven news in 1962…"@en ;
+    pred:kind "claim" ;
+    pred:summary "The worry predates the term, with editors warning about entertainment-driven news in 1962 and 2008."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim-3> a pred:Claim ;
+    rdfs:label "Many successful forms, from penny papers to local TV news, were built on audience-first…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Many successful forms, from penny papers to local TV news, were built on audience-first principles."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim-4> a pred:Claim ;
+    rdfs:label "Subscription fatigue and niche competition mean outlets must earn loyalty and offer…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Subscription fatigue and niche competition mean outlets must earn loyalty and offer distinctive coverage, not chase scale."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim-5> a pred:Claim ;
+    rdfs:label "Serving audiences well can help outlets focus on strengths and meet real information…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Serving audiences well can help outlets focus on strengths and meet real information needs."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#org-columbia-journalism-review> a pred:Organisation ;
+    rdfs:label "Columbia Journalism Review"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/columbia-journalism-review> ;
+    pred:kind "organisation" ;
+    pred:summary "linked feature on influencer-style news"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#org-new-york-times> a pred:Organisation ;
+    rdfs:label "The New York Times"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/new-york-times> ;
+    pred:kind "organisation" ;
+    pred:summary "its Sunday editor Lester Markel warned in 1962 about news as entertainment"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#org-orlando-sentinel> a pred:Organisation ;
+    rdfs:label "Orlando Sentinel"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/orlando-sentinel> ;
+    pred:kind "organisation" ;
+    pred:summary "a reporter argued with owner Sam Zell over public-interest coverage"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#org-seton-hall-university> a pred:Organisation ;
+    rdfs:label "Seton Hall University"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/seton-hall-university> ;
+    pred:kind "organisation" ;
+    pred:summary "author's employer"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Understand what audiences actually need and build a distinctive voice around the outlet's…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Understand what audiences actually need and build a distinctive voice around the outlet's strengths."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Treat responsiveness to audiences as necessary adaptation, not a loss of independence"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Treat responsiveness to audiences as necessary adaptation, not a loss of independence."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#org-editor-publisher> a pred:Organisation ;
+    rdfs:label "Editor & Publisher"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/editor-publisher> ;
+    pred:kind "organisation" ;
+    pred:summary "cited on subscription fatigue"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#prediction-1> a pred:Prediction ;
+    rdfs:label "Audience-responsive journalism will become more accepted in 2027 (implied by the headline…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Audience-responsive journalism will become more accepted in 2027 (implied by the headline rather than stated outright)."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim> a pred:Claim ;
+    rdfs:label "Journalists have long feared that pandering to audiences undermines independent news…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#org-columbia-journalism-review>,
+        <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#org-editor-publisher>,
+        <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#org-new-york-times>,
+        <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#org-orlando-sentinel>,
+        <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#org-seton-hall-university> ;
+    pred:kind "claim" ;
+    pred:summary "Journalists have long feared that pandering to audiences undermines independent news judgment, a worry now labelled audience capture. Pressman argues the concern is old, that subscription fatigue and niche media make audience responsiveness unavoidable, and that knowing and serving the audience should be seen as adaptation rather than capitulation."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#prediction-1> .
+

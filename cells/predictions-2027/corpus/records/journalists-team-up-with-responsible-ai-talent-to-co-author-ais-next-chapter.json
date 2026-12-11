@@ -1,0 +1,111 @@
+{
+  "slug": "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter",
+  "url": "https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/",
+  "author": {
+    "name": "Emi Kolawole",
+    "id": "emi-kolawole",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Emi Kolawole is CEO and cofounder of Sublimate."
+  },
+  "headline": "Journalists team up with responsible AI talent to co-author AI's next chapter",
+  "thesis": "Kolawole predicts that by December 2027 former journalists will partner with laid-off responsible AI engineers to found a new wave of user-centred AI companies focused on safety, usefulness, user control and sustainable profit. Both newsrooms and tech firms are shedding trust experts, and pairing journalists' content trust skills with engineers' product trust skills creates value, though funding will be hard.",
+  "claims": [
+    "Newsrooms and tech companies are both cutting experts, including newsroom staff and trust and safety teams.",
+    "Responsible AI specialists build trust into products while journalists build trust into content.",
+    "Technical founders should see journalists as cofounders, not just communications hires.",
+    "With LLMs handling routine coding and reporting, pairing narrative and ethical expertise may matter more than traditional skills.",
+    "Venture finance may not suit these companies, though they can still be sustainable."
+  ],
+  "numbers": [
+    {
+      "value": "roughly a third",
+      "measures": "share of staff The Washington Post cut in early 2026",
+      "source": "NPR",
+      "source_url": "https://www.npr.org/2026/02/04/nx-s1-5699474/the-washington-post-cuts-a-third-of-its-staff",
+      "as_cited_by": "Emi Kolawole"
+    },
+    {
+      "value": "2023",
+      "measures": "year Meta, Amazon and Alphabet cut trust and safety teams",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com/2023/05/26/tech-companies-are-laying-off-their-ethics-and-safety-teams-.html",
+      "as_cited_by": "Emi Kolawole"
+    },
+    {
+      "value": "seven",
+      "measures": "number of Anthropic cofounders, one with a journalism background",
+      "source": "Anthropic leadership page",
+      "source_url": "https://www.anthropic.com/company/leadership",
+      "as_cited_by": "Emi Kolawole"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Sublimate",
+      "kind": "organisation",
+      "said": "Author's company, aiming to reduce deepfakes and slop."
+    },
+    {
+      "name": "The Washington Post",
+      "kind": "organisation",
+      "said": "Author's former employer; cut about a third of staff in 2026."
+    },
+    {
+      "name": "Meta, Amazon, Alphabet",
+      "kind": "organisation",
+      "said": "Cut trust and safety teams in 2023."
+    },
+    {
+      "name": "Anthropic",
+      "kind": "organisation",
+      "said": "Cofounder Jack Clark cited as having a journalism background."
+    },
+    {
+      "name": "Forum AI",
+      "kind": "organisation",
+      "said": "Cofounded by Campbell Brown and Robbie Goldfarb to tackle AI model bias; example of the trend."
+    },
+    {
+      "name": "Your Assignment Desk",
+      "kind": "organisation",
+      "said": "Founded by journalist Eli Rosenberg without a technical cofounder."
+    },
+    {
+      "name": "The Bureau of Investigative Journalism",
+      "kind": "organisation",
+      "said": "Published an anonymous AI leader's warning that safety is no longer taken seriously."
+    }
+  ],
+  "quote": "An unaffordable luxury in one segment of an industry spells opportunity in another.",
+  "quote_status": "as-extracted",
+  "recommendations": [],
+  "predictions": [
+    {
+      "text": "By December 2027, former journalists and responsible AI engineers will co-found a new wave of user-centred AI companies.",
+      "checkable": false
+    },
+    {
+      "text": "Three to five announced partnerships between notable journalists and former big-tech responsible AI specialists will appear within a year .",
+      "checkable": true
+    }
+  ],
+  "tags": [
+    "builders",
+    "education-talent",
+    "provenance-trust",
+    "ai-in-newsroom"
+  ],
+  "themes": [
+    "builders-and-open-models",
+    "provenance-and-proof-of-human"
+  ],
+  "evidence_strength": "mixed",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

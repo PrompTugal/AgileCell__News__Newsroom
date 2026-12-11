@@ -1,0 +1,178 @@
+{
+  "id": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it",
+  "kind": "prediction",
+  "title": "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it",
+  "source_url": "https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it",
+      "kind": "piece",
+      "summary": "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI. Quote: \"The real battle is not to keep the AI tech out of newsrooms.\""
+    },
+    {
+      "id": "person:charlie-beckett",
+      "label": "Charlie Beckett",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and…",
+      "kind": "claim",
+      "summary": "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI."
+    },
+    {
+      "id": "claim-1",
+      "label": "Framing AI as adopt or reject was a false choice",
+      "kind": "claim",
+      "summary": "Framing AI as adopt or reject was a false choice."
+    },
+    {
+      "id": "claim-2",
+      "label": "Public trust in AI fell, especially in the US, over environmental costs and the arrogance…",
+      "kind": "claim",
+      "summary": "Public trust in AI fell, especially in the US, over environmental costs and the arrogance of tech leaders."
+    },
+    {
+      "id": "claim-3",
+      "label": "Journalists fear losing integrity, quality and jobs, but those who refuse AI will fall…",
+      "kind": "claim",
+      "summary": "Journalists fear losing integrity, quality and jobs, but those who refuse AI will fall behind."
+    },
+    {
+      "id": "claim-4",
+      "label": "The majority of mainstream outlets will adopt AI strategies, and AI will be embedded…",
+      "kind": "claim",
+      "summary": "The majority of mainstream outlets will adopt AI strategies, and AI will be embedded across the news value chain regardless."
+    },
+    {
+      "id": "org-london-school-of-economics-journalismai",
+      "label": "London School of Economics / JournalismAI",
+      "kind": "organisation",
+      "summary": "Author's institution and initiative, mentioned in his bio."
+    },
+    {
+      "id": "prediction-1",
+      "label": "AI will be ubiquitous in newsrooms in 2027",
+      "kind": "prediction",
+      "summary": "AI will be ubiquitous in newsrooms in 2027."
+    },
+    {
+      "id": "prediction-2",
+      "label": "The majority of mainstream news organisations will have some form of AI strategy",
+      "kind": "prediction",
+      "summary": "The majority of mainstream news organisations will have some form of AI strategy."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Use AI to support strong human journalism rather than trying to keep it out",
+      "kind": "recommendation",
+      "summary": "Use AI to support strong human journalism rather than trying to keep it out."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Build human-centred services able to compete with agentic AI",
+      "kind": "recommendation",
+      "summary": "Build human-centred services able to compete with agentic AI."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:charlie-beckett",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-london-school-of-economics-journalismai",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

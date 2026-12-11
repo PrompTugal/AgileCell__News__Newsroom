@@ -2,28 +2,69 @@
   "slug": "reality-bites",
   "url": "https://www.niemanlab.org/2026/12/reality-bites/",
   "author": {
-    "name": "Ole Reissmann",
-    "id": "ole-reissmann",
+    "name": "Ole Reißmann",
+    "id": "ole-reimann",
     "role": null,
-    "organisation": "Spiegel"
+    "organisation": null,
+    "role_as_stated": "director of AI at Spiegel Group and writes the newsletter THEFUTURE"
   },
-  "headline": null,
-  "thesis": "Personal agents will push explainers to people, so publishers need to get into the AI layer.",
+  "headline": "Reality bites",
+  "thesis": "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly.",
+  "claims": [
+    "Many newsrooms complacently treat AI as limited text prediction with errors and weak style.",
+    "Recent models can build interactive news sites, visual explainers and data breakdowns from a single prompt, with sub-agents checking facts.",
+    "The output is not yet publishable as is, but capability is improving rapidly and work that took teams days now takes minutes.",
+    "Knowledge of readers' questions and context now sits in the AI layer, not on publishers' homepages."
+  ],
   "numbers": [],
-  "entities": [],
-  "quote": "AI layer",
+  "entities": [
+    {
+      "name": "Spiegel Group",
+      "kind": "organisation",
+      "said": "author's employer"
+    },
+    {
+      "name": "THEFUTURE",
+      "kind": "organisation",
+      "said": "author's newsletter"
+    }
+  ],
+  "quote": "AI has become pretty good at some of the things journalists do.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Test the latest models on real journalistic tasks rather than relying on old assumptions.",
+    "Find a way into the AI layer where user interactions now happen.",
+    "Alternatively, identify what AI does poorly and become very good at that."
+  ],
+  "predictions": [
+    {
+      "text": "AI systems will proactively serve users rather than waiting for prompts.",
+      "checkable": false
+    },
+    {
+      "text": "Personal agents will deliver custom audio briefings and explainers based on information users shared earlier.",
+      "checkable": false
+    },
+    {
+      "text": "These outputs will not need to be flawless, only more useful than visiting a news site.",
+      "checkable": false
+    }
+  ],
   "tags": [
-    "personal-agents",
-    "explainers",
-    "ai-layer"
+    "agents",
+    "ai-visibility",
+    "ai-in-newsroom"
   ],
   "themes": [
-    "agents-as-readers"
+    "agents-as-readers",
+    "ai-must-pay"
   ],
+  "evidence_strength": "opinion",
   "verification": {
-    "status": "unverified-digest",
-    "read_at": null,
+    "status": "extracted",
+    "read_at": "2026-12-11",
     "checked_at": null,
-    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell."
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/reality-bites.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

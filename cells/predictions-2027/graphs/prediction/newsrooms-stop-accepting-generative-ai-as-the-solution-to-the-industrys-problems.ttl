@@ -1,0 +1,141 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#evidence-1> a pred:Evidence ;
+    rdfs:label "since the 1930s"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Comparison point for current journalist unionisation rates. Source: Fast Company, as cited by James Salanga."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece> a pred:Piece ;
+    rdfs:label "Newsrooms stop accepting generative AI as the solution to the industry's problems"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/james-salanga> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim>,
+        <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim-2>,
+        <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim-3>,
+        <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim-4>,
+        <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim-5>,
+        <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#recommendation-4> ;
+    pred:summary "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. He predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix. Quote: \"Publishers should be experimenting as much as possible.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/> .
+
+<https://promptugal.news/id/pred/person/james-salanga> a pred:Person ;
+    rdfs:label "James Salanga"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim-1> a pred:Claim ;
+    rdfs:label "AI companies urge publishers to experiment with generative AI as much as possible"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI companies urge publishers to experiment with generative AI as much as possible."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim-2> a pred:Claim ;
+    rdfs:label "Journalism and software development both carry long-standing biases that AI-assisted…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalism and software development both carry long-standing biases that AI-assisted reporting may reproduce."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim-3> a pred:Claim ;
+    rdfs:label "Small newsrooms under heavy strain find generative AI tools seem inevitable"@en ;
+    pred:kind "claim" ;
+    pred:summary "Small newsrooms under heavy strain find generative AI tools seem inevitable."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim-4> a pred:Claim ;
+    rdfs:label "The industry has favoured content volume over worker welfare"@en ;
+    pred:kind "claim" ;
+    pred:summary "The industry has favoured content volume over worker welfare."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim-5> a pred:Claim ;
+    rdfs:label "Outsourcing research, sourcing and writing choices to AI undervalues…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Outsourcing research, sourcing and writing choices to AI undervalues relationship-building with communities."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#org-cjr-tow-center> a pred:Organisation ;
+    rdfs:label "CJR Tow Center"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/cjr-tow-center> ;
+    pred:kind "organisation" ;
+    pred:summary "Linked tracker of AI content deals and lawsuits."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#org-dair> a pred:Organisation ;
+    rdfs:label "DAIR"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/dair> ;
+    pred:kind "organisation" ;
+    pred:summary "Founded by Timnit Gebru, whose views on the politics of technology are cited."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#org-objective> a pred:Organisation ;
+    rdfs:label "The Objective"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/objective> ;
+    pred:kind "organisation" ;
+    pred:summary "Author's national nonprofit newsroom."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#org-openai> a pred:Organisation ;
+    rdfs:label "OpenAI"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/openai> ;
+    pred:kind "organisation" ;
+    pred:summary "Its media partnerships head urges publishers to experiment; offers grants to newsrooms."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#org-palantir> a pred:Organisation ;
+    rdfs:label "Palantir"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/palantir> ;
+    pred:kind "organisation" ;
+    pred:summary "Cited for building tools for policing and immigration raids."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Be transparent about why and how AI company grants are used, especially where data…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Be transparent about why and how AI company grants are used, especially where data centres strain local resources."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Disclose the money involved in AI content partnerships"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Disclose the money involved in AI content partnerships."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Report on where AI money goes and on journalists' working conditions"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Report on where AI money goes and on journalists' working conditions."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Examine the power structures that make generative AI appear the obvious fix"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Examine the power structures that make generative AI appear the obvious fix."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#prediction-1> a pred:Prediction ;
+    rdfs:label "Newsroom leaders will face ethical limits on AI experiments under pressure from…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Newsroom leaders will face ethical limits on AI experiments under pressure from unionising journalists and scrutiny of tech ties."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#prediction-2> a pred:Prediction ;
+    rdfs:label "Newsrooms will stop treating generative AI as the solution to the industry's problems"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Newsrooms will stop treating generative AI as the solution to the industry's problems."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim> a pred:Claim ;
+    rdfs:label "Drawing on science and technology studies, Salanga questions the assumption that…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#org-cjr-tow-center>,
+        <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#org-dair>,
+        <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#org-objective>,
+        <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#org-openai>,
+        <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#org-palantir> ;
+    pred:kind "claim" ;
+    pred:summary "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. He predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#prediction-2> .
+

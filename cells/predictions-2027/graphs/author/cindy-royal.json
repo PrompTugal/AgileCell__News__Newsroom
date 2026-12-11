@@ -2,14 +2,14 @@
   "id": "cindy-royal",
   "kind": "author",
   "title": "Cindy Royal: predictions for 2027",
-  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "source_url": "https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/",
+  "built_from": "extracted",
   "nodes": [
     {
-      "id": "tbc-royal/piece",
-      "label": "Cindy Royal: prediction for 2027",
+      "id": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "label": "Journalism and mass communication degrees morph into content creation and product management programs",
       "kind": "piece",
-      "summary": "Journalism school degrees will shift towards content creation and product management."
+      "summary": "Royal predicts that media-related degrees will shift towards content creation and product management, though slowly. Content creation is a natural fit already reflected in new courses, while product management is harder, requiring coding, AI and product strategy skills. She argues for one integrated, flexible curriculum rather than new degrees for every technological shift. Quote: \"We need to craft programs that are current, flexible and adaptable.\""
     },
     {
       "id": "person:cindy-royal",
@@ -18,22 +18,220 @@
       "summary": "Author of the piece."
     },
     {
-      "id": "tbc-royal/claim",
-      "label": "Journalism school degrees will shift towards content creation and product management",
+      "id": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim",
+      "label": "Royal predicts that media-related degrees will shift towards content creation and product…",
       "kind": "claim",
-      "summary": "Journalism school degrees will shift towards content creation and product management."
+      "summary": "Royal predicts that media-related degrees will shift towards content creation and product management, though slowly. Content creation is a natural fit already reflected in new courses, while product management is harder, requiring coding, AI and product strategy skills. She argues for one integrated, flexible curriculum rather than new degrees for every technological shift."
+    },
+    {
+      "id": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim-1",
+      "label": "Many programmes already offer or plan courses and certificates in social media…",
+      "kind": "claim",
+      "summary": "Many programmes already offer or plan courses and certificates in social media, short-form video, photography and podcasting."
+    },
+    {
+      "id": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim-2",
+      "label": "Some programmes teach the entrepreneurial and analytical skills needed to support a…",
+      "kind": "claim",
+      "summary": "Some programmes teach the entrepreneurial and analytical skills needed to support a personal or organisational brand."
+    },
+    {
+      "id": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim-3",
+      "label": "Product management requires coding, AI and strategic product knowledge, which is a harder…",
+      "kind": "claim",
+      "summary": "Product management requires coding, AI and strategic product knowledge, which is a harder curricular change."
+    },
+    {
+      "id": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim-4",
+      "label": "Vibe coding raises questions about user needs, UX design and maintaining products at…",
+      "kind": "claim",
+      "summary": "Vibe coding raises questions about user needs, UX design and maintaining products at scale."
+    },
+    {
+      "id": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim-5",
+      "label": "Storytelling remains central but is no longer the only tool",
+      "kind": "claim",
+      "summary": "Storytelling remains central but is no longer the only tool."
+    },
+    {
+      "id": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/org-texas-state-university",
+      "label": "Texas State University",
+      "kind": "organisation",
+      "summary": "Author's employer; its Digital Media Innovation degree has sent graduates into web development and product roles."
+    },
+    {
+      "id": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/org-calmatters",
+      "label": "CalMatters",
+      "kind": "organisation",
+      "summary": "Its director of product, Andrew Losowsky, is quoted on storytelling's role."
+    },
+    {
+      "id": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/prediction-1",
+      "label": "Journalism and communication degrees will shift towards content creation and product…",
+      "kind": "prediction",
+      "summary": "Journalism and communication degrees will shift towards content creation and product management over the next year, though the change will not be complete."
+    },
+    {
+      "id": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/prediction-2",
+      "label": "PhD programmes will follow in teaching and research",
+      "kind": "prediction",
+      "summary": "PhD programmes will follow in teaching and research."
+    },
+    {
+      "id": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/recommendation-1",
+      "label": "Audit curricula and start planning now",
+      "kind": "recommendation",
+      "summary": "Audit curricula and start planning now."
+    },
+    {
+      "id": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/recommendation-2",
+      "label": "Build current, flexible, adaptable programmes suited to region and faculty strengths",
+      "kind": "recommendation",
+      "summary": "Build current, flexible, adaptable programmes suited to region and faculty strengths."
+    },
+    {
+      "id": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/recommendation-3",
+      "label": "Apply AI deliberately across the curriculum, organised around content and product",
+      "kind": "recommendation",
+      "summary": "Apply AI deliberately across the curriculum, organised around content and product."
+    },
+    {
+      "id": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/recommendation-4",
+      "label": "Integrate content and product in one curriculum rather than creating separate degrees",
+      "kind": "recommendation",
+      "summary": "Integrate content and product in one curriculum rather than creating separate degrees."
     }
   ],
   "edges": [
     {
-      "from": "tbc-royal/piece",
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
       "to": "person:cindy-royal",
       "rel": "authored-by"
     },
     {
-      "from": "tbc-royal/piece",
-      "to": "tbc-royal/claim",
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim",
       "rel": "states"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim-1",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim-2",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim-3",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim-4",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim-5",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/org-texas-state-university",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/org-calmatters",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/recommendation-1",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/recommendation-2",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/recommendation-3",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/recommendation-4",
+      "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim",
+      "rel": "answers"
     }
   ]
 }

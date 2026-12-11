@@ -1,0 +1,162 @@
+{
+  "id": "regional-ai-powers-on-the-rise",
+  "kind": "prediction",
+  "title": "Regional AI powers on the rise",
+  "source_url": "https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Regional AI powers on the rise",
+      "kind": "piece",
+      "summary": "Kung argues that AI is becoming a political and economic weapon, pushing nations towards domestic technologies. He predicts this regional tribalism will slow journalists' adoption of useful AI tools and hinder cross-border sharing, and calls for an equitable global approach to AI adoption in news. Quote: \"AI is being positioned as a political and economic weapon.\""
+    },
+    {
+      "id": "person:ernest-kung",
+      "label": "Ernest Kung",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Kung argues that AI is becoming a political and economic weapon, pushing nations towards…",
+      "kind": "claim",
+      "summary": "Kung argues that AI is becoming a political and economic weapon, pushing nations towards domestic technologies. He predicts this regional tribalism will slow journalists' adoption of useful AI tools and hinder cross-border sharing, and calls for an equitable global approach to AI adoption in news."
+    },
+    {
+      "id": "claim-1",
+      "label": "2026 saw rising regionalism, with AI increasingly used as a political and economic tool",
+      "kind": "claim",
+      "summary": "2026 saw rising regionalism, with AI increasingly used as a political and economic tool."
+    },
+    {
+      "id": "claim-2",
+      "label": "Nations are being pushed towards their own domestic AI technologies",
+      "kind": "claim",
+      "summary": "Nations are being pushed towards their own domestic AI technologies."
+    },
+    {
+      "id": "claim-3",
+      "label": "The divide will make cross-border sharing of AI practice harder and deny some audiences…",
+      "kind": "claim",
+      "summary": "The divide will make cross-border sharing of AI practice harder and deny some audiences leading tools."
+    },
+    {
+      "id": "claim-4",
+      "label": "Tribalism turns AI development into an arms race no one can win",
+      "kind": "claim",
+      "summary": "Tribalism turns AI development into an arms race no one can win."
+    },
+    {
+      "id": "org-associated-press",
+      "label": "Associated Press",
+      "kind": "organisation",
+      "summary": "Author's employer; views stated as not reflecting the AP's."
+    },
+    {
+      "id": "prediction-1",
+      "label": "In 2027 regionally imposed AI tribalism will slow journalists' adoption of AI tools",
+      "kind": "prediction",
+      "summary": "In 2027 regionally imposed AI tribalism will slow journalists' adoption of AI tools."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Build an equitable global approach to AI adoption across the news industry",
+      "kind": "recommendation",
+      "summary": "Build an equitable global approach to AI adoption across the news industry."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Consider settling on shared models once they exceed journalists' needs rather than…",
+      "kind": "recommendation",
+      "summary": "Consider settling on shared models once they exceed journalists' needs rather than backing national champions."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:ernest-kung",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-associated-press",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

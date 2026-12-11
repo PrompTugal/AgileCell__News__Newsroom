@@ -2,14 +2,14 @@
   "id": "lilly-workneh",
   "kind": "author",
   "title": "Lilly Workneh: predictions for 2027",
-  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "source_url": "https://www.niemanlab.org/2026/12/journalism-will-confront-its-crisis-of-imagination/",
+  "built_from": "extracted",
   "nodes": [
     {
-      "id": "tbc-workneh/piece",
-      "label": "Lilly Workneh: prediction for 2027",
+      "id": "journalism-will-confront-its-crisis-of-imagination/piece",
+      "label": "Journalism will confront its crisis of imagination",
       "kind": "piece",
-      "summary": "News avoidance keeps rising."
+      "summary": "Workneh argues that rising news avoidance is partly self-inflicted: a crisis-driven, negative news agenda leaves people discouraged and powerless. She predicts newsrooms will rethink where they direct editorial attention, giving more weight to responses to problems and the conditions for progress, especially as AI makes editorial judgment journalism's core value. Quote: \"So what if journalism’s crisis of audience engagement is, in part, a crisis of our own editorial imagination?\""
     },
     {
       "id": "person:lilly-workneh",
@@ -18,44 +18,311 @@
       "summary": "Author of the piece."
     },
     {
-      "id": "tbc-workneh/claim",
-      "label": "News avoidance keeps rising",
+      "id": "journalism-will-confront-its-crisis-of-imagination/claim",
+      "label": "Workneh argues that rising news avoidance is partly self-inflicted: a crisis-driven…",
       "kind": "claim",
-      "summary": "News avoidance keeps rising."
+      "summary": "Workneh argues that rising news avoidance is partly self-inflicted: a crisis-driven, negative news agenda leaves people discouraged and powerless. She predicts newsrooms will rethink where they direct editorial attention, giving more weight to responses to problems and the conditions for progress, especially as AI makes editorial judgment journalism's core value."
     },
     {
-      "id": "tbc-workneh/evidence-1",
+      "id": "journalism-will-confront-its-crisis-of-imagination/claim-1",
+      "label": "Industry focus on AI and algorithms obscures how editorial choices themselves drive…",
+      "kind": "claim",
+      "summary": "Industry focus on AI and algorithms obscures how editorial choices themselves drive audiences away."
+    },
+    {
+      "id": "journalism-will-confront-its-crisis-of-imagination/claim-2",
+      "label": "News avoidance has risen sharply and interest in news has fallen",
+      "kind": "claim",
+      "summary": "News avoidance has risen sharply and interest in news has fallen."
+    },
+    {
+      "id": "journalism-will-confront-its-crisis-of-imagination/claim-3",
+      "label": "Negative effect on mood is the leading reason for avoiding news, and many avoiders feel…",
+      "kind": "claim",
+      "summary": "Negative effect on mood is the leading reason for avoiding news, and many avoiders feel they can do nothing with it."
+    },
+    {
+      "id": "journalism-will-confront-its-crisis-of-imagination/claim-4",
+      "label": "The if-it-bleeds-it-leads model and reactive news cycle have alienated audiences",
+      "kind": "claim",
+      "summary": "The if-it-bleeds-it-leads model and reactive news cycle have alienated audiences."
+    },
+    {
+      "id": "journalism-will-confront-its-crisis-of-imagination/claim-5",
+      "label": "As AI makes information easier to access, editorial judgment becomes more central to…",
+      "kind": "claim",
+      "summary": "As AI makes information easier to access, editorial judgment becomes more central to journalism's value."
+    },
+    {
+      "id": "journalism-will-confront-its-crisis-of-imagination/org-abeba-media",
+      "label": "Abeba Media",
+      "kind": "organisation",
+      "summary": "author's company"
+    },
+    {
+      "id": "journalism-will-confront-its-crisis-of-imagination/org-reuters-institute",
+      "label": "Reuters Institute",
+      "kind": "organisation",
+      "summary": "source of news avoidance and interest data"
+    },
+    {
+      "id": "journalism-will-confront-its-crisis-of-imagination/org-solutions-journalism-network",
+      "label": "Solutions Journalism Network",
+      "kind": "organisation",
+      "summary": "praised for treating responses to problems as newsworthy; runs the Solutions Story Tracker"
+    },
+    {
+      "id": "journalism-will-confront-its-crisis-of-imagination/prediction-1",
+      "label": "News organisations will reconsider where they direct editorial attention in 2027",
+      "kind": "prediction",
+      "summary": "News organisations will reconsider where they direct editorial attention in 2027."
+    },
+    {
+      "id": "journalism-will-confront-its-crisis-of-imagination/prediction-2",
+      "label": "Investigating the conditions that make progress possible will gain appreciation",
+      "kind": "prediction",
+      "summary": "Investigating the conditions that make progress possible will gain appreciation."
+    },
+    {
+      "id": "journalism-will-confront-its-crisis-of-imagination/prediction-3",
+      "label": "Editorial judgment will become more important as AI makes information more accessible",
+      "kind": "prediction",
+      "summary": "Editorial judgment will become more important as AI makes information more accessible."
+    },
+    {
+      "id": "journalism-will-confront-its-crisis-of-imagination/evidence-1",
       "label": "42%",
       "kind": "evidence",
-      "summary": "People who avoid news in 2026. Source: Reuters Digital News Report 2026, as cited by Lilly Workneh."
+      "summary": "People across surveyed markets who sometimes or often avoid news. Source: Reuters Institute Digital News Report 2026, as cited by Lilly Workneh."
     },
     {
-      "id": "tbc-workneh/evidence-2",
+      "id": "journalism-will-confront-its-crisis-of-imagination/evidence-2",
       "label": "29%",
       "kind": "evidence",
-      "summary": "People who avoided news in 2017. Source: Reuters Digital News Report, as cited by Lilly Workneh."
+      "summary": "News avoidance in 2017, comparison point. Source: Reuters Institute Digital News Report 2026, as cited by Lilly Workneh."
+    },
+    {
+      "id": "journalism-will-confront-its-crisis-of-imagination/evidence-3",
+      "label": "13 percentage points",
+      "kind": "evidence",
+      "summary": "Fall since 2021 in share with high interest in news. Source: Reuters Institute, as cited by Lilly Workneh."
+    },
+    {
+      "id": "journalism-will-confront-its-crisis-of-imagination/evidence-4",
+      "label": "one in five",
+      "kind": "evidence",
+      "summary": "News avoiders who said they could do nothing with the information. Source: Reuters Institute Digital News Report 2025, as cited by Lilly Workneh."
+    },
+    {
+      "id": "journalism-will-confront-its-crisis-of-imagination/evidence-5",
+      "label": "17,000+ stories from 2,200 outlets",
+      "kind": "evidence",
+      "summary": "Contents of the Solutions Story Tracker. Source: Solutions Journalism Network, as cited by Lilly Workneh."
+    },
+    {
+      "id": "journalism-will-confront-its-crisis-of-imagination/recommendation-1",
+      "label": "Shift attention towards responses to problems and bolder visions of how society could…",
+      "kind": "recommendation",
+      "summary": "Shift attention towards responses to problems and bolder visions of how society could work."
+    },
+    {
+      "id": "journalism-will-confront-its-crisis-of-imagination/recommendation-2",
+      "label": "Learn from creators how to keep audiences engaged with relevance but without overwhelm",
+      "kind": "recommendation",
+      "summary": "Learn from creators how to keep audiences engaged with relevance but without overwhelm."
+    },
+    {
+      "id": "journalism-will-confront-its-crisis-of-imagination/recommendation-3",
+      "label": "Question narratives treated as inevitable and be deliberate about how coverage shapes…",
+      "kind": "recommendation",
+      "summary": "Question narratives treated as inevitable and be deliberate about how coverage shapes mental models."
     }
   ],
   "edges": [
     {
-      "from": "tbc-workneh/piece",
+      "from": "journalism-will-confront-its-crisis-of-imagination/piece",
       "to": "person:lilly-workneh",
       "rel": "authored-by"
     },
     {
-      "from": "tbc-workneh/piece",
-      "to": "tbc-workneh/claim",
+      "from": "journalism-will-confront-its-crisis-of-imagination/piece",
+      "to": "journalism-will-confront-its-crisis-of-imagination/claim",
       "rel": "states"
     },
     {
-      "from": "tbc-workneh/evidence-1",
-      "to": "tbc-workneh/claim",
+      "from": "journalism-will-confront-its-crisis-of-imagination/piece",
+      "to": "journalism-will-confront-its-crisis-of-imagination/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/claim-1",
+      "to": "journalism-will-confront-its-crisis-of-imagination/claim",
       "rel": "supports"
     },
     {
-      "from": "tbc-workneh/evidence-2",
-      "to": "tbc-workneh/claim",
+      "from": "journalism-will-confront-its-crisis-of-imagination/piece",
+      "to": "journalism-will-confront-its-crisis-of-imagination/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/claim-2",
+      "to": "journalism-will-confront-its-crisis-of-imagination/claim",
       "rel": "supports"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/piece",
+      "to": "journalism-will-confront-its-crisis-of-imagination/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/claim-3",
+      "to": "journalism-will-confront-its-crisis-of-imagination/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/piece",
+      "to": "journalism-will-confront-its-crisis-of-imagination/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/claim-4",
+      "to": "journalism-will-confront-its-crisis-of-imagination/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/piece",
+      "to": "journalism-will-confront-its-crisis-of-imagination/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/claim-5",
+      "to": "journalism-will-confront-its-crisis-of-imagination/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/claim",
+      "to": "journalism-will-confront-its-crisis-of-imagination/org-abeba-media",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/claim",
+      "to": "journalism-will-confront-its-crisis-of-imagination/org-reuters-institute",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/claim",
+      "to": "journalism-will-confront-its-crisis-of-imagination/org-solutions-journalism-network",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/piece",
+      "to": "journalism-will-confront-its-crisis-of-imagination/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/claim",
+      "to": "journalism-will-confront-its-crisis-of-imagination/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/piece",
+      "to": "journalism-will-confront-its-crisis-of-imagination/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/claim",
+      "to": "journalism-will-confront-its-crisis-of-imagination/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/piece",
+      "to": "journalism-will-confront-its-crisis-of-imagination/prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/claim",
+      "to": "journalism-will-confront-its-crisis-of-imagination/prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/evidence-1",
+      "to": "journalism-will-confront-its-crisis-of-imagination/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/evidence-1",
+      "to": "journalism-will-confront-its-crisis-of-imagination/org-reuters-institute",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/evidence-2",
+      "to": "journalism-will-confront-its-crisis-of-imagination/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/evidence-2",
+      "to": "journalism-will-confront-its-crisis-of-imagination/org-reuters-institute",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/evidence-3",
+      "to": "journalism-will-confront-its-crisis-of-imagination/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/evidence-3",
+      "to": "journalism-will-confront-its-crisis-of-imagination/org-reuters-institute",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/evidence-4",
+      "to": "journalism-will-confront-its-crisis-of-imagination/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/evidence-4",
+      "to": "journalism-will-confront-its-crisis-of-imagination/org-reuters-institute",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/evidence-5",
+      "to": "journalism-will-confront-its-crisis-of-imagination/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/evidence-5",
+      "to": "journalism-will-confront-its-crisis-of-imagination/org-solutions-journalism-network",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/piece",
+      "to": "journalism-will-confront-its-crisis-of-imagination/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/recommendation-1",
+      "to": "journalism-will-confront-its-crisis-of-imagination/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/piece",
+      "to": "journalism-will-confront-its-crisis-of-imagination/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/recommendation-2",
+      "to": "journalism-will-confront-its-crisis-of-imagination/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/piece",
+      "to": "journalism-will-confront-its-crisis-of-imagination/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-will-confront-its-crisis-of-imagination/recommendation-3",
+      "to": "journalism-will-confront-its-crisis-of-imagination/claim",
+      "rel": "answers"
     }
   ]
 }

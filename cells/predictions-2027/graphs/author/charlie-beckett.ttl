@@ -1,26 +1,82 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://promptugal.news/id/pred/piece/tbc-beckett#piece> a pred:Piece ;
-    rdfs:label "Charlie Beckett: prediction for 2027"@en ;
+<https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> a pred:Piece ;
+    rdfs:label "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/charlie-beckett> ;
     pred:kind "piece" ;
-    pred:states <https://promptugal.news/id/pred/piece/tbc-beckett#claim> ;
-    pred:summary "AI will move into revenue-raising, and newsrooms should build human-centred services that compete with agentic AI. Quote: \"revenue-raising\""@en .
+    pred:states <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim>,
+        <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim-1>,
+        <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim-2>,
+        <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim-3>,
+        <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim-4>,
+        <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#recommendation-2> ;
+    pred:summary "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI. Quote: \"The real battle is not to keep the AI tech out of newsrooms.\""@en .
 
 <https://promptugal.news/id/pred/person/charlie-beckett> a pred:Person ;
     rdfs:label "Charlie Beckett"@en ;
-    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-beckett#org-lse-journalismai> ;
     pred:kind "person" ;
-    pred:summary "LSE JournalismAI"@en .
+    pred:summary "Author of the piece."@en .
 
-<https://promptugal.news/id/pred/piece/tbc-beckett#claim> a pred:Claim ;
-    rdfs:label "AI will move into revenue-raising, and newsrooms should build human-centred services that…"@en ;
+<https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim-1> a pred:Claim ;
+    rdfs:label "Framing AI as adopt or reject was a false choice"@en ;
     pred:kind "claim" ;
-    pred:summary "AI will move into revenue-raising, and newsrooms should build human-centred services that compete with agentic AI."@en .
+    pred:summary "Framing AI as adopt or reject was a false choice."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim> .
 
-<https://promptugal.news/id/pred/piece/tbc-beckett#org-lse-journalismai> a pred:Organisation ;
-    rdfs:label "LSE JournalismAI"@en ;
+<https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim-2> a pred:Claim ;
+    rdfs:label "Public trust in AI fell, especially in the US, over environmental costs and the arrogance…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Public trust in AI fell, especially in the US, over environmental costs and the arrogance of tech leaders."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim-3> a pred:Claim ;
+    rdfs:label "Journalists fear losing integrity, quality and jobs, but those who refuse AI will fall…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalists fear losing integrity, quality and jobs, but those who refuse AI will fall behind."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim-4> a pred:Claim ;
+    rdfs:label "The majority of mainstream outlets will adopt AI strategies, and AI will be embedded…"@en ;
+    pred:kind "claim" ;
+    pred:summary "The majority of mainstream outlets will adopt AI strategies, and AI will be embedded across the news value chain regardless."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#org-london-school-of-economics-journalismai> a pred:Organisation ;
+    rdfs:label "London School of Economics / JournalismAI"@en ;
     pred:kind "organisation" ;
-    pred:summary "The author's organisation, as stated on the page."@en .
+    pred:summary "Author's institution and initiative, mentioned in his bio."@en .
+
+<https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Use AI to support strong human journalism rather than trying to keep it out"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Use AI to support strong human journalism rather than trying to keep it out."@en .
+
+<https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Build human-centred services able to compete with agentic AI"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Build human-centred services able to compete with agentic AI."@en .
+
+<https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#prediction-1> a pred:Prediction ;
+    rdfs:label "AI will be ubiquitous in newsrooms in 2027"@en ;
+    pred:kind "prediction" ;
+    pred:summary "AI will be ubiquitous in newsrooms in 2027."@en .
+
+<https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#prediction-2> a pred:Prediction ;
+    rdfs:label "The majority of mainstream news organisations will have some form of AI strategy"@en ;
+    pred:kind "prediction" ;
+    pred:summary "The majority of mainstream news organisations will have some form of AI strategy."@en .
+
+<https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim> a pred:Claim ;
+    rdfs:label "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#org-london-school-of-economics-journalismai> ;
+    pred:kind "claim" ;
+    pred:summary "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#prediction-2> .
 

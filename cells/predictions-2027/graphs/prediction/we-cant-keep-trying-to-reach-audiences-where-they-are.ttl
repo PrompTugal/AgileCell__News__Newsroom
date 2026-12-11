@@ -1,0 +1,114 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> a pred:Piece ;
+    rdfs:label "We can't keep trying to reach audiences where they are"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/simon-allison> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim>,
+        <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim-1>,
+        <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim-2>,
+        <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim-3>,
+        <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim-4>,
+        <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim-5>,
+        <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#recommendation-3> ;
+    pred:summary "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come. Quote: \"And if we build it, the audience will come.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/> .
+
+<https://promptugal.news/id/pred/person/simon-allison> a pred:Person ;
+    rdfs:label "Simon Allison"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim-1> a pred:Claim ;
+    rdfs:label "The belief that journalism fails because it does not reach audiences on their platforms…"@en ;
+    pred:kind "claim" ;
+    pred:summary "The belief that journalism fails because it does not reach audiences on their platforms is fundamentally wrong."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim> .
+
+<https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim-2> a pred:Claim ;
+    rdfs:label "Platform chasing has made outlets bend their work to opaque, unaccountable algorithms"@en ;
+    pred:kind "claim" ;
+    pred:summary "Platform chasing has made outlets bend their work to opaque, unaccountable algorithms."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim> .
+
+<https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim-3> a pred:Claim ;
+    rdfs:label "Outlets supply free content that grows harmful platforms and lends them credibility while…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Outlets supply free content that grows harmful platforms and lends them credibility while the wealthy control information flows."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim> .
+
+<https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim-4> a pred:Claim ;
+    rdfs:label "The industry has failed to build its own destination to offer when audiences lose trust…"@en ;
+    pred:kind "claim" ;
+    pred:summary "The industry has failed to build its own destination to offer when audiences lose trust in social feeds."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim> .
+
+<https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim-5> a pred:Claim ;
+    rdfs:label "A trusted space would guarantee accurate quotes and authentic photos and videos, free of…"@en ;
+    pred:kind "claim" ;
+    pred:summary "A trusted space would guarantee accurate quotes and authentic photos and videos, free of deepfakes and AI inventions."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim> .
+
+<https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#org-atlas> a pred:Organisation ;
+    rdfs:label "The Atlas"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/atlas> ;
+    pred:kind "organisation" ;
+    pred:summary "co-founded by the author"@en .
+
+<https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#org-coda-story> a pred:Organisation ;
+    rdfs:label "Coda Story"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/coda-story> ;
+    pred:kind "organisation" ;
+    pred:summary "author is editor-in-chief"@en .
+
+<https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#org-continent> a pred:Organisation ;
+    rdfs:label "The Continent"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/continent> ;
+    pred:kind "organisation" ;
+    pred:summary "co-founded by the author"@en .
+
+<https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#org-facebook> a pred:Organisation ;
+    rdfs:label "Facebook"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/facebook> ;
+    pred:kind "organisation" ;
+    pred:summary "example of a platform whose content people come to doubt"@en .
+
+<https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Stop orienting strategy around reaching audiences on third-party platforms"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Stop orienting strategy around reaching audiences on third-party platforms."@en .
+
+<https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Build journalism's own trusted destination that does verification work for readers"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Build journalism's own trusted destination that does verification work for readers."@en .
+
+<https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Ask what a fully trustworthy information space would feel like, then build it"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Ask what a fully trustworthy information space would feel like, then build it."@en .
+
+<https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#prediction-1> a pred:Prediction ;
+    rdfs:label "If journalism builds a trustworthy destination, audiences will come (not tied to a date)"@en ;
+    pred:kind "prediction" ;
+    pred:summary "If journalism builds a trustworthy destination, audiences will come (not tied to a date)."@en .
+
+<https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim> a pred:Claim ;
+    rdfs:label "Allison rejects the industry mantra of meeting audiences where they are, arguing that…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#org-atlas>,
+        <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#org-coda-story>,
+        <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#org-continent>,
+        <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#org-facebook> ;
+    pred:kind "claim" ;
+    pred:summary "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#prediction-1> .
+

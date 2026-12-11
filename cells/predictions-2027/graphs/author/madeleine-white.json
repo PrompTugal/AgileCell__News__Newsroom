@@ -2,14 +2,14 @@
   "id": "madeleine-white",
   "kind": "author",
   "title": "Madeleine White: predictions for 2027",
-  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "source_url": "https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/",
+  "built_from": "extracted",
   "nodes": [
     {
-      "id": "tbc-white/piece",
-      "label": "Madeleine White: prediction for 2027",
+      "id": "subscriptions-stop-being-about-access/piece",
+      "label": "Subscriptions stop being about access",
       "kind": "piece",
-      "summary": "Paywalls are framed around access; micropayments and membership offer other routes."
+      "summary": "White argues that news subscriptions have been sold nearly entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. She expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers. Quote: \"Subscription is one-way and built for volume, while membership is two-way\""
     },
     {
       "id": "person:madeleine-white",
@@ -18,77 +18,332 @@
       "summary": "Author of the piece."
     },
     {
-      "id": "tbc-white/claim",
-      "label": "Paywalls are framed around access; micropayments and membership offer other routes",
+      "id": "subscriptions-stop-being-about-access/claim",
+      "label": "White argues that news subscriptions have been sold nearly entirely as access to content…",
       "kind": "claim",
-      "summary": "Paywalls are framed around access; micropayments and membership offer other routes."
+      "summary": "White argues that news subscriptions have been sold nearly entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. She expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers."
     },
     {
-      "id": "tbc-white/org-wapo",
-      "label": "WaPo",
+      "id": "subscriptions-stop-being-about-access/claim-1",
+      "label": "The majority of paywalls frame the reader's choice around access, typically a prompt to…",
+      "kind": "claim",
+      "summary": "The majority of paywalls frame the reader's choice around access, typically a prompt to continue reading."
+    },
+    {
+      "id": "subscriptions-stop-being-about-access/claim-2",
+      "label": "The Washington Post's micropayment test reaches a distinct, more transactional audience…",
+      "kind": "claim",
+      "summary": "The Washington Post's micropayment test reaches a distinct, more transactional audience arriving from search and social."
+    },
+    {
+      "id": "subscriptions-stop-being-about-access/claim-3",
+      "label": "Condé Nast treats subscription as the transactional tier and membership as a higher…",
+      "kind": "claim",
+      "summary": "Condé Nast treats subscription as the transactional tier and membership as a higher, two-way relationship tier that is far more valuable."
+    },
+    {
+      "id": "subscriptions-stop-being-about-access/claim-4",
+      "label": "SFGATE kept its free website and launched a premium app rather than paywalling the site",
+      "kind": "claim",
+      "summary": "SFGATE kept its free website and launched a premium app rather than paywalling the site."
+    },
+    {
+      "id": "subscriptions-stop-being-about-access/claim-5",
+      "label": "The Economist's Play tier splits content by format (audio and video) rather than free…",
+      "kind": "claim",
+      "summary": "The Economist's Play tier splits content by format (audio and video) rather than free versus paid."
+    },
+    {
+      "id": "subscriptions-stop-being-about-access/org-audiencers",
+      "label": "Audiencers",
       "kind": "organisation",
-      "summary": "trying micropayments"
+      "summary": "Author's company; reviewed more than 270 paywalls."
     },
     {
-      "id": "tbc-white/org-conde-nast",
-      "label": "Conde Nast",
+      "id": "subscriptions-stop-being-about-access/org-washington-post",
+      "label": "The Washington Post",
       "kind": "organisation",
-      "summary": "members with higher lifetime value"
+      "summary": "Testing micropayments and flexible access."
     },
     {
-      "id": "tbc-white/evidence-1",
-      "label": "85%",
+      "id": "subscriptions-stop-being-about-access/org-conde-nast",
+      "label": "Condé Nast",
+      "kind": "organisation",
+      "summary": "Building a membership tier above subscriptions."
+    },
+    {
+      "id": "subscriptions-stop-being-about-access/org-hearst-sfgate",
+      "label": "Hearst / SFGATE",
+      "kind": "organisation",
+      "summary": "Launched the Friends of SFGATE premium app instead of a paywall."
+    },
+    {
+      "id": "subscriptions-stop-being-about-access/org-economist",
+      "label": "The Economist",
+      "kind": "organisation",
+      "summary": "Testing Play, an audio and video only subscription tier, alongside other products."
+    },
+    {
+      "id": "subscriptions-stop-being-about-access/prediction-1",
+      "label": "In 2027 the subscription launches worth watching will not be paywalls",
+      "kind": "prediction",
+      "summary": "In 2027 the subscription launches worth watching will not be paywalls."
+    },
+    {
+      "id": "subscriptions-stop-being-about-access/prediction-2",
+      "label": "Publishers will build products below, above and beside the core subscription rather than…",
+      "kind": "prediction",
+      "summary": "Publishers will build products below, above and beside the core subscription rather than gating content."
+    },
+    {
+      "id": "subscriptions-stop-being-about-access/evidence-1",
+      "label": "more than 270",
       "kind": "evidence",
-      "summary": "Share of 270+ paywalls framed as access. Source: not named in the digest, as cited by Madeleine White."
+      "summary": "Paywalls reviewed. Source: Audiencers review, as cited by Madeleine White."
     },
     {
-      "id": "tbc-white/evidence-2",
-      "label": "270+",
+      "id": "subscriptions-stop-being-about-access/evidence-2",
+      "label": "about 85%",
       "kind": "evidence",
-      "summary": "Paywalls reviewed. Source: not named in the digest, as cited by Madeleine White."
+      "summary": "Share of reviewed paywalls framing the ask around access. Source: Audiencers review, as cited by Madeleine White."
     },
     {
-      "id": "tbc-white/evidence-3",
+      "id": "subscriptions-stop-being-about-access/evidence-3",
+      "label": "50% vs 30%",
+      "kind": "evidence",
+      "summary": "Washington Post micropayment buyers using Apple Pay versus standard subscribers. Source: Audiencers article on The Washington Post, as cited by Madeleine White."
+    },
+    {
+      "id": "subscriptions-stop-being-about-access/evidence-4",
       "label": "up to 50x",
       "kind": "evidence",
-      "summary": "Lifetime value of Conde Nast members. Source: not named in the digest, as cited by Madeleine White."
+      "summary": "Lifetime value of a Condé Nast member relative to a subscriber. Source: Audiencers article on Condé Nast, as cited by Madeleine White."
+    },
+    {
+      "id": "subscriptions-stop-being-about-access/evidence-5",
+      "label": "1.5 times",
+      "kind": "evidence",
+      "summary": "Likelihood of members staying compared with subscribers. Source: Audiencers article on Condé Nast, as cited by Madeleine White."
+    },
+    {
+      "id": "subscriptions-stop-being-about-access/recommendation-1",
+      "label": "Reframe subscriptions around relationships and value rather than access",
+      "kind": "recommendation",
+      "summary": "Reframe subscriptions around relationships and value rather than access."
+    },
+    {
+      "id": "subscriptions-stop-being-about-access/recommendation-2",
+      "label": "Consider layers such as micropayments, membership tiers, premium apps or format-specific…",
+      "kind": "recommendation",
+      "summary": "Consider layers such as micropayments, membership tiers, premium apps or format-specific tiers."
+    },
+    {
+      "id": "subscriptions-stop-being-about-access/recommendation-3",
+      "label": "Keep free experiences that built the audience while offering paid extras",
+      "kind": "recommendation",
+      "summary": "Keep free experiences that built the audience while offering paid extras."
     }
   ],
   "edges": [
     {
-      "from": "tbc-white/piece",
+      "from": "subscriptions-stop-being-about-access/piece",
       "to": "person:madeleine-white",
       "rel": "authored-by"
     },
     {
-      "from": "tbc-white/piece",
-      "to": "tbc-white/claim",
+      "from": "subscriptions-stop-being-about-access/piece",
+      "to": "subscriptions-stop-being-about-access/claim",
       "rel": "states"
     },
     {
-      "from": "tbc-white/claim",
-      "to": "tbc-white/org-wapo",
+      "from": "subscriptions-stop-being-about-access/piece",
+      "to": "subscriptions-stop-being-about-access/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/claim-1",
+      "to": "subscriptions-stop-being-about-access/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/piece",
+      "to": "subscriptions-stop-being-about-access/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/claim-2",
+      "to": "subscriptions-stop-being-about-access/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/piece",
+      "to": "subscriptions-stop-being-about-access/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/claim-3",
+      "to": "subscriptions-stop-being-about-access/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/piece",
+      "to": "subscriptions-stop-being-about-access/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/claim-4",
+      "to": "subscriptions-stop-being-about-access/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/piece",
+      "to": "subscriptions-stop-being-about-access/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/claim-5",
+      "to": "subscriptions-stop-being-about-access/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/claim",
+      "to": "subscriptions-stop-being-about-access/org-audiencers",
       "rel": "cites"
     },
     {
-      "from": "tbc-white/claim",
-      "to": "tbc-white/org-conde-nast",
+      "from": "subscriptions-stop-being-about-access/claim",
+      "to": "subscriptions-stop-being-about-access/org-washington-post",
       "rel": "cites"
     },
     {
-      "from": "tbc-white/evidence-1",
-      "to": "tbc-white/claim",
+      "from": "subscriptions-stop-being-about-access/claim",
+      "to": "subscriptions-stop-being-about-access/org-conde-nast",
+      "rel": "cites"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/claim",
+      "to": "subscriptions-stop-being-about-access/org-hearst-sfgate",
+      "rel": "cites"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/claim",
+      "to": "subscriptions-stop-being-about-access/org-economist",
+      "rel": "cites"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/piece",
+      "to": "subscriptions-stop-being-about-access/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/claim",
+      "to": "subscriptions-stop-being-about-access/prediction-1",
       "rel": "supports"
     },
     {
-      "from": "tbc-white/evidence-2",
-      "to": "tbc-white/claim",
+      "from": "subscriptions-stop-being-about-access/piece",
+      "to": "subscriptions-stop-being-about-access/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/claim",
+      "to": "subscriptions-stop-being-about-access/prediction-2",
       "rel": "supports"
     },
     {
-      "from": "tbc-white/evidence-3",
-      "to": "tbc-white/claim",
+      "from": "subscriptions-stop-being-about-access/evidence-1",
+      "to": "subscriptions-stop-being-about-access/claim",
       "rel": "supports"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/evidence-1",
+      "to": "subscriptions-stop-being-about-access/org-audiencers",
+      "rel": "cites"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/evidence-2",
+      "to": "subscriptions-stop-being-about-access/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/evidence-2",
+      "to": "subscriptions-stop-being-about-access/org-audiencers",
+      "rel": "cites"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/evidence-3",
+      "to": "subscriptions-stop-being-about-access/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/evidence-3",
+      "to": "subscriptions-stop-being-about-access/org-audiencers",
+      "rel": "cites"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/evidence-3",
+      "to": "subscriptions-stop-being-about-access/org-washington-post",
+      "rel": "cites"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/evidence-4",
+      "to": "subscriptions-stop-being-about-access/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/evidence-4",
+      "to": "subscriptions-stop-being-about-access/org-audiencers",
+      "rel": "cites"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/evidence-4",
+      "to": "subscriptions-stop-being-about-access/org-conde-nast",
+      "rel": "cites"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/evidence-5",
+      "to": "subscriptions-stop-being-about-access/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/evidence-5",
+      "to": "subscriptions-stop-being-about-access/org-audiencers",
+      "rel": "cites"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/evidence-5",
+      "to": "subscriptions-stop-being-about-access/org-conde-nast",
+      "rel": "cites"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/piece",
+      "to": "subscriptions-stop-being-about-access/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/recommendation-1",
+      "to": "subscriptions-stop-being-about-access/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/piece",
+      "to": "subscriptions-stop-being-about-access/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/recommendation-2",
+      "to": "subscriptions-stop-being-about-access/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/piece",
+      "to": "subscriptions-stop-being-about-access/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/recommendation-3",
+      "to": "subscriptions-stop-being-about-access/claim",
+      "rel": "answers"
     }
   ]
 }

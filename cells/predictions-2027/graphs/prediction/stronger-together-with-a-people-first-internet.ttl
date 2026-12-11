@@ -3,28 +3,112 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#piece> a pred:Piece ;
-    rdfs:label "Bernadette Meehan: prediction for 2027"@en ;
+    rdfs:label "Stronger together with a people-first internet"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/bernadette-meehan> ;
-    pred:built-from "unverified-digest" ;
+    pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim> ;
-    pred:summary "Calls for shared standards on attribution, consent and compensation for a people-first internet."@en ;
+    pred:states <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-1>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-2>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-3>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-4>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-5>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-4> ;
+    pred:summary "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. She predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one. Quote: \"The promise of artificial intelligence should be to make human-produced knowledge more valuable, not less.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/> .
 
 <https://promptugal.news/id/pred/person/bernadette-meehan> a pred:Person ;
     rdfs:label "Bernadette Meehan"@en ;
-    pred:affiliated-with <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#org-wikimedia> ;
     pred:kind "person" ;
-    pred:summary "Wikimedia"@en .
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-1> a pred:Claim ;
+    rdfs:label "Content is scraped without permission or credit and chatbots do not send users back to…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Content is scraped without permission or credit and chatbots do not send users back to sources."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim> .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-2> a pred:Claim ;
+    rdfs:label "Wikipedia's pageviews are falling as search referrals decline, despite it being a major…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Wikipedia's pageviews are falling as search referrals decline, despite it being a major AI training resource."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim> .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-3> a pred:Claim ;
+    rdfs:label "Publisher paywalls and blocking, though understandable, shrink the open web"@en ;
+    pred:kind "claim" ;
+    pred:summary "Publisher paywalls and blocking, though understandable, shrink the open web."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim> .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-4> a pred:Claim ;
+    rdfs:label "AI companies depend on a healthy knowledge commons, since models trained on a degraded…"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI companies depend on a healthy knowledge commons, since models trained on a degraded internet will suffer."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim> .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-5> a pred:Claim ;
+    rdfs:label "Working alone is not succeeding for knowledge producers"@en ;
+    pred:kind "claim" ;
+    pred:summary "Working alone is not succeeding for knowledge producers."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim> .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#org-wikimedia-foundation> a pred:Organisation ;
+    rdfs:label "Wikimedia Foundation"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/wikimedia-foundation> ;
+    pred:kind "organisation" ;
+    pred:summary "Author's organisation, sharing lessons on verification, attribution and licensing."@en .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#org-wikipedia> a pred:Organisation ;
+    rdfs:label "Wikipedia"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/wikipedia> ;
+    pred:kind "organisation" ;
+    pred:summary "Seeing pageview declines while serving as a key AI training dataset."@en .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Share practical lessons on verification, attribution and licensing across institutions"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Share practical lessons on verification, attribution and licensing across institutions."@en .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Set shared standards for attribution, consent and compensation"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Set shared standards for attribution, consent and compensation."@en .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Advocate together in policy debates"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Advocate together in policy debates."@en .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Press AI developers to invest in open knowledge"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Press AI developers to invest in open knowledge."@en .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#prediction-1> a pred:Prediction ;
+    rdfs:label "In 2027 those who believe in a people-first internet will act collectively"@en ;
+    pred:kind "prediction" ;
+    pred:summary "In 2027 those who believe in a people-first internet will act collectively."@en .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#prediction-2> a pred:Prediction ;
+    rdfs:label "More people will recognise that the agentic internet should serve the human internet"@en ;
+    pred:kind "prediction" ;
+    pred:summary "More people will recognise that the agentic internet should serve the human internet."@en .
 
 <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim> a pred:Claim ;
-    rdfs:label "Calls for shared standards on attribution, consent and compensation for a people-first…"@en ;
+    rdfs:label "Meehan argues that AI condenses the open web into single answers, shifting value to AI…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#org-wikimedia-foundation>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#org-wikipedia> ;
     pred:kind "claim" ;
-    pred:summary "Calls for shared standards on attribution, consent and compensation for a people-first internet."@en .
-
-<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#org-wikimedia> a pred:Organisation ;
-    rdfs:label "Wikimedia"@en ;
-    rdfs:seeAlso <https://promptugal.news/id/pred/org/wikimedia> ;
-    pred:kind "organisation" ;
-    pred:summary "The author's organisation, as stated on the page."@en .
+    pred:summary "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. She predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#prediction-2> .
 

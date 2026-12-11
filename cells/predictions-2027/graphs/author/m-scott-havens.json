@@ -3,43 +3,121 @@
   "kind": "author",
   "title": "M. Scott Havens: predictions for 2027",
   "source_url": "https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "subscriptions-in-a-world-of-agents/piece",
-      "label": "M. Scott Havens: prediction for 2027",
+      "label": "Subscriptions in a world of agents",
       "kind": "piece",
-      "summary": "Agents will act for readers through MCP, and subscriptions will have to work in that world."
+      "summary": "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""
     },
     {
       "id": "person:m-scott-havens",
       "label": "M. Scott Havens",
       "kind": "person",
-      "summary": "Dow Jones"
+      "summary": "Author of the piece."
     },
     {
       "id": "subscriptions-in-a-world-of-agents/claim",
-      "label": "Agents will act for readers through MCP, and subscriptions will have to work in that…",
+      "label": "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially…",
       "kind": "claim",
-      "summary": "Agents will act for readers through MCP, and subscriptions will have to work in that world."
+      "summary": "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships."
     },
     {
-      "id": "subscriptions-in-a-world-of-agents/prod-mcp",
-      "label": "MCP",
-      "kind": "product",
-      "summary": "the protocol agents use to act for readers"
+      "id": "subscriptions-in-a-world-of-agents/claim-1",
+      "label": "The model of readers finding publishers through search and converting to subscribers is…",
+      "kind": "claim",
+      "summary": "The model of readers finding publishers through search and converting to subscribers is dying fast."
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/claim-2",
+      "label": "Dow Jones is rebuilding parts of its business for much lower search traffic despite loyal…",
+      "kind": "claim",
+      "summary": "Dow Jones is rebuilding parts of its business for much lower search traffic despite loyal direct audiences."
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/claim-3",
+      "label": "Younger readers increasingly start with AI assistants, where a free summary or a short…",
+      "kind": "claim",
+      "summary": "Younger readers increasingly start with AI assistants, where a free summary or a short list of recommended publications may suffice."
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/claim-4",
+      "label": "Agents will not just summarise content but use publishers' products on readers' behalf…",
+      "kind": "claim",
+      "summary": "Agents will not just summarise content but use publishers' products on readers' behalf, with MCP as a key connection point."
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/claim-5",
+      "label": "Platforms could again disintermediate publishers by controlling data, engagement and…",
+      "kind": "claim",
+      "summary": "Platforms could again disintermediate publishers by controlling data, engagement and money, as search and social did."
     },
     {
       "id": "subscriptions-in-a-world-of-agents/org-dow-jones",
       "label": "Dow Jones",
       "kind": "organisation",
-      "summary": "The author's organisation, as stated on the page."
+      "summary": "author's employer; rebuilding for lower search traffic"
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/org-wall-street-journal",
+      "label": "The Wall Street Journal",
+      "kind": "organisation",
+      "summary": "Dow Jones brand with loyal direct audience that chatbots might recommend"
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/org-barron-s-marketwatch-investor-s-business-daily",
+      "label": "Barron's, MarketWatch, Investor's Business Daily",
+      "kind": "organisation",
+      "summary": "other Dow Jones brands with direct audiences"
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/org-mcp-model-context-protocol",
+      "label": "MCP (Model Context Protocol)",
+      "kind": "organisation",
+      "summary": "protocol letting agents connect to outside services and act"
     },
     {
       "id": "subscriptions-in-a-world-of-agents/prediction-1",
-      "label": "By the end of 2027 a major publisher gets a significant channel through agent…",
+      "label": "AI will materially affect news subscription acquisition in 2027",
       "kind": "prediction",
-      "summary": "By the end of 2027 a major publisher gets a significant channel through agent integrations (checkable, by 2027-12-31)."
+      "summary": "AI will materially affect news subscription acquisition in 2027."
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/prediction-2",
+      "label": "By the end of 2027, at least one major news publisher will have built a significant new…",
+      "kind": "prediction",
+      "summary": "By the end of 2027, at least one major news publisher will have built a significant new distribution channel through agent and AI platform integrations  (checkable)."
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/recommendation-1",
+      "label": "Be open to partnerships and integrations that bring new readers",
+      "kind": "recommendation",
+      "summary": "Be open to partnerships and integrations that bring new readers."
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/recommendation-2",
+      "label": "Guard the direct customer relationship carefully",
+      "kind": "recommendation",
+      "summary": "Guard the direct customer relationship carefully."
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/recommendation-3",
+      "label": "Make products available where customers spend their time, including agent environments",
+      "kind": "recommendation",
+      "summary": "Make products available where customers spend their time, including agent environments."
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/recommendation-4",
+      "label": "Keep investing in proprietary journalism, products, data and events",
+      "kind": "recommendation",
+      "summary": "Keep investing in proprietary journalism, products, data and events."
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/recommendation-5",
+      "label": "Rethink how content, products and subscriptions work when agents are the users",
+      "kind": "recommendation",
+      "summary": "Rethink how content, products and subscriptions work when agents are the users."
     }
   ],
   "edges": [
@@ -54,14 +132,74 @@
       "rel": "states"
     },
     {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "subscriptions-in-a-world-of-agents/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/claim-1",
+      "to": "subscriptions-in-a-world-of-agents/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "subscriptions-in-a-world-of-agents/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/claim-2",
+      "to": "subscriptions-in-a-world-of-agents/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "subscriptions-in-a-world-of-agents/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/claim-3",
+      "to": "subscriptions-in-a-world-of-agents/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "subscriptions-in-a-world-of-agents/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/claim-4",
+      "to": "subscriptions-in-a-world-of-agents/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "subscriptions-in-a-world-of-agents/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/claim-5",
+      "to": "subscriptions-in-a-world-of-agents/claim",
+      "rel": "supports"
+    },
+    {
       "from": "subscriptions-in-a-world-of-agents/claim",
-      "to": "subscriptions-in-a-world-of-agents/prod-mcp",
+      "to": "subscriptions-in-a-world-of-agents/org-dow-jones",
       "rel": "cites"
     },
     {
-      "from": "person:m-scott-havens",
-      "to": "subscriptions-in-a-world-of-agents/org-dow-jones",
-      "rel": "affiliated-with"
+      "from": "subscriptions-in-a-world-of-agents/claim",
+      "to": "subscriptions-in-a-world-of-agents/org-wall-street-journal",
+      "rel": "cites"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/claim",
+      "to": "subscriptions-in-a-world-of-agents/org-barron-s-marketwatch-investor-s-business-daily",
+      "rel": "cites"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/claim",
+      "to": "subscriptions-in-a-world-of-agents/org-mcp-model-context-protocol",
+      "rel": "cites"
     },
     {
       "from": "subscriptions-in-a-world-of-agents/piece",
@@ -72,6 +210,66 @@
       "from": "subscriptions-in-a-world-of-agents/claim",
       "to": "subscriptions-in-a-world-of-agents/prediction-1",
       "rel": "supports"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "subscriptions-in-a-world-of-agents/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/claim",
+      "to": "subscriptions-in-a-world-of-agents/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "subscriptions-in-a-world-of-agents/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/recommendation-1",
+      "to": "subscriptions-in-a-world-of-agents/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "subscriptions-in-a-world-of-agents/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/recommendation-2",
+      "to": "subscriptions-in-a-world-of-agents/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "subscriptions-in-a-world-of-agents/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/recommendation-3",
+      "to": "subscriptions-in-a-world-of-agents/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "subscriptions-in-a-world-of-agents/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/recommendation-4",
+      "to": "subscriptions-in-a-world-of-agents/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "subscriptions-in-a-world-of-agents/recommendation-5",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/recommendation-5",
+      "to": "subscriptions-in-a-world-of-agents/claim",
+      "rel": "answers"
     }
   ]
 }

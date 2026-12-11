@@ -11,7 +11,7 @@
     "kind": {"enum": ["prediction", "author", "corpus"]},
     "title": {"type": "string", "minLength": 1},
     "source_url": {"type": ["string", "null"], "pattern": "^https://", "description": "The article URL; for author and corpus graphs, the article when there is one piece, else the collection page."},
-    "built_from": {"enum": ["unverified-digest", "read", "fact-checked"], "description": "The record verification status; for author and corpus graphs, the weakest status among the records used."},
+    "built_from": {"enum": ["unverified-digest", "extracted", "read", "fact-checked"], "description": "The record verification status; for author and corpus graphs, the weakest status among the records used."},
     "nodes": {
       "type": "array",
       "items": {

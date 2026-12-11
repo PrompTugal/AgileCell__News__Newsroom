@@ -1,0 +1,113 @@
+{
+  "slug": "a-year-of-scrappy-innovations-and-experiments",
+  "url": "https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/",
+  "author": {
+    "name": "Meredith Artley",
+    "id": "meredith-artley",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "president and CEO of Hawaiʻi Public Radio"
+  },
+  "headline": "A year of scrappy innovations and experiments",
+  "thesis": "Public media stations without federal funding, along with commercial media, face instability from consolidation, AI-generated content and deteriorating platforms. Artley argues this turbulence is also a catalyst, predicting 2027 will be full of scrappy experiments, and that strong demand for trusted human-made local journalism gives cause for hope.",
+  "claims": [
+    "Community support for Hawaiʻi Public Radio surged after the 2025 rescission but has since softened, and stations still lack sustainable models.",
+    "The possible return of federal funding after the November election adds uncertainty.",
+    "AI-generated content, worsening social platforms and tech outages affect the whole media sector.",
+    "Newsrooms are already experimenting with AI for records research and building community spaces outside big platforms.",
+    "Trust in news has risen and scarce trusted brands increase the value of local journalism, making SEO matter less when people seek a source directly."
+  ],
+  "numbers": [
+    {
+      "value": "more than 16 months",
+      "measures": "time since the July 2025 federal funding rescission",
+      "source": "author, unsourced",
+      "source_url": null
+    },
+    {
+      "value": "record-setting audiences",
+      "measures": "readership of HPR voter guides",
+      "source": "author, unsourced (HPR's own metrics)",
+      "source_url": null
+    },
+    {
+      "value": "risen",
+      "measures": "Americans' trust in information from news organisations over the past year",
+      "source": "Pew Research Center",
+      "source_url": "https://www.pewresearch.org/short-reads/2026/11/02/americans-trust-in-information-from-news-organizations-has-risen-in-the-past-year/",
+      "as_cited_by": "Meredith Artley"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Hawaiʻi Public Radio",
+      "kind": "organisation",
+      "said": "author's station; community support and record voter guide audiences"
+    },
+    {
+      "name": "Corporation for Public Broadcasting",
+      "kind": "organisation",
+      "said": "described as having collapsed after defunding"
+    },
+    {
+      "name": "NPR and The New York Times",
+      "kind": "organisation",
+      "said": "used AI tools to search the Epstein files"
+    },
+    {
+      "name": "American Public Media",
+      "kind": "organisation",
+      "said": "acquired LocalLens, an AI tool for monitoring public meeting records"
+    },
+    {
+      "name": "KQED",
+      "kind": "organisation",
+      "said": "working with California newsrooms on AI-assisted police records research"
+    },
+    {
+      "name": "New_Public",
+      "kind": "organisation",
+      "said": "building community spaces outside large social platforms"
+    },
+    {
+      "name": "Pew Research Center",
+      "kind": "organisation",
+      "said": "source for rising trust in news"
+    }
+  ],
+  "quote": "But this instability is also a terrific catalyst for change.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Use tools, including AI, in service of the mission while drawing clear ethical lines.",
+    "Build direct audience relationships, for example through democracy-supporting service journalism like voter guides."
+  ],
+  "predictions": [
+    {
+      "text": "2027 will bring a wave of scrappy innovations and experiments across journalism.",
+      "checkable": false
+    },
+    {
+      "text": "Demand for trusted, human-made local journalism will remain strong.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "public-media",
+    "ai-in-newsroom",
+    "local-news",
+    "funding-business-model",
+    "provenance-trust"
+  ],
+  "themes": [
+    "business-models",
+    "provenance-and-proof-of-human"
+  ],
+  "evidence_strength": "mixed",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/a-year-of-scrappy-innovations-and-experiments.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

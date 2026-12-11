@@ -1,0 +1,133 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#evidence-1> a pred:Evidence ;
+    rdfs:label "swung sharply rightward in 2024, then sharply leftward in 2026"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Vote shares of young men and Latino men. Source: AP voter poll via PBS NewsHour, as cited by Anthony Nadler."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim> .
+
+<https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#evidence-2> a pred:Evidence ;
+    rdfs:label "nearly in half"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#org-guardian> ;
+    pred:kind "evidence" ;
+    pred:summary "Reduction in rural voters' rightward skew between 2024 and 2026. Source: The Guardian, as cited by Anthony Nadler."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim> .
+
+<https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#piece> a pred:Piece ;
+    rdfs:label "Partisan media will compete to narrate American discontent"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/anthony-nadler> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim>,
+        <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim-1>,
+        <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim-2>,
+        <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim-3>,
+        <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim-4>,
+        <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim-5>,
+        <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-4>,
+        <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-5> ;
+    pred:summary "Nadler argues that after the 2026 midterms American discontent is widespread but politically unformed, and voters are dealigning rather than simply polarising. As traditional political homes such as local news, unions and churches erode, online political voices fill the gap, and partisan media on both sides will fight to give that discontent meaning. Progressives have momentum, but the Right's media power is underestimated. Quote: \"Trust in institutions will remain low and cynicism high.\""@en .
+
+<https://promptugal.news/id/pred/person/anthony-nadler> a pred:Person ;
+    rdfs:label "Anthony Nadler"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim-1> a pred:Claim ;
+    rdfs:label "Right-wing media quickly reframed the midterm losses for their audiences rather than…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Right-wing media quickly reframed the midterm losses for their audiences rather than denying them."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim> .
+
+<https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim-2> a pred:Claim ;
+    rdfs:label "Much discontent, such as economic insecurity, lacks clear political meaning until stories…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Much discontent, such as economic insecurity, lacks clear political meaning until stories link it to public issues."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim> .
+
+<https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim-3> a pred:Claim ;
+    rdfs:label "Voting shifts among young men, Latino men and rural voters show dealignment rather than…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Voting shifts among young men, Latino men and rural voters show dealignment rather than fixed demographic blocs."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim> .
+
+<https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim-4> a pred:Claim ;
+    rdfs:label "Declining local news, parties, unions and civic groups leave people without political…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Declining local news, parties, unions and civic groups leave people without political homes, and online voices fill the gap."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim> .
+
+<https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim-5> a pred:Claim ;
+    rdfs:label "The Right has positioned itself as the natural outlet for anti-establishment discontent…"@en ;
+    pred:kind "claim" ;
+    pred:summary "The Right has positioned itself as the natural outlet for anti-establishment discontent and its media strength is underrated."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim> .
+
+<https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#org-center-for-democracy> a pred:Organisation ;
+    rdfs:label "Center for Democracy"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Hosts the dealignment report by English, HoSang and Aggarwal that the author draws on."@en .
+
+<https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#org-democrats-and-the-gop> a pred:Organisation ;
+    rdfs:label "Democrats and the GOP"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Democrats seen as having momentum; GOP discussed as the party in power deferring to an unpopular president."@en .
+
+<https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#org-new-york-times> a pred:Organisation ;
+    rdfs:label "The New York Times"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Linked for a profile of podcaster Benny Johnson."@en .
+
+<https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#org-pbs-newshour-ap> a pred:Organisation ;
+    rdfs:label "PBS NewsHour / AP"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Source of demographic voting data."@en .
+
+<https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#org-guardian> a pred:Organisation ;
+    rdfs:label "The Guardian"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Source of rural voting analysis."@en .
+
+<https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-1> a pred:Prediction ;
+    rdfs:label "Social discontent will continue and likely intensify"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Social discontent will continue and likely intensify."@en .
+
+<https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-2> a pred:Prediction ;
+    rdfs:label "Trust in institutions will stay low and cynicism high"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Trust in institutions will stay low and cynicism high."@en .
+
+<https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-3> a pred:Prediction ;
+    rdfs:label "Partisan media will compete to narrate discontent, both across and within camps"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Partisan media will compete to narrate discontent, both across and within camps."@en .
+
+<https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-4> a pred:Prediction ;
+    rdfs:label "More figures will claim to stand outside the left-right divide"@en ;
+    pred:kind "prediction" ;
+    pred:summary "More figures will claim to stand outside the left-right divide."@en .
+
+<https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-5> a pred:Prediction ;
+    rdfs:label "Which voices win attention may predict 2028 better than polls"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Which voices win attention may predict 2028 better than polls."@en .
+
+<https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim> a pred:Claim ;
+    rdfs:label "Nadler argues that after the 2026 midterms American discontent is widespread but…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#org-center-for-democracy>,
+        <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#org-democrats-and-the-gop>,
+        <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#org-guardian>,
+        <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#org-new-york-times>,
+        <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#org-pbs-newshour-ap> ;
+    pred:kind "claim" ;
+    pred:summary "Nadler argues that after the 2026 midterms American discontent is widespread but politically unformed, and voters are dealigning rather than simply polarising. As traditional political homes such as local news, unions and churches erode, online political voices fill the gap, and partisan media on both sides will fight to give that discontent meaning. Progressives have momentum, but the Right's media power is underestimated."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-4>,
+        <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-5> .
+

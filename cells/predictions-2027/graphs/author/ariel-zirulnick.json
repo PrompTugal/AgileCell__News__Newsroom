@@ -2,49 +2,296 @@
   "id": "ariel-zirulnick",
   "kind": "author",
   "title": "Ariel Zirulnick: predictions for 2027",
-  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "source_url": "https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/",
+  "built_from": "extracted",
   "nodes": [
     {
-      "id": "tbc-zirulnick/piece",
-      "label": "Ariel Zirulnick: prediction for 2027",
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "label": "Newsrooms bridge the gap between “good enough” and an answer users can trust",
       "kind": "piece",
-      "summary": "Newsrooms should be the second stop where people go to check what a chatbot told them. Quote: \"second stop\""
+      "summary": "People increasingly start with LLMs or social feeds, getting answers that are good enough for straightforward questions but unreliable for high-stakes local decisions. Zirulnick predicts some local newsrooms in 2027 will stop acting as the first stop for information and become the trusted second stop, where people verify what they have heard. Quote: \"Notice where they didn’t go: to a journalist.\""
     },
     {
       "id": "person:ariel-zirulnick",
       "label": "Ariel Zirulnick",
       "kind": "person",
-      "summary": "The Bell"
+      "summary": "Author of the piece."
     },
     {
-      "id": "tbc-zirulnick/claim",
-      "label": "Newsrooms should be the second stop where people go to check what a chatbot told them",
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
+      "label": "People increasingly start with LLMs or social feeds, getting answers that are good enough…",
       "kind": "claim",
-      "summary": "Newsrooms should be the second stop where people go to check what a chatbot told them."
+      "summary": "People increasingly start with LLMs or social feeds, getting answers that are good enough for straightforward questions but unreliable for high-stakes local decisions. Zirulnick predicts some local newsrooms in 2027 will stop acting as the first stop for information and become the trusted second stop, where people verify what they have heard."
     },
     {
-      "id": "tbc-zirulnick/org-bell",
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim-1",
+      "label": "Miami-Dade parents moved from spreadsheets and group chats to ChatGPT, but found its…",
+      "kind": "claim",
+      "summary": "Miami-Dade parents moved from spreadsheets and group chats to ChatGPT, but found its answers missed options and contained critical errors."
+    },
+    {
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim-2",
+      "label": "Newsrooms never adapted when social media became the first place people heard news, and…",
+      "kind": "claim",
+      "summary": "Newsrooms never adapted when social media became the first place people heard news, and LLMs now displace explainers and service journalism."
+    },
+    {
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim-3",
+      "label": "High-stakes local questions require reachable human sources who can explain how they know…",
+      "kind": "claim",
+      "summary": "High-stakes local questions require reachable human sources who can explain how they know an answer is right."
+    },
+    {
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim-4",
+      "label": "Students used their campus paper to verify rumours, showing demand for…",
+      "kind": "claim",
+      "summary": "Students used their campus paper to verify rumours, showing demand for close-to-the-ground verification."
+    },
+    {
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim-5",
+      "label": "Outlets reported a Miami schools under-review list accurately but failed to provide the…",
+      "kind": "claim",
+      "summary": "Outlets reported a Miami schools under-review list accurately but failed to provide the clarifying headline parents needed."
+    },
+    {
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/org-bell",
       "label": "The Bell",
       "kind": "organisation",
-      "summary": "The author's organisation, as stated on the page."
+      "summary": "author's Miami school news outlet launching in 2027"
+    },
+    {
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/org-chatgpt-openai",
+      "label": "ChatGPT (OpenAI)",
+      "kind": "organisation",
+      "summary": "where parents began research, but answers were unreliable for decisions"
+    },
+    {
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/org-claude-anthropic",
+      "label": "Claude (Anthropic)",
+      "kind": "organisation",
+      "summary": "used by the author to check a California LLC fee"
+    },
+    {
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/org-whatsapp-and-instagram",
+      "label": "WhatsApp and Instagram",
+      "kind": "organisation",
+      "summary": "channels where parents shared information and misinformation"
+    },
+    {
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/org-miami-dade-school-district",
+      "label": "Miami-Dade school district",
+      "kind": "organisation",
+      "summary": "released a schools under-review list that caused confusion"
+    },
+    {
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/prediction-1",
+      "label": "Some local newsrooms will claim the role of the second stop for verification in 2027",
+      "kind": "prediction",
+      "summary": "Some local newsrooms will claim the role of the second stop for verification in 2027."
+    },
+    {
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/prediction-2",
+      "label": "The majority of newsrooms will keep acting as if they are the first stop",
+      "kind": "prediction",
+      "summary": "The majority of newsrooms will keep acting as if they are the first stop."
+    },
+    {
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/prediction-3",
+      "label": "The Bell will launch in Miami in 2027 ",
+      "kind": "prediction",
+      "summary": "The Bell will launch in Miami in 2027  (checkable)."
+    },
+    {
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/evidence-1",
+      "label": "about 12 hours",
+      "kind": "evidence",
+      "summary": "Lag of scheduled newsletters behind viral Instagram posts. Source: author, unsourced."
+    },
+    {
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/recommendation-1",
+      "label": "Start from what people have already heard",
+      "kind": "recommendation",
+      "summary": "Start from what people have already heard."
+    },
+    {
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/recommendation-2",
+      "label": "Answer questions simply enough to spread through group chats",
+      "kind": "recommendation",
+      "summary": "Answer questions simply enough to spread through group chats."
+    },
+    {
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/recommendation-3",
+      "label": "Name reachable people readers can contact with follow-up questions",
+      "kind": "recommendation",
+      "summary": "Name reachable people readers can contact with follow-up questions."
+    },
+    {
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/recommendation-4",
+      "label": "Treat rumours as breaking news moments in their own right",
+      "kind": "recommendation",
+      "summary": "Treat rumours as breaking news moments in their own right."
     }
   ],
   "edges": [
     {
-      "from": "tbc-zirulnick/piece",
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
       "to": "person:ariel-zirulnick",
       "rel": "authored-by"
     },
     {
-      "from": "tbc-zirulnick/piece",
-      "to": "tbc-zirulnick/claim",
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
       "rel": "states"
     },
     {
-      "from": "person:ariel-zirulnick",
-      "to": "tbc-zirulnick/org-bell",
-      "rel": "affiliated-with"
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim-1",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim-2",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim-3",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim-4",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim-5",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/org-bell",
+      "rel": "cites"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/org-chatgpt-openai",
+      "rel": "cites"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/org-claude-anthropic",
+      "rel": "cites"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/org-whatsapp-and-instagram",
+      "rel": "cites"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/org-miami-dade-school-district",
+      "rel": "cites"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/evidence-1",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/recommendation-1",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/recommendation-2",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/recommendation-3",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/recommendation-4",
+      "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
+      "rel": "answers"
     }
   ]
 }

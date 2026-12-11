@@ -5,88 +5,113 @@
     "name": "Pete Pachal",
     "id": "pete-pachal",
     "role": null,
-    "organisation": null
+    "organisation": null,
+    "role_as_stated": "Pete Pachal is founder of The Media Copilot."
   },
-  "headline": null,
-  "thesis": "Publishers will treat AI bots as paying customers, because AI summaries cut click-through and bot traffic is climbing fast relative to human visits.",
+  "headline": "Publishers will start seeing bots as customers",
+  "thesis": "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms.",
+  "claims": [
+    "Bots read and summarise content while skipping ads and often paywalls, so people stop visiting sites.",
+    "AI summaries sharply reduce click-throughs from search.",
+    "Bot visits to publisher sites have grown dramatically relative to human visits.",
+    "Publishers wrongly measure AI by referral traffic instead of how often and prominently their content appears in answers.",
+    "New payment mechanisms from Cloudflare, TollBit, ProRata, Parallel, Microsoft and Google are emerging.",
+    "Getting paid by AI is shifting from an SEO issue to a business issue."
+  ],
   "numbers": [
     {
-      "value": "8%",
-      "measures": "click-through rate when an AI summary is shown",
-      "source": "Pew",
+      "value": "8% vs 15%",
+      "measures": "click-through rate for Google users who saw an AI summary versus those who did not",
+      "source": "Pew study",
+      "source_url": null,
       "as_cited_by": "Pete Pachal"
     },
     {
-      "value": "15%",
-      "measures": "click-through rate without an AI summary",
-      "source": "Pew",
-      "as_cited_by": "Pete Pachal"
-    },
-    {
-      "value": "1 per 200",
-      "measures": "bots per human visitors, the earlier figure in the 2025 rise",
+      "value": "one AI bot visit per 31 human visits",
+      "measures": "bot-to-human visit ratio in TollBit's network at end of 2025",
       "source": "TollBit",
+      "source_url": null,
       "as_cited_by": "Pete Pachal"
     },
     {
-      "value": "1 per 31",
-      "measures": "bots per human visitors after the rise during 2025",
+      "value": "one in 200",
+      "measures": "bot-to-human visit ratio at start of 2025",
       "source": "TollBit",
+      "source_url": null,
       "as_cited_by": "Pete Pachal"
     }
   ],
   "entities": [
     {
-      "name": "Pew",
-      "kind": "organisation",
-      "said": "source of the click-through comparison"
-    },
-    {
       "name": "TollBit",
       "kind": "organisation",
-      "said": "source of the bot-to-human ratio; named among the ways to charge bots"
+      "said": "Source of bot traffic data; building a system to charge bots."
     },
     {
-      "name": "ProRata/Gist",
-      "kind": "product",
-      "said": "named among the ways publishers can be paid by AI"
+      "name": "Cloudflare",
+      "kind": "organisation",
+      "said": "Unveiled Pay Per Use so AI systems pay publishers when content appears in answers."
     },
     {
-      "name": "Cloudflare Pay Per Use",
-      "kind": "product",
-      "said": "named among the ways to charge bots"
+      "name": "ProRata",
+      "kind": "organisation",
+      "said": "Shares Gist answer engine revenue with publisher partners."
     },
     {
       "name": "Parallel",
       "kind": "organisation",
-      "said": "named among the bot payment options"
+      "said": "Sells web search to AI agents and pays publishers by contribution."
     },
     {
-      "name": "Microsoft marketplace",
-      "kind": "product",
-      "said": "named among the bot payment options"
+      "name": "Microsoft",
+      "kind": "organisation",
+      "said": "Launched an AI content marketplace."
     },
     {
       "name": "Google",
       "kind": "organisation",
-      "said": "named for payments to publishers"
+      "said": "AI summaries cut clicks; experimenting with paying publishers for AI features."
+    },
+    {
+      "name": "The Media Copilot",
+      "kind": "organisation",
+      "said": "Author's company and a ProRata partner."
     }
   ],
-  "quote": "you can't take AI visibility to the bank and cash it",
+  "quote": "AI isn’t a threat. It’s simply how people consume information today.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Track AI visibility, meaning frequency and prominence in AI answers, rather than referrals.",
+    "Create dedicated teams for AI licensing and bot monetisation.",
+    "Block bots now where needed while negotiating with them as payment systems mature."
+  ],
+  "predictions": [
+    {
+      "text": "In 2027 publishers will start treating AI bots as customers rather than threats.",
+      "checkable": false
+    },
+    {
+      "text": "AI companies will increasingly pay for strong content and brands.",
+      "checkable": false
+    }
+  ],
   "tags": [
-    "bots",
-    "licensing",
-    "click-through",
-    "ai-summaries",
-    "payments"
+    "ai-bots-payment",
+    "ai-visibility",
+    "agents",
+    "funding-business-model"
   ],
   "themes": [
-    "ai-must-pay"
+    "agents-as-readers",
+    "ai-must-pay",
+    "business-models"
   ],
+  "evidence_strength": "data",
   "verification": {
-    "status": "unverified-digest",
-    "read_at": null,
+    "status": "extracted",
+    "read_at": "2026-12-11",
     "checked_at": null,
-    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell."
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/publishers-will-start-seeing-bots-as-customers.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

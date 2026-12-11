@@ -1,0 +1,314 @@
+{
+  "id": "a-watergate-moment-for-sports-journalism",
+  "kind": "prediction",
+  "title": "A Watergate moment for sports journalism",
+  "source_url": "https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "A Watergate moment for sports journalism",
+      "kind": "piece",
+      "summary": "Moritz argues that Pablo Torre's podcast investigation into the LA Clippers, which led the NBA to suspend owner Steve Ballmer and fine the team, could do for sports journalism what Watergate did for earlier generations. What will inspire students is not the video podcast format but that the reporting held a billionaire accountable, and there is ample new ground for investigative sports work. Quote: \"A billionaire was held accountable.\""
+    },
+    {
+      "id": "person:brian-moritz",
+      "label": "Brian Moritz",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Moritz argues that Pablo Torre's podcast investigation into the LA Clippers, which led…",
+      "kind": "claim",
+      "summary": "Moritz argues that Pablo Torre's podcast investigation into the LA Clippers, which led the NBA to suspend owner Steve Ballmer and fine the team, could do for sports journalism what Watergate did for earlier generations. What will inspire students is not the video podcast format but that the reporting held a billionaire accountable, and there is ample new ground for investigative sports work."
+    },
+    {
+      "id": "claim-1",
+      "label": "Torre's reporting across 14 podcast episodes prompted the NBA investigation and won a…",
+      "kind": "claim",
+      "summary": "Torre's reporting across 14 podcast episodes prompted the NBA investigation and won a Pulitzer."
+    },
+    {
+      "id": "claim-2",
+      "label": "The video podcast format reached an audience written articles probably would not have",
+      "kind": "claim",
+      "summary": "The video podcast format reached an audience written articles probably would not have."
+    },
+    {
+      "id": "claim-3",
+      "label": "Sports and investigative journalism have had an uneasy relationship because of commercial…",
+      "kind": "claim",
+      "summary": "Sports and investigative journalism have had an uneasy relationship because of commercial ties and the entertainment framing of sport."
+    },
+    {
+      "id": "claim-4",
+      "label": "Traditional college recruiting scandals have faded since athletes can be paid under NIL…",
+      "kind": "claim",
+      "summary": "Traditional college recruiting scandals have faded since athletes can be paid under NIL rules."
+    },
+    {
+      "id": "claim-5",
+      "label": "Sports betting, billionaire and private equity ownership and franchise valuations are…",
+      "kind": "claim",
+      "summary": "Sports betting, billionaire and private equity ownership and franchise valuations are rich new areas for investigation."
+    },
+    {
+      "id": "org-nba",
+      "label": "NBA",
+      "kind": "organisation",
+      "summary": "Suspended Ballmer and fined the Clippers after an investigation prompted by Torre's reporting."
+    },
+    {
+      "id": "org-la-clippers",
+      "label": "LA Clippers",
+      "kind": "organisation",
+      "summary": "Fined for a salary-cap circumvention scheme."
+    },
+    {
+      "id": "org-pablo-torre-finds-out",
+      "label": "Pablo Torre Finds Out",
+      "kind": "organisation",
+      "summary": "Podcast that broke the story and won a Pulitzer."
+    },
+    {
+      "id": "org-draftkings-and-fanduel",
+      "label": "DraftKings and FanDuel",
+      "kind": "organisation",
+      "summary": "Online sportsbooks cited as subjects of investigative scrutiny."
+    },
+    {
+      "id": "org-propublica",
+      "label": "ProPublica",
+      "kind": "organisation",
+      "summary": "Cited for reporting on sportsbook practices."
+    },
+    {
+      "id": "org-st-bonaventure-university",
+      "label": "St. Bonaventure University",
+      "kind": "organisation",
+      "summary": "Author's employer."
+    },
+    {
+      "id": "prediction-1",
+      "label": "The Clippers story will inspire a new generation of students and sports reporters, as…",
+      "kind": "prediction",
+      "summary": "The Clippers story will inspire a new generation of students and sports reporters, as Watergate did."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Its influence on sports journalism will be long-lasting",
+      "kind": "prediction",
+      "summary": "Its influence on sports journalism will be long-lasting."
+    },
+    {
+      "id": "evidence-1",
+      "label": "one year",
+      "kind": "evidence",
+      "summary": "Length of Steve Ballmer's NBA suspension. Source: NPR, as cited by Brian Moritz."
+    },
+    {
+      "id": "evidence-2",
+      "label": "$30 million",
+      "kind": "evidence",
+      "summary": "Fine on the Clippers for circumventing the salary cap. Source: NPR, as cited by Brian Moritz."
+    },
+    {
+      "id": "evidence-3",
+      "label": "14 episodes",
+      "kind": "evidence",
+      "summary": "Podcast episodes used to report the story. Source: Pablo Torre Finds Out, as cited by Brian Moritz."
+    },
+    {
+      "id": "evidence-4",
+      "label": "$153 billion",
+      "kind": "evidence",
+      "summary": "Steve Ballmer's estimated wealth. Source: author, unsourced."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Investigate sports gambling, including match-fixing, prop-bet manipulation and sportsbook…",
+      "kind": "recommendation",
+      "summary": "Investigate sports gambling, including match-fixing, prop-bet manipulation and sportsbook practices."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Scrutinise the concentration of sports ownership among billionaires and private equity",
+      "kind": "recommendation",
+      "summary": "Scrutinise the concentration of sports ownership among billionaires and private equity."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Pair new formats with traditional investigative methods, and emphasise accountability…",
+      "kind": "recommendation",
+      "summary": "Pair new formats with traditional investigative methods, and emphasise accountability outcomes."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:brian-moritz",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-nba",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-la-clippers",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-pablo-torre-finds-out",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-draftkings-and-fanduel",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-propublica",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-st-bonaventure-university",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-3",
+      "to": "org-pablo-torre-finds-out",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

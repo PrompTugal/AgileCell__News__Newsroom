@@ -2,14 +2,14 @@
   "id": "annie-rudd",
   "kind": "author",
   "title": "Annie Rudd: predictions for 2027",
-  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "source_url": "https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/",
+  "built_from": "extracted",
   "nodes": [
     {
-      "id": "tbc-rudd/piece",
-      "label": "Annie Rudd: prediction for 2027",
+      "id": "the-future-of-data-visualization-is-hand-drawn/piece",
+      "label": "The future of data visualization is hand-drawn",
       "kind": "piece",
-      "summary": "AI-made infographics mislead, so hand-drawn graphics will return."
+      "summary": "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially oriented form, as audiences tire of misleading AI visuals and distrust claims of objectivity. Pointing to Mona Chalabi's appointment as New York City's first public artist-in-residence and to W.E.B. Du Bois's hand-drawn data portraits, she frames this as a return to earlier practice. Quote: \"Most infographics we encounter today feel a bit like the place where humanness and truth go to die.\""
     },
     {
       "id": "person:annie-rudd",
@@ -18,33 +18,194 @@
       "summary": "Author of the piece."
     },
     {
-      "id": "tbc-rudd/claim",
-      "label": "AI-made infographics mislead, so hand-drawn graphics will return",
+      "id": "the-future-of-data-visualization-is-hand-drawn/claim",
+      "label": "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially…",
       "kind": "claim",
-      "summary": "AI-made infographics mislead, so hand-drawn graphics will return."
+      "summary": "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially oriented form, as audiences tire of misleading AI visuals and distrust claims of objectivity. Pointing to Mona Chalabi's appointment as New York City's first public artist-in-residence and to W.E.B. Du Bois's hand-drawn data portraits, she frames this as a return to earlier practice."
     },
     {
-      "id": "tbc-rudd/evidence-1",
-      "label": "99 of 100",
+      "id": "the-future-of-data-visualization-is-hand-drawn/claim-1",
+      "label": "Chalabi's NYC appointment recognises hand-drawn, public-interest infographics",
+      "kind": "claim",
+      "summary": "Chalabi's NYC appointment recognises hand-drawn, public-interest infographics."
+    },
+    {
+      "id": "the-future-of-data-visualization-is-hand-drawn/claim-2",
+      "label": "Polished, technocratic data graphics, as at FiveThirtyEight, hide uncertainty and human…",
+      "kind": "claim",
+      "summary": "Polished, technocratic data graphics, as at FiveThirtyEight, hide uncertainty and human authorship."
+    },
+    {
+      "id": "the-future-of-data-visualization-is-hand-drawn/claim-3",
+      "label": "Data are always shaped by interpretive choices about what is collected and whose lives…",
+      "kind": "claim",
+      "summary": "Data are always shaped by interpretive choices about what is collected and whose lives count."
+    },
+    {
+      "id": "the-future-of-data-visualization-is-hand-drawn/claim-4",
+      "label": "AI-generated infographics are often misleading",
+      "kind": "claim",
+      "summary": "AI-generated infographics are often misleading."
+    },
+    {
+      "id": "the-future-of-data-visualization-is-hand-drawn/claim-5",
+      "label": "People crave the natural and unmediated when technology makes life feel artificial",
+      "kind": "claim",
+      "summary": "People crave the natural and unmediated when technology makes life feel artificial."
+    },
+    {
+      "id": "the-future-of-data-visualization-is-hand-drawn/org-nyc-mayor-s-office",
+      "label": "NYC Mayor's Office",
+      "kind": "organisation",
+      "summary": "Named Mona Chalabi its first public artist-in-residence in December 2026."
+    },
+    {
+      "id": "the-future-of-data-visualization-is-hand-drawn/org-fivethirtyeight",
+      "label": "FiveThirtyEight",
+      "kind": "organisation",
+      "summary": "Defunct outlet representing slick, technocratic data visualisation."
+    },
+    {
+      "id": "the-future-of-data-visualization-is-hand-drawn/org-university-of-calgary",
+      "label": "University of Calgary",
+      "kind": "organisation",
+      "summary": "Author's employer."
+    },
+    {
+      "id": "the-future-of-data-visualization-is-hand-drawn/prediction-1",
+      "label": "Socially oriented, human-made data visualisation will spread in 2027 as audiences tire of…",
+      "kind": "prediction",
+      "summary": "Socially oriented, human-made data visualisation will spread in 2027 as audiences tire of AI visuals."
+    },
+    {
+      "id": "the-future-of-data-visualization-is-hand-drawn/evidence-1",
+      "label": "99 out of 100",
       "kind": "evidence",
-      "summary": "AI infographics found misleading. Source: an unnamed study, as cited by Annie Rudd."
+      "summary": "AI-generated infographics containing at least one misleading element. Source: unnamed recent peer-reviewed study, as cited by Annie Rudd."
+    },
+    {
+      "id": "the-future-of-data-visualization-is-hand-drawn/recommendation-1",
+      "label": "Make data visualisation that shows uncertainty and human authorship",
+      "kind": "recommendation",
+      "summary": "Make data visualisation that shows uncertainty and human authorship."
+    },
+    {
+      "id": "the-future-of-data-visualization-is-hand-drawn/recommendation-2",
+      "label": "Treat data as social and interpretive rather than presenting it as neutral",
+      "kind": "recommendation",
+      "summary": "Treat data as social and interpretive rather than presenting it as neutral."
     }
   ],
   "edges": [
     {
-      "from": "tbc-rudd/piece",
+      "from": "the-future-of-data-visualization-is-hand-drawn/piece",
       "to": "person:annie-rudd",
       "rel": "authored-by"
     },
     {
-      "from": "tbc-rudd/piece",
-      "to": "tbc-rudd/claim",
+      "from": "the-future-of-data-visualization-is-hand-drawn/piece",
+      "to": "the-future-of-data-visualization-is-hand-drawn/claim",
       "rel": "states"
     },
     {
-      "from": "tbc-rudd/evidence-1",
-      "to": "tbc-rudd/claim",
+      "from": "the-future-of-data-visualization-is-hand-drawn/piece",
+      "to": "the-future-of-data-visualization-is-hand-drawn/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/claim-1",
+      "to": "the-future-of-data-visualization-is-hand-drawn/claim",
       "rel": "supports"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/piece",
+      "to": "the-future-of-data-visualization-is-hand-drawn/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/claim-2",
+      "to": "the-future-of-data-visualization-is-hand-drawn/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/piece",
+      "to": "the-future-of-data-visualization-is-hand-drawn/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/claim-3",
+      "to": "the-future-of-data-visualization-is-hand-drawn/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/piece",
+      "to": "the-future-of-data-visualization-is-hand-drawn/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/claim-4",
+      "to": "the-future-of-data-visualization-is-hand-drawn/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/piece",
+      "to": "the-future-of-data-visualization-is-hand-drawn/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/claim-5",
+      "to": "the-future-of-data-visualization-is-hand-drawn/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/claim",
+      "to": "the-future-of-data-visualization-is-hand-drawn/org-nyc-mayor-s-office",
+      "rel": "cites"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/claim",
+      "to": "the-future-of-data-visualization-is-hand-drawn/org-fivethirtyeight",
+      "rel": "cites"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/claim",
+      "to": "the-future-of-data-visualization-is-hand-drawn/org-university-of-calgary",
+      "rel": "cites"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/piece",
+      "to": "the-future-of-data-visualization-is-hand-drawn/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/claim",
+      "to": "the-future-of-data-visualization-is-hand-drawn/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/evidence-1",
+      "to": "the-future-of-data-visualization-is-hand-drawn/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/piece",
+      "to": "the-future-of-data-visualization-is-hand-drawn/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/recommendation-1",
+      "to": "the-future-of-data-visualization-is-hand-drawn/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/piece",
+      "to": "the-future-of-data-visualization-is-hand-drawn/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/recommendation-2",
+      "to": "the-future-of-data-visualization-is-hand-drawn/claim",
+      "rel": "answers"
     }
   ]
 }

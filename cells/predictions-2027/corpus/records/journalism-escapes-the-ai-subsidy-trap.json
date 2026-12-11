@@ -2,35 +2,124 @@
   "slug": "journalism-escapes-the-ai-subsidy-trap",
   "url": "https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/",
   "author": {
-    "name": "Stale Grut",
+    "name": "Ståle Grut",
     "id": "stale-grut",
     "role": null,
-    "organisation": "Fritt Ord"
+    "organisation": null,
+    "role_as_stated": "Ståle Grut is project lead for technology and freedom of expression at the Fritt Ord Foundation."
   },
-  "headline": null,
-  "thesis": "Today's flat-rate AI prices are subsidised; journalism should plan for metered pricing and turn to open-weight local models.",
-  "numbers": [],
-  "entities": [
+  "headline": "Journalism escapes the AI subsidy trap",
+  "thesis": "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. He predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration.",
+  "claims": [
+    "Flat-rate AI subscriptions charge heavy users a small fraction of list-price costs, which is unsustainable.",
+    "Donated credits and AI partnerships with newsrooms are time-limited and set on the companies' terms.",
+    "AI firms' priorities may change after IPOs, and pricing is already shifting to usage-based billing, as with GitHub Copilot.",
+    "Government export controls can abruptly cut access to models, as happened with Anthropic's models before access was restored on metered billing.",
+    "Open-weight models trail frontier models by only months and can run locally, protecting sources and data.",
+    "Independence means being able to pay one's own bills."
+  ],
+  "numbers": [
     {
-      "name": "Copilot",
-      "kind": "product",
-      "said": "moving to usage-based billing"
+      "value": "as little as a few percent",
+      "measures": "what heavy flat-rate AI subscribers pay relative to list-price cost of their usage",
+      "source": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-costs-spike-as-subscriptions-hit-pricing-wall-firms-turn-towards-chinese-llms-open-source-models-to-extend-budget",
+      "as_cited_by": "Ståle Grut"
+    },
+    {
+      "value": "a year or two at a time",
+      "measures": "typical duration of AI companies' donated credits and newsroom deals",
+      "source": "author, unsourced",
+      "source_url": null
+    },
+    {
+      "value": "mere months",
+      "measures": "how far open-weight models lag frontier models",
+      "source": "Financial Times",
+      "source_url": "https://www.ft.com/content/48588acb-8026-4c8e-aac7-8b5588294dbf",
+      "as_cited_by": "Ståle Grut"
     }
   ],
-  "quote": "as little as a few percent",
+  "entities": [
+    {
+      "name": "GitHub",
+      "kind": "organisation",
+      "said": "Moved Copilot to usage-based billing in June."
+    },
+    {
+      "name": "Anthropic",
+      "kind": "organisation",
+      "said": "Cut worldwide access to new models after a US export-control directive, restoring it weeks later largely on metered billing."
+    },
+    {
+      "name": "Meta",
+      "kind": "organisation",
+      "said": "Removed news in Canada; example of platform dependence."
+    },
+    {
+      "name": "Schibsted",
+      "kind": "organisation",
+      "said": "Its late owner Tinius Nagell-Erichsen is cited on independence meaning paying one's bills."
+    },
+    {
+      "name": "iTromsø",
+      "kind": "organisation",
+      "said": "Local Norwegian paper whose fully in-house AI assistant NicolAI won an innovation award."
+    },
+    {
+      "name": "Fritt Ord Foundation",
+      "kind": "organisation",
+      "said": "Author's employer."
+    },
+    {
+      "name": "Ada Lovelace Institute",
+      "kind": "organisation",
+      "said": "Cited on financial pressures from the AI boom."
+    }
+  ],
+  "quote": "Running open models on hardware inside the newsroom is key to journalistic independence.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Run open models on in-house hardware to protect data, sources and independence.",
+    "Build robust systems before a crisis rather than after.",
+    "Use local models for transcription, summarisation and document search.",
+    "Collaborate on and share open-source tools across the industry."
+  ],
+  "predictions": [
+    {
+      "text": "Newsrooms will recognise they need a credible plan to move off subsidised AI rates and terms.",
+      "checkable": false
+    },
+    {
+      "text": "Journalism will begin escaping the AI subsidy trap in 2027.",
+      "checkable": false
+    },
+    {
+      "text": "Locally run open-weight models will become the main path to journalistic independence.",
+      "checkable": false
+    },
+    {
+      "text": "A shared AI-methods baseline will emerge and revive open-source tool collaboration.",
+      "checkable": false
+    }
+  ],
   "tags": [
-    "subsidy-trap",
-    "pricing",
-    "open-weight",
-    "local-models"
+    "open-models",
+    "ai-in-newsroom",
+    "funding-business-model",
+    "policy-politics",
+    "builders"
   ],
   "themes": [
-    "builders-and-open-models"
+    "builders-and-open-models",
+    "business-models"
   ],
+  "evidence_strength": "mixed",
   "verification": {
-    "status": "unverified-digest",
-    "read_at": null,
+    "status": "extracted",
+    "read_at": "2026-12-11",
     "checked_at": null,
-    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell."
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/journalism-escapes-the-ai-subsidy-trap.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

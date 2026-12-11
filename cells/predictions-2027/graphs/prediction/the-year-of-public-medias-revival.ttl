@@ -1,0 +1,168 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#evidence-1> a pred:Evidence ;
+    rdfs:label "1967"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Year Congress created CPB. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#evidence-2> a pred:Evidence ;
+    rdfs:label "60 years"@en ;
+    pred:kind "evidence" ;
+    pred:summary "CPB's lifespan before closure. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#piece> a pred:Piece ;
+    rdfs:label "The year of public media's revival"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/mike-rispoli> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-1>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-2>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-3>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-4>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-5>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-4> ;
+    pred:summary "After the closure of the Corporation for Public Broadcasting, Rispoli argues the moment calls not for restoration but for reinventing public media for a post-broadcast era. He predicts 2027 will begin a revival built on an alliance between public media and a growing civic media field, linking state funding campaigns to federal action. Quote: \"In 2027, this possibility will begin turning into reality.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/> .
+
+<https://promptugal.news/id/pred/person/mike-rispoli> a pred:Person ;
+    rdfs:label "Mike Rispoli"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-1> a pred:Claim ;
+    rdfs:label "The closure of CPB is a severe loss and stations serving as community lifelines need…"@en ;
+    pred:kind "claim" ;
+    pred:summary "The closure of CPB is a severe loss and stations serving as community lifelines need emergency funds."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-2> a pred:Claim ;
+    rdfs:label "A hyper-commercial media system, AI content and conflict-rewarding algorithms make…"@en ;
+    pred:kind "claim" ;
+    pred:summary "A hyper-commercial media system, AI content and conflict-rewarding algorithms make reliable information hard to find."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-3> a pred:Claim ;
+    rdfs:label "The founding premise that news and culture are public goods the market will not fully…"@en ;
+    pred:kind "claim" ;
+    pred:summary "The founding premise that news and culture are public goods the market will not fully supply matters more than ever."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-4> a pred:Claim ;
+    rdfs:label "A civic media field of independent journalists, librarians and community storytellers has…"@en ;
+    pred:kind "claim" ;
+    pred:summary "A civic media field of independent journalists, librarians and community storytellers has grown over two decades."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-5> a pred:Claim ;
+    rdfs:label "Foundation-backed planning efforts, state campaigns and university initiatives are…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Foundation-backed planning efforts, state campaigns and university initiatives are already designing what follows CPB."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#org-civic-media-2-0> a pred:Organisation ;
+    rdfs:label "Civic Media 2.0"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/civic-media-2-0> ;
+    pred:kind "organisation" ;
+    pred:summary "convenes cohorts across film, news, libraries and arts to pursue public funding"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#org-corporation-for-public-broadcasting> a pred:Organisation ;
+    rdfs:label "Corporation for Public Broadcasting"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/corporation-for-public-broadcasting> ;
+    pred:kind "organisation" ;
+    pred:summary "closed after 60 years"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#org-free-press-free-press-action> a pred:Organisation ;
+    rdfs:label "Free Press / Free Press Action"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/free-press-free-press-action> ;
+    pred:kind "organisation" ;
+    pred:summary "author's employer; runs the News We Trust effort and the Media Power Collaborative"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#org-future-of-public-media-initiative> a pred:Organisation ;
+    rdfs:label "Future of Public Media initiative"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/future-of-public-media-initiative> ;
+    pred:kind "organisation" ;
+    pred:summary "gathering input on a reimagined public media system"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#org-local-news-roadmap> a pred:Organisation ;
+    rdfs:label "Local News Roadmap"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/local-news-roadmap> ;
+    pred:kind "organisation" ;
+    pred:summary "cited as evidence of civic media's growth"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#org-montclair-state-university> a pred:Organisation ;
+    rdfs:label "Montclair State University"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/montclair-state-university> ;
+    pred:kind "organisation" ;
+    pred:summary "hosts NJ PBS, the Center for Cooperative Media and the New Jersey Civic Information Consortium"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#org-public-media-groundwork-project> a pred:Organisation ;
+    rdfs:label "Public Media Groundwork Project"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/public-media-groundwork-project> ;
+    pred:kind "organisation" ;
+    pred:summary "ran listening tours in Illinois, New Jersey and North Carolina"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Reinvent public media rather than merely restore it, including excluded communities"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Reinvent public media rather than merely restore it, including excluded communities."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Avoid protectionism and zero-sum thinking"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Avoid protectionism and zero-sum thinking."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Do not assume federal funding will never return; plan for it"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Do not assume federal funding will never return; plan for it."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Identify shared interests and connect state initiatives to federal action"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Identify shared interests and connect state initiatives to federal action."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-1> a pred:Prediction ;
+    rdfs:label "2027 will mark the start of a public media revival"@en ;
+    pred:kind "prediction" ;
+    pred:summary "2027 will mark the start of a public media revival."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-2> a pred:Prediction ;
+    rdfs:label "Civic media builders in the states will gain a seat at the table in post-CPB policy…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Civic media builders in the states will gain a seat at the table in post-CPB policy discussions."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-3> a pred:Prediction ;
+    rdfs:label "Public and civic media will form alliances towards a federally supported, locally rooted…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Public and civic media will form alliances towards a federally supported, locally rooted system."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim> a pred:Claim ;
+    rdfs:label "After the closure of the Corporation for Public Broadcasting, Rispoli argues the moment…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#org-civic-media-2-0>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#org-corporation-for-public-broadcasting>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#org-free-press-free-press-action>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#org-future-of-public-media-initiative>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#org-local-news-roadmap>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#org-montclair-state-university>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#org-public-media-groundwork-project> ;
+    pred:kind "claim" ;
+    pred:summary "After the closure of the Corporation for Public Broadcasting, Rispoli argues the moment calls not for restoration but for reinventing public media for a post-broadcast era. He predicts 2027 will begin a revival built on an alliance between public media and a growing civic media field, linking state funding campaigns to federal action."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-3> .
+

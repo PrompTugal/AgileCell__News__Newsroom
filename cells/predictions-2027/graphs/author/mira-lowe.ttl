@@ -1,0 +1,89 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#piece> a pred:Piece ;
+    rdfs:label "Journalism will rebuild the apprenticeship ladder"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/mira-lowe> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim>,
+        <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim-1>,
+        <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim-2>,
+        <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim-3>,
+        <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim-4>,
+        <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#recommendation-3> ;
+    pred:summary "Lowe argues that AI now completes routine tasks like archive and records searches in moments, freeing time but removing the learning those tasks once carried, such as patience, verification and news judgement. With fewer editors and coaches and rising expectations of young journalists, she predicts 2027's debate will move from whether trainees use AI to how mentorship and experience are preserved, and calls for a new apprenticeship pathway rather than a rebuilt old one. Quote: \"We don’t need to recreate the old ladder.\""@en .
+
+<https://promptugal.news/id/pred/person/mira-lowe> a pred:Person ;
+    rdfs:label "Mira Lowe"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim-1> a pred:Claim ;
+    rdfs:label "Journalists traditionally learned the craft through routine tasks that AI now speeds up"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalists traditionally learned the craft through routine tasks that AI now speeds up."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim-2> a pred:Claim ;
+    rdfs:label "Those tasks taught patience, verification and news judgement that may now be lost"@en ;
+    pred:kind "claim" ;
+    pred:summary "Those tasks taught patience, verification and news judgement that may now be lost."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim-3> a pred:Claim ;
+    rdfs:label "Newsroom restructuring has left fewer editors and coaches while expectations on young…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Newsroom restructuring has left fewer editors and coaches while expectations on young journalists rise."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim-4> a pred:Claim ;
+    rdfs:label "AI tools must be learned but do not replace professional development"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI tools must be learned but do not replace professional development."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#org-florida-a-m-university> a pred:Organisation ;
+    rdfs:label "Florida A&M University"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Author's institution."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Deliberately give young reporters time, mentorship, community experience and room to make…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Deliberately give young reporters time, mentorship, community experience and room to make mistakes."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Share responsibility between journalism schools and newsrooms via internships…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Share responsibility between journalism schools and newsrooms via internships, fellowships and entry-level roles."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Design a new apprenticeship pathway rather than recreating the old one"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Design a new apprenticeship pathway rather than recreating the old one."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#prediction-1> a pred:Prediction ;
+    rdfs:label "The debate will shift from whether emerging journalists should use AI to how their…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "The debate will shift from whether emerging journalists should use AI to how their learning and mentorship are preserved."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#prediction-2> a pred:Prediction ;
+    rdfs:label "Building a new apprenticeship ladder will be one of journalism's key challenges in 2027"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Building a new apprenticeship ladder will be one of journalism's key challenges in 2027."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim> a pred:Claim ;
+    rdfs:label "Lowe argues that AI now completes routine tasks like archive and records searches in…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#org-florida-a-m-university> ;
+    pred:kind "claim" ;
+    pred:summary "Lowe argues that AI now completes routine tasks like archive and records searches in moments, freeing time but removing the learning those tasks once carried, such as patience, verification and news judgement. With fewer editors and coaches and rising expectations of young journalists, she predicts 2027's debate will move from whether trainees use AI to how mentorship and experience are preserved, and calls for a new apprenticeship pathway rather than a rebuilt old one."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#prediction-2> .
+

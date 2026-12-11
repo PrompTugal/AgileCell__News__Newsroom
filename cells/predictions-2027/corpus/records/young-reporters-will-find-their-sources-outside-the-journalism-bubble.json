@@ -1,0 +1,87 @@
+{
+  "slug": "young-reporters-will-find-their-sources-outside-the-journalism-bubble",
+  "url": "https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/",
+  "author": {
+    "name": "Mallory Johns",
+    "id": "mallory-johns",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "president of Rewire News Group"
+  },
+  "headline": "Young reporters will find their sources outside the journalism bubble",
+  "thesis": "As AI absorbs entry-level tasks and newsrooms cut internships, travel and conferences, the apprenticeship path for young reporters is collapsing. Johns predicts early-career journalists will instead learn sourcing at issue-specific gatherings, community meetings and legislatures, and argues funders and outlets should deliberately pay for this, since trusted human source networks cannot be automated.",
+  "claims": [
+    "AI is absorbing the apprenticeship-style tasks young journalists once learned on.",
+    "Paid internships, staff jobs and travel budgets are shrinking, and unpaid work is being promoted as normal.",
+    "Journalism organisations are cancelling conferences and cutting staff as event costs rise.",
+    "Journalism conferences largely connect journalists with each other, whereas issue conferences put reporters in rooms with sources.",
+    "Building trust with sources, especially those facing legal risk, takes time and cannot be automated."
+  ],
+  "numbers": [
+    {
+      "value": "2012",
+      "measures": "year Rewire began covering reproductive health, access and justice",
+      "source": "author, unsourced",
+      "source_url": null
+    }
+  ],
+  "entities": [
+    {
+      "name": "Rewire News Group",
+      "kind": "organisation",
+      "said": "author's organisation; maintains and plans to expand a professional development fund"
+    },
+    {
+      "name": "Nieman Lab",
+      "kind": "organisation",
+      "said": "cited for reporting on conference cancellations and staff cuts"
+    },
+    {
+      "name": "William & Flora Hewlett Foundation",
+      "kind": "organisation",
+      "said": "model for convenings with fellow tracks"
+    },
+    {
+      "name": "The Cut",
+      "kind": "organisation",
+      "said": "linked for discourse on unpaid internships"
+    }
+  ],
+  "quote": "The real-life sourcing network is the part of our jobs that can't be automated.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Fund travel for early-career reporters to field and movement gatherings, not just journalism conferences.",
+    "Pair such trips with senior editors so they work as apprenticeships.",
+    "Convening organisers should create press and early-career fellow tracks."
+  ],
+  "predictions": [
+    {
+      "text": "Early-career reporters will increasingly learn sourcing at issue-specific conferences, community board meetings and legislative sessions rather than in newsrooms.",
+      "checkable": false
+    },
+    {
+      "text": "Funders and outlets that recognise this shift will begin paying for it deliberately.",
+      "checkable": false
+    },
+    {
+      "text": "Rewire News Group will expand its professional development fund .",
+      "checkable": true
+    }
+  ],
+  "tags": [
+    "education-talent",
+    "ai-in-newsroom",
+    "funding-business-model"
+  ],
+  "themes": [
+    "business-models"
+  ],
+  "evidence_strength": "anecdote",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/young-reporters-will-find-their-sources-outside-the-journalism-bubble.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

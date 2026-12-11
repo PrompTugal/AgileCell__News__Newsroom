@@ -1,0 +1,276 @@
+{
+  "id": "media-companies-move-past-storytelling-to-the-next-level-closeness",
+  "kind": "prediction",
+  "title": "Media companies move past \"storytelling\" to the next level: closeness",
+  "source_url": "https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Media companies move past \"storytelling\" to the next level: closeness",
+      "kind": "piece",
+      "summary": "Gendron argues that while brands and newsrooms have embraced storytelling, stories are no longer scarce; closeness through direct, ongoing conversation with audiences is. Creator roles and comment sections have not delivered it, but community infrastructure such as Substack Chat has, and media firms that treat audiences as peers will prove more resilient. Quote: \"While storytelling isn't scarce, closeness is.\""
+    },
+    {
+      "id": "person:nico-gendron",
+      "label": "Nico Gendron",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Gendron argues that while brands and newsrooms have embraced storytelling, stories are no…",
+      "kind": "claim",
+      "summary": "Gendron argues that while brands and newsrooms have embraced storytelling, stories are no longer scarce; closeness through direct, ongoing conversation with audiences is. Creator roles and comment sections have not delivered it, but community infrastructure such as Substack Chat has, and media firms that treat audiences as peers will prove more resilient."
+    },
+    {
+      "id": "claim-1",
+      "label": "Tom Foremski's idea that every company is a media company still holds",
+      "kind": "claim",
+      "summary": "Tom Foremski's idea that every company is a media company still holds."
+    },
+    {
+      "id": "claim-2",
+      "label": "Companies are aggressively hiring storytellers to differentiate their brands",
+      "kind": "claim",
+      "summary": "Companies are aggressively hiring storytellers to differentiate their brands."
+    },
+    {
+      "id": "claim-3",
+      "label": "Turning journalists into creators and hiring audience editors has not built real…",
+      "kind": "claim",
+      "summary": "Turning journalists into creators and hiring audience editors has not built real closeness."
+    },
+    {
+      "id": "claim-4",
+      "label": "Community infrastructure, rather than content, builds closeness",
+      "kind": "claim",
+      "summary": "Community infrastructure, rather than content, builds closeness."
+    },
+    {
+      "id": "claim-5",
+      "label": "Substack has become a major news destination with a built-in community layer",
+      "kind": "claim",
+      "summary": "Substack has become a major news destination with a built-in community layer."
+    },
+    {
+      "id": "org-substack",
+      "label": "Substack",
+      "kind": "organisation",
+      "summary": "Highly visited news destination whose Chat feature builds community."
+    },
+    {
+      "id": "org-washington-post",
+      "label": "The Washington Post",
+      "kind": "organisation",
+      "summary": "Built a TikTok audience through Dave Jorgenson."
+    },
+    {
+      "id": "org-local-news-international",
+      "label": "Local News International",
+      "kind": "organisation",
+      "summary": "Jorgenson's new company after leaving the Post."
+    },
+    {
+      "id": "org-wall-street-journal",
+      "label": "Wall Street Journal",
+      "kind": "organisation",
+      "summary": "Published a viral piece on companies hiring storytellers."
+    },
+    {
+      "id": "org-stacker",
+      "label": "Stacker",
+      "kind": "organisation",
+      "summary": "Its Noah Greenberg tracks brand storyteller hiring."
+    },
+    {
+      "id": "org-press-gazette",
+      "label": "Press Gazette",
+      "kind": "organisation",
+      "summary": "Source of Substack's traffic ranking."
+    },
+    {
+      "id": "prediction-1",
+      "label": "Closeness, not storytelling, will define the next generation of media companies",
+      "kind": "prediction",
+      "summary": "Closeness, not storytelling, will define the next generation of media companies."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Audience relationships built on community will withstand industry volatility",
+      "kind": "prediction",
+      "summary": "Audience relationships built on community will withstand industry volatility."
+    },
+    {
+      "id": "evidence-1",
+      "label": "seventh most-visited news site in the U.S.",
+      "kind": "evidence",
+      "summary": "Substack's US news site traffic ranking in October. Source: Press Gazette, as cited by Nico Gendron."
+    },
+    {
+      "id": "evidence-2",
+      "label": "around two million followers",
+      "kind": "evidence",
+      "summary": "Washington Post TikTok audience under Dave Jorgenson. Source: author, unsourced."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Invest in community infrastructure that supports ongoing conversation independent of…",
+      "kind": "recommendation",
+      "summary": "Invest in community infrastructure that supports ongoing conversation independent of publishing schedules."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Treat audiences as peers and collaborators",
+      "kind": "recommendation",
+      "summary": "Treat audiences as peers and collaborators."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:nico-gendron",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-substack",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-washington-post",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-local-news-international",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-wall-street-journal",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-stacker",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-press-gazette",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "org-press-gazette",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

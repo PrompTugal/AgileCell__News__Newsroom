@@ -1,0 +1,232 @@
+{
+  "id": "melanie-c-green",
+  "kind": "author",
+  "title": "Melanie C. Green: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "label": "The backlash against AI slop is just getting started",
+      "kind": "piece",
+      "summary": "Green makes two predictions: public backlash against low-quality AI content will persist even as the technology improves, creating demand for authentic, community-building local journalism; and journalism, higher education and funders will form new partnerships supporting local reporting and young people. Both rest on people's enduring need for human connection and meaning. Quote: \"Even amid the tidal wave of AI-generated content, people still value the human element.\""
+    },
+    {
+      "id": "person:melanie-c-green",
+      "label": "Melanie C. Green",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "the-backlash-against-ai-slop-is-just-getting-started/claim",
+      "label": "Green makes two predictions: public backlash against low-quality AI content will persist…",
+      "kind": "claim",
+      "summary": "Green makes two predictions: public backlash against low-quality AI content will persist even as the technology improves, creating demand for authentic, community-building local journalism; and journalism, higher education and funders will form new partnerships supporting local reporting and young people. Both rest on people's enduring need for human connection and meaning."
+    },
+    {
+      "id": "the-backlash-against-ai-slop-is-just-getting-started/claim-1",
+      "label": "Tech companies push AI into products regardless of user demand",
+      "kind": "claim",
+      "summary": "Tech companies push AI into products regardless of user demand."
+    },
+    {
+      "id": "the-backlash-against-ai-slop-is-just-getting-started/claim-2",
+      "label": "People still value the human element amid AI-generated content",
+      "kind": "claim",
+      "summary": "People still value the human element amid AI-generated content."
+    },
+    {
+      "id": "the-backlash-against-ai-slop-is-just-getting-started/claim-3",
+      "label": "Universities and others are challenging tech companies' control of AI and building…",
+      "kind": "claim",
+      "summary": "Universities and others are challenging tech companies' control of AI and building misinformation detection tools."
+    },
+    {
+      "id": "the-backlash-against-ai-slop-is-just-getting-started/claim-4",
+      "label": "Current college and newsroom partnerships depend on unpaid faculty effort and a few…",
+      "kind": "claim",
+      "summary": "Current college and newsroom partnerships depend on unpaid faculty effort and a few dedicated individuals."
+    },
+    {
+      "id": "the-backlash-against-ai-slop-is-just-getting-started/org-university-at-buffalo",
+      "label": "University at Buffalo",
+      "kind": "organisation",
+      "summary": "Author's institution; its Department of AI and Society studies AI's social effects."
+    },
+    {
+      "id": "the-backlash-against-ai-slop-is-just-getting-started/org-wired",
+      "label": "Wired",
+      "kind": "organisation",
+      "summary": "Linked story on young people who do not think AI is cool."
+    },
+    {
+      "id": "the-backlash-against-ai-slop-is-just-getting-started/org-congress",
+      "label": "Congress",
+      "kind": "organisation",
+      "summary": "Predicted to consider funding local journalism."
+    },
+    {
+      "id": "the-backlash-against-ai-slop-is-just-getting-started/prediction-1",
+      "label": "Backlash against AI slop will continue even as AI improves",
+      "kind": "prediction",
+      "summary": "Backlash against AI slop will continue even as AI improves."
+    },
+    {
+      "id": "the-backlash-against-ai-slop-is-just-getting-started/prediction-2",
+      "label": "The incoming Congress may fund local journalism as a public good, with states following ",
+      "kind": "prediction",
+      "summary": "The incoming Congress may fund local journalism as a public good, with states following  (checkable)."
+    },
+    {
+      "id": "the-backlash-against-ai-slop-is-just-getting-started/prediction-3",
+      "label": "Journalism, higher education and funders will create new partnerships supporting local…",
+      "kind": "prediction",
+      "summary": "Journalism, higher education and funders will create new partnerships supporting local reporting."
+    },
+    {
+      "id": "the-backlash-against-ai-slop-is-just-getting-started/recommendation-1",
+      "label": "Local journalism should meet demand for authenticity by building community",
+      "kind": "recommendation",
+      "summary": "Local journalism should meet demand for authenticity by building community."
+    },
+    {
+      "id": "the-backlash-against-ai-slop-is-just-getting-started/recommendation-2",
+      "label": "Journalists should help shape debates over AI limits, including data centres",
+      "kind": "recommendation",
+      "summary": "Journalists should help shape debates over AI limits, including data centres."
+    },
+    {
+      "id": "the-backlash-against-ai-slop-is-just-getting-started/recommendation-3",
+      "label": "Rethink college and newsroom collaboration on a sustainable footing, including covering…",
+      "kind": "recommendation",
+      "summary": "Rethink college and newsroom collaboration on a sustainable footing, including covering campus work."
+    }
+  ],
+  "edges": [
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "to": "person:melanie-c-green",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/claim",
+      "rel": "states"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/claim-1",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/claim-2",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/claim-3",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/claim-4",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/claim",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/org-university-at-buffalo",
+      "rel": "cites"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/claim",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/org-wired",
+      "rel": "cites"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/claim",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/org-congress",
+      "rel": "cites"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/claim",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/claim",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/claim",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/recommendation-1",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/recommendation-2",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/recommendation-3",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/claim",
+      "rel": "answers"
+    }
+  ]
+}

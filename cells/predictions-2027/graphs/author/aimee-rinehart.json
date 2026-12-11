@@ -3,13 +3,13 @@
   "kind": "author",
   "title": "Aimee Rinehart: predictions for 2027",
   "source_url": "https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
-      "label": "Aimee Rinehart: prediction for 2027",
+      "label": "Newsrooms will choose open AI models that do less",
       "kind": "piece",
-      "summary": "Newsrooms will choose open, smaller AI models that do less but run locally and cost less. Quote: \"your information never has to leave the building\""
+      "summary": "Rinehart predicts that by 2027 even small newsrooms will test open-source models, some running them locally, driven chiefly by cost pressure from finance departments. Narrower, customised models stabilise output and spending, keep data in-house and avoid vendor lock-in, and newsrooms are already favouring tools with fewer, approved functions. Quote: \"If you’re running a model locally, your information never has to leave the building.\""
     },
     {
       "id": "person:aimee-rinehart",
@@ -19,33 +19,141 @@
     },
     {
       "id": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
-      "label": "Newsrooms will choose open, smaller AI models that do less but run locally and cost less",
+      "label": "Rinehart predicts that by 2027 even small newsrooms will test open-source models, some…",
       "kind": "claim",
-      "summary": "Newsrooms will choose open, smaller AI models that do less but run locally and cost less."
+      "summary": "Rinehart predicts that by 2027 even small newsrooms will test open-source models, some running them locally, driven chiefly by cost pressure from finance departments. Narrower, customised models stabilise output and spending, keep data in-house and avoid vendor lock-in, and newsrooms are already favouring tools with fewer, approved functions."
     },
     {
-      "id": "newsrooms-will-choose-open-ai-models-that-do-less/prod-ollama",
-      "label": "Ollama",
-      "kind": "product",
-      "summary": "local model runner"
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/claim-1",
+      "label": "Rising enterprise seat and server costs are a frequent concern among newsroom AI…",
+      "kind": "claim",
+      "summary": "Rising enterprise seat and server costs are a frequent concern among newsroom AI practitioners."
     },
     {
-      "id": "newsrooms-will-choose-open-ai-models-that-do-less/prod-librechat",
-      "label": "LibreChat",
-      "kind": "product",
-      "summary": "open chat interface"
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/claim-2",
+      "label": "Using oversized models for straightforward tasks wastes money; smaller models can be far…",
+      "kind": "claim",
+      "summary": "Using oversized models for straightforward tasks wastes money; smaller models can be far cheaper."
     },
     {
-      "id": "newsrooms-will-choose-open-ai-models-that-do-less/prod-obsidian",
-      "label": "Obsidian",
-      "kind": "product",
-      "summary": "used with MCP"
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/claim-3",
+      "label": "Local models keep data in-house, stabilise output and avoid vendor lock-in and unexpected…",
+      "kind": "claim",
+      "summary": "Local models keep data in-house, stabilise output and avoid vendor lock-in and unexpected features."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/claim-4",
+      "label": "The AP moved to narrower photo software and the New York Times warned photographers about…",
+      "kind": "claim",
+      "summary": "The AP moved to narrower photo software and the New York Times warned photographers about AI features in Photoshop."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/claim-5",
+      "label": "Open-source tools such as Ollama and LibreChat are available to any newsroom",
+      "kind": "claim",
+      "summary": "Open-source tools such as Ollama and LibreChat are available to any newsroom."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/org-new-york-times",
+      "label": "The New York Times",
+      "kind": "organisation",
+      "summary": "AI editor reported overspending on large models; built News Agent on LibreChat; warned photographers about Photoshop AI."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/org-associated-press",
+      "label": "Associated Press",
+      "kind": "organisation",
+      "summary": "Moved its photo department to Capture One with limited approved functions."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/org-adobe",
+      "label": "Adobe",
+      "kind": "organisation",
+      "summary": "Photoshop update with AI features flagged by the NYT."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/org-ollama-librechat-obsidian",
+      "label": "Ollama, LibreChat, Obsidian",
+      "kind": "organisation",
+      "summary": "Tools recommended for local models, chat interfaces and data portability."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/org-thomson-reuters",
+      "label": "Thomson Reuters",
+      "kind": "organisation",
+      "summary": "Model recommended for local testing, free for non-commercial use."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/org-frontier-collective-humans-in-the-loop",
+      "label": "Frontier Collective / Humans in the Loop",
+      "kind": "organisation",
+      "summary": "Author's organisation and community."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/prediction-1",
+      "label": "By 2027 even small newsrooms will test open-source models, some running them locally ",
+      "kind": "prediction",
+      "summary": "By 2027 even small newsrooms will test open-source models, some running them locally  (checkable)."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/prediction-2",
+      "label": "Finance departments will drive the shift to smaller models",
+      "kind": "prediction",
+      "summary": "Finance departments will drive the shift to smaller models."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/prediction-3",
+      "label": "Newsrooms will demand accountability from AI over what or who their source is",
+      "kind": "prediction",
+      "summary": "Newsrooms will demand accountability from AI over what or who their source is."
     },
     {
       "id": "newsrooms-will-choose-open-ai-models-that-do-less/evidence-1",
-      "label": "10x cheaper",
+      "label": "10 times cheaper",
       "kind": "evidence",
-      "summary": "Cost of a mini model relative to a larger one. Source: not named in the digest, as cited by Aimee Rinehart."
+      "summary": "Cost of a mini model compared with a large one. Source: Dylan Freeman, New York Times, at NICAR, as cited by Aimee Rinehart."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/evidence-2",
+      "label": "thousands of dollars",
+      "kind": "evidence",
+      "summary": "Overspend on projects using an oversized model. Source: Dylan Freeman, New York Times, at NICAR, as cited by Aimee Rinehart."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/evidence-3",
+      "label": "about 300",
+      "kind": "evidence",
+      "summary": "Members of the Humans in the Loop community. Source: author, unsourced."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/evidence-4",
+      "label": "32 GB",
+      "kind": "evidence",
+      "summary": "Recommended computer memory for running local models. Source: author, unsourced."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/recommendation-1",
+      "label": "Build data portability, for example an Obsidian vault connected through MCP",
+      "kind": "recommendation",
+      "summary": "Build data portability, for example an Obsidian vault connected through MCP."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/recommendation-2",
+      "label": "Try running models locally with Ollama on a machine with ample memory",
+      "kind": "recommendation",
+      "summary": "Try running models locally with Ollama on a machine with ample memory."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/recommendation-3",
+      "label": "Explore open-source chat interfaces such as LibreChat",
+      "kind": "recommendation",
+      "summary": "Explore open-source chat interfaces such as LibreChat."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/recommendation-4",
+      "label": "Match model size to the task rather than using one giant model for everything",
+      "kind": "recommendation",
+      "summary": "Match model size to the task rather than using one giant model for everything."
     }
   ],
   "edges": [
@@ -60,24 +168,184 @@
       "rel": "states"
     },
     {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/claim-1",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/claim-2",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/claim-3",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/claim-4",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/claim-5",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "rel": "supports"
+    },
+    {
       "from": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
-      "to": "newsrooms-will-choose-open-ai-models-that-do-less/prod-ollama",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/org-new-york-times",
       "rel": "cites"
     },
     {
       "from": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
-      "to": "newsrooms-will-choose-open-ai-models-that-do-less/prod-librechat",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/org-associated-press",
       "rel": "cites"
     },
     {
       "from": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
-      "to": "newsrooms-will-choose-open-ai-models-that-do-less/prod-obsidian",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/org-adobe",
       "rel": "cites"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/org-ollama-librechat-obsidian",
+      "rel": "cites"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/org-thomson-reuters",
+      "rel": "cites"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/org-frontier-collective-humans-in-the-loop",
+      "rel": "cites"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/prediction-3",
+      "rel": "supports"
     },
     {
       "from": "newsrooms-will-choose-open-ai-models-that-do-less/evidence-1",
       "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
       "rel": "supports"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/evidence-1",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/org-new-york-times",
+      "rel": "cites"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/evidence-2",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/evidence-2",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/org-new-york-times",
+      "rel": "cites"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/evidence-3",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/evidence-4",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/recommendation-1",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/recommendation-2",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/recommendation-3",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/recommendation-4",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "rel": "answers"
     }
   ]
 }

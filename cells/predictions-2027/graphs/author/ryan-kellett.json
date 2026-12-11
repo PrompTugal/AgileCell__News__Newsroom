@@ -2,14 +2,14 @@
   "id": "ryan-kellett",
   "kind": "author",
   "title": "Ryan Kellett: predictions for 2027",
-  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "source_url": "https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/",
+  "built_from": "extracted",
   "nodes": [
     {
-      "id": "tbc-kellett/piece",
-      "label": "Ryan Kellett: prediction for 2027",
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "label": "Publishers build a creator army to defend their subs business",
       "kind": "piece",
-      "summary": "Publishers will build armies of creators on revenue shares."
+      "summary": "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition. Quote: \"The reality is that the days of free attention are waning\""
     },
     {
       "id": "person:ryan-kellett",
@@ -18,44 +18,308 @@
       "summary": "Author of the piece."
     },
     {
-      "id": "tbc-kellett/claim",
-      "label": "Publishers will build armies of creators on revenue shares",
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "label": "Kellett argues that as free attention wanes, publishers should borrow from consumer…",
       "kind": "claim",
-      "summary": "Publishers will build armies of creators on revenue shares."
+      "summary": "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition."
     },
     {
-      "id": "tbc-kellett/org-unilever",
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/claim-1",
+      "label": "Free attention is disappearing even for news sites that once had plenty",
+      "kind": "claim",
+      "summary": "Free attention is disappearing even for news sites that once had plenty."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/claim-2",
+      "label": "Many smaller creator accounts can reach audiences more effectively than a few big…",
+      "kind": "claim",
+      "summary": "Many smaller creator accounts can reach audiences more effectively than a few big influencers."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/claim-3",
+      "label": "Revenue sharing is what moves marketing teams from tests to full-scale creator programmes",
+      "kind": "claim",
+      "summary": "Revenue sharing is what moves marketing teams from tests to full-scale creator programmes."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/claim-4",
+      "label": "Clear, automated compensation rules let creators work freely within boundaries",
+      "kind": "claim",
+      "summary": "Clear, automated compensation rules let creators work freely within boundaries."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/claim-5",
+      "label": "Audiences accept sponsored messages when creators lend credibility authentically",
+      "kind": "claim",
+      "summary": "Audiences accept sponsored messages when creators lend credibility authentically."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/claim-6",
+      "label": "Subscription work has focused on acquisition and neglected retention",
+      "kind": "claim",
+      "summary": "Subscription work has focused on acquisition and neglected retention."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/org-unilever",
       "label": "Unilever",
       "kind": "organisation",
-      "summary": "pays creators a 15% share"
+      "summary": "Model for a large, revenue-sharing creator network."
     },
     {
-      "id": "tbc-kellett/evidence-1",
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/org-wispr-flow",
+      "label": "Wispr Flow",
+      "kind": "organisation",
+      "summary": "Startup whose creator affiliate programme is a published case study."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/org-washington-post",
+      "label": "The Washington Post",
+      "kind": "organisation",
+      "summary": "Created a Washington Post Creator division; author previously worked on its subscriptions."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/org-guardian-and-bbc",
+      "label": "The Guardian and BBC",
+      "kind": "organisation",
+      "summary": "Non-news studio arms are early sources of creator efforts."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/org-wall-street-journal-and-propublica",
+      "label": "The Wall Street Journal and ProPublica",
+      "kind": "organisation",
+      "summary": "Imagined as candidates to scale subscription affiliate programmes."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/org-independent-journalism-atlas",
+      "label": "Independent Journalism Atlas",
+      "kind": "organisation",
+      "summary": "Author's organisation helping publishers find creators."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/prediction-1",
+      "label": "Leading publishers will build creator affiliate programmes first, often from non-news…",
+      "kind": "prediction",
+      "summary": "Leading publishers will build creator affiliate programmes first, often from non-news divisions."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/evidence-1",
+      "label": "over 500,000",
+      "kind": "evidence",
+      "summary": "Creators in Unilever's network. Source: Adweek, as cited by Ryan Kellett."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/evidence-2",
       "label": "15%",
       "kind": "evidence",
-      "summary": "Revenue share Unilever pays. Source: not named in the digest, as cited by Ryan Kellett."
+      "summary": "Share of sales paid to creators in one Unilever programme. Source: Digiday, as cited by Ryan Kellett."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/evidence-3",
+      "label": "500-600 per month",
+      "kind": "evidence",
+      "summary": "Paid ads produced by Wispr Flow's 50-creator group. Source: Sundae Collective, as cited by Ryan Kellett."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/evidence-4",
+      "label": "7%",
+      "kind": "evidence",
+      "summary": "Share paid back to creators in the Wispr Flow programme. Source: Sundae Collective, as cited by Ryan Kellett."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/recommendation-1",
+      "label": "Recruit large numbers of everyday, trusted creators rather than a few big names",
+      "kind": "recommendation",
+      "summary": "Recruit large numbers of everyday, trusted creators rather than a few big names."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/recommendation-2",
+      "label": "Use revenue-sharing with clear, automated rules",
+      "kind": "recommendation",
+      "summary": "Use revenue-sharing with clear, automated rules."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/recommendation-3",
+      "label": "Make programmes cut across internal teams",
+      "kind": "recommendation",
+      "summary": "Make programmes cut across internal teams."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/recommendation-4",
+      "label": "Use creators, including loyal subscribers as affiliates, to support retention before…",
+      "kind": "recommendation",
+      "summary": "Use creators, including loyal subscribers as affiliates, to support retention before acquisition."
     }
   ],
   "edges": [
     {
-      "from": "tbc-kellett/piece",
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
       "to": "person:ryan-kellett",
       "rel": "authored-by"
     },
     {
-      "from": "tbc-kellett/piece",
-      "to": "tbc-kellett/claim",
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
       "rel": "states"
     },
     {
-      "from": "tbc-kellett/claim",
-      "to": "tbc-kellett/org-unilever",
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/claim-1",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/claim-2",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/claim-3",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/claim-4",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/claim-5",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim-6",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/claim-6",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/org-unilever",
       "rel": "cites"
     },
     {
-      "from": "tbc-kellett/evidence-1",
-      "to": "tbc-kellett/claim",
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/org-wispr-flow",
+      "rel": "cites"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/org-washington-post",
+      "rel": "cites"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/org-guardian-and-bbc",
+      "rel": "cites"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/org-wall-street-journal-and-propublica",
+      "rel": "cites"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/org-independent-journalism-atlas",
+      "rel": "cites"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/prediction-1",
       "rel": "supports"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/evidence-1",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/evidence-2",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/evidence-3",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/evidence-4",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/recommendation-1",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/recommendation-2",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/recommendation-3",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/recommendation-4",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
+      "rel": "answers"
     }
   ]
 }

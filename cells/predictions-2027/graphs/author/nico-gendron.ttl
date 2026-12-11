@@ -1,0 +1,132 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#evidence-1> a pred:Evidence ;
+    rdfs:label "seventh most-visited news site in the U.S."@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#org-press-gazette> ;
+    pred:kind "evidence" ;
+    pred:summary "Substack's US news site traffic ranking in October. Source: Press Gazette, as cited by Nico Gendron."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim> .
+
+<https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#evidence-2> a pred:Evidence ;
+    rdfs:label "around two million followers"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Washington Post TikTok audience under Dave Jorgenson. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim> .
+
+<https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#piece> a pred:Piece ;
+    rdfs:label "Media companies move past \"storytelling\" to the next level: closeness"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/nico-gendron> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim>,
+        <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim-1>,
+        <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim-2>,
+        <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim-3>,
+        <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim-4>,
+        <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim-5>,
+        <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#recommendation-2> ;
+    pred:summary "Gendron argues that while brands and newsrooms have embraced storytelling, stories are no longer scarce; closeness through direct, ongoing conversation with audiences is. Creator roles and comment sections have not delivered it, but community infrastructure such as Substack Chat has, and media firms that treat audiences as peers will prove more resilient. Quote: \"While storytelling isn't scarce, closeness is.\""@en .
+
+<https://promptugal.news/id/pred/person/nico-gendron> a pred:Person ;
+    rdfs:label "Nico Gendron"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim-1> a pred:Claim ;
+    rdfs:label "Tom Foremski's idea that every company is a media company still holds"@en ;
+    pred:kind "claim" ;
+    pred:summary "Tom Foremski's idea that every company is a media company still holds."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim> .
+
+<https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim-2> a pred:Claim ;
+    rdfs:label "Companies are aggressively hiring storytellers to differentiate their brands"@en ;
+    pred:kind "claim" ;
+    pred:summary "Companies are aggressively hiring storytellers to differentiate their brands."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim> .
+
+<https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim-3> a pred:Claim ;
+    rdfs:label "Turning journalists into creators and hiring audience editors has not built real…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Turning journalists into creators and hiring audience editors has not built real closeness."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim> .
+
+<https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim-4> a pred:Claim ;
+    rdfs:label "Community infrastructure, rather than content, builds closeness"@en ;
+    pred:kind "claim" ;
+    pred:summary "Community infrastructure, rather than content, builds closeness."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim> .
+
+<https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim-5> a pred:Claim ;
+    rdfs:label "Substack has become a major news destination with a built-in community layer"@en ;
+    pred:kind "claim" ;
+    pred:summary "Substack has become a major news destination with a built-in community layer."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim> .
+
+<https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#org-local-news-international> a pred:Organisation ;
+    rdfs:label "Local News International"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Jorgenson's new company after leaving the Post."@en .
+
+<https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#org-stacker> a pred:Organisation ;
+    rdfs:label "Stacker"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Its Noah Greenberg tracks brand storyteller hiring."@en .
+
+<https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#org-substack> a pred:Organisation ;
+    rdfs:label "Substack"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Highly visited news destination whose Chat feature builds community."@en .
+
+<https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#org-wall-street-journal> a pred:Organisation ;
+    rdfs:label "Wall Street Journal"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Published a viral piece on companies hiring storytellers."@en .
+
+<https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#org-washington-post> a pred:Organisation ;
+    rdfs:label "The Washington Post"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Built a TikTok audience through Dave Jorgenson."@en .
+
+<https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Invest in community infrastructure that supports ongoing conversation independent of…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Invest in community infrastructure that supports ongoing conversation independent of publishing schedules."@en .
+
+<https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Treat audiences as peers and collaborators"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Treat audiences as peers and collaborators."@en .
+
+<https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#org-press-gazette> a pred:Organisation ;
+    rdfs:label "Press Gazette"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Source of Substack's traffic ranking."@en .
+
+<https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#prediction-1> a pred:Prediction ;
+    rdfs:label "Closeness, not storytelling, will define the next generation of media companies"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Closeness, not storytelling, will define the next generation of media companies."@en .
+
+<https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#prediction-2> a pred:Prediction ;
+    rdfs:label "Audience relationships built on community will withstand industry volatility"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Audience relationships built on community will withstand industry volatility."@en .
+
+<https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim> a pred:Claim ;
+    rdfs:label "Gendron argues that while brands and newsrooms have embraced storytelling, stories are no…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#org-local-news-international>,
+        <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#org-press-gazette>,
+        <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#org-stacker>,
+        <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#org-substack>,
+        <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#org-wall-street-journal>,
+        <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#org-washington-post> ;
+    pred:kind "claim" ;
+    pred:summary "Gendron argues that while brands and newsrooms have embraced storytelling, stories are no longer scarce; closeness through direct, ongoing conversation with audiences is. Creator roles and comment sections have not delivered it, but community infrastructure such as Substack Chat has, and media firms that treat audiences as peers will prove more resilient."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#prediction-2> .
+

@@ -1,0 +1,149 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#piece> a pred:Piece ;
+    rdfs:label "Local news funding builds learning in"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/joshua-p-darr> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim>,
+        <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim-1>,
+        <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim-2>,
+        <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim-3>,
+        <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim-4>,
+        <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-4>,
+        <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-5>,
+        <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-6> ;
+    pred:summary "Darr argues that local news produces wide civic benefits, from crowdfunding success to lower loneliness and fairer mortgage lending, that clicks and pageviews cannot capture. As funders and policymakers increasingly treat local news as civic infrastructure, they will want evidence of civic return. He urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms. Quote: \"Randomization, when feasible, is the gold standard.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/> .
+
+<https://promptugal.news/id/pred/person/joshua-p-darr> a pred:Person ;
+    rdfs:label "Joshua P. Darr"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim-1> a pred:Claim ;
+    rdfs:label "Research links stronger local news to outcomes such as crowdfunding success, reduced…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Research links stronger local news to outcomes such as crowdfunding success, reduced loneliness and more equitable lending."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim> .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim-2> a pred:Claim ;
+    rdfs:label "Supporters increasingly frame local news as civic infrastructure"@en ;
+    pred:kind "claim" ;
+    pred:summary "Supporters increasingly frame local news as civic infrastructure."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim> .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim-3> a pred:Claim ;
+    rdfs:label "Advertising metrics like pageviews fail to capture these wider benefits and will matter…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Advertising metrics like pageviews fail to capture these wider benefits and will matter less."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim> .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim-4> a pred:Claim ;
+    rdfs:label "Academic research gives newsrooms little practical guidance on demonstrating their…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Academic research gives newsrooms little practical guidance on demonstrating their contribution."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim> .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#org-knight-foundation> a pred:Organisation ;
+    rdfs:label "Knight Foundation"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/knight-foundation> ;
+    pred:kind "organisation" ;
+    pred:summary "Former president Alberto Ibargüen cited as framing journalism as civic infrastructure."@en .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#org-local-news-research-hub> a pred:Organisation ;
+    rdfs:label "Local News Research Hub"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/local-news-research-hub> ;
+    pred:kind "organisation" ;
+    pred:summary "Source of academic research on local news."@en .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#org-local-next-lab-syracuse-university> a pred:Organisation ;
+    rdfs:label "Local NExT Lab, Syracuse University"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/local-next-lab-syracuse-university> ;
+    pred:kind "organisation" ;
+    pred:summary "Author's affiliations."@en .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#org-press-forward> a pred:Organisation ;
+    rdfs:label "Press Forward"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/press-forward> ;
+    pred:kind "organisation" ;
+    pred:summary "Its impact report calls local news essential civic infrastructure."@en .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#org-state-of-california> a pred:Organisation ;
+    rdfs:label "State of California"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/state-of-california> ;
+    pred:kind "organisation" ;
+    pred:summary "A 2026 state law strengthening local journalism is cited as a model for statewide measurement."@en .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Plan and budget research design before distributing funds"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Plan and budget research design before distributing funds."@en .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Use staggered rollouts and pre-specified comparison communities; randomise where feasible"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Use staggered rollouts and pre-specified comparison communities; randomise where feasible."@en .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Use AI tools to collect, clean and structure data"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Use AI tools to collect, clean and structure data."@en .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Borrow outcome measures from academic research"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Borrow outcome measures from academic research."@en .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-5> a pred:Recommendation ;
+    rdfs:label "Measure collectively across networks or via statewide policy such as California's 2026…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Measure collectively across networks or via statewide policy such as California's 2026 law."@en .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-6> a pred:Recommendation ;
+    rdfs:label "Have newsrooms report output metrics like volume of original local content and government…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Have newsrooms report output metrics like volume of original local content and government coverage."@en .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#prediction-1> a pred:Prediction ;
+    rdfs:label "Researchers will start working out how to measure local news impact without burdening…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Researchers will start working out how to measure local news impact without burdening newsrooms."@en .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#prediction-2> a pred:Prediction ;
+    rdfs:label "Funders and policymakers will expect evidence of civic returns rather than anecdotes"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Funders and policymakers will expect evidence of civic returns rather than anecdotes."@en .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#prediction-3> a pred:Prediction ;
+    rdfs:label "2027 offers an opportunity to build a realistic evaluation framework linking newsroom…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "2027 offers an opportunity to build a realistic evaluation framework linking newsroom work to research."@en .
+
+<https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim> a pred:Claim ;
+    rdfs:label "Darr argues that local news produces wide civic benefits, from crowdfunding success to…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#org-knight-foundation>,
+        <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#org-local-news-research-hub>,
+        <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#org-local-next-lab-syracuse-university>,
+        <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#org-press-forward>,
+        <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#org-state-of-california> ;
+    pred:kind "claim" ;
+    pred:summary "Darr argues that local news produces wide civic benefits, from crowdfunding success to lower loneliness and fairer mortgage lending, that clicks and pageviews cannot capture. As funders and policymakers increasingly treat local news as civic infrastructure, they will want evidence of civic return. He urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#prediction-3> .
+

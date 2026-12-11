@@ -1,101 +1,96 @@
 # Predictions for Journalism 2027: corpus index
 
-Source: <https://www.niemanlab.org/collection/predictions-2027/>. Built 2026-12-11T19:34:03Z. 89 records.
+Source: <https://www.niemanlab.org/collection/predictions-2027/>. Built 2026-12-11T19:41:08Z. 84 records.
 
-**89 of 89 records are unverified.** Unverified records were seeded from the lead's first-pass digest of 11 December 2026, not from the article pages. Treat their theses, figures and quotes as leads to check, not as fact, until the cell has read each page.
+Records are built from the lead's per-page extracts (fetched 11 December 2026), one per piece. Theses, claims and recommendations are paraphrase. Quotes are as extracted (near-verbatim, 20 words or fewer) and are used only with a link to the original. Figures the page does not link carry the label `author, unsourced`. Status `fact-checked` means the quote and figures were checked again.
 
-70 records have a placeholder slug (`tbc-...`) because the digest gave no slug; their links point to the collection page until the article is found.
+Pieces listed on the collection page but not yet extracted: 19 (see `pending.json`).
 
-Status counts: unverified-digest: 89.
+Status counts: extracted: 84.
 
 | Author | Organisation | Theme | Piece | Verification |
 | --- | --- | --- | --- | --- |
-| Adair | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Yinka Adegoke | Semafor | Provenance and proof of human | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Sumi Aggarwal | not stated | AI must pay | [dear-google-can-we-talk](https://www.niemanlab.org/2026/12/dear-google-can-we-talk/) | unverified-digest |
-| Allison | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Anika Anand | not stated | Business models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Dale Anglin | Press Forward | Business models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Julia Angwin | not stated | Provenance and proof of human | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Meredith Artley | not stated | Business models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Charlie Beckett | LSE JournalismAI | Agents as readers | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Danielle Belton | not stated | Business models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Alexandra Borchardt | not stated | AI must pay | [cooperation-is-the-new-competition](https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/) | unverified-digest |
-| Tracy Brown | not stated | Business models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Chan | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Chittal | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Gina Chua | Tow-Knight/Semafor | Agents as readers | [the-year-ai-upends-the-natural-order](https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/) | unverified-digest |
-| Darr | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Deutsch | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Donohue | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Annemarie Dooling | not stated | Sceptics and going offline | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Felix | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Gendron | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Rachel Glickhouse | not stated | Sceptics and going offline | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Melanie Green | not stated | Sceptics and going offline | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Stale Grut | Fritt Ord | Builders and open models | [journalism-escapes-the-ai-subsidy-trap](https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/) | unverified-digest |
-| M. Scott Havens | Dow Jones | Agents as readers | [subscriptions-in-a-world-of-agents](https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/) | unverified-digest |
-| Headlee | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Burt Herman | Hacks/Hackers | Builders and open models | [now-we-will-all-build](https://www.niemanlab.org/2026/12/now-we-will-all-build/) | unverified-digest |
-| Kerri Hoffman | not stated | Business models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Holcomb | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Nina Ignaczak | Planet Detroit | Builders and open models | [local-news-learns-to-finish-the-job](https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/) | unverified-digest |
-| Johns | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Johnson | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Gretel Kahn | Reuters Institute | Provenance and proof of human | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Matt Karolian | Boston Globe | AI must pay | [own-the-immaculate-bit](https://www.niemanlab.org/2026/12/own-the-immaculate-bit/) | unverified-digest |
-| Ryan Kellett | not stated | Business models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Liz Kelly Nelson | not stated | Provenance and proof of human | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Sipho Kings | The Continent | Sceptics and going offline | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Scott Klein | Envoy | AI must pay | [another-ai-future-is-possible](https://www.niemanlab.org/2026/12/another-ai-future-is-possible/) | unverified-digest |
-| Lance Knobel | not stated | Business models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Lior Kodner | Haaretz | Business models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Emi Kolawole | not stated | Builders and open models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Chris Krewson | LION | Business models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Ernest Kung | AP | Sceptics and going offline | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Robin Kwong | not stated | Agents as readers | [newsroom-ai-agents-should-help-people-talk-about-the-news](https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/) | unverified-digest |
-| Ladd | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Rachel Lobdell | not stated | Provenance and proof of human | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Lowe | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Christiaan Mader | not stated | Sceptics and going offline | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Joy Mayer | not stated | Provenance and proof of human | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Bernadette Meehan | Wikimedia | AI must pay | [stronger-together-with-a-people-first-internet](https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/) | unverified-digest |
-| Swapneel Mehta | SimPPL | Agents as readers | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Sam Mintz | not stated | Provenance and proof of human | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Karina Montoya | Open Markets | AI must pay | [news-orgs-steer-ai-development-away-from-big-techs-capture](https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/) | unverified-digest |
-| Moritz | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Kate Myers | not stated | Builders and open models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Nadler | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Amalie Nash | Knight | Business models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Duy Nguyen | NYT | Builders and open models | [ai-isnt-just-a-tool-its-a-team-sport](https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/) | unverified-digest |
-| Nuzum | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Pete Pachal | not stated | AI must pay | [publishers-will-start-seeing-bots-as-customers](https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/) | unverified-digest |
-| Pressman | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Rajagopalan | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Jon Ralston | not stated | Provenance and proof of human | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Ole Reissmann | Spiegel | Agents as readers | [reality-bites](https://www.niemanlab.org/2026/12/reality-bites/) | unverified-digest |
-| Aimee Rinehart | not stated | Builders and open models | [newsrooms-will-choose-open-ai-models-that-do-less](https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/) | unverified-digest |
-| Mike Rispoli | not stated | Business models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Cindy Royal | not stated | Builders and open models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Annie Rudd | not stated | Provenance and proof of human | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Karen Rundlet | not stated | Business models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Larry Ryckman | not stated | Sceptics and going offline | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| James Salanga | The Objective | Sceptics and going offline | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Schneider | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Dmitry Shishkin | not stated | Builders and open models | [newsrooms-will-plan-tools-the-way-they-plan-content](https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/) | unverified-digest |
-| Smith Galer | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Emily Sweeney | not stated | Sceptics and going offline | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Tofel | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Benjamin Toff | not stated | Sceptics and going offline | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Jaemark Tordecilla | not stated | Builders and open models | [the-builder-journalist-is-the-new-creator-journalist](https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/) | unverified-digest |
-| Daniel Trielli | not stated | Agents as readers | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Truong | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Julia Turner / Julia Wick | L.A. Material | Business models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Usher | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Sonali Verma | INMA | AI must pay | [news-organizations-will-finally-understand-the-value-of-what-they-produce](https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/) | unverified-digest |
-| Tristan Werkmeister | not stated | Provenance and proof of human | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Madeleine White | not stated | Business models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Ashley Woods Branch | Planet Detroit | Builders and open models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Lilly Workneh | not stated | Business models | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Zamora | not stated | The rest | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
-| Ariel Zirulnick | The Bell | Agents as readers | [slug to be confirmed](https://www.niemanlab.org/collection/predictions-2027/) | unverified-digest |
+| Yinka Adegoke | not stated | Provenance and proof of human | [Make another bet on visual journalism](https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/) | extracted |
+| Sumi Aggarwal | not stated | AI must pay | [Dear Google: Can we talk?](https://www.niemanlab.org/2026/12/dear-google-can-we-talk/) | extracted |
+| Simon Allison | not stated | Provenance and proof of human | [We can't keep trying to reach audiences where they are](https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/) | extracted |
+| Anika Anand | not stated | Business models, Provenance and proof of human | [Civic media becomes a field of its own](https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/) | extracted |
+| Dale R. Anglin | not stated | Business models | [Local news funding goes…local](https://www.niemanlab.org/2026/12/local-news-funding-goes-local/) | extracted |
+| Julia Angwin | not stated | Provenance and proof of human | [Creators will write their own rules](https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/) | extracted |
+| Meredith Artley | not stated | Business models, Provenance and proof of human | [A year of scrappy innovations and experiments](https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/) | extracted |
+| Charlie Beckett | not stated | Agents as readers, Sceptics and going offline | [The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it](https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/) | extracted |
+| Danielle C. Belton | not stated | AI must pay, Builders and open models, Business models | [Social media is in the media business, so why isn't the media in the social media business?](https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/) | extracted |
+| Alexandra Borchardt | not stated | Agents as readers, AI must pay, Builders and open models | [Cooperation is the new competition](https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/) | extracted |
+| Tracy L. Brown | not stated | Business models | [Journalism exits the safe zone](https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/) | extracted |
+| Julia B. Chan | not stated | Business models | [Something wild needs to happen](https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/) | extracted |
+| Nisha Chittal | not stated | The rest | [News orgs will think about how to not get Bricked](https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/) | extracted |
+| Gina Chua | not stated | Agents as readers, Provenance and proof of human | [The year AI upends the natural order](https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/) | extracted |
+| Joshua P. Darr | not stated | Business models | [Local news funding builds learning in](https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/) | extracted |
+| Joni Deutsch | not stated | AI must pay | [The podcast industry stops arguing with the future](https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/) | extracted |
+| Andrew Donohue | not stated | The rest | [Corruption reporting roars back into style](https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/) | extracted |
+| Annemarie Dooling | not stated | The rest | [Audience development starts to get interesting](https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/) | extracted |
+| Maritza L. Félix | not stated | Business models | [Let journalism play. We’re allowed to enjoy this.](https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/) | extracted |
+| Nico Gendron | not stated | The rest | [Media companies move past "storytelling" to the next level: closeness](https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/) | extracted |
+| Rachel Glickhouse | not stated | AI must pay | [Newsrooms will go offline to AI-proof their audience strategy](https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/) | extracted |
+| Melanie C. Green | not stated | Sceptics and going offline | [The backlash against AI slop is just getting started](https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/) | extracted |
+| Ståle Grut | not stated | Builders and open models, Business models | [Journalism escapes the AI subsidy trap](https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/) | extracted |
+| M. Scott Havens | not stated | Agents as readers, AI must pay, Business models | [Subscriptions in a world of agents](https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/) | extracted |
+| Burt Herman | not stated | Builders and open models | [Now we will all build](https://www.niemanlab.org/2026/12/now-we-will-all-build/) | extracted |
+| Kerri Hoffman | not stated | Business models | [Independence needs a new definition](https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/) | extracted |
+| Jesse Holcomb | not stated | Provenance and proof of human | [Establishment media will court the right](https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/) | extracted |
+| Nina Ignaczak | not stated | Builders and open models | [Local news learns to finish the job](https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/) | extracted |
+| Mallory Johns | not stated | Business models | [Young reporters will find their sources outside the journalism bubble](https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/) | extracted |
+| TyLisa C. Johnson | not stated | The rest | [The future of news is funnier](https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/) | extracted |
+| Gretel Kahn | not stated | Provenance and proof of human, Sceptics and going offline | [Journalists will have to prove they're human](https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/) | extracted |
+| Matt Karolian | not stated | AI must pay, Business models, Provenance and proof of human | [Own the immaculate bit](https://www.niemanlab.org/2026/12/own-the-immaculate-bit/) | extracted |
+| Ryan Kellett | not stated | Business models | [Publishers build a creator army to defend their subs business](https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/) | extracted |
+| Liz Kelly Nelson | not stated | Provenance and proof of human | [Everyone will try to credential news creators in 2027. Nobody should.](https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/) | extracted |
+| Sipho Kings | not stated | Business models, Sceptics and going offline | [Humans will wrest editorial power from platforms](https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/) | extracted |
+| Scott Klein | not stated | Agents as readers, AI must pay, Builders and open models | [Another AI future is possible](https://www.niemanlab.org/2026/12/another-ai-future-is-possible/) | extracted |
+| Lance Knobel | not stated | The rest | [We're going to tackle the proximity paradox](https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/) | extracted |
+| Emi Kolawole | not stated | Builders and open models, Provenance and proof of human | [Journalists team up with responsible AI talent to co-author AI's next chapter](https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/) | extracted |
+| Ernest Kung | not stated | Builders and open models | [Regional AI powers on the rise](https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/) | extracted |
+| Robin Kwong | not stated | Agents as readers | [Newsroom AI agents should help people talk about the news](https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/) | extracted |
+| Donna Ladd | not stated | The rest | ["Local" will really mean local](https://www.niemanlab.org/2026/12/local-will-really-mean-local/) | extracted |
+| Rachel Lobdell | not stated | Provenance and proof of human | [Transparency goes mainstream](https://www.niemanlab.org/2026/12/transparency-goes-mainstream/) | extracted |
+| Mira Lowe | not stated | The rest | [Journalism will rebuild the apprenticeship ladder](https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/) | extracted |
+| Christiaan Mader | not stated | Sceptics and going offline | [My inbox will be lousy with AI products I don’t want](https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/) | extracted |
+| Joy Mayer | not stated | Provenance and proof of human | [Creator journalism will become just journalism](https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/) | extracted |
+| Bernadette Meehan | not stated | AI must pay, Provenance and proof of human | [Stronger together with a people-first internet](https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/) | extracted |
+| Swapneel Mehta | not stated | Agents as readers | [Newsrooms will use simulation intelligence to predict audience behavior](https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/) | extracted |
+| Karina Montoya | not stated | AI must pay, Business models | [News orgs steer AI development away from Big Tech's capture](https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/) | extracted |
+| Brian Moritz | not stated | The rest | [A Watergate moment for sports journalism](https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/) | extracted |
+| Kate Myers | not stated | Business models | [News orgs find new ways to get more doers](https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/) | extracted |
+| Anthony Nadler | not stated | The rest | [Partisan media will compete to narrate American discontent](https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/) | extracted |
+| Amalie Nash | not stated | Business models | [The year that local news becomes an investable asset](https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/) | extracted |
+| Duy Nguyen | not stated | AI must pay, Builders and open models | [AI isn't just a tool. It's a team sport.](https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/) | extracted |
+| Eric Nuzum | not stated | The rest | [Media companies will realize podcasting's purpose is still to get people to listen](https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/) | extracted |
+| Pete Pachal | not stated | Agents as readers, AI must pay, Business models | [Publishers will start seeing bots as customers](https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/) | extracted |
+| Matthew Pressman | not stated | Business models | [The year we learn to stop worrying and love audience capture](https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/) | extracted |
+| Kavitha Rajagopalan | not stated | Business models | [When the border is everywhere, border journalism needs particular care](https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/) | extracted |
+| Jon Ralston | not stated | Provenance and proof of human | [Validation culture gets worse](https://www.niemanlab.org/2026/12/validation-culture-gets-worse/) | extracted |
+| Ole Reißmann | not stated | Agents as readers, AI must pay | [Reality bites](https://www.niemanlab.org/2026/12/reality-bites/) | extracted |
+| Aimee Rinehart | not stated | Builders and open models | [Newsrooms will choose open AI models that do less](https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/) | extracted |
+| Mike Rispoli | not stated | Business models | [The year of public media's revival](https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/) | extracted |
+| Cindy Royal | not stated | Builders and open models | [Journalism and mass communication degrees morph into content creation and product management programs](https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/) | extracted |
+| Annie Rudd | not stated | Provenance and proof of human, Sceptics and going offline | [The future of data visualization is hand-drawn](https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/) | extracted |
+| Karen Rundlet | not stated | Business models | [Public media and nonprofit news outlets will increase their partnerships](https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/) | extracted |
+| Larry Ryckman | not stated | AI must pay | [To survive AI, newsrooms build community offline](https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/) | extracted |
+| James Salanga | not stated | AI must pay, Sceptics and going offline | [Newsrooms stop accepting generative AI as the solution to the industry's problems](https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/) | extracted |
+| Gabe Schneider | not stated | Business models | [Another year of pretending newsrooms never promised to diversify](https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/) | extracted |
+| Dmitry Shishkin | not stated | Builders and open models | [Newsrooms will plan tools the way they plan content](https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/) | extracted |
+| David Sleight | not stated | Sceptics and going offline | [Shattered is a choice](https://www.niemanlab.org/2026/12/shattered-is-a-choice/) | extracted |
+| Emily Sweeney | not stated | Provenance and proof of human, Sceptics and going offline | [Amid the AI slop, newsrooms will embrace the weird and authentically local](https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/) | extracted |
+| Richard Tofel | not stated | The rest | [A critical year for keeping the opposition honest](https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/) | extracted |
+| Jaemark Tordecilla | not stated | Builders and open models | [The builder-journalist is the new creator-journalist](https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/) | extracted |
+| Daniel Trielli | not stated | AI must pay | [We'll adapt to an audience that is unlearning how to read](https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/) | extracted |
+| Doris Truong | not stated | Business models | [California continues to be a bright spot for local news](https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/) | extracted |
+| Julia Turner | not stated | Business models | [We'll see a for-profit boom in local news](https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/) | extracted |
+| Nik Usher | not stated | Business models, Provenance and proof of human | [Newsrooms' bad romance with prediction markets](https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/) | extracted |
+| Sonali Verma | not stated | Agents as readers, AI must pay, Provenance and proof of human | [News organizations will finally understand the value of what they produce](https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/) | extracted |
+| Tristan Werkmeister | not stated | Provenance and proof of human | [The next j-school class already has millions of followers](https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/) | extracted |
+| Madeleine White | not stated | Business models | [Subscriptions stop being about access](https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/) | extracted |
+| Julia Wick | not stated | Business models | [The Covid-cautious lesbian bar story shows where local news is headed](https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/) | extracted |
+| Ashley Woods Branch | not stated | Builders and open models, Business models | [Behold, a new cottage industry of journalism entrepreneurs](https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/) | extracted |
+| Lilly Workneh | not stated | The rest | [Journalism will confront its crisis of imagination](https://www.niemanlab.org/2026/12/journalism-will-confront-its-crisis-of-imagination/) | extracted |
+| Amanda Zamora | not stated | Business models | [Without investment, the Spanish-language gap will widen](https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/) | extracted |
+| Ariel Zirulnick | not stated | AI must pay, Provenance and proof of human | [Newsrooms bridge the gap between “good enough” and an answer users can trust](https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/) | extracted |

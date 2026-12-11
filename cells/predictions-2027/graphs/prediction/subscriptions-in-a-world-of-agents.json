@@ -1,45 +1,123 @@
 {
   "id": "subscriptions-in-a-world-of-agents",
   "kind": "prediction",
-  "title": "M. Scott Havens: prediction for 2027",
+  "title": "Subscriptions in a world of agents",
   "source_url": "https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "piece",
-      "label": "M. Scott Havens: prediction for 2027",
+      "label": "Subscriptions in a world of agents",
       "kind": "piece",
-      "summary": "Agents will act for readers through MCP, and subscriptions will have to work in that world."
+      "summary": "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""
     },
     {
       "id": "person:m-scott-havens",
       "label": "M. Scott Havens",
       "kind": "person",
-      "summary": "Dow Jones"
+      "summary": "Author of the piece."
     },
     {
       "id": "claim",
-      "label": "Agents will act for readers through MCP, and subscriptions will have to work in that…",
+      "label": "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially…",
       "kind": "claim",
-      "summary": "Agents will act for readers through MCP, and subscriptions will have to work in that world."
+      "summary": "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships."
     },
     {
-      "id": "prod-mcp",
-      "label": "MCP",
-      "kind": "product",
-      "summary": "the protocol agents use to act for readers"
+      "id": "claim-1",
+      "label": "The model of readers finding publishers through search and converting to subscribers is…",
+      "kind": "claim",
+      "summary": "The model of readers finding publishers through search and converting to subscribers is dying fast."
+    },
+    {
+      "id": "claim-2",
+      "label": "Dow Jones is rebuilding parts of its business for much lower search traffic despite loyal…",
+      "kind": "claim",
+      "summary": "Dow Jones is rebuilding parts of its business for much lower search traffic despite loyal direct audiences."
+    },
+    {
+      "id": "claim-3",
+      "label": "Younger readers increasingly start with AI assistants, where a free summary or a short…",
+      "kind": "claim",
+      "summary": "Younger readers increasingly start with AI assistants, where a free summary or a short list of recommended publications may suffice."
+    },
+    {
+      "id": "claim-4",
+      "label": "Agents will not just summarise content but use publishers' products on readers' behalf…",
+      "kind": "claim",
+      "summary": "Agents will not just summarise content but use publishers' products on readers' behalf, with MCP as a key connection point."
+    },
+    {
+      "id": "claim-5",
+      "label": "Platforms could again disintermediate publishers by controlling data, engagement and…",
+      "kind": "claim",
+      "summary": "Platforms could again disintermediate publishers by controlling data, engagement and money, as search and social did."
     },
     {
       "id": "org-dow-jones",
       "label": "Dow Jones",
       "kind": "organisation",
-      "summary": "The author's organisation, as stated on the page."
+      "summary": "author's employer; rebuilding for lower search traffic"
+    },
+    {
+      "id": "org-wall-street-journal",
+      "label": "The Wall Street Journal",
+      "kind": "organisation",
+      "summary": "Dow Jones brand with loyal direct audience that chatbots might recommend"
+    },
+    {
+      "id": "org-barron-s-marketwatch-investor-s-business-daily",
+      "label": "Barron's, MarketWatch, Investor's Business Daily",
+      "kind": "organisation",
+      "summary": "other Dow Jones brands with direct audiences"
+    },
+    {
+      "id": "org-mcp-model-context-protocol",
+      "label": "MCP (Model Context Protocol)",
+      "kind": "organisation",
+      "summary": "protocol letting agents connect to outside services and act"
     },
     {
       "id": "prediction-1",
-      "label": "By the end of 2027 a major publisher gets a significant channel through agent…",
+      "label": "AI will materially affect news subscription acquisition in 2027",
       "kind": "prediction",
-      "summary": "By the end of 2027 a major publisher gets a significant channel through agent integrations (checkable, by 2027-12-31)."
+      "summary": "AI will materially affect news subscription acquisition in 2027."
+    },
+    {
+      "id": "prediction-2",
+      "label": "By the end of 2027, at least one major news publisher will have built a significant new…",
+      "kind": "prediction",
+      "summary": "By the end of 2027, at least one major news publisher will have built a significant new distribution channel through agent and AI platform integrations  (checkable)."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Be open to partnerships and integrations that bring new readers",
+      "kind": "recommendation",
+      "summary": "Be open to partnerships and integrations that bring new readers."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Guard the direct customer relationship carefully",
+      "kind": "recommendation",
+      "summary": "Guard the direct customer relationship carefully."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Make products available where customers spend their time, including agent environments",
+      "kind": "recommendation",
+      "summary": "Make products available where customers spend their time, including agent environments."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Keep investing in proprietary journalism, products, data and events",
+      "kind": "recommendation",
+      "summary": "Keep investing in proprietary journalism, products, data and events."
+    },
+    {
+      "id": "recommendation-5",
+      "label": "Rethink how content, products and subscriptions work when agents are the users",
+      "kind": "recommendation",
+      "summary": "Rethink how content, products and subscriptions work when agents are the users."
     }
   ],
   "edges": [
@@ -54,14 +132,74 @@
       "rel": "states"
     },
     {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
       "from": "claim",
-      "to": "prod-mcp",
+      "to": "org-dow-jones",
       "rel": "cites"
     },
     {
-      "from": "person:m-scott-havens",
-      "to": "org-dow-jones",
-      "rel": "affiliated-with"
+      "from": "claim",
+      "to": "org-wall-street-journal",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-barron-s-marketwatch-investor-s-business-daily",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-mcp-model-context-protocol",
+      "rel": "cites"
     },
     {
       "from": "piece",
@@ -72,6 +210,66 @@
       "from": "claim",
       "to": "prediction-1",
       "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-5",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-5",
+      "to": "claim",
+      "rel": "answers"
     }
   ]
 }

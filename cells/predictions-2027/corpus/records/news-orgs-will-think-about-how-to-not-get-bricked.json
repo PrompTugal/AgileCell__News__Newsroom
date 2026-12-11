@@ -1,0 +1,63 @@
+{
+  "slug": "news-orgs-will-think-about-how-to-not-get-bricked",
+  "url": "https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/",
+  "author": {
+    "name": "Nisha Chittal",
+    "id": "nisha-chittal",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Nisha Chittal is vice president of development and chief of staff at Vox."
+  },
+  "headline": "News orgs will think about how to not get Bricked",
+  "thesis": "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. She argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives.",
+  "claims": [
+    "App blockers such as Brick, dumbphones and phone-free events are rising in popularity.",
+    "Digital outlets depend on audiences increasingly wary of screens.",
+    "Journalism should be judged by whether it is a good use of limited screen time rather than more endless scrolling."
+  ],
+  "numbers": [],
+  "entities": [
+    {
+      "name": "Brick, Opal, Foqos, BePresent",
+      "kind": "organisation",
+      "said": "Screen-time blocking apps rising in popularity."
+    },
+    {
+      "name": "The New York Times, Marketplace, Vox",
+      "kind": "organisation",
+      "said": "Linked sources on app blockers, dumbphones and phone-free events."
+    },
+    {
+      "name": "Vox",
+      "kind": "organisation",
+      "said": "Author's employer."
+    }
+  ],
+  "quote": "Every minute that people spend consuming our journalism must feel worthwhile.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Judge each story by whether it is worth the audience's limited screen time.",
+    "Ensure work meets a real audience need and leaves people better informed."
+  ],
+  "predictions": [
+    {
+      "text": "News organisations will confront the screen-time backlash this year and rethink content value accordingly.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "audience",
+    "platforms"
+  ],
+  "themes": [
+    "the-rest"
+  ],
+  "evidence_strength": "opinion",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/news-orgs-will-think-about-how-to-not-get-bricked.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

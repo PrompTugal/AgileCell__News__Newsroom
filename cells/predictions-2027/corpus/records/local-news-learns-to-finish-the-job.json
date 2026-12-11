@@ -5,25 +5,68 @@
     "name": "Nina Ignaczak",
     "id": "nina-ignaczak",
     "role": null,
-    "organisation": "Planet Detroit"
+    "organisation": null,
+    "role_as_stated": "Nina Ignaczak is the founder of Planet Detroit and inventor of the Civic Action Toolbox."
   },
-  "headline": null,
-  "thesis": "Local news will finish the job by acting as civic pathway providers.",
-  "numbers": [],
-  "entities": [],
-  "quote": null,
+  "headline": "Local news learns to finish the job",
+  "thesis": "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on her planning background and Tom Rosenstiel's argument that journalism should help people improve communities, she predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox.",
+  "claims": [
+    "Stories often describe decisions without telling readers when meetings are, how to comment or whom to contact.",
+    "Readers are more receptive to acting right after learning about an issue.",
+    "Comment sections and social media largely channel outrage and deepen distrust.",
+    "Providing neutral participation information is good journalism, not advocacy.",
+    "AI eases access to structured data but adds overload, making explanatory reporting more important.",
+    "Readers of a Planet Detroit ozone-hearing story used its participation list to attend meetings and comment."
+  ],
+  "numbers": [
+    {
+      "value": "dozens",
+      "measures": "readers who used the ozone-hearing story's participation list",
+      "source": "author, unsourced",
+      "source_url": null
+    }
+  ],
+  "entities": [
+    {
+      "name": "Planet Detroit",
+      "kind": "organisation",
+      "said": "Author's outlet; built the Civic Action Toolbox and ran the ozone-hearing story."
+    },
+    {
+      "name": "Civic Action Toolbox",
+      "kind": "organisation",
+      "said": "Tool offering meeting calendars, official contacts and engagement tips, now being built for other newsrooms."
+    }
+  ],
+  "quote": "Journalism has a last-mile problem.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Keep producing compelling reporting that makes people care.",
+    "Add practical civic information: decision-makers, contacts, upcoming meetings, related organisations.",
+    "Treat reader outrage as an opening for constructive participation.",
+    "Build or adopt tools like the Civic Action Toolbox.",
+    "Present participation pathways neutrally."
+  ],
+  "predictions": [
+    {
+      "text": "More local newsrooms will act as civic pathway providers while continuing strong investigations and profiles.",
+      "checkable": false
+    }
+  ],
   "tags": [
     "local-news",
-    "civic",
-    "civic-pathways"
+    "audience",
+    "builders"
   ],
   "themes": [
     "builders-and-open-models"
   ],
+  "evidence_strength": "anecdote",
   "verification": {
-    "status": "unverified-digest",
-    "read_at": null,
+    "status": "extracted",
+    "read_at": "2026-12-11",
     "checked_at": null,
-    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell."
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/local-news-learns-to-finish-the-job.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

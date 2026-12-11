@@ -1,0 +1,291 @@
+{
+  "id": "dale-r-anglin",
+  "kind": "author",
+  "title": "Dale R. Anglin: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/local-news-funding-goes-local/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "local-news-funding-goes-local/piece",
+      "label": "Local news funding goes…local",
+      "kind": "piece",
+      "summary": "Anglin argues that support for local news is broadening from national foundations to local donors, with Press Forward chapters across 50 regions and states pooling money for newsrooms. She predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity. Quote: \"Your newsroom's next funder could be your neighbor.\""
+    },
+    {
+      "id": "person:dale-r-anglin",
+      "label": "Dale R. Anglin",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "local-news-funding-goes-local/claim",
+      "label": "Anglin argues that support for local news is broadening from national foundations to…",
+      "kind": "claim",
+      "summary": "Anglin argues that support for local news is broadening from national foundations to local donors, with Press Forward chapters across 50 regions and states pooling money for newsrooms. She predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity."
+    },
+    {
+      "id": "local-news-funding-goes-local/claim-1",
+      "label": "Local leaders in 50 regions and states have formed Press Forward chapters to fund local…",
+      "kind": "claim",
+      "summary": "Local leaders in 50 regions and states have formed Press Forward chapters to fund local news."
+    },
+    {
+      "id": "local-news-funding-goes-local/claim-2",
+      "label": "The model began about a decade ago in Denver with what became the Colorado Media Project",
+      "kind": "claim",
+      "summary": "The model began about a decade ago in Denver with what became the Colorado Media Project."
+    },
+    {
+      "id": "local-news-funding-goes-local/claim-3",
+      "label": "Chicago foundations pooled money for immigration reporting, and Iowa's chapter is…",
+      "kind": "claim",
+      "summary": "Chicago foundations pooled money for immigration reporting, and Iowa's chapter is pursuing local news endowments in every county."
+    },
+    {
+      "id": "local-news-funding-goes-local/claim-4",
+      "label": "Local donors understand their communities and stay committed beyond short-term crises",
+      "kind": "claim",
+      "summary": "Local donors understand their communities and stay committed beyond short-term crises."
+    },
+    {
+      "id": "local-news-funding-goes-local/claim-5",
+      "label": "Recruiting local donors is hard, which is partly why chapters exist",
+      "kind": "claim",
+      "summary": "Recruiting local donors is hard, which is partly why chapters exist."
+    },
+    {
+      "id": "local-news-funding-goes-local/org-press-forward",
+      "label": "Press Forward",
+      "kind": "organisation",
+      "summary": "Author's organisation with local funding chapters."
+    },
+    {
+      "id": "local-news-funding-goes-local/org-colorado-media-project",
+      "label": "Colorado Media Project",
+      "kind": "organisation",
+      "summary": "Denver-born pooled funding effort still closing coverage gaps."
+    },
+    {
+      "id": "local-news-funding-goes-local/org-democracy-fund",
+      "label": "Democracy Fund",
+      "kind": "organisation",
+      "summary": "Helped establish the Colorado Media Project."
+    },
+    {
+      "id": "local-news-funding-goes-local/org-iowa-press-forward-chapter",
+      "label": "Iowa Press Forward chapter",
+      "kind": "organisation",
+      "summary": "Working towards local news endowments in every county."
+    },
+    {
+      "id": "local-news-funding-goes-local/prediction-1",
+      "label": "More local foundations will fund local news for the first time in 2027 ",
+      "kind": "prediction",
+      "summary": "More local foundations will fund local news for the first time in 2027  (checkable)."
+    },
+    {
+      "id": "local-news-funding-goes-local/evidence-1",
+      "label": "50 regions and states",
+      "kind": "evidence",
+      "summary": "Areas with Press Forward local chapters. Source: Press Forward, as cited by Dale R. Anglin."
+    },
+    {
+      "id": "local-news-funding-goes-local/evidence-2",
+      "label": "$87 million",
+      "kind": "evidence",
+      "summary": "Total invested over three years. Source: Press Forward impact report, as cited by Dale R. Anglin."
+    },
+    {
+      "id": "local-news-funding-goes-local/evidence-3",
+      "label": "$53 million",
+      "kind": "evidence",
+      "summary": "Amount invested in the last year. Source: Press Forward impact report, as cited by Dale R. Anglin."
+    },
+    {
+      "id": "local-news-funding-goes-local/evidence-4",
+      "label": "10 local foundations",
+      "kind": "evidence",
+      "summary": "Chicago funders pooling money for immigration reporting, two new to journalism. Source: Press Forward Chicago article, as cited by Dale R. Anglin."
+    },
+    {
+      "id": "local-news-funding-goes-local/recommendation-1",
+      "label": "Build local donor bases alongside national funders",
+      "kind": "recommendation",
+      "summary": "Build local donor bases alongside national funders."
+    },
+    {
+      "id": "local-news-funding-goes-local/recommendation-2",
+      "label": "Show how coverage improves community well-being",
+      "kind": "recommendation",
+      "summary": "Show how coverage improves community well-being."
+    },
+    {
+      "id": "local-news-funding-goes-local/recommendation-3",
+      "label": "Invest in fundraising capacity, including staff and board-led introductions and asks",
+      "kind": "recommendation",
+      "summary": "Invest in fundraising capacity, including staff and board-led introductions and asks."
+    }
+  ],
+  "edges": [
+    {
+      "from": "local-news-funding-goes-local/piece",
+      "to": "person:dale-r-anglin",
+      "rel": "authored-by"
+    },
+    {
+      "from": "local-news-funding-goes-local/piece",
+      "to": "local-news-funding-goes-local/claim",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-funding-goes-local/piece",
+      "to": "local-news-funding-goes-local/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-funding-goes-local/claim-1",
+      "to": "local-news-funding-goes-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-news-funding-goes-local/piece",
+      "to": "local-news-funding-goes-local/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-funding-goes-local/claim-2",
+      "to": "local-news-funding-goes-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-news-funding-goes-local/piece",
+      "to": "local-news-funding-goes-local/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-funding-goes-local/claim-3",
+      "to": "local-news-funding-goes-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-news-funding-goes-local/piece",
+      "to": "local-news-funding-goes-local/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-funding-goes-local/claim-4",
+      "to": "local-news-funding-goes-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-news-funding-goes-local/piece",
+      "to": "local-news-funding-goes-local/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-funding-goes-local/claim-5",
+      "to": "local-news-funding-goes-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-news-funding-goes-local/claim",
+      "to": "local-news-funding-goes-local/org-press-forward",
+      "rel": "cites"
+    },
+    {
+      "from": "local-news-funding-goes-local/claim",
+      "to": "local-news-funding-goes-local/org-colorado-media-project",
+      "rel": "cites"
+    },
+    {
+      "from": "local-news-funding-goes-local/claim",
+      "to": "local-news-funding-goes-local/org-democracy-fund",
+      "rel": "cites"
+    },
+    {
+      "from": "local-news-funding-goes-local/claim",
+      "to": "local-news-funding-goes-local/org-iowa-press-forward-chapter",
+      "rel": "cites"
+    },
+    {
+      "from": "local-news-funding-goes-local/piece",
+      "to": "local-news-funding-goes-local/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-funding-goes-local/claim",
+      "to": "local-news-funding-goes-local/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "local-news-funding-goes-local/evidence-1",
+      "to": "local-news-funding-goes-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-news-funding-goes-local/evidence-1",
+      "to": "local-news-funding-goes-local/org-press-forward",
+      "rel": "cites"
+    },
+    {
+      "from": "local-news-funding-goes-local/evidence-2",
+      "to": "local-news-funding-goes-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-news-funding-goes-local/evidence-2",
+      "to": "local-news-funding-goes-local/org-press-forward",
+      "rel": "cites"
+    },
+    {
+      "from": "local-news-funding-goes-local/evidence-3",
+      "to": "local-news-funding-goes-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-news-funding-goes-local/evidence-3",
+      "to": "local-news-funding-goes-local/org-press-forward",
+      "rel": "cites"
+    },
+    {
+      "from": "local-news-funding-goes-local/evidence-4",
+      "to": "local-news-funding-goes-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "local-news-funding-goes-local/evidence-4",
+      "to": "local-news-funding-goes-local/org-press-forward",
+      "rel": "cites"
+    },
+    {
+      "from": "local-news-funding-goes-local/piece",
+      "to": "local-news-funding-goes-local/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-funding-goes-local/recommendation-1",
+      "to": "local-news-funding-goes-local/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "local-news-funding-goes-local/piece",
+      "to": "local-news-funding-goes-local/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-funding-goes-local/recommendation-2",
+      "to": "local-news-funding-goes-local/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "local-news-funding-goes-local/piece",
+      "to": "local-news-funding-goes-local/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "local-news-funding-goes-local/recommendation-3",
+      "to": "local-news-funding-goes-local/claim",
+      "rel": "answers"
+    }
+  ]
+}

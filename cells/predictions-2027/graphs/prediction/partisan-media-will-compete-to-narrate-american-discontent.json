@@ -1,0 +1,281 @@
+{
+  "id": "partisan-media-will-compete-to-narrate-american-discontent",
+  "kind": "prediction",
+  "title": "Partisan media will compete to narrate American discontent",
+  "source_url": "https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Partisan media will compete to narrate American discontent",
+      "kind": "piece",
+      "summary": "Nadler argues that after the 2026 midterms American discontent is widespread but politically unformed, and voters are dealigning rather than simply polarising. As traditional political homes such as local news, unions and churches erode, online political voices fill the gap, and partisan media on both sides will fight to give that discontent meaning. Progressives have momentum, but the Right's media power is underestimated. Quote: \"Trust in institutions will remain low and cynicism high.\""
+    },
+    {
+      "id": "person:anthony-nadler",
+      "label": "Anthony Nadler",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Nadler argues that after the 2026 midterms American discontent is widespread but…",
+      "kind": "claim",
+      "summary": "Nadler argues that after the 2026 midterms American discontent is widespread but politically unformed, and voters are dealigning rather than simply polarising. As traditional political homes such as local news, unions and churches erode, online political voices fill the gap, and partisan media on both sides will fight to give that discontent meaning. Progressives have momentum, but the Right's media power is underestimated."
+    },
+    {
+      "id": "claim-1",
+      "label": "Right-wing media quickly reframed the midterm losses for their audiences rather than…",
+      "kind": "claim",
+      "summary": "Right-wing media quickly reframed the midterm losses for their audiences rather than denying them."
+    },
+    {
+      "id": "claim-2",
+      "label": "Much discontent, such as economic insecurity, lacks clear political meaning until stories…",
+      "kind": "claim",
+      "summary": "Much discontent, such as economic insecurity, lacks clear political meaning until stories link it to public issues."
+    },
+    {
+      "id": "claim-3",
+      "label": "Voting shifts among young men, Latino men and rural voters show dealignment rather than…",
+      "kind": "claim",
+      "summary": "Voting shifts among young men, Latino men and rural voters show dealignment rather than fixed demographic blocs."
+    },
+    {
+      "id": "claim-4",
+      "label": "Declining local news, parties, unions and civic groups leave people without political…",
+      "kind": "claim",
+      "summary": "Declining local news, parties, unions and civic groups leave people without political homes, and online voices fill the gap."
+    },
+    {
+      "id": "claim-5",
+      "label": "The Right has positioned itself as the natural outlet for anti-establishment discontent…",
+      "kind": "claim",
+      "summary": "The Right has positioned itself as the natural outlet for anti-establishment discontent and its media strength is underrated."
+    },
+    {
+      "id": "org-center-for-democracy",
+      "label": "Center for Democracy",
+      "kind": "organisation",
+      "summary": "Hosts the dealignment report by English, HoSang and Aggarwal that the author draws on."
+    },
+    {
+      "id": "org-new-york-times",
+      "label": "The New York Times",
+      "kind": "organisation",
+      "summary": "Linked for a profile of podcaster Benny Johnson."
+    },
+    {
+      "id": "org-pbs-newshour-ap",
+      "label": "PBS NewsHour / AP",
+      "kind": "organisation",
+      "summary": "Source of demographic voting data."
+    },
+    {
+      "id": "org-guardian",
+      "label": "The Guardian",
+      "kind": "organisation",
+      "summary": "Source of rural voting analysis."
+    },
+    {
+      "id": "org-democrats-and-the-gop",
+      "label": "Democrats and the GOP",
+      "kind": "organisation",
+      "summary": "Democrats seen as having momentum; GOP discussed as the party in power deferring to an unpopular president."
+    },
+    {
+      "id": "prediction-1",
+      "label": "Social discontent will continue and likely intensify",
+      "kind": "prediction",
+      "summary": "Social discontent will continue and likely intensify."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Trust in institutions will stay low and cynicism high",
+      "kind": "prediction",
+      "summary": "Trust in institutions will stay low and cynicism high."
+    },
+    {
+      "id": "prediction-3",
+      "label": "Partisan media will compete to narrate discontent, both across and within camps",
+      "kind": "prediction",
+      "summary": "Partisan media will compete to narrate discontent, both across and within camps."
+    },
+    {
+      "id": "prediction-4",
+      "label": "More figures will claim to stand outside the left-right divide",
+      "kind": "prediction",
+      "summary": "More figures will claim to stand outside the left-right divide."
+    },
+    {
+      "id": "prediction-5",
+      "label": "Which voices win attention may predict 2028 better than polls",
+      "kind": "prediction",
+      "summary": "Which voices win attention may predict 2028 better than polls."
+    },
+    {
+      "id": "evidence-1",
+      "label": "swung sharply rightward in 2024, then sharply leftward in 2026",
+      "kind": "evidence",
+      "summary": "Vote shares of young men and Latino men. Source: AP voter poll via PBS NewsHour, as cited by Anthony Nadler."
+    },
+    {
+      "id": "evidence-2",
+      "label": "nearly in half",
+      "kind": "evidence",
+      "summary": "Reduction in rural voters' rightward skew between 2024 and 2026. Source: The Guardian, as cited by Anthony Nadler."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:anthony-nadler",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-center-for-democracy",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-new-york-times",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-pbs-newshour-ap",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-guardian",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-democrats-and-the-gop",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-4",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-5",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "org-guardian",
+      "rel": "cites"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "id": "maritza-l-felix",
+  "kind": "author",
+  "title": "Maritza L. Félix: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "label": "Let journalism play. We’re allowed to enjoy this.",
+      "kind": "piece",
+      "summary": "After years of survival mode driven by attacks on immigrants, Félix argues journalism should rediscover play: prototyping, failing quickly and enjoying storytelling. Play needs explicit time, budget and permission from leaders, and should extend to collaboration, curiosity and rest rather than being measured only by output. Quote: \"Play can make failing hurt a little less.\""
+    },
+    {
+      "id": "person:maritza-l-felix",
+      "label": "Maritza L. Félix",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "let-journalism-play-were-allowed-to-enjoy-this/claim",
+      "label": "After years of survival mode driven by attacks on immigrants, Félix argues journalism…",
+      "kind": "claim",
+      "summary": "After years of survival mode driven by attacks on immigrants, Félix argues journalism should rediscover play: prototyping, failing quickly and enjoying storytelling. Play needs explicit time, budget and permission from leaders, and should extend to collaboration, curiosity and rest rather than being measured only by output."
+    },
+    {
+      "id": "let-journalism-play-were-allowed-to-enjoy-this/claim-1",
+      "label": "Play helped build Conecta Arizona during the pandemic, but recent hostility towards…",
+      "kind": "claim",
+      "summary": "Play helped build Conecta Arizona during the pandemic, but recent hostility towards immigrants pushed journalists into survival mode."
+    },
+    {
+      "id": "let-journalism-play-were-allowed-to-enjoy-this/claim-2",
+      "label": "Sharing ideas early and failing fast saves time and makes failure hurt less, without…",
+      "kind": "claim",
+      "summary": "Sharing ideas early and failing fast saves time and makes failure hurt less, without compromising facts or public trust."
+    },
+    {
+      "id": "let-journalism-play-were-allowed-to-enjoy-this/claim-3",
+      "label": "Experimentation only happens when leaders allocate dedicated time and budget and stop…",
+      "kind": "claim",
+      "summary": "Experimentation only happens when leaders allocate dedicated time and budget and stop penalising unpublished attempts."
+    },
+    {
+      "id": "let-journalism-play-were-allowed-to-enjoy-this/claim-4",
+      "label": "Journalists should step away from screens and include outsiders early so they can reshape…",
+      "kind": "claim",
+      "summary": "Journalists should step away from screens and include outsiders early so they can reshape the questions."
+    },
+    {
+      "id": "let-journalism-play-were-allowed-to-enjoy-this/claim-5",
+      "label": "Joining existing efforts and collaborating without controlling is often better than…",
+      "kind": "claim",
+      "summary": "Joining existing efforts and collaborating without controlling is often better than starting something new."
+    },
+    {
+      "id": "let-journalism-play-were-allowed-to-enjoy-this/org-conecta-arizona",
+      "label": "Conecta Arizona",
+      "kind": "organisation",
+      "summary": "author's Spanish-language news service, born during the pandemic"
+    },
+    {
+      "id": "let-journalism-play-were-allowed-to-enjoy-this/org-immigrant-news-coalition",
+      "label": "Immigrant News Coalition",
+      "kind": "organisation",
+      "summary": "author is a founding member; praised for pushing funders and newsrooms beyond familiar circles"
+    },
+    {
+      "id": "let-journalism-play-were-allowed-to-enjoy-this/prediction-1",
+      "label": "2027 will be a year in which play, experimentation and joy in storytelling return to…",
+      "kind": "prediction",
+      "summary": "2027 will be a year in which play, experimentation and joy in storytelling return to journalism."
+    },
+    {
+      "id": "let-journalism-play-were-allowed-to-enjoy-this/recommendation-1",
+      "label": "Ask what colleagues have in mind before asking what it costs",
+      "kind": "recommendation",
+      "summary": "Ask what colleagues have in mind before asking what it costs."
+    },
+    {
+      "id": "let-journalism-play-were-allowed-to-enjoy-this/recommendation-2",
+      "label": "Budget time and money for experimentation and do not penalise attempts that go…",
+      "kind": "recommendation",
+      "summary": "Budget time and money for experimentation and do not penalise attempts that go unpublished."
+    },
+    {
+      "id": "let-journalism-play-were-allowed-to-enjoy-this/recommendation-3",
+      "label": "Prototype quickly and discuss failures honestly",
+      "kind": "recommendation",
+      "summary": "Prototype quickly and discuss failures honestly."
+    },
+    {
+      "id": "let-journalism-play-were-allowed-to-enjoy-this/recommendation-4",
+      "label": "Invite outsiders in from the start and seek out overlooked colleagues' curiosity",
+      "kind": "recommendation",
+      "summary": "Invite outsiders in from the start and seek out overlooked colleagues' curiosity."
+    },
+    {
+      "id": "let-journalism-play-were-allowed-to-enjoy-this/recommendation-5",
+      "label": "Funders should look beyond familiar circles; organisations should share contacts and join…",
+      "kind": "recommendation",
+      "summary": "Funders should look beyond familiar circles; organisations should share contacts and join existing efforts."
+    },
+    {
+      "id": "let-journalism-play-were-allowed-to-enjoy-this/recommendation-6",
+      "label": "Respect rest and do not measure play solely by output",
+      "kind": "recommendation",
+      "summary": "Respect rest and do not measure play solely by output."
+    }
+  ],
+  "edges": [
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "to": "person:maritza-l-felix",
+      "rel": "authored-by"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/claim",
+      "rel": "states"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/claim-1",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/claim-2",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/claim-3",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/claim-4",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/claim-5",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/claim",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/org-conecta-arizona",
+      "rel": "cites"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/claim",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/org-immigrant-news-coalition",
+      "rel": "cites"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/claim",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/recommendation-1",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/recommendation-2",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/recommendation-3",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/recommendation-4",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/recommendation-5",
+      "rel": "states"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/recommendation-5",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/recommendation-6",
+      "rel": "states"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/recommendation-6",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/claim",
+      "rel": "answers"
+    }
+  ]
+}

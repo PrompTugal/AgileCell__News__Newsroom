@@ -1,0 +1,211 @@
+{
+  "id": "the-future-of-data-visualization-is-hand-drawn",
+  "kind": "prediction",
+  "title": "The future of data visualization is hand-drawn",
+  "source_url": "https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "The future of data visualization is hand-drawn",
+      "kind": "piece",
+      "summary": "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially oriented form, as audiences tire of misleading AI visuals and distrust claims of objectivity. Pointing to Mona Chalabi's appointment as New York City's first public artist-in-residence and to W.E.B. Du Bois's hand-drawn data portraits, she frames this as a return to earlier practice. Quote: \"Most infographics we encounter today feel a bit like the place where humanness and truth go to die.\""
+    },
+    {
+      "id": "person:annie-rudd",
+      "label": "Annie Rudd",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially…",
+      "kind": "claim",
+      "summary": "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially oriented form, as audiences tire of misleading AI visuals and distrust claims of objectivity. Pointing to Mona Chalabi's appointment as New York City's first public artist-in-residence and to W.E.B. Du Bois's hand-drawn data portraits, she frames this as a return to earlier practice."
+    },
+    {
+      "id": "claim-1",
+      "label": "Chalabi's NYC appointment recognises hand-drawn, public-interest infographics",
+      "kind": "claim",
+      "summary": "Chalabi's NYC appointment recognises hand-drawn, public-interest infographics."
+    },
+    {
+      "id": "claim-2",
+      "label": "Polished, technocratic data graphics, as at FiveThirtyEight, hide uncertainty and human…",
+      "kind": "claim",
+      "summary": "Polished, technocratic data graphics, as at FiveThirtyEight, hide uncertainty and human authorship."
+    },
+    {
+      "id": "claim-3",
+      "label": "Data are always shaped by interpretive choices about what is collected and whose lives…",
+      "kind": "claim",
+      "summary": "Data are always shaped by interpretive choices about what is collected and whose lives count."
+    },
+    {
+      "id": "claim-4",
+      "label": "AI-generated infographics are often misleading",
+      "kind": "claim",
+      "summary": "AI-generated infographics are often misleading."
+    },
+    {
+      "id": "claim-5",
+      "label": "People crave the natural and unmediated when technology makes life feel artificial",
+      "kind": "claim",
+      "summary": "People crave the natural and unmediated when technology makes life feel artificial."
+    },
+    {
+      "id": "org-nyc-mayor-s-office",
+      "label": "NYC Mayor's Office",
+      "kind": "organisation",
+      "summary": "Named Mona Chalabi its first public artist-in-residence in December 2026."
+    },
+    {
+      "id": "org-fivethirtyeight",
+      "label": "FiveThirtyEight",
+      "kind": "organisation",
+      "summary": "Defunct outlet representing slick, technocratic data visualisation."
+    },
+    {
+      "id": "org-university-of-calgary",
+      "label": "University of Calgary",
+      "kind": "organisation",
+      "summary": "Author's employer."
+    },
+    {
+      "id": "prediction-1",
+      "label": "Socially oriented, human-made data visualisation will spread in 2027 as audiences tire of…",
+      "kind": "prediction",
+      "summary": "Socially oriented, human-made data visualisation will spread in 2027 as audiences tire of AI visuals."
+    },
+    {
+      "id": "evidence-1",
+      "label": "99 out of 100",
+      "kind": "evidence",
+      "summary": "AI-generated infographics containing at least one misleading element. Source: unnamed recent peer-reviewed study, as cited by Annie Rudd."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Make data visualisation that shows uncertainty and human authorship",
+      "kind": "recommendation",
+      "summary": "Make data visualisation that shows uncertainty and human authorship."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Treat data as social and interpretive rather than presenting it as neutral",
+      "kind": "recommendation",
+      "summary": "Treat data as social and interpretive rather than presenting it as neutral."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:annie-rudd",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-nyc-mayor-s-office",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-fivethirtyeight",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-university-of-calgary",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

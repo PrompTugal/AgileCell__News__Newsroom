@@ -1,0 +1,137 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#evidence-1> a pred:Evidence ;
+    rdfs:label "record number"@en ;
+    pred:kind "evidence" ;
+    pred:summary "People caught in detention and deportation operations in the past fiscal year. Source: DHS, as cited by Kavitha Rajagopalan."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#evidence-2> a pred:Evidence ;
+    rdfs:label "100-mile"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Border enforcement zone. Source: Southern Border Communities Coalition (linked), as cited by Kavitha Rajagopalan."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#evidence-3> a pred:Evidence ;
+    rdfs:label "nearly 2,000 miles"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Length of the border region. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#evidence-4> a pred:Evidence ;
+    rdfs:label "about 30 years"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Period of intensifying military and law enforcement presence at the border. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#evidence-5> a pred:Evidence ;
+    rdfs:label "more than 180"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Journalists killed on the southern side of the border. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#evidence-6> a pred:Evidence ;
+    rdfs:label "an estimated 50"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Journalists disappeared. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#piece> a pred:Piece ;
+    rdfs:label "When the border is everywhere, border journalism needs particular care"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/kavitha-rajagopalan> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim>,
+        <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim-1>,
+        <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim-2>,
+        <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim-3>,
+        <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim-4>,
+        <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim-5>,
+        <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#recommendation-2> ;
+    pred:summary "Immigration enforcement has spread well beyond the border zone, putting immigrant, exiled and in-language journalists under surveillance and threat nationwide. Rajagopalan argues that border journalists, long overlooked by a national crisis narrative, have built resilient hyperlocal and cross-border networks, and the wider news ecosystem should learn from and invest in them. Quote: \"The country as a whole has zoomed out from the border itself.\""@en .
+
+<https://promptugal.news/id/pred/person/kavitha-rajagopalan> a pred:Person ;
+    rdfs:label "Kavitha Rajagopalan"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim-1> a pred:Claim ;
+    rdfs:label "Immigration enforcement now reaches cities far from the 100-mile border zone, and…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Immigration enforcement now reaches cities far from the 100-mile border zone, and immigrant journalists face state violence and surveillance despite constitutional protections."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim-2> a pred:Claim ;
+    rdfs:label "National coverage has zoomed out from the border, reducing it to a security and…"@en ;
+    pred:kind "claim" ;
+    pred:summary "National coverage has zoomed out from the border, reducing it to a security and enforcement crisis story that ignores local, Indigenous and cross-border communities."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim-3> a pred:Claim ;
+    rdfs:label "Border journalists face militarised enforcement, racial profiling, press freedom…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Border journalists face militarised enforcement, racial profiling, press freedom violations and scarce resources, with lethal risks on the Mexican side."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim-4> a pred:Claim ;
+    rdfs:label "Border communities have built hyperlocal, in-language and cross-border news networks…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Border communities have built hyperlocal, in-language and cross-border news networks despite losing legacy papers."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim-5> a pred:Claim ;
+    rdfs:label "These networks are fragile: some trusted newsletters have closed for lack of funding and…"@en ;
+    pred:kind "claim" ;
+    pred:summary "These networks are fragile: some trusted newsletters have closed for lack of funding and creators are sometimes the only in-language source."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#org-center-for-community-media-cuny> a pred:Organisation ;
+    rdfs:label "Center for Community Media (CUNY)"@en ;
+    pred:kind "organisation" ;
+    pred:summary "author's employer"@en .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#org-department-of-homeland-security> a pred:Organisation ;
+    rdfs:label "Department of Homeland Security"@en ;
+    pred:kind "organisation" ;
+    pred:summary "source of record enforcement figures"@en .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#org-tohono-o-odham-and-cocopah-nations> a pred:Organisation ;
+    rdfs:label "Tohono O'odham and Cocopah nations"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Indigenous nations bisected by the border, served by cross-border news networks"@en .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Look to local, in-language and community-based border journalists to understand…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Look to local, in-language and community-based border journalists to understand cross-border cultures, economies and information networks."@en .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Invest in immigrant border journalists and their outlets"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Invest in immigrant border journalists and their outlets."@en .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#prediction-1> a pred:Prediction ;
+    rdfs:label "Harsh immigration enforcement tactics will continue through the coming year"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Harsh immigration enforcement tactics will continue through the coming year."@en .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#prediction-2> a pred:Prediction ;
+    rdfs:label "Immigrant and other vulnerable journalists across the country will increasingly need…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Immigrant and other vulnerable journalists across the country will increasingly need lessons from border journalists."@en .
+
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> a pred:Claim ;
+    rdfs:label "Immigration enforcement has spread well beyond the border zone, putting immigrant, exiled…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#org-center-for-community-media-cuny>,
+        <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#org-department-of-homeland-security>,
+        <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#org-tohono-o-odham-and-cocopah-nations> ;
+    pred:kind "claim" ;
+    pred:summary "Immigration enforcement has spread well beyond the border zone, putting immigrant, exiled and in-language journalists under surveillance and threat nationwide. Rajagopalan argues that border journalists, long overlooked by a national crisis narrative, have built resilient hyperlocal and cross-border networks, and the wider news ecosystem should learn from and invest in them."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#prediction-2> .
+

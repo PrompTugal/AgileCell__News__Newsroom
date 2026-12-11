@@ -1,0 +1,175 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#evidence-1> a pred:Evidence ;
+    rdfs:label "a fifth of people"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Share of people without internet access in a community where Capital B distributed a newspaper. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim> .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#evidence-2> a pred:Evidence ;
+    rdfs:label "$2"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Cover price of Capital B's printed newspaper. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim> .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece> a pred:Piece ;
+    rdfs:label "Humans will wrest editorial power from platforms"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/sipho-kings> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim-1>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim-2>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim-3>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim-4>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim-5>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#recommendation-3> ;
+    pred:summary "Kings argues that new extractive technologies have historically concentrated wealth and power and provoked uprisings, and that the AI boom is such a moment. Media owners repeating the social media playbook with AI firms will produce algorithm-pleasing products that audiences neither trust nor pay for. Against this, a worker-led wave of largely nonprofit, storytelling-driven experiments is moving editorial power back to direct human relationships. Quote: \"This is a worker-led revolution, accountable to communities across the world.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/> .
+
+<https://promptugal.news/id/pred/person/sipho-kings> a pred:Person ;
+    rdfs:label "Sipho Kings"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim-1> a pred:Claim ;
+    rdfs:label "Waves of resistance tend to follow technologies that concentrate wealth and power, and AI…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Waves of resistance tend to follow technologies that concentrate wealth and power, and AI is the current example."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim> .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim-2> a pred:Claim ;
+    rdfs:label "AI companies were built on taking the digital record of human knowledge, bought political…"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI companies were built on taking the digital record of human knowledge, bought political cover to limit oversight, and in practice serve surveillance and degrade the internet."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim> .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim-3> a pred:Claim ;
+    rdfs:label "Media owners are embracing AI firms in the same way they embraced social media platforms…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Media owners are embracing AI firms in the same way they embraced social media platforms, and replacing staff with AI output, as at McClatchy, will fail."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim> .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim-4> a pred:Claim ;
+    rdfs:label "Content made to please algorithms is distrusted by audiences, who will not pay for it"@en ;
+    pred:kind "claim" ;
+    pred:summary "Content made to please algorithms is distrusted by audiences, who will not pay for it."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim> .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim-5> a pred:Claim ;
+    rdfs:label "Journalists worldwide are building alternatives (print, PDFs, in-person gatherings…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalists worldwide are building alternatives (print, PDFs, in-person gatherings, subscriber products) that rely on direct relationships and skilled storytelling."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim> .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-anthropic> a pred:Organisation ;
+    rdfs:label "Anthropic"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/anthropic> ;
+    pred:kind "organisation" ;
+    pred:summary "Cited as listing and minting millionaires during the author's San Francisco visit, and as an example of AI firms built on taking digital human knowledge."@en .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-atar-sudan> a pred:Organisation ;
+    rdfs:label "Atar (Sudan)"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/atar-sudan> ;
+    pred:kind "organisation" ;
+    pred:summary "Produces a digital PDF."@en .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-capital-b> a pred:Organisation ;
+    rdfs:label "Capital B"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/capital-b> ;
+    pred:kind "organisation" ;
+    pred:summary "Printed a $2 newspaper for a community with low internet access."@en .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-continent-and-the-atlas> a pred:Organisation ;
+    rdfs:label "The Continent and The Atlas"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/continent-and-the-atlas> ;
+    pred:kind "organisation" ;
+    pred:summary "Africa-focused newspapers that have grown organic subscriber bases."@en .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-el-surti-paraguay> a pred:Organisation ;
+    rdfs:label "El Surti (Paraguay)"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/el-surti-paraguay> ;
+    pred:kind "organisation" ;
+    pred:summary "Gathers people to discuss their community while colouring original artwork."@en .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-european-correspondent> a pred:Organisation ;
+    rdfs:label "The European Correspondent"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/european-correspondent> ;
+    pred:kind "organisation" ;
+    pred:summary "Publishes a pocketbook-sized newspaper."@en .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-himal-sri-lanka> a pred:Organisation ;
+    rdfs:label "Himal (Sri Lanka)"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/himal-sri-lanka> ;
+    pred:kind "organisation" ;
+    pred:summary "Made a reimagined world map for subscribers."@en .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-mcclatchy> a pred:Organisation ;
+    rdfs:label "McClatchy"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/mcclatchy> ;
+    pred:kind "organisation" ;
+    pred:summary "Latest example of a publisher stripping out humans in hope that AI output draws clicks."@en .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-nvidia> a pred:Organisation ;
+    rdfs:label "Nvidia"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/nvidia> ;
+    pred:kind "organisation" ;
+    pred:summary "Cited as an example of tech excess in the same week."@en .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-republic-nigeria> a pred:Organisation ;
+    rdfs:label "The Republic (Nigeria)"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/republic-nigeria> ;
+    pred:kind "organisation" ;
+    pred:summary "Publishes a quarterly print magazine; cited as an alternative model."@en .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Build direct relationships with audiences rather than relying on platforms (implied)"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Build direct relationships with audiences rather than relying on platforms (implied)."@en .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Experiment with formats such as print, PDFs and in-person events (implied)"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Experiment with formats such as print, PDFs and in-person events (implied)."@en .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Invest in skilled human storytelling (implied)"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Invest in skilled human storytelling (implied)."@en .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#prediction-1> a pred:Prediction ;
+    rdfs:label "Editorial power will shift away from platforms towards direct human-to-human…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Editorial power will shift away from platforms towards direct human-to-human relationships between newsrooms and audiences."@en .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#prediction-2> a pred:Prediction ;
+    rdfs:label "Newsrooms that swap people for AI content to chase clicks will not succeed"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Newsrooms that swap people for AI content to chase clicks will not succeed."@en .
+
+<https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim> a pred:Claim ;
+    rdfs:label "Kings argues that new extractive technologies have historically concentrated wealth and…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-anthropic>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-atar-sudan>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-capital-b>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-continent-and-the-atlas>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-el-surti-paraguay>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-european-correspondent>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-himal-sri-lanka>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-mcclatchy>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-nvidia>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#org-republic-nigeria> ;
+    pred:kind "claim" ;
+    pred:summary "Kings argues that new extractive technologies have historically concentrated wealth and power and provoked uprisings, and that the AI boom is such a moment. Media owners repeating the social media playbook with AI firms will produce algorithm-pleasing products that audiences neither trust nor pay for. Against this, a worker-led wave of largely nonprofit, storytelling-driven experiments is moving editorial power back to direct human relationships."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#prediction-2> .
+

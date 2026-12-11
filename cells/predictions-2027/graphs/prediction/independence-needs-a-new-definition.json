@@ -1,0 +1,271 @@
+{
+  "id": "independence-needs-a-new-definition",
+  "kind": "prediction",
+  "title": "Independence needs a new definition",
+  "source_url": "https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Independence needs a new definition",
+      "kind": "piece",
+      "summary": "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""
+    },
+    {
+      "id": "person:kerri-hoffman",
+      "label": "Kerri Hoffman",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Hoffman argues that financial pressure has led news organisations to conflate editorial…",
+      "kind": "claim",
+      "summary": "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration."
+    },
+    {
+      "id": "claim-1",
+      "label": "Independence means freedom, not doing everything alone",
+      "kind": "claim",
+      "summary": "Independence means freedom, not doing everything alone."
+    },
+    {
+      "id": "claim-2",
+      "label": "Editorial, institutional, operational and financial independence overlap and can conflict…",
+      "kind": "claim",
+      "summary": "Editorial, institutional, operational and financial independence overlap and can conflict with one another."
+    },
+    {
+      "id": "claim-3",
+      "label": "Nonprofit outlets are growing in number but the majority are very small, exposing gaps in…",
+      "kind": "claim",
+      "summary": "Nonprofit outlets are growing in number but the majority are very small, exposing gaps in talent, security and viability."
+    },
+    {
+      "id": "claim-4",
+      "label": "Mergers, combined operations and shared back-end services are already under way in public…",
+      "kind": "claim",
+      "summary": "Mergers, combined operations and shared back-end services are already under way in public and nonprofit media."
+    },
+    {
+      "id": "claim-5",
+      "label": "Over-consolidation driven by finance over mission is a real risk, as hedge fund ownership…",
+      "kind": "claim",
+      "summary": "Over-consolidation driven by finance over mission is a real risk, as hedge fund ownership of newspapers showed."
+    },
+    {
+      "id": "org-institute-for-nonprofit-news",
+      "label": "Institute for Nonprofit News",
+      "kind": "organisation",
+      "summary": "Its 2026 Index shows growth in small nonprofit outlets."
+    },
+    {
+      "id": "org-texas-public-radio-and-san-antonio-report",
+      "label": "Texas Public Radio and San Antonio Report",
+      "kind": "organisation",
+      "summary": "Combined operations while keeping distinct brands."
+    },
+    {
+      "id": "org-kera",
+      "label": "KERA",
+      "kind": "organisation",
+      "summary": "Acquired the Denton Record-Chronicle and shares arts reporting with the Dallas Morning News."
+    },
+    {
+      "id": "org-chicago-public-media-and-chicago-sun-times",
+      "label": "Chicago Public Media and Chicago Sun-Times",
+      "kind": "organisation",
+      "summary": "Merger reshaping both organisations and creating Chicago.com."
+    },
+    {
+      "id": "org-national-trust-for-local-news-public-media-bridge-fund-public-media-infrastructure",
+      "label": "National Trust for Local News, Public Media Bridge Fund, Public Media Infrastructure",
+      "kind": "organisation",
+      "summary": "Examples of shared services and investment in vulnerable outlets."
+    },
+    {
+      "id": "org-press-forward",
+      "label": "Press Forward",
+      "kind": "organisation",
+      "summary": "Example of pooled funding and support for support organisations."
+    },
+    {
+      "id": "org-alden-global-capital",
+      "label": "Alden Global Capital",
+      "kind": "organisation",
+      "summary": "Cautionary example of finance-driven consolidation."
+    },
+    {
+      "id": "prediction-1",
+      "label": "2027 will begin a new phase of radical collaborative experiments questioning governance…",
+      "kind": "prediction",
+      "summary": "2027 will begin a new phase of radical collaborative experiments questioning governance, brand and operations."
+    },
+    {
+      "id": "evidence-1",
+      "label": "five full-time equivalents",
+      "kind": "evidence",
+      "summary": "Median staff size of INN network newsrooms. Source: INN Index 2026, as cited by Kerri Hoffman."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Separate editorial independence from operational independence when planning",
+      "kind": "recommendation",
+      "summary": "Separate editorial independence from operational independence when planning."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Consider mergers, shared services, shared technical infrastructure and pooled funding",
+      "kind": "recommendation",
+      "summary": "Consider mergers, shared services, shared technical infrastructure and pooled funding."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Research the costs of independence, funder bias, governance barriers and the link between…",
+      "kind": "recommendation",
+      "summary": "Research the costs of independence, funder bias, governance barriers and the link between trust and independence."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:kerri-hoffman",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-institute-for-nonprofit-news",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-texas-public-radio-and-san-antonio-report",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-kera",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-chicago-public-media-and-chicago-sun-times",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-national-trust-for-local-news-public-media-bridge-fund-public-media-infrastructure",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-press-forward",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-alden-global-capital",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

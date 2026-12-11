@@ -1,0 +1,118 @@
+{
+  "slug": "civic-media-becomes-a-field-of-its-own",
+  "url": "https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/",
+  "author": {
+    "name": "Anika Anand",
+    "id": "anika-anand",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "cofounder of Commoner Co."
+  },
+  "headline": "Civic media becomes a field of its own",
+  "thesis": "The collapse of local news is one symptom of Americans disconnecting from one another and from shared civic institutions. Anand predicts 2027 will be the year civic media is recognised as a distinct field, combining journalism, democracy work and community development to rebuild civic life, much as public health and accounting emerged from adjacent fields.",
+  "claims": [
+    "Local news decline is part of a broader collapse in trust, neighbourly contact and civic participation.",
+    "Journalism, the democracy field and community development each see part of the problem but none can solve it alone.",
+    "New fields such as public health and accounting formed when adjacent fields recognised a shared problem and built common infrastructure.",
+    "Early examples of civic media already exist, including paid neighbourhood stewards and charters that centre civic media.",
+    "The real question is how to rebuild civic life, not merely how to save local news."
+  ],
+  "numbers": [
+    {
+      "value": "17% (down from 73% in 1958)",
+      "measures": "trust in the federal government",
+      "source": "Pew Research Center",
+      "source_url": "https://www.pewresearch.org/politics/2025/12/04/public-trust-in-government-1958-2025/",
+      "as_cited_by": "Anika Anand"
+    },
+    {
+      "value": "33% (down from 68% in 1972)",
+      "measures": "trust in mass media",
+      "source": "Gallup",
+      "source_url": "https://news.gallup.com/poll/714938/trust-news-media-edges-slightly-higher.aspx",
+      "as_cited_by": "Anika Anand"
+    },
+    {
+      "value": "51% in 2012 to 25%",
+      "measures": "young adults talking to neighbours at least a few times a week",
+      "source": "AEI",
+      "source_url": "https://www.aei.org/research-products/report/strangers-next-door-the-decline-of-neighborhood-socializing-and-the-class-divide-in-belonging/",
+      "as_cited_by": "Anika Anand"
+    },
+    {
+      "value": "about one-third active; six in ten largely watch or have checked out",
+      "measures": "Americans' civic participation",
+      "source": "Pew Research Center",
+      "source_url": "https://www.pewresearch.org/journalism/2026/07/16/how-americans-are-engaged-with-news-politics-religion-and-civic-life/",
+      "as_cited_by": "Anika Anand"
+    },
+    {
+      "value": "nearly 900",
+      "measures": "signatories of the News Futures charter",
+      "source": "News Futures",
+      "source_url": "https://www.newsfutures.org/community",
+      "as_cited_by": "Anika Anand"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Commoner Co.",
+      "kind": "organisation",
+      "said": "author's company"
+    },
+    {
+      "name": "Chicago Public Media",
+      "kind": "organisation",
+      "said": "runs a neighbourhood steward programme for chicago.com, paying residents to act as community connectors"
+    },
+    {
+      "name": "News Futures",
+      "kind": "organisation",
+      "said": "charter that centres civic media, with nearly 900 signatories"
+    },
+    {
+      "name": "Current",
+      "kind": "organisation",
+      "said": "published an opinion piece urging public media to adapt to a civic media movement"
+    },
+    {
+      "name": "Pew Research Center, Gallup, AEI",
+      "kind": "organisation",
+      "said": "sources of trust and civic engagement data"
+    }
+  ],
+  "quote": "New fields are created all the time out of necessity.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Journalism, democracy and community development organisations should collaborate and build shared infrastructure.",
+    "Aim to rebuild civic life rather than simply preserve local news."
+  ],
+  "predictions": [
+    {
+      "text": "Civic media will be declared a field of its own in 2027.",
+      "checkable": false
+    },
+    {
+      "text": "More media will be designed to help people participate in their communities, not only to inform or entertain.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "local-news",
+    "public-media",
+    "audience",
+    "provenance-trust"
+  ],
+  "themes": [
+    "business-models",
+    "provenance-and-proof-of-human"
+  ],
+  "evidence_strength": "data",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/civic-media-becomes-a-field-of-its-own.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

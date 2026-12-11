@@ -3,7 +3,7 @@
 
 Errors (exit 1): schema failures, a slug that does not match the file name, duplicate slugs,
 quotes over 20 words, numbers with an empty source, em dashes in any string, banned words in
-thesis or said fields.
+our paraphrase (thesis, said, claims, recommendations, predictions); quotes are verbatim and exempt.
 Warnings (exit 0): numbers whose source the digest did not name.
 
 Usage: python3 tools/validate_records.py [records_dir]
@@ -67,6 +67,9 @@ def check(record, name, validator):
     checked = [("$.thesis", record.get("thesis"))]
     checked += [(f"$.entities[{i}].said", e.get("said")) for i, e in enumerate(record.get("entities") or [])
                 if isinstance(e, dict)]
+    checked += [(f"$.claims[{i}]", c) for i, c in enumerate(record.get("claims") or [])]
+    checked += [(f"$.recommendations[{i}]", c) for i, c in enumerate(record.get("recommendations") or [])]
+    checked += [(f"$.predictions[{i}].text", (p or {}).get("text")) for i, p in enumerate(record.get("predictions") or [])]
     for path, s in checked:
         if isinstance(s, str):
             for m in BANNED_RE.finditer(s):

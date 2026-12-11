@@ -1,0 +1,90 @@
+{
+  "slug": "establishment-media-will-court-the-right",
+  "url": "https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/",
+  "author": {
+    "name": "Jesse Holcomb",
+    "id": "jesse-holcomb",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Jesse Holcomb is an associate professor of journalism and communication at Calvin University."
+  },
+  "headline": "Establishment media will court the right",
+  "thesis": "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, he wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed.",
+  "claims": [
+    "At least two 2026 national surveys showed trust in news media rising, including among Republicans.",
+    "Long-term declining trust is shaped by broad forces beyond the industry's control, though journalists have sometimes fallen short.",
+    "Many outlets already practise transparency, community engagement, diversity and bias correction.",
+    "Much media distrust stems from partisan media figures who taught audiences to suspect mainstream outlets.",
+    "Right-leaning media profits from discrediting mainstream outlets, but there are moments of common ground, such as a joint pool coverage suspension."
+  ],
+  "numbers": [
+    {
+      "value": "at least two national surveys",
+      "measures": "rising trust in news media in 2026, including among Republicans",
+      "source": "Pew Research Center",
+      "source_url": "https://www.pewresearch.org/short-reads/2026/11/02/americans-trust-in-information-from-news-organizations-has-risen-in-the-past-year/",
+      "as_cited_by": "Jesse Holcomb"
+    },
+    {
+      "value": "at least two national surveys",
+      "measures": "trust in news media edging higher in 2026",
+      "source": "Gallup",
+      "source_url": "https://news.gallup.com/poll/714938/trust-news-media-edges-slightly-higher.aspx",
+      "as_cited_by": "Jesse Holcomb"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Fox News",
+      "kind": "organisation",
+      "said": "Joined other outlets in suspending White House pool coverage after CNN was banned, cited as common ground."
+    },
+    {
+      "name": "CNN",
+      "kind": "organisation",
+      "said": "Banned from the White House by the president."
+    },
+    {
+      "name": "Pew Research Center and Gallup",
+      "kind": "organisation",
+      "said": "Linked surveys showing rising trust."
+    },
+    {
+      "name": "Calvin University",
+      "kind": "organisation",
+      "said": "Author's employer."
+    }
+  ],
+  "quote": "Much distrust of media is downstream of partisanship",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Promote existing trust-building work to right-leaning leaders without compromising journalistic values.",
+    "Appear in right-leaning media spaces to show audiences who journalists are."
+  ],
+  "predictions": [
+    {
+      "text": "Well-funded national outlets may begin soft diplomacy with conservative opinion leaders and influencers.",
+      "checkable": false
+    },
+    {
+      "text": "Such outreach is unlikely to yield strong results.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "provenance-trust",
+    "policy-politics",
+    "audience"
+  ],
+  "themes": [
+    "provenance-and-proof-of-human"
+  ],
+  "evidence_strength": "mixed",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/establishment-media-will-court-the-right.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

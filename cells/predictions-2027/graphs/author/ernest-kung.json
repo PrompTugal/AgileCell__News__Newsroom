@@ -2,49 +2,161 @@
   "id": "ernest-kung",
   "kind": "author",
   "title": "Ernest Kung: predictions for 2027",
-  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "source_url": "https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/",
+  "built_from": "extracted",
   "nodes": [
     {
-      "id": "tbc-kung/piece",
-      "label": "Ernest Kung: prediction for 2027",
+      "id": "regional-ai-powers-on-the-rise/piece",
+      "label": "Regional AI powers on the rise",
       "kind": "piece",
-      "summary": "AI use will split along regional, tribal lines."
+      "summary": "Kung argues that AI is becoming a political and economic weapon, pushing nations towards domestic technologies. He predicts this regional tribalism will slow journalists' adoption of useful AI tools and hinder cross-border sharing, and calls for an equitable global approach to AI adoption in news. Quote: \"AI is being positioned as a political and economic weapon.\""
     },
     {
       "id": "person:ernest-kung",
       "label": "Ernest Kung",
       "kind": "person",
-      "summary": "AP"
+      "summary": "Author of the piece."
     },
     {
-      "id": "tbc-kung/claim",
-      "label": "AI use will split along regional, tribal lines",
+      "id": "regional-ai-powers-on-the-rise/claim",
+      "label": "Kung argues that AI is becoming a political and economic weapon, pushing nations towards…",
       "kind": "claim",
-      "summary": "AI use will split along regional, tribal lines."
+      "summary": "Kung argues that AI is becoming a political and economic weapon, pushing nations towards domestic technologies. He predicts this regional tribalism will slow journalists' adoption of useful AI tools and hinder cross-border sharing, and calls for an equitable global approach to AI adoption in news."
     },
     {
-      "id": "tbc-kung/org-ap",
-      "label": "AP",
+      "id": "regional-ai-powers-on-the-rise/claim-1",
+      "label": "2026 saw rising regionalism, with AI increasingly used as a political and economic tool",
+      "kind": "claim",
+      "summary": "2026 saw rising regionalism, with AI increasingly used as a political and economic tool."
+    },
+    {
+      "id": "regional-ai-powers-on-the-rise/claim-2",
+      "label": "Nations are being pushed towards their own domestic AI technologies",
+      "kind": "claim",
+      "summary": "Nations are being pushed towards their own domestic AI technologies."
+    },
+    {
+      "id": "regional-ai-powers-on-the-rise/claim-3",
+      "label": "The divide will make cross-border sharing of AI practice harder and deny some audiences…",
+      "kind": "claim",
+      "summary": "The divide will make cross-border sharing of AI practice harder and deny some audiences leading tools."
+    },
+    {
+      "id": "regional-ai-powers-on-the-rise/claim-4",
+      "label": "Tribalism turns AI development into an arms race no one can win",
+      "kind": "claim",
+      "summary": "Tribalism turns AI development into an arms race no one can win."
+    },
+    {
+      "id": "regional-ai-powers-on-the-rise/org-associated-press",
+      "label": "Associated Press",
       "kind": "organisation",
-      "summary": "The author's organisation, as stated on the page."
+      "summary": "Author's employer; views stated as not reflecting the AP's."
+    },
+    {
+      "id": "regional-ai-powers-on-the-rise/prediction-1",
+      "label": "In 2027 regionally imposed AI tribalism will slow journalists' adoption of AI tools",
+      "kind": "prediction",
+      "summary": "In 2027 regionally imposed AI tribalism will slow journalists' adoption of AI tools."
+    },
+    {
+      "id": "regional-ai-powers-on-the-rise/recommendation-1",
+      "label": "Build an equitable global approach to AI adoption across the news industry",
+      "kind": "recommendation",
+      "summary": "Build an equitable global approach to AI adoption across the news industry."
+    },
+    {
+      "id": "regional-ai-powers-on-the-rise/recommendation-2",
+      "label": "Consider settling on shared models once they exceed journalists' needs rather than…",
+      "kind": "recommendation",
+      "summary": "Consider settling on shared models once they exceed journalists' needs rather than backing national champions."
     }
   ],
   "edges": [
     {
-      "from": "tbc-kung/piece",
+      "from": "regional-ai-powers-on-the-rise/piece",
       "to": "person:ernest-kung",
       "rel": "authored-by"
     },
     {
-      "from": "tbc-kung/piece",
-      "to": "tbc-kung/claim",
+      "from": "regional-ai-powers-on-the-rise/piece",
+      "to": "regional-ai-powers-on-the-rise/claim",
       "rel": "states"
     },
     {
-      "from": "person:ernest-kung",
-      "to": "tbc-kung/org-ap",
-      "rel": "affiliated-with"
+      "from": "regional-ai-powers-on-the-rise/piece",
+      "to": "regional-ai-powers-on-the-rise/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "regional-ai-powers-on-the-rise/claim-1",
+      "to": "regional-ai-powers-on-the-rise/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "regional-ai-powers-on-the-rise/piece",
+      "to": "regional-ai-powers-on-the-rise/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "regional-ai-powers-on-the-rise/claim-2",
+      "to": "regional-ai-powers-on-the-rise/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "regional-ai-powers-on-the-rise/piece",
+      "to": "regional-ai-powers-on-the-rise/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "regional-ai-powers-on-the-rise/claim-3",
+      "to": "regional-ai-powers-on-the-rise/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "regional-ai-powers-on-the-rise/piece",
+      "to": "regional-ai-powers-on-the-rise/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "regional-ai-powers-on-the-rise/claim-4",
+      "to": "regional-ai-powers-on-the-rise/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "regional-ai-powers-on-the-rise/claim",
+      "to": "regional-ai-powers-on-the-rise/org-associated-press",
+      "rel": "cites"
+    },
+    {
+      "from": "regional-ai-powers-on-the-rise/piece",
+      "to": "regional-ai-powers-on-the-rise/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "regional-ai-powers-on-the-rise/claim",
+      "to": "regional-ai-powers-on-the-rise/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "regional-ai-powers-on-the-rise/piece",
+      "to": "regional-ai-powers-on-the-rise/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "regional-ai-powers-on-the-rise/recommendation-1",
+      "to": "regional-ai-powers-on-the-rise/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "regional-ai-powers-on-the-rise/piece",
+      "to": "regional-ai-powers-on-the-rise/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "regional-ai-powers-on-the-rise/recommendation-2",
+      "to": "regional-ai-powers-on-the-rise/claim",
+      "rel": "answers"
     }
   ]
 }

@@ -5,39 +5,127 @@
     "name": "Alexandra Borchardt",
     "id": "alexandra-borchardt",
     "role": null,
-    "organisation": null
+    "organisation": null,
+    "role_as_stated": "Alexandra Borchardt is an independent media researcher, board director, and honorary professor for leadership and digitalization at TUM School of Management."
   },
-  "headline": null,
-  "thesis": "Publishers will cooperate rather than compete, pooling data, because AI agents need journalism that machines can read.",
+  "headline": "Cooperation is the new competition",
+  "thesis": "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish.",
+  "claims": [
+    "Protests in Prague, Bern and Istanbul show renewed solidarity around journalism.",
+    "Press freedom is at a low and populism rising, yet startups often grow under such pressure.",
+    "Tech companies use copyrighted work and strike deals only with large publishers, prompting unusual coalitions such as the News Integrity Initiative and SPUR.",
+    "AI agents require machine-readable journalism and stronger human skills, which publishers cannot afford to build alone.",
+    "Shared initiatives such as DRIVE, Nordic AI Journalism and We.Publish are emerging."
+  ],
   "numbers": [
     {
-      "value": "~30",
-      "measures": "German regional publishers pooling data in DRIVE",
-      "source": "not named in the digest",
+      "value": "hundreds of thousands",
+      "measures": "protesters in Prague against Czech public media reform",
+      "source": "author, unsourced",
+      "source_url": null
+    },
+    {
+      "value": "thousands",
+      "measures": "marchers in Istanbul for press freedom",
+      "source": "author, unsourced",
+      "source_url": null
+    },
+    {
+      "value": "25-year low",
+      "measures": "global press freedom in 2026",
+      "source": "Reporters Without Borders",
+      "source_url": null,
       "as_cited_by": "Alexandra Borchardt"
+    },
+    {
+      "value": "about 30",
+      "measures": "regional publishers in Germany's DRIVE data-pooling initiative",
+      "source": "author, unsourced",
+      "source_url": null
     }
   ],
   "entities": [
     {
+      "name": "Reporters Without Borders",
+      "kind": "organisation",
+      "said": "Found press freedom at a 25-year low."
+    },
+    {
+      "name": "WAN-IFRA and EBU",
+      "kind": "organisation",
+      "said": "Partnered on the News Integrity Initiative to press demands on AI companies."
+    },
+    {
+      "name": "SPUR coalition",
+      "kind": "organisation",
+      "said": "Coalition formed in 2026 by media companies to press their interests in the AI economy."
+    },
+    {
       "name": "DRIVE",
       "kind": "organisation",
-      "said": "a pool of German regional publishers sharing data"
+      "said": "German regional publishers pooling data and insights."
+    },
+    {
+      "name": "Nordic AI Journalism",
+      "kind": "organisation",
+      "said": "Network building knowledge on AI in newsrooms."
+    },
+    {
+      "name": "We.Publish",
+      "kind": "organisation",
+      "said": "Swiss foundation-backed initiative around content management systems."
+    },
+    {
+      "name": "Capital Stacks of Journalism study",
+      "kind": "organisation",
+      "said": "Predicted a threat model of media investment would spread."
     }
   ],
-  "quote": "connection will likely be the new reach",
+  "quote": "In the AI age, connection will likely be the new reach.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Build alliances with the public and investors.",
+    "Join or form collective efforts on AI policy.",
+    "Share technology and training capacity rather than duplicating it.",
+    "Develop human-to-human skills alongside machine-readable content."
+  ],
+  "predictions": [
+    {
+      "text": "Connection will become the new reach in the AI age.",
+      "checkable": false
+    },
+    {
+      "text": "More media companies will seek allies among the public, investors and former competitors.",
+      "checkable": false
+    },
+    {
+      "text": "Many more organisations will join coalitions such as SPUR .",
+      "checkable": true
+    },
+    {
+      "text": "Winner-take-all dynamics will persist in English-language media.",
+      "checkable": false
+    }
+  ],
   "tags": [
-    "cooperation",
-    "data-pooling",
-    "machine-readable",
-    "agents"
+    "builders",
+    "agents",
+    "ai-bots-payment",
+    "policy-politics",
+    "audience",
+    "data-and-archives"
   ],
   "themes": [
-    "ai-must-pay"
+    "agents-as-readers",
+    "ai-must-pay",
+    "builders-and-open-models"
   ],
+  "evidence_strength": "mixed",
   "verification": {
-    "status": "unverified-digest",
-    "read_at": null,
+    "status": "extracted",
+    "read_at": "2026-12-11",
     "checked_at": null,
-    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell."
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/cooperation-is-the-new-competition.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

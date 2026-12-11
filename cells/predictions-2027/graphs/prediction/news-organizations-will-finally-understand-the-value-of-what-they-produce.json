@@ -1,33 +1,177 @@
 {
   "id": "news-organizations-will-finally-understand-the-value-of-what-they-produce",
   "kind": "prediction",
-  "title": "Sonali Verma: prediction for 2027",
+  "title": "News organizations will finally understand the value of what they produce",
   "source_url": "https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "piece",
-      "label": "Sonali Verma: prediction for 2027",
+      "label": "News organizations will finally understand the value of what they produce",
       "kind": "piece",
-      "summary": "News organisations will come to value what they produce; the problem is focus, not money. Quote: \"News doesn't have a finance problem, it has a focus problem.\""
+      "summary": "Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. She predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide. Quote: \"2027 will bring more examples like this and help us build sustainable news businesses.\""
     },
     {
       "id": "person:sonali-verma",
       "label": "Sonali Verma",
       "kind": "person",
-      "summary": "INMA"
+      "summary": "Author of the piece."
     },
     {
       "id": "claim",
-      "label": "News organisations will come to value what they produce; the problem is focus, not money",
+      "label": "Verma argues news suffers from a lack of focus rather than money, trying to serve too…",
       "kind": "claim",
-      "summary": "News organisations will come to value what they produce; the problem is focus, not money."
+      "summary": "Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. She predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide."
+    },
+    {
+      "id": "claim-1",
+      "label": "Newsrooms produce what they think is a good idea rather than what users need, and often…",
+      "kind": "claim",
+      "summary": "Newsrooms produce what they think is a good idea rather than what users need, and often ignore their own audience data."
+    },
+    {
+      "id": "claim-2",
+      "label": "AI answer engines are popular because they are useful",
+      "kind": "claim",
+      "summary": "AI answer engines are popular because they are useful."
+    },
+    {
+      "id": "claim-3",
+      "label": "Featuring human journalists and showing reporting process differentiates news from AI and…",
+      "kind": "claim",
+      "summary": "Featuring human journalists and showing reporting process differentiates news from AI and builds trust."
+    },
+    {
+      "id": "claim-4",
+      "label": "Value lies in underlying knowledge, processes and unpublished material, not only in…",
+      "kind": "claim",
+      "summary": "Value lies in underlying knowledge, processes and unpublished material, not only in published articles."
+    },
+    {
+      "id": "claim-5",
+      "label": "Newsrooms worldwide are already doing less but better, opening editorial meetings and…",
+      "kind": "claim",
+      "summary": "Newsrooms worldwide are already doing less but better, opening editorial meetings and letting readers query source material."
     },
     {
       "id": "org-inma",
       "label": "INMA",
       "kind": "organisation",
-      "summary": "The author's organisation, as stated on the page."
+      "summary": "author's employer and source for several examples"
+    },
+    {
+      "id": "org-times-uk",
+      "label": "The Times UK",
+      "kind": "organisation",
+      "summary": "cut output by 25% and gained traffic by focusing on exclusive journalism"
+    },
+    {
+      "id": "org-economist",
+      "label": "The Economist",
+      "kind": "organisation",
+      "summary": "now foregrounds named editors in newsletters and video podcasts"
+    },
+    {
+      "id": "org-tortoise-media",
+      "label": "Tortoise Media",
+      "kind": "organisation",
+      "summary": "invites readers into editorial meetings"
+    },
+    {
+      "id": "org-diario-vivo",
+      "label": "Diario Vivo",
+      "kind": "organisation",
+      "summary": "Spanish live, unrecorded journalism theatre shows"
+    },
+    {
+      "id": "org-every",
+      "label": "Every",
+      "kind": "organisation",
+      "summary": "lets readers query articles and sources, and lets subscribers' AI agents access reporting"
+    },
+    {
+      "id": "org-nation-media-group",
+      "label": "Nation Media Group",
+      "kind": "organisation",
+      "summary": "uses AI to flag overcovered and promising angles; allocates budget by story impact"
+    },
+    {
+      "id": "org-itroms",
+      "label": "iTromsø",
+      "kind": "organisation",
+      "summary": "AI agents ask writers what the content will help readers do"
+    },
+    {
+      "id": "org-mediacorp-the-inquirer-san-francisco-standard",
+      "label": "Mediacorp, The Inquirer, San Francisco Standard",
+      "kind": "organisation",
+      "summary": "examples of needs-focused audience strategy and granular personalisation"
+    },
+    {
+      "id": "org-chicago-public-media-chicago-com",
+      "label": "Chicago Public Media (Chicago.com)",
+      "kind": "organisation",
+      "summary": "hyperlocal community platform with events, guides and forums"
+    },
+    {
+      "id": "prediction-1",
+      "label": "News organisations will come to understand the value of their work by focusing on…",
+      "kind": "prediction",
+      "summary": "News organisations will come to understand the value of their work by focusing on audience needs."
+    },
+    {
+      "id": "prediction-2",
+      "label": "More examples of focused, needs-driven newsrooms will emerge in 2027 and support…",
+      "kind": "prediction",
+      "summary": "More examples of focused, needs-driven newsrooms will emerge in 2027 and support sustainable businesses."
+    },
+    {
+      "id": "evidence-1",
+      "label": "25%",
+      "kind": "evidence",
+      "summary": "Cut in content production at The Times UK, which reported record traffic and engagement. Source: INMA, as cited by Sonali Verma."
+    },
+    {
+      "id": "evidence-2",
+      "label": "about 35 shows in 10 years; 150 to nearly 1,000 attendees",
+      "kind": "evidence",
+      "summary": "Diario Vivo live shows and audience growth. Source: author, unsourced."
+    },
+    {
+      "id": "evidence-3",
+      "label": "40% / 30% / 20% / 10%",
+      "kind": "evidence",
+      "summary": "Nation Media Group budget split across high-impact stories, enterprise, daily news and format experiments. Source: INMA, as cited by Sonali Verma."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Define what is distinctive and stop producing everything else",
+      "kind": "recommendation",
+      "summary": "Define what is distinctive and stop producing everything else."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Feature the human journalists behind the work",
+      "kind": "recommendation",
+      "summary": "Feature the human journalists behind the work."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Show the reporting process to demonstrate verification",
+      "kind": "recommendation",
+      "summary": "Show the reporting process to demonstrate verification."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Identify which user needs content meets and shape it to be useful",
+      "kind": "recommendation",
+      "summary": "Identify which user needs content meets and shape it to be useful."
+    },
+    {
+      "id": "recommendation-5",
+      "label": "Treat underlying knowledge and unpublished material as core value, including making it…",
+      "kind": "recommendation",
+      "summary": "Treat underlying knowledge and unpublished material as core value, including making it accessible to readers' own AI agents."
     }
   ],
   "edges": [
@@ -42,9 +186,199 @@
       "rel": "states"
     },
     {
-      "from": "person:sonali-verma",
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
       "to": "org-inma",
-      "rel": "affiliated-with"
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-times-uk",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-economist",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-tortoise-media",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-diario-vivo",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-every",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-nation-media-group",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-itroms",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-mediacorp-the-inquirer-san-francisco-standard",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-chicago-public-media-chicago-com",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "org-inma",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-3",
+      "to": "org-inma",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-5",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-5",
+      "to": "claim",
+      "rel": "answers"
     }
   ]
 }

@@ -1,0 +1,242 @@
+{
+  "id": "news-orgs-find-new-ways-to-get-more-doers",
+  "kind": "prediction",
+  "title": "News orgs find new ways to get more doers",
+  "source_url": "https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "News orgs find new ways to get more doers",
+      "kind": "piece",
+      "summary": "Good ideas in news organisations stall because stretched staff lack capacity to test them. Myers predicts that in 2027 newsrooms will bring in embedded, hands-on doers, fractional, temporary or shared across organisations, who build systems and test products before permanent commitment, supported by new forms of catalytic capital. Quote: \"Coaching imparts a method; consultants advise on a project.\""
+    },
+    {
+      "id": "person:kate-myers",
+      "label": "Kate Myers",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Good ideas in news organisations stall because stretched staff lack capacity to test them",
+      "kind": "claim",
+      "summary": "Good ideas in news organisations stall because stretched staff lack capacity to test them. Myers predicts that in 2027 newsrooms will bring in embedded, hands-on doers, fractional, temporary or shared across organisations, who build systems and test products before permanent commitment, supported by new forms of catalytic capital."
+    },
+    {
+      "id": "claim-1",
+      "label": "Innovative leaders are overloaded, leading to burnout and stalled ideas",
+      "kind": "claim",
+      "summary": "Innovative leaders are overloaded, leading to burnout and stalled ideas."
+    },
+    {
+      "id": "claim-2",
+      "label": "Coaches change what leaders know, but embedded doers change how organisations actually…",
+      "kind": "claim",
+      "summary": "Coaches change what leaders know, but embedded doers change how organisations actually operate."
+    },
+    {
+      "id": "claim-3",
+      "label": "Embedded experts can build products and revenue before an organisation commits to…",
+      "kind": "claim",
+      "summary": "Embedded experts can build products and revenue before an organisation commits to permanent hires, or show an idea should be dropped."
+    },
+    {
+      "id": "claim-4",
+      "label": "Sharing senior roles such as a chief revenue officer across outlets makes fair pay for…",
+      "kind": "claim",
+      "summary": "Sharing senior roles such as a chief revenue officer across outlets makes fair pay for top talent affordable."
+    },
+    {
+      "id": "claim-5",
+      "label": "Journalism needs stronger operational infrastructure",
+      "kind": "claim",
+      "summary": "Journalism needs stronger operational infrastructure."
+    },
+    {
+      "id": "org-purple-pen-labs",
+      "label": "Purple Pen Labs",
+      "kind": "organisation",
+      "summary": "author's company"
+    },
+    {
+      "id": "prediction-1",
+      "label": "News organisations will increasingly use embedded fractional, temporary or shared staff…",
+      "kind": "prediction",
+      "summary": "News organisations will increasingly use embedded fractional, temporary or shared staff in 2027."
+    },
+    {
+      "id": "prediction-2",
+      "label": "New funding tools such as loans, impact investment and other catalytic capital may open…",
+      "kind": "prediction",
+      "summary": "New funding tools such as loans, impact investment and other catalytic capital may open up."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Bring in hands-on embedded resources rather than relying only on coaches or consultants",
+      "kind": "recommendation",
+      "summary": "Bring in hands-on embedded resources rather than relying only on coaches or consultants."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Have embedded staff build durable systems and hand them to permanent teams",
+      "kind": "recommendation",
+      "summary": "Have embedded staff build durable systems and hand them to permanent teams."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Test new products and revenue lines with embedded experts before hiring permanently",
+      "kind": "recommendation",
+      "summary": "Test new products and revenue lines with embedded experts before hiring permanently."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Share the cost of senior roles across partner organisations",
+      "kind": "recommendation",
+      "summary": "Share the cost of senior roles across partner organisations."
+    },
+    {
+      "id": "recommendation-5",
+      "label": "Borrow shared-services and fractional staffing models from other industries",
+      "kind": "recommendation",
+      "summary": "Borrow shared-services and fractional staffing models from other industries."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:kate-myers",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-purple-pen-labs",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-5",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-5",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

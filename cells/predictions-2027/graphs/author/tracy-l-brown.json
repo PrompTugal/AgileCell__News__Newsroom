@@ -1,0 +1,243 @@
+{
+  "id": "tracy-l-brown",
+  "kind": "author",
+  "title": "Tracy L. Brown: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "journalism-exits-the-safe-zone/piece",
+      "label": "Journalism exits the safe zone",
+      "kind": "piece",
+      "summary": "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. She calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027. Quote: \"It means no longer staying in the safe zone.\""
+    },
+    {
+      "id": "person:tracy-l-brown",
+      "label": "Tracy L. Brown",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "journalism-exits-the-safe-zone/claim",
+      "label": "Brown argues that while journalism's core purpose of independent, fact-based reporting is…",
+      "kind": "claim",
+      "summary": "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. She calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027."
+    },
+    {
+      "id": "journalism-exits-the-safe-zone/claim-1",
+      "label": "The industry is changing at record speed, with some outlets moving ahead and others…",
+      "kind": "claim",
+      "summary": "The industry is changing at record speed, with some outlets moving ahead and others falling behind."
+    },
+    {
+      "id": "journalism-exits-the-safe-zone/claim-2",
+      "label": "Public media lost its federal funding in 2025 when the Corporation for Public…",
+      "kind": "claim",
+      "summary": "Public media lost its federal funding in 2025 when the Corporation for Public Broadcasting was dissolved."
+    },
+    {
+      "id": "journalism-exits-the-safe-zone/claim-3",
+      "label": "AI and tech giants further weakened the press in 2026",
+      "kind": "claim",
+      "summary": "AI and tech giants further weakened the press in 2026."
+    },
+    {
+      "id": "journalism-exits-the-safe-zone/claim-4",
+      "label": "A change in congressional control could open a path to restoring public media funding and…",
+      "kind": "claim",
+      "summary": "A change in congressional control could open a path to restoring public media funding and slowing AI."
+    },
+    {
+      "id": "journalism-exits-the-safe-zone/org-corporation-for-public-broadcasting",
+      "label": "Corporation for Public Broadcasting",
+      "kind": "organisation",
+      "summary": "Dissolved in 2025, ending federal support for public media."
+    },
+    {
+      "id": "journalism-exits-the-safe-zone/org-chicago-public-media",
+      "label": "Chicago Public Media",
+      "kind": "organisation",
+      "summary": "Author's employer."
+    },
+    {
+      "id": "journalism-exits-the-safe-zone/org-us-congress",
+      "label": "US Congress",
+      "kind": "organisation",
+      "summary": "A possible Democratic majority is seen as a chance to restore funding."
+    },
+    {
+      "id": "journalism-exits-the-safe-zone/prediction-1",
+      "label": "2027 will show the consequences of both the funding loss and AI pressures",
+      "kind": "prediction",
+      "summary": "2027 will show the consequences of both the funding loss and AI pressures."
+    },
+    {
+      "id": "journalism-exits-the-safe-zone/prediction-2",
+      "label": "The majority of news organisations will pursue collective action and collaboration in the…",
+      "kind": "prediction",
+      "summary": "The majority of news organisations will pursue collective action and collaboration in the coming year."
+    },
+    {
+      "id": "journalism-exits-the-safe-zone/evidence-1",
+      "label": "nearly six decades",
+      "kind": "evidence",
+      "summary": "Length of federal funding commitment to public media before it ended in 2025. Source: author, unsourced."
+    },
+    {
+      "id": "journalism-exits-the-safe-zone/recommendation-1",
+      "label": "Leave the safe zone and stop staying quiet",
+      "kind": "recommendation",
+      "summary": "Leave the safe zone and stop staying quiet."
+    },
+    {
+      "id": "journalism-exits-the-safe-zone/recommendation-2",
+      "label": "Stand together against attacks on the press and against platform terms that reduce…",
+      "kind": "recommendation",
+      "summary": "Stand together against attacks on the press and against platform terms that reduce publishers' control of content."
+    },
+    {
+      "id": "journalism-exits-the-safe-zone/recommendation-3",
+      "label": "Help creators and influencers establish credibility standards",
+      "kind": "recommendation",
+      "summary": "Help creators and influencers establish credibility standards."
+    },
+    {
+      "id": "journalism-exits-the-safe-zone/recommendation-4",
+      "label": "Collaborate on investigations, fundraising, new revenue models, community ventures and…",
+      "kind": "recommendation",
+      "summary": "Collaborate on investigations, fundraising, new revenue models, community ventures and DEI work."
+    }
+  ],
+  "edges": [
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "person:tracy-l-brown",
+      "rel": "authored-by"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "journalism-exits-the-safe-zone/claim",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "journalism-exits-the-safe-zone/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/claim-1",
+      "to": "journalism-exits-the-safe-zone/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "journalism-exits-the-safe-zone/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/claim-2",
+      "to": "journalism-exits-the-safe-zone/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "journalism-exits-the-safe-zone/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/claim-3",
+      "to": "journalism-exits-the-safe-zone/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "journalism-exits-the-safe-zone/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/claim-4",
+      "to": "journalism-exits-the-safe-zone/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/claim",
+      "to": "journalism-exits-the-safe-zone/org-corporation-for-public-broadcasting",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/claim",
+      "to": "journalism-exits-the-safe-zone/org-chicago-public-media",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/claim",
+      "to": "journalism-exits-the-safe-zone/org-us-congress",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "journalism-exits-the-safe-zone/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/claim",
+      "to": "journalism-exits-the-safe-zone/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "journalism-exits-the-safe-zone/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/claim",
+      "to": "journalism-exits-the-safe-zone/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/evidence-1",
+      "to": "journalism-exits-the-safe-zone/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "journalism-exits-the-safe-zone/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/recommendation-1",
+      "to": "journalism-exits-the-safe-zone/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "journalism-exits-the-safe-zone/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/recommendation-2",
+      "to": "journalism-exits-the-safe-zone/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "journalism-exits-the-safe-zone/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/recommendation-3",
+      "to": "journalism-exits-the-safe-zone/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "journalism-exits-the-safe-zone/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/recommendation-4",
+      "to": "journalism-exits-the-safe-zone/claim",
+      "rel": "answers"
+    }
+  ]
+}

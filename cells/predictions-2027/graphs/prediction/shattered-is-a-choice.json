@@ -1,0 +1,280 @@
+{
+  "id": "shattered-is-a-choice",
+  "kind": "prediction",
+  "title": "Shattered is a choice",
+  "source_url": "https://www.niemanlab.org/2026/12/shattered-is-a-choice/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Shattered is a choice",
+      "kind": "piece",
+      "summary": "Revisiting his bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech. Media owners who complied early with the administration will not become defenders of journalism, so journalists and independent institutions must band together and refuse to treat the damage as permanent. Quote: \"Bad actors have spent two years shattering norms.\""
+    },
+    {
+      "id": "person:david-sleight",
+      "label": "David Sleight",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Revisiting his bleak 2025 outlook, Sleight says local news remains grim, AI…",
+      "kind": "claim",
+      "summary": "Revisiting his bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech. Media owners who complied early with the administration will not become defenders of journalism, so journalists and independent institutions must band together and refuse to treat the damage as permanent."
+    },
+    {
+      "id": "claim-1",
+      "label": "The local news outlook remains bleak with only a few bright spots",
+      "kind": "claim",
+      "summary": "The local news outlook remains bleak with only a few bright spots."
+    },
+    {
+      "id": "claim-2",
+      "label": "Both investor enthusiasm for AI everywhere and labour's blanket resistance to it are…",
+      "kind": "claim",
+      "summary": "Both investor enthusiasm for AI everywhere and labour's blanket resistance to it are mistaken."
+    },
+    {
+      "id": "claim-3",
+      "label": "Newsrooms continue to cede technical leadership to Big Tech firms whose interests diverge…",
+      "kind": "claim",
+      "summary": "Newsrooms continue to cede technical leadership to Big Tech firms whose interests diverge from journalism's."
+    },
+    {
+      "id": "claim-4",
+      "label": "Newsrooms depend on corporate parents that answer to profit or to pleasing a…",
+      "kind": "claim",
+      "summary": "Newsrooms depend on corporate parents that answer to profit or to pleasing a constituency, recently the government."
+    },
+    {
+      "id": "claim-5",
+      "label": "The Gilded Age to Progressive Era parallel has become more apt after shifts in…",
+      "kind": "claim",
+      "summary": "The Gilded Age to Progressive Era parallel has become more apt after shifts in congressional leadership."
+    },
+    {
+      "id": "org-stuntbox-llc",
+      "label": "Stuntbox LLC",
+      "kind": "organisation",
+      "summary": "author's consultancy"
+    },
+    {
+      "id": "org-nvidia",
+      "label": "Nvidia",
+      "kind": "organisation",
+      "summary": "described as AI's central bank and facing a possible reckoning"
+    },
+    {
+      "id": "org-atlantic-and-the-wall-street-journal",
+      "label": "The Atlantic and The Wall Street Journal",
+      "kind": "organisation",
+      "summary": "cited on AI corporate leadership and Nvidia's role"
+    },
+    {
+      "id": "prediction-1",
+      "label": "Established media owners' pushback against executive overreach will be halting and uneven",
+      "kind": "prediction",
+      "summary": "Established media owners' pushback against executive overreach will be halting and uneven."
+    },
+    {
+      "id": "prediction-2",
+      "label": "The administration will remain powerful and erratic despite being weakened",
+      "kind": "prediction",
+      "summary": "The administration will remain powerful and erratic despite being weakened."
+    },
+    {
+      "id": "prediction-3",
+      "label": "Owners who obeyed in advance will not become defenders of journalism",
+      "kind": "prediction",
+      "summary": "Owners who obeyed in advance will not become defenders of journalism."
+    },
+    {
+      "id": "prediction-4",
+      "label": "AI overinvestment is heading towards a reckoning, timing uncertain",
+      "kind": "prediction",
+      "summary": "AI overinvestment is heading towards a reckoning, timing uncertain."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Journalists and aligned independent institutions should band together to build collective…",
+      "kind": "recommendation",
+      "summary": "Journalists and aligned independent institutions should band together to build collective strength."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Share work and methods across the industry and with the public",
+      "kind": "recommendation",
+      "summary": "Share work and methods across the industry and with the public."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Expect normal friction during progress and do not mistake it for disaster",
+      "kind": "recommendation",
+      "summary": "Expect normal friction during progress and do not mistake it for disaster."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Do not accept the damage to norms as permanent",
+      "kind": "recommendation",
+      "summary": "Do not accept the damage to norms as permanent."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:david-sleight",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-stuntbox-llc",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-nvidia",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-atlantic-and-the-wall-street-journal",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-4",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

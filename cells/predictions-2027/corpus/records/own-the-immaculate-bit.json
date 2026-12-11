@@ -5,32 +5,66 @@
     "name": "Matt Karolian",
     "id": "matt-karolian",
     "role": null,
-    "organisation": "Boston Globe"
+    "organisation": null,
+    "role_as_stated": "Matt Karolian is vice president of platforms and AI at Boston Globe Media."
   },
-  "headline": null,
-  "thesis": "The first digital record of an event is scarce and valuable; publishers will become information companies that license knowledge graphs to enterprises.",
+  "headline": "Own the immaculate bit",
+  "thesis": "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. He predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs.",
+  "claims": [
+    "Original first-hand records of events are the scarcest input for AI.",
+    "Publishers have sold articles, not the underlying facts that AI now demands.",
+    "Digital transformation has largely meant moving print content to screens.",
+    "Facts cannot be owned but can be gathered, structured, verified and protected through controlled access.",
+    "Others, including search, social and early LLM developers, profited from publishers' content in the past."
+  ],
   "numbers": [],
   "entities": [
     {
+      "name": "Boston Globe Media",
+      "kind": "organisation",
+      "said": "Author's employer."
+    },
+    {
       "name": "AppliedXL",
       "kind": "organisation",
-      "said": "cited, with Francesco Marconi, as a model for licensing structured information"
+      "said": "Hosts Francesco Marconi's research arguing that originating facts is journalism's scarce half, cited approvingly."
     }
   ],
-  "quote": null,
+  "quote": "Nobody else makes immaculate bits at our scale.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Sell the underlying facts as well as the article.",
+    "Build continuously updated knowledge graphs from original reporting.",
+    "Use those graphs for consumer products and enterprise revenue.",
+    "Control access to structured facts rather than repeating past mistakes with platforms."
+  ],
+  "predictions": [
+    {
+      "text": "A small group of the strongest publishers will reorganise as information companies in 2027.",
+      "checkable": false
+    },
+    {
+      "text": "These publishers will build structured knowledge graphs to power their own products and license to enterprise customers.",
+      "checkable": false
+    }
+  ],
   "tags": [
-    "first-record",
-    "knowledge-graphs",
-    "licensing",
-    "enterprise"
+    "data-and-archives",
+    "ai-bots-payment",
+    "funding-business-model",
+    "provenance-trust"
   ],
   "themes": [
-    "ai-must-pay"
+    "ai-must-pay",
+    "business-models",
+    "provenance-and-proof-of-human"
   ],
+  "evidence_strength": "opinion",
   "verification": {
-    "status": "unverified-digest",
-    "read_at": null,
+    "status": "extracted",
+    "read_at": "2026-12-11",
     "checked_at": null,
-    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell."
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/own-the-immaculate-bit.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

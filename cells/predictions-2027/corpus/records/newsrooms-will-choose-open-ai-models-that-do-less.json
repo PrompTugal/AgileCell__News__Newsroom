@@ -5,49 +5,115 @@
     "name": "Aimee Rinehart",
     "id": "aimee-rinehart",
     "role": null,
-    "organisation": null
+    "organisation": null,
+    "role_as_stated": "Aimee Rinehart works with organizations on AI strategy, policy, and adoption through Frontier Collective."
   },
-  "headline": null,
-  "thesis": "Newsrooms will choose open, smaller AI models that do less but run locally and cost less.",
+  "headline": "Newsrooms will choose open AI models that do less",
+  "thesis": "Rinehart predicts that by 2027 even small newsrooms will test open-source models, some running them locally, driven chiefly by cost pressure from finance departments. Narrower, customised models stabilise output and spending, keep data in-house and avoid vendor lock-in, and newsrooms are already favouring tools with fewer, approved functions.",
+  "claims": [
+    "Rising enterprise seat and server costs are a frequent concern among newsroom AI practitioners.",
+    "Using oversized models for straightforward tasks wastes money; smaller models can be far cheaper.",
+    "Local models keep data in-house, stabilise output and avoid vendor lock-in and unexpected features.",
+    "The AP moved to narrower photo software and the New York Times warned photographers about AI features in Photoshop.",
+    "Open-source tools such as Ollama and LibreChat are available to any newsroom."
+  ],
   "numbers": [
     {
-      "value": "10x cheaper",
-      "measures": "cost of a mini model relative to a larger one",
-      "source": "not named in the digest",
+      "value": "10 times cheaper",
+      "measures": "cost of a mini model compared with a large one",
+      "source": "Dylan Freeman, New York Times, at NICAR",
+      "source_url": "https://generative-ai-newsroom.com/how-to-budget-for-your-newsrooms-ai-project-28d7e5a169a0",
       "as_cited_by": "Aimee Rinehart"
+    },
+    {
+      "value": "thousands of dollars",
+      "measures": "overspend on projects using an oversized model",
+      "source": "Dylan Freeman, New York Times, at NICAR",
+      "source_url": "https://generative-ai-newsroom.com/how-to-budget-for-your-newsrooms-ai-project-28d7e5a169a0",
+      "as_cited_by": "Aimee Rinehart"
+    },
+    {
+      "value": "about 300",
+      "measures": "members of the Humans in the Loop community",
+      "source": "author, unsourced",
+      "source_url": null
+    },
+    {
+      "value": "32 GB",
+      "measures": "recommended computer memory for running local models",
+      "source": "author, unsourced",
+      "source_url": null
     }
   ],
   "entities": [
     {
-      "name": "Ollama",
-      "kind": "product",
-      "said": "local model runner"
+      "name": "The New York Times",
+      "kind": "organisation",
+      "said": "AI editor reported overspending on large models; built News Agent on LibreChat; warned photographers about Photoshop AI."
     },
     {
-      "name": "LibreChat",
-      "kind": "product",
-      "said": "open chat interface"
+      "name": "Associated Press",
+      "kind": "organisation",
+      "said": "Moved its photo department to Capture One with limited approved functions."
     },
     {
-      "name": "Obsidian",
-      "kind": "product",
-      "said": "used with MCP"
+      "name": "Adobe",
+      "kind": "organisation",
+      "said": "Photoshop update with AI features flagged by the NYT."
+    },
+    {
+      "name": "Ollama, LibreChat, Obsidian",
+      "kind": "organisation",
+      "said": "Tools recommended for local models, chat interfaces and data portability."
+    },
+    {
+      "name": "Thomson Reuters",
+      "kind": "organisation",
+      "said": "Model recommended for local testing, free for non-commercial use."
+    },
+    {
+      "name": "Frontier Collective / Humans in the Loop",
+      "kind": "organisation",
+      "said": "Author's organisation and community."
     }
   ],
-  "quote": "your information never has to leave the building",
+  "quote": "If you’re running a model locally, your information never has to leave the building.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Build data portability, for example an Obsidian vault connected through MCP.",
+    "Try running models locally with Ollama on a machine with ample memory.",
+    "Explore open-source chat interfaces such as LibreChat.",
+    "Match model size to the task rather than using one giant model for everything."
+  ],
+  "predictions": [
+    {
+      "text": "By 2027 even small newsrooms will test open-source models, some running them locally .",
+      "checkable": true
+    },
+    {
+      "text": "Finance departments will drive the shift to smaller models.",
+      "checkable": false
+    },
+    {
+      "text": "Newsrooms will demand accountability from AI over what or who their source is.",
+      "checkable": false
+    }
+  ],
   "tags": [
     "open-models",
-    "local-models",
-    "cost",
-    "privacy"
+    "ai-in-newsroom",
+    "builders",
+    "data-and-archives"
   ],
   "themes": [
     "builders-and-open-models"
   ],
+  "evidence_strength": "mixed",
   "verification": {
-    "status": "unverified-digest",
-    "read_at": null,
+    "status": "extracted",
+    "read_at": "2026-12-11",
     "checked_at": null,
-    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell."
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-will-choose-open-ai-models-that-do-less.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

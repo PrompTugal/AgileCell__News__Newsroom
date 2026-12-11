@@ -1,0 +1,302 @@
+{
+  "id": "local-news-funding-builds-learning-in",
+  "kind": "prediction",
+  "title": "Local news funding builds learning in",
+  "source_url": "https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Local news funding builds learning in",
+      "kind": "piece",
+      "summary": "Darr argues that local news produces wide civic benefits, from crowdfunding success to lower loneliness and fairer mortgage lending, that clicks and pageviews cannot capture. As funders and policymakers increasingly treat local news as civic infrastructure, they will want evidence of civic return. He urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms. Quote: \"Randomization, when feasible, is the gold standard.\""
+    },
+    {
+      "id": "person:joshua-p-darr",
+      "label": "Joshua P. Darr",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Darr argues that local news produces wide civic benefits, from crowdfunding success to…",
+      "kind": "claim",
+      "summary": "Darr argues that local news produces wide civic benefits, from crowdfunding success to lower loneliness and fairer mortgage lending, that clicks and pageviews cannot capture. As funders and policymakers increasingly treat local news as civic infrastructure, they will want evidence of civic return. He urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms."
+    },
+    {
+      "id": "claim-1",
+      "label": "Research links stronger local news to outcomes such as crowdfunding success, reduced…",
+      "kind": "claim",
+      "summary": "Research links stronger local news to outcomes such as crowdfunding success, reduced loneliness and more equitable lending."
+    },
+    {
+      "id": "claim-2",
+      "label": "Supporters increasingly frame local news as civic infrastructure",
+      "kind": "claim",
+      "summary": "Supporters increasingly frame local news as civic infrastructure."
+    },
+    {
+      "id": "claim-3",
+      "label": "Advertising metrics like pageviews fail to capture these wider benefits and will matter…",
+      "kind": "claim",
+      "summary": "Advertising metrics like pageviews fail to capture these wider benefits and will matter less."
+    },
+    {
+      "id": "claim-4",
+      "label": "Academic research gives newsrooms little practical guidance on demonstrating their…",
+      "kind": "claim",
+      "summary": "Academic research gives newsrooms little practical guidance on demonstrating their contribution."
+    },
+    {
+      "id": "org-press-forward",
+      "label": "Press Forward",
+      "kind": "organisation",
+      "summary": "Its impact report calls local news essential civic infrastructure."
+    },
+    {
+      "id": "org-knight-foundation",
+      "label": "Knight Foundation",
+      "kind": "organisation",
+      "summary": "Former president Alberto Ibargüen cited as framing journalism as civic infrastructure."
+    },
+    {
+      "id": "org-state-of-california",
+      "label": "State of California",
+      "kind": "organisation",
+      "summary": "A 2026 state law strengthening local journalism is cited as a model for statewide measurement."
+    },
+    {
+      "id": "org-local-news-research-hub",
+      "label": "Local News Research Hub",
+      "kind": "organisation",
+      "summary": "Source of academic research on local news."
+    },
+    {
+      "id": "org-local-next-lab-syracuse-university",
+      "label": "Local NExT Lab, Syracuse University",
+      "kind": "organisation",
+      "summary": "Author's affiliations."
+    },
+    {
+      "id": "prediction-1",
+      "label": "Researchers will start working out how to measure local news impact without burdening…",
+      "kind": "prediction",
+      "summary": "Researchers will start working out how to measure local news impact without burdening newsrooms."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Funders and policymakers will expect evidence of civic returns rather than anecdotes",
+      "kind": "prediction",
+      "summary": "Funders and policymakers will expect evidence of civic returns rather than anecdotes."
+    },
+    {
+      "id": "prediction-3",
+      "label": "2027 offers an opportunity to build a realistic evaluation framework linking newsroom…",
+      "kind": "prediction",
+      "summary": "2027 offers an opportunity to build a realistic evaluation framework linking newsroom work to research."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Plan and budget research design before distributing funds",
+      "kind": "recommendation",
+      "summary": "Plan and budget research design before distributing funds."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Use staggered rollouts and pre-specified comparison communities; randomise where feasible",
+      "kind": "recommendation",
+      "summary": "Use staggered rollouts and pre-specified comparison communities; randomise where feasible."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Use AI tools to collect, clean and structure data",
+      "kind": "recommendation",
+      "summary": "Use AI tools to collect, clean and structure data."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Borrow outcome measures from academic research",
+      "kind": "recommendation",
+      "summary": "Borrow outcome measures from academic research."
+    },
+    {
+      "id": "recommendation-5",
+      "label": "Measure collectively across networks or via statewide policy such as California's 2026…",
+      "kind": "recommendation",
+      "summary": "Measure collectively across networks or via statewide policy such as California's 2026 law."
+    },
+    {
+      "id": "recommendation-6",
+      "label": "Have newsrooms report output metrics like volume of original local content and government…",
+      "kind": "recommendation",
+      "summary": "Have newsrooms report output metrics like volume of original local content and government coverage."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:joshua-p-darr",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-press-forward",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-knight-foundation",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-state-of-california",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-local-news-research-hub",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-local-next-lab-syracuse-university",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-5",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-5",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-6",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-6",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "id": "let-journalism-play-were-allowed-to-enjoy-this",
+  "kind": "prediction",
+  "title": "Let journalism play. We’re allowed to enjoy this.",
+  "source_url": "https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Let journalism play. We’re allowed to enjoy this.",
+      "kind": "piece",
+      "summary": "After years of survival mode driven by attacks on immigrants, Félix argues journalism should rediscover play: prototyping, failing quickly and enjoying storytelling. Play needs explicit time, budget and permission from leaders, and should extend to collaboration, curiosity and rest rather than being measured only by output. Quote: \"Play can make failing hurt a little less.\""
+    },
+    {
+      "id": "person:maritza-l-felix",
+      "label": "Maritza L. Félix",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "After years of survival mode driven by attacks on immigrants, Félix argues journalism…",
+      "kind": "claim",
+      "summary": "After years of survival mode driven by attacks on immigrants, Félix argues journalism should rediscover play: prototyping, failing quickly and enjoying storytelling. Play needs explicit time, budget and permission from leaders, and should extend to collaboration, curiosity and rest rather than being measured only by output."
+    },
+    {
+      "id": "claim-1",
+      "label": "Play helped build Conecta Arizona during the pandemic, but recent hostility towards…",
+      "kind": "claim",
+      "summary": "Play helped build Conecta Arizona during the pandemic, but recent hostility towards immigrants pushed journalists into survival mode."
+    },
+    {
+      "id": "claim-2",
+      "label": "Sharing ideas early and failing fast saves time and makes failure hurt less, without…",
+      "kind": "claim",
+      "summary": "Sharing ideas early and failing fast saves time and makes failure hurt less, without compromising facts or public trust."
+    },
+    {
+      "id": "claim-3",
+      "label": "Experimentation only happens when leaders allocate dedicated time and budget and stop…",
+      "kind": "claim",
+      "summary": "Experimentation only happens when leaders allocate dedicated time and budget and stop penalising unpublished attempts."
+    },
+    {
+      "id": "claim-4",
+      "label": "Journalists should step away from screens and include outsiders early so they can reshape…",
+      "kind": "claim",
+      "summary": "Journalists should step away from screens and include outsiders early so they can reshape the questions."
+    },
+    {
+      "id": "claim-5",
+      "label": "Joining existing efforts and collaborating without controlling is often better than…",
+      "kind": "claim",
+      "summary": "Joining existing efforts and collaborating without controlling is often better than starting something new."
+    },
+    {
+      "id": "org-conecta-arizona",
+      "label": "Conecta Arizona",
+      "kind": "organisation",
+      "summary": "author's Spanish-language news service, born during the pandemic"
+    },
+    {
+      "id": "org-immigrant-news-coalition",
+      "label": "Immigrant News Coalition",
+      "kind": "organisation",
+      "summary": "author is a founding member; praised for pushing funders and newsrooms beyond familiar circles"
+    },
+    {
+      "id": "prediction-1",
+      "label": "2027 will be a year in which play, experimentation and joy in storytelling return to…",
+      "kind": "prediction",
+      "summary": "2027 will be a year in which play, experimentation and joy in storytelling return to journalism."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Ask what colleagues have in mind before asking what it costs",
+      "kind": "recommendation",
+      "summary": "Ask what colleagues have in mind before asking what it costs."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Budget time and money for experimentation and do not penalise attempts that go…",
+      "kind": "recommendation",
+      "summary": "Budget time and money for experimentation and do not penalise attempts that go unpublished."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Prototype quickly and discuss failures honestly",
+      "kind": "recommendation",
+      "summary": "Prototype quickly and discuss failures honestly."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Invite outsiders in from the start and seek out overlooked colleagues' curiosity",
+      "kind": "recommendation",
+      "summary": "Invite outsiders in from the start and seek out overlooked colleagues' curiosity."
+    },
+    {
+      "id": "recommendation-5",
+      "label": "Funders should look beyond familiar circles; organisations should share contacts and join…",
+      "kind": "recommendation",
+      "summary": "Funders should look beyond familiar circles; organisations should share contacts and join existing efforts."
+    },
+    {
+      "id": "recommendation-6",
+      "label": "Respect rest and do not measure play solely by output",
+      "kind": "recommendation",
+      "summary": "Respect rest and do not measure play solely by output."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:maritza-l-felix",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-conecta-arizona",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-immigrant-news-coalition",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-5",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-5",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-6",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-6",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

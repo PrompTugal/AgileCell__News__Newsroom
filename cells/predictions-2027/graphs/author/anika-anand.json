@@ -2,14 +2,14 @@
   "id": "anika-anand",
   "kind": "author",
   "title": "Anika Anand: predictions for 2027",
-  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "source_url": "https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/",
+  "built_from": "extracted",
   "nodes": [
     {
-      "id": "tbc-anand/piece",
-      "label": "Anika Anand: prediction for 2027",
+      "id": "civic-media-becomes-a-field-of-its-own/piece",
+      "label": "Civic media becomes a field of its own",
       "kind": "piece",
-      "summary": "Civic media will become a field of its own."
+      "summary": "The collapse of local news is one symptom of Americans disconnecting from one another and from shared civic institutions. Anand predicts 2027 will be the year civic media is recognised as a distinct field, combining journalism, democracy work and community development to rebuild civic life, much as public health and accounting emerged from adjacent fields. Quote: \"New fields are created all the time out of necessity.\""
     },
     {
       "id": "person:anika-anand",
@@ -18,49 +18,281 @@
       "summary": "Author of the piece."
     },
     {
-      "id": "tbc-anand/claim",
-      "label": "Civic media will become a field of its own",
+      "id": "civic-media-becomes-a-field-of-its-own/claim",
+      "label": "The collapse of local news is one symptom of Americans disconnecting from one another and…",
       "kind": "claim",
-      "summary": "Civic media will become a field of its own."
+      "summary": "The collapse of local news is one symptom of Americans disconnecting from one another and from shared civic institutions. Anand predicts 2027 will be the year civic media is recognised as a distinct field, combining journalism, democracy work and community development to rebuild civic life, much as public health and accounting emerged from adjacent fields."
     },
     {
-      "id": "tbc-anand/org-gallup",
-      "label": "Gallup",
+      "id": "civic-media-becomes-a-field-of-its-own/claim-1",
+      "label": "Local news decline is part of a broader collapse in trust, neighbourly contact and civic…",
+      "kind": "claim",
+      "summary": "Local news decline is part of a broader collapse in trust, neighbourly contact and civic participation."
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/claim-2",
+      "label": "Journalism, the democracy field and community development each see part of the problem…",
+      "kind": "claim",
+      "summary": "Journalism, the democracy field and community development each see part of the problem but none can solve it alone."
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/claim-3",
+      "label": "New fields such as public health and accounting formed when adjacent fields recognised a…",
+      "kind": "claim",
+      "summary": "New fields such as public health and accounting formed when adjacent fields recognised a shared problem and built common infrastructure."
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/claim-4",
+      "label": "Early examples of civic media already exist, including paid neighbourhood stewards and…",
+      "kind": "claim",
+      "summary": "Early examples of civic media already exist, including paid neighbourhood stewards and charters that centre civic media."
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/claim-5",
+      "label": "The real question is how to rebuild civic life, not merely how to save local news",
+      "kind": "claim",
+      "summary": "The real question is how to rebuild civic life, not merely how to save local news."
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/org-commoner-co",
+      "label": "Commoner Co.",
       "kind": "organisation",
-      "summary": "source of the trust figure"
+      "summary": "author's company"
     },
     {
-      "id": "tbc-anand/evidence-1",
-      "label": "33%",
+      "id": "civic-media-becomes-a-field-of-its-own/org-chicago-public-media",
+      "label": "Chicago Public Media",
+      "kind": "organisation",
+      "summary": "runs a neighbourhood steward programme for chicago.com, paying residents to act as community connectors"
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/org-news-futures",
+      "label": "News Futures",
+      "kind": "organisation",
+      "summary": "charter that centres civic media, with nearly 900 signatories"
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/org-current",
+      "label": "Current",
+      "kind": "organisation",
+      "summary": "published an opinion piece urging public media to adapt to a civic media movement"
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/org-pew-research-center-gallup-aei",
+      "label": "Pew Research Center, Gallup, AEI",
+      "kind": "organisation",
+      "summary": "sources of trust and civic engagement data"
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/prediction-1",
+      "label": "Civic media will be declared a field of its own in 2027",
+      "kind": "prediction",
+      "summary": "Civic media will be declared a field of its own in 2027."
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/prediction-2",
+      "label": "More media will be designed to help people participate in their communities, not only to…",
+      "kind": "prediction",
+      "summary": "More media will be designed to help people participate in their communities, not only to inform or entertain."
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/evidence-1",
+      "label": "17% (down from 73% in 1958)",
       "kind": "evidence",
-      "summary": "Trust in media. Source: Gallup, as cited by Anika Anand."
+      "summary": "Trust in the federal government. Source: Pew Research Center, as cited by Anika Anand."
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/evidence-2",
+      "label": "33% (down from 68% in 1972)",
+      "kind": "evidence",
+      "summary": "Trust in mass media. Source: Gallup, as cited by Anika Anand."
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/evidence-3",
+      "label": "51% in 2012 to 25%",
+      "kind": "evidence",
+      "summary": "Young adults talking to neighbours at least a few times a week. Source: AEI, as cited by Anika Anand."
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/evidence-4",
+      "label": "about one-third active; six in ten largely watch or have checked out",
+      "kind": "evidence",
+      "summary": "Americans' civic participation. Source: Pew Research Center, as cited by Anika Anand."
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/evidence-5",
+      "label": "nearly 900",
+      "kind": "evidence",
+      "summary": "Signatories of the News Futures charter. Source: News Futures, as cited by Anika Anand."
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/recommendation-1",
+      "label": "Journalism, democracy and community development organisations should collaborate and…",
+      "kind": "recommendation",
+      "summary": "Journalism, democracy and community development organisations should collaborate and build shared infrastructure."
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/recommendation-2",
+      "label": "Aim to rebuild civic life rather than simply preserve local news",
+      "kind": "recommendation",
+      "summary": "Aim to rebuild civic life rather than simply preserve local news."
     }
   ],
   "edges": [
     {
-      "from": "tbc-anand/piece",
+      "from": "civic-media-becomes-a-field-of-its-own/piece",
       "to": "person:anika-anand",
       "rel": "authored-by"
     },
     {
-      "from": "tbc-anand/piece",
-      "to": "tbc-anand/claim",
+      "from": "civic-media-becomes-a-field-of-its-own/piece",
+      "to": "civic-media-becomes-a-field-of-its-own/claim",
       "rel": "states"
     },
     {
-      "from": "tbc-anand/claim",
-      "to": "tbc-anand/org-gallup",
-      "rel": "cites"
+      "from": "civic-media-becomes-a-field-of-its-own/piece",
+      "to": "civic-media-becomes-a-field-of-its-own/claim-1",
+      "rel": "states"
     },
     {
-      "from": "tbc-anand/evidence-1",
-      "to": "tbc-anand/claim",
+      "from": "civic-media-becomes-a-field-of-its-own/claim-1",
+      "to": "civic-media-becomes-a-field-of-its-own/claim",
       "rel": "supports"
     },
     {
-      "from": "tbc-anand/evidence-1",
-      "to": "tbc-anand/org-gallup",
+      "from": "civic-media-becomes-a-field-of-its-own/piece",
+      "to": "civic-media-becomes-a-field-of-its-own/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/claim-2",
+      "to": "civic-media-becomes-a-field-of-its-own/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/piece",
+      "to": "civic-media-becomes-a-field-of-its-own/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/claim-3",
+      "to": "civic-media-becomes-a-field-of-its-own/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/piece",
+      "to": "civic-media-becomes-a-field-of-its-own/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/claim-4",
+      "to": "civic-media-becomes-a-field-of-its-own/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/piece",
+      "to": "civic-media-becomes-a-field-of-its-own/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/claim-5",
+      "to": "civic-media-becomes-a-field-of-its-own/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/claim",
+      "to": "civic-media-becomes-a-field-of-its-own/org-commoner-co",
       "rel": "cites"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/claim",
+      "to": "civic-media-becomes-a-field-of-its-own/org-chicago-public-media",
+      "rel": "cites"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/claim",
+      "to": "civic-media-becomes-a-field-of-its-own/org-news-futures",
+      "rel": "cites"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/claim",
+      "to": "civic-media-becomes-a-field-of-its-own/org-current",
+      "rel": "cites"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/claim",
+      "to": "civic-media-becomes-a-field-of-its-own/org-pew-research-center-gallup-aei",
+      "rel": "cites"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/piece",
+      "to": "civic-media-becomes-a-field-of-its-own/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/claim",
+      "to": "civic-media-becomes-a-field-of-its-own/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/piece",
+      "to": "civic-media-becomes-a-field-of-its-own/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/claim",
+      "to": "civic-media-becomes-a-field-of-its-own/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/evidence-1",
+      "to": "civic-media-becomes-a-field-of-its-own/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/evidence-2",
+      "to": "civic-media-becomes-a-field-of-its-own/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/evidence-3",
+      "to": "civic-media-becomes-a-field-of-its-own/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/evidence-4",
+      "to": "civic-media-becomes-a-field-of-its-own/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/evidence-5",
+      "to": "civic-media-becomes-a-field-of-its-own/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/evidence-5",
+      "to": "civic-media-becomes-a-field-of-its-own/org-news-futures",
+      "rel": "cites"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/piece",
+      "to": "civic-media-becomes-a-field-of-its-own/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/recommendation-1",
+      "to": "civic-media-becomes-a-field-of-its-own/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/piece",
+      "to": "civic-media-becomes-a-field-of-its-own/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/recommendation-2",
+      "to": "civic-media-becomes-a-field-of-its-own/claim",
+      "rel": "answers"
     }
   ]
 }

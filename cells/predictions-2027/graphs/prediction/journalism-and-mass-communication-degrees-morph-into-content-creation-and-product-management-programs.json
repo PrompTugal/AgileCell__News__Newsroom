@@ -1,0 +1,237 @@
+{
+  "id": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs",
+  "kind": "prediction",
+  "title": "Journalism and mass communication degrees morph into content creation and product management programs",
+  "source_url": "https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Journalism and mass communication degrees morph into content creation and product management programs",
+      "kind": "piece",
+      "summary": "Royal predicts that media-related degrees will shift towards content creation and product management, though slowly. Content creation is a natural fit already reflected in new courses, while product management is harder, requiring coding, AI and product strategy skills. She argues for one integrated, flexible curriculum rather than new degrees for every technological shift. Quote: \"We need to craft programs that are current, flexible and adaptable.\""
+    },
+    {
+      "id": "person:cindy-royal",
+      "label": "Cindy Royal",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Royal predicts that media-related degrees will shift towards content creation and product…",
+      "kind": "claim",
+      "summary": "Royal predicts that media-related degrees will shift towards content creation and product management, though slowly. Content creation is a natural fit already reflected in new courses, while product management is harder, requiring coding, AI and product strategy skills. She argues for one integrated, flexible curriculum rather than new degrees for every technological shift."
+    },
+    {
+      "id": "claim-1",
+      "label": "Many programmes already offer or plan courses and certificates in social media…",
+      "kind": "claim",
+      "summary": "Many programmes already offer or plan courses and certificates in social media, short-form video, photography and podcasting."
+    },
+    {
+      "id": "claim-2",
+      "label": "Some programmes teach the entrepreneurial and analytical skills needed to support a…",
+      "kind": "claim",
+      "summary": "Some programmes teach the entrepreneurial and analytical skills needed to support a personal or organisational brand."
+    },
+    {
+      "id": "claim-3",
+      "label": "Product management requires coding, AI and strategic product knowledge, which is a harder…",
+      "kind": "claim",
+      "summary": "Product management requires coding, AI and strategic product knowledge, which is a harder curricular change."
+    },
+    {
+      "id": "claim-4",
+      "label": "Vibe coding raises questions about user needs, UX design and maintaining products at…",
+      "kind": "claim",
+      "summary": "Vibe coding raises questions about user needs, UX design and maintaining products at scale."
+    },
+    {
+      "id": "claim-5",
+      "label": "Storytelling remains central but is no longer the only tool",
+      "kind": "claim",
+      "summary": "Storytelling remains central but is no longer the only tool."
+    },
+    {
+      "id": "org-texas-state-university",
+      "label": "Texas State University",
+      "kind": "organisation",
+      "summary": "Author's employer; its Digital Media Innovation degree has sent graduates into web development and product roles."
+    },
+    {
+      "id": "org-calmatters",
+      "label": "CalMatters",
+      "kind": "organisation",
+      "summary": "Its director of product, Andrew Losowsky, is quoted on storytelling's role."
+    },
+    {
+      "id": "prediction-1",
+      "label": "Journalism and communication degrees will shift towards content creation and product…",
+      "kind": "prediction",
+      "summary": "Journalism and communication degrees will shift towards content creation and product management over the next year, though the change will not be complete."
+    },
+    {
+      "id": "prediction-2",
+      "label": "PhD programmes will follow in teaching and research",
+      "kind": "prediction",
+      "summary": "PhD programmes will follow in teaching and research."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Audit curricula and start planning now",
+      "kind": "recommendation",
+      "summary": "Audit curricula and start planning now."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Build current, flexible, adaptable programmes suited to region and faculty strengths",
+      "kind": "recommendation",
+      "summary": "Build current, flexible, adaptable programmes suited to region and faculty strengths."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Apply AI deliberately across the curriculum, organised around content and product",
+      "kind": "recommendation",
+      "summary": "Apply AI deliberately across the curriculum, organised around content and product."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Integrate content and product in one curriculum rather than creating separate degrees",
+      "kind": "recommendation",
+      "summary": "Integrate content and product in one curriculum rather than creating separate degrees."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:cindy-royal",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-texas-state-university",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-calmatters",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

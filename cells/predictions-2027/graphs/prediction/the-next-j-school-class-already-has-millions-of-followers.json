@@ -1,0 +1,259 @@
+{
+  "id": "the-next-j-school-class-already-has-millions-of-followers",
+  "kind": "prediction",
+  "title": "The next j-school class already has millions of followers",
+  "source_url": "https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "The next j-school class already has millions of followers",
+      "kind": "piece",
+      "summary": "Werkmeister observes that more journalism students already run their own content channels, so 2027 cohorts will collectively command far bigger followings than before. He argues schools should build one-to-one creator coaching into traditional degrees rather than spin off separate programmes, since journalism training still offers story skills, ethics and a trust signal. The line between content and journalism now depends on the individual post, not on credentials. Quote: \"Creators can cross that journalism line from one post to the next.\""
+    },
+    {
+      "id": "person:tristan-werkmeister",
+      "label": "Tristan Werkmeister",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Werkmeister observes that more journalism students already run their own content…",
+      "kind": "claim",
+      "summary": "Werkmeister observes that more journalism students already run their own content channels, so 2027 cohorts will collectively command far bigger followings than before. He argues schools should build one-to-one creator coaching into traditional degrees rather than spin off separate programmes, since journalism training still offers story skills, ethics and a trust signal. The line between content and journalism now depends on the individual post, not on credentials."
+    },
+    {
+      "id": "claim-1",
+      "label": "A growing share of journalism students already operate their own content channels",
+      "kind": "claim",
+      "summary": "A growing share of journalism students already operate their own content channels."
+    },
+    {
+      "id": "claim-2",
+      "label": "Some students may prefer working for themselves, valuing their own accounts above…",
+      "kind": "claim",
+      "summary": "Some students may prefer working for themselves, valuing their own accounts above employers'."
+    },
+    {
+      "id": "claim-3",
+      "label": "A degree still teaches story-finding, pitching, newsgathering, vertical video, ethics and…",
+      "kind": "claim",
+      "summary": "A degree still teaches story-finding, pitching, newsgathering, vertical video, ethics and media law, and signals quality to employers and brands."
+    },
+    {
+      "id": "claim-4",
+      "label": "Journalism standards can help creators close a trust gap with audiences",
+      "kind": "claim",
+      "summary": "Journalism standards can help creators close a trust gap with audiences."
+    },
+    {
+      "id": "claim-5",
+      "label": "Whether a post is journalism depends on the post, not on licences or employment",
+      "kind": "claim",
+      "summary": "Whether a post is journalism depends on the post, not on licences or employment."
+    },
+    {
+      "id": "org-arizona-state-and-syracuse",
+      "label": "Arizona State and Syracuse",
+      "kind": "organisation",
+      "summary": "Cited as running separate creator programmes, contrasted with the author's proposal."
+    },
+    {
+      "id": "org-reuters-institute",
+      "label": "Reuters Institute",
+      "kind": "organisation",
+      "summary": "Its 2026 Digital News Report is cited on creator trust."
+    },
+    {
+      "id": "org-cnn",
+      "label": "CNN",
+      "kind": "organisation",
+      "summary": "Author's employer."
+    },
+    {
+      "id": "org-city-st-george-s-university-of-london",
+      "label": "City St. George's, University of London",
+      "kind": "organisation",
+      "summary": "Where the author lectures."
+    },
+    {
+      "id": "prediction-1",
+      "label": "Journalism school cohorts in 2027 will have a combined following far larger than previous…",
+      "kind": "prediction",
+      "summary": "Journalism school cohorts in 2027 will have a combined following far larger than previous years."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Journalism schools will add individual creator coaching within traditional degrees",
+      "kind": "prediction",
+      "summary": "Journalism schools will add individual creator coaching within traditional degrees."
+    },
+    {
+      "id": "evidence-1",
+      "label": "no figure given",
+      "kind": "evidence",
+      "summary": "Audiences rating creators as less trustworthy than established outlets. Source: Reuters Institute Digital News Report 2026, as cited by Tristan Werkmeister."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Put audience strategy at the centre of journalism education for all students",
+      "kind": "recommendation",
+      "summary": "Put audience strategy at the centre of journalism education for all students."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Offer one-to-one coaching with creator alumni on feeds, drop-off rates, formats, niches…",
+      "kind": "recommendation",
+      "summary": "Offer one-to-one coaching with creator alumni on feeds, drop-off rates, formats, niches and posting schedules."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Write these topics into formal syllabi",
+      "kind": "recommendation",
+      "summary": "Write these topics into formal syllabi."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:tristan-werkmeister",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-arizona-state-and-syracuse",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-reuters-institute",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-cnn",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-city-st-george-s-university-of-london",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "org-reuters-institute",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

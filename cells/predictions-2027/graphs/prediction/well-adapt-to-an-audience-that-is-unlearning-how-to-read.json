@@ -1,0 +1,178 @@
+{
+  "id": "well-adapt-to-an-audience-that-is-unlearning-how-to-read",
+  "kind": "prediction",
+  "title": "We'll adapt to an audience that is unlearning how to read",
+  "source_url": "https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "We'll adapt to an audience that is unlearning how to read",
+      "kind": "piece",
+      "summary": "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but he cautions against simply satisfying readers, since journalism should provoke and help people ask better questions. Quote: \"Rather than provide simple answers, we might prefer to help our readers ask better questions.\""
+    },
+    {
+      "id": "person:daniel-trielli",
+      "label": "Daniel Trielli",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience…",
+      "kind": "claim",
+      "summary": "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but he cautions against simply satisfying readers, since journalism should provoke and help people ask better questions."
+    },
+    {
+      "id": "claim-1",
+      "label": "Fears that new media threaten reading are long-standing, from TV to vertical video",
+      "kind": "claim",
+      "summary": "Fears that new media threaten reading are long-standing, from TV to vertical video."
+    },
+    {
+      "id": "claim-2",
+      "label": "News has relied on readers accepting a story's gaps and drawing their own conclusions",
+      "kind": "claim",
+      "summary": "News has relied on readers accepting a story's gaps and drawing their own conclusions."
+    },
+    {
+      "id": "claim-3",
+      "label": "Readers now use chatbots to ask their own questions, even though answers may be wrong",
+      "kind": "claim",
+      "summary": "Readers now use chatbots to ask their own questions, even though answers may be wrong."
+    },
+    {
+      "id": "claim-4",
+      "label": "News organisations are adding AI summaries, chatbots and chatbot sourcing partnerships",
+      "kind": "claim",
+      "summary": "News organisations are adding AI summaries, chatbots and chatbot sourcing partnerships."
+    },
+    {
+      "id": "org-university-of-maryland-philip-merrill-college-of-journalism",
+      "label": "University of Maryland Philip Merrill College of Journalism",
+      "kind": "organisation",
+      "summary": "Author's employer."
+    },
+    {
+      "id": "prediction-1",
+      "label": "News organisations' AI summaries, chatbots and platform partnerships will grow in 2027…",
+      "kind": "prediction",
+      "summary": "News organisations' AI summaries, chatbots and platform partnerships will grow in 2027, bringing benefits and risks."
+    },
+    {
+      "id": "prediction-2",
+      "label": "A market will exist for AI-free 'artisanal' news",
+      "kind": "prediction",
+      "summary": "A market will exist for AI-free 'artisanal' news."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Avoid simply giving readers everything they want; keep journalism provocative",
+      "kind": "recommendation",
+      "summary": "Avoid simply giving readers everything they want; keep journalism provocative."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Help readers ask better questions rather than only supplying straightforward answers",
+      "kind": "recommendation",
+      "summary": "Help readers ask better questions rather than only supplying straightforward answers."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:daniel-trielli",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-university-of-maryland-philip-merrill-college-of-journalism",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

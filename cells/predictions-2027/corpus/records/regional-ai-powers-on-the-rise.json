@@ -1,0 +1,55 @@
+{
+  "slug": "regional-ai-powers-on-the-rise",
+  "url": "https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/",
+  "author": {
+    "name": "Ernest Kung",
+    "id": "ernest-kung",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Ernest Kung is the senior AI product manager on the workflow solutions team at the Associated Press."
+  },
+  "headline": "Regional AI powers on the rise",
+  "thesis": "Kung argues that AI is becoming a political and economic weapon, pushing nations towards domestic technologies. He predicts this regional tribalism will slow journalists' adoption of useful AI tools and hinder cross-border sharing, and calls for an equitable global approach to AI adoption in news.",
+  "claims": [
+    "2026 saw rising regionalism, with AI increasingly used as a political and economic tool.",
+    "Nations are being pushed towards their own domestic AI technologies.",
+    "The divide will make cross-border sharing of AI practice harder and deny some audiences leading tools.",
+    "Tribalism turns AI development into an arms race no one can win."
+  ],
+  "numbers": [],
+  "entities": [
+    {
+      "name": "Associated Press",
+      "kind": "organisation",
+      "said": "Author's employer; views stated as not reflecting the AP's."
+    }
+  ],
+  "quote": "AI is being positioned as a political and economic weapon.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Build an equitable global approach to AI adoption across the news industry.",
+    "Consider settling on shared models once they exceed journalists' needs rather than backing national champions."
+  ],
+  "predictions": [
+    {
+      "text": "In 2027 regionally imposed AI tribalism will slow journalists' adoption of AI tools.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "ai-in-newsroom",
+    "policy-politics",
+    "open-models"
+  ],
+  "themes": [
+    "builders-and-open-models"
+  ],
+  "evidence_strength": "opinion",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/regional-ai-powers-on-the-rise.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

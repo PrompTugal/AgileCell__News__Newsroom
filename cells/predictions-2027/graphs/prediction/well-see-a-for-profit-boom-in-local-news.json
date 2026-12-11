@@ -1,0 +1,249 @@
+{
+  "id": "well-see-a-for-profit-boom-in-local-news",
+  "kind": "prediction",
+  "title": "We'll see a for-profit boom in local news",
+  "source_url": "https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "We'll see a for-profit boom in local news",
+      "kind": "piece",
+      "summary": "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, she rejects the resignation she heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants. Quote: \"Local news remains in crisis, as it has been now for decades.\""
+    },
+    {
+      "id": "person:julia-turner",
+      "label": "Julia Turner",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Turner predicts more local outlets will try for-profit and hybrid models in 2027",
+      "kind": "claim",
+      "summary": "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, she rejects the resignation she heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants."
+    },
+    {
+      "id": "claim-1",
+      "label": "Local news has been in crisis for decades",
+      "kind": "claim",
+      "summary": "Local news has been in crisis for decades."
+    },
+    {
+      "id": "claim-2",
+      "label": "Funders focused on sustainable news often dislike paywalls because they want content free…",
+      "kind": "claim",
+      "summary": "Funders focused on sustainable news often dislike paywalls because they want content free to all."
+    },
+    {
+      "id": "claim-3",
+      "label": "Some nonprofit leaders lacked the tools to build self-sustaining revenue, and others had…",
+      "kind": "claim",
+      "summary": "Some nonprofit leaders lacked the tools to build self-sustaining revenue, and others had given up on it."
+    },
+    {
+      "id": "claim-4",
+      "label": "L.A",
+      "kind": "claim",
+      "summary": "L.A. Material's for-profit, newsletter and podcast first subscription model has thousands of paying subscribers after eight months alongside ad, event, merchandise and grant income."
+    },
+    {
+      "id": "claim-5",
+      "label": "Major funders are beginning to invest in for-profit news",
+      "kind": "claim",
+      "summary": "Major funders are beginning to invest in for-profit news."
+    },
+    {
+      "id": "org-l-a-material",
+      "label": "L.A. Material",
+      "kind": "organisation",
+      "summary": "Author's for-profit local outlet launched in 2026."
+    },
+    {
+      "id": "org-knight-foundation",
+      "label": "Knight Foundation",
+      "kind": "organisation",
+      "summary": "Invested in for-profit outlets in 2026 and co-backed the investment fund."
+    },
+    {
+      "id": "org-macarthur-foundation",
+      "label": "MacArthur Foundation",
+      "kind": "organisation",
+      "summary": "Co-backed the $21 million Local News Impact Investment Fund."
+    },
+    {
+      "id": "org-puck-feed-me-the-bulwark",
+      "label": "Puck, Feed Me, The Bulwark",
+      "kind": "organisation",
+      "summary": "Newsletter and podcast first models that inspired L.A. Material."
+    },
+    {
+      "id": "prediction-1",
+      "label": "More local outlets will experiment with for-profit and hybrid models in 2027 ",
+      "kind": "prediction",
+      "summary": "More local outlets will experiment with for-profit and hybrid models in 2027  (checkable)."
+    },
+    {
+      "id": "evidence-1",
+      "label": "$21 million",
+      "kind": "evidence",
+      "summary": "Knight and MacArthur support for the Local News Impact Investment Fund. Source: Local News Impact Investment Fund announcement, as cited by Julia Turner."
+    },
+    {
+      "id": "evidence-2",
+      "label": "thousands",
+      "kind": "evidence",
+      "summary": "L.A. Material paying subscribers after eight months. Source: author, unsourced."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Pursue self-sustaining revenue rather than accepting permanent subsidy",
+      "kind": "recommendation",
+      "summary": "Pursue self-sustaining revenue rather than accepting permanent subsidy."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Diversify income across subscriptions, advertising, events, merchandise and grants",
+      "kind": "recommendation",
+      "summary": "Diversify income across subscriptions, advertising, events, merchandise and grants."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Experiment with business structures, including for-profit ones",
+      "kind": "recommendation",
+      "summary": "Experiment with business structures, including for-profit ones."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:julia-turner",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-l-a-material",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-knight-foundation",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-macarthur-foundation",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-puck-feed-me-the-bulwark",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

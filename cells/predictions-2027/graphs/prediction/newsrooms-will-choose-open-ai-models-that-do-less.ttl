@@ -3,18 +3,50 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#evidence-1> a pred:Evidence ;
-    rdfs:label "10x cheaper"@en ;
+    rdfs:label "10 times cheaper"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#org-new-york-times> ;
     pred:kind "evidence" ;
-    pred:summary "Cost of a mini model relative to a larger one. Source: not named in the digest, as cited by Aimee Rinehart."@en ;
+    pred:summary "Cost of a mini model compared with a large one. Source: Dylan Freeman, New York Times, at NICAR, as cited by Aimee Rinehart."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#evidence-2> a pred:Evidence ;
+    rdfs:label "thousands of dollars"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#org-new-york-times> ;
+    pred:kind "evidence" ;
+    pred:summary "Overspend on projects using an oversized model. Source: Dylan Freeman, New York Times, at NICAR, as cited by Aimee Rinehart."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#evidence-3> a pred:Evidence ;
+    rdfs:label "about 300"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Members of the Humans in the Loop community. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#evidence-4> a pred:Evidence ;
+    rdfs:label "32 GB"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Recommended computer memory for running local models. Source: author, unsourced."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#piece> a pred:Piece ;
-    rdfs:label "Aimee Rinehart: prediction for 2027"@en ;
+    rdfs:label "Newsrooms will choose open AI models that do less"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/aimee-rinehart> ;
-    pred:built-from "unverified-digest" ;
+    pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> ;
-    pred:summary "Newsrooms will choose open, smaller AI models that do less but run locally and cost less. Quote: \"your information never has to leave the building\""@en ;
+    pred:states <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim-2>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim-3>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim-4>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim-5>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#recommendation-4> ;
+    pred:summary "Rinehart predicts that by 2027 even small newsrooms will test open-source models, some running them locally, driven chiefly by cost pressure from finance departments. Narrower, customised models stabilise output and spending, keep data in-house and avoid vendor lock-in, and newsrooms are already favouring tools with fewer, approved functions. Quote: \"If you’re running a model locally, your information never has to leave the building.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/> .
 
 <https://promptugal.news/id/pred/person/aimee-rinehart> a pred:Person ;
@@ -22,26 +54,122 @@
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
-<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prod-librechat> a pred:Product ;
-    rdfs:label "LibreChat"@en ;
-    pred:kind "product" ;
-    pred:summary "open chat interface"@en .
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim-1> a pred:Claim ;
+    rdfs:label "Rising enterprise seat and server costs are a frequent concern among newsroom AI…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Rising enterprise seat and server costs are a frequent concern among newsroom AI practitioners."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> .
 
-<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prod-obsidian> a pred:Product ;
-    rdfs:label "Obsidian"@en ;
-    pred:kind "product" ;
-    pred:summary "used with MCP"@en .
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim-2> a pred:Claim ;
+    rdfs:label "Using oversized models for straightforward tasks wastes money; smaller models can be far…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Using oversized models for straightforward tasks wastes money; smaller models can be far cheaper."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> .
 
-<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prod-ollama> a pred:Product ;
-    rdfs:label "Ollama"@en ;
-    pred:kind "product" ;
-    pred:summary "local model runner"@en .
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim-3> a pred:Claim ;
+    rdfs:label "Local models keep data in-house, stabilise output and avoid vendor lock-in and unexpected…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Local models keep data in-house, stabilise output and avoid vendor lock-in and unexpected features."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim-4> a pred:Claim ;
+    rdfs:label "The AP moved to narrower photo software and the New York Times warned photographers about…"@en ;
+    pred:kind "claim" ;
+    pred:summary "The AP moved to narrower photo software and the New York Times warned photographers about AI features in Photoshop."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim-5> a pred:Claim ;
+    rdfs:label "Open-source tools such as Ollama and LibreChat are available to any newsroom"@en ;
+    pred:kind "claim" ;
+    pred:summary "Open-source tools such as Ollama and LibreChat are available to any newsroom."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#org-adobe> a pred:Organisation ;
+    rdfs:label "Adobe"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/adobe> ;
+    pred:kind "organisation" ;
+    pred:summary "Photoshop update with AI features flagged by the NYT."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#org-associated-press> a pred:Organisation ;
+    rdfs:label "Associated Press"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/associated-press> ;
+    pred:kind "organisation" ;
+    pred:summary "Moved its photo department to Capture One with limited approved functions."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#org-frontier-collective-humans-in-the-loop> a pred:Organisation ;
+    rdfs:label "Frontier Collective / Humans in the Loop"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/frontier-collective-humans-in-the-loop> ;
+    pred:kind "organisation" ;
+    pred:summary "Author's organisation and community."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#org-ollama-librechat-obsidian> a pred:Organisation ;
+    rdfs:label "Ollama, LibreChat, Obsidian"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/ollama-librechat-obsidian> ;
+    pred:kind "organisation" ;
+    pred:summary "Tools recommended for local models, chat interfaces and data portability."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#org-thomson-reuters> a pred:Organisation ;
+    rdfs:label "Thomson Reuters"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/thomson-reuters> ;
+    pred:kind "organisation" ;
+    pred:summary "Model recommended for local testing, free for non-commercial use."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Build data portability, for example an Obsidian vault connected through MCP"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Build data portability, for example an Obsidian vault connected through MCP."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Try running models locally with Ollama on a machine with ample memory"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Try running models locally with Ollama on a machine with ample memory."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Explore open-source chat interfaces such as LibreChat"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Explore open-source chat interfaces such as LibreChat."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Match model size to the task rather than using one giant model for everything"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Match model size to the task rather than using one giant model for everything."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prediction-1> a pred:Prediction ;
+    rdfs:label "By 2027 even small newsrooms will test open-source models, some running them locally "@en ;
+    pred:kind "prediction" ;
+    pred:summary "By 2027 even small newsrooms will test open-source models, some running them locally  (checkable)."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prediction-2> a pred:Prediction ;
+    rdfs:label "Finance departments will drive the shift to smaller models"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Finance departments will drive the shift to smaller models."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prediction-3> a pred:Prediction ;
+    rdfs:label "Newsrooms will demand accountability from AI over what or who their source is"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Newsrooms will demand accountability from AI over what or who their source is."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#org-new-york-times> a pred:Organisation ;
+    rdfs:label "The New York Times"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/new-york-times> ;
+    pred:kind "organisation" ;
+    pred:summary "AI editor reported overspending on large models; built News Agent on LibreChat; warned photographers about Photoshop AI."@en .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> a pred:Claim ;
-    rdfs:label "Newsrooms will choose open, smaller AI models that do less but run locally and cost less"@en ;
-    pred:cites <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prod-librechat>,
-        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prod-obsidian>,
-        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prod-ollama> ;
+    rdfs:label "Rinehart predicts that by 2027 even small newsrooms will test open-source models, some…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#org-adobe>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#org-associated-press>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#org-frontier-collective-humans-in-the-loop>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#org-new-york-times>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#org-ollama-librechat-obsidian>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#org-thomson-reuters> ;
     pred:kind "claim" ;
-    pred:summary "Newsrooms will choose open, smaller AI models that do less but run locally and cost less."@en .
+    pred:summary "Rinehart predicts that by 2027 even small newsrooms will test open-source models, some running them locally, driven chiefly by cost pressure from finance departments. Narrower, customised models stabilise output and spending, keep data in-house and avoid vendor lock-in, and newsrooms are already favouring tools with fewer, approved functions."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prediction-3> .
 

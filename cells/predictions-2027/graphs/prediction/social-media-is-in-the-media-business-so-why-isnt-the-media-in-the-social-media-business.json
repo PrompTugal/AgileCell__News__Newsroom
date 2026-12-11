@@ -1,0 +1,320 @@
+{
+  "id": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business",
+  "kind": "prediction",
+  "title": "Social media is in the media business, so why isn't the media in the social media business?",
+  "source_url": "https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Social media is in the media business, so why isn't the media in the social media business?",
+      "kind": "piece",
+      "summary": "News organisations surrendered distribution to platforms that later turned against them, while AI search answers now drain traffic. Belton argues publishers should stop waiting for platforms or government and jointly build a link-friendly, news-centred social network run by an independent nonprofit, giving the industry back control over how audiences find its work. Quote: \"No one is coming to save us.\""
+    },
+    {
+      "id": "person:danielle-c-belton",
+      "label": "Danielle C. Belton",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "News organisations surrendered distribution to platforms that later turned against them…",
+      "kind": "claim",
+      "summary": "News organisations surrendered distribution to platforms that later turned against them, while AI search answers now drain traffic. Belton argues publishers should stop waiting for platforms or government and jointly build a link-friendly, news-centred social network run by an independent nonprofit, giving the industry back control over how audiences find its work."
+    },
+    {
+      "id": "claim-1",
+      "label": "Publishers gave away control of distribution and content, relying on ads, SEO and social…",
+      "kind": "claim",
+      "summary": "Publishers gave away control of distribution and content, relying on ads, SEO and social platforms."
+    },
+    {
+      "id": "claim-2",
+      "label": "Facebook pushed publishers into video, then deprioritised and dropped news links",
+      "kind": "claim",
+      "summary": "Facebook pushed publishers into video, then deprioritised and dropped news links."
+    },
+    {
+      "id": "claim-3",
+      "label": "Google's AI answers are cannibalising traffic to news sites, and newsletters have…",
+      "kind": "claim",
+      "summary": "Google's AI answers are cannibalising traffic to news sites, and newsletters have plateaued."
+    },
+    {
+      "id": "claim-4",
+      "label": "Outlets without large subscriber bases or major revenue events are in danger",
+      "kind": "claim",
+      "summary": "Outlets without large subscriber bases or major revenue events are in danger."
+    },
+    {
+      "id": "claim-5",
+      "label": "No government, Silicon Valley or billionaire rescue is coming",
+      "kind": "claim",
+      "summary": "No government, Silicon Valley or billionaire rescue is coming."
+    },
+    {
+      "id": "org-international-women-s-media-foundation",
+      "label": "International Women's Media Foundation",
+      "kind": "organisation",
+      "summary": "hosted the Courage in Journalism Awards that frame the piece"
+    },
+    {
+      "id": "org-facebook-meta",
+      "label": "Facebook/Meta",
+      "kind": "organisation",
+      "summary": "pushed video then dropped news publishers"
+    },
+    {
+      "id": "org-google-search",
+      "label": "Google Search",
+      "kind": "organisation",
+      "summary": "AI answers pulling traffic away from news sites"
+    },
+    {
+      "id": "org-buzzfeed",
+      "label": "BuzzFeed",
+      "kind": "organisation",
+      "summary": "watermelon stunt that spurred publisher investment in Facebook video"
+    },
+    {
+      "id": "org-substack-x-tiktok-instagram-threads",
+      "label": "Substack, X, TikTok, Instagram, Threads",
+      "kind": "organisation",
+      "summary": "platforms a publisher-built network would compete with"
+    },
+    {
+      "id": "org-minnesota-reformer",
+      "label": "Minnesota Reformer",
+      "kind": "organisation",
+      "summary": "source for the Georgia Fort court case"
+    },
+    {
+      "id": "prediction-1",
+      "label": "The tide could turn towards news outlets regaining control over distribution if…",
+      "kind": "prediction",
+      "summary": "The tide could turn towards news outlets regaining control over distribution if publishers act collectively."
+    },
+    {
+      "id": "evidence-1",
+      "label": "more than 500",
+      "kind": "evidence",
+      "summary": "Rubber bands in BuzzFeed's 2016 Facebook Live watermelon stunt. Source: CNN, as cited by Danielle C. Belton."
+    },
+    {
+      "id": "evidence-2",
+      "label": "2018",
+      "kind": "evidence",
+      "summary": "Year Facebook began suppressing news links. Source: Vice, as cited by Danielle C. Belton."
+    },
+    {
+      "id": "evidence-3",
+      "label": "2023",
+      "kind": "evidence",
+      "summary": "Year Meta's retreat from news accelerated. Source: CNBC, as cited by Danielle C. Belton."
+    },
+    {
+      "id": "evidence-4",
+      "label": "plateau (no figure)",
+      "kind": "evidence",
+      "summary": "Newsletter growth. Source: WSJ, as cited by Danielle C. Belton."
+    },
+    {
+      "id": "evidence-5",
+      "label": "decline (no figure)",
+      "kind": "evidence",
+      "summary": "Search referrals to news sites amid AI search. Source: Axios, as cited by Danielle C. Belton."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Publishers should jointly build a news-focused, link-friendly social network resistant to…",
+      "kind": "recommendation",
+      "summary": "Publishers should jointly build a news-focused, link-friendly social network resistant to bots, AI slop and disinformation."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Run it as an independent nonprofit seeded by publishers and foundations, with no single…",
+      "kind": "recommendation",
+      "summary": "Run it as an independent nonprofit seeded by publishers and foundations, with no single owner."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Restore chronological, friends-and-family sharing",
+      "kind": "recommendation",
+      "summary": "Restore chronological, friends-and-family sharing."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Compete with platforms rather than petition them, and act while leverage remains",
+      "kind": "recommendation",
+      "summary": "Compete with platforms rather than petition them, and act while leverage remains."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:danielle-c-belton",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-international-women-s-media-foundation",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-facebook-meta",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-google-search",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-buzzfeed",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-substack-x-tiktok-instagram-threads",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-minnesota-reformer",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

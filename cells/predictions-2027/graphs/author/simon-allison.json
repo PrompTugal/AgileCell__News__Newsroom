@@ -1,0 +1,227 @@
+{
+  "id": "simon-allison",
+  "kind": "author",
+  "title": "Simon Allison: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "label": "We can't keep trying to reach audiences where they are",
+      "kind": "piece",
+      "summary": "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come. Quote: \"And if we build it, the audience will come.\""
+    },
+    {
+      "id": "person:simon-allison",
+      "label": "Simon Allison",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim",
+      "label": "Allison rejects the industry mantra of meeting audiences where they are, arguing that…",
+      "kind": "claim",
+      "summary": "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come."
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim-1",
+      "label": "The belief that journalism fails because it does not reach audiences on their platforms…",
+      "kind": "claim",
+      "summary": "The belief that journalism fails because it does not reach audiences on their platforms is fundamentally wrong."
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim-2",
+      "label": "Platform chasing has made outlets bend their work to opaque, unaccountable algorithms",
+      "kind": "claim",
+      "summary": "Platform chasing has made outlets bend their work to opaque, unaccountable algorithms."
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim-3",
+      "label": "Outlets supply free content that grows harmful platforms and lends them credibility while…",
+      "kind": "claim",
+      "summary": "Outlets supply free content that grows harmful platforms and lends them credibility while the wealthy control information flows."
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim-4",
+      "label": "The industry has failed to build its own destination to offer when audiences lose trust…",
+      "kind": "claim",
+      "summary": "The industry has failed to build its own destination to offer when audiences lose trust in social feeds."
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim-5",
+      "label": "A trusted space would guarantee accurate quotes and authentic photos and videos, free of…",
+      "kind": "claim",
+      "summary": "A trusted space would guarantee accurate quotes and authentic photos and videos, free of deepfakes and AI inventions."
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/org-coda-story",
+      "label": "Coda Story",
+      "kind": "organisation",
+      "summary": "author is editor-in-chief"
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/org-atlas",
+      "label": "The Atlas",
+      "kind": "organisation",
+      "summary": "co-founded by the author"
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/org-continent",
+      "label": "The Continent",
+      "kind": "organisation",
+      "summary": "co-founded by the author"
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/org-facebook",
+      "label": "Facebook",
+      "kind": "organisation",
+      "summary": "example of a platform whose content people come to doubt"
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/prediction-1",
+      "label": "If journalism builds a trustworthy destination, audiences will come (not tied to a date)",
+      "kind": "prediction",
+      "summary": "If journalism builds a trustworthy destination, audiences will come (not tied to a date)."
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/recommendation-1",
+      "label": "Stop orienting strategy around reaching audiences on third-party platforms",
+      "kind": "recommendation",
+      "summary": "Stop orienting strategy around reaching audiences on third-party platforms."
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/recommendation-2",
+      "label": "Build journalism's own trusted destination that does verification work for readers",
+      "kind": "recommendation",
+      "summary": "Build journalism's own trusted destination that does verification work for readers."
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/recommendation-3",
+      "label": "Ask what a fully trustworthy information space would feel like, then build it",
+      "kind": "recommendation",
+      "summary": "Ask what a fully trustworthy information space would feel like, then build it."
+    }
+  ],
+  "edges": [
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "person:simon-allison",
+      "rel": "authored-by"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim",
+      "rel": "states"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim-1",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim-2",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim-3",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim-4",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim-5",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/org-coda-story",
+      "rel": "cites"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/org-atlas",
+      "rel": "cites"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/org-continent",
+      "rel": "cites"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/org-facebook",
+      "rel": "cites"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/recommendation-1",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/recommendation-2",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/recommendation-3",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/claim",
+      "rel": "answers"
+    }
+  ]
+}

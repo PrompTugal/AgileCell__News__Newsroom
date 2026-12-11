@@ -1,0 +1,205 @@
+{
+  "id": "transparency-goes-mainstream",
+  "kind": "prediction",
+  "title": "Transparency goes mainstream",
+  "source_url": "https://www.niemanlab.org/2026/12/transparency-goes-mainstream/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Transparency goes mainstream",
+      "kind": "piece",
+      "summary": "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. She sees creator standards moving from neutrality towards transparency about bias. Quote: \"Creators have an audience that decides, post by post, whether to keep believing them.\""
+    },
+    {
+      "id": "person:rachel-lobdell",
+      "label": "Rachel Lobdell",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from…",
+      "kind": "claim",
+      "summary": "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. She sees creator standards moving from neutrality towards transparency about bias."
+    },
+    {
+      "id": "claim-1",
+      "label": "First-person storytelling works when it shows the work of judging what is true, not the…",
+      "kind": "claim",
+      "summary": "First-person storytelling works when it shows the work of judging what is true, not the maker's journey."
+    },
+    {
+      "id": "claim-2",
+      "label": "Trust depends on creators being open about how and why they made something",
+      "kind": "claim",
+      "summary": "Trust depends on creators being open about how and why they made something."
+    },
+    {
+      "id": "claim-3",
+      "label": "Creators make news relevant by using references their audience recognises and being…",
+      "kind": "claim",
+      "summary": "Creators make news relevant by using references their audience recognises and being honest about who 'we' means."
+    },
+    {
+      "id": "claim-4",
+      "label": "Linking lived experience to reporting, as Las Vegas creator Stephanie Valdez does, helps…",
+      "kind": "claim",
+      "summary": "Linking lived experience to reporting, as Las Vegas creator Stephanie Valdez does, helps audiences connect."
+    },
+    {
+      "id": "claim-5",
+      "label": "Creator standards are shifting from neutrality to transparency about bias, sourcing and…",
+      "kind": "claim",
+      "summary": "Creator standards are shifting from neutrality to transparency about bias, sourcing and whose voices are amplified."
+    },
+    {
+      "id": "org-news-creator-corps",
+      "label": "News Creator Corps",
+      "kind": "organisation",
+      "summary": "Author's organisation, whose observations of creators inform the piece."
+    },
+    {
+      "id": "org-instagram",
+      "label": "Instagram",
+      "kind": "organisation",
+      "summary": "Platform where users scroll and must judge what is real."
+    },
+    {
+      "id": "prediction-1",
+      "label": "Transparency about bias and sourcing will become a mainstream standard for news creators",
+      "kind": "prediction",
+      "summary": "Transparency about bias and sourcing will become a mainstream standard for news creators."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Explain how a story originated and why sources are trusted",
+      "kind": "recommendation",
+      "summary": "Explain how a story originated and why sources are trusted."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Disclose whose perspectives are being amplified and who the audience is",
+      "kind": "recommendation",
+      "summary": "Disclose whose perspectives are being amplified and who the audience is."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "State the basis of knowledge, whether expertise or lived experience",
+      "kind": "recommendation",
+      "summary": "State the basis of knowledge, whether expertise or lived experience."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:rachel-lobdell",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-news-creator-corps",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-instagram",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

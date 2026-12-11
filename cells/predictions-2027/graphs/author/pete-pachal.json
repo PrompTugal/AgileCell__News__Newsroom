@@ -3,13 +3,13 @@
   "kind": "author",
   "title": "Pete Pachal: predictions for 2027",
   "source_url": "https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "publishers-will-start-seeing-bots-as-customers/piece",
-      "label": "Pete Pachal: prediction for 2027",
+      "label": "Publishers will start seeing bots as customers",
       "kind": "piece",
-      "summary": "Publishers will treat AI bots as paying customers, because AI summaries cut click-through and bot traffic is climbing fast relative to human visits. Quote: \"you can't take AI visibility to the bank and cash it\""
+      "summary": "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms. Quote: \"AI isn’t a threat. It’s simply how people consume information today.\""
     },
     {
       "id": "person:pete-pachal",
@@ -19,75 +19,135 @@
     },
     {
       "id": "publishers-will-start-seeing-bots-as-customers/claim",
-      "label": "Publishers will treat AI bots as paying customers, because AI summaries cut click-through…",
+      "label": "Pachal argues that AI has become how people consume information, with bots reading and…",
       "kind": "claim",
-      "summary": "Publishers will treat AI bots as paying customers, because AI summaries cut click-through and bot traffic is climbing fast relative to human visits."
+      "summary": "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms."
     },
     {
-      "id": "publishers-will-start-seeing-bots-as-customers/org-pew",
-      "label": "Pew",
-      "kind": "organisation",
-      "summary": "source of the click-through comparison"
+      "id": "publishers-will-start-seeing-bots-as-customers/claim-1",
+      "label": "Bots read and summarise content while skipping ads and often paywalls, so people stop…",
+      "kind": "claim",
+      "summary": "Bots read and summarise content while skipping ads and often paywalls, so people stop visiting sites."
+    },
+    {
+      "id": "publishers-will-start-seeing-bots-as-customers/claim-2",
+      "label": "AI summaries sharply reduce click-throughs from search",
+      "kind": "claim",
+      "summary": "AI summaries sharply reduce click-throughs from search."
+    },
+    {
+      "id": "publishers-will-start-seeing-bots-as-customers/claim-3",
+      "label": "Bot visits to publisher sites have grown dramatically relative to human visits",
+      "kind": "claim",
+      "summary": "Bot visits to publisher sites have grown dramatically relative to human visits."
+    },
+    {
+      "id": "publishers-will-start-seeing-bots-as-customers/claim-4",
+      "label": "Publishers wrongly measure AI by referral traffic instead of how often and prominently…",
+      "kind": "claim",
+      "summary": "Publishers wrongly measure AI by referral traffic instead of how often and prominently their content appears in answers."
+    },
+    {
+      "id": "publishers-will-start-seeing-bots-as-customers/claim-5",
+      "label": "New payment mechanisms from Cloudflare, TollBit, ProRata, Parallel, Microsoft and Google…",
+      "kind": "claim",
+      "summary": "New payment mechanisms from Cloudflare, TollBit, ProRata, Parallel, Microsoft and Google are emerging."
+    },
+    {
+      "id": "publishers-will-start-seeing-bots-as-customers/claim-6",
+      "label": "Getting paid by AI is shifting from an SEO issue to a business issue",
+      "kind": "claim",
+      "summary": "Getting paid by AI is shifting from an SEO issue to a business issue."
     },
     {
       "id": "publishers-will-start-seeing-bots-as-customers/org-tollbit",
       "label": "TollBit",
       "kind": "organisation",
-      "summary": "source of the bot-to-human ratio; named among the ways to charge bots"
+      "summary": "Source of bot traffic data; building a system to charge bots."
     },
     {
-      "id": "publishers-will-start-seeing-bots-as-customers/prod-prorata-gist",
-      "label": "ProRata/Gist",
-      "kind": "product",
-      "summary": "named among the ways publishers can be paid by AI"
+      "id": "publishers-will-start-seeing-bots-as-customers/org-cloudflare",
+      "label": "Cloudflare",
+      "kind": "organisation",
+      "summary": "Unveiled Pay Per Use so AI systems pay publishers when content appears in answers."
     },
     {
-      "id": "publishers-will-start-seeing-bots-as-customers/prod-cloudflare-pay-per-use",
-      "label": "Cloudflare Pay Per Use",
-      "kind": "product",
-      "summary": "named among the ways to charge bots"
+      "id": "publishers-will-start-seeing-bots-as-customers/org-prorata",
+      "label": "ProRata",
+      "kind": "organisation",
+      "summary": "Shares Gist answer engine revenue with publisher partners."
     },
     {
       "id": "publishers-will-start-seeing-bots-as-customers/org-parallel",
       "label": "Parallel",
       "kind": "organisation",
-      "summary": "named among the bot payment options"
+      "summary": "Sells web search to AI agents and pays publishers by contribution."
     },
     {
-      "id": "publishers-will-start-seeing-bots-as-customers/prod-microsoft-marketplace",
-      "label": "Microsoft marketplace",
-      "kind": "product",
-      "summary": "named among the bot payment options"
+      "id": "publishers-will-start-seeing-bots-as-customers/org-microsoft",
+      "label": "Microsoft",
+      "kind": "organisation",
+      "summary": "Launched an AI content marketplace."
     },
     {
       "id": "publishers-will-start-seeing-bots-as-customers/org-google",
       "label": "Google",
       "kind": "organisation",
-      "summary": "named for payments to publishers"
+      "summary": "AI summaries cut clicks; experimenting with paying publishers for AI features."
+    },
+    {
+      "id": "publishers-will-start-seeing-bots-as-customers/org-media-copilot",
+      "label": "The Media Copilot",
+      "kind": "organisation",
+      "summary": "Author's company and a ProRata partner."
+    },
+    {
+      "id": "publishers-will-start-seeing-bots-as-customers/prediction-1",
+      "label": "In 2027 publishers will start treating AI bots as customers rather than threats",
+      "kind": "prediction",
+      "summary": "In 2027 publishers will start treating AI bots as customers rather than threats."
+    },
+    {
+      "id": "publishers-will-start-seeing-bots-as-customers/prediction-2",
+      "label": "AI companies will increasingly pay for strong content and brands",
+      "kind": "prediction",
+      "summary": "AI companies will increasingly pay for strong content and brands."
     },
     {
       "id": "publishers-will-start-seeing-bots-as-customers/evidence-1",
-      "label": "8%",
+      "label": "8% vs 15%",
       "kind": "evidence",
-      "summary": "Click-through rate when an AI summary is shown. Source: Pew, as cited by Pete Pachal."
+      "summary": "Click-through rate for Google users who saw an AI summary versus those who did not. Source: Pew study, as cited by Pete Pachal."
     },
     {
       "id": "publishers-will-start-seeing-bots-as-customers/evidence-2",
-      "label": "15%",
+      "label": "one AI bot visit per 31 human visits",
       "kind": "evidence",
-      "summary": "Click-through rate without an AI summary. Source: Pew, as cited by Pete Pachal."
+      "summary": "Bot-to-human visit ratio in TollBit's network at end of 2025. Source: TollBit, as cited by Pete Pachal."
     },
     {
       "id": "publishers-will-start-seeing-bots-as-customers/evidence-3",
-      "label": "1 per 200",
+      "label": "one in 200",
       "kind": "evidence",
-      "summary": "Bots per human visitors, the earlier figure in the 2025 rise. Source: TollBit, as cited by Pete Pachal."
+      "summary": "Bot-to-human visit ratio at start of 2025. Source: TollBit, as cited by Pete Pachal."
     },
     {
-      "id": "publishers-will-start-seeing-bots-as-customers/evidence-4",
-      "label": "1 per 31",
-      "kind": "evidence",
-      "summary": "Bots per human visitors after the rise during 2025. Source: TollBit, as cited by Pete Pachal."
+      "id": "publishers-will-start-seeing-bots-as-customers/recommendation-1",
+      "label": "Track AI visibility, meaning frequency and prominence in AI answers, rather than…",
+      "kind": "recommendation",
+      "summary": "Track AI visibility, meaning frequency and prominence in AI answers, rather than referrals."
+    },
+    {
+      "id": "publishers-will-start-seeing-bots-as-customers/recommendation-2",
+      "label": "Create dedicated teams for AI licensing and bot monetisation",
+      "kind": "recommendation",
+      "summary": "Create dedicated teams for AI licensing and bot monetisation."
+    },
+    {
+      "id": "publishers-will-start-seeing-bots-as-customers/recommendation-3",
+      "label": "Block bots now where needed while negotiating with them as payment systems mature",
+      "kind": "recommendation",
+      "summary": "Block bots now where needed while negotiating with them as payment systems mature."
     }
   ],
   "edges": [
@@ -102,9 +162,64 @@
       "rel": "states"
     },
     {
-      "from": "publishers-will-start-seeing-bots-as-customers/claim",
-      "to": "publishers-will-start-seeing-bots-as-customers/org-pew",
-      "rel": "cites"
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "publishers-will-start-seeing-bots-as-customers/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/claim-1",
+      "to": "publishers-will-start-seeing-bots-as-customers/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "publishers-will-start-seeing-bots-as-customers/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/claim-2",
+      "to": "publishers-will-start-seeing-bots-as-customers/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "publishers-will-start-seeing-bots-as-customers/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/claim-3",
+      "to": "publishers-will-start-seeing-bots-as-customers/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "publishers-will-start-seeing-bots-as-customers/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/claim-4",
+      "to": "publishers-will-start-seeing-bots-as-customers/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "publishers-will-start-seeing-bots-as-customers/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/claim-5",
+      "to": "publishers-will-start-seeing-bots-as-customers/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "publishers-will-start-seeing-bots-as-customers/claim-6",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/claim-6",
+      "to": "publishers-will-start-seeing-bots-as-customers/claim",
+      "rel": "supports"
     },
     {
       "from": "publishers-will-start-seeing-bots-as-customers/claim",
@@ -113,12 +228,12 @@
     },
     {
       "from": "publishers-will-start-seeing-bots-as-customers/claim",
-      "to": "publishers-will-start-seeing-bots-as-customers/prod-prorata-gist",
+      "to": "publishers-will-start-seeing-bots-as-customers/org-cloudflare",
       "rel": "cites"
     },
     {
       "from": "publishers-will-start-seeing-bots-as-customers/claim",
-      "to": "publishers-will-start-seeing-bots-as-customers/prod-cloudflare-pay-per-use",
+      "to": "publishers-will-start-seeing-bots-as-customers/org-prorata",
       "rel": "cites"
     },
     {
@@ -128,7 +243,7 @@
     },
     {
       "from": "publishers-will-start-seeing-bots-as-customers/claim",
-      "to": "publishers-will-start-seeing-bots-as-customers/prod-microsoft-marketplace",
+      "to": "publishers-will-start-seeing-bots-as-customers/org-microsoft",
       "rel": "cites"
     },
     {
@@ -137,23 +252,43 @@
       "rel": "cites"
     },
     {
-      "from": "publishers-will-start-seeing-bots-as-customers/evidence-1",
-      "to": "publishers-will-start-seeing-bots-as-customers/claim",
-      "rel": "supports"
-    },
-    {
-      "from": "publishers-will-start-seeing-bots-as-customers/evidence-1",
-      "to": "publishers-will-start-seeing-bots-as-customers/org-pew",
+      "from": "publishers-will-start-seeing-bots-as-customers/claim",
+      "to": "publishers-will-start-seeing-bots-as-customers/org-media-copilot",
       "rel": "cites"
     },
     {
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "publishers-will-start-seeing-bots-as-customers/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/claim",
+      "to": "publishers-will-start-seeing-bots-as-customers/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "publishers-will-start-seeing-bots-as-customers/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/claim",
+      "to": "publishers-will-start-seeing-bots-as-customers/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/evidence-1",
+      "to": "publishers-will-start-seeing-bots-as-customers/claim",
+      "rel": "supports"
+    },
+    {
       "from": "publishers-will-start-seeing-bots-as-customers/evidence-2",
       "to": "publishers-will-start-seeing-bots-as-customers/claim",
       "rel": "supports"
     },
     {
       "from": "publishers-will-start-seeing-bots-as-customers/evidence-2",
-      "to": "publishers-will-start-seeing-bots-as-customers/org-pew",
+      "to": "publishers-will-start-seeing-bots-as-customers/org-tollbit",
       "rel": "cites"
     },
     {
@@ -167,14 +302,34 @@
       "rel": "cites"
     },
     {
-      "from": "publishers-will-start-seeing-bots-as-customers/evidence-4",
-      "to": "publishers-will-start-seeing-bots-as-customers/claim",
-      "rel": "supports"
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "publishers-will-start-seeing-bots-as-customers/recommendation-1",
+      "rel": "states"
     },
     {
-      "from": "publishers-will-start-seeing-bots-as-customers/evidence-4",
-      "to": "publishers-will-start-seeing-bots-as-customers/org-tollbit",
-      "rel": "cites"
+      "from": "publishers-will-start-seeing-bots-as-customers/recommendation-1",
+      "to": "publishers-will-start-seeing-bots-as-customers/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "publishers-will-start-seeing-bots-as-customers/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/recommendation-2",
+      "to": "publishers-will-start-seeing-bots-as-customers/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "publishers-will-start-seeing-bots-as-customers/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/recommendation-3",
+      "to": "publishers-will-start-seeing-bots-as-customers/claim",
+      "rel": "answers"
     }
   ]
 }

@@ -1,0 +1,166 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#evidence-1> a pred:Evidence ;
+    rdfs:label "over 500,000"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Creators in Unilever's network. Source: Adweek, as cited by Ryan Kellett."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#evidence-2> a pred:Evidence ;
+    rdfs:label "15%"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Share of sales paid to creators in one Unilever programme. Source: Digiday, as cited by Ryan Kellett."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#evidence-3> a pred:Evidence ;
+    rdfs:label "500-600 per month"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Paid ads produced by Wispr Flow's 50-creator group. Source: Sundae Collective, as cited by Ryan Kellett."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#evidence-4> a pred:Evidence ;
+    rdfs:label "7%"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Share paid back to creators in the Wispr Flow programme. Source: Sundae Collective, as cited by Ryan Kellett."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> a pred:Piece ;
+    rdfs:label "Publishers build a creator army to defend their subs business"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ryan-kellett> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim>,
+        <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim-1>,
+        <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim-2>,
+        <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim-3>,
+        <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim-4>,
+        <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim-5>,
+        <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim-6>,
+        <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#recommendation-4> ;
+    pred:summary "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition. Quote: \"The reality is that the days of free attention are waning\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/> .
+
+<https://promptugal.news/id/pred/person/ryan-kellett> a pred:Person ;
+    rdfs:label "Ryan Kellett"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim-1> a pred:Claim ;
+    rdfs:label "Free attention is disappearing even for news sites that once had plenty"@en ;
+    pred:kind "claim" ;
+    pred:summary "Free attention is disappearing even for news sites that once had plenty."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim-2> a pred:Claim ;
+    rdfs:label "Many smaller creator accounts can reach audiences more effectively than a few big…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Many smaller creator accounts can reach audiences more effectively than a few big influencers."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim-3> a pred:Claim ;
+    rdfs:label "Revenue sharing is what moves marketing teams from tests to full-scale creator programmes"@en ;
+    pred:kind "claim" ;
+    pred:summary "Revenue sharing is what moves marketing teams from tests to full-scale creator programmes."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim-4> a pred:Claim ;
+    rdfs:label "Clear, automated compensation rules let creators work freely within boundaries"@en ;
+    pred:kind "claim" ;
+    pred:summary "Clear, automated compensation rules let creators work freely within boundaries."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim-5> a pred:Claim ;
+    rdfs:label "Audiences accept sponsored messages when creators lend credibility authentically"@en ;
+    pred:kind "claim" ;
+    pred:summary "Audiences accept sponsored messages when creators lend credibility authentically."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim-6> a pred:Claim ;
+    rdfs:label "Subscription work has focused on acquisition and neglected retention"@en ;
+    pred:kind "claim" ;
+    pred:summary "Subscription work has focused on acquisition and neglected retention."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#org-guardian-and-bbc> a pred:Organisation ;
+    rdfs:label "The Guardian and BBC"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/guardian-and-bbc> ;
+    pred:kind "organisation" ;
+    pred:summary "Non-news studio arms are early sources of creator efforts."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#org-independent-journalism-atlas> a pred:Organisation ;
+    rdfs:label "Independent Journalism Atlas"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/independent-journalism-atlas> ;
+    pred:kind "organisation" ;
+    pred:summary "Author's organisation helping publishers find creators."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#org-unilever> a pred:Organisation ;
+    rdfs:label "Unilever"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/unilever> ;
+    pred:kind "organisation" ;
+    pred:summary "Model for a large, revenue-sharing creator network."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#org-wall-street-journal-and-propublica> a pred:Organisation ;
+    rdfs:label "The Wall Street Journal and ProPublica"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/wall-street-journal-and-propublica> ;
+    pred:kind "organisation" ;
+    pred:summary "Imagined as candidates to scale subscription affiliate programmes."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#org-washington-post> a pred:Organisation ;
+    rdfs:label "The Washington Post"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/washington-post> ;
+    pred:kind "organisation" ;
+    pred:summary "Created a Washington Post Creator division; author previously worked on its subscriptions."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#org-wispr-flow> a pred:Organisation ;
+    rdfs:label "Wispr Flow"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/wispr-flow> ;
+    pred:kind "organisation" ;
+    pred:summary "Startup whose creator affiliate programme is a published case study."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Recruit large numbers of everyday, trusted creators rather than a few big names"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Recruit large numbers of everyday, trusted creators rather than a few big names."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Use revenue-sharing with clear, automated rules"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Use revenue-sharing with clear, automated rules."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Make programmes cut across internal teams"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Make programmes cut across internal teams."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Use creators, including loyal subscribers as affiliates, to support retention before…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Use creators, including loyal subscribers as affiliates, to support retention before acquisition."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#prediction-1> a pred:Prediction ;
+    rdfs:label "Leading publishers will build creator affiliate programmes first, often from non-news…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Leading publishers will build creator affiliate programmes first, often from non-news divisions."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim> a pred:Claim ;
+    rdfs:label "Kellett argues that as free attention wanes, publishers should borrow from consumer…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#org-guardian-and-bbc>,
+        <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#org-independent-journalism-atlas>,
+        <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#org-unilever>,
+        <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#org-wall-street-journal-and-propublica>,
+        <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#org-washington-post>,
+        <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#org-wispr-flow> ;
+    pred:kind "claim" ;
+    pred:summary "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#prediction-1> .
+

@@ -1,0 +1,187 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#evidence-1> a pred:Evidence ;
+    rdfs:label "close to 60%"@en ;
+    pred:kind "evidence" ;
+    pred:summary "INN members that have collaborated with or been republished by public media. Source: INN Index, as cited by Karen Rundlet."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim> .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#evidence-2> a pred:Evidence ;
+    rdfs:label "about 7%"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Share of INN membership that is public media. Source: INN, as cited by Karen Rundlet."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim> .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#evidence-3> a pred:Evidence ;
+    rdfs:label "500-plus"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Number of INN members. Source: INN, as cited by Karen Rundlet."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim> .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#evidence-4> a pred:Evidence ;
+    rdfs:label "$1.1 billion"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Federal public media funding rescinded. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim> .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#piece> a pred:Piece ;
+    rdfs:label "Public media and nonprofit news outlets will increase their partnerships"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/karen-rundlet> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim-1>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim-2>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim-3>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim-4>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim-5>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#recommendation-4> ;
+    pred:summary "Nonprofit newsrooms and public media already collaborate heavily on editorial work, sharing a strong mission alignment. Rundlet predicts that 2027 will bring a broader definition of public media and deeper strategic partnerships beyond editorial, including mergers, joint fundraising and policy coalitions, with legacy public media treating nonprofits as equals. Quote: \"2027 is the year we’ll see a more expansive definition of who counts as public media.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/> .
+
+<https://promptugal.news/id/pred/person/karen-rundlet> a pred:Person ;
+    rdfs:label "Karen Rundlet"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim-1> a pred:Claim ;
+    rdfs:label "The majority of INN members have worked with public media, even though few are public…"@en ;
+    pred:kind "claim" ;
+    pred:summary "The majority of INN members have worked with public media, even though few are public media outlets themselves."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim> .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim-2> a pred:Claim ;
+    rdfs:label "Digital-first nonprofits and public stations share a strong mission alignment"@en ;
+    pred:kind "claim" ;
+    pred:summary "Digital-first nonprofits and public stations share a strong mission alignment."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim> .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim-3> a pred:Claim ;
+    rdfs:label "Editorial collaborations between nonprofits and public media are already common"@en ;
+    pred:kind "claim" ;
+    pred:summary "Editorial collaborations between nonprofits and public media are already common."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim> .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim-4> a pred:Claim ;
+    rdfs:label "Sustaining public interest news requires partnerships beyond editorial, such as mergers…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Sustaining public interest news requires partnerships beyond editorial, such as mergers and operational combinations."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim> .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim-5> a pred:Claim ;
+    rdfs:label "Joint fundraising and policy coalitions for state funding are emerging models"@en ;
+    pred:kind "claim" ;
+    pred:summary "Joint fundraising and policy coalitions for state funding are emerging models."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim> .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#org-belt-magazine-the-conversation-ensia-minnpost-wuwm-indiana-public-broadcasting-american-public-media> a pred:Organisation ;
+    rdfs:label "Belt Magazine, The Conversation, Ensia, MinnPost, WUWM, Indiana Public Broadcasting, American Public Media"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/belt-magazine-the-conversation-ensia-minnpost-wuwm-indiana-public-broadcasting-american-public-media> ;
+    pred:kind "organisation" ;
+    pred:summary "partners in a climate reporting collaboration"@en .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#org-calmatters-and-capradio> a pred:Organisation ;
+    rdfs:label "CalMatters and CapRadio"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/calmatters-and-capradio> ;
+    pred:kind "organisation" ;
+    pred:summary "partnered to expand reporting across California"@en .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#org-city-investigative-post-wnyc> a pred:Organisation ;
+    rdfs:label "The City, Investigative Post, WNYC"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/city-investigative-post-wnyc> ;
+    pred:kind "organisation" ;
+    pred:summary "New York coalition seeking state funding for local news"@en .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#org-honolulu-civil-beat-hawaii-public-radio-pbs-hawaii> a pred:Organisation ;
+    rdfs:label "Honolulu Civil Beat, Hawaiʻi Public Radio, PBS Hawaiʻi"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/honolulu-civil-beat-hawaii-public-radio-pbs-hawaii> ;
+    pred:kind "organisation" ;
+    pred:summary "joint fundraising after a 2025 natural disaster"@en .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#org-institute-for-nonprofit-news> a pred:Organisation ;
+    rdfs:label "Institute for Nonprofit News"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/institute-for-nonprofit-news> ;
+    pred:kind "organisation" ;
+    pred:summary "author's organisation; hosted INN Days 2025 and produces the INN Index"@en .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#org-nevada-independent-and-kunr> a pred:Organisation ;
+    rdfs:label "The Nevada Independent and KUNR"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/nevada-independent-and-kunr> ;
+    pred:kind "organisation" ;
+    pred:summary "collaborated on reporting about extremist groups and officials"@en .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#org-san-antonio-report-and-texas-public-radio> a pred:Organisation ;
+    rdfs:label "San Antonio Report and Texas Public Radio"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/san-antonio-report-and-texas-public-radio> ;
+    pred:kind "organisation" ;
+    pred:summary "combined operations as a growth strategy"@en .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#org-wnet-and-nj-spotlight> a pred:Organisation ;
+    rdfs:label "WNET and NJ Spotlight"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/wnet-and-nj-spotlight> ;
+    pred:kind "organisation" ;
+    pred:summary "public broadcaster acquired a nonprofit newsroom"@en .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Learn from existing mergers and operational combinations"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Learn from existing mergers and operational combinations."@en .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Pursue joint fundraising across public and nonprofit outlets"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Pursue joint fundraising across public and nonprofit outlets."@en .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Build policy coalitions to secure public funding for local news"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Build policy coalitions to secure public funding for local news."@en .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Partner as equals rather than as junior collaborators"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Partner as equals rather than as junior collaborators."@en .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#prediction-1> a pred:Prediction ;
+    rdfs:label "2027 will bring a more expansive definition of who counts as public media"@en ;
+    pred:kind "prediction" ;
+    pred:summary "2027 will bring a more expansive definition of who counts as public media."@en .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#prediction-2> a pred:Prediction ;
+    rdfs:label "Public interest media organisations of all types will form more strategic partnerships…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Public interest media organisations of all types will form more strategic partnerships, including joint fundraising and policy coalitions."@en .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#prediction-3> a pred:Prediction ;
+    rdfs:label "Legacy public media will increasingly treat other public interest news providers as equal…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Legacy public media will increasingly treat other public interest news providers as equal partners."@en .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim> a pred:Claim ;
+    rdfs:label "Nonprofit newsrooms and public media already collaborate heavily on editorial work…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#org-belt-magazine-the-conversation-ensia-minnpost-wuwm-indiana-public-broadcasting-american-public-media>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#org-calmatters-and-capradio>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#org-city-investigative-post-wnyc>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#org-honolulu-civil-beat-hawaii-public-radio-pbs-hawaii>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#org-institute-for-nonprofit-news>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#org-nevada-independent-and-kunr>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#org-san-antonio-report-and-texas-public-radio>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#org-wnet-and-nj-spotlight> ;
+    pred:kind "claim" ;
+    pred:summary "Nonprofit newsrooms and public media already collaborate heavily on editorial work, sharing a strong mission alignment. Rundlet predicts that 2027 will bring a broader definition of public media and deeper strategic partnerships beyond editorial, including mergers, joint fundraising and policy coalitions, with legacy public media treating nonprofits as equals."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#prediction-3> .
+

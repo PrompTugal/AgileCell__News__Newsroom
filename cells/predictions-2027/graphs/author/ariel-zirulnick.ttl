@@ -1,26 +1,140 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://promptugal.news/id/pred/piece/tbc-zirulnick#piece> a pred:Piece ;
-    rdfs:label "Ariel Zirulnick: prediction for 2027"@en ;
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#evidence-1> a pred:Evidence ;
+    rdfs:label "about 12 hours"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Lag of scheduled newsletters behind viral Instagram posts. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#piece> a pred:Piece ;
+    rdfs:label "Newsrooms bridge the gap between “good enough” and an answer users can trust"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ariel-zirulnick> ;
     pred:kind "piece" ;
-    pred:states <https://promptugal.news/id/pred/piece/tbc-zirulnick#claim> ;
-    pred:summary "Newsrooms should be the second stop where people go to check what a chatbot told them. Quote: \"second stop\""@en .
+    pred:states <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim-2>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim-3>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim-4>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim-5>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#recommendation-4> ;
+    pred:summary "People increasingly start with LLMs or social feeds, getting answers that are good enough for straightforward questions but unreliable for high-stakes local decisions. Zirulnick predicts some local newsrooms in 2027 will stop acting as the first stop for information and become the trusted second stop, where people verify what they have heard. Quote: \"Notice where they didn’t go: to a journalist.\""@en .
 
 <https://promptugal.news/id/pred/person/ariel-zirulnick> a pred:Person ;
     rdfs:label "Ariel Zirulnick"@en ;
-    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-zirulnick#org-bell> ;
     pred:kind "person" ;
-    pred:summary "The Bell"@en .
+    pred:summary "Author of the piece."@en .
 
-<https://promptugal.news/id/pred/piece/tbc-zirulnick#claim> a pred:Claim ;
-    rdfs:label "Newsrooms should be the second stop where people go to check what a chatbot told them"@en ;
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim-1> a pred:Claim ;
+    rdfs:label "Miami-Dade parents moved from spreadsheets and group chats to ChatGPT, but found its…"@en ;
     pred:kind "claim" ;
-    pred:summary "Newsrooms should be the second stop where people go to check what a chatbot told them."@en .
+    pred:summary "Miami-Dade parents moved from spreadsheets and group chats to ChatGPT, but found its answers missed options and contained critical errors."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim> .
 
-<https://promptugal.news/id/pred/piece/tbc-zirulnick#org-bell> a pred:Organisation ;
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim-2> a pred:Claim ;
+    rdfs:label "Newsrooms never adapted when social media became the first place people heard news, and…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Newsrooms never adapted when social media became the first place people heard news, and LLMs now displace explainers and service journalism."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim-3> a pred:Claim ;
+    rdfs:label "High-stakes local questions require reachable human sources who can explain how they know…"@en ;
+    pred:kind "claim" ;
+    pred:summary "High-stakes local questions require reachable human sources who can explain how they know an answer is right."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim-4> a pred:Claim ;
+    rdfs:label "Students used their campus paper to verify rumours, showing demand for…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Students used their campus paper to verify rumours, showing demand for close-to-the-ground verification."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim-5> a pred:Claim ;
+    rdfs:label "Outlets reported a Miami schools under-review list accurately but failed to provide the…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Outlets reported a Miami schools under-review list accurately but failed to provide the clarifying headline parents needed."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#org-bell> a pred:Organisation ;
     rdfs:label "The Bell"@en ;
     pred:kind "organisation" ;
-    pred:summary "The author's organisation, as stated on the page."@en .
+    pred:summary "author's Miami school news outlet launching in 2027"@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#org-chatgpt-openai> a pred:Organisation ;
+    rdfs:label "ChatGPT (OpenAI)"@en ;
+    pred:kind "organisation" ;
+    pred:summary "where parents began research, but answers were unreliable for decisions"@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#org-claude-anthropic> a pred:Organisation ;
+    rdfs:label "Claude (Anthropic)"@en ;
+    pred:kind "organisation" ;
+    pred:summary "used by the author to check a California LLC fee"@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#org-miami-dade-school-district> a pred:Organisation ;
+    rdfs:label "Miami-Dade school district"@en ;
+    pred:kind "organisation" ;
+    pred:summary "released a schools under-review list that caused confusion"@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#org-whatsapp-and-instagram> a pred:Organisation ;
+    rdfs:label "WhatsApp and Instagram"@en ;
+    pred:kind "organisation" ;
+    pred:summary "channels where parents shared information and misinformation"@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Start from what people have already heard"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Start from what people have already heard."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Answer questions simply enough to spread through group chats"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Answer questions simply enough to spread through group chats."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Name reachable people readers can contact with follow-up questions"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Name reachable people readers can contact with follow-up questions."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Treat rumours as breaking news moments in their own right"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Treat rumours as breaking news moments in their own right."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#prediction-1> a pred:Prediction ;
+    rdfs:label "Some local newsrooms will claim the role of the second stop for verification in 2027"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Some local newsrooms will claim the role of the second stop for verification in 2027."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#prediction-2> a pred:Prediction ;
+    rdfs:label "The majority of newsrooms will keep acting as if they are the first stop"@en ;
+    pred:kind "prediction" ;
+    pred:summary "The majority of newsrooms will keep acting as if they are the first stop."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#prediction-3> a pred:Prediction ;
+    rdfs:label "The Bell will launch in Miami in 2027 "@en ;
+    pred:kind "prediction" ;
+    pred:summary "The Bell will launch in Miami in 2027  (checkable)."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim> a pred:Claim ;
+    rdfs:label "People increasingly start with LLMs or social feeds, getting answers that are good enough…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#org-bell>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#org-chatgpt-openai>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#org-claude-anthropic>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#org-miami-dade-school-district>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#org-whatsapp-and-instagram> ;
+    pred:kind "claim" ;
+    pred:summary "People increasingly start with LLMs or social feeds, getting answers that are good enough for straightforward questions but unreliable for high-stakes local decisions. Zirulnick predicts some local newsrooms in 2027 will stop acting as the first stop for information and become the trusted second stop, where people verify what they have heard."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#prediction-3> .
 

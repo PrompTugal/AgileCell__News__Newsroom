@@ -1,50 +1,158 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://promptugal.news/id/pred/piece/tbc-white#evidence-1> a pred:Evidence ;
-    rdfs:label "85%"@en ;
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#evidence-1> a pred:Evidence ;
+    rdfs:label "more than 270"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-audiencers> ;
     pred:kind "evidence" ;
-    pred:summary "Share of 270+ paywalls framed as access. Source: not named in the digest, as cited by Madeleine White."@en ;
-    pred:supports <https://promptugal.news/id/pred/piece/tbc-white#claim> .
+    pred:summary "Paywalls reviewed. Source: Audiencers review, as cited by Madeleine White."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim> .
 
-<https://promptugal.news/id/pred/piece/tbc-white#evidence-2> a pred:Evidence ;
-    rdfs:label "270+"@en ;
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#evidence-2> a pred:Evidence ;
+    rdfs:label "about 85%"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-audiencers> ;
     pred:kind "evidence" ;
-    pred:summary "Paywalls reviewed. Source: not named in the digest, as cited by Madeleine White."@en ;
-    pred:supports <https://promptugal.news/id/pred/piece/tbc-white#claim> .
+    pred:summary "Share of reviewed paywalls framing the ask around access. Source: Audiencers review, as cited by Madeleine White."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim> .
 
-<https://promptugal.news/id/pred/piece/tbc-white#evidence-3> a pred:Evidence ;
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#evidence-3> a pred:Evidence ;
+    rdfs:label "50% vs 30%"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-audiencers>,
+        <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-washington-post> ;
+    pred:kind "evidence" ;
+    pred:summary "Washington Post micropayment buyers using Apple Pay versus standard subscribers. Source: Audiencers article on The Washington Post, as cited by Madeleine White."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim> .
+
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#evidence-4> a pred:Evidence ;
     rdfs:label "up to 50x"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-audiencers>,
+        <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-conde-nast> ;
     pred:kind "evidence" ;
-    pred:summary "Lifetime value of Conde Nast members. Source: not named in the digest, as cited by Madeleine White."@en ;
-    pred:supports <https://promptugal.news/id/pred/piece/tbc-white#claim> .
+    pred:summary "Lifetime value of a Condé Nast member relative to a subscriber. Source: Audiencers article on Condé Nast, as cited by Madeleine White."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim> .
 
-<https://promptugal.news/id/pred/piece/tbc-white#piece> a pred:Piece ;
-    rdfs:label "Madeleine White: prediction for 2027"@en ;
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#evidence-5> a pred:Evidence ;
+    rdfs:label "1.5 times"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-audiencers>,
+        <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-conde-nast> ;
+    pred:kind "evidence" ;
+    pred:summary "Likelihood of members staying compared with subscribers. Source: Audiencers article on Condé Nast, as cited by Madeleine White."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim> .
+
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#piece> a pred:Piece ;
+    rdfs:label "Subscriptions stop being about access"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/madeleine-white> ;
     pred:kind "piece" ;
-    pred:states <https://promptugal.news/id/pred/piece/tbc-white#claim> ;
-    pred:summary "Paywalls are framed around access; micropayments and membership offer other routes."@en .
+    pred:states <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim>,
+        <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim-1>,
+        <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim-2>,
+        <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim-3>,
+        <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim-4>,
+        <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim-5>,
+        <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#recommendation-3> ;
+    pred:summary "White argues that news subscriptions have been sold nearly entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. She expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers. Quote: \"Subscription is one-way and built for volume, while membership is two-way\""@en .
 
 <https://promptugal.news/id/pred/person/madeleine-white> a pred:Person ;
     rdfs:label "Madeleine White"@en ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
-<https://promptugal.news/id/pred/piece/tbc-white#org-conde-nast> a pred:Organisation ;
-    rdfs:label "Conde Nast"@en ;
-    pred:kind "organisation" ;
-    pred:summary "members with higher lifetime value"@en .
-
-<https://promptugal.news/id/pred/piece/tbc-white#org-wapo> a pred:Organisation ;
-    rdfs:label "WaPo"@en ;
-    pred:kind "organisation" ;
-    pred:summary "trying micropayments"@en .
-
-<https://promptugal.news/id/pred/piece/tbc-white#claim> a pred:Claim ;
-    rdfs:label "Paywalls are framed around access; micropayments and membership offer other routes"@en ;
-    pred:cites <https://promptugal.news/id/pred/piece/tbc-white#org-conde-nast>,
-        <https://promptugal.news/id/pred/piece/tbc-white#org-wapo> ;
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim-1> a pred:Claim ;
+    rdfs:label "The majority of paywalls frame the reader's choice around access, typically a prompt to…"@en ;
     pred:kind "claim" ;
-    pred:summary "Paywalls are framed around access; micropayments and membership offer other routes."@en .
+    pred:summary "The majority of paywalls frame the reader's choice around access, typically a prompt to continue reading."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim> .
+
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim-2> a pred:Claim ;
+    rdfs:label "The Washington Post's micropayment test reaches a distinct, more transactional audience…"@en ;
+    pred:kind "claim" ;
+    pred:summary "The Washington Post's micropayment test reaches a distinct, more transactional audience arriving from search and social."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim> .
+
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim-3> a pred:Claim ;
+    rdfs:label "Condé Nast treats subscription as the transactional tier and membership as a higher…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Condé Nast treats subscription as the transactional tier and membership as a higher, two-way relationship tier that is far more valuable."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim> .
+
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim-4> a pred:Claim ;
+    rdfs:label "SFGATE kept its free website and launched a premium app rather than paywalling the site"@en ;
+    pred:kind "claim" ;
+    pred:summary "SFGATE kept its free website and launched a premium app rather than paywalling the site."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim> .
+
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim-5> a pred:Claim ;
+    rdfs:label "The Economist's Play tier splits content by format (audio and video) rather than free…"@en ;
+    pred:kind "claim" ;
+    pred:summary "The Economist's Play tier splits content by format (audio and video) rather than free versus paid."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim> .
+
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-economist> a pred:Organisation ;
+    rdfs:label "The Economist"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Testing Play, an audio and video only subscription tier, alongside other products."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-hearst-sfgate> a pred:Organisation ;
+    rdfs:label "Hearst / SFGATE"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Launched the Friends of SFGATE premium app instead of a paywall."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Reframe subscriptions around relationships and value rather than access"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Reframe subscriptions around relationships and value rather than access."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Consider layers such as micropayments, membership tiers, premium apps or format-specific…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Consider layers such as micropayments, membership tiers, premium apps or format-specific tiers."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Keep free experiences that built the audience while offering paid extras"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Keep free experiences that built the audience while offering paid extras."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-washington-post> a pred:Organisation ;
+    rdfs:label "The Washington Post"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Testing micropayments and flexible access."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#prediction-1> a pred:Prediction ;
+    rdfs:label "In 2027 the subscription launches worth watching will not be paywalls"@en ;
+    pred:kind "prediction" ;
+    pred:summary "In 2027 the subscription launches worth watching will not be paywalls."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#prediction-2> a pred:Prediction ;
+    rdfs:label "Publishers will build products below, above and beside the core subscription rather than…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Publishers will build products below, above and beside the core subscription rather than gating content."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-conde-nast> a pred:Organisation ;
+    rdfs:label "Condé Nast"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Building a membership tier above subscriptions."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-audiencers> a pred:Organisation ;
+    rdfs:label "Audiencers"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Author's company; reviewed more than 270 paywalls."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim> a pred:Claim ;
+    rdfs:label "White argues that news subscriptions have been sold nearly entirely as access to content…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-audiencers>,
+        <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-conde-nast>,
+        <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-economist>,
+        <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-hearst-sfgate>,
+        <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-washington-post> ;
+    pred:kind "claim" ;
+    pred:summary "White argues that news subscriptions have been sold nearly entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. She expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#prediction-2> .
 

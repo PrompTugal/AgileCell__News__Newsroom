@@ -1,0 +1,315 @@
+{
+  "id": "without-investment-the-spanish-language-gap-will-widen",
+  "kind": "prediction",
+  "title": "Without investment, the Spanish-language gap will widen",
+  "source_url": "https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Without investment, the Spanish-language gap will widen",
+      "kind": "piece",
+      "summary": "There is clear unmet demand for Spanish-language news and podcasts, yet legacy publishers are cutting Spanish-language staff and leaning on AI translation. Zamora predicts the supply gap will widen in 2027 without more investment, and argues Spanish-first journalism must start from community questions, not translation, backed by multiyear funding and partnerships. Quote: \"As Spanish-first outlets know best, translation alone isn't an audience strategy.\""
+    },
+    {
+      "id": "person:amanda-zamora",
+      "label": "Amanda Zamora",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "There is clear unmet demand for Spanish-language news and podcasts, yet legacy publishers…",
+      "kind": "claim",
+      "summary": "There is clear unmet demand for Spanish-language news and podcasts, yet legacy publishers are cutting Spanish-language staff and leaning on AI translation. Zamora predicts the supply gap will widen in 2027 without more investment, and argues Spanish-first journalism must start from community questions, not translation, backed by multiyear funding and partnerships."
+    },
+    {
+      "id": "claim-1",
+      "label": "Latino media leaders consistently cite insufficient resources for Spanish-first…",
+      "kind": "claim",
+      "summary": "Latino media leaders consistently cite insufficient resources for Spanish-first journalism."
+    },
+    {
+      "id": "claim-2",
+      "label": "Audience data shows strong unmet demand for Spanish-language news and podcasts",
+      "kind": "claim",
+      "summary": "Audience data shows strong unmet demand for Spanish-language news and podcasts."
+    },
+    {
+      "id": "claim-3",
+      "label": "McClatchy's cuts eliminated Spanish-language newsrooms and reporters in several…",
+      "kind": "claim",
+      "summary": "McClatchy's cuts eliminated Spanish-language newsrooms and reporters in several communities."
+    },
+    {
+      "id": "claim-4",
+      "label": "AI translation and cheaper workflows are not a substitute for an audience strategy",
+      "kind": "claim",
+      "summary": "AI translation and cheaper workflows are not a substitute for an audience strategy."
+    },
+    {
+      "id": "claim-5",
+      "label": "Spanish-serving outlets are doing the work but lack operating runway to grow",
+      "kind": "claim",
+      "summary": "Spanish-serving outlets are doing the work but lack operating runway to grow."
+    },
+    {
+      "id": "org-agencia-media",
+      "label": "Agencia Media",
+      "kind": "organisation",
+      "summary": "author's consultancy"
+    },
+    {
+      "id": "org-mcclatchy",
+      "label": "McClatchy",
+      "kind": "organisation",
+      "summary": "cut Spanish-language staff in September"
+    },
+    {
+      "id": "org-el-nuevo-herald",
+      "label": "El Nuevo Herald",
+      "kind": "organisation",
+      "summary": "Miami newsroom eliminated"
+    },
+    {
+      "id": "org-vida-en-el-valle",
+      "label": "Vida en el Valle",
+      "kind": "organisation",
+      "summary": "last remaining employee cut"
+    },
+    {
+      "id": "org-enlace-latino-nc-conecta-arizona-la-esquina-tx-2puntos-planeta-venus",
+      "label": "Enlace Latino NC, Conecta Arizona, La Esquina TX, 2Puntos, Planeta Venus",
+      "kind": "organisation",
+      "summary": "Spanish-serving outlets needing more runway"
+    },
+    {
+      "id": "org-altavoz-lab",
+      "label": "Altavoz Lab",
+      "kind": "organisation",
+      "summary": "invests in individual journalists trusted by their communities"
+    },
+    {
+      "id": "org-factchequeado",
+      "label": "Factchequeado",
+      "kind": "organisation",
+      "summary": "fights Spanish-language misinformation through media allies; an Agencia Media client"
+    },
+    {
+      "id": "prediction-1",
+      "label": "The gap between supply of and demand for Spanish-language journalism will widen in 2027…",
+      "kind": "prediction",
+      "summary": "The gap between supply of and demand for Spanish-language journalism will widen in 2027 without greater investment."
+    },
+    {
+      "id": "evidence-1",
+      "label": "68%",
+      "kind": "evidence",
+      "summary": "Recent Latino immigrants who prefer news in Spanish. Source: Pew Research Center, as cited by Amanda Zamora."
+    },
+    {
+      "id": "evidence-2",
+      "label": "56%",
+      "kind": "evidence",
+      "summary": "Recent Latino immigrants who largely get news in Spanish. Source: Pew Research Center, as cited by Amanda Zamora."
+    },
+    {
+      "id": "evidence-3",
+      "label": "52%",
+      "kind": "evidence",
+      "summary": "Spanish-language podcast listeners wanting more shows in Spanish. Source: Edison Research, via Radio Ink, as cited by Amanda Zamora."
+    },
+    {
+      "id": "evidence-4",
+      "label": "38%",
+      "kind": "evidence",
+      "summary": "Latino listeners overall wanting more Spanish-language shows. Source: Edison Research, via Radio Ink, as cited by Amanda Zamora."
+    },
+    {
+      "id": "evidence-5",
+      "label": "more than 90 union jobs across 17 publications",
+      "kind": "evidence",
+      "summary": "McClatchy's September cuts. Source: Objective Journalism, as cited by Amanda Zamora."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Give Spanish-first outlets unrestricted, multiyear grants supporting diversified revenue",
+      "kind": "recommendation",
+      "summary": "Give Spanish-first outlets unrestricted, multiyear grants supporting diversified revenue."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Legacy newsrooms should partner with Spanish-first outlets to share resources and expand…",
+      "kind": "recommendation",
+      "summary": "Legacy newsrooms should partner with Spanish-first outlets to share resources and expand coverage."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Fund individuals serving Spanish-speaking audiences, whether in newsrooms, independent…",
+      "kind": "recommendation",
+      "summary": "Fund individuals serving Spanish-speaking audiences, whether in newsrooms, independent channels or freelance."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:amanda-zamora",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-agencia-media",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-mcclatchy",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-el-nuevo-herald",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-vida-en-el-valle",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-enlace-latino-nc-conecta-arizona-la-esquina-tx-2puntos-planeta-venus",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-altavoz-lab",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-factchequeado",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

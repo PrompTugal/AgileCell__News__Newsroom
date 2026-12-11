@@ -1,0 +1,138 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#evidence-1> a pred:Evidence ;
+    rdfs:label "millions"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Weekly social media views for The Daily Show. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#evidence-2> a pred:Evidence ;
+    rdfs:label "no figure"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Younger adults' likelihood of remembering and sharing news delivered with humour. Source: Annenberg School for Communication, University of Pennsylvania, as cited by TyLisa C. Johnson."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#evidence-3> a pred:Evidence ;
+    rdfs:label "August 2024"@en ;
+    pred:kind "evidence" ;
+    pred:summary "The Onion's return to print. Source: The New York Times, as cited by TyLisa C. Johnson."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#piece> a pred:Piece ;
+    rdfs:label "The future of news is funnier"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/tylisa-c-johnson> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim>,
+        <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim-1>,
+        <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim-2>,
+        <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim-3>,
+        <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim-4>,
+        <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim-5>,
+        <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#recommendation-3> ;
+    pred:summary "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must rethink delivery, and predicts that in 2027 more will use humour deliberately to build readership and loyalty. Drawing on satire's long history and Poynter's own meme experience, she says humour attracts people who would scroll past news and can speak truth to power. Quote: \"Humor offers audiences and journalists catharsis, and also connection.\""@en .
+
+<https://promptugal.news/id/pred/person/tylisa-c-johnson> a pred:Person ;
+    rdfs:label "TyLisa C. Johnson"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim-1> a pred:Claim ;
+    rdfs:label "AI-driven search and reduced social reach force newsrooms to rethink how stories are…"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI-driven search and reduced social reach force newsrooms to rethink how stories are delivered."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim-2> a pred:Claim ;
+    rdfs:label "Humour has deep roots in American journalism, from comics and cartoons to satirical…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Humour has deep roots in American journalism, from comics and cartoons to satirical outlets and TV shows."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim-3> a pred:Claim ;
+    rdfs:label "Poynter's weekly journalism memes grew a larger, international audience and spun off…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Poynter's weekly journalism memes grew a larger, international audience and spun off contests and merchandise."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim-4> a pred:Claim ;
+    rdfs:label "News delivered with humour is more likely to be remembered and shared by younger…"@en ;
+    pred:kind "claim" ;
+    pred:summary "News delivered with humour is more likely to be remembered and shared by younger audiences."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim-5> a pred:Claim ;
+    rdfs:label "Satire has served as protest under repressive regimes"@en ;
+    pred:kind "claim" ;
+    pred:summary "Satire has served as protest under repressive regimes."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#org-daily-show> a pred:Organisation ;
+    rdfs:label "The Daily Show"@en ;
+    pred:kind "organisation" ;
+    pred:summary "pioneer of satirical TV news with large social reach"@en .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#org-el-chiguire-bipolar-and-zambezi-news> a pred:Organisation ;
+    rdfs:label "El Chigüire Bipolar and Zambezi News"@en ;
+    pred:kind "organisation" ;
+    pred:summary "satirical outlets used for political critique in Venezuela and Zimbabwe"@en .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#org-local-news-international> a pred:Organisation ;
+    rdfs:label "Local News International"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Dave Jorgenson's sketch-based news project"@en .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#org-onion> a pred:Organisation ;
+    rdfs:label "The Onion"@en ;
+    pred:kind "organisation" ;
+    pred:summary "returned to print"@en .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#org-poynter-institute> a pred:Organisation ;
+    rdfs:label "Poynter Institute"@en ;
+    pred:kind "organisation" ;
+    pred:summary "author's employer; Friday meme tradition built audience and merchandise"@en .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Use well-timed memes, satirical videos or funny posts to reach people who would otherwise…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Use well-timed memes, satirical videos or funny posts to reach people who would otherwise scroll past news."@en .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Treat entertainment and information as compatible without becoming a meme account"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Treat entertainment and information as compatible without becoming a meme account."@en .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Experiment, with humour as a strategy worth betting on"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Experiment, with humour as a strategy worth betting on."@en .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#prediction-1> a pred:Prediction ;
+    rdfs:label "More newsrooms will use humour intentionally in 2027 to grow readership and deepen…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "More newsrooms will use humour intentionally in 2027 to grow readership and deepen loyalty."@en .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#prediction-2> a pred:Prediction ;
+    rdfs:label "Humour will be recognised as an essential tool for reporting, explaining and distributing…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Humour will be recognised as an essential tool for reporting, explaining and distributing journalism."@en .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim> a pred:Claim ;
+    rdfs:label "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#org-daily-show>,
+        <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#org-el-chiguire-bipolar-and-zambezi-news>,
+        <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#org-local-news-international>,
+        <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#org-onion>,
+        <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#org-poynter-institute> ;
+    pred:kind "claim" ;
+    pred:summary "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must rethink delivery, and predicts that in 2027 more will use humour deliberately to build readership and loyalty. Drawing on satire's long history and Poynter's own meme experience, she says humour attracts people who would scroll past news and can speak truth to power."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#prediction-2> .
+

@@ -1,0 +1,40 @@
+# Nieman Lab's 2027 predictions, mapped
+
+A beta service by PrompTugal. This encrypted sgit vault maps Nieman Lab's Predictions for Journalism 2027
+(<https://www.niemanlab.org/collection/predictions-2027/>): what each piece argues, the figures it rests on,
+who agrees and who says the opposite. Nieman Lab's text is theirs; every piece links to the original. The
+summaries, graphs and charts are ours, built by an agile cell of AI agents.
+
+Open the vault and the app starts (`app.json`). Everything below is also readable as plain files.
+
+## Layout
+
+| Path | What |
+| --- | --- |
+| `index.html` | The vault app: overview and themes, one page per prediction, one page per author, contradictions and evidence. All CSS and JS inline; a copy of the data is inlined so a saved-out page still works. |
+| `app.json` | Opens the app when the vault opens. |
+| `data/corpus.json` | Every prediction record: author as named on the page, headline, our paraphrased thesis, figures with sources, organisations named, one short quote, themes, verification status. |
+| `data/records/<slug>.json` | One record per piece, same schema. |
+| `data/schema/` | The record schema and the graph vocabulary. |
+| `data/graphs/prediction/<slug>.json` | One graph per piece: claims, evidence, organisations, products, the author, recommendations. |
+| `data/graphs/author/<author-id>.json` | One graph per author: what they predict, why, their evidence, who they agree or disagree with. |
+| `data/graphs/corpus.json` | The corpus graph: themes, shared organisations, agreement and contradiction between pieces. |
+| `data/rdf/...` | The same graphs as RDF/Turtle (`prediction/`, `author/`, `corpus.ttl`) and SPARQL examples. |
+| `analysis/` | Themes, contradictions, evidence strength, stakes, gaps and checkable predictions. |
+| `visuals/infographics/<slug>.png` | One infographic per piece, from our paraphrase and the piece's own figures. |
+| `visuals/charts/*.svg` | Corpus charts: pieces per theme, evidence strength by theme, organisations named, the contradictions. |
+
+Graph JSON shape: `{"id","kind":"prediction|author|corpus","title","source_url","built_from","nodes":[{id,label,kind,summary}],"edges":[{from,to,rel,note?}]}`.
+
+## Status of a record
+
+`verification.status` is one of `unverified-digest` (seeded from a first-pass digest; the app shows a banner
+saying so), `read` (built from the page) or `fact-checked` (quote and figures checked against the page).
+
+## Rules we keep
+
+Paraphrase, with one short quote of 20 words or fewer per piece and always a link. Every figure carries its
+source; where a piece cites a study it reads "as cited by" the author. Authors appear only as the page names
+them. No author photos and no Nieman Lab logo or design.
+
+Built with `tools/build_vault.py` in the cell repo. Read access is by the vault's public read key.

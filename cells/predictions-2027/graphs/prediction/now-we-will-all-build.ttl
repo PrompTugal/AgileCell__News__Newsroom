@@ -3,54 +3,138 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#evidence-1> a pred:Evidence ;
-    rdfs:label "4h"@en ;
+    rdfs:label "four hours to about 30 minutes"@en ;
     pred:kind "evidence" ;
-    pred:summary "Time to produce the Planet Detroit newsletter before its tool. Source: not named in the digest, as cited by Burt Herman."@en ;
+    pred:summary "Newsletter production time saved by an AI-built tool at Planet Detroit. Source: author, unsourced."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> .
 
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#evidence-2> a pred:Evidence ;
-    rdfs:label "~30 min"@en ;
+    rdfs:label "five-person staff"@en ;
     pred:kind "evidence" ;
-    pred:summary "Time to produce the Planet Detroit newsletter with its tool. Source: not named in the digest, as cited by Burt Herman."@en ;
+    pred:summary "Planet Detroit staff size. Source: author, unsourced."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> .
 
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> a pred:Piece ;
-    rdfs:label "Burt Herman: prediction for 2027"@en ;
+    rdfs:label "Now we will all build"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/burt-herman> ;
-    pred:built-from "unverified-digest" ;
+    pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> ;
-    pred:summary "Journalists will all build their own tools, and builders take on maintenance, security and bots."@en ;
+    pred:states <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-1>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-2>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-3>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-4>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-5>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#recommendation-3> ;
+    pred:summary "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight. Quote: \"Coding agents are generally good at helping people think of potential edge cases\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/now-we-will-all-build/> .
 
 <https://promptugal.news/id/pred/person/burt-herman> a pred:Person ;
     rdfs:label "Burt Herman"@en ;
-    pred:affiliated-with <https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-hacks-hackers> ;
     pred:kind "person" ;
-    pred:summary "Hacks/Hackers"@en .
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-1> a pred:Claim ;
+    rdfs:label "Planet Detroit's founder built AI-assisted tools that cut newsletter work and added civic…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Planet Detroit's founder built AI-assisted tools that cut newsletter work and added civic features."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-2> a pred:Claim ;
+    rdfs:label "Small newsrooms can move faster because they avoid the politics and red tape of large…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Small newsrooms can move faster because they avoid the politics and red tape of large organisations."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-3> a pred:Claim ;
+    rdfs:label "Journalists at vibe-coding sessions are building tools such as story budgets…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalists at vibe-coding sessions are building tools such as story budgets, traffic-camera dashboards and voter guides."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-4> a pred:Claim ;
+    rdfs:label "AI-built tools need ongoing testing and security upkeep, as bot sign-ups to a form showed"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI-built tools need ongoing testing and security upkeep, as bot sign-ups to a form showed."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-5> a pred:Claim ;
+    rdfs:label "Each tool built makes later projects easier because infrastructure and data feeds can be…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Each tool built makes later projects easier because infrastructure and data feeds can be reused."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-anthropic> a pred:Organisation ;
+    rdfs:label "Anthropic"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/anthropic> ;
+    pred:kind "organisation" ;
+    pred:summary "Cited for a study on how AI is changing work."@en .
 
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-hacks-hackers> a pred:Organisation ;
     rdfs:label "Hacks/Hackers"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/hacks-hackers> ;
     pred:kind "organisation" ;
-    pred:summary "The author's organisation, as stated on the page."@en .
+    pred:summary "Author's organisation; hosts vibe-coding show-and-tell sessions."@en .
 
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-planet-detroit> a pred:Organisation ;
     rdfs:label "Planet Detroit"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/planet-detroit> ;
     pred:kind "organisation" ;
-    pred:summary "built a newsletter tool"@en .
+    pred:summary "Small outlet whose founder builds AI-assisted tools including a voter guide."@en .
 
-<https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-sf-public-press> a pred:Organisation ;
-    rdfs:label "SF Public Press"@en ;
-    rdfs:seeAlso <https://promptugal.news/id/pred/org/sf-public-press> ;
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-san-francisco-public-press> a pred:Organisation ;
+    rdfs:label "San Francisco Public Press"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/san-francisco-public-press> ;
     pred:kind "organisation" ;
-    pred:summary "built a budgeting tool"@en .
+    pred:summary "Co-founder built a story-budgeting tool with ChatGPT Codex."@en .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-spectrum-news> a pred:Organisation ;
+    rdfs:label "Spectrum News"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/spectrum-news> ;
+    pred:kind "organisation" ;
+    pred:summary "Producer built a Kentucky traffic-camera dashboard."@en .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Let journalists build tools for their own problems with AI coding assistants"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Let journalists build tools for their own problems with AI coding assistants."@en .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Test, secure and monitor AI-built tools for edge cases"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Test, secure and monitor AI-built tools for edge cases."@en .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Reuse infrastructure across projects; large organisations should bring tech closer to…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Reuse infrastructure across projects; large organisations should bring tech closer to problems."@en .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#prediction-1> a pred:Prediction ;
+    rdfs:label "Staff at small outlets will drive news innovation starting in 2027"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Staff at small outlets will drive news innovation starting in 2027."@en .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#prediction-2> a pred:Prediction ;
+    rdfs:label "Everyone in journalism will be building their own tools"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Everyone in journalism will be building their own tools."@en .
 
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> a pred:Claim ;
-    rdfs:label "Journalists will all build their own tools, and builders take on maintenance, security…"@en ;
-    pred:cites <https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-planet-detroit>,
-        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-sf-public-press> ;
+    rdfs:label "Herman argues that AI-assisted coding is turning journalists without technical…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-anthropic>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-hacks-hackers>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-planet-detroit>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-san-francisco-public-press>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-spectrum-news> ;
     pred:kind "claim" ;
-    pred:summary "Journalists will all build their own tools, and builders take on maintenance, security and bots."@en .
+    pred:summary "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/now-we-will-all-build/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#prediction-2> .
 

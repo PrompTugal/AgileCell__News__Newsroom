@@ -1,15 +1,15 @@
 {
   "id": "the-builder-journalist-is-the-new-creator-journalist",
   "kind": "prediction",
-  "title": "Jaemark Tordecilla: prediction for 2027",
+  "title": "The builder-journalist is the new creator-journalist",
   "source_url": "https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "piece",
-      "label": "Jaemark Tordecilla: prediction for 2027",
+      "label": "The builder-journalist is the new creator-journalist",
       "kind": "piece",
-      "summary": "The builder-journalist is becoming what the creator-journalist was."
+      "summary": "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators. Quote: \"We’ve always had builders inside the newsroom.\""
     },
     {
       "id": "person:jaemark-tordecilla",
@@ -19,9 +19,117 @@
     },
     {
       "id": "claim",
-      "label": "The builder-journalist is becoming what the creator-journalist was",
+      "label": "Coding agents let individual journalists build and ship products that once required whole…",
       "kind": "claim",
-      "summary": "The builder-journalist is becoming what the creator-journalist was."
+      "summary": "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators."
+    },
+    {
+      "id": "claim-1",
+      "label": "Journalists have always adopted new tools, from personal computers to data journalism and…",
+      "kind": "claim",
+      "summary": "Journalists have always adopted new tools, from personal computers to data journalism and now AI."
+    },
+    {
+      "id": "claim-2",
+      "label": "Coding agents let builder-journalists ship products at a scale that once needed a team…",
+      "kind": "claim",
+      "summary": "Coding agents let builder-journalists ship products at a scale that once needed a team, and journalistic expertise improves their design."
+    },
+    {
+      "id": "claim-3",
+      "label": "Pre-AI publishing systems and tech teams resist journalist-built tools over security…",
+      "kind": "claim",
+      "summary": "Pre-AI publishing systems and tech teams resist journalist-built tools over security, paywall complexity and not-invented-here attitudes."
+    },
+    {
+      "id": "claim-4",
+      "label": "Building a data dashboard now takes about as long as making a short-form video, so…",
+      "kind": "claim",
+      "summary": "Building a data dashboard now takes about as long as making a short-form video, so frustrated builders may go independent."
+    },
+    {
+      "id": "claim-5",
+      "label": "Dedicated product and technical staff will still be needed",
+      "kind": "claim",
+      "summary": "Dedicated product and technical staff will still be needed."
+    },
+    {
+      "id": "org-rappler",
+      "label": "Rappler",
+      "kind": "organisation",
+      "summary": "partnered with the author on an AI-assisted audit investigation, providing editorial, technical support and audience"
+    },
+    {
+      "id": "org-atlantic",
+      "label": "The Atlantic",
+      "kind": "organisation",
+      "summary": "published James Fallows's 1982 personal computer review"
+    },
+    {
+      "id": "org-mit-sloan-management-review",
+      "label": "MIT Sloan Management Review",
+      "kind": "organisation",
+      "summary": "source of the not-invented-here concept"
+    },
+    {
+      "id": "org-tiktok-and-instagram",
+      "label": "TikTok and Instagram",
+      "kind": "organisation",
+      "summary": "short-form video platforms used in the creator comparison"
+    },
+    {
+      "id": "prediction-1",
+      "label": "The number of independent builder-journalists will rise in 2027",
+      "kind": "prediction",
+      "summary": "The number of independent builder-journalists will rise in 2027."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Media outlets will need to work out how to collaborate with independent builders",
+      "kind": "prediction",
+      "summary": "Media outlets will need to work out how to collaborate with independent builders."
+    },
+    {
+      "id": "prediction-3",
+      "label": "More builders will fill unmet audience needs",
+      "kind": "prediction",
+      "summary": "More builders will fill unmet audience needs."
+    },
+    {
+      "id": "evidence-1",
+      "label": "thousands",
+      "kind": "evidence",
+      "summary": "Local government audit reports analysed with AI in a Rappler collaboration. Source: author, unsourced."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Large organisations should embed product specialists and forward-deployed engineers in…",
+      "kind": "recommendation",
+      "summary": "Large organisations should embed product specialists and forward-deployed engineers in editorial teams under editorial management."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Small outlets should give journalists space to experiment while managing technical risk",
+      "kind": "recommendation",
+      "summary": "Small outlets should give journalists space to experiment while managing technical risk."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Industry networks should support upskilling, shared security and quality standards and…",
+      "kind": "recommendation",
+      "summary": "Industry networks should support upskilling, shared security and quality standards and common building blocks."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Define data sharing, ownership and maintenance terms for collaborations with independent…",
+      "kind": "recommendation",
+      "summary": "Define data sharing, ownership and maintenance terms for collaborations with independent builders."
+    },
+    {
+      "id": "recommendation-5",
+      "label": "Avoid repeating the elitism shown towards creator-journalists",
+      "kind": "recommendation",
+      "summary": "Avoid repeating the elitism shown towards creator-journalists."
     }
   ],
   "edges": [
@@ -34,6 +142,161 @@
       "from": "piece",
       "to": "claim",
       "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-rappler",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-atlantic",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-mit-sloan-management-review",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-tiktok-and-instagram",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-5",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-5",
+      "to": "claim",
+      "rel": "answers"
     }
   ]
 }

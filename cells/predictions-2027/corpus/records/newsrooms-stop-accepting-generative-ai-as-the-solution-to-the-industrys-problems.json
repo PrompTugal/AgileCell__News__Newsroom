@@ -1,0 +1,92 @@
+{
+  "slug": "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems",
+  "url": "https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/",
+  "author": {
+    "name": "James Salanga",
+    "id": "james-salanga",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "James Salanga is co-director of The Objective."
+  },
+  "headline": "Newsrooms stop accepting generative AI as the solution to the industry's problems",
+  "thesis": "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. He predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix.",
+  "claims": [
+    "AI companies urge publishers to experiment with generative AI as much as possible.",
+    "Journalism and software development both carry long-standing biases that AI-assisted reporting may reproduce.",
+    "Small newsrooms under heavy strain find generative AI tools seem inevitable.",
+    "The industry has favoured content volume over worker welfare.",
+    "Outsourcing research, sourcing and writing choices to AI undervalues relationship-building with communities."
+  ],
+  "numbers": [
+    {
+      "value": "since the 1930s",
+      "measures": "comparison point for current journalist unionisation rates",
+      "source": "Fast Company",
+      "source_url": "https://www.fastcompany.com/91637688/newsguild-jon-schleuss-ai-human-journalists",
+      "as_cited_by": "James Salanga"
+    }
+  ],
+  "entities": [
+    {
+      "name": "OpenAI",
+      "kind": "organisation",
+      "said": "Its media partnerships head urges publishers to experiment; offers grants to newsrooms."
+    },
+    {
+      "name": "Palantir",
+      "kind": "organisation",
+      "said": "Cited for building tools for policing and immigration raids."
+    },
+    {
+      "name": "DAIR",
+      "kind": "organisation",
+      "said": "Founded by Timnit Gebru, whose views on the politics of technology are cited."
+    },
+    {
+      "name": "CJR Tow Center",
+      "kind": "organisation",
+      "said": "Linked tracker of AI content deals and lawsuits."
+    },
+    {
+      "name": "The Objective",
+      "kind": "organisation",
+      "said": "Author's national nonprofit newsroom."
+    }
+  ],
+  "quote": "Publishers should be experimenting as much as possible.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Be transparent about why and how AI company grants are used, especially where data centres strain local resources.",
+    "Disclose the money involved in AI content partnerships.",
+    "Report on where AI money goes and on journalists' working conditions.",
+    "Examine the power structures that make generative AI appear the obvious fix."
+  ],
+  "predictions": [
+    {
+      "text": "Newsroom leaders will face ethical limits on AI experiments under pressure from unionising journalists and scrutiny of tech ties.",
+      "checkable": false
+    },
+    {
+      "text": "Newsrooms will stop treating generative AI as the solution to the industry's problems.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "ai-skepticism",
+    "ai-in-newsroom",
+    "ai-bots-payment",
+    "education-talent"
+  ],
+  "themes": [
+    "ai-must-pay",
+    "sceptics-and-offline"
+  ],
+  "evidence_strength": "opinion",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

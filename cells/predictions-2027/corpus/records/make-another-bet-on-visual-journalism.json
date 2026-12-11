@@ -1,0 +1,82 @@
+{
+  "slug": "make-another-bet-on-visual-journalism",
+  "url": "https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/",
+  "author": {
+    "name": "Yinka Adegoke",
+    "id": "yinka-adegoke",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Yinka Adegoke is the Africa editor of Semafor."
+  },
+  "headline": "Make another bet on visual journalism",
+  "thesis": "Adegoke argues that visual journalism has grown more slowly than expected, but audiences are now there and AI-made cheap content makes credibility and memorability more valuable. Visuals built on original reporting and proprietary data should be central to reporting, helping explain what text cannot and rebuild trust by showing how journalists know what they report.",
+  "claims": [
+    "Social media and video networks have overtaken publishers' own sites and apps as routes to online news.",
+    "Cheap AI content raises the value of credible, memorable visual work.",
+    "Projects such as Semafor's animated Ukraine reconstruction and Bloomberg's graphic-novel investigation explain what text cannot.",
+    "Visual evidence can help rebuild trust by showing how journalists know what they know.",
+    "Visual work grounded in original reporting and proprietary data is hard to copy."
+  ],
+  "numbers": [
+    {
+      "value": "for the first time",
+      "measures": "social and video networks overtaking publishers' sites and apps as online news routes",
+      "source": "Reuters Institute Digital News Report 2026",
+      "source_url": null,
+      "as_cited_by": "Yinka Adegoke"
+    },
+    {
+      "value": "three in four people",
+      "measures": "people consuming online news videos weekly",
+      "source": "author, unsourced",
+      "source_url": null
+    }
+  ],
+  "entities": [
+    {
+      "name": "Semafor",
+      "kind": "organisation",
+      "said": "Author's employer; published an AI-assisted animated Ukraine reconstruction in 2022."
+    },
+    {
+      "name": "Bloomberg",
+      "kind": "organisation",
+      "said": "Its trAPPed graphic-novel investigation won the 2026 Pulitzer for Illustrated Reporting."
+    },
+    {
+      "name": "Reuters Institute",
+      "kind": "organisation",
+      "said": "Source of findings on online news routes."
+    }
+  ],
+  "quote": "Visual journalism is not just about making journalism easier to consume.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Make visuals core to reporting, using photos, data, maps, video, illustration and interactivity.",
+    "Ground visual work in original reporting and proprietary data.",
+    "Make journalism more visual and accessible without reducing rigour."
+  ],
+  "predictions": [
+    {
+      "text": "In 2027 visuals will become more central to reporting rather than decoration.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "audience",
+    "provenance-trust",
+    "platforms",
+    "other"
+  ],
+  "themes": [
+    "provenance-and-proof-of-human"
+  ],
+  "evidence_strength": "mixed",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/make-another-bet-on-visual-journalism.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

@@ -2,38 +2,100 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#evidence-1> a pred:Evidence ;
-    rdfs:label "40% fewer"@en ;
+    rdfs:label "40% fewer visitors"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-chartbeat> ;
     pred:kind "evidence" ;
-    pred:summary "Visitors Google sent to publishers this year. Source: Chartbeat (Q3 2026), as cited by Sumi Aggarwal."@en ;
+    pred:summary "Publisher traffic from Google this year versus the previous year. Source: Chartbeat Q3 2026 report, as cited by Sumi Aggarwal."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> .
 
 <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#piece> a pred:Piece ;
-    rdfs:label "Sumi Aggarwal: prediction for 2027"@en ;
+    rdfs:label "Dear Google: Can we talk?"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/sumi-aggarwal> ;
     pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> ;
-    pred:summary "An open appeal to Google as the traffic it sends to publishers falls sharply."@en .
+    pred:states <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-1>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-2>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-3>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-4>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-3> ;
+    pred:summary "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms bending to Google's search rules, Google has prioritised AI Overviews that keep users on its own pages and cut publisher traffic sharply. Having seen Facebook do the same, publishers should stop waiting for platforms and invest in loyal, direct audiences in 2027. Quote: \"It's not us, Google. It's you.\""@en .
 
 <https://promptugal.news/id/pred/person/sumi-aggarwal> a pred:Person ;
     rdfs:label "Sumi Aggarwal"@en ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-1> a pred:Claim ;
+    rdfs:label "For over 20 years newsrooms wrote SEO-driven content and adapted to Google's changing…"@en ;
+    pred:kind "claim" ;
+    pred:summary "For over 20 years newsrooms wrote SEO-driven content and adapted to Google's changing rules."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> .
+
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-2> a pred:Claim ;
+    rdfs:label "AI Overviews undercut traditional search listings and have caused large traffic losses…"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI Overviews undercut traditional search listings and have caused large traffic losses for publishers."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> .
+
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-3> a pred:Claim ;
+    rdfs:label "Publishers recognise the pattern from Facebook"@en ;
+    pred:kind "claim" ;
+    pred:summary "Publishers recognise the pattern from Facebook."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> .
+
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-4> a pred:Claim ;
+    rdfs:label "Other AI engines cite publishers but send little traffic and share little value"@en ;
+    pred:kind "claim" ;
+    pred:summary "Other AI engines cite publishers but send little traffic and share little value."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> .
+
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-facebook> a pred:Organisation ;
+    rdfs:label "Facebook"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Earlier platform that harmed publishers."@en .
+
 <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-google> a pred:Organisation ;
     rdfs:label "Google"@en ;
     pred:kind "organisation" ;
-    pred:summary "sending far fewer visitors to publishers"@en .
+    pred:summary "Criticised for prioritising AI Overviews and cutting publisher traffic."@en .
 
-<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> a pred:Claim ;
-    rdfs:label "An open appeal to Google as the traffic it sends to publishers falls sharply"@en ;
-    pred:cites <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-chartbeat>,
-        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-google> ;
-    pred:kind "claim" ;
-    pred:summary "An open appeal to Google as the traffic it sends to publishers falls sharply."@en .
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Focus on direct visitors, newsletter subscribers and event attendees"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Focus on direct visitors, newsletter subscribers and event attendees."@en .
+
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Collect audience contact information and engage readers where they are"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Collect audience contact information and engage readers where they are."@en .
+
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Ask loyal readers what they need rather than relying on platforms"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Ask loyal readers what they need rather than relying on platforms."@en .
 
 <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-chartbeat> a pred:Organisation ;
     rdfs:label "Chartbeat"@en ;
     pred:kind "organisation" ;
-    pred:summary "source of the traffic figure"@en .
+    pred:summary "Source of the traffic decline figure."@en .
+
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#prediction-1> a pred:Prediction ;
+    rdfs:label "In 2027 newsrooms will shift investment from platforms to audiences who value them"@en ;
+    pred:kind "prediction" ;
+    pred:summary "In 2027 newsrooms will shift investment from platforms to audiences who value them."@en .
+
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> a pred:Claim ;
+    rdfs:label "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-chartbeat>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-facebook>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-google> ;
+    pred:kind "claim" ;
+    pred:summary "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms bending to Google's search rules, Google has prioritised AI Overviews that keep users on its own pages and cut publisher traffic sharply. Having seen Facebook do the same, publishers should stop waiting for platforms and invest in loyal, direct audiences in 2027."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#prediction-1> .
 

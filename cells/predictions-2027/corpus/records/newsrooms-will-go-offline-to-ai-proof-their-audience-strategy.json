@@ -1,0 +1,111 @@
+{
+  "slug": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy",
+  "url": "https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/",
+  "author": {
+    "name": "Rachel Glickhouse",
+    "id": "rachel-glickhouse",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Rachel Glickhouse is the partnerships director at Grist."
+  },
+  "headline": "Newsrooms will go offline to AI-proof their audience strategy",
+  "thesis": "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. She surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix.",
+  "claims": [
+    "Newsrooms are anxious that audiences no longer reach their sites because of AI summaries, news fatigue and algorithm shifts.",
+    "Printed guides distributed locally, such as know-your-rights and disaster-preparation materials, reach people the web misses.",
+    "Messaging apps like WhatsApp and WeChat let outlets take audience questions and deliver answers directly.",
+    "Live events, walking tours, trivia nights and theatre partnerships build audience and sometimes revenue.",
+    "Partnerships with libraries, community groups and other newsrooms extend offline reach."
+  ],
+  "numbers": [],
+  "entities": [
+    {
+      "name": "Grist",
+      "kind": "organisation",
+      "said": "Author's employer; runs a Georgia reporting fellowship, farmworker and disaster-prep guides and resilience fairs."
+    },
+    {
+      "name": "Documented",
+      "kind": "organisation",
+      "said": "Immigrant-focused outlet praised for printed information and WhatsApp/WeChat outreach; collaborated with Grist."
+    },
+    {
+      "name": "Documenters",
+      "kind": "organisation",
+      "said": "Local sites that co-produced disaster-prep guides with Grist."
+    },
+    {
+      "name": "Blue Ridge Public Radio",
+      "kind": "organisation",
+      "said": "Partnered on resilience fairs and hosted trivia nights."
+    },
+    {
+      "name": "Kansas City Defender",
+      "kind": "organisation",
+      "said": "Included its print paper in free food boxes."
+    },
+    {
+      "name": "Library Newsroom Project",
+      "kind": "organisation",
+      "said": "Brings residents, librarians and journalists together for bulletins and events."
+    },
+    {
+      "name": "Great Salt Lake Collaborative",
+      "kind": "organisation",
+      "said": "Produced a story anthology, tours and a play with a theatre company."
+    },
+    {
+      "name": "Spotlight PA and The 51st",
+      "kind": "organisation",
+      "said": "Held trivia events."
+    },
+    {
+      "name": "Flatwater Free Press",
+      "kind": "organisation",
+      "said": "Held a walking tour about an environmental investigation."
+    },
+    {
+      "name": "The City Reporter and Shasta Scout",
+      "kind": "organisation",
+      "said": "Used direct mail to reach readers."
+    },
+    {
+      "name": "Conecta Arizona and Public Good News",
+      "kind": "organisation",
+      "said": "Use WhatsApp to answer questions and deliver Spanish-language health news."
+    }
+  ],
+  "quote": "Sometimes, all it takes is an experiment.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Run community reporting fellowships and engage communities directly.",
+    "Print and distribute practical guides locally.",
+    "Use WhatsApp, WeChat and similar apps to answer audience questions.",
+    "Hold in-person events such as fairs, trivia nights and tours.",
+    "Use direct mail.",
+    "Partner with local organisations and other newsrooms."
+  ],
+  "predictions": [
+    {
+      "text": "More newsrooms will pursue strategies that get journalism to audiences while avoiding the web altogether.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "audience",
+    "local-news",
+    "ai-visibility",
+    "platforms"
+  ],
+  "themes": [
+    "ai-must-pay"
+  ],
+  "evidence_strength": "anecdote",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

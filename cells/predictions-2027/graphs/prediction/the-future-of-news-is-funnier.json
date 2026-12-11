@@ -1,0 +1,287 @@
+{
+  "id": "the-future-of-news-is-funnier",
+  "kind": "prediction",
+  "title": "The future of news is funnier",
+  "source_url": "https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "The future of news is funnier",
+      "kind": "piece",
+      "summary": "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must rethink delivery, and predicts that in 2027 more will use humour deliberately to build readership and loyalty. Drawing on satire's long history and Poynter's own meme experience, she says humour attracts people who would scroll past news and can speak truth to power. Quote: \"Humor offers audiences and journalists catharsis, and also connection.\""
+    },
+    {
+      "id": "person:tylisa-c-johnson",
+      "label": "TyLisa C. Johnson",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must…",
+      "kind": "claim",
+      "summary": "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must rethink delivery, and predicts that in 2027 more will use humour deliberately to build readership and loyalty. Drawing on satire's long history and Poynter's own meme experience, she says humour attracts people who would scroll past news and can speak truth to power."
+    },
+    {
+      "id": "claim-1",
+      "label": "AI-driven search and reduced social reach force newsrooms to rethink how stories are…",
+      "kind": "claim",
+      "summary": "AI-driven search and reduced social reach force newsrooms to rethink how stories are delivered."
+    },
+    {
+      "id": "claim-2",
+      "label": "Humour has deep roots in American journalism, from comics and cartoons to satirical…",
+      "kind": "claim",
+      "summary": "Humour has deep roots in American journalism, from comics and cartoons to satirical outlets and TV shows."
+    },
+    {
+      "id": "claim-3",
+      "label": "Poynter's weekly journalism memes grew a larger, international audience and spun off…",
+      "kind": "claim",
+      "summary": "Poynter's weekly journalism memes grew a larger, international audience and spun off contests and merchandise."
+    },
+    {
+      "id": "claim-4",
+      "label": "News delivered with humour is more likely to be remembered and shared by younger…",
+      "kind": "claim",
+      "summary": "News delivered with humour is more likely to be remembered and shared by younger audiences."
+    },
+    {
+      "id": "claim-5",
+      "label": "Satire has served as protest under repressive regimes",
+      "kind": "claim",
+      "summary": "Satire has served as protest under repressive regimes."
+    },
+    {
+      "id": "org-poynter-institute",
+      "label": "Poynter Institute",
+      "kind": "organisation",
+      "summary": "author's employer; Friday meme tradition built audience and merchandise"
+    },
+    {
+      "id": "org-daily-show",
+      "label": "The Daily Show",
+      "kind": "organisation",
+      "summary": "pioneer of satirical TV news with large social reach"
+    },
+    {
+      "id": "org-onion",
+      "label": "The Onion",
+      "kind": "organisation",
+      "summary": "returned to print"
+    },
+    {
+      "id": "org-local-news-international",
+      "label": "Local News International",
+      "kind": "organisation",
+      "summary": "Dave Jorgenson's sketch-based news project"
+    },
+    {
+      "id": "org-el-chiguire-bipolar-and-zambezi-news",
+      "label": "El Chigüire Bipolar and Zambezi News",
+      "kind": "organisation",
+      "summary": "satirical outlets used for political critique in Venezuela and Zimbabwe"
+    },
+    {
+      "id": "prediction-1",
+      "label": "More newsrooms will use humour intentionally in 2027 to grow readership and deepen…",
+      "kind": "prediction",
+      "summary": "More newsrooms will use humour intentionally in 2027 to grow readership and deepen loyalty."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Humour will be recognised as an essential tool for reporting, explaining and distributing…",
+      "kind": "prediction",
+      "summary": "Humour will be recognised as an essential tool for reporting, explaining and distributing journalism."
+    },
+    {
+      "id": "evidence-1",
+      "label": "millions",
+      "kind": "evidence",
+      "summary": "Weekly social media views for The Daily Show. Source: author, unsourced."
+    },
+    {
+      "id": "evidence-2",
+      "label": "no figure",
+      "kind": "evidence",
+      "summary": "Younger adults' likelihood of remembering and sharing news delivered with humour. Source: Annenberg School for Communication, University of Pennsylvania, as cited by TyLisa C. Johnson."
+    },
+    {
+      "id": "evidence-3",
+      "label": "August 2024",
+      "kind": "evidence",
+      "summary": "The Onion's return to print. Source: The New York Times, as cited by TyLisa C. Johnson."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Use well-timed memes, satirical videos or funny posts to reach people who would otherwise…",
+      "kind": "recommendation",
+      "summary": "Use well-timed memes, satirical videos or funny posts to reach people who would otherwise scroll past news."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Treat entertainment and information as compatible without becoming a meme account",
+      "kind": "recommendation",
+      "summary": "Treat entertainment and information as compatible without becoming a meme account."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Experiment, with humour as a strategy worth betting on",
+      "kind": "recommendation",
+      "summary": "Experiment, with humour as a strategy worth betting on."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:tylisa-c-johnson",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-poynter-institute",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-daily-show",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-onion",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-local-news-international",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-el-chiguire-bipolar-and-zambezi-news",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

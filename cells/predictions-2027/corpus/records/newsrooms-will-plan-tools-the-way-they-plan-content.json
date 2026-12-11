@@ -5,25 +5,64 @@
     "name": "Dmitry Shishkin",
     "id": "dmitry-shishkin",
     "role": null,
-    "organisation": null
+    "organisation": null,
+    "role_as_stated": "independent media advisor based in London"
   },
-  "headline": null,
-  "thesis": "Newsrooms will plan their tools in the way they plan content.",
+  "headline": "Newsrooms will plan tools the way they plan content",
+  "thesis": "Shishkin predicts newsrooms will add services and tools as a third pillar alongside commodity and original reporting, building on the trust they have earned in each topic. Tools should be planned on a regular calendar like content, after user-needs strategy, taxonomy and data are sorted, with audience participation making them hard to copy.",
+  "claims": [
+    "Content alone is just coverage; topic-linked services make an outlet's offer more original and useful.",
+    "Tools help newsrooms clarify their purpose topic by topic.",
+    "The Do axis of the user-needs model will matter more as other axes become commoditised.",
+    "Useful public tools already exist outside media, such as an emergency supply calculator and a school catchment guide.",
+    "Measuring the success of services remains a challenge."
+  ],
   "numbers": [],
-  "entities": [],
-  "quote": null,
+  "entities": [
+    {
+      "name": "buytosurvive.co.uk",
+      "kind": "organisation",
+      "said": "non-media example of an emergency supply calculator"
+    }
+  ],
+  "quote": "Creativity multiplied by helpfulness equals media’s indispensability.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Build a service or tool for each topic or niche the outlet wants to own.",
+    "Produce tools regularly rather than as one-offs, planned annually.",
+    "Prioritise tools after establishing a user-needs strategy, fixing taxonomy and cleaning data.",
+    "Use audience input to make tools original and hard to copy.",
+    "Work out how to measure their success."
+  ],
+  "predictions": [
+    {
+      "text": "Many newsrooms will routinely add services and tools as a third content pillar.",
+      "checkable": false
+    },
+    {
+      "text": "Newsrooms will plan tools on an annual calendar of monthly releases.",
+      "checkable": false
+    },
+    {
+      "text": "The Do user need will grow in importance.",
+      "checkable": false
+    }
+  ],
   "tags": [
-    "tools",
-    "planning",
-    "product"
+    "builders",
+    "audience",
+    "data-and-archives",
+    "local-news"
   ],
   "themes": [
     "builders-and-open-models"
   ],
+  "evidence_strength": "opinion",
   "verification": {
-    "status": "unverified-digest",
-    "read_at": null,
+    "status": "extracted",
+    "read_at": "2026-12-11",
     "checked_at": null,
-    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell. No note in the digest; thesis paraphrased from the slug only."
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-will-plan-tools-the-way-they-plan-content.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

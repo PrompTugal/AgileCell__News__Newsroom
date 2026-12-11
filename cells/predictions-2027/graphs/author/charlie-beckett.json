@@ -2,49 +2,177 @@
   "id": "charlie-beckett",
   "kind": "author",
   "title": "Charlie Beckett: predictions for 2027",
-  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "source_url": "https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/",
+  "built_from": "extracted",
   "nodes": [
     {
-      "id": "tbc-beckett/piece",
-      "label": "Charlie Beckett: prediction for 2027",
+      "id": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "label": "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it",
       "kind": "piece",
-      "summary": "AI will move into revenue-raising, and newsrooms should build human-centred services that compete with agentic AI. Quote: \"revenue-raising\""
+      "summary": "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI. Quote: \"The real battle is not to keep the AI tech out of newsrooms.\""
     },
     {
       "id": "person:charlie-beckett",
       "label": "Charlie Beckett",
       "kind": "person",
-      "summary": "LSE JournalismAI"
+      "summary": "Author of the piece."
     },
     {
-      "id": "tbc-beckett/claim",
-      "label": "AI will move into revenue-raising, and newsrooms should build human-centred services that…",
+      "id": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim",
+      "label": "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and…",
       "kind": "claim",
-      "summary": "AI will move into revenue-raising, and newsrooms should build human-centred services that compete with agentic AI."
+      "summary": "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI."
     },
     {
-      "id": "tbc-beckett/org-lse-journalismai",
-      "label": "LSE JournalismAI",
+      "id": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim-1",
+      "label": "Framing AI as adopt or reject was a false choice",
+      "kind": "claim",
+      "summary": "Framing AI as adopt or reject was a false choice."
+    },
+    {
+      "id": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim-2",
+      "label": "Public trust in AI fell, especially in the US, over environmental costs and the arrogance…",
+      "kind": "claim",
+      "summary": "Public trust in AI fell, especially in the US, over environmental costs and the arrogance of tech leaders."
+    },
+    {
+      "id": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim-3",
+      "label": "Journalists fear losing integrity, quality and jobs, but those who refuse AI will fall…",
+      "kind": "claim",
+      "summary": "Journalists fear losing integrity, quality and jobs, but those who refuse AI will fall behind."
+    },
+    {
+      "id": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim-4",
+      "label": "The majority of mainstream outlets will adopt AI strategies, and AI will be embedded…",
+      "kind": "claim",
+      "summary": "The majority of mainstream outlets will adopt AI strategies, and AI will be embedded across the news value chain regardless."
+    },
+    {
+      "id": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/org-london-school-of-economics-journalismai",
+      "label": "London School of Economics / JournalismAI",
       "kind": "organisation",
-      "summary": "The author's organisation, as stated on the page."
+      "summary": "Author's institution and initiative, mentioned in his bio."
+    },
+    {
+      "id": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/prediction-1",
+      "label": "AI will be ubiquitous in newsrooms in 2027",
+      "kind": "prediction",
+      "summary": "AI will be ubiquitous in newsrooms in 2027."
+    },
+    {
+      "id": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/prediction-2",
+      "label": "The majority of mainstream news organisations will have some form of AI strategy",
+      "kind": "prediction",
+      "summary": "The majority of mainstream news organisations will have some form of AI strategy."
+    },
+    {
+      "id": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/recommendation-1",
+      "label": "Use AI to support strong human journalism rather than trying to keep it out",
+      "kind": "recommendation",
+      "summary": "Use AI to support strong human journalism rather than trying to keep it out."
+    },
+    {
+      "id": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/recommendation-2",
+      "label": "Build human-centred services able to compete with agentic AI",
+      "kind": "recommendation",
+      "summary": "Build human-centred services able to compete with agentic AI."
     }
   ],
   "edges": [
     {
-      "from": "tbc-beckett/piece",
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
       "to": "person:charlie-beckett",
       "rel": "authored-by"
     },
     {
-      "from": "tbc-beckett/piece",
-      "to": "tbc-beckett/claim",
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim",
       "rel": "states"
     },
     {
-      "from": "person:charlie-beckett",
-      "to": "tbc-beckett/org-lse-journalismai",
-      "rel": "affiliated-with"
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim-1",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim-2",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim-3",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim-4",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/org-london-school-of-economics-journalismai",
+      "rel": "cites"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/recommendation-1",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/recommendation-2",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim",
+      "rel": "answers"
     }
   ]
 }

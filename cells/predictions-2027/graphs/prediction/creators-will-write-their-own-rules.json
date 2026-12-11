@@ -1,0 +1,298 @@
+{
+  "id": "creators-will-write-their-own-rules",
+  "kind": "prediction",
+  "title": "Creators will write their own rules",
+  "source_url": "https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Creators will write their own rules",
+      "kind": "piece",
+      "summary": "Platforms have long decided what content is amplified, but news creators now want to define their own standards of quality. Angwin describes creator-led efforts, including a working group of evidence-informed creators, a proposed Creator Constitution and funding disclosure experiments, aimed at distinguishing them from a wave of undisclosed paid influencer scandals. Quote: \"Today, creators are looking to own their own ethics and the narratives around them.\""
+    },
+    {
+      "id": "person:julia-angwin",
+      "label": "Julia Angwin",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Platforms have long decided what content is amplified, but news creators now want to…",
+      "kind": "claim",
+      "summary": "Platforms have long decided what content is amplified, but news creators now want to define their own standards of quality. Angwin describes creator-led efforts, including a working group of evidence-informed creators, a proposed Creator Constitution and funding disclosure experiments, aimed at distinguishing them from a wave of undisclosed paid influencer scandals."
+    },
+    {
+      "id": "claim-1",
+      "label": "Tech platforms have decided what content is promoted, affecting journalism and especially…",
+      "kind": "claim",
+      "summary": "Tech platforms have decided what content is promoted, affecting journalism and especially creators."
+    },
+    {
+      "id": "claim-2",
+      "label": "Evidence-informed creators are defining shared standards to set themselves apart",
+      "kind": "claim",
+      "summary": "Evidence-informed creators are defining shared standards to set themselves apart."
+    },
+    {
+      "id": "claim-3",
+      "label": "Conflict-of-interest scandals involving paid influencers, including government and…",
+      "kind": "claim",
+      "summary": "Conflict-of-interest scandals involving paid influencers, including government and campaign-funded ones, are becoming common."
+    },
+    {
+      "id": "claim-4",
+      "label": "Some creators are experimenting with transparency, such as publishing annual funding…",
+      "kind": "claim",
+      "summary": "Some creators are experimenting with transparency, such as publishing annual funding reports."
+    },
+    {
+      "id": "claim-5",
+      "label": "These efforts are led by creators themselves rather than platforms",
+      "kind": "claim",
+      "summary": "These efforts are led by creators themselves rather than platforms."
+    },
+    {
+      "id": "org-wall-street-journal",
+      "label": "The Wall Street Journal",
+      "kind": "organisation",
+      "summary": "reported on corporate and foreign interests paying influencers"
+    },
+    {
+      "id": "org-washington-post",
+      "label": "The Washington Post",
+      "kind": "organisation",
+      "summary": "reported the Pentagon hired veteran influencers to amplify Hegseth's messaging"
+    },
+    {
+      "id": "org-new-york-times",
+      "label": "The New York Times",
+      "kind": "organisation",
+      "summary": "investigated undisclosed campaign payments to influencers"
+    },
+    {
+      "id": "org-trusting-news",
+      "label": "Trusting News",
+      "kind": "organisation",
+      "summary": "runs a creator credibility cohort"
+    },
+    {
+      "id": "org-lni-media",
+      "label": "LNI Media",
+      "kind": "organisation",
+      "summary": "publishes Jorgensen's annual transparency report"
+    },
+    {
+      "id": "org-twitter",
+      "label": "Twitter",
+      "kind": "organisation",
+      "summary": "past example of platform-awarded trust badges creators no longer rely on"
+    },
+    {
+      "id": "prediction-1",
+      "label": "Creators will set their own rules for what counts as high-quality content",
+      "kind": "prediction",
+      "summary": "Creators will set their own rules for what counts as high-quality content."
+    },
+    {
+      "id": "evidence-1",
+      "label": "about 30",
+      "kind": "evidence",
+      "summary": "Evidence-informed creators in Angwin's working group. Source: author, unsourced."
+    },
+    {
+      "id": "evidence-2",
+      "label": "52 million",
+      "kind": "evidence",
+      "summary": "Combined audience of that group. Source: author, unsourced."
+    },
+    {
+      "id": "evidence-3",
+      "label": "nearly 1 million",
+      "kind": "evidence",
+      "summary": "Dave Jorgensen's followers across platforms. Source: author, unsourced."
+    },
+    {
+      "id": "evidence-4",
+      "label": "ten",
+      "kind": "evidence",
+      "summary": "Creators in a credibility research cohort. Source: Trusting News, as cited by Julia Angwin."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Creators should adopt shared voluntary standards (implied)",
+      "kind": "recommendation",
+      "summary": "Creators should adopt shared voluntary standards (implied)."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Disclose funding sources openly (implied)",
+      "kind": "recommendation",
+      "summary": "Disclose funding sources openly (implied)."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Test ways to communicate credibility to audiences (implied)",
+      "kind": "recommendation",
+      "summary": "Test ways to communicate credibility to audiences (implied)."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:julia-angwin",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-wall-street-journal",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-washington-post",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-new-york-times",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-trusting-news",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-lni-media",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-twitter",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-4",
+      "to": "org-trusting-news",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

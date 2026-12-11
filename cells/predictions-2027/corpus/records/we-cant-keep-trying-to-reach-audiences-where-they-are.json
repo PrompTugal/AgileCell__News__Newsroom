@@ -1,0 +1,72 @@
+{
+  "slug": "we-cant-keep-trying-to-reach-audiences-where-they-are",
+  "url": "https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/",
+  "author": {
+    "name": "Simon Allison",
+    "id": "simon-allison",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "editor-in-chief of Coda Story and co-founder of The Atlas and The Continent"
+  },
+  "headline": "We can't keep trying to reach audiences where they are",
+  "thesis": "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come.",
+  "claims": [
+    "The belief that journalism fails because it does not reach audiences on their platforms is fundamentally wrong.",
+    "Platform chasing has made outlets bend their work to opaque, unaccountable algorithms.",
+    "Outlets supply free content that grows harmful platforms and lends them credibility while the wealthy control information flows.",
+    "The industry has failed to build its own destination to offer when audiences lose trust in social feeds.",
+    "A trusted space would guarantee accurate quotes and authentic photos and videos, free of deepfakes and AI inventions."
+  ],
+  "numbers": [],
+  "entities": [
+    {
+      "name": "Coda Story",
+      "kind": "organisation",
+      "said": "author is editor-in-chief"
+    },
+    {
+      "name": "The Atlas",
+      "kind": "organisation",
+      "said": "co-founded by the author"
+    },
+    {
+      "name": "The Continent",
+      "kind": "organisation",
+      "said": "co-founded by the author"
+    },
+    {
+      "name": "Facebook",
+      "kind": "organisation",
+      "said": "example of a platform whose content people come to doubt"
+    }
+  ],
+  "quote": "And if we build it, the audience will come.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Stop orienting strategy around reaching audiences on third-party platforms.",
+    "Build journalism's own trusted destination that does verification work for readers.",
+    "Ask what a fully trustworthy information space would feel like, then build it."
+  ],
+  "predictions": [
+    {
+      "text": "If journalism builds a trustworthy destination, audiences will come (not tied to a date).",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "platforms",
+    "provenance-trust",
+    "audience"
+  ],
+  "themes": [
+    "provenance-and-proof-of-human"
+  ],
+  "evidence_strength": "opinion",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/we-cant-keep-trying-to-reach-audiences-where-they-are.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

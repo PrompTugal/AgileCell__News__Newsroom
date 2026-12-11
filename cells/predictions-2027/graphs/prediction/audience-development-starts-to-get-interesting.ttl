@@ -1,0 +1,168 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#evidence-1> a pred:Evidence ;
+    rdfs:label "67%"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Share of Gen Z who visited a library in the past 12 months. Source: 2025 report, linked via Public Libraries Online, as cited by Annemarie Dooling."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim> .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#evidence-2> a pred:Evidence ;
+    rdfs:label "about 80%"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Share of Gen Z who took part in civic service in their community. Source: AP report, as cited by Annemarie Dooling."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim> .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#piece> a pred:Piece ;
+    rdfs:label "Audience development starts to get interesting"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/annemarie-dooling> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim>,
+        <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim-1>,
+        <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim-2>,
+        <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim-3>,
+        <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim-4>,
+        <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim-5>,
+        <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#recommendation-4> ;
+    pred:summary "Audience work has become dominated by tracking data, click metrics and platform referrals, while news creators now redistribute journalism in ways newsrooms cannot measure or monetise. Dooling argues that young people are not rejecting information but rejecting algorithmic news, and that audience teams should judge success by real-world community impact rather than analytics. Quote: \"Creators read newspapers, websites, and newsletters and distill complicated topics for fringe communities.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/> .
+
+<https://promptugal.news/id/pred/person/annemarie-dooling> a pred:Person ;
+    rdfs:label "Annemarie Dooling"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim-1> a pred:Claim ;
+    rdfs:label "Audience development has shifted from personal community relationships to data-driven…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Audience development has shifted from personal community relationships to data-driven tracking of every reader action and platform referral."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim> .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim-2> a pred:Claim ;
+    rdfs:label "With smaller staffs, newsrooms may skip stories that seem unlikely to travel widely"@en ;
+    pred:kind "claim" ;
+    pred:summary "With smaller staffs, newsrooms may skip stories that seem unlikely to travel widely."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim> .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim-3> a pred:Claim ;
+    rdfs:label "News creators act as a distribution system for journalism, but because they do not send…"@en ;
+    pred:kind "claim" ;
+    pred:summary "News creators act as a distribution system for journalism, but because they do not send readers back, newsrooms see a rivalry that does not really exist."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim> .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim-4> a pred:Claim ;
+    rdfs:label "Newsletter subscriber growth has slowed even as engagement among existing subscribers…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Newsletter subscriber growth has slowed even as engagement among existing subscribers rises."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim> .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim-5> a pred:Claim ;
+    rdfs:label "Young people are moving offline and remain civically engaged, so news avoidance reflects…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Young people are moving offline and remain civically engaged, so news avoidance reflects rejection of algorithmic news rather than of information."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim> .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#org-google-analytics> a pred:Organisation ;
+    rdfs:label "Google Analytics"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/google-analytics> ;
+    pred:kind "organisation" ;
+    pred:summary "tool audience teams should look beyond"@en .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#org-jersey-bee> a pred:Organisation ;
+    rdfs:label "The Jersey Bee"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/jersey-bee> ;
+    pred:kind "organisation" ;
+    pred:summary "praised for community comedy events"@en .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#org-la-verne-daily-news> a pred:Organisation ;
+    rdfs:label "La Verne Daily News"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/la-verne-daily-news> ;
+    pred:kind "organisation" ;
+    pred:summary "its editor is cited as knowing readers by name"@en .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#org-meta> a pred:Organisation ;
+    rdfs:label "Meta"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/meta> ;
+    pred:kind "organisation" ;
+    pred:summary "referral source whose click timing shapes newsroom decisions"@en .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#org-news-creator-corps> a pred:Organisation ;
+    rdfs:label "News Creator Corps"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/news-creator-corps> ;
+    pred:kind "organisation" ;
+    pred:summary "author's employer, runs the Trusted Creator program; cited for work on rural creators"@en .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#org-platia> a pred:Organisation ;
+    rdfs:label "The Platia"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/platia> ;
+    pred:kind "organisation" ;
+    pred:summary "author's hyperlocal South Philadelphia site, which runs volunteering sessions"@en .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#org-reuters-institute> a pred:Organisation ;
+    rdfs:label "Reuters Institute"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/reuters-institute> ;
+    pred:kind "organisation" ;
+    pred:summary "linked for research on news avoidance"@en .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#org-wall-street-journal> a pred:Organisation ;
+    rdfs:label "The Wall Street Journal"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/wall-street-journal> ;
+    pred:kind "organisation" ;
+    pred:summary "cited for reporting that newsletter subscriber growth has slowed"@en .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Measure success by real community outcomes such as people helped or policies changed, not…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Measure success by real community outcomes such as people helped or policies changed, not impressions."@en .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Look beyond Google Analytics towards community-based audience methods"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Look beyond Google Analytics towards community-based audience methods."@en .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Hold events, perform acts of service and get to know readers personally"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Hold events, perform acts of service and get to know readers personally."@en .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Use print, zines, wheatpastes and volunteering to move information back into communities"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Use print, zines, wheatpastes and volunteering to move information back into communities."@en .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#prediction-1> a pred:Prediction ;
+    rdfs:label "Tracking how journalism spreads will become harder as it travels through creators and…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Tracking how journalism spreads will become harder as it travels through creators and unmeasurable channels."@en .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#prediction-2> a pred:Prediction ;
+    rdfs:label "Newsrooms will need to move away from value systems tied to impressions, ads and data…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Newsrooms will need to move away from value systems tied to impressions, ads and data validation."@en .
+
+<https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim> a pred:Claim ;
+    rdfs:label "Audience work has become dominated by tracking data, click metrics and platform…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#org-google-analytics>,
+        <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#org-jersey-bee>,
+        <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#org-la-verne-daily-news>,
+        <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#org-meta>,
+        <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#org-news-creator-corps>,
+        <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#org-platia>,
+        <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#org-reuters-institute>,
+        <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#org-wall-street-journal> ;
+    pred:kind "claim" ;
+    pred:summary "Audience work has become dominated by tracking data, click metrics and platform referrals, while news creators now redistribute journalism in ways newsrooms cannot measure or monetise. Dooling argues that young people are not rejecting information but rejecting algorithmic news, and that audience teams should judge success by real-world community impact rather than analytics."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#prediction-2> .
+

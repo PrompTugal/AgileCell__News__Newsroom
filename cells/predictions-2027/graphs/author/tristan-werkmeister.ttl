@@ -1,20 +1,121 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://promptugal.news/id/pred/piece/tbc-werkmeister#piece> a pred:Piece ;
-    rdfs:label "Tristan Werkmeister: prediction for 2027"@en ;
+<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#evidence-1> a pred:Evidence ;
+    rdfs:label "no figure given"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#org-reuters-institute> ;
+    pred:kind "evidence" ;
+    pred:summary "Audiences rating creators as less trustworthy than established outlets. Source: Reuters Institute Digital News Report 2026, as cited by Tristan Werkmeister."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#piece> a pred:Piece ;
+    rdfs:label "The next j-school class already has millions of followers"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/tristan-werkmeister> ;
     pred:kind "piece" ;
-    pred:states <https://promptugal.news/id/pred/piece/tbc-werkmeister#claim> ;
-    pred:summary "Tristan Werkmeister: prediction for 2027"@en .
+    pred:states <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim>,
+        <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim-1>,
+        <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim-2>,
+        <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim-3>,
+        <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim-4>,
+        <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim-5>,
+        <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#recommendation-3> ;
+    pred:summary "Werkmeister observes that more journalism students already run their own content channels, so 2027 cohorts will collectively command far bigger followings than before. He argues schools should build one-to-one creator coaching into traditional degrees rather than spin off separate programmes, since journalism training still offers story skills, ethics and a trust signal. The line between content and journalism now depends on the individual post, not on credentials. Quote: \"Creators can cross that journalism line from one post to the next.\""@en .
 
 <https://promptugal.news/id/pred/person/tristan-werkmeister> a pred:Person ;
     rdfs:label "Tristan Werkmeister"@en ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
-<https://promptugal.news/id/pred/piece/tbc-werkmeister#claim> a pred:Claim ;
-    rdfs:label "Tristan Werkmeister: prediction for 2027"@en ;
+<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim-1> a pred:Claim ;
+    rdfs:label "A growing share of journalism students already operate their own content channels"@en ;
     pred:kind "claim" ;
-    pred:summary "Thesis not yet recorded; headline: Tristan Werkmeister: prediction for 2027"@en .
+    pred:summary "A growing share of journalism students already operate their own content channels."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim-2> a pred:Claim ;
+    rdfs:label "Some students may prefer working for themselves, valuing their own accounts above…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Some students may prefer working for themselves, valuing their own accounts above employers'."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim-3> a pred:Claim ;
+    rdfs:label "A degree still teaches story-finding, pitching, newsgathering, vertical video, ethics and…"@en ;
+    pred:kind "claim" ;
+    pred:summary "A degree still teaches story-finding, pitching, newsgathering, vertical video, ethics and media law, and signals quality to employers and brands."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim-4> a pred:Claim ;
+    rdfs:label "Journalism standards can help creators close a trust gap with audiences"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalism standards can help creators close a trust gap with audiences."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim-5> a pred:Claim ;
+    rdfs:label "Whether a post is journalism depends on the post, not on licences or employment"@en ;
+    pred:kind "claim" ;
+    pred:summary "Whether a post is journalism depends on the post, not on licences or employment."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#org-arizona-state-and-syracuse> a pred:Organisation ;
+    rdfs:label "Arizona State and Syracuse"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Cited as running separate creator programmes, contrasted with the author's proposal."@en .
+
+<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#org-city-st-george-s-university-of-london> a pred:Organisation ;
+    rdfs:label "City St. George's, University of London"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Where the author lectures."@en .
+
+<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#org-cnn> a pred:Organisation ;
+    rdfs:label "CNN"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Author's employer."@en .
+
+<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Put audience strategy at the centre of journalism education for all students"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Put audience strategy at the centre of journalism education for all students."@en .
+
+<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Offer one-to-one coaching with creator alumni on feeds, drop-off rates, formats, niches…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Offer one-to-one coaching with creator alumni on feeds, drop-off rates, formats, niches and posting schedules."@en .
+
+<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Write these topics into formal syllabi"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Write these topics into formal syllabi."@en .
+
+<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#org-reuters-institute> a pred:Organisation ;
+    rdfs:label "Reuters Institute"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Its 2026 Digital News Report is cited on creator trust."@en .
+
+<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#prediction-1> a pred:Prediction ;
+    rdfs:label "Journalism school cohorts in 2027 will have a combined following far larger than previous…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Journalism school cohorts in 2027 will have a combined following far larger than previous years."@en .
+
+<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#prediction-2> a pred:Prediction ;
+    rdfs:label "Journalism schools will add individual creator coaching within traditional degrees"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Journalism schools will add individual creator coaching within traditional degrees."@en .
+
+<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim> a pred:Claim ;
+    rdfs:label "Werkmeister observes that more journalism students already run their own content…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#org-arizona-state-and-syracuse>,
+        <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#org-city-st-george-s-university-of-london>,
+        <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#org-cnn>,
+        <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#org-reuters-institute> ;
+    pred:kind "claim" ;
+    pred:summary "Werkmeister observes that more journalism students already run their own content channels, so 2027 cohorts will collectively command far bigger followings than before. He argues schools should build one-to-one creator coaching into traditional degrees rather than spin off separate programmes, since journalism training still offers story skills, ethics and a trust signal. The line between content and journalism now depends on the individual post, not on credentials."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#prediction-2> .
 

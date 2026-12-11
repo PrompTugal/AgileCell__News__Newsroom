@@ -1,0 +1,165 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#evidence-1> a pred:Evidence ;
+    rdfs:label "more than 500"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Rubber bands in BuzzFeed's 2016 Facebook Live watermelon stunt. Source: CNN, as cited by Danielle C. Belton."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#evidence-2> a pred:Evidence ;
+    rdfs:label "2018"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Year Facebook began suppressing news links. Source: Vice, as cited by Danielle C. Belton."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#evidence-3> a pred:Evidence ;
+    rdfs:label "2023"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Year Meta's retreat from news accelerated. Source: CNBC, as cited by Danielle C. Belton."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#evidence-4> a pred:Evidence ;
+    rdfs:label "plateau (no figure)"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Newsletter growth. Source: WSJ, as cited by Danielle C. Belton."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#evidence-5> a pred:Evidence ;
+    rdfs:label "decline (no figure)"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Search referrals to news sites amid AI search. Source: Axios, as cited by Danielle C. Belton."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> a pred:Piece ;
+    rdfs:label "Social media is in the media business, so why isn't the media in the social media business?"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/danielle-c-belton> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim>,
+        <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim-1>,
+        <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim-2>,
+        <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim-3>,
+        <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim-4>,
+        <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim-5>,
+        <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#recommendation-4> ;
+    pred:summary "News organisations surrendered distribution to platforms that later turned against them, while AI search answers now drain traffic. Belton argues publishers should stop waiting for platforms or government and jointly build a link-friendly, news-centred social network run by an independent nonprofit, giving the industry back control over how audiences find its work. Quote: \"No one is coming to save us.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/> .
+
+<https://promptugal.news/id/pred/person/danielle-c-belton> a pred:Person ;
+    rdfs:label "Danielle C. Belton"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim-1> a pred:Claim ;
+    rdfs:label "Publishers gave away control of distribution and content, relying on ads, SEO and social…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Publishers gave away control of distribution and content, relying on ads, SEO and social platforms."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim-2> a pred:Claim ;
+    rdfs:label "Facebook pushed publishers into video, then deprioritised and dropped news links"@en ;
+    pred:kind "claim" ;
+    pred:summary "Facebook pushed publishers into video, then deprioritised and dropped news links."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim-3> a pred:Claim ;
+    rdfs:label "Google's AI answers are cannibalising traffic to news sites, and newsletters have…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Google's AI answers are cannibalising traffic to news sites, and newsletters have plateaued."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim-4> a pred:Claim ;
+    rdfs:label "Outlets without large subscriber bases or major revenue events are in danger"@en ;
+    pred:kind "claim" ;
+    pred:summary "Outlets without large subscriber bases or major revenue events are in danger."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim-5> a pred:Claim ;
+    rdfs:label "No government, Silicon Valley or billionaire rescue is coming"@en ;
+    pred:kind "claim" ;
+    pred:summary "No government, Silicon Valley or billionaire rescue is coming."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#org-buzzfeed> a pred:Organisation ;
+    rdfs:label "BuzzFeed"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/buzzfeed> ;
+    pred:kind "organisation" ;
+    pred:summary "watermelon stunt that spurred publisher investment in Facebook video"@en .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#org-facebook-meta> a pred:Organisation ;
+    rdfs:label "Facebook/Meta"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/facebook-meta> ;
+    pred:kind "organisation" ;
+    pred:summary "pushed video then dropped news publishers"@en .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#org-google-search> a pred:Organisation ;
+    rdfs:label "Google Search"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/google-search> ;
+    pred:kind "organisation" ;
+    pred:summary "AI answers pulling traffic away from news sites"@en .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#org-international-women-s-media-foundation> a pred:Organisation ;
+    rdfs:label "International Women's Media Foundation"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/international-women-s-media-foundation> ;
+    pred:kind "organisation" ;
+    pred:summary "hosted the Courage in Journalism Awards that frame the piece"@en .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#org-minnesota-reformer> a pred:Organisation ;
+    rdfs:label "Minnesota Reformer"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/minnesota-reformer> ;
+    pred:kind "organisation" ;
+    pred:summary "source for the Georgia Fort court case"@en .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#org-substack-x-tiktok-instagram-threads> a pred:Organisation ;
+    rdfs:label "Substack, X, TikTok, Instagram, Threads"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/substack-x-tiktok-instagram-threads> ;
+    pred:kind "organisation" ;
+    pred:summary "platforms a publisher-built network would compete with"@en .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Publishers should jointly build a news-focused, link-friendly social network resistant to…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Publishers should jointly build a news-focused, link-friendly social network resistant to bots, AI slop and disinformation."@en .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Run it as an independent nonprofit seeded by publishers and foundations, with no single…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Run it as an independent nonprofit seeded by publishers and foundations, with no single owner."@en .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Restore chronological, friends-and-family sharing"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Restore chronological, friends-and-family sharing."@en .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Compete with platforms rather than petition them, and act while leverage remains"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Compete with platforms rather than petition them, and act while leverage remains."@en .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#prediction-1> a pred:Prediction ;
+    rdfs:label "The tide could turn towards news outlets regaining control over distribution if…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "The tide could turn towards news outlets regaining control over distribution if publishers act collectively."@en .
+
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> a pred:Claim ;
+    rdfs:label "News organisations surrendered distribution to platforms that later turned against them…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#org-buzzfeed>,
+        <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#org-facebook-meta>,
+        <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#org-google-search>,
+        <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#org-international-women-s-media-foundation>,
+        <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#org-minnesota-reformer>,
+        <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#org-substack-x-tiktok-instagram-threads> ;
+    pred:kind "claim" ;
+    pred:summary "News organisations surrendered distribution to platforms that later turned against them, while AI search answers now drain traffic. Belton argues publishers should stop waiting for platforms or government and jointly build a link-friendly, news-centred social network run by an independent nonprofit, giving the industry back control over how audiences find its work."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#prediction-1> .
+

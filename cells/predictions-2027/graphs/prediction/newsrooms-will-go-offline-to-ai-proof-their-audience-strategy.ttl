@@ -1,0 +1,184 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> a pred:Piece ;
+    rdfs:label "Newsrooms will go offline to AI-proof their audience strategy"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/rachel-glickhouse> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim-2>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim-3>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim-4>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim-5>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#recommendation-4>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#recommendation-5>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#recommendation-6> ;
+    pred:summary "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. She surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix. Quote: \"Sometimes, all it takes is an experiment.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/> .
+
+<https://promptugal.news/id/pred/person/rachel-glickhouse> a pred:Person ;
+    rdfs:label "Rachel Glickhouse"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim-1> a pred:Claim ;
+    rdfs:label "Newsrooms are anxious that audiences no longer reach their sites because of AI summaries…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Newsrooms are anxious that audiences no longer reach their sites because of AI summaries, news fatigue and algorithm shifts."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim-2> a pred:Claim ;
+    rdfs:label "Printed guides distributed locally, such as know-your-rights and disaster-preparation…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Printed guides distributed locally, such as know-your-rights and disaster-preparation materials, reach people the web misses."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim-3> a pred:Claim ;
+    rdfs:label "Messaging apps like WhatsApp and WeChat let outlets take audience questions and deliver…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Messaging apps like WhatsApp and WeChat let outlets take audience questions and deliver answers directly."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim-4> a pred:Claim ;
+    rdfs:label "Live events, walking tours, trivia nights and theatre partnerships build audience and…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Live events, walking tours, trivia nights and theatre partnerships build audience and sometimes revenue."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim-5> a pred:Claim ;
+    rdfs:label "Partnerships with libraries, community groups and other newsrooms extend offline reach"@en ;
+    pred:kind "claim" ;
+    pred:summary "Partnerships with libraries, community groups and other newsrooms extend offline reach."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-blue-ridge-public-radio> a pred:Organisation ;
+    rdfs:label "Blue Ridge Public Radio"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/blue-ridge-public-radio> ;
+    pred:kind "organisation" ;
+    pred:summary "Partnered on resilience fairs and hosted trivia nights."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-city-reporter-and-shasta-scout> a pred:Organisation ;
+    rdfs:label "The City Reporter and Shasta Scout"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/city-reporter-and-shasta-scout> ;
+    pred:kind "organisation" ;
+    pred:summary "Used direct mail to reach readers."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-conecta-arizona-and-public-good-news> a pred:Organisation ;
+    rdfs:label "Conecta Arizona and Public Good News"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/conecta-arizona-and-public-good-news> ;
+    pred:kind "organisation" ;
+    pred:summary "Use WhatsApp to answer questions and deliver Spanish-language health news."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-documented> a pred:Organisation ;
+    rdfs:label "Documented"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/documented> ;
+    pred:kind "organisation" ;
+    pred:summary "Immigrant-focused outlet praised for printed information and WhatsApp/WeChat outreach; collaborated with Grist."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-documenters> a pred:Organisation ;
+    rdfs:label "Documenters"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/documenters> ;
+    pred:kind "organisation" ;
+    pred:summary "Local sites that co-produced disaster-prep guides with Grist."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-flatwater-free-press> a pred:Organisation ;
+    rdfs:label "Flatwater Free Press"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/flatwater-free-press> ;
+    pred:kind "organisation" ;
+    pred:summary "Held a walking tour about an environmental investigation."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-great-salt-lake-collaborative> a pred:Organisation ;
+    rdfs:label "Great Salt Lake Collaborative"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/great-salt-lake-collaborative> ;
+    pred:kind "organisation" ;
+    pred:summary "Produced a story anthology, tours and a play with a theatre company."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-grist> a pred:Organisation ;
+    rdfs:label "Grist"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/grist> ;
+    pred:kind "organisation" ;
+    pred:summary "Author's employer; runs a Georgia reporting fellowship, farmworker and disaster-prep guides and resilience fairs."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-kansas-city-defender> a pred:Organisation ;
+    rdfs:label "Kansas City Defender"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/kansas-city-defender> ;
+    pred:kind "organisation" ;
+    pred:summary "Included its print paper in free food boxes."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-library-newsroom-project> a pred:Organisation ;
+    rdfs:label "Library Newsroom Project"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/library-newsroom-project> ;
+    pred:kind "organisation" ;
+    pred:summary "Brings residents, librarians and journalists together for bulletins and events."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-spotlight-pa-and-the-51st> a pred:Organisation ;
+    rdfs:label "Spotlight PA and The 51st"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/spotlight-pa-and-the-51st> ;
+    pred:kind "organisation" ;
+    pred:summary "Held trivia events."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Run community reporting fellowships and engage communities directly"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Run community reporting fellowships and engage communities directly."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Print and distribute practical guides locally"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Print and distribute practical guides locally."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Use WhatsApp, WeChat and similar apps to answer audience questions"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Use WhatsApp, WeChat and similar apps to answer audience questions."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Hold in-person events such as fairs, trivia nights and tours"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Hold in-person events such as fairs, trivia nights and tours."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#recommendation-5> a pred:Recommendation ;
+    rdfs:label "Use direct mail"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Use direct mail."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#recommendation-6> a pred:Recommendation ;
+    rdfs:label "Partner with local organisations and other newsrooms"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Partner with local organisations and other newsrooms."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#prediction-1> a pred:Prediction ;
+    rdfs:label "More newsrooms will pursue strategies that get journalism to audiences while avoiding the…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "More newsrooms will pursue strategies that get journalism to audiences while avoiding the web altogether."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim> a pred:Claim ;
+    rdfs:label "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-blue-ridge-public-radio>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-city-reporter-and-shasta-scout>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-conecta-arizona-and-public-good-news>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-documented>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-documenters>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-flatwater-free-press>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-great-salt-lake-collaborative>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-grist>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-kansas-city-defender>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-library-newsroom-project>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-spotlight-pa-and-the-51st> ;
+    pred:kind "claim" ;
+    pred:summary "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. She surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#prediction-1> .
+

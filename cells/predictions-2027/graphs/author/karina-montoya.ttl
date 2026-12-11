@@ -1,50 +1,152 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#evidence-1> a pred:Evidence ;
+    rdfs:label "40 (in linked article address)"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Reported cut in clicks from Google AI Overviews, referenced only via a link. Source: TechPolicy.press, as cited by Karina Montoya."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> .
+
 <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> a pred:Piece ;
-    rdfs:label "Karina Montoya: prediction for 2027"@en ;
+    rdfs:label "News orgs steer AI development away from Big Tech's capture"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/karina-montoya> ;
     pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> ;
-    pred:summary "News organisations can steer AI away from big tech capture, pointing to regulatory action such as the CMA's obligations on Google, CADE, an injunction in Norway and Meta pausing its terms."@en .
+    pred:states <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim-1>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim-2>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim-3>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim-4>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim-5>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim-6>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#recommendation-4> ;
+    pred:summary "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and she urges the industry not to be divided by Big Tech's familiar tactics. Quote: \"Its recipe is to sow discord and exploit rivalries.\""@en .
 
 <https://promptugal.news/id/pred/person/karina-montoya> a pred:Person ;
     rdfs:label "Karina Montoya"@en ;
-    pred:affiliated-with <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-open-markets> ;
     pred:kind "person" ;
-    pred:summary "Open Markets"@en .
+    pred:summary "Author of the piece."@en .
 
-<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> a pred:Claim ;
-    rdfs:label "News organisations can steer AI away from big tech capture, pointing to regulatory action…"@en ;
-    pred:cites <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-cade>,
-        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-cma>,
-        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-google>,
-        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-meta> ;
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim-1> a pred:Claim ;
+    rdfs:label "AI products such as Google's AI Overviews reduce clicks to publishers, hitting…"@en ;
     pred:kind "claim" ;
-    pred:summary "News organisations can steer AI away from big tech capture, pointing to regulatory action such as the CMA's obligations on Google, CADE, an injunction in Norway and Meta pausing its terms."@en .
+    pred:summary "AI products such as Google's AI Overviews reduce clicks to publishers, hitting advertising and subscription revenue."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> .
 
-<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-cade> a pred:Organisation ;
-    rdfs:label "CADE"@en ;
-    pred:kind "organisation" ;
-    pred:summary "named among regulators acting"@en .
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim-2> a pred:Claim ;
+    rdfs:label "Referral value from bilateral AI licensing deals has already eroded, and copyright…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Referral value from bilateral AI licensing deals has already eroded, and copyright remains unsettled pending The New York Times v. OpenAI."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> .
 
-<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-cma> a pred:Organisation ;
-    rdfs:label "CMA"@en ;
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim-3> a pred:Claim ;
+    rdfs:label "Publisher pushback led Meta to delay using business-account content for AI after a…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Publisher pushback led Meta to delay using business-account content for AI after a Norwegian injunction, action in Brazil and a UK CMA investigation."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim-4> a pred:Claim ;
+    rdfs:label "The UK CMA's requirement that Google offer an AI opt-out and share AI click data came…"@en ;
+    pred:kind "claim" ;
+    pred:summary "The UK CMA's requirement that Google offer an AI opt-out and share AI click data came from news and civil society input, though it does not end unfair value extraction."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim-5> a pred:Claim ;
+    rdfs:label "Brazil's CADE reopened its Google probe to include AI Overviews, and a bill to strengthen…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Brazil's CADE reopened its Google probe to include AI Overviews, and a bill to strengthen it awaits a vote."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim-6> a pred:Claim ;
+    rdfs:label "Big Tech defeats fair-compensation rules by sowing discord and exploiting rivalries among…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Big Tech defeats fair-compensation rules by sowing discord and exploiting rivalries among publishers."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-cade-brazil> a pred:Organisation ;
+    rdfs:label "CADE (Brazil)"@en ;
     pred:kind "organisation" ;
-    pred:summary "placed obligations on Google covering an AI opt-out and click data"@en .
+    pred:summary "Reopened its Google investigation to include AI Overviews."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-competition-and-markets-authority-uk> a pred:Organisation ;
+    rdfs:label "Competition and Markets Authority (UK)"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Investigated Meta and imposed obligations on Google."@en .
 
 <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-google> a pred:Organisation ;
     rdfs:label "Google"@en ;
     pred:kind "organisation" ;
-    pred:summary "subject of CMA obligations on AI opt-out and click data"@en .
+    pred:summary "AI Overviews cut clicks; ordered by the CMA to offer an AI opt-out and share click data; under renewed CADE investigation."@en .
 
 <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-meta> a pred:Organisation ;
     rdfs:label "Meta"@en ;
     pred:kind "organisation" ;
-    pred:summary "its terms were paused"@en .
+    pred:summary "Delayed a plan to use business-account content for AI after legal and regulatory pushback."@en .
 
-<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-open-markets> a pred:Organisation ;
-    rdfs:label "Open Markets"@en ;
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-new-york-times> a pred:Organisation ;
+    rdfs:label "The New York Times"@en ;
     pred:kind "organisation" ;
-    pred:summary "The author's organisation, as stated on the page."@en .
+    pred:summary "Plaintiff in a pivotal copyright case."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-open-markets-institute> a pred:Organisation ;
+    rdfs:label "Open Markets Institute"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Author's employer; among organisations that gave input to CADE."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-openai> a pred:Organisation ;
+    rdfs:label "OpenAI"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Defendant in The New York Times copyright case."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Advocate collectively and at scale that a good AI future requires sustainable journalism"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Advocate collectively and at scale that a good AI future requires sustainable journalism."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Feed into regulators' processes, such as the CMA's ongoing Google work"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Feed into regulators' processes, such as the CMA's ongoing Google work."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Support legislation and enforcement like Brazil's CADE reforms"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Support legislation and enforcement like Brazil's CADE reforms."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Stay clear-eyed about Big Tech's interests and resist being divided"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Stay clear-eyed about Big Tech's interests and resist being divided."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#prediction-1> a pred:Prediction ;
+    rdfs:label "News organisations will either collectively steer AI policy or face further erosion of…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "News organisations will either collectively steer AI policy or face further erosion of the open web."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#prediction-2> a pred:Prediction ;
+    rdfs:label "Regulatory processes such as the CMA's review of the Google remedy and Brazil's CADE…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Regulatory processes such as the CMA's review of the Google remedy and Brazil's CADE reforms will remain key battlegrounds  (checkable)."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> a pred:Claim ;
+    rdfs:label "Montoya argues that in 2027 news organisations face a choice between collectively shaping…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-cade-brazil>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-competition-and-markets-authority-uk>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-google>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-meta>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-new-york-times>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-open-markets-institute>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-openai> ;
+    pred:kind "claim" ;
+    pred:summary "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and she urges the industry not to be divided by Big Tech's familiar tactics."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#prediction-2> .
 

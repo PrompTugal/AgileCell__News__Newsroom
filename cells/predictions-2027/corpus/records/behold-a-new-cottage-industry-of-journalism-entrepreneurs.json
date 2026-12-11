@@ -1,0 +1,98 @@
+{
+  "slug": "behold-a-new-cottage-industry-of-journalism-entrepreneurs",
+  "url": "https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/",
+  "author": {
+    "name": "Ashley Woods Branch",
+    "id": "ashley-woods-branch",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Ashley Woods Branch is a journalism entrepreneur and strategist who leads partnerships and revenue at Planet Detroit."
+  },
+  "headline": "Behold, a new cottage industry of journalism entrepreneurs",
+  "thesis": "Branch argues that newsrooms always had the expertise and ideas to build problem-solving products for their communities but lacked the money. AI has cut the cost of building, so small newsrooms can now create and license specialised tools to peers, turning journalists into small product developers by 2027.",
+  "claims": [
+    "Newsroom institutional knowledge is more valuable than ever despite cuts.",
+    "Purpose-built problem-solving products could open a larger market than selling articles or memberships.",
+    "Selling technology to newsrooms has been hard because of a small market, expensive talent and tight budgets.",
+    "AI has lowered the cost of building products, letting a small outlet build the Civic Action Toolbox without hiring a developer.",
+    "Tools not tied to one geography can be licensed to other newsrooms, providing meaningful revenue for small outlets."
+  ],
+  "numbers": [
+    {
+      "value": "$96,000",
+      "measures": "hypothetical annual revenue if 40 newsrooms paid $200 a month for a tool",
+      "source": "author, unsourced",
+      "source_url": null
+    },
+    {
+      "value": "four other publications",
+      "measures": "outlets piloting the Civic Action Toolbox",
+      "source": "author, unsourced",
+      "source_url": null
+    },
+    {
+      "value": "more than 90 others",
+      "measures": "outlets that asked to join the Toolbox",
+      "source": "author, unsourced",
+      "source_url": null
+    }
+  ],
+  "entities": [
+    {
+      "name": "Planet Detroit",
+      "kind": "organisation",
+      "said": "Author's newsroom; had a record audience and revenue year."
+    },
+    {
+      "name": "Civic Action Toolbox",
+      "kind": "organisation",
+      "said": "Platform built by the author and Nina Ignaczak collecting civic meeting and legislation information."
+    },
+    {
+      "name": "CalMatters",
+      "kind": "organisation",
+      "said": "Example of a purpose-built product helping unhoused people."
+    },
+    {
+      "name": "RJI",
+      "kind": "organisation",
+      "said": "Supports the Toolbox through a fellowship."
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "kind": "organisation",
+      "said": "Does much of the heavy lifting in building the Toolbox."
+    }
+  ],
+  "quote": "It was never our imagination that was the problem. It was the bottom line.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Turn beat expertise into self-service tools for audiences.",
+    "License tools to peer newsrooms rather than pursuing venture funding or scale.",
+    "Use AI coding assistants to build products without large technical teams."
+  ],
+  "predictions": [
+    {
+      "text": "By 2027 newsrooms will increasingly act as small, specialised product developers serving their communities.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "builders",
+    "funding-business-model",
+    "local-news",
+    "ai-in-newsroom"
+  ],
+  "themes": [
+    "builders-and-open-models",
+    "business-models"
+  ],
+  "evidence_strength": "anecdote",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/behold-a-new-cottage-industry-of-journalism-entrepreneurs.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

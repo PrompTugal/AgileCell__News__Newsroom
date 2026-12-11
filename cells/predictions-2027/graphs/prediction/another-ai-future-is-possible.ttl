@@ -3,46 +3,161 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#evidence-1> a pred:Evidence ;
-    rdfs:label "150+"@en ;
+    rdfs:label "more than 150 organizations"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-linux-foundation> ;
     pred:kind "evidence" ;
-    pred:summary "Organisations supporting the A2A protocol. Source: not named in the digest, as cited by Scott Klein."@en ;
+    pred:summary "Organisations supporting the A2A protocol. Source: Linux Foundation press release, as cited by Scott Klein."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#evidence-2> a pred:Evidence ;
+    rdfs:label "four futures"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-german-public-broadcasters> ;
+    pred:kind "evidence" ;
+    pred:summary "Scenarios for news in 2035. Source: study commissioned by German public broadcasters, as cited by Scott Klein."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> .
 
 <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> a pred:Piece ;
-    rdfs:label "Scott Klein: prediction for 2027"@en ;
+    rdfs:label "Another AI future is possible"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/scott-klein> ;
-    pred:built-from "unverified-digest" ;
+    pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> ;
-    pred:summary "Licensing deals and blocking are not enough; newsrooms should run their own agents that talk to chatbots through open protocols such as A2A and MCP."@en ;
+    pred:states <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim-1>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim-2>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim-3>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim-4>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim-5>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim-6>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#recommendation-4> ;
+    pred:summary "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it. Quote: \"The real crisis is the power asymmetry with AI companies.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/> .
 
 <https://promptugal.news/id/pred/person/scott-klein> a pred:Person ;
     rdfs:label "Scott Klein"@en ;
-    pred:affiliated-with <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-envoy> ;
     pred:kind "person" ;
-    pred:summary "Envoy"@en .
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim-1> a pred:Claim ;
+    rdfs:label "Agent-to-agent protocols such as Google's A2A, now governed by an independent foundation…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Agent-to-agent protocols such as Google's A2A, now governed by an independent foundation, already make a decentralised network of newsroom agents technically possible."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim-2> a pred:Claim ;
+    rdfs:label "Without intervention, chatbots will give adequate but shallow answers on local topics…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Without intervention, chatbots will give adequate but shallow answers on local topics while newsrooms never learn who asked and lose readers and revenue."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim-3> a pred:Claim ;
+    rdfs:label "Current tools such as MCP need fiddly manual installation, which limits adoption by…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Current tools such as MCP need fiddly manual installation, which limits adoption by ordinary users."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim-4> a pred:Claim ;
+    rdfs:label "Licensing deals pay only for past content and leave AI companies owning the audience…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Licensing deals pay only for past content and leave AI companies owning the audience relationship."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim-5> a pred:Claim ;
+    rdfs:label "Bot blocking, metadata and generative engine optimisation only postpone the problem…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Bot blocking, metadata and generative engine optimisation only postpone the problem rather than solving it."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim-6> a pred:Claim ;
+    rdfs:label "Newsrooms' verification expertise addresses chatbots' errors, and their leverage is at a…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Newsrooms' verification expertise addresses chatbots' errors, and their leverage is at a peak now."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> .
 
 <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-envoy> a pred:Organisation ;
     rdfs:label "Envoy"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/envoy> ;
     pred:kind "organisation" ;
-    pred:summary "The author's organisation, as stated on the page."@en .
+    pred:summary "Author's project, prototyped with a colleague, to help newsrooms publish AI agents."@en .
 
-<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#prod-a2a> a pred:Product ;
-    rdfs:label "A2A"@en ;
-    pred:kind "product" ;
-    pred:summary "agent-to-agent protocol newsroom agents could use"@en .
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-google> a pred:Organisation ;
+    rdfs:label "Google"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/google> ;
+    pred:kind "organisation" ;
+    pred:summary "Created the A2A agent protocol, now run by an independent foundation."@en .
 
-<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#prod-mcp> a pred:Product ;
-    rdfs:label "MCP"@en ;
-    pred:kind "product" ;
-    pred:summary "protocol newsroom agents could use to talk to chatbots"@en .
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-ietf> a pred:Organisation ;
+    rdfs:label "IETF"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/ietf> ;
+    pred:kind "organisation" ;
+    pred:summary "Standards body meeting to discuss AI interoperability."@en .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-propublica> a pred:Organisation ;
+    rdfs:label "ProPublica"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/propublica> ;
+    pred:kind "organisation" ;
+    pred:summary "Author's former employer."@en .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Use seats at the negotiating table with AI companies to demand more than licensing fees…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Use seats at the negotiating table with AI companies to demand more than licensing fees, including connections between audiences and newsroom agents."@en .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Take part in shaping emerging interoperability standards for AI agents"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Take part in shaping emerging interoperability standards for AI agents."@en .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Keep using bot blocking, metadata and GEO, but do not treat them as sufficient"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Keep using bot blocking, metadata and GEO, but do not treat them as sufficient."@en .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Build newsroom agents that can supply context and receive feedback and payments"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Build newsroom agents that can supply context and receive feedback and payments."@en .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-german-public-broadcasters> a pred:Organisation ;
+    rdfs:label "German public broadcasters"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/german-public-broadcasters> ;
+    pred:kind "organisation" ;
+    pred:summary "Commissioned a study mapping four possible news futures for 2035."@en .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-linux-foundation> a pred:Organisation ;
+    rdfs:label "Linux Foundation"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/linux-foundation> ;
+    pred:kind "organisation" ;
+    pred:summary "Cited for the count of organisations backing A2A."@en .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#prediction-1> a pred:Prediction ;
+    rdfs:label "The agent-based local news future will not arrive by 2027 and may never arrive unless…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "The agent-based local news future will not arrive by 2027 and may never arrive unless people push for it."@en .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#prediction-2> a pred:Prediction ;
+    rdfs:label "Without action by policymakers and industry, the platform-controlled outcome is the…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Without action by policymakers and industry, the platform-controlled outcome is the likely default."@en .
 
 <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> a pred:Claim ;
-    rdfs:label "Licensing deals and blocking are not enough; newsrooms should run their own agents that…"@en ;
-    pred:cites <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#prod-a2a>,
-        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#prod-mcp> ;
+    rdfs:label "Klein contrasts two AI futures: one where general chatbots answer local questions from…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-envoy>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-german-public-broadcasters>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-google>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-ietf>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-linux-foundation>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-propublica> ;
     pred:kind "claim" ;
-    pred:summary "Licensing deals and blocking are not enough; newsrooms should run their own agents that talk to chatbots through open protocols such as A2A and MCP."@en .
+    pred:summary "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#prediction-2> .
 

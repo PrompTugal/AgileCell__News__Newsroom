@@ -1,15 +1,15 @@
 {
   "id": "dear-google-can-we-talk",
   "kind": "prediction",
-  "title": "Sumi Aggarwal: prediction for 2027",
+  "title": "Dear Google: Can we talk?",
   "source_url": "https://www.niemanlab.org/2026/12/dear-google-can-we-talk/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "piece",
-      "label": "Sumi Aggarwal: prediction for 2027",
+      "label": "Dear Google: Can we talk?",
       "kind": "piece",
-      "summary": "An open appeal to Google as the traffic it sends to publishers falls sharply."
+      "summary": "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms bending to Google's search rules, Google has prioritised AI Overviews that keep users on its own pages and cut publisher traffic sharply. Having seen Facebook do the same, publishers should stop waiting for platforms and invest in loyal, direct audiences in 2027. Quote: \"It's not us, Google. It's you.\""
     },
     {
       "id": "person:sumi-aggarwal",
@@ -19,27 +19,81 @@
     },
     {
       "id": "claim",
-      "label": "An open appeal to Google as the traffic it sends to publishers falls sharply",
+      "label": "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms…",
       "kind": "claim",
-      "summary": "An open appeal to Google as the traffic it sends to publishers falls sharply."
+      "summary": "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms bending to Google's search rules, Google has prioritised AI Overviews that keep users on its own pages and cut publisher traffic sharply. Having seen Facebook do the same, publishers should stop waiting for platforms and invest in loyal, direct audiences in 2027."
+    },
+    {
+      "id": "claim-1",
+      "label": "For over 20 years newsrooms wrote SEO-driven content and adapted to Google's changing…",
+      "kind": "claim",
+      "summary": "For over 20 years newsrooms wrote SEO-driven content and adapted to Google's changing rules."
+    },
+    {
+      "id": "claim-2",
+      "label": "AI Overviews undercut traditional search listings and have caused large traffic losses…",
+      "kind": "claim",
+      "summary": "AI Overviews undercut traditional search listings and have caused large traffic losses for publishers."
+    },
+    {
+      "id": "claim-3",
+      "label": "Publishers recognise the pattern from Facebook",
+      "kind": "claim",
+      "summary": "Publishers recognise the pattern from Facebook."
+    },
+    {
+      "id": "claim-4",
+      "label": "Other AI engines cite publishers but send little traffic and share little value",
+      "kind": "claim",
+      "summary": "Other AI engines cite publishers but send little traffic and share little value."
     },
     {
       "id": "org-google",
       "label": "Google",
       "kind": "organisation",
-      "summary": "sending far fewer visitors to publishers"
+      "summary": "Criticised for prioritising AI Overviews and cutting publisher traffic."
+    },
+    {
+      "id": "org-facebook",
+      "label": "Facebook",
+      "kind": "organisation",
+      "summary": "Earlier platform that harmed publishers."
     },
     {
       "id": "org-chartbeat",
       "label": "Chartbeat",
       "kind": "organisation",
-      "summary": "source of the traffic figure"
+      "summary": "Source of the traffic decline figure."
+    },
+    {
+      "id": "prediction-1",
+      "label": "In 2027 newsrooms will shift investment from platforms to audiences who value them",
+      "kind": "prediction",
+      "summary": "In 2027 newsrooms will shift investment from platforms to audiences who value them."
     },
     {
       "id": "evidence-1",
-      "label": "40% fewer",
+      "label": "40% fewer visitors",
       "kind": "evidence",
-      "summary": "Visitors Google sent to publishers this year. Source: Chartbeat (Q3 2026), as cited by Sumi Aggarwal."
+      "summary": "Publisher traffic from Google this year versus the previous year. Source: Chartbeat Q3 2026 report, as cited by Sumi Aggarwal."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Focus on direct visitors, newsletter subscribers and event attendees",
+      "kind": "recommendation",
+      "summary": "Focus on direct visitors, newsletter subscribers and event attendees."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Collect audience contact information and engage readers where they are",
+      "kind": "recommendation",
+      "summary": "Collect audience contact information and engage readers where they are."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Ask loyal readers what they need rather than relying on platforms",
+      "kind": "recommendation",
+      "summary": "Ask loyal readers what they need rather than relying on platforms."
     }
   ],
   "edges": [
@@ -54,14 +108,69 @@
       "rel": "states"
     },
     {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
       "from": "claim",
       "to": "org-google",
       "rel": "cites"
     },
     {
       "from": "claim",
+      "to": "org-facebook",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
       "to": "org-chartbeat",
       "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
     },
     {
       "from": "evidence-1",
@@ -72,6 +181,36 @@
       "from": "evidence-1",
       "to": "org-chartbeat",
       "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
     }
   ]
 }

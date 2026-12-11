@@ -5,15 +5,23 @@
     "name": "Sumi Aggarwal",
     "id": "sumi-aggarwal",
     "role": null,
-    "organisation": null
+    "organisation": null,
+    "role_as_stated": "Sumi Aggarwal is a longtime newsroom leader and author of After the Algorithm."
   },
-  "headline": null,
-  "thesis": "An open appeal to Google as the traffic it sends to publishers falls sharply.",
+  "headline": "Dear Google: Can we talk?",
+  "thesis": "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms bending to Google's search rules, Google has prioritised AI Overviews that keep users on its own pages and cut publisher traffic sharply. Having seen Facebook do the same, publishers should stop waiting for platforms and invest in loyal, direct audiences in 2027.",
+  "claims": [
+    "For over 20 years newsrooms wrote SEO-driven content and adapted to Google's changing rules.",
+    "AI Overviews undercut traditional search listings and have caused large traffic losses for publishers.",
+    "Publishers recognise the pattern from Facebook.",
+    "Other AI engines cite publishers but send little traffic and share little value."
+  ],
   "numbers": [
     {
-      "value": "40% fewer",
-      "measures": "visitors Google sent to publishers this year",
-      "source": "Chartbeat (Q3 2026)",
+      "value": "40% fewer visitors",
+      "measures": "publisher traffic from Google this year versus the previous year",
+      "source": "Chartbeat Q3 2026 report",
+      "source_url": "https://lp.chartbeat.com/hubfs/Chartbeat-Q3-2026-Report-Publisher-Playbook-9-Strategies-to-Boost-Acquisition-Engagement-and-Loyalty.pdf",
       "as_cited_by": "Sumi Aggarwal"
     }
   ],
@@ -21,27 +29,46 @@
     {
       "name": "Google",
       "kind": "organisation",
-      "said": "sending far fewer visitors to publishers"
+      "said": "Criticised for prioritising AI Overviews and cutting publisher traffic."
+    },
+    {
+      "name": "Facebook",
+      "kind": "organisation",
+      "said": "Earlier platform that harmed publishers."
     },
     {
       "name": "Chartbeat",
       "kind": "organisation",
-      "said": "source of the traffic figure"
+      "said": "Source of the traffic decline figure."
     }
   ],
-  "quote": null,
+  "quote": "It's not us, Google. It's you.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Focus on direct visitors, newsletter subscribers and event attendees.",
+    "Collect audience contact information and engage readers where they are.",
+    "Ask loyal readers what they need rather than relying on platforms."
+  ],
+  "predictions": [
+    {
+      "text": "In 2027 newsrooms will shift investment from platforms to audiences who value them.",
+      "checkable": false
+    }
+  ],
   "tags": [
-    "google",
-    "referral-traffic",
-    "search"
+    "ai-visibility",
+    "platforms",
+    "audience"
   ],
   "themes": [
     "ai-must-pay"
   ],
+  "evidence_strength": "mixed",
   "verification": {
-    "status": "unverified-digest",
-    "read_at": null,
+    "status": "extracted",
+    "read_at": "2026-12-11",
     "checked_at": null,
-    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell."
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/dear-google-can-we-talk.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

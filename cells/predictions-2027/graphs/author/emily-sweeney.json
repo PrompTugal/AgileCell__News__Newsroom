@@ -2,14 +2,14 @@
   "id": "emily-sweeney",
   "kind": "author",
   "title": "Emily Sweeney: predictions for 2027",
-  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "source_url": "https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/",
+  "built_from": "extracted",
   "nodes": [
     {
-      "id": "tbc-sweeney/piece",
-      "label": "Emily Sweeney: prediction for 2027",
+      "id": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "label": "Amid the AI slop, newsrooms will embrace the weird and authentically local",
       "kind": "piece",
-      "summary": "Emily Sweeney: prediction for 2027"
+      "summary": "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on her own path to becoming the Globe's first social video journalist after a viral video, she predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards. Quote: \"It also lets viewers know that you’re human.\""
     },
     {
       "id": "person:emily-sweeney",
@@ -18,22 +18,204 @@
       "summary": "Author of the piece."
     },
     {
-      "id": "tbc-sweeney/claim",
-      "label": "Emily Sweeney: prediction for 2027",
+      "id": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim",
+      "label": "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human…",
       "kind": "claim",
-      "summary": "Thesis not yet recorded; headline: Emily Sweeney: prediction for 2027"
+      "summary": "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on her own path to becoming the Globe's first social video journalist after a viral video, she predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards."
+    },
+    {
+      "id": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim-1",
+      "label": "Audiences overwhelmed by AI content will value authenticity and identifiable human voices",
+      "kind": "claim",
+      "summary": "Audiences overwhelmed by AI content will value authenticity and identifiable human voices."
+    },
+    {
+      "id": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim-2",
+      "label": "A viral, accent-heavy video led the Globe to create a social video role for the author",
+      "kind": "claim",
+      "summary": "A viral, accent-heavy video led the Globe to create a social video role for the author."
+    },
+    {
+      "id": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim-3",
+      "label": "Introducing audiences to reporters and showing how stories are edited and checked builds…",
+      "kind": "claim",
+      "summary": "Introducing audiences to reporters and showing how stories are edited and checked builds trust."
+    },
+    {
+      "id": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim-4",
+      "label": "Transparency about personal views need not compromise journalistic integrity",
+      "kind": "claim",
+      "summary": "Transparency about personal views need not compromise journalistic integrity."
+    },
+    {
+      "id": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/org-boston-globe",
+      "label": "The Boston Globe",
+      "kind": "organisation",
+      "summary": "Author's employer; created her social video role after audience demand."
+    },
+    {
+      "id": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/org-instagram-tiktok-youtube",
+      "label": "Instagram, TikTok, YouTube",
+      "kind": "organisation",
+      "summary": "Platforms where her Globe videos appear."
+    },
+    {
+      "id": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/prediction-1",
+      "label": "More outlets will make personal, behind-the-scenes video featuring their journalists",
+      "kind": "prediction",
+      "summary": "More outlets will make personal, behind-the-scenes video featuring their journalists."
+    },
+    {
+      "id": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/prediction-2",
+      "label": "Newsrooms will loosen video formats and let journalists show personality without changing…",
+      "kind": "prediction",
+      "summary": "Newsrooms will loosen video formats and let journalists show personality without changing standards."
+    },
+    {
+      "id": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/prediction-3",
+      "label": "Being genuine and rooted in place will be treated as an advantage",
+      "kind": "prediction",
+      "summary": "Being genuine and rooted in place will be treated as an advantage."
+    },
+    {
+      "id": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/recommendation-1",
+      "label": "Introduce journalists to audiences and show the editing and fact-checking process",
+      "kind": "recommendation",
+      "summary": "Introduce journalists to audiences and show the editing and fact-checking process."
+    },
+    {
+      "id": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/recommendation-2",
+      "label": "Be more creative with short- and long-form video",
+      "kind": "recommendation",
+      "summary": "Be more creative with short- and long-form video."
+    },
+    {
+      "id": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/recommendation-3",
+      "label": "Where appropriate, disclose personal views clearly rather than hiding them",
+      "kind": "recommendation",
+      "summary": "Where appropriate, disclose personal views clearly rather than hiding them."
     }
   ],
   "edges": [
     {
-      "from": "tbc-sweeney/piece",
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
       "to": "person:emily-sweeney",
       "rel": "authored-by"
     },
     {
-      "from": "tbc-sweeney/piece",
-      "to": "tbc-sweeney/claim",
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim",
       "rel": "states"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim-1",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim-2",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim-3",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim-4",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/org-boston-globe",
+      "rel": "cites"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/org-instagram-tiktok-youtube",
+      "rel": "cites"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/recommendation-1",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/recommendation-2",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/recommendation-3",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim",
+      "rel": "answers"
     }
   ]
 }

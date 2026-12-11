@@ -1,0 +1,328 @@
+{
+  "id": "journalism-will-confront-its-crisis-of-imagination",
+  "kind": "prediction",
+  "title": "Journalism will confront its crisis of imagination",
+  "source_url": "https://www.niemanlab.org/2026/12/journalism-will-confront-its-crisis-of-imagination/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Journalism will confront its crisis of imagination",
+      "kind": "piece",
+      "summary": "Workneh argues that rising news avoidance is partly self-inflicted: a crisis-driven, negative news agenda leaves people discouraged and powerless. She predicts newsrooms will rethink where they direct editorial attention, giving more weight to responses to problems and the conditions for progress, especially as AI makes editorial judgment journalism's core value. Quote: \"So what if journalism’s crisis of audience engagement is, in part, a crisis of our own editorial imagination?\""
+    },
+    {
+      "id": "person:lilly-workneh",
+      "label": "Lilly Workneh",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Workneh argues that rising news avoidance is partly self-inflicted: a crisis-driven…",
+      "kind": "claim",
+      "summary": "Workneh argues that rising news avoidance is partly self-inflicted: a crisis-driven, negative news agenda leaves people discouraged and powerless. She predicts newsrooms will rethink where they direct editorial attention, giving more weight to responses to problems and the conditions for progress, especially as AI makes editorial judgment journalism's core value."
+    },
+    {
+      "id": "claim-1",
+      "label": "Industry focus on AI and algorithms obscures how editorial choices themselves drive…",
+      "kind": "claim",
+      "summary": "Industry focus on AI and algorithms obscures how editorial choices themselves drive audiences away."
+    },
+    {
+      "id": "claim-2",
+      "label": "News avoidance has risen sharply and interest in news has fallen",
+      "kind": "claim",
+      "summary": "News avoidance has risen sharply and interest in news has fallen."
+    },
+    {
+      "id": "claim-3",
+      "label": "Negative effect on mood is the leading reason for avoiding news, and many avoiders feel…",
+      "kind": "claim",
+      "summary": "Negative effect on mood is the leading reason for avoiding news, and many avoiders feel they can do nothing with it."
+    },
+    {
+      "id": "claim-4",
+      "label": "The if-it-bleeds-it-leads model and reactive news cycle have alienated audiences",
+      "kind": "claim",
+      "summary": "The if-it-bleeds-it-leads model and reactive news cycle have alienated audiences."
+    },
+    {
+      "id": "claim-5",
+      "label": "As AI makes information easier to access, editorial judgment becomes more central to…",
+      "kind": "claim",
+      "summary": "As AI makes information easier to access, editorial judgment becomes more central to journalism's value."
+    },
+    {
+      "id": "org-abeba-media",
+      "label": "Abeba Media",
+      "kind": "organisation",
+      "summary": "author's company"
+    },
+    {
+      "id": "org-reuters-institute",
+      "label": "Reuters Institute",
+      "kind": "organisation",
+      "summary": "source of news avoidance and interest data"
+    },
+    {
+      "id": "org-solutions-journalism-network",
+      "label": "Solutions Journalism Network",
+      "kind": "organisation",
+      "summary": "praised for treating responses to problems as newsworthy; runs the Solutions Story Tracker"
+    },
+    {
+      "id": "prediction-1",
+      "label": "News organisations will reconsider where they direct editorial attention in 2027",
+      "kind": "prediction",
+      "summary": "News organisations will reconsider where they direct editorial attention in 2027."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Investigating the conditions that make progress possible will gain appreciation",
+      "kind": "prediction",
+      "summary": "Investigating the conditions that make progress possible will gain appreciation."
+    },
+    {
+      "id": "prediction-3",
+      "label": "Editorial judgment will become more important as AI makes information more accessible",
+      "kind": "prediction",
+      "summary": "Editorial judgment will become more important as AI makes information more accessible."
+    },
+    {
+      "id": "evidence-1",
+      "label": "42%",
+      "kind": "evidence",
+      "summary": "People across surveyed markets who sometimes or often avoid news. Source: Reuters Institute Digital News Report 2026, as cited by Lilly Workneh."
+    },
+    {
+      "id": "evidence-2",
+      "label": "29%",
+      "kind": "evidence",
+      "summary": "News avoidance in 2017, comparison point. Source: Reuters Institute Digital News Report 2026, as cited by Lilly Workneh."
+    },
+    {
+      "id": "evidence-3",
+      "label": "13 percentage points",
+      "kind": "evidence",
+      "summary": "Fall since 2021 in share with high interest in news. Source: Reuters Institute, as cited by Lilly Workneh."
+    },
+    {
+      "id": "evidence-4",
+      "label": "one in five",
+      "kind": "evidence",
+      "summary": "News avoiders who said they could do nothing with the information. Source: Reuters Institute Digital News Report 2025, as cited by Lilly Workneh."
+    },
+    {
+      "id": "evidence-5",
+      "label": "17,000+ stories from 2,200 outlets",
+      "kind": "evidence",
+      "summary": "Contents of the Solutions Story Tracker. Source: Solutions Journalism Network, as cited by Lilly Workneh."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Shift attention towards responses to problems and bolder visions of how society could…",
+      "kind": "recommendation",
+      "summary": "Shift attention towards responses to problems and bolder visions of how society could work."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Learn from creators how to keep audiences engaged with relevance but without overwhelm",
+      "kind": "recommendation",
+      "summary": "Learn from creators how to keep audiences engaged with relevance but without overwhelm."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Question narratives treated as inevitable and be deliberate about how coverage shapes…",
+      "kind": "recommendation",
+      "summary": "Question narratives treated as inevitable and be deliberate about how coverage shapes mental models."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:lilly-workneh",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-abeba-media",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-reuters-institute",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-solutions-journalism-network",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "org-reuters-institute",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "org-reuters-institute",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-3",
+      "to": "org-reuters-institute",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-4",
+      "to": "org-reuters-institute",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-5",
+      "to": "org-solutions-journalism-network",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

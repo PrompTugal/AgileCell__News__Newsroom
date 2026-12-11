@@ -5,50 +5,93 @@
     "name": "Robin Kwong",
     "id": "robin-kwong",
     "role": null,
-    "organisation": null
+    "organisation": null,
+    "role_as_stated": "Robin Kwong is co-founder of Contemporary Narratives Lab and a fellow at the Shorenstein Center on Media, Politics and Public Policy at Harvard Kennedy School."
   },
-  "headline": null,
-  "thesis": "Newsroom agents should work proactively in community forums to help people discuss the news, drawing on the history of the Farm Radio Forum.",
+  "headline": "Newsroom AI agents should help people talk about the news",
+  "thesis": "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. He predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre.",
+  "claims": [
+    "News is traditionally discussed socially, but products are designed for individual consumption.",
+    "Current newsroom AI tools are largely on-demand chatbots and archive connectors, such as Politico's MCP connectors.",
+    "Personal AI agents are already entering group chats for information and sense-making.",
+    "There is a risk human helpers in groups are sidelined, reducing newsrooms to content suppliers for agents.",
+    "Historical models like Farm Radio Forum show structured group discussion around news can work."
+  ],
   "numbers": [
     {
-      "value": "1941-65",
-      "measures": "years the Farm Radio Forum ran",
-      "source": "not named in the digest",
-      "as_cited_by": "Robin Kwong"
+      "value": "roughly 1,600",
+      "measures": "forums registered across Canada receiving Farm Radio Forum's weekly guide",
+      "source": "author, unsourced (page links The Canadian Encyclopedia on Farm Radio Forum)",
+      "source_url": "https://thecanadianencyclopedia.ca/en/article/farm-radio-forum"
     },
     {
-      "value": "~1,600",
-      "measures": "forums in the Farm Radio Forum",
-      "source": "not named in the digest",
+      "value": "1941 to 1965",
+      "measures": "years Farm Radio Forum operated",
+      "source": "The Canadian Encyclopedia",
+      "source_url": "https://thecanadianencyclopedia.ca/en/article/farm-radio-forum",
       "as_cited_by": "Robin Kwong"
     }
   ],
   "entities": [
     {
-      "name": "Farm Radio Forum",
-      "kind": "organisation",
-      "said": "historical model for community discussion of the news"
-    },
-    {
       "name": "Politico",
       "kind": "organisation",
-      "said": "testing MCP connectors"
+      "said": "Testing MCP connectors linking its energy journalism to professional AI tools."
+    },
+    {
+      "name": "Farm Radio Forum",
+      "kind": "organisation",
+      "said": "Historic Canadian listening-discussion project used as a model."
+    },
+    {
+      "name": "Contemporary Narratives Lab",
+      "kind": "organisation",
+      "said": "Author's organisation; published a playbook on journalist and theatre-artist co-creation."
+    },
+    {
+      "name": "X",
+      "kind": "organisation",
+      "said": "Where users commonly ask Grok whether posts are true."
     }
   ],
-  "quote": null,
+  "quote": "We create products for news to be consumed, rather than socialized and passed on.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Write interaction standards for agent behaviour alongside editorial standards.",
+    "Be deliberate about convening groups and joining spaces where people gather.",
+    "Redesign forums so members act as sensemakers and facilitators.",
+    "Use agents to suggest discussion questions and help people rehearse difficult conversations.",
+    "Learn from participatory theatre, co-creation and asset-based community development.",
+    "Design agents to help people, not replace them."
+  ],
+  "predictions": [
+    {
+      "text": "Newsrooms will start deploying AI agents into their own community channels and forums in 2027.",
+      "checkable": false
+    },
+    {
+      "text": "These agents will act proactively: moderating, recalling earlier discussions and suggesting reporting leads.",
+      "checkable": false
+    },
+    {
+      "text": "Big-tech and startup personal agents will join group chats for sense-making.",
+      "checkable": false
+    }
+  ],
   "tags": [
     "agents",
-    "community",
-    "forums",
-    "mcp"
+    "audience",
+    "ai-in-newsroom"
   ],
   "themes": [
     "agents-as-readers"
   ],
+  "evidence_strength": "anecdote",
   "verification": {
-    "status": "unverified-digest",
-    "read_at": null,
+    "status": "extracted",
+    "read_at": "2026-12-11",
     "checked_at": null,
-    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell."
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/newsroom-ai-agents-should-help-people-talk-about-the-news.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

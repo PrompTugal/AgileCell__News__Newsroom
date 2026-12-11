@@ -1,0 +1,60 @@
+{
+  "slug": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it",
+  "url": "https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/",
+  "author": {
+    "name": "Charlie Beckett",
+    "id": "charlie-beckett",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Charlie Beckett is the director of JournalismAI at the London School of Economics and the author of Reimagining Journalism in the AI Era."
+  },
+  "headline": "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it",
+  "thesis": "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI.",
+  "claims": [
+    "Framing AI as adopt or reject was a false choice.",
+    "Public trust in AI fell, especially in the US, over environmental costs and the arrogance of tech leaders.",
+    "Journalists fear losing integrity, quality and jobs, but those who refuse AI will fall behind.",
+    "The majority of mainstream outlets will adopt AI strategies, and AI will be embedded across the news value chain regardless."
+  ],
+  "numbers": [],
+  "entities": [
+    {
+      "name": "London School of Economics / JournalismAI",
+      "kind": "organisation",
+      "said": "Author's institution and initiative, mentioned in his bio."
+    }
+  ],
+  "quote": "The real battle is not to keep the AI tech out of newsrooms.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Use AI to support strong human journalism rather than trying to keep it out.",
+    "Build human-centred services able to compete with agentic AI."
+  ],
+  "predictions": [
+    {
+      "text": "AI will be ubiquitous in newsrooms in 2027.",
+      "checkable": false
+    },
+    {
+      "text": "The majority of mainstream news organisations will have some form of AI strategy.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "ai-in-newsroom",
+    "ai-skepticism",
+    "agents"
+  ],
+  "themes": [
+    "agents-as-readers",
+    "sceptics-and-offline"
+  ],
+  "evidence_strength": "opinion",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

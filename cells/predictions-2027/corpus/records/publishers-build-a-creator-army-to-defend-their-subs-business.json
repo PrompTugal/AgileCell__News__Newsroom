@@ -1,0 +1,114 @@
+{
+  "slug": "publishers-build-a-creator-army-to-defend-their-subs-business",
+  "url": "https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/",
+  "author": {
+    "name": "Ryan Kellett",
+    "id": "ryan-kellett",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Ryan Kellett is co-founder of the Independent Journalism Atlas and the AI expert-in-residence at American Public Media Group."
+  },
+  "headline": "Publishers build a creator army to defend their subs business",
+  "thesis": "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition.",
+  "claims": [
+    "Free attention is disappearing even for news sites that once had plenty.",
+    "Many smaller creator accounts can reach audiences more effectively than a few big influencers.",
+    "Revenue sharing is what moves marketing teams from tests to full-scale creator programmes.",
+    "Clear, automated compensation rules let creators work freely within boundaries.",
+    "Audiences accept sponsored messages when creators lend credibility authentically.",
+    "Subscription work has focused on acquisition and neglected retention."
+  ],
+  "numbers": [
+    {
+      "value": "over 500,000",
+      "measures": "creators in Unilever's network",
+      "source": "Adweek",
+      "source_url": "https://www.adweek.com/brand-marketing/unilevers-creator-army-has-grown-from-75000-to-500000-in-two-years/",
+      "as_cited_by": "Ryan Kellett"
+    },
+    {
+      "value": "15%",
+      "measures": "share of sales paid to creators in one Unilever programme",
+      "source": "Digiday",
+      "source_url": "https://digiday.com/podcasts/inside-the-infrastructure-behind-unilevers-creator-force/",
+      "as_cited_by": "Ryan Kellett"
+    },
+    {
+      "value": "500-600 per month",
+      "measures": "paid ads produced by Wispr Flow's 50-creator group",
+      "source": "Sundae Collective",
+      "source_url": "https://sundaecollective.com/insights/pay-creators-on-performance-wispr-flow/",
+      "as_cited_by": "Ryan Kellett"
+    },
+    {
+      "value": "7%",
+      "measures": "share paid back to creators in the Wispr Flow programme",
+      "source": "Sundae Collective",
+      "source_url": "https://sundaecollective.com/insights/pay-creators-on-performance-wispr-flow/",
+      "as_cited_by": "Ryan Kellett"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Unilever",
+      "kind": "organisation",
+      "said": "Model for a large, revenue-sharing creator network."
+    },
+    {
+      "name": "Wispr Flow",
+      "kind": "organisation",
+      "said": "Startup whose creator affiliate programme is a published case study."
+    },
+    {
+      "name": "The Washington Post",
+      "kind": "organisation",
+      "said": "Created a Washington Post Creator division; author previously worked on its subscriptions."
+    },
+    {
+      "name": "The Guardian and BBC",
+      "kind": "organisation",
+      "said": "Non-news studio arms are early sources of creator efforts."
+    },
+    {
+      "name": "The Wall Street Journal and ProPublica",
+      "kind": "organisation",
+      "said": "Imagined as candidates to scale subscription affiliate programmes."
+    },
+    {
+      "name": "Independent Journalism Atlas",
+      "kind": "organisation",
+      "said": "Author's organisation helping publishers find creators."
+    }
+  ],
+  "quote": "The reality is that the days of free attention are waning",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Recruit large numbers of everyday, trusted creators rather than a few big names.",
+    "Use revenue-sharing with clear, automated rules.",
+    "Make programmes cut across internal teams.",
+    "Use creators, including loyal subscribers as affiliates, to support retention before acquisition."
+  ],
+  "predictions": [
+    {
+      "text": "Leading publishers will build creator affiliate programmes first, often from non-news divisions.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "creators",
+    "subscriptions",
+    "audience",
+    "platforms"
+  ],
+  "themes": [
+    "business-models"
+  ],
+  "evidence_strength": "mixed",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/publishers-build-a-creator-army-to-defend-their-subs-business.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

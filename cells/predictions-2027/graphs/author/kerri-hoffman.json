@@ -2,14 +2,14 @@
   "id": "kerri-hoffman",
   "kind": "author",
   "title": "Kerri Hoffman: predictions for 2027",
-  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "source_url": "https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/",
+  "built_from": "extracted",
   "nodes": [
     {
-      "id": "tbc-hoffman/piece",
-      "label": "Kerri Hoffman: prediction for 2027",
+      "id": "independence-needs-a-new-definition/piece",
+      "label": "Independence needs a new definition",
       "kind": "piece",
-      "summary": "Kerri Hoffman: prediction for 2027"
+      "summary": "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""
     },
     {
       "id": "person:kerri-hoffman",
@@ -18,22 +18,254 @@
       "summary": "Author of the piece."
     },
     {
-      "id": "tbc-hoffman/claim",
-      "label": "Kerri Hoffman: prediction for 2027",
+      "id": "independence-needs-a-new-definition/claim",
+      "label": "Hoffman argues that financial pressure has led news organisations to conflate editorial…",
       "kind": "claim",
-      "summary": "Thesis not yet recorded; headline: Kerri Hoffman: prediction for 2027"
+      "summary": "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration."
+    },
+    {
+      "id": "independence-needs-a-new-definition/claim-1",
+      "label": "Independence means freedom, not doing everything alone",
+      "kind": "claim",
+      "summary": "Independence means freedom, not doing everything alone."
+    },
+    {
+      "id": "independence-needs-a-new-definition/claim-2",
+      "label": "Editorial, institutional, operational and financial independence overlap and can conflict…",
+      "kind": "claim",
+      "summary": "Editorial, institutional, operational and financial independence overlap and can conflict with one another."
+    },
+    {
+      "id": "independence-needs-a-new-definition/claim-3",
+      "label": "Nonprofit outlets are growing in number but the majority are very small, exposing gaps in…",
+      "kind": "claim",
+      "summary": "Nonprofit outlets are growing in number but the majority are very small, exposing gaps in talent, security and viability."
+    },
+    {
+      "id": "independence-needs-a-new-definition/claim-4",
+      "label": "Mergers, combined operations and shared back-end services are already under way in public…",
+      "kind": "claim",
+      "summary": "Mergers, combined operations and shared back-end services are already under way in public and nonprofit media."
+    },
+    {
+      "id": "independence-needs-a-new-definition/claim-5",
+      "label": "Over-consolidation driven by finance over mission is a real risk, as hedge fund ownership…",
+      "kind": "claim",
+      "summary": "Over-consolidation driven by finance over mission is a real risk, as hedge fund ownership of newspapers showed."
+    },
+    {
+      "id": "independence-needs-a-new-definition/org-institute-for-nonprofit-news",
+      "label": "Institute for Nonprofit News",
+      "kind": "organisation",
+      "summary": "Its 2026 Index shows growth in small nonprofit outlets."
+    },
+    {
+      "id": "independence-needs-a-new-definition/org-texas-public-radio-and-san-antonio-report",
+      "label": "Texas Public Radio and San Antonio Report",
+      "kind": "organisation",
+      "summary": "Combined operations while keeping distinct brands."
+    },
+    {
+      "id": "independence-needs-a-new-definition/org-kera",
+      "label": "KERA",
+      "kind": "organisation",
+      "summary": "Acquired the Denton Record-Chronicle and shares arts reporting with the Dallas Morning News."
+    },
+    {
+      "id": "independence-needs-a-new-definition/org-chicago-public-media-and-chicago-sun-times",
+      "label": "Chicago Public Media and Chicago Sun-Times",
+      "kind": "organisation",
+      "summary": "Merger reshaping both organisations and creating Chicago.com."
+    },
+    {
+      "id": "independence-needs-a-new-definition/org-national-trust-for-local-news-public-media-bridge-fund-public-media-infrastructure",
+      "label": "National Trust for Local News, Public Media Bridge Fund, Public Media Infrastructure",
+      "kind": "organisation",
+      "summary": "Examples of shared services and investment in vulnerable outlets."
+    },
+    {
+      "id": "independence-needs-a-new-definition/org-press-forward",
+      "label": "Press Forward",
+      "kind": "organisation",
+      "summary": "Example of pooled funding and support for support organisations."
+    },
+    {
+      "id": "independence-needs-a-new-definition/org-alden-global-capital",
+      "label": "Alden Global Capital",
+      "kind": "organisation",
+      "summary": "Cautionary example of finance-driven consolidation."
+    },
+    {
+      "id": "independence-needs-a-new-definition/prediction-1",
+      "label": "2027 will begin a new phase of radical collaborative experiments questioning governance…",
+      "kind": "prediction",
+      "summary": "2027 will begin a new phase of radical collaborative experiments questioning governance, brand and operations."
+    },
+    {
+      "id": "independence-needs-a-new-definition/evidence-1",
+      "label": "five full-time equivalents",
+      "kind": "evidence",
+      "summary": "Median staff size of INN network newsrooms. Source: INN Index 2026, as cited by Kerri Hoffman."
+    },
+    {
+      "id": "independence-needs-a-new-definition/recommendation-1",
+      "label": "Separate editorial independence from operational independence when planning",
+      "kind": "recommendation",
+      "summary": "Separate editorial independence from operational independence when planning."
+    },
+    {
+      "id": "independence-needs-a-new-definition/recommendation-2",
+      "label": "Consider mergers, shared services, shared technical infrastructure and pooled funding",
+      "kind": "recommendation",
+      "summary": "Consider mergers, shared services, shared technical infrastructure and pooled funding."
+    },
+    {
+      "id": "independence-needs-a-new-definition/recommendation-3",
+      "label": "Research the costs of independence, funder bias, governance barriers and the link between…",
+      "kind": "recommendation",
+      "summary": "Research the costs of independence, funder bias, governance barriers and the link between trust and independence."
     }
   ],
   "edges": [
     {
-      "from": "tbc-hoffman/piece",
+      "from": "independence-needs-a-new-definition/piece",
       "to": "person:kerri-hoffman",
       "rel": "authored-by"
     },
     {
-      "from": "tbc-hoffman/piece",
-      "to": "tbc-hoffman/claim",
+      "from": "independence-needs-a-new-definition/piece",
+      "to": "independence-needs-a-new-definition/claim",
       "rel": "states"
+    },
+    {
+      "from": "independence-needs-a-new-definition/piece",
+      "to": "independence-needs-a-new-definition/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "independence-needs-a-new-definition/claim-1",
+      "to": "independence-needs-a-new-definition/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "independence-needs-a-new-definition/piece",
+      "to": "independence-needs-a-new-definition/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "independence-needs-a-new-definition/claim-2",
+      "to": "independence-needs-a-new-definition/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "independence-needs-a-new-definition/piece",
+      "to": "independence-needs-a-new-definition/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "independence-needs-a-new-definition/claim-3",
+      "to": "independence-needs-a-new-definition/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "independence-needs-a-new-definition/piece",
+      "to": "independence-needs-a-new-definition/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "independence-needs-a-new-definition/claim-4",
+      "to": "independence-needs-a-new-definition/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "independence-needs-a-new-definition/piece",
+      "to": "independence-needs-a-new-definition/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "independence-needs-a-new-definition/claim-5",
+      "to": "independence-needs-a-new-definition/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "independence-needs-a-new-definition/claim",
+      "to": "independence-needs-a-new-definition/org-institute-for-nonprofit-news",
+      "rel": "cites"
+    },
+    {
+      "from": "independence-needs-a-new-definition/claim",
+      "to": "independence-needs-a-new-definition/org-texas-public-radio-and-san-antonio-report",
+      "rel": "cites"
+    },
+    {
+      "from": "independence-needs-a-new-definition/claim",
+      "to": "independence-needs-a-new-definition/org-kera",
+      "rel": "cites"
+    },
+    {
+      "from": "independence-needs-a-new-definition/claim",
+      "to": "independence-needs-a-new-definition/org-chicago-public-media-and-chicago-sun-times",
+      "rel": "cites"
+    },
+    {
+      "from": "independence-needs-a-new-definition/claim",
+      "to": "independence-needs-a-new-definition/org-national-trust-for-local-news-public-media-bridge-fund-public-media-infrastructure",
+      "rel": "cites"
+    },
+    {
+      "from": "independence-needs-a-new-definition/claim",
+      "to": "independence-needs-a-new-definition/org-press-forward",
+      "rel": "cites"
+    },
+    {
+      "from": "independence-needs-a-new-definition/claim",
+      "to": "independence-needs-a-new-definition/org-alden-global-capital",
+      "rel": "cites"
+    },
+    {
+      "from": "independence-needs-a-new-definition/piece",
+      "to": "independence-needs-a-new-definition/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "independence-needs-a-new-definition/claim",
+      "to": "independence-needs-a-new-definition/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "independence-needs-a-new-definition/evidence-1",
+      "to": "independence-needs-a-new-definition/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "independence-needs-a-new-definition/piece",
+      "to": "independence-needs-a-new-definition/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "independence-needs-a-new-definition/recommendation-1",
+      "to": "independence-needs-a-new-definition/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "independence-needs-a-new-definition/piece",
+      "to": "independence-needs-a-new-definition/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "independence-needs-a-new-definition/recommendation-2",
+      "to": "independence-needs-a-new-definition/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "independence-needs-a-new-definition/piece",
+      "to": "independence-needs-a-new-definition/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "independence-needs-a-new-definition/recommendation-3",
+      "to": "independence-needs-a-new-definition/claim",
+      "rel": "answers"
     }
   ]
 }

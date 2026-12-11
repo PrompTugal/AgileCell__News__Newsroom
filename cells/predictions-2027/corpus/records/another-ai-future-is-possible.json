@@ -5,45 +5,104 @@
     "name": "Scott Klein",
     "id": "scott-klein",
     "role": null,
-    "organisation": "Envoy"
+    "organisation": null,
+    "role_as_stated": "Scott Klein, a former deputy managing editor of ProPublica, is building Envoy, a project to help newsrooms publish AI agents."
   },
-  "headline": null,
-  "thesis": "Licensing deals and blocking are not enough; newsrooms should run their own agents that talk to chatbots through open protocols such as A2A and MCP.",
+  "headline": "Another AI future is possible",
+  "thesis": "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it.",
+  "claims": [
+    "Agent-to-agent protocols such as Google's A2A, now governed by an independent foundation, already make a decentralised network of newsroom agents technically possible.",
+    "Without intervention, chatbots will give adequate but shallow answers on local topics while newsrooms never learn who asked and lose readers and revenue.",
+    "Current tools such as MCP need fiddly manual installation, which limits adoption by ordinary users.",
+    "Licensing deals pay only for past content and leave AI companies owning the audience relationship.",
+    "Bot blocking, metadata and generative engine optimisation only postpone the problem rather than solving it.",
+    "Newsrooms' verification expertise addresses chatbots' errors, and their leverage is at a peak now."
+  ],
   "numbers": [
     {
-      "value": "150+",
+      "value": "more than 150 organizations",
       "measures": "organisations supporting the A2A protocol",
-      "source": "not named in the digest",
+      "source": "Linux Foundation press release",
+      "source_url": "https://www.linuxfoundation.org/press/a2a-protocol-surpasses-150-organizations-lands-in-major-cloud-platforms-and-sees-enterprise-production-use-in-first-year",
+      "as_cited_by": "Scott Klein"
+    },
+    {
+      "value": "four futures",
+      "measures": "scenarios for news in 2035",
+      "source": "study commissioned by German public broadcasters",
+      "source_url": "https://medienmaerkte2035.de/",
       "as_cited_by": "Scott Klein"
     }
   ],
   "entities": [
     {
-      "name": "A2A",
-      "kind": "product",
-      "said": "agent-to-agent protocol newsroom agents could use"
+      "name": "Google",
+      "kind": "organisation",
+      "said": "Created the A2A agent protocol, now run by an independent foundation."
     },
     {
-      "name": "MCP",
-      "kind": "product",
-      "said": "protocol newsroom agents could use to talk to chatbots"
+      "name": "Linux Foundation",
+      "kind": "organisation",
+      "said": "Cited for the count of organisations backing A2A."
+    },
+    {
+      "name": "German public broadcasters",
+      "kind": "organisation",
+      "said": "Commissioned a study mapping four possible news futures for 2035."
+    },
+    {
+      "name": "IETF",
+      "kind": "organisation",
+      "said": "Standards body meeting to discuss AI interoperability."
+    },
+    {
+      "name": "ProPublica",
+      "kind": "organisation",
+      "said": "Author's former employer."
+    },
+    {
+      "name": "Envoy",
+      "kind": "organisation",
+      "said": "Author's project, prototyped with a colleague, to help newsrooms publish AI agents."
     }
   ],
-  "quote": null,
+  "quote": "The real crisis is the power asymmetry with AI companies.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Use seats at the negotiating table with AI companies to demand more than licensing fees, including connections between audiences and newsroom agents.",
+    "Take part in shaping emerging interoperability standards for AI agents.",
+    "Keep using bot blocking, metadata and GEO, but do not treat them as sufficient.",
+    "Build newsroom agents that can supply context and receive feedback and payments."
+  ],
+  "predictions": [
+    {
+      "text": "The agent-based local news future will not arrive by 2027 and may never arrive unless people push for it.",
+      "checkable": false
+    },
+    {
+      "text": "Without action by policymakers and industry, the platform-controlled outcome is the likely default.",
+      "checkable": false
+    }
+  ],
   "tags": [
     "agents",
-    "a2a",
-    "mcp",
-    "licensing",
-    "blocking"
+    "ai-bots-payment",
+    "ai-visibility",
+    "platforms",
+    "local-news",
+    "builders"
   ],
   "themes": [
-    "ai-must-pay"
+    "agents-as-readers",
+    "ai-must-pay",
+    "builders-and-open-models"
   ],
+  "evidence_strength": "opinion",
   "verification": {
-    "status": "unverified-digest",
-    "read_at": null,
+    "status": "extracted",
+    "read_at": "2026-12-11",
     "checked_at": null,
-    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell."
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/another-ai-future-is-possible.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

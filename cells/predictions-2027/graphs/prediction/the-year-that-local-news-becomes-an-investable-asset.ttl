@@ -1,0 +1,189 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#evidence-1> a pred:Evidence ;
+    rdfs:label "a third"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Share of US newspapers lost since 2005. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#evidence-2> a pred:Evidence ;
+    rdfs:label "$21 million"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-social-finance> ;
+    pred:kind "evidence" ;
+    pred:summary "Seed funding for the Local News Impact Investment Fund. Source: Social Finance, as cited by Amalie Nash."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#evidence-3> a pred:Evidence ;
+    rdfs:label "nearly $1 billion"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-knight-foundation> ;
+    pred:kind "evidence" ;
+    pred:summary "Knight's journalism commitments since 2005. Source: author, unsourced (Knight Foundation)."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#evidence-4> a pred:Evidence ;
+    rdfs:label "over 400"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Local news organisations using Indiegraf's operating system. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#evidence-5> a pred:Evidence ;
+    rdfs:label "$5 million"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-indiegraf> ;
+    pred:kind "evidence" ;
+    pred:summary "Knight's forgivable program-related investment in Indiegraf. Source: Indiegraf, as cited by Amalie Nash."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#evidence-6> a pred:Evidence ;
+    rdfs:label "$5 million; 15 markets in three states; 50% stake"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-knight-foundation> ;
+    pred:kind "evidence" ;
+    pred:summary "Knight's investment in Village Media's US expansion and its ownership share. Source: Knight Foundation press release, as cited by Amalie Nash."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#piece> a pred:Piece ;
+    rdfs:label "The year that local news becomes an investable asset"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/amalie-nash> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim>,
+        <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim-1>,
+        <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim-2>,
+        <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim-3>,
+        <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim-4>,
+        <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim-5>,
+        <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#recommendation-3> ;
+    pred:summary "Local news is widely seen as a poor investment after decades of decline, leaving outlets with few ways to raise growth capital. Nash argues that impact investment tools beyond grants, such as Knight's forgivable loan to Indiegraf, its stake in Village Media and the Local News Impact Investment Fund, are beginning to reframe local news as worth investing in, with returns recycled into more newsrooms. Quote: \"Philanthropy alone can’t address the local news crisis.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/> .
+
+<https://promptugal.news/id/pred/person/amalie-nash> a pred:Person ;
+    rdfs:label "Amalie Nash"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim-1> a pred:Claim ;
+    rdfs:label "Decades of newspaper closures and job losses have made local news look like a bad…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Decades of newspaper closures and job losses have made local news look like a bad financial investment, limiting capital for growth."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim-2> a pred:Claim ;
+    rdfs:label "Funders and impact investors are testing financial tools beyond grants"@en ;
+    pred:kind "claim" ;
+    pred:summary "Funders and impact investors are testing financial tools beyond grants."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim-3> a pred:Claim ;
+    rdfs:label "Knight is adding loans and equity stakes to its traditionally grant-based support"@en ;
+    pred:kind "claim" ;
+    pred:summary "Knight is adding loans and equity stakes to its traditionally grant-based support."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim-4> a pred:Claim ;
+    rdfs:label "Indiegraf and Village Media show viable, scalable local news businesses"@en ;
+    pred:kind "claim" ;
+    pred:summary "Indiegraf and Village Media show viable, scalable local news businesses."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim-5> a pred:Claim ;
+    rdfs:label "Philanthropy alone cannot solve the local news crisis; blended capital can bridge grants…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Philanthropy alone cannot solve the local news crisis; blended capital can bridge grants and conventional investment."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-local-news-impact-investment-fund> a pred:Organisation ;
+    rdfs:label "Local News Impact Investment Fund"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/local-news-impact-investment-fund> ;
+    pred:kind "organisation" ;
+    pred:summary "blended capital vehicle launched with $21 million seed funding"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-macarthur-foundation> a pred:Organisation ;
+    rdfs:label "MacArthur Foundation"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/macarthur-foundation> ;
+    pred:kind "organisation" ;
+    pred:summary "anchor funder of the Fund"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-press-forward> a pred:Organisation ;
+    rdfs:label "Press Forward"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/press-forward> ;
+    pred:kind "organisation" ;
+    pred:summary "investor in the Fund"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-village-media> a pred:Organisation ;
+    rdfs:label "Village Media"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/village-media> ;
+    pred:kind "organisation" ;
+    pred:summary "Canadian operator expanding into US markets with Knight backing"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Use investment tools such as loans and equity alongside grants"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Use investment tools such as loans and equity alongside grants."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Coordinate funders and investors around shared vehicles"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Coordinate funders and investors around shared vehicles."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Reinvest returns into more news organisations and support transitions to local ownership"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Reinvest returns into more news organisations and support transitions to local ownership."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-indiegraf> a pred:Organisation ;
+    rdfs:label "Indiegraf"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/indiegraf> ;
+    pred:kind "organisation" ;
+    pred:summary "local news operating system provider seeded by impact investment"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-social-finance> a pred:Organisation ;
+    rdfs:label "Social Finance"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/social-finance> ;
+    pred:kind "organisation" ;
+    pred:summary "manages the Fund"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#prediction-1> a pred:Prediction ;
+    rdfs:label "Momentum behind new financial tools for local news will grow over the coming year"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Momentum behind new financial tools for local news will grow over the coming year."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#prediction-2> a pred:Prediction ;
+    rdfs:label "The narrative around local news will begin shifting from rescue case to investment…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "The narrative around local news will begin shifting from rescue case to investment opportunity."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#prediction-3> a pred:Prediction ;
+    rdfs:label "Village Media will launch digital news sites in 15 US markets across three states "@en ;
+    pred:kind "prediction" ;
+    pred:summary "Village Media will launch digital news sites in 15 US markets across three states  (checkable)."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-knight-foundation> a pred:Organisation ;
+    rdfs:label "Knight Foundation"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/knight-foundation> ;
+    pred:kind "organisation" ;
+    pred:summary "author's organisation; expanding from grants into loans and equity"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim> a pred:Claim ;
+    rdfs:label "Local news is widely seen as a poor investment after decades of decline, leaving outlets…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-indiegraf>,
+        <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-knight-foundation>,
+        <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-local-news-impact-investment-fund>,
+        <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-macarthur-foundation>,
+        <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-press-forward>,
+        <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-social-finance>,
+        <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-village-media> ;
+    pred:kind "claim" ;
+    pred:summary "Local news is widely seen as a poor investment after decades of decline, leaving outlets with few ways to raise growth capital. Nash argues that impact investment tools beyond grants, such as Knight's forgivable loan to Indiegraf, its stake in Village Media and the Local News Impact Investment Fund, are beginning to reframe local news as worth investing in, with returns recycled into more newsrooms."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#prediction-3> .
+

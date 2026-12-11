@@ -1,0 +1,266 @@
+{
+  "id": "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter",
+  "kind": "prediction",
+  "title": "Journalists team up with responsible AI talent to co-author AI's next chapter",
+  "source_url": "https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Journalists team up with responsible AI talent to co-author AI's next chapter",
+      "kind": "piece",
+      "summary": "Kolawole predicts that by December 2027 former journalists will partner with laid-off responsible AI engineers to found a new wave of user-centred AI companies focused on safety, usefulness, user control and sustainable profit. Both newsrooms and tech firms are shedding trust experts, and pairing journalists' content trust skills with engineers' product trust skills creates value, though funding will be hard. Quote: \"An unaffordable luxury in one segment of an industry spells opportunity in another.\""
+    },
+    {
+      "id": "person:emi-kolawole",
+      "label": "Emi Kolawole",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Kolawole predicts that by December 2027 former journalists will partner with laid-off…",
+      "kind": "claim",
+      "summary": "Kolawole predicts that by December 2027 former journalists will partner with laid-off responsible AI engineers to found a new wave of user-centred AI companies focused on safety, usefulness, user control and sustainable profit. Both newsrooms and tech firms are shedding trust experts, and pairing journalists' content trust skills with engineers' product trust skills creates value, though funding will be hard."
+    },
+    {
+      "id": "claim-1",
+      "label": "Newsrooms and tech companies are both cutting experts, including newsroom staff and trust…",
+      "kind": "claim",
+      "summary": "Newsrooms and tech companies are both cutting experts, including newsroom staff and trust and safety teams."
+    },
+    {
+      "id": "claim-2",
+      "label": "Responsible AI specialists build trust into products while journalists build trust into…",
+      "kind": "claim",
+      "summary": "Responsible AI specialists build trust into products while journalists build trust into content."
+    },
+    {
+      "id": "claim-3",
+      "label": "Technical founders should see journalists as cofounders, not just communications hires",
+      "kind": "claim",
+      "summary": "Technical founders should see journalists as cofounders, not just communications hires."
+    },
+    {
+      "id": "claim-4",
+      "label": "With LLMs handling routine coding and reporting, pairing narrative and ethical expertise…",
+      "kind": "claim",
+      "summary": "With LLMs handling routine coding and reporting, pairing narrative and ethical expertise may matter more than traditional skills."
+    },
+    {
+      "id": "claim-5",
+      "label": "Venture finance may not suit these companies, though they can still be sustainable",
+      "kind": "claim",
+      "summary": "Venture finance may not suit these companies, though they can still be sustainable."
+    },
+    {
+      "id": "org-sublimate",
+      "label": "Sublimate",
+      "kind": "organisation",
+      "summary": "Author's company, aiming to reduce deepfakes and slop."
+    },
+    {
+      "id": "org-washington-post",
+      "label": "The Washington Post",
+      "kind": "organisation",
+      "summary": "Author's former employer; cut about a third of staff in 2026."
+    },
+    {
+      "id": "org-meta-amazon-alphabet",
+      "label": "Meta, Amazon, Alphabet",
+      "kind": "organisation",
+      "summary": "Cut trust and safety teams in 2023."
+    },
+    {
+      "id": "org-anthropic",
+      "label": "Anthropic",
+      "kind": "organisation",
+      "summary": "Cofounder Jack Clark cited as having a journalism background."
+    },
+    {
+      "id": "org-forum-ai",
+      "label": "Forum AI",
+      "kind": "organisation",
+      "summary": "Cofounded by Campbell Brown and Robbie Goldfarb to tackle AI model bias; example of the trend."
+    },
+    {
+      "id": "org-your-assignment-desk",
+      "label": "Your Assignment Desk",
+      "kind": "organisation",
+      "summary": "Founded by journalist Eli Rosenberg without a technical cofounder."
+    },
+    {
+      "id": "org-bureau-of-investigative-journalism",
+      "label": "The Bureau of Investigative Journalism",
+      "kind": "organisation",
+      "summary": "Published an anonymous AI leader's warning that safety is no longer taken seriously."
+    },
+    {
+      "id": "prediction-1",
+      "label": "By December 2027, former journalists and responsible AI engineers will co-found a new…",
+      "kind": "prediction",
+      "summary": "By December 2027, former journalists and responsible AI engineers will co-found a new wave of user-centred AI companies."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Three to five announced partnerships between notable journalists and former big-tech…",
+      "kind": "prediction",
+      "summary": "Three to five announced partnerships between notable journalists and former big-tech responsible AI specialists will appear within a year  (checkable)."
+    },
+    {
+      "id": "evidence-1",
+      "label": "roughly a third",
+      "kind": "evidence",
+      "summary": "Share of staff The Washington Post cut in early 2026. Source: NPR, as cited by Emi Kolawole."
+    },
+    {
+      "id": "evidence-2",
+      "label": "2023",
+      "kind": "evidence",
+      "summary": "Year Meta, Amazon and Alphabet cut trust and safety teams. Source: CNBC, as cited by Emi Kolawole."
+    },
+    {
+      "id": "evidence-3",
+      "label": "seven",
+      "kind": "evidence",
+      "summary": "Number of Anthropic cofounders, one with a journalism background. Source: Anthropic leadership page, as cited by Emi Kolawole."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:emi-kolawole",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-sublimate",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-washington-post",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-meta-amazon-alphabet",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-anthropic",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-forum-ai",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-your-assignment-desk",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-bureau-of-investigative-journalism",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-3",
+      "to": "org-anthropic",
+      "rel": "cites"
+    }
+  ]
+}

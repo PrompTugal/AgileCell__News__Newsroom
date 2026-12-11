@@ -1,0 +1,108 @@
+{
+  "slug": "newsrooms-bad-romance-with-prediction-markets",
+  "url": "https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/",
+  "author": {
+    "name": "Nik Usher",
+    "id": "nik-usher",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Nik Usher is an associate professor at the University of San Diego."
+  },
+  "headline": "Newsrooms' bad romance with prediction markets",
+  "thesis": "Usher argues that news organisations' 2026 partnerships with prediction markets such as Kalshi and Polymarket repeat a familiar pattern of courting tech firms for reach and revenue, then being discarded once those firms have gained legitimacy. The deals lend credibility to companies with questionable ties and practices while giving newsrooms modest income, and they risk eroding public trust further.",
+  "claims": [
+    "Prediction markets gained prominence in 2026 through deals with major outlets and the AP.",
+    "Newsrooms lend these companies legitimacy in exchange for limited revenue, as with earlier platform partnerships.",
+    "The markets have close ties to regulators and political figures, and insider advantage is hard to prevent.",
+    "Market promotion on social media can spread misinformation, and bets on deaths have occurred despite rules.",
+    "Adopting the industry term 'event contracts' obscures that people are gambling.",
+    "Treating market odds as public opinion is a logical error because the majority of people do not trade."
+  ],
+  "numbers": [
+    {
+      "value": "3000 BCE",
+      "measures": "approximate start of human sports betting",
+      "source": "Human Kinetics",
+      "source_url": "https://us.humankinetics.com/blogs/excerpt/a-brief-history-of-sports-betting",
+      "as_cited_by": "Nik Usher"
+    },
+    {
+      "value": "2024",
+      "measures": "year Polymarket founder's apartment was raided, with no charges",
+      "source": "Axios",
+      "source_url": "https://www.axios.com/2024/11/13/polymarket-fbi-shayne-coplan",
+      "as_cited_by": "Nik Usher"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Kalshi",
+      "kind": "organisation",
+      "said": "Prediction market partnered with CNN, CNBC and others and licensing AP election data; criticised for regulatory and political ties."
+    },
+    {
+      "name": "Polymarket",
+      "kind": "organisation",
+      "said": "Prediction market partnered with Dow Jones; linked to insider trading and misinformation concerns."
+    },
+    {
+      "name": "Associated Press",
+      "kind": "organisation",
+      "said": "Licensed election data to Kalshi."
+    },
+    {
+      "name": "CNN, CNBC, Dow Jones, Fox, CBS",
+      "kind": "organisation",
+      "said": "News organisations with 2026 prediction market deals."
+    },
+    {
+      "name": "CFTC",
+      "kind": "organisation",
+      "said": "Regulator described as too close to prediction markets."
+    },
+    {
+      "name": "Founders Fund",
+      "kind": "organisation",
+      "said": "Backed Polymarket's election betting."
+    }
+  ],
+  "quote": "People lie with money all the time, and news organizations should stop being duped.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Avoid or exit partnerships with prediction markets.",
+    "Do not adopt the industry's 'event contracts' language; call it gambling.",
+    "Do not present market odds as a measure of public opinion."
+  ],
+  "predictions": [
+    {
+      "text": "The relationship between newsrooms and prediction markets will sour in 2027.",
+      "checkable": false
+    },
+    {
+      "text": "Prediction markets will become independent of news partners once their legitimacy is established.",
+      "checkable": false
+    },
+    {
+      "text": "These partnerships will further erode public trust in the media.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "platforms",
+    "funding-business-model",
+    "provenance-trust",
+    "policy-politics"
+  ],
+  "themes": [
+    "business-models",
+    "provenance-and-proof-of-human"
+  ],
+  "evidence_strength": "opinion",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-bad-romance-with-prediction-markets.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

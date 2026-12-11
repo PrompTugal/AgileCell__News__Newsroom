@@ -1,20 +1,160 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://promptugal.news/id/pred/piece/tbc-kelly-nelson#piece> a pred:Piece ;
-    rdfs:label "Liz Kelly Nelson: prediction for 2027"@en ;
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#evidence-1> a pred:Evidence ;
+    rdfs:label "more than half"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-pew-research-center> ;
+    pred:kind "evidence" ;
+    pred:summary "US adults who get news from social media at least sometimes, as of 2026. Source: Pew Research Center, as cited by Liz Kelly Nelson."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim> .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#evidence-2> a pred:Evidence ;
+    rdfs:label "six months"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-democratic-national-committee> ;
+    pred:kind "evidence" ;
+    pred:summary "Time until the first planned DNC 2028 debates in June and July. Source: Democratic National Committee, as cited by Liz Kelly Nelson."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim> .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> a pred:Piece ;
+    rdfs:label "Everyone will try to credential news creators in 2027. Nobody should."@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/liz-kelly-nelson> ;
     pred:kind "piece" ;
-    pred:states <https://promptugal.news/id/pred/piece/tbc-kelly-nelson#claim> ;
-    pred:summary "Liz Kelly Nelson: prediction for 2027"@en .
+    pred:states <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim>,
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim-1>,
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim-2>,
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim-3>,
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim-4>,
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim-5>,
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#recommendation-4>,
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#recommendation-5> ;
+    pred:summary "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. She argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges. Quote: \"Bias is allowed, but hiding it is not.\""@en .
 
 <https://promptugal.news/id/pred/person/liz-kelly-nelson> a pred:Person ;
     rdfs:label "Liz Kelly Nelson"@en ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
-<https://promptugal.news/id/pred/piece/tbc-kelly-nelson#claim> a pred:Claim ;
-    rdfs:label "Liz Kelly Nelson: prediction for 2027"@en ;
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim-1> a pred:Claim ;
+    rdfs:label "The real question is who decides whether someone produces credible information, not who…"@en ;
     pred:kind "claim" ;
-    pred:summary "Thesis not yet recorded; headline: Liz Kelly Nelson: prediction for 2027"@en .
+    pred:summary "The real question is who decides whether someone produces credible information, not who counts as a journalist."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim> .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim-2> a pred:Claim ;
+    rdfs:label "The DNC's plan to include creators in 2028 debates forces the issue"@en ;
+    pred:kind "claim" ;
+    pred:summary "The DNC's plan to include creators in 2028 debates forces the issue."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim> .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim-3> a pred:Claim ;
+    rdfs:label "The 'not original reporting' objection is weak since columnists also interpret others'…"@en ;
+    pred:kind "claim" ;
+    pred:summary "The 'not original reporting' objection is weak since columnists also interpret others' work."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim> .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim-4> a pred:Claim ;
+    rdfs:label "Governments, parties, platforms and the journalism industry are all unsuitable…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Governments, parties, platforms and the journalism industry are all unsuitable credentialers."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim> .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim-5> a pred:Claim ;
+    rdfs:label "Credibility can be assessed through who pays, disclosed worldview, sourcing and…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Credibility can be assessed through who pays, disclosed worldview, sourcing and corrections practice."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim> .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-independent-journalism-atlas> a pred:Organisation ;
+    rdfs:label "Independent Journalism Atlas"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Co-founded by the author; resource on local news creators."@en .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-local-news-international> a pred:Organisation ;
+    rdfs:label "Local News International"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Cited as a model of visible corrections practice."@en .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-new-york-times> a pred:Organisation ;
+    rdfs:label "The New York Times"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Cited for Ezra Klein's columns and a report on ethics questions around a creator."@en .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-project-c> a pred:Organisation ;
+    rdfs:label "Project C"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Author's organisation; hosting an event on covering Washington in the creator era."@en .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-republican-national-committee> a pred:Organisation ;
+    rdfs:label "Republican National Committee"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Named as a body that should not decide credibility."@en .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Stop dismissing creators' work"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Stop dismissing creators' work."@en .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Disclose funding and bias openly"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Disclose funding and bias openly."@en .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Explain sourcing, including anonymous sources"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Explain sourcing, including anonymous sources."@en .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Maintain a visible corrections practice"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Maintain a visible corrections practice."@en .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#recommendation-5> a pred:Recommendation ;
+    rdfs:label "Use the four filters as guideposts, not credentials"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Use the four filters as guideposts, not credentials."@en .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-democratic-national-committee> a pred:Organisation ;
+    rdfs:label "Democratic National Committee"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Plans to incorporate creators and influencers in 2028 debates; urged to set out its selection method."@en .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-pew-research-center> a pred:Organisation ;
+    rdfs:label "Pew Research Center"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Source of social media news use figure."@en .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#prediction-1> a pred:Prediction ;
+    rdfs:label "Multiple entities will try to credential news creators in 2027"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Multiple entities will try to credential news creators in 2027."@en .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#prediction-2> a pred:Prediction ;
+    rdfs:label "The DNC will need to decide how it selects creators for its 2028 debates "@en ;
+    pred:kind "prediction" ;
+    pred:summary "The DNC will need to decide how it selects creators for its 2028 debates  (checkable)."@en .
+
+<https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim> a pred:Claim ;
+    rdfs:label "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-democratic-national-committee>,
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-independent-journalism-atlas>,
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-local-news-international>,
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-new-york-times>,
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-pew-research-center>,
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-project-c>,
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-republican-national-committee> ;
+    pred:kind "claim" ;
+    pred:summary "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. She argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#prediction-2> .
 

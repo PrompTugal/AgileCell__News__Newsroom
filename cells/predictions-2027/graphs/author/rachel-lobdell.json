@@ -2,14 +2,14 @@
   "id": "rachel-lobdell",
   "kind": "author",
   "title": "Rachel Lobdell: predictions for 2027",
-  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "source_url": "https://www.niemanlab.org/2026/12/transparency-goes-mainstream/",
+  "built_from": "extracted",
   "nodes": [
     {
-      "id": "tbc-lobdell/piece",
-      "label": "Rachel Lobdell: prediction for 2027",
+      "id": "transparency-goes-mainstream/piece",
+      "label": "Transparency goes mainstream",
       "kind": "piece",
-      "summary": "Rachel Lobdell: prediction for 2027"
+      "summary": "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. She sees creator standards moving from neutrality towards transparency about bias. Quote: \"Creators have an audience that decides, post by post, whether to keep believing them.\""
     },
     {
       "id": "person:rachel-lobdell",
@@ -18,22 +18,188 @@
       "summary": "Author of the piece."
     },
     {
-      "id": "tbc-lobdell/claim",
-      "label": "Rachel Lobdell: prediction for 2027",
+      "id": "transparency-goes-mainstream/claim",
+      "label": "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from…",
       "kind": "claim",
-      "summary": "Thesis not yet recorded; headline: Rachel Lobdell: prediction for 2027"
+      "summary": "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. She sees creator standards moving from neutrality towards transparency about bias."
+    },
+    {
+      "id": "transparency-goes-mainstream/claim-1",
+      "label": "First-person storytelling works when it shows the work of judging what is true, not the…",
+      "kind": "claim",
+      "summary": "First-person storytelling works when it shows the work of judging what is true, not the maker's journey."
+    },
+    {
+      "id": "transparency-goes-mainstream/claim-2",
+      "label": "Trust depends on creators being open about how and why they made something",
+      "kind": "claim",
+      "summary": "Trust depends on creators being open about how and why they made something."
+    },
+    {
+      "id": "transparency-goes-mainstream/claim-3",
+      "label": "Creators make news relevant by using references their audience recognises and being…",
+      "kind": "claim",
+      "summary": "Creators make news relevant by using references their audience recognises and being honest about who 'we' means."
+    },
+    {
+      "id": "transparency-goes-mainstream/claim-4",
+      "label": "Linking lived experience to reporting, as Las Vegas creator Stephanie Valdez does, helps…",
+      "kind": "claim",
+      "summary": "Linking lived experience to reporting, as Las Vegas creator Stephanie Valdez does, helps audiences connect."
+    },
+    {
+      "id": "transparency-goes-mainstream/claim-5",
+      "label": "Creator standards are shifting from neutrality to transparency about bias, sourcing and…",
+      "kind": "claim",
+      "summary": "Creator standards are shifting from neutrality to transparency about bias, sourcing and whose voices are amplified."
+    },
+    {
+      "id": "transparency-goes-mainstream/org-news-creator-corps",
+      "label": "News Creator Corps",
+      "kind": "organisation",
+      "summary": "Author's organisation, whose observations of creators inform the piece."
+    },
+    {
+      "id": "transparency-goes-mainstream/org-instagram",
+      "label": "Instagram",
+      "kind": "organisation",
+      "summary": "Platform where users scroll and must judge what is real."
+    },
+    {
+      "id": "transparency-goes-mainstream/prediction-1",
+      "label": "Transparency about bias and sourcing will become a mainstream standard for news creators",
+      "kind": "prediction",
+      "summary": "Transparency about bias and sourcing will become a mainstream standard for news creators."
+    },
+    {
+      "id": "transparency-goes-mainstream/recommendation-1",
+      "label": "Explain how a story originated and why sources are trusted",
+      "kind": "recommendation",
+      "summary": "Explain how a story originated and why sources are trusted."
+    },
+    {
+      "id": "transparency-goes-mainstream/recommendation-2",
+      "label": "Disclose whose perspectives are being amplified and who the audience is",
+      "kind": "recommendation",
+      "summary": "Disclose whose perspectives are being amplified and who the audience is."
+    },
+    {
+      "id": "transparency-goes-mainstream/recommendation-3",
+      "label": "State the basis of knowledge, whether expertise or lived experience",
+      "kind": "recommendation",
+      "summary": "State the basis of knowledge, whether expertise or lived experience."
     }
   ],
   "edges": [
     {
-      "from": "tbc-lobdell/piece",
+      "from": "transparency-goes-mainstream/piece",
       "to": "person:rachel-lobdell",
       "rel": "authored-by"
     },
     {
-      "from": "tbc-lobdell/piece",
-      "to": "tbc-lobdell/claim",
+      "from": "transparency-goes-mainstream/piece",
+      "to": "transparency-goes-mainstream/claim",
       "rel": "states"
+    },
+    {
+      "from": "transparency-goes-mainstream/piece",
+      "to": "transparency-goes-mainstream/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "transparency-goes-mainstream/claim-1",
+      "to": "transparency-goes-mainstream/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "transparency-goes-mainstream/piece",
+      "to": "transparency-goes-mainstream/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "transparency-goes-mainstream/claim-2",
+      "to": "transparency-goes-mainstream/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "transparency-goes-mainstream/piece",
+      "to": "transparency-goes-mainstream/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "transparency-goes-mainstream/claim-3",
+      "to": "transparency-goes-mainstream/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "transparency-goes-mainstream/piece",
+      "to": "transparency-goes-mainstream/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "transparency-goes-mainstream/claim-4",
+      "to": "transparency-goes-mainstream/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "transparency-goes-mainstream/piece",
+      "to": "transparency-goes-mainstream/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "transparency-goes-mainstream/claim-5",
+      "to": "transparency-goes-mainstream/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "transparency-goes-mainstream/claim",
+      "to": "transparency-goes-mainstream/org-news-creator-corps",
+      "rel": "cites"
+    },
+    {
+      "from": "transparency-goes-mainstream/claim",
+      "to": "transparency-goes-mainstream/org-instagram",
+      "rel": "cites"
+    },
+    {
+      "from": "transparency-goes-mainstream/piece",
+      "to": "transparency-goes-mainstream/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "transparency-goes-mainstream/claim",
+      "to": "transparency-goes-mainstream/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "transparency-goes-mainstream/piece",
+      "to": "transparency-goes-mainstream/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "transparency-goes-mainstream/recommendation-1",
+      "to": "transparency-goes-mainstream/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "transparency-goes-mainstream/piece",
+      "to": "transparency-goes-mainstream/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "transparency-goes-mainstream/recommendation-2",
+      "to": "transparency-goes-mainstream/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "transparency-goes-mainstream/piece",
+      "to": "transparency-goes-mainstream/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "transparency-goes-mainstream/recommendation-3",
+      "to": "transparency-goes-mainstream/claim",
+      "rel": "answers"
     }
   ]
 }

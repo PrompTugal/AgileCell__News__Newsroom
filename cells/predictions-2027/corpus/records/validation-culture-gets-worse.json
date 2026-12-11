@@ -1,0 +1,66 @@
+{
+  "slug": "validation-culture-gets-worse",
+  "url": "https://www.niemanlab.org/2026/12/validation-culture-gets-worse/",
+  "author": {
+    "name": "Jon Ralston",
+    "id": "jon-ralston",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Jon Ralston is founder and CEO of the nonprofit site The Nevada Independent."
+  },
+  "headline": "Validation culture gets worse",
+  "thesis": "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. He predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans.",
+  "claims": [
+    "Nearly anyone online can claim to be a journalist.",
+    "Distinguishing fact from fabricated or slanted content is getting harder.",
+    "Algorithms feed people what they want rather than what they need.",
+    "News organisations should help readers make sense of a chaotic world."
+  ],
+  "numbers": [],
+  "entities": [
+    {
+      "name": "The Nevada Independent",
+      "kind": "organisation",
+      "said": "Author's nonprofit outlet, which aims to help readers make sense of a chaotic world."
+    }
+  ],
+  "quote": "Anyone with an IP address these days can claim to be a journalist.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Demonstrate adaptability.",
+    "Find new ways to connect with readers and viewers.",
+    "Use social platforms while keeping journalistic principles.",
+    "Confront poseurs and charlatans harming the industry."
+  ],
+  "predictions": [
+    {
+      "text": "Partisan sites posing as news and using AI to manipulate will multiply.",
+      "checkable": false
+    },
+    {
+      "text": "Validation culture, consuming only bias-confirming content, will worsen.",
+      "checkable": false
+    },
+    {
+      "text": "Newsrooms will face more competing inputs, especially as young people turn to social media.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "provenance-trust",
+    "platforms",
+    "audience",
+    "policy-politics"
+  ],
+  "themes": [
+    "provenance-and-proof-of-human"
+  ],
+  "evidence_strength": "opinion",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/validation-culture-gets-worse.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

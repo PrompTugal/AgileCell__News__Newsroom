@@ -1,0 +1,111 @@
+{
+  "slug": "journalism-will-confront-its-crisis-of-imagination",
+  "url": "https://www.niemanlab.org/2026/12/journalism-will-confront-its-crisis-of-imagination/",
+  "author": {
+    "name": "Lilly Workneh",
+    "id": "lilly-workneh",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "founder and chief storyteller at Abeba Media"
+  },
+  "headline": "Journalism will confront its crisis of imagination",
+  "thesis": "Workneh argues that rising news avoidance is partly self-inflicted: a crisis-driven, negative news agenda leaves people discouraged and powerless. She predicts newsrooms will rethink where they direct editorial attention, giving more weight to responses to problems and the conditions for progress, especially as AI makes editorial judgment journalism's core value.",
+  "claims": [
+    "Industry focus on AI and algorithms obscures how editorial choices themselves drive audiences away.",
+    "News avoidance has risen sharply and interest in news has fallen.",
+    "Negative effect on mood is the leading reason for avoiding news, and many avoiders feel they can do nothing with it.",
+    "The if-it-bleeds-it-leads model and reactive news cycle have alienated audiences.",
+    "As AI makes information easier to access, editorial judgment becomes more central to journalism's value."
+  ],
+  "numbers": [
+    {
+      "value": "42%",
+      "measures": "people across surveyed markets who sometimes or often avoid news",
+      "source": "Reuters Institute Digital News Report 2026",
+      "source_url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary",
+      "as_cited_by": "Lilly Workneh"
+    },
+    {
+      "value": "29%",
+      "measures": "news avoidance in 2017, comparison point",
+      "source": "Reuters Institute Digital News Report 2026",
+      "source_url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary",
+      "as_cited_by": "Lilly Workneh"
+    },
+    {
+      "value": "13 percentage points",
+      "measures": "fall since 2021 in share with high interest in news",
+      "source": "Reuters Institute",
+      "source_url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary",
+      "as_cited_by": "Lilly Workneh"
+    },
+    {
+      "value": "one in five",
+      "measures": "news avoiders who said they could do nothing with the information",
+      "source": "Reuters Institute Digital News Report 2025",
+      "source_url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary",
+      "as_cited_by": "Lilly Workneh"
+    },
+    {
+      "value": "17,000+ stories from 2,200 outlets",
+      "measures": "contents of the Solutions Story Tracker",
+      "source": "Solutions Journalism Network",
+      "source_url": "https://storytracker.solutionsjournalism.org/",
+      "as_cited_by": "Lilly Workneh"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Abeba Media",
+      "kind": "organisation",
+      "said": "author's company"
+    },
+    {
+      "name": "Reuters Institute",
+      "kind": "organisation",
+      "said": "source of news avoidance and interest data"
+    },
+    {
+      "name": "Solutions Journalism Network",
+      "kind": "organisation",
+      "said": "praised for treating responses to problems as newsworthy; runs the Solutions Story Tracker"
+    }
+  ],
+  "quote": "So what if journalism’s crisis of audience engagement is, in part, a crisis of our own editorial imagination?",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Shift attention towards responses to problems and bolder visions of how society could work.",
+    "Learn from creators how to keep audiences engaged with relevance but without overwhelm.",
+    "Question narratives treated as inevitable and be deliberate about how coverage shapes mental models."
+  ],
+  "predictions": [
+    {
+      "text": "News organisations will reconsider where they direct editorial attention in 2027.",
+      "checkable": false
+    },
+    {
+      "text": "Investigating the conditions that make progress possible will gain appreciation.",
+      "checkable": false
+    },
+    {
+      "text": "Editorial judgment will become more important as AI makes information more accessible.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "audience",
+    "creators",
+    "ai-in-newsroom"
+  ],
+  "themes": [
+    "the-rest"
+  ],
+  "evidence_strength": "data",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/journalism-will-confront-its-crisis-of-imagination.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

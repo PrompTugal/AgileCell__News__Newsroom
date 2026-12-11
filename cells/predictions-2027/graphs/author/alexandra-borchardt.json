@@ -3,13 +3,13 @@
   "kind": "author",
   "title": "Alexandra Borchardt: predictions for 2027",
   "source_url": "https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "cooperation-is-the-new-competition/piece",
-      "label": "Alexandra Borchardt: prediction for 2027",
+      "label": "Cooperation is the new competition",
       "kind": "piece",
-      "summary": "Publishers will cooperate rather than compete, pooling data, because AI agents need journalism that machines can read. Quote: \"connection will likely be the new reach\""
+      "summary": "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish. Quote: \"In the AI age, connection will likely be the new reach.\""
     },
     {
       "id": "person:alexandra-borchardt",
@@ -19,21 +19,153 @@
     },
     {
       "id": "cooperation-is-the-new-competition/claim",
-      "label": "Publishers will cooperate rather than compete, pooling data, because AI agents need…",
+      "label": "Borchardt argues that political, technological and capability pressures are making it…",
       "kind": "claim",
-      "summary": "Publishers will cooperate rather than compete, pooling data, because AI agents need journalism that machines can read."
+      "summary": "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/claim-1",
+      "label": "Protests in Prague, Bern and Istanbul show renewed solidarity around journalism",
+      "kind": "claim",
+      "summary": "Protests in Prague, Bern and Istanbul show renewed solidarity around journalism."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/claim-2",
+      "label": "Press freedom is at a low and populism rising, yet startups often grow under such…",
+      "kind": "claim",
+      "summary": "Press freedom is at a low and populism rising, yet startups often grow under such pressure."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/claim-3",
+      "label": "Tech companies use copyrighted work and strike deals only with large publishers…",
+      "kind": "claim",
+      "summary": "Tech companies use copyrighted work and strike deals only with large publishers, prompting unusual coalitions such as the News Integrity Initiative and SPUR."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/claim-4",
+      "label": "AI agents require machine-readable journalism and stronger human skills, which publishers…",
+      "kind": "claim",
+      "summary": "AI agents require machine-readable journalism and stronger human skills, which publishers cannot afford to build alone."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/claim-5",
+      "label": "Shared initiatives such as DRIVE, Nordic AI Journalism and We.Publish are emerging",
+      "kind": "claim",
+      "summary": "Shared initiatives such as DRIVE, Nordic AI Journalism and We.Publish are emerging."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/org-reporters-without-borders",
+      "label": "Reporters Without Borders",
+      "kind": "organisation",
+      "summary": "Found press freedom at a 25-year low."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/org-wan-ifra-and-ebu",
+      "label": "WAN-IFRA and EBU",
+      "kind": "organisation",
+      "summary": "Partnered on the News Integrity Initiative to press demands on AI companies."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/org-spur-coalition",
+      "label": "SPUR coalition",
+      "kind": "organisation",
+      "summary": "Coalition formed in 2026 by media companies to press their interests in the AI economy."
     },
     {
       "id": "cooperation-is-the-new-competition/org-drive",
       "label": "DRIVE",
       "kind": "organisation",
-      "summary": "a pool of German regional publishers sharing data"
+      "summary": "German regional publishers pooling data and insights."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/org-nordic-ai-journalism",
+      "label": "Nordic AI Journalism",
+      "kind": "organisation",
+      "summary": "Network building knowledge on AI in newsrooms."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/org-we-publish",
+      "label": "We.Publish",
+      "kind": "organisation",
+      "summary": "Swiss foundation-backed initiative around content management systems."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/org-capital-stacks-of-journalism-study",
+      "label": "Capital Stacks of Journalism study",
+      "kind": "organisation",
+      "summary": "Predicted a threat model of media investment would spread."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/prediction-1",
+      "label": "Connection will become the new reach in the AI age",
+      "kind": "prediction",
+      "summary": "Connection will become the new reach in the AI age."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/prediction-2",
+      "label": "More media companies will seek allies among the public, investors and former competitors",
+      "kind": "prediction",
+      "summary": "More media companies will seek allies among the public, investors and former competitors."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/prediction-3",
+      "label": "Many more organisations will join coalitions such as SPUR ",
+      "kind": "prediction",
+      "summary": "Many more organisations will join coalitions such as SPUR  (checkable)."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/prediction-4",
+      "label": "Winner-take-all dynamics will persist in English-language media",
+      "kind": "prediction",
+      "summary": "Winner-take-all dynamics will persist in English-language media."
     },
     {
       "id": "cooperation-is-the-new-competition/evidence-1",
-      "label": "~30",
+      "label": "hundreds of thousands",
       "kind": "evidence",
-      "summary": "German regional publishers pooling data in DRIVE. Source: not named in the digest, as cited by Alexandra Borchardt."
+      "summary": "Protesters in Prague against Czech public media reform. Source: author, unsourced."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/evidence-2",
+      "label": "thousands",
+      "kind": "evidence",
+      "summary": "Marchers in Istanbul for press freedom. Source: author, unsourced."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/evidence-3",
+      "label": "25-year low",
+      "kind": "evidence",
+      "summary": "Global press freedom in 2026. Source: Reporters Without Borders, as cited by Alexandra Borchardt."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/evidence-4",
+      "label": "about 30",
+      "kind": "evidence",
+      "summary": "Regional publishers in Germany's DRIVE data-pooling initiative. Source: author, unsourced."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/recommendation-1",
+      "label": "Build alliances with the public and investors",
+      "kind": "recommendation",
+      "summary": "Build alliances with the public and investors."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/recommendation-2",
+      "label": "Join or form collective efforts on AI policy",
+      "kind": "recommendation",
+      "summary": "Join or form collective efforts on AI policy."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/recommendation-3",
+      "label": "Share technology and training capacity rather than duplicating it",
+      "kind": "recommendation",
+      "summary": "Share technology and training capacity rather than duplicating it."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/recommendation-4",
+      "label": "Develop human-to-human skills alongside machine-readable content",
+      "kind": "recommendation",
+      "summary": "Develop human-to-human skills alongside machine-readable content."
     }
   ],
   "edges": [
@@ -48,14 +180,194 @@
       "rel": "states"
     },
     {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "cooperation-is-the-new-competition/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/claim-1",
+      "to": "cooperation-is-the-new-competition/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "cooperation-is-the-new-competition/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/claim-2",
+      "to": "cooperation-is-the-new-competition/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "cooperation-is-the-new-competition/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/claim-3",
+      "to": "cooperation-is-the-new-competition/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "cooperation-is-the-new-competition/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/claim-4",
+      "to": "cooperation-is-the-new-competition/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "cooperation-is-the-new-competition/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/claim-5",
+      "to": "cooperation-is-the-new-competition/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/claim",
+      "to": "cooperation-is-the-new-competition/org-reporters-without-borders",
+      "rel": "cites"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/claim",
+      "to": "cooperation-is-the-new-competition/org-wan-ifra-and-ebu",
+      "rel": "cites"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/claim",
+      "to": "cooperation-is-the-new-competition/org-spur-coalition",
+      "rel": "cites"
+    },
+    {
       "from": "cooperation-is-the-new-competition/claim",
       "to": "cooperation-is-the-new-competition/org-drive",
       "rel": "cites"
     },
     {
+      "from": "cooperation-is-the-new-competition/claim",
+      "to": "cooperation-is-the-new-competition/org-nordic-ai-journalism",
+      "rel": "cites"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/claim",
+      "to": "cooperation-is-the-new-competition/org-we-publish",
+      "rel": "cites"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/claim",
+      "to": "cooperation-is-the-new-competition/org-capital-stacks-of-journalism-study",
+      "rel": "cites"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "cooperation-is-the-new-competition/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/claim",
+      "to": "cooperation-is-the-new-competition/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "cooperation-is-the-new-competition/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/claim",
+      "to": "cooperation-is-the-new-competition/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "cooperation-is-the-new-competition/prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/claim",
+      "to": "cooperation-is-the-new-competition/prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "cooperation-is-the-new-competition/prediction-4",
+      "rel": "states"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/claim",
+      "to": "cooperation-is-the-new-competition/prediction-4",
+      "rel": "supports"
+    },
+    {
       "from": "cooperation-is-the-new-competition/evidence-1",
       "to": "cooperation-is-the-new-competition/claim",
       "rel": "supports"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/evidence-2",
+      "to": "cooperation-is-the-new-competition/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/evidence-3",
+      "to": "cooperation-is-the-new-competition/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/evidence-3",
+      "to": "cooperation-is-the-new-competition/org-reporters-without-borders",
+      "rel": "cites"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/evidence-4",
+      "to": "cooperation-is-the-new-competition/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "cooperation-is-the-new-competition/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/recommendation-1",
+      "to": "cooperation-is-the-new-competition/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "cooperation-is-the-new-competition/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/recommendation-2",
+      "to": "cooperation-is-the-new-competition/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "cooperation-is-the-new-competition/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/recommendation-3",
+      "to": "cooperation-is-the-new-competition/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "cooperation-is-the-new-competition/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/recommendation-4",
+      "to": "cooperation-is-the-new-competition/claim",
+      "rel": "answers"
     }
   ]
 }

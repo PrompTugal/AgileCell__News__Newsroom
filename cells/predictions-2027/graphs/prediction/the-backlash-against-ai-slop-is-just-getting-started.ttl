@@ -1,0 +1,114 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> a pred:Piece ;
+    rdfs:label "The backlash against AI slop is just getting started"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/melanie-c-green> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim>,
+        <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim-1>,
+        <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim-2>,
+        <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim-3>,
+        <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim-4>,
+        <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#recommendation-3> ;
+    pred:summary "Green makes two predictions: public backlash against low-quality AI content will persist even as the technology improves, creating demand for authentic, community-building local journalism; and journalism, higher education and funders will form new partnerships supporting local reporting and young people. Both rest on people's enduring need for human connection and meaning. Quote: \"Even amid the tidal wave of AI-generated content, people still value the human element.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/> .
+
+<https://promptugal.news/id/pred/person/melanie-c-green> a pred:Person ;
+    rdfs:label "Melanie C. Green"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim-1> a pred:Claim ;
+    rdfs:label "Tech companies push AI into products regardless of user demand"@en ;
+    pred:kind "claim" ;
+    pred:summary "Tech companies push AI into products regardless of user demand."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim-2> a pred:Claim ;
+    rdfs:label "People still value the human element amid AI-generated content"@en ;
+    pred:kind "claim" ;
+    pred:summary "People still value the human element amid AI-generated content."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim-3> a pred:Claim ;
+    rdfs:label "Universities and others are challenging tech companies' control of AI and building…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Universities and others are challenging tech companies' control of AI and building misinformation detection tools."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim-4> a pred:Claim ;
+    rdfs:label "Current college and newsroom partnerships depend on unpaid faculty effort and a few…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Current college and newsroom partnerships depend on unpaid faculty effort and a few dedicated individuals."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim> .
+
+<https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#org-congress> a pred:Organisation ;
+    rdfs:label "Congress"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/congress> ;
+    pred:kind "organisation" ;
+    pred:summary "Predicted to consider funding local journalism."@en .
+
+<https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#org-university-at-buffalo> a pred:Organisation ;
+    rdfs:label "University at Buffalo"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/university-at-buffalo> ;
+    pred:kind "organisation" ;
+    pred:summary "Author's institution; its Department of AI and Society studies AI's social effects."@en .
+
+<https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#org-wired> a pred:Organisation ;
+    rdfs:label "Wired"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/wired> ;
+    pred:kind "organisation" ;
+    pred:summary "Linked story on young people who do not think AI is cool."@en .
+
+<https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Local journalism should meet demand for authenticity by building community"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Local journalism should meet demand for authenticity by building community."@en .
+
+<https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Journalists should help shape debates over AI limits, including data centres"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Journalists should help shape debates over AI limits, including data centres."@en .
+
+<https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Rethink college and newsroom collaboration on a sustainable footing, including covering…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Rethink college and newsroom collaboration on a sustainable footing, including covering campus work."@en .
+
+<https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#prediction-1> a pred:Prediction ;
+    rdfs:label "Backlash against AI slop will continue even as AI improves"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Backlash against AI slop will continue even as AI improves."@en .
+
+<https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#prediction-2> a pred:Prediction ;
+    rdfs:label "The incoming Congress may fund local journalism as a public good, with states following "@en ;
+    pred:kind "prediction" ;
+    pred:summary "The incoming Congress may fund local journalism as a public good, with states following  (checkable)."@en .
+
+<https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#prediction-3> a pred:Prediction ;
+    rdfs:label "Journalism, higher education and funders will create new partnerships supporting local…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Journalism, higher education and funders will create new partnerships supporting local reporting."@en .
+
+<https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim> a pred:Claim ;
+    rdfs:label "Green makes two predictions: public backlash against low-quality AI content will persist…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#org-congress>,
+        <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#org-university-at-buffalo>,
+        <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#org-wired> ;
+    pred:kind "claim" ;
+    pred:summary "Green makes two predictions: public backlash against low-quality AI content will persist even as the technology improves, creating demand for authentic, community-building local journalism; and journalism, higher education and funders will form new partnerships supporting local reporting and young people. Both rest on people's enduring need for human connection and meaning."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#prediction-3> .
+

@@ -1,0 +1,88 @@
+{
+  "slug": "local-news-funding-builds-learning-in",
+  "url": "https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/",
+  "author": {
+    "name": "Joshua P. Darr",
+    "id": "joshua-p-darr",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Joshua P. Darr is director of Local NExT Lab and an associate professor in the Newhouse School of Public Communications at Syracuse University."
+  },
+  "headline": "Local news funding builds learning in",
+  "thesis": "Darr argues that local news produces wide civic benefits, from crowdfunding success to lower loneliness and fairer mortgage lending, that clicks and pageviews cannot capture. As funders and policymakers increasingly treat local news as civic infrastructure, they will want evidence of civic return. He urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms.",
+  "claims": [
+    "Research links stronger local news to outcomes such as crowdfunding success, reduced loneliness and more equitable lending.",
+    "Supporters increasingly frame local news as civic infrastructure.",
+    "Advertising metrics like pageviews fail to capture these wider benefits and will matter less.",
+    "Academic research gives newsrooms little practical guidance on demonstrating their contribution."
+  ],
+  "numbers": [],
+  "entities": [
+    {
+      "name": "Press Forward",
+      "kind": "organisation",
+      "said": "Its impact report calls local news essential civic infrastructure."
+    },
+    {
+      "name": "Knight Foundation",
+      "kind": "organisation",
+      "said": "Former president Alberto Ibargüen cited as framing journalism as civic infrastructure."
+    },
+    {
+      "name": "State of California",
+      "kind": "organisation",
+      "said": "A 2026 state law strengthening local journalism is cited as a model for statewide measurement."
+    },
+    {
+      "name": "Local News Research Hub",
+      "kind": "organisation",
+      "said": "Source of academic research on local news."
+    },
+    {
+      "name": "Local NExT Lab, Syracuse University",
+      "kind": "organisation",
+      "said": "Author's affiliations."
+    }
+  ],
+  "quote": "Randomization, when feasible, is the gold standard.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Plan and budget research design before distributing funds.",
+    "Use staggered rollouts and pre-specified comparison communities; randomise where feasible.",
+    "Use AI tools to collect, clean and structure data.",
+    "Borrow outcome measures from academic research.",
+    "Measure collectively across networks or via statewide policy such as California's 2026 law.",
+    "Have newsrooms report output metrics like volume of original local content and government coverage."
+  ],
+  "predictions": [
+    {
+      "text": "Researchers will start working out how to measure local news impact without burdening newsrooms.",
+      "checkable": false
+    },
+    {
+      "text": "Funders and policymakers will expect evidence of civic returns rather than anecdotes.",
+      "checkable": false
+    },
+    {
+      "text": "2027 offers an opportunity to build a realistic evaluation framework linking newsroom work to research.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "local-news",
+    "funding-business-model",
+    "data-and-archives",
+    "policy-politics"
+  ],
+  "themes": [
+    "business-models"
+  ],
+  "evidence_strength": "mixed",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/local-news-funding-builds-learning-in.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

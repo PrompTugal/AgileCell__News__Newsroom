@@ -5,36 +5,145 @@
     "name": "Duy Nguyen",
     "id": "duy-nguyen",
     "role": null,
-    "organisation": "NYT"
+    "organisation": null,
+    "role_as_stated": "editor for AI Science, a frontier research space inside The New York Times"
   },
-  "headline": null,
-  "thesis": "AI work in newsrooms is a team effort: the Epstein Files Engine involved hundreds of journalists and fed dozens of stories, and ProPublica has open-sourced tools.",
-  "numbers": [],
-  "entities": [
+  "headline": "AI isn't just a tool. It's a team sport.",
+  "thesis": "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice. Citing peers worldwide, he calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms.",
+  "claims": [
+    "The Times built AI search tools for the DOJ's Epstein release, and its main tool was a chatbot rather than a search engine.",
+    "A shared document of colleagues' questions became a hub that drove training and responsible use.",
+    "Newsrooms worldwide are building shared AI practice through prompt clinics, labs, open-source tools and community platforms.",
+    "Tech companies building AI have little incentive to produce information, accountability and connection, so journalism must.",
+    "Journalism needs to rethink how it serves AI platforms, as it once reinvented storytelling online."
+  ],
+  "numbers": [
     {
-      "name": "Epstein Files Engine",
-      "kind": "product",
-      "said": "used by hundreds of journalists for dozens of stories"
+      "value": "millions",
+      "measures": "Epstein files released by the DOJ on 30 January",
+      "source": "author, unsourced",
+      "source_url": null
     },
     {
-      "name": "ProPublica",
-      "kind": "organisation",
-      "said": "open-sourced its tools"
+      "value": "hundreds",
+      "measures": "Times journalists who used the Epstein Files Engine",
+      "source": "author, unsourced",
+      "source_url": null
+    },
+    {
+      "value": "dozens",
+      "measures": "stories supported by the Engine",
+      "source": "author, unsourced",
+      "source_url": null
+    },
+    {
+      "value": "1-million-character",
+      "measures": "limit reached by the shared question document in May",
+      "source": "author, unsourced",
+      "source_url": null
+    },
+    {
+      "value": "11",
+      "measures": "newsrooms sponsored by the Lenfest Institute to hire AI fellows in 2024",
+      "source": "Lenfest Institute",
+      "source_url": "https://www.lenfestinstitute.org/our-work/lenfest-ai-collaborative-and-fellowship-program/",
+      "as_cited_by": "Duy Nguyen"
+    },
+    {
+      "value": "15,000",
+      "measures": "public meeting observations summarised by City Bureau from its Documenters network",
+      "source": "City Bureau",
+      "source_url": "https://www.citybureau.org/notebook/2026/10/20/many-organizations-are-using-ai-coverage-in-place-of-people-we-built-something-for-the-people-showing-up",
+      "as_cited_by": "Duy Nguyen"
     }
   ],
-  "quote": null,
+  "entities": [
+    {
+      "name": "The New York Times",
+      "kind": "organisation",
+      "said": "built the Epstein Files Engine and AI News Labs"
+    },
+    {
+      "name": "US Department of Justice",
+      "kind": "organisation",
+      "said": "released the Epstein files"
+    },
+    {
+      "name": "Radio-Canada",
+      "kind": "organisation",
+      "said": "ran prompt clinics"
+    },
+    {
+      "name": "Aftonbladet",
+      "kind": "organisation",
+      "said": "set up a shared AI experimentation space"
+    },
+    {
+      "name": "Lenfest Institute and ProPublica",
+      "kind": "organisation",
+      "said": "AI fellows open-sourced a spreadsheet extension and tip analysis tool"
+    },
+    {
+      "name": "City Bureau",
+      "kind": "organisation",
+      "said": "builds resident briefings from Documenters observations"
+    },
+    {
+      "name": "Cofacts",
+      "kind": "organisation",
+      "said": "Taiwanese community fact-checking platform using AI to triage messages"
+    },
+    {
+      "name": "Rappler",
+      "kind": "organisation",
+      "said": "crowdsources tips on MUNI and serves reporting via its own chatbot"
+    },
+    {
+      "name": "Scroll.in",
+      "kind": "organisation",
+      "said": "rallying publishers around structured news for AI assistants"
+    },
+    {
+      "name": "Outlier Media",
+      "kind": "organisation",
+      "said": "founder quoted on journalism's core products"
+    }
+  ],
+  "quote": "AI can be a canvas for radical collaboration.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Create shared spaces for AI experimentation and training.",
+    "Run collaborative sessions such as prompt clinics.",
+    "Open-source useful tools.",
+    "Pursue radical collaboration across newsrooms and communities.",
+    "Adopt structured news approaches for AI assistants."
+  ],
+  "predictions": [
+    {
+      "text": "AI will become a place where teamwork happens and communities form.",
+      "checkable": false
+    },
+    {
+      "text": "Journalism will need radical collaborations in 2027 and to rethink how it supplies its products to AI.",
+      "checkable": false
+    }
+  ],
   "tags": [
-    "collaboration",
-    "open-source",
-    "investigations"
+    "ai-in-newsroom",
+    "builders",
+    "data-and-archives",
+    "ai-visibility"
   ],
   "themes": [
+    "ai-must-pay",
     "builders-and-open-models"
   ],
+  "evidence_strength": "mixed",
   "verification": {
-    "status": "unverified-digest",
-    "read_at": null,
+    "status": "extracted",
+    "read_at": "2026-12-11",
     "checked_at": null,
-    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell."
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/ai-isnt-just-a-tool-its-a-team-sport.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

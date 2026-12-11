@@ -1,39 +1,105 @@
 {
   "id": "reality-bites",
   "kind": "prediction",
-  "title": "Ole Reissmann: prediction for 2027",
+  "title": "Reality bites",
   "source_url": "https://www.niemanlab.org/2026/12/reality-bites/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "piece",
-      "label": "Ole Reissmann: prediction for 2027",
+      "label": "Reality bites",
       "kind": "piece",
-      "summary": "Personal agents will push explainers to people, so publishers need to get into the AI layer. Quote: \"AI layer\""
+      "summary": "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly. Quote: \"AI has become pretty good at some of the things journalists do.\""
     },
     {
-      "id": "person:ole-reissmann",
-      "label": "Ole Reissmann",
+      "id": "person:ole-reimann",
+      "label": "Ole Reißmann",
       "kind": "person",
-      "summary": "Spiegel"
+      "summary": "Author of the piece."
     },
     {
       "id": "claim",
-      "label": "Personal agents will push explainers to people, so publishers need to get into the AI…",
+      "label": "Newsrooms that think they have AI figured out with summary buttons and guidelines…",
       "kind": "claim",
-      "summary": "Personal agents will push explainers to people, so publishers need to get into the AI layer."
+      "summary": "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly."
     },
     {
-      "id": "org-spiegel",
-      "label": "Spiegel",
+      "id": "claim-1",
+      "label": "Many newsrooms complacently treat AI as limited text prediction with errors and weak…",
+      "kind": "claim",
+      "summary": "Many newsrooms complacently treat AI as limited text prediction with errors and weak style."
+    },
+    {
+      "id": "claim-2",
+      "label": "Recent models can build interactive news sites, visual explainers and data breakdowns…",
+      "kind": "claim",
+      "summary": "Recent models can build interactive news sites, visual explainers and data breakdowns from a single prompt, with sub-agents checking facts."
+    },
+    {
+      "id": "claim-3",
+      "label": "The output is not yet publishable as is, but capability is improving rapidly and work…",
+      "kind": "claim",
+      "summary": "The output is not yet publishable as is, but capability is improving rapidly and work that took teams days now takes minutes."
+    },
+    {
+      "id": "claim-4",
+      "label": "Knowledge of readers' questions and context now sits in the AI layer, not on publishers'…",
+      "kind": "claim",
+      "summary": "Knowledge of readers' questions and context now sits in the AI layer, not on publishers' homepages."
+    },
+    {
+      "id": "org-spiegel-group",
+      "label": "Spiegel Group",
       "kind": "organisation",
-      "summary": "The author's organisation, as stated on the page."
+      "summary": "author's employer"
+    },
+    {
+      "id": "org-thefuture",
+      "label": "THEFUTURE",
+      "kind": "organisation",
+      "summary": "author's newsletter"
+    },
+    {
+      "id": "prediction-1",
+      "label": "AI systems will proactively serve users rather than waiting for prompts",
+      "kind": "prediction",
+      "summary": "AI systems will proactively serve users rather than waiting for prompts."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Personal agents will deliver custom audio briefings and explainers based on information…",
+      "kind": "prediction",
+      "summary": "Personal agents will deliver custom audio briefings and explainers based on information users shared earlier."
+    },
+    {
+      "id": "prediction-3",
+      "label": "These outputs will not need to be flawless, only more useful than visiting a news site",
+      "kind": "prediction",
+      "summary": "These outputs will not need to be flawless, only more useful than visiting a news site."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Test the latest models on real journalistic tasks rather than relying on old assumptions",
+      "kind": "recommendation",
+      "summary": "Test the latest models on real journalistic tasks rather than relying on old assumptions."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Find a way into the AI layer where user interactions now happen",
+      "kind": "recommendation",
+      "summary": "Find a way into the AI layer where user interactions now happen."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Alternatively, identify what AI does poorly and become very good at that",
+      "kind": "recommendation",
+      "summary": "Alternatively, identify what AI does poorly and become very good at that."
     }
   ],
   "edges": [
     {
       "from": "piece",
-      "to": "person:ole-reissmann",
+      "to": "person:ole-reimann",
       "rel": "authored-by"
     },
     {
@@ -42,9 +108,114 @@
       "rel": "states"
     },
     {
-      "from": "person:ole-reissmann",
-      "to": "org-spiegel",
-      "rel": "affiliated-with"
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-spiegel-group",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-thefuture",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
     }
   ]
 }

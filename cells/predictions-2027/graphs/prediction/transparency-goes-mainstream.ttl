@@ -1,0 +1,100 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> a pred:Piece ;
+    rdfs:label "Transparency goes mainstream"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/rachel-lobdell> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim>,
+        <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim-1>,
+        <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim-2>,
+        <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim-3>,
+        <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim-4>,
+        <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim-5>,
+        <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#recommendation-3> ;
+    pred:summary "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. She sees creator standards moving from neutrality towards transparency about bias. Quote: \"Creators have an audience that decides, post by post, whether to keep believing them.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/> .
+
+<https://promptugal.news/id/pred/person/rachel-lobdell> a pred:Person ;
+    rdfs:label "Rachel Lobdell"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim-1> a pred:Claim ;
+    rdfs:label "First-person storytelling works when it shows the work of judging what is true, not the…"@en ;
+    pred:kind "claim" ;
+    pred:summary "First-person storytelling works when it shows the work of judging what is true, not the maker's journey."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim> .
+
+<https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim-2> a pred:Claim ;
+    rdfs:label "Trust depends on creators being open about how and why they made something"@en ;
+    pred:kind "claim" ;
+    pred:summary "Trust depends on creators being open about how and why they made something."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim> .
+
+<https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim-3> a pred:Claim ;
+    rdfs:label "Creators make news relevant by using references their audience recognises and being…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Creators make news relevant by using references their audience recognises and being honest about who 'we' means."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim> .
+
+<https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim-4> a pred:Claim ;
+    rdfs:label "Linking lived experience to reporting, as Las Vegas creator Stephanie Valdez does, helps…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Linking lived experience to reporting, as Las Vegas creator Stephanie Valdez does, helps audiences connect."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim> .
+
+<https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim-5> a pred:Claim ;
+    rdfs:label "Creator standards are shifting from neutrality to transparency about bias, sourcing and…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Creator standards are shifting from neutrality to transparency about bias, sourcing and whose voices are amplified."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim> .
+
+<https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#org-instagram> a pred:Organisation ;
+    rdfs:label "Instagram"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/instagram> ;
+    pred:kind "organisation" ;
+    pred:summary "Platform where users scroll and must judge what is real."@en .
+
+<https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#org-news-creator-corps> a pred:Organisation ;
+    rdfs:label "News Creator Corps"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/news-creator-corps> ;
+    pred:kind "organisation" ;
+    pred:summary "Author's organisation, whose observations of creators inform the piece."@en .
+
+<https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Explain how a story originated and why sources are trusted"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Explain how a story originated and why sources are trusted."@en .
+
+<https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Disclose whose perspectives are being amplified and who the audience is"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Disclose whose perspectives are being amplified and who the audience is."@en .
+
+<https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "State the basis of knowledge, whether expertise or lived experience"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "State the basis of knowledge, whether expertise or lived experience."@en .
+
+<https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#prediction-1> a pred:Prediction ;
+    rdfs:label "Transparency about bias and sourcing will become a mainstream standard for news creators"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Transparency about bias and sourcing will become a mainstream standard for news creators."@en .
+
+<https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim> a pred:Claim ;
+    rdfs:label "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#org-instagram>,
+        <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#org-news-creator-corps> ;
+    pred:kind "claim" ;
+    pred:summary "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. She sees creator standards moving from neutrality towards transparency about bias."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#prediction-1> .
+

@@ -1,20 +1,144 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://promptugal.news/id/pred/piece/tbc-angwin#piece> a pred:Piece ;
-    rdfs:label "Julia Angwin: prediction for 2027"@en ;
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#evidence-1> a pred:Evidence ;
+    rdfs:label "about 30"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Evidence-informed creators in Angwin's working group. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim> .
+
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#evidence-2> a pred:Evidence ;
+    rdfs:label "52 million"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Combined audience of that group. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim> .
+
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#evidence-3> a pred:Evidence ;
+    rdfs:label "nearly 1 million"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Dave Jorgensen's followers across platforms. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim> .
+
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#evidence-4> a pred:Evidence ;
+    rdfs:label "ten"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#org-trusting-news> ;
+    pred:kind "evidence" ;
+    pred:summary "Creators in a credibility research cohort. Source: Trusting News, as cited by Julia Angwin."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim> .
+
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#piece> a pred:Piece ;
+    rdfs:label "Creators will write their own rules"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/julia-angwin> ;
     pred:kind "piece" ;
-    pred:states <https://promptugal.news/id/pred/piece/tbc-angwin#claim> ;
-    pred:summary "Julia Angwin: prediction for 2027"@en .
+    pred:states <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim>,
+        <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim-1>,
+        <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim-2>,
+        <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim-3>,
+        <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim-4>,
+        <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim-5>,
+        <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#recommendation-3> ;
+    pred:summary "Platforms have long decided what content is amplified, but news creators now want to define their own standards of quality. Angwin describes creator-led efforts, including a working group of evidence-informed creators, a proposed Creator Constitution and funding disclosure experiments, aimed at distinguishing them from a wave of undisclosed paid influencer scandals. Quote: \"Today, creators are looking to own their own ethics and the narratives around them.\""@en .
 
 <https://promptugal.news/id/pred/person/julia-angwin> a pred:Person ;
     rdfs:label "Julia Angwin"@en ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
-<https://promptugal.news/id/pred/piece/tbc-angwin#claim> a pred:Claim ;
-    rdfs:label "Julia Angwin: prediction for 2027"@en ;
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim-1> a pred:Claim ;
+    rdfs:label "Tech platforms have decided what content is promoted, affecting journalism and especially…"@en ;
     pred:kind "claim" ;
-    pred:summary "Thesis not yet recorded; headline: Julia Angwin: prediction for 2027"@en .
+    pred:summary "Tech platforms have decided what content is promoted, affecting journalism and especially creators."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim> .
+
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim-2> a pred:Claim ;
+    rdfs:label "Evidence-informed creators are defining shared standards to set themselves apart"@en ;
+    pred:kind "claim" ;
+    pred:summary "Evidence-informed creators are defining shared standards to set themselves apart."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim> .
+
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim-3> a pred:Claim ;
+    rdfs:label "Conflict-of-interest scandals involving paid influencers, including government and…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Conflict-of-interest scandals involving paid influencers, including government and campaign-funded ones, are becoming common."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim> .
+
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim-4> a pred:Claim ;
+    rdfs:label "Some creators are experimenting with transparency, such as publishing annual funding…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Some creators are experimenting with transparency, such as publishing annual funding reports."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim> .
+
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim-5> a pred:Claim ;
+    rdfs:label "These efforts are led by creators themselves rather than platforms"@en ;
+    pred:kind "claim" ;
+    pred:summary "These efforts are led by creators themselves rather than platforms."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim> .
+
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#org-lni-media> a pred:Organisation ;
+    rdfs:label "LNI Media"@en ;
+    pred:kind "organisation" ;
+    pred:summary "publishes Jorgensen's annual transparency report"@en .
+
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#org-new-york-times> a pred:Organisation ;
+    rdfs:label "The New York Times"@en ;
+    pred:kind "organisation" ;
+    pred:summary "investigated undisclosed campaign payments to influencers"@en .
+
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#org-twitter> a pred:Organisation ;
+    rdfs:label "Twitter"@en ;
+    pred:kind "organisation" ;
+    pred:summary "past example of platform-awarded trust badges creators no longer rely on"@en .
+
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#org-wall-street-journal> a pred:Organisation ;
+    rdfs:label "The Wall Street Journal"@en ;
+    pred:kind "organisation" ;
+    pred:summary "reported on corporate and foreign interests paying influencers"@en .
+
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#org-washington-post> a pred:Organisation ;
+    rdfs:label "The Washington Post"@en ;
+    pred:kind "organisation" ;
+    pred:summary "reported the Pentagon hired veteran influencers to amplify Hegseth's messaging"@en .
+
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Creators should adopt shared voluntary standards (implied)"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Creators should adopt shared voluntary standards (implied)."@en .
+
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Disclose funding sources openly (implied)"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Disclose funding sources openly (implied)."@en .
+
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Test ways to communicate credibility to audiences (implied)"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Test ways to communicate credibility to audiences (implied)."@en .
+
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#org-trusting-news> a pred:Organisation ;
+    rdfs:label "Trusting News"@en ;
+    pred:kind "organisation" ;
+    pred:summary "runs a creator credibility cohort"@en .
+
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#prediction-1> a pred:Prediction ;
+    rdfs:label "Creators will set their own rules for what counts as high-quality content"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Creators will set their own rules for what counts as high-quality content."@en .
+
+<https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim> a pred:Claim ;
+    rdfs:label "Platforms have long decided what content is amplified, but news creators now want to…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#org-lni-media>,
+        <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#org-new-york-times>,
+        <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#org-trusting-news>,
+        <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#org-twitter>,
+        <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#org-wall-street-journal>,
+        <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#org-washington-post> ;
+    pred:kind "claim" ;
+    pred:summary "Platforms have long decided what content is amplified, but news creators now want to define their own standards of quality. Angwin describes creator-led efforts, including a working group of evidence-informed creators, a proposed Creator Constitution and funding disclosure experiments, aimed at distinguishing them from a wave of undisclosed paid influencer scandals."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#prediction-1> .
 

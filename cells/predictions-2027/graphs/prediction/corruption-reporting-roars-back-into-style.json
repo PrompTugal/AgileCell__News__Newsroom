@@ -1,0 +1,232 @@
+{
+  "id": "corruption-reporting-roars-back-into-style",
+  "kind": "prediction",
+  "title": "Corruption reporting roars back into style",
+  "source_url": "https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Corruption reporting roars back into style",
+      "kind": "piece",
+      "summary": "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting his own earlier predictions about democracy-focused coverage missed, he expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers. Quote: \"The public cares deeply about corruption.\""
+    },
+    {
+      "id": "person:andrew-donohue",
+      "label": "Andrew Donohue",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Donohue argues that David Simon's 2009 warning of an era of official graft proved…",
+      "kind": "claim",
+      "summary": "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting his own earlier predictions about democracy-focused coverage missed, he expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers."
+    },
+    {
+      "id": "claim-1",
+      "label": "David Simon's 2009 congressional prediction of rising official graft has been borne out…",
+      "kind": "claim",
+      "summary": "David Simon's 2009 congressional prediction of rising official graft has been borne out, especially federally."
+    },
+    {
+      "id": "claim-2",
+      "label": "Local corruption is hard to measure because local newsrooms have shrunk",
+      "kind": "claim",
+      "summary": "Local corruption is hard to measure because local newsrooms have shrunk."
+    },
+    {
+      "id": "claim-3",
+      "label": "The November midterm results showed voters care about corruption",
+      "kind": "claim",
+      "summary": "The November midterm results showed voters care about corruption."
+    },
+    {
+      "id": "claim-4",
+      "label": "Concrete reporting on issues like corruption did more for democracy than democracy-themed…",
+      "kind": "claim",
+      "summary": "Concrete reporting on issues like corruption did more for democracy than democracy-themed coverage."
+    },
+    {
+      "id": "claim-5",
+      "label": "Corruption had slipped down newsroom priorities in favour of more fashionable story types",
+      "kind": "claim",
+      "summary": "Corruption had slipped down newsroom priorities in favour of more fashionable story types."
+    },
+    {
+      "id": "org-calmatters",
+      "label": "CalMatters",
+      "kind": "organisation",
+      "summary": "Author's employer."
+    },
+    {
+      "id": "org-c-span",
+      "label": "C-SPAN",
+      "kind": "organisation",
+      "summary": "Hosts the clip of Simon's testimony."
+    },
+    {
+      "id": "org-us-congress",
+      "label": "US Congress",
+      "kind": "organisation",
+      "summary": "Venue of Simon's 2009 testimony on the decline of local newspapers."
+    },
+    {
+      "id": "prediction-1",
+      "label": "Newsrooms of all sizes will make corruption a central message in 2027",
+      "kind": "prediction",
+      "summary": "Newsrooms of all sizes will make corruption a central message in 2027."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Local beat reporters and newsroom leaders will embrace exposing corruption as journalism…",
+      "kind": "prediction",
+      "summary": "Local beat reporters and newsroom leaders will embrace exposing corruption as journalism rebuilds."
+    },
+    {
+      "id": "evidence-1",
+      "label": "10 to 15 years",
+      "kind": "evidence",
+      "summary": "Period of heightened official graft predicted by David Simon in 2009. Source: David Simon's congressional testimony via C-SPAN, as cited by Andrew Donohue."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Prioritise corruption reporting because it resonates across political lines",
+      "kind": "recommendation",
+      "summary": "Prioritise corruption reporting because it resonates across political lines."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Treat holding officials to account as a core mission",
+      "kind": "recommendation",
+      "summary": "Treat holding officials to account as a core mission."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:andrew-donohue",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-calmatters",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-c-span",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-us-congress",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "org-c-span",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

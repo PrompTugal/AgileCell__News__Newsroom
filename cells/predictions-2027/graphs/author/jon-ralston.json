@@ -2,14 +2,14 @@
   "id": "jon-ralston",
   "kind": "author",
   "title": "Jon Ralston: predictions for 2027",
-  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_from": "unverified-digest",
+  "source_url": "https://www.niemanlab.org/2026/12/validation-culture-gets-worse/",
+  "built_from": "extracted",
   "nodes": [
     {
-      "id": "tbc-ralston/piece",
-      "label": "Jon Ralston: prediction for 2027",
+      "id": "validation-culture-gets-worse/piece",
+      "label": "Validation culture gets worse",
       "kind": "piece",
-      "summary": "The culture of seeking validation will get worse."
+      "summary": "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. He predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans. Quote: \"Anyone with an IP address these days can claim to be a journalist.\""
     },
     {
       "id": "person:jon-ralston",
@@ -18,22 +18,209 @@
       "summary": "Author of the piece."
     },
     {
-      "id": "tbc-ralston/claim",
-      "label": "The culture of seeking validation will get worse",
+      "id": "validation-culture-gets-worse/claim",
+      "label": "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as…",
       "kind": "claim",
-      "summary": "The culture of seeking validation will get worse."
+      "summary": "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. He predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans."
+    },
+    {
+      "id": "validation-culture-gets-worse/claim-1",
+      "label": "Nearly anyone online can claim to be a journalist",
+      "kind": "claim",
+      "summary": "Nearly anyone online can claim to be a journalist."
+    },
+    {
+      "id": "validation-culture-gets-worse/claim-2",
+      "label": "Distinguishing fact from fabricated or slanted content is getting harder",
+      "kind": "claim",
+      "summary": "Distinguishing fact from fabricated or slanted content is getting harder."
+    },
+    {
+      "id": "validation-culture-gets-worse/claim-3",
+      "label": "Algorithms feed people what they want rather than what they need",
+      "kind": "claim",
+      "summary": "Algorithms feed people what they want rather than what they need."
+    },
+    {
+      "id": "validation-culture-gets-worse/claim-4",
+      "label": "News organisations should help readers make sense of a chaotic world",
+      "kind": "claim",
+      "summary": "News organisations should help readers make sense of a chaotic world."
+    },
+    {
+      "id": "validation-culture-gets-worse/org-nevada-independent",
+      "label": "The Nevada Independent",
+      "kind": "organisation",
+      "summary": "Author's nonprofit outlet, which aims to help readers make sense of a chaotic world."
+    },
+    {
+      "id": "validation-culture-gets-worse/prediction-1",
+      "label": "Partisan sites posing as news and using AI to manipulate will multiply",
+      "kind": "prediction",
+      "summary": "Partisan sites posing as news and using AI to manipulate will multiply."
+    },
+    {
+      "id": "validation-culture-gets-worse/prediction-2",
+      "label": "Validation culture, consuming only bias-confirming content, will worsen",
+      "kind": "prediction",
+      "summary": "Validation culture, consuming only bias-confirming content, will worsen."
+    },
+    {
+      "id": "validation-culture-gets-worse/prediction-3",
+      "label": "Newsrooms will face more competing inputs, especially as young people turn to social…",
+      "kind": "prediction",
+      "summary": "Newsrooms will face more competing inputs, especially as young people turn to social media."
+    },
+    {
+      "id": "validation-culture-gets-worse/recommendation-1",
+      "label": "Demonstrate adaptability",
+      "kind": "recommendation",
+      "summary": "Demonstrate adaptability."
+    },
+    {
+      "id": "validation-culture-gets-worse/recommendation-2",
+      "label": "Find new ways to connect with readers and viewers",
+      "kind": "recommendation",
+      "summary": "Find new ways to connect with readers and viewers."
+    },
+    {
+      "id": "validation-culture-gets-worse/recommendation-3",
+      "label": "Use social platforms while keeping journalistic principles",
+      "kind": "recommendation",
+      "summary": "Use social platforms while keeping journalistic principles."
+    },
+    {
+      "id": "validation-culture-gets-worse/recommendation-4",
+      "label": "Confront poseurs and charlatans harming the industry",
+      "kind": "recommendation",
+      "summary": "Confront poseurs and charlatans harming the industry."
     }
   ],
   "edges": [
     {
-      "from": "tbc-ralston/piece",
+      "from": "validation-culture-gets-worse/piece",
       "to": "person:jon-ralston",
       "rel": "authored-by"
     },
     {
-      "from": "tbc-ralston/piece",
-      "to": "tbc-ralston/claim",
+      "from": "validation-culture-gets-worse/piece",
+      "to": "validation-culture-gets-worse/claim",
       "rel": "states"
+    },
+    {
+      "from": "validation-culture-gets-worse/piece",
+      "to": "validation-culture-gets-worse/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "validation-culture-gets-worse/claim-1",
+      "to": "validation-culture-gets-worse/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "validation-culture-gets-worse/piece",
+      "to": "validation-culture-gets-worse/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "validation-culture-gets-worse/claim-2",
+      "to": "validation-culture-gets-worse/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "validation-culture-gets-worse/piece",
+      "to": "validation-culture-gets-worse/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "validation-culture-gets-worse/claim-3",
+      "to": "validation-culture-gets-worse/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "validation-culture-gets-worse/piece",
+      "to": "validation-culture-gets-worse/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "validation-culture-gets-worse/claim-4",
+      "to": "validation-culture-gets-worse/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "validation-culture-gets-worse/claim",
+      "to": "validation-culture-gets-worse/org-nevada-independent",
+      "rel": "cites"
+    },
+    {
+      "from": "validation-culture-gets-worse/piece",
+      "to": "validation-culture-gets-worse/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "validation-culture-gets-worse/claim",
+      "to": "validation-culture-gets-worse/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "validation-culture-gets-worse/piece",
+      "to": "validation-culture-gets-worse/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "validation-culture-gets-worse/claim",
+      "to": "validation-culture-gets-worse/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "validation-culture-gets-worse/piece",
+      "to": "validation-culture-gets-worse/prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "validation-culture-gets-worse/claim",
+      "to": "validation-culture-gets-worse/prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "validation-culture-gets-worse/piece",
+      "to": "validation-culture-gets-worse/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "validation-culture-gets-worse/recommendation-1",
+      "to": "validation-culture-gets-worse/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "validation-culture-gets-worse/piece",
+      "to": "validation-culture-gets-worse/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "validation-culture-gets-worse/recommendation-2",
+      "to": "validation-culture-gets-worse/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "validation-culture-gets-worse/piece",
+      "to": "validation-culture-gets-worse/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "validation-culture-gets-worse/recommendation-3",
+      "to": "validation-culture-gets-worse/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "validation-culture-gets-worse/piece",
+      "to": "validation-culture-gets-worse/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "validation-culture-gets-worse/recommendation-4",
+      "to": "validation-culture-gets-worse/claim",
+      "rel": "answers"
     }
   ]
 }

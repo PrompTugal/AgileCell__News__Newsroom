@@ -5,7 +5,7 @@
   "prefix": "pred",
   "id_base": "https://promptugal.news/id/pred/",
   "graph_kinds": ["prediction", "author", "corpus"],
-  "statuses": ["unverified-digest", "read", "fact-checked"],
+  "statuses": ["unverified-digest", "extracted", "read", "fact-checked"],
   "node_kinds": {
     "claim": {
       "class": "Claim",

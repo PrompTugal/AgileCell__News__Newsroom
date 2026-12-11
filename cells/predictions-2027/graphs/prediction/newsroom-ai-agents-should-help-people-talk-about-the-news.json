@@ -1,15 +1,15 @@
 {
   "id": "newsroom-ai-agents-should-help-people-talk-about-the-news",
   "kind": "prediction",
-  "title": "Robin Kwong: prediction for 2027",
+  "title": "Newsroom AI agents should help people talk about the news",
   "source_url": "https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "piece",
-      "label": "Robin Kwong: prediction for 2027",
+      "label": "Newsroom AI agents should help people talk about the news",
       "kind": "piece",
-      "summary": "Newsroom agents should work proactively in community forums to help people discuss the news, drawing on the history of the Farm Radio Forum."
+      "summary": "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. He predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre. Quote: \"We create products for news to be consumed, rather than socialized and passed on.\""
     },
     {
       "id": "person:robin-kwong",
@@ -19,33 +19,129 @@
     },
     {
       "id": "claim",
-      "label": "Newsroom agents should work proactively in community forums to help people discuss the…",
+      "label": "Kwong argues that news has always been socialised in groups, yet news products are built…",
       "kind": "claim",
-      "summary": "Newsroom agents should work proactively in community forums to help people discuss the news, drawing on the history of the Farm Radio Forum."
+      "summary": "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. He predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre."
     },
     {
-      "id": "org-farm-radio-forum",
-      "label": "Farm Radio Forum",
-      "kind": "organisation",
-      "summary": "historical model for community discussion of the news"
+      "id": "claim-1",
+      "label": "News is traditionally discussed socially, but products are designed for individual…",
+      "kind": "claim",
+      "summary": "News is traditionally discussed socially, but products are designed for individual consumption."
+    },
+    {
+      "id": "claim-2",
+      "label": "Current newsroom AI tools are largely on-demand chatbots and archive connectors, such as…",
+      "kind": "claim",
+      "summary": "Current newsroom AI tools are largely on-demand chatbots and archive connectors, such as Politico's MCP connectors."
+    },
+    {
+      "id": "claim-3",
+      "label": "Personal AI agents are already entering group chats for information and sense-making",
+      "kind": "claim",
+      "summary": "Personal AI agents are already entering group chats for information and sense-making."
+    },
+    {
+      "id": "claim-4",
+      "label": "There is a risk human helpers in groups are sidelined, reducing newsrooms to content…",
+      "kind": "claim",
+      "summary": "There is a risk human helpers in groups are sidelined, reducing newsrooms to content suppliers for agents."
+    },
+    {
+      "id": "claim-5",
+      "label": "Historical models like Farm Radio Forum show structured group discussion around news can…",
+      "kind": "claim",
+      "summary": "Historical models like Farm Radio Forum show structured group discussion around news can work."
     },
     {
       "id": "org-politico",
       "label": "Politico",
       "kind": "organisation",
-      "summary": "testing MCP connectors"
+      "summary": "Testing MCP connectors linking its energy journalism to professional AI tools."
+    },
+    {
+      "id": "org-farm-radio-forum",
+      "label": "Farm Radio Forum",
+      "kind": "organisation",
+      "summary": "Historic Canadian listening-discussion project used as a model."
+    },
+    {
+      "id": "org-contemporary-narratives-lab",
+      "label": "Contemporary Narratives Lab",
+      "kind": "organisation",
+      "summary": "Author's organisation; published a playbook on journalist and theatre-artist co-creation."
+    },
+    {
+      "id": "org-x",
+      "label": "X",
+      "kind": "organisation",
+      "summary": "Where users commonly ask Grok whether posts are true."
+    },
+    {
+      "id": "prediction-1",
+      "label": "Newsrooms will start deploying AI agents into their own community channels and forums in…",
+      "kind": "prediction",
+      "summary": "Newsrooms will start deploying AI agents into their own community channels and forums in 2027."
+    },
+    {
+      "id": "prediction-2",
+      "label": "These agents will act proactively: moderating, recalling earlier discussions and…",
+      "kind": "prediction",
+      "summary": "These agents will act proactively: moderating, recalling earlier discussions and suggesting reporting leads."
+    },
+    {
+      "id": "prediction-3",
+      "label": "Big-tech and startup personal agents will join group chats for sense-making",
+      "kind": "prediction",
+      "summary": "Big-tech and startup personal agents will join group chats for sense-making."
     },
     {
       "id": "evidence-1",
-      "label": "1941-65",
+      "label": "roughly 1,600",
       "kind": "evidence",
-      "summary": "Years the Farm Radio Forum ran. Source: not named in the digest, as cited by Robin Kwong."
+      "summary": "Forums registered across Canada receiving Farm Radio Forum's weekly guide. Source: author, unsourced (page links The Canadian Encyclopedia on Farm Radio Forum)."
     },
     {
       "id": "evidence-2",
-      "label": "~1,600",
+      "label": "1941 to 1965",
       "kind": "evidence",
-      "summary": "Forums in the Farm Radio Forum. Source: not named in the digest, as cited by Robin Kwong."
+      "summary": "Years Farm Radio Forum operated. Source: The Canadian Encyclopedia, as cited by Robin Kwong."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Write interaction standards for agent behaviour alongside editorial standards",
+      "kind": "recommendation",
+      "summary": "Write interaction standards for agent behaviour alongside editorial standards."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Be deliberate about convening groups and joining spaces where people gather",
+      "kind": "recommendation",
+      "summary": "Be deliberate about convening groups and joining spaces where people gather."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Redesign forums so members act as sensemakers and facilitators",
+      "kind": "recommendation",
+      "summary": "Redesign forums so members act as sensemakers and facilitators."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Use agents to suggest discussion questions and help people rehearse difficult…",
+      "kind": "recommendation",
+      "summary": "Use agents to suggest discussion questions and help people rehearse difficult conversations."
+    },
+    {
+      "id": "recommendation-5",
+      "label": "Learn from participatory theatre, co-creation and asset-based community development",
+      "kind": "recommendation",
+      "summary": "Learn from participatory theatre, co-creation and asset-based community development."
+    },
+    {
+      "id": "recommendation-6",
+      "label": "Design agents to help people, not replace them",
+      "kind": "recommendation",
+      "summary": "Design agents to help people, not replace them."
     }
   ],
   "edges": [
@@ -60,9 +156,54 @@
       "rel": "states"
     },
     {
-      "from": "claim",
-      "to": "org-farm-radio-forum",
-      "rel": "cites"
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
     },
     {
       "from": "claim",
@@ -70,14 +211,124 @@
       "rel": "cites"
     },
     {
+      "from": "claim",
+      "to": "org-farm-radio-forum",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-contemporary-narratives-lab",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-x",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
       "from": "evidence-1",
       "to": "claim",
       "rel": "supports"
     },
     {
+      "from": "evidence-1",
+      "to": "org-farm-radio-forum",
+      "rel": "cites"
+    },
+    {
       "from": "evidence-2",
       "to": "claim",
       "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-5",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-5",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-6",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-6",
+      "to": "claim",
+      "rel": "answers"
     }
   ]
 }

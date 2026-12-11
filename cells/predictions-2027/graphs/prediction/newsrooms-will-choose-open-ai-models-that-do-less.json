@@ -1,15 +1,15 @@
 {
   "id": "newsrooms-will-choose-open-ai-models-that-do-less",
   "kind": "prediction",
-  "title": "Aimee Rinehart: prediction for 2027",
+  "title": "Newsrooms will choose open AI models that do less",
   "source_url": "https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/",
-  "built_from": "unverified-digest",
+  "built_from": "extracted",
   "nodes": [
     {
       "id": "piece",
-      "label": "Aimee Rinehart: prediction for 2027",
+      "label": "Newsrooms will choose open AI models that do less",
       "kind": "piece",
-      "summary": "Newsrooms will choose open, smaller AI models that do less but run locally and cost less. Quote: \"your information never has to leave the building\""
+      "summary": "Rinehart predicts that by 2027 even small newsrooms will test open-source models, some running them locally, driven chiefly by cost pressure from finance departments. Narrower, customised models stabilise output and spending, keep data in-house and avoid vendor lock-in, and newsrooms are already favouring tools with fewer, approved functions. Quote: \"If you’re running a model locally, your information never has to leave the building.\""
     },
     {
       "id": "person:aimee-rinehart",
@@ -19,33 +19,141 @@
     },
     {
       "id": "claim",
-      "label": "Newsrooms will choose open, smaller AI models that do less but run locally and cost less",
+      "label": "Rinehart predicts that by 2027 even small newsrooms will test open-source models, some…",
       "kind": "claim",
-      "summary": "Newsrooms will choose open, smaller AI models that do less but run locally and cost less."
+      "summary": "Rinehart predicts that by 2027 even small newsrooms will test open-source models, some running them locally, driven chiefly by cost pressure from finance departments. Narrower, customised models stabilise output and spending, keep data in-house and avoid vendor lock-in, and newsrooms are already favouring tools with fewer, approved functions."
     },
     {
-      "id": "prod-ollama",
-      "label": "Ollama",
-      "kind": "product",
-      "summary": "local model runner"
+      "id": "claim-1",
+      "label": "Rising enterprise seat and server costs are a frequent concern among newsroom AI…",
+      "kind": "claim",
+      "summary": "Rising enterprise seat and server costs are a frequent concern among newsroom AI practitioners."
     },
     {
-      "id": "prod-librechat",
-      "label": "LibreChat",
-      "kind": "product",
-      "summary": "open chat interface"
+      "id": "claim-2",
+      "label": "Using oversized models for straightforward tasks wastes money; smaller models can be far…",
+      "kind": "claim",
+      "summary": "Using oversized models for straightforward tasks wastes money; smaller models can be far cheaper."
     },
     {
-      "id": "prod-obsidian",
-      "label": "Obsidian",
-      "kind": "product",
-      "summary": "used with MCP"
+      "id": "claim-3",
+      "label": "Local models keep data in-house, stabilise output and avoid vendor lock-in and unexpected…",
+      "kind": "claim",
+      "summary": "Local models keep data in-house, stabilise output and avoid vendor lock-in and unexpected features."
+    },
+    {
+      "id": "claim-4",
+      "label": "The AP moved to narrower photo software and the New York Times warned photographers about…",
+      "kind": "claim",
+      "summary": "The AP moved to narrower photo software and the New York Times warned photographers about AI features in Photoshop."
+    },
+    {
+      "id": "claim-5",
+      "label": "Open-source tools such as Ollama and LibreChat are available to any newsroom",
+      "kind": "claim",
+      "summary": "Open-source tools such as Ollama and LibreChat are available to any newsroom."
+    },
+    {
+      "id": "org-new-york-times",
+      "label": "The New York Times",
+      "kind": "organisation",
+      "summary": "AI editor reported overspending on large models; built News Agent on LibreChat; warned photographers about Photoshop AI."
+    },
+    {
+      "id": "org-associated-press",
+      "label": "Associated Press",
+      "kind": "organisation",
+      "summary": "Moved its photo department to Capture One with limited approved functions."
+    },
+    {
+      "id": "org-adobe",
+      "label": "Adobe",
+      "kind": "organisation",
+      "summary": "Photoshop update with AI features flagged by the NYT."
+    },
+    {
+      "id": "org-ollama-librechat-obsidian",
+      "label": "Ollama, LibreChat, Obsidian",
+      "kind": "organisation",
+      "summary": "Tools recommended for local models, chat interfaces and data portability."
+    },
+    {
+      "id": "org-thomson-reuters",
+      "label": "Thomson Reuters",
+      "kind": "organisation",
+      "summary": "Model recommended for local testing, free for non-commercial use."
+    },
+    {
+      "id": "org-frontier-collective-humans-in-the-loop",
+      "label": "Frontier Collective / Humans in the Loop",
+      "kind": "organisation",
+      "summary": "Author's organisation and community."
+    },
+    {
+      "id": "prediction-1",
+      "label": "By 2027 even small newsrooms will test open-source models, some running them locally ",
+      "kind": "prediction",
+      "summary": "By 2027 even small newsrooms will test open-source models, some running them locally  (checkable)."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Finance departments will drive the shift to smaller models",
+      "kind": "prediction",
+      "summary": "Finance departments will drive the shift to smaller models."
+    },
+    {
+      "id": "prediction-3",
+      "label": "Newsrooms will demand accountability from AI over what or who their source is",
+      "kind": "prediction",
+      "summary": "Newsrooms will demand accountability from AI over what or who their source is."
     },
     {
       "id": "evidence-1",
-      "label": "10x cheaper",
+      "label": "10 times cheaper",
       "kind": "evidence",
-      "summary": "Cost of a mini model relative to a larger one. Source: not named in the digest, as cited by Aimee Rinehart."
+      "summary": "Cost of a mini model compared with a large one. Source: Dylan Freeman, New York Times, at NICAR, as cited by Aimee Rinehart."
+    },
+    {
+      "id": "evidence-2",
+      "label": "thousands of dollars",
+      "kind": "evidence",
+      "summary": "Overspend on projects using an oversized model. Source: Dylan Freeman, New York Times, at NICAR, as cited by Aimee Rinehart."
+    },
+    {
+      "id": "evidence-3",
+      "label": "about 300",
+      "kind": "evidence",
+      "summary": "Members of the Humans in the Loop community. Source: author, unsourced."
+    },
+    {
+      "id": "evidence-4",
+      "label": "32 GB",
+      "kind": "evidence",
+      "summary": "Recommended computer memory for running local models. Source: author, unsourced."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Build data portability, for example an Obsidian vault connected through MCP",
+      "kind": "recommendation",
+      "summary": "Build data portability, for example an Obsidian vault connected through MCP."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Try running models locally with Ollama on a machine with ample memory",
+      "kind": "recommendation",
+      "summary": "Try running models locally with Ollama on a machine with ample memory."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Explore open-source chat interfaces such as LibreChat",
+      "kind": "recommendation",
+      "summary": "Explore open-source chat interfaces such as LibreChat."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Match model size to the task rather than using one giant model for everything",
+      "kind": "recommendation",
+      "summary": "Match model size to the task rather than using one giant model for everything."
     }
   ],
   "edges": [
@@ -60,24 +168,184 @@
       "rel": "states"
     },
     {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
       "from": "claim",
-      "to": "prod-ollama",
+      "to": "org-new-york-times",
       "rel": "cites"
     },
     {
       "from": "claim",
-      "to": "prod-librechat",
+      "to": "org-associated-press",
       "rel": "cites"
     },
     {
       "from": "claim",
-      "to": "prod-obsidian",
+      "to": "org-adobe",
       "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-ollama-librechat-obsidian",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-thomson-reuters",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-frontier-collective-humans-in-the-loop",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
     },
     {
       "from": "evidence-1",
       "to": "claim",
       "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "org-new-york-times",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "org-new-york-times",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
     }
   ]
 }

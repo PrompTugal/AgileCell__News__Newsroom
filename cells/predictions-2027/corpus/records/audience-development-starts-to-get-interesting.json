@@ -1,0 +1,113 @@
+{
+  "slug": "audience-development-starts-to-get-interesting",
+  "url": "https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/",
+  "author": {
+    "name": "Annemarie Dooling",
+    "id": "annemarie-dooling",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "runs the Trusted Creator program at News Creator Corps and The Platia, a hyperlocal site in South Philadelphia"
+  },
+  "headline": "Audience development starts to get interesting",
+  "thesis": "Audience work has become dominated by tracking data, click metrics and platform referrals, while news creators now redistribute journalism in ways newsrooms cannot measure or monetise. Dooling argues that young people are not rejecting information but rejecting algorithmic news, and that audience teams should judge success by real-world community impact rather than analytics.",
+  "claims": [
+    "Audience development has shifted from personal community relationships to data-driven tracking of every reader action and platform referral.",
+    "With smaller staffs, newsrooms may skip stories that seem unlikely to travel widely.",
+    "News creators act as a distribution system for journalism, but because they do not send readers back, newsrooms see a rivalry that does not really exist.",
+    "Newsletter subscriber growth has slowed even as engagement among existing subscribers rises.",
+    "Young people are moving offline and remain civically engaged, so news avoidance reflects rejection of algorithmic news rather than of information."
+  ],
+  "numbers": [
+    {
+      "value": "67%",
+      "measures": "share of Gen Z who visited a library in the past 12 months",
+      "source": "2025 report, linked via Public Libraries Online",
+      "source_url": "https://publiclibrariesonline.org/2026/04/what-gen-z-wants-from-libraries-takeaways-from-pla-2026",
+      "as_cited_by": "Annemarie Dooling"
+    },
+    {
+      "value": "about 80%",
+      "measures": "share of Gen Z who took part in civic service in their community",
+      "source": "AP report",
+      "source_url": "https://apnews.com/article/gen-z-alpha-volunteer-gallup-red-cross-b00f4b2ca3ffa1f20a4f04354ec815b5",
+      "as_cited_by": "Annemarie Dooling"
+    }
+  ],
+  "entities": [
+    {
+      "name": "News Creator Corps",
+      "kind": "organisation",
+      "said": "author's employer, runs the Trusted Creator program; cited for work on rural creators"
+    },
+    {
+      "name": "The Platia",
+      "kind": "organisation",
+      "said": "author's hyperlocal South Philadelphia site, which runs volunteering sessions"
+    },
+    {
+      "name": "The Wall Street Journal",
+      "kind": "organisation",
+      "said": "cited for reporting that newsletter subscriber growth has slowed"
+    },
+    {
+      "name": "Meta",
+      "kind": "organisation",
+      "said": "referral source whose click timing shapes newsroom decisions"
+    },
+    {
+      "name": "Google Analytics",
+      "kind": "organisation",
+      "said": "tool audience teams should look beyond"
+    },
+    {
+      "name": "The Jersey Bee",
+      "kind": "organisation",
+      "said": "praised for community comedy events"
+    },
+    {
+      "name": "La Verne Daily News",
+      "kind": "organisation",
+      "said": "its editor is cited as knowing readers by name"
+    },
+    {
+      "name": "Reuters Institute",
+      "kind": "organisation",
+      "said": "linked for research on news avoidance"
+    }
+  ],
+  "quote": "Creators read newspapers, websites, and newsletters and distill complicated topics for fringe communities.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Measure success by real community outcomes such as people helped or policies changed, not impressions.",
+    "Look beyond Google Analytics towards community-based audience methods.",
+    "Hold events, perform acts of service and get to know readers personally.",
+    "Use print, zines, wheatpastes and volunteering to move information back into communities."
+  ],
+  "predictions": [
+    {
+      "text": "Tracking how journalism spreads will become harder as it travels through creators and unmeasurable channels.",
+      "checkable": false
+    },
+    {
+      "text": "Newsrooms will need to move away from value systems tied to impressions, ads and data validation.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "audience",
+    "creators",
+    "local-news",
+    "platforms"
+  ],
+  "themes": [
+    "the-rest"
+  ],
+  "evidence_strength": "mixed",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/audience-development-starts-to-get-interesting.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}
