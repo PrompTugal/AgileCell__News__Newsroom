@@ -96,6 +96,9 @@ including this package; until then, Dinis's answers above stand.
 
 ## Still open (for you to decide or route)
 
+- **Page checks we cannot do from the cell** (niemanlab.org cannot be read from its session; the lead, 11 Dec): the spelling Jorgensen or Jorgenson in the Angwin record (`creators-will-write-their-own-rules`, marked "spelling unverified"; other records say Jorgenson), and Georgia Fort's role in the Belton record. Records are otherwise left as the extracts have them.
+- **Related pages already live:** the newsroom's [Nieman Lab's 2027 predictions, mapped](https://newsroom.sgit.ai/articles/predictions-2027-mapped.html) and [Inside the Predictions 2027 vault](https://newsroom.sgit.ai/articles/inside-the-predictions-2027-vault.html) (newsroom v0.14.300), and the delivery site https://sovereignweb-site.github.io/Site__Delivery__F-0036__Predictions-2027/ (F-0036, awaiting Dinis's sign-off).
+
 1. **Verification is level 1** (one drafted step by predictions cell, ref `pending`). Publishing needs edited and
    security steps (level 2); replace `pending` with the cell commit you publish from.
 2. **Rights:** the Nieman Lab rights class needs cl-6.rights. Every reference says pending.

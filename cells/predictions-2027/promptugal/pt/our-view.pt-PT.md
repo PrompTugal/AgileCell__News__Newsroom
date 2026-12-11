@@ -16,7 +16,7 @@ translation_of: ../../articles/our-view.md
 
 *Este texto assenta sobre [o hub](../../articles/hub.md). É uma opinião, e temos interesse nela, que declaramos abaixo da mesma forma que declarámos o interesse de cada autor.*
 
-Lemos as 103 previsões que o Nieman Lab tinha publicado até 11 de dezembro, mapeámos cada uma num grafo e registámos cada número com a fonte que a página indica para ele, e assinalámos os que aparecem sem ligação. A pergunta que nos interessava era quem é dono daquilo de que a economia da IA tem fome. A resposta que o corpus dá, texto após texto, é o editor.
+Lemos extratos das 103 previsões que o Nieman Lab tinha publicado até 11 de dezembro, mapeámos cada uma num grafo e registámos cada número com a fonte que o extrato regista para ele, e assinalámos os que aparecem sem ligação. A pergunta que nos interessava era quem é dono daquilo de que a economia da IA tem fome. A resposta que o corpus dá, texto após texto, é o editor.
 
 ## Em que concordam os 103 textos
 
@@ -55,7 +55,7 @@ Esta entrega é uma pequena versão funcional dessa ideia. O cofre contém:
 - os grafos, em JSON e em RDF;
 - as infografias e o vídeo explicativo.
 
-Qualquer pessoa o pode abrir com uma chave de leitura. Os originais ficam onde estão, creditados e ligados. Não tirámos nenhum dos seus textos.
+Qualquer pessoa o pode abrir com uma chave de leitura. Os originais ficam onde estão, creditados e ligados. Não guardámos dos seus textos mais do que uma citação curta de cada um.
 
 ## As objeções, a partir do próprio corpus
 
@@ -88,4 +88,4 @@ Construímos estas ferramentas: os cofres sgit, o SG/Send e as células de agent
 
 - Que ninguém defende esta opinião. Está ausente dos 103 textos que lemos, nada mais.
 - Que as nossas ferramentas resolvem as objeções acima. Estão em beta, e cada resposta acima é uma direção, não um produto acabado.
-- Qualquer número para além do que as páginas ligadas indicam.
+- Qualquer número para além do que os nossos registos contêm, tirados de extratos das páginas ligadas; as próprias páginas ainda não foram verificadas.

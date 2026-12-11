@@ -19,7 +19,7 @@ status: proposed, not yet signed off
 
 *This sits on top of our map of the 103 predictions. It is an opinion, and we have a stake in it, which we state below in the same way we stated each author's stake.*
 
-We read the 103 predictions Nieman Lab had published by 11 December, mapped each one into a graph, and logged every figure with the source the page gives for it, flagging the ones it gives without a link. The question we cared about was who owns the thing the AI economy is hungry for. The answer the corpus gives, in piece after piece, is the publisher.
+We read extracts of the 103 predictions Nieman Lab had published by 11 December, mapped each one into a graph, and logged every figure with the source the extract records for it, flagging the ones given without a link. The question we cared about was who owns the thing the AI economy is hungry for. The answer the corpus gives, in piece after piece, is the publisher.
 
 ## What the 103 pieces agree on
 
@@ -58,7 +58,7 @@ This delivery is a small working version of that idea. The vault holds:
 - the graphs, as JSON and as RDF;
 - the infographics and the explainer video.
 
-Anyone can open it with a read key. The originals stay where they are, credited and linked. We took none of their text.
+Anyone can open it with a read key. The originals stay where they are, credited and linked. We kept no more of their text than one short quote from each.
 
 ## The objections, from the corpus itself
 
@@ -91,7 +91,7 @@ We build these tools: sgit vaults, SG/Send and the agent cells that made this de
 
 - That nobody holds this view. It is absent from the 103 pieces we read, nothing more.
 - That our tools solve the objections above. They are beta, and each answer above is a direction, not a finished product.
-- Any figure beyond what the linked pages state.
+- Any figure beyond what our records hold, taken from extracts of the linked pages; the pages themselves are not yet checked.
 
 ## Images
 

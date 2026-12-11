@@ -33,6 +33,10 @@ BIO_TRIM = {  # the brief: name, role and organisation only; places of residence
     "independent media advisor based in London": "independent media advisor",
 }
 
+VERIFY_NOTES = {  # the lead, 11 Dec: page checks we cannot do from this session
+    "creators-will-write-their-own-rules": "Spelling unverified: the extract writes Jorgensen here, other records Jorgenson; check on the page.",
+}
+
 def raw(s):
     """Page wording we keep as is (headlines, names, figures and their definitions): dashes only."""
     if s is None:
@@ -133,7 +137,8 @@ def convert(d, commit):
         "verification": {"status": "extracted", "read_at": d.get("fetched"), "checked_at": None,
                          "extract": f"SGit-AI/SGit-AI__Website__Newsroom@{commit}:admin/notes/2026-12-11__predictions-2027/extracts/{d['slug']}.json",
                          "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
-                                  + (f" Dropped non-figures: {'; '.join(dropped)}." if dropped else "")},
+                                  + (f" Dropped non-figures: {'; '.join(dropped)}." if dropped else "")
+                                  + (" " + VERIFY_NOTES[d["slug"]] if d["slug"] in VERIFY_NOTES else "")},
     }
 
 def main():

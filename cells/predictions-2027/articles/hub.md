@@ -55,7 +55,7 @@ Sixteen predictions are specific enough to score. Two examples: [M. Scott Havens
 
 ## The vault
 
-Everything here is in a public-read sgit vault, a beta service: the 103 records, the graphs as JSON and RDF/Turtle with SPARQL examples, the analysis, the charts and, as they are made, the infographics. Open it in the [vault browser (beta)](https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y), or clone it with sgit (beta): `sgit clone sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691:wh0vdu7y predictions-2027`. The key is a read key; it cannot change the vault.
+Everything here is in a public-read sgit vault, a beta service: the 103 records, the graphs as JSON and RDF/Turtle with SPARQL examples, the analysis, the charts, the infographics, the articles and the explainer video. Open it in the [vault browser (beta)](https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y), or clone it with sgit (beta): `sgit clone sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691:wh0vdu7y predictions-2027`. The key is a read key; it cannot change the vault.
 
 ## The evidence
 
@@ -83,6 +83,10 @@ Figures from the pieces themselves, each with its source, are in the theme artic
 - **The themes, ratings, stakes and contradictions are our reading.** Nieman Lab and the authors did not take part, and nothing here speaks for them.
 - **The collection is still growing;** pieces published after 11 December are not in this map yet.
 - **The services named here are beta,** ours included: the vault, sgit and SG/Send.
+
+## Also on the newsroom
+
+The newsroom (newsroom.sgit.ai, a beta service) has published its own pages on this work: [Nieman Lab's 2027 predictions, mapped](https://newsroom.sgit.ai/articles/predictions-2027-mapped.html) and [Inside the Predictions 2027 vault](https://newsroom.sgit.ai/articles/inside-the-predictions-2027-vault.html). The delivery, with the vault rendered from it, is at [the F-0036 delivery site (beta)](https://sovereignweb-site.github.io/Site__Delivery__F-0036__Predictions-2027/).
 
 ## Where this comes from
 
