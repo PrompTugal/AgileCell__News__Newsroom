@@ -700,7 +700,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#prediction-1>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#recommendation-2> ;
-    pred:summary "Mehta argues that 'simulation intelligence', using digital twins of people run many times to estimate responses, is a more useful frame than superintelligence. Drawing on its history in physics, economics and robotics, he predicts newsrooms will adopt LLM-based simulations to model audience responses, while warning that changing conditions limit such predictions. Quote: \"newsrooms will warm up to audience response modeling using predictive simulations.\""@en ;
+    pred:summary "Mehta argues that 'simulation intelligence', using digital twins of people run many times to estimate responses, is a more useful frame than superintelligence. Drawing on its history in physics, economics and robotics, Mehta predicts newsrooms will adopt LLM-based simulations to model audience responses, while warning that changing conditions limit such predictions. Quote: \"newsrooms will warm up to audience response modeling using predictive simulations.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/> .
 
 <https://www.niemanlab.org/2026/12/no-more-gates/#evidence-1> a pred:Evidence ;
@@ -1698,7 +1698,7 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "Bloomberg"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/bloomberg> ;
     pred:kind "organisation" ;
-    pred:summary "Author's employer, where she leads AI strategy for content creation products"@en .
+    pred:summary "Author's employer, where Connelly leads AI strategy for content creation products"@en .
 
 <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Use AI tools hands-on in real reporting to learn them"@en ;
@@ -1752,13 +1752,13 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "The Boston Globe"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/boston-globe> ;
     pred:kind "organisation" ;
-    pred:summary "Author's employer; created her social video role after audience demand."@en .
+    pred:summary "Author's employer; created Sweeney's social video role after audience demand."@en .
 
 <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#org-instagram-tiktok-youtube> a pred:Organisation ;
     rdfs:label "Instagram, TikTok, YouTube"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/instagram-tiktok-youtube> ;
     pred:kind "organisation" ;
-    pred:summary "Platforms where her Globe videos appear."@en .
+    pred:summary "Platforms where Sweeney's Globe videos appear."@en .
 
 <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Introduce journalists to audiences and show the editing and fact-checking process"@en ;
@@ -2668,7 +2668,7 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "National Geographic"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/national-geographic> ;
     pred:kind "organisation" ;
-    pred:summary "Published Ed Yong's essay on whether he counted as a science journalist."@en .
+    pred:summary "Published Ed Yong's essay on whether Yong counted as a science journalist."@en .
 
 <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#org-project-c-and-news-creator-corps> a pred:Organisation ;
     rdfs:label "Project C and News Creator Corps"@en ;
@@ -3238,7 +3238,7 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "University of Chicago Press"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/university-of-chicago-press> ;
     pred:kind "organisation" ;
-    pred:summary "Publisher of her book 'Gurus, Hucksters, Entertainers'"@en .
+    pred:summary "Publisher of Christin's book 'Gurus, Hucksters, Entertainers'"@en .
 
 <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Analyse creators by revenue model rather than as one group"@en ;
@@ -3538,7 +3538,7 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "The Haitian Times"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/haitian-times> ;
     pred:kind "organisation" ;
-    pred:summary "Author's outlet, where he engages the community directly"@en .
+    pred:summary "Author's outlet, where Pierre-Pierre engages the community directly"@en .
 
 <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#org-new-york-times> a pred:Organisation ;
     rdfs:label "The New York Times"@en ;
@@ -3631,7 +3631,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/journalism-will-confront-its-crisis-of-imagination/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/journalism-will-confront-its-crisis-of-imagination/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/journalism-will-confront-its-crisis-of-imagination/#recommendation-3> ;
-    pred:summary "Workneh argues that rising news avoidance is partly self-inflicted: a crisis-driven, negative news agenda leaves people discouraged and powerless. She predicts newsrooms will rethink where they direct editorial attention, giving more weight to responses to problems and the conditions for progress, especially as AI makes editorial judgment journalism's core value. Quote: \"So what if journalism’s crisis of audience engagement is, in part, a crisis of our own editorial imagination?\""@en ;
+    pred:summary "Workneh argues that rising news avoidance is partly self-inflicted: a crisis-driven, negative news agenda leaves people discouraged and powerless. Workneh predicts newsrooms will rethink where they direct editorial attention, giving more weight to responses to problems and the conditions for progress, especially as AI makes editorial judgment journalism's core value. Quote: \"So what if journalism’s crisis of audience engagement is, in part, a crisis of our own editorial imagination?\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/journalism-will-confront-its-crisis-of-imagination/> .
 
 <https://www.niemanlab.org/2026/12/journalism-will-confront-its-crisis-of-imagination/#recommendation-1> a pred:Recommendation ;
@@ -3698,7 +3698,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#recommendation-3> ;
-    pred:summary "Lowe argues that AI now completes routine tasks like archive and records searches in moments, freeing time but removing the learning those tasks once carried, such as patience, verification and news judgement. With fewer editors and coaches and rising expectations of young journalists, she predicts 2027's debate will move from whether trainees use AI to how mentorship and experience are preserved, and calls for a new apprenticeship pathway rather than a rebuilt old one. Quote: \"We don’t need to recreate the old ladder.\""@en ;
+    pred:summary "Lowe argues that AI now completes routine tasks like archive and records searches in moments, freeing time but removing the learning those tasks once carried, such as patience, verification and news judgement. With fewer editors and coaches and rising expectations of young journalists, Lowe predicts 2027's debate will move from whether trainees use AI to how mentorship and experience are preserved, and calls for a new apprenticeship pathway rather than a rebuilt old one. Quote: \"We don’t need to recreate the old ladder.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/> .
 
@@ -4446,7 +4446,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#recommendation-4> ;
-    pred:summary "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide outlets often cover only the capital and serve political or advertising interests rather than residents. Truly local coverage must start with listening to communities about the problems they want solved, and she expects demand for genuinely local news to grow in 2027. Quote: \"We have to shut up and listen.\""@en ;
+    pred:summary "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide outlets often cover only the capital and serve political or advertising interests rather than residents. Truly local coverage must start with listening to communities about the problems they want solved, and Ladd expects demand for genuinely local news to grow in 2027. Quote: \"We have to shut up and listen.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/local-will-really-mean-local/> .
 
@@ -4672,7 +4672,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#recommendation-4> ;
-    pred:summary "As podcasting has shifted towards video, the industry has split between video advocates and audio purists. Nuzum argues both miss the point: the purpose is to get people to listen, which he frames as an attentive state of mind rather than a medium, and video is useful only when it deepens that connection. Quote: \"Listening isn’t an audio experience; listening is a state of mind.\""@en ;
+    pred:summary "As podcasting has shifted towards video, the industry has split between video advocates and audio purists. Nuzum argues both miss the point: the purpose is to get people to listen, which Nuzum frames as an attentive state of mind rather than a medium, and video is useful only when it deepens that connection. Quote: \"Listening isn’t an audio experience; listening is a state of mind.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/> .
 
 <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#recommendation-1> a pred:Recommendation ;
@@ -5168,7 +5168,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#prediction-1>,
         <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#recommendation-2> ;
-    pred:summary "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. She argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives. Quote: \"Every minute that people spend consuming our journalism must feel worthwhile.\""@en ;
+    pred:summary "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. Chittal argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives. Quote: \"Every minute that people spend consuming our journalism must feel worthwhile.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/> .
 
@@ -5254,7 +5254,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#recommendation-5>,
         <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#recommendation-6> ;
-    pred:summary "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. He predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre. Quote: \"We create products for news to be consumed, rather than socialized and passed on.\""@en ;
+    pred:summary "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. Kwong predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre. Quote: \"We create products for news to be consumed, rather than socialized and passed on.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/> .
 
 <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#recommendation-1> a pred:Recommendation ;
@@ -6167,13 +6167,13 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "The Atlantic"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/atlantic> ;
     pred:kind "organisation" ;
-    pred:summary "Author's employer; her library work began through her role there"@en .
+    pred:summary "Author's employer; Lacey's library work began through Lacey's role there"@en .
 
 <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#org-charleston-conference> a pred:Organisation ;
     rdfs:label "Charleston Conference"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/charleston-conference> ;
     pred:kind "organisation" ;
-    pred:summary "Where she encountered library technology publishers should know about"@en .
+    pred:summary "Where Lacey encountered library technology publishers should know about"@en .
 
 <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#org-flaming-hydra> a pred:Organisation ;
     rdfs:label "Flaming Hydra"@en ;
@@ -6808,7 +6808,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/#prediction-1>,
         <https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/#recommendation-2> ;
-    pred:summary "Kung argues that AI is becoming a political and economic weapon, pushing nations towards domestic technologies. He predicts this regional tribalism will slow journalists' adoption of useful AI tools and hinder cross-border sharing, and calls for an equitable global approach to AI adoption in news. Quote: \"AI is being positioned as a political and economic weapon.\""@en ;
+    pred:summary "Kung argues that AI is becoming a political and economic weapon, pushing nations towards domestic technologies. Kung predicts this regional tribalism will slow journalists' adoption of useful AI tools and hinder cross-border sharing, and calls for an equitable global approach to AI adoption in news. Quote: \"AI is being positioned as a political and economic weapon.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/> .
 
 <https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/#recommendation-1> a pred:Recommendation ;
@@ -7907,7 +7907,7 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "London School of Economics / JournalismAI"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/london-school-of-economics-journalismai> ;
     pred:kind "organisation" ;
-    pred:summary "Author's institution and initiative, mentioned in his bio."@en .
+    pred:summary "Author's institution and initiative, mentioned in Beckett's bio."@en .
 
 <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Use AI to support strong human journalism rather than trying to keep it out"@en ;
@@ -8413,7 +8413,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#recommendation-4> ;
-    pred:summary "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. He predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans. Quote: \"Anyone with an IP address these days can claim to be a journalist.\""@en ;
+    pred:summary "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. Ralston predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans. Quote: \"Anyone with an IP address these days can claim to be a journalist.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/> .
 
@@ -9580,7 +9580,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#prediction-2>,
         <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#recommendation-2> ;
-    pred:summary "Christin argues that 'influencer' lumps together very different careers, and that a creator's revenue model shapes what they publish. From seven years of research she identifies hucksters (sponsorship), entertainers (platform ad shares) and gurus (direct audience payments), each with distinct content incentives that AI is amplifying. Quote: \"In 2027, we need to change how we talk about social media influencers.\""@en ;
+    pred:summary "Christin argues that 'influencer' lumps together very different careers, and that a creator's revenue model shapes what they publish. From seven years of research Christin identifies hucksters (sponsorship), entertainers (platform ad shares) and gurus (direct audience payments), each with distinct content incentives that AI is amplifying. Quote: \"In 2027, we need to change how we talk about social media influencers.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#piece>,
         <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/> .
@@ -9614,7 +9614,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#recommendation-4> ;
-    pred:summary "Royal predicts that media-related degrees will shift towards content creation and product management, though slowly. Content creation is a natural fit already reflected in new courses, while product management is harder, requiring coding, AI and product strategy skills. She argues for one integrated, flexible curriculum rather than new degrees for every technological shift. Quote: \"We need to craft programs that are current, flexible and adaptable.\""@en ;
+    pred:summary "Royal predicts that media-related degrees will shift towards content creation and product management, though slowly. Content creation is a natural fit already reflected in new courses, while product management is harder, requiring coding, AI and product strategy skills. Royal argues for one integrated, flexible curriculum rather than new degrees for every technological shift. Quote: \"We need to craft programs that are current, flexible and adaptable.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/> .
 
@@ -9852,9 +9852,9 @@ pred:summary a owl:DatatypeProperty ;
     pred:summary "Local outlets posting natively on social platforms will be well positioned to survive."@en .
 
 <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#prediction-1> a pred:Prediction ;
-    rdfs:label "His inbox will fill with AI product pitches he does not want"@en ;
+    rdfs:label "Mader's inbox will fill with AI product pitches Mader does not want"@en ;
     pred:kind "prediction" ;
-    pred:summary "His inbox will fill with AI product pitches he does not want."@en .
+    pred:summary "Mader's inbox will fill with AI product pitches Mader does not want."@en .
 
 <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#prediction-2> a pred:Prediction ;
     rdfs:label "Smart publishers will prioritise deeper community relationships over scale"@en ;
@@ -10074,7 +10074,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#prediction-3>,
         <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#prediction-4>,
         <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#recommendation-1> ;
-    pred:summary "McNeil argues physical media is enduring, valued now for quality and durability rather than trendiness. As online content becomes more formulaic and AI-generated, she expects renewed interest in print magazines, including vintage issues, and in the cohesive vision of well-edited titles, particularly among younger readers used to consuming media piecemeal. Quote: \"Physical media hasn't gone away.\""@en ;
+    pred:summary "McNeil argues physical media is enduring, valued now for quality and durability rather than trendiness. As online content becomes more formulaic and AI-generated, McNeil expects renewed interest in print magazines, including vintage issues, and in the cohesive vision of well-edited titles, particularly among younger readers used to consuming media piecemeal. Quote: \"Physical media hasn't gone away.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece>,
         <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/> .
@@ -10252,7 +10252,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#recommendation-4> ;
-    pred:summary "Revisiting his bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech. Media owners who complied early with the administration will not become defenders of journalism, so journalists and independent institutions must band together and refuse to treat the damage as permanent. Quote: \"Bad actors have spent two years shattering norms.\""@en ;
+    pred:summary "Revisiting Sleight's bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech. Media owners who complied early with the administration will not become defenders of journalism, so journalists and independent institutions must band together and refuse to treat the damage as permanent. Quote: \"Bad actors have spent two years shattering norms.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/shattered-is-a-choice/> .
 
@@ -10338,7 +10338,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/#recommendation-3> ;
-    pred:summary "Chan argues that journalism's slow, tradition-bound habits mean new ideas go unfunded while AI races ahead, so newsrooms default to cost cutting rather than learning what audiences need. She calls on wealthy tech figures to pool multiyear, risk-tolerant funding for audience-led experiments, pointing to outlets that grew by serving community needs. Quote: \"Journalism has never had that kind of risk capital (or tolerance).\""@en ;
+    pred:summary "Chan argues that journalism's slow, tradition-bound habits mean new ideas go unfunded while AI races ahead, so newsrooms default to cost cutting rather than learning what audiences need. Chan calls on wealthy tech figures to pool multiyear, risk-tolerant funding for audience-led experiments, pointing to outlets that grew by serving community needs. Quote: \"Journalism has never had that kind of risk capital (or tolerance).\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/> .
 
@@ -10435,7 +10435,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/#prediction-1>,
         <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/#recommendation-2> ;
-    pred:summary "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially oriented form, as audiences tire of misleading AI visuals and distrust claims of objectivity. Pointing to Mona Chalabi's appointment as New York City's first public artist-in-residence and to W.E.B. Du Bois's hand-drawn data portraits, she frames this as a return to earlier practice. Quote: \"Most infographics we encounter today feel a bit like the place where humanness and truth go to die.\""@en ;
+    pred:summary "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially oriented form, as audiences tire of misleading AI visuals and distrust claims of objectivity. Pointing to Mona Chalabi's appointment as New York City's first public artist-in-residence and to W.E.B. Du Bois's hand-drawn data portraits, Rudd frames this as a return to earlier practice. Quote: \"Most infographics we encounter today feel a bit like the place where humanness and truth go to die.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/> .
 
@@ -10932,7 +10932,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-2>,
         <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-3>,
         <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#recommendation-1> ;
-    pred:summary "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. He acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions. Quote: \"Pangram is controversial, and far from perfect.\""@en ;
+    pred:summary "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. Mintz acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions. Quote: \"Pangram is controversial, and far from perfect.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/> .
 
 <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#piece> a pred:Piece ;
@@ -10955,7 +10955,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-4> ;
-    pred:summary "Drawing on her dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public. Quote: \"LLMs are a means to an end.\""@en ;
+    pred:summary "Drawing on Connelly's dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public. Quote: \"LLMs are a means to an end.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/> .
 
@@ -10998,7 +10998,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#recommendation-3> ;
-    pred:summary "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. He criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things. Quote: \"Innovation in journalism comes from understanding the jobs people face and optimizing for that.\""@en ;
+    pred:summary "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. Restivo criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things. Quote: \"Innovation in journalism comes from understanding the jobs people face and optimizing for that.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece>,
         <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/> .
@@ -11089,7 +11089,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#recommendation-5> ;
-    pred:summary "Bui argues that quality reporting alone will not keep small and solo newsrooms alive; what they lack is operational infrastructure such as payroll, bookkeeping, fundraising, succession planning and staff benefits. She calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants. Quote: \"Good journalism isn’t going to save journalism.\""@en ;
+    pred:summary "Bui argues that quality reporting alone will not keep small and solo newsrooms alive; what they lack is operational infrastructure such as payroll, bookkeeping, fundraising, succession planning and staff benefits. Bui calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants. Quote: \"Good journalism isn’t going to save journalism.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece>,
         <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/> .
@@ -11111,7 +11111,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#recommendation-3> ;
-    pred:summary "Anglin argues that support for local news is broadening from national foundations to local donors, with Press Forward chapters across 50 regions and states pooling money for newsrooms. She predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity. Quote: \"Your newsroom's next funder could be your neighbor.\""@en ;
+    pred:summary "Anglin argues that support for local news is broadening from national foundations to local donors, with Press Forward chapters across 50 regions and states pooling money for newsrooms. Anglin predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity. Quote: \"Your newsroom's next funder could be your neighbor.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/> .
 
 <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#piece> a pred:Piece ;
@@ -11130,7 +11130,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#prediction-1>,
         <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#prediction-2>,
         <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#recommendation-1> ;
-    pred:summary "Langner says US public media faces a choice between fragmentation and collaboration after federal funding was rescinded and the Corporation for Public Broadcasting closed. He is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which he believes will make the system more resilient. Quote: \"Based on what I’ve seen over the last year, I’m feeling optimistic.\""@en ;
+    pred:summary "Langner says US public media faces a choice between fragmentation and collaboration after federal funding was rescinded and the Corporation for Public Broadcasting closed. Langner is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which Langner believes will make the system more resilient. Quote: \"Based on what I’ve seen over the last year, I’m feeling optimistic.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/> .
 
@@ -11162,7 +11162,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-5> ;
-    pred:summary "Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. She predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide. Quote: \"2027 will bring more examples like this and help us build sustainable news businesses.\""@en ;
+    pred:summary "Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. Verma predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide. Quote: \"2027 will bring more examples like this and help us build sustainable news businesses.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/> .
 
@@ -11211,7 +11211,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/no-more-gates/#claim-4>,
         <https://www.niemanlab.org/2026/12/no-more-gates/#prediction-1>,
         <https://www.niemanlab.org/2026/12/no-more-gates/#recommendation-1> ;
-    pred:summary "Adair argues that attaching '-gate' to scandals, a habit dating from Watergate, is a lazy cliché that has spread to hundreds of unrelated controversies despite years of criticism. He playfully predicts that in 2027 headline writers and pundits will finally recognise it as lame and stop using it. Quote: \"The practice is tiring but understandable.\""@en ;
+    pred:summary "Adair argues that attaching '-gate' to scandals, a habit dating from Watergate, is a lazy cliché that has spread to hundreds of unrelated controversies despite years of criticism. Adair playfully predicts that in 2027 headline writers and pundits will finally recognise it as lame and stop using it. Quote: \"The practice is tiring but understandable.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/no-more-gates/> .
 
 <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#piece> a pred:Piece ;
@@ -11235,7 +11235,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#recommendation-5> ;
-    pred:summary "Having seen much of her own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. She urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content. Quote: \"We should start having these conversations now.\""@en ;
+    pred:summary "Having seen much of Lacey's own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. Lacey urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content. Quote: \"We should start having these conversations now.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/> .
 
@@ -11336,7 +11336,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-4> ;
-    pred:summary "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. She predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one. Quote: \"The promise of artificial intelligence should be to make human-produced knowledge more valuable, not less.\""@en ;
+    pred:summary "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. Meehan predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one. Quote: \"The promise of artificial intelligence should be to make human-produced knowledge more valuable, not less.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/> .
 
@@ -11519,7 +11519,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#prediction-1>,
         <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#recommendation-2> ;
-    pred:summary "Krewson argues that California's new journalist tax credit, which requires recipients to carry media liability insurance, will have a welcome side effect: pushing independent publishers to insure themselves against lawsuits that could otherwise destroy them. He welcomes the financial boost but is more excited about the reduction in legal risk, and notes insurance may also unlock local news financing. Quote: \"Yes, the tax credits will be a welcome bolstering of bottom lines.\""@en ;
+    pred:summary "Krewson argues that California's new journalist tax credit, which requires recipients to carry media liability insurance, will have a welcome side effect: pushing independent publishers to insure themselves against lawsuits that could otherwise destroy them. Krewson welcomes the financial boost but is more excited about the reduction in legal risk, and notes insurance may also unlock local news financing. Quote: \"Yes, the tax credits will be a welcome bolstering of bottom lines.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/> .
 
 <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#piece> a pred:Piece ;
@@ -11544,7 +11544,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#recommendation-5> ;
-    pred:summary "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice. Citing peers worldwide, he calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms. Quote: \"AI can be a canvas for radical collaboration.\""@en ;
+    pred:summary "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice. Citing peers worldwide, Nguyen calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms. Quote: \"AI can be a canvas for radical collaboration.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece>,
         <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/> .
@@ -11568,7 +11568,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#recommendation-3> ;
-    pred:summary "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on her own path to becoming the Globe's first social video journalist after a viral video, she predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards. Quote: \"It also lets viewers know that you’re human.\""@en ;
+    pred:summary "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on Sweeney's own path to becoming the Globe's first social video journalist after a viral video, Sweeney predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards. Quote: \"It also lets viewers know that you’re human.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/> .
 
@@ -11593,7 +11593,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#recommendation-4> ;
-    pred:summary "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish. Quote: \"In the AI age, connection will likely be the new reach.\""@en ;
+    pred:summary "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, Borchardt expects cooperation with peers and the public to flourish. Quote: \"In the AI age, connection will likely be the new reach.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece>,
         <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/> .
@@ -11693,7 +11693,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-5>,
         <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-6> ;
-    pred:summary "Darr argues that local news produces wide civic benefits, from crowdfunding success to lower loneliness and fairer mortgage lending, that clicks and pageviews cannot capture. As funders and policymakers increasingly treat local news as civic infrastructure, they will want evidence of civic return. He urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms. Quote: \"Randomization, when feasible, is the gold standard.\""@en ;
+    pred:summary "Darr argues that local news produces wide civic benefits, from crowdfunding success to lower loneliness and fairer mortgage lending, that clicks and pageviews cannot capture. As funders and policymakers increasingly treat local news as civic infrastructure, they will want evidence of civic return. Darr urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms. Quote: \"Randomization, when feasible, is the gold standard.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/> .
 
 <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#piece> a pred:Piece ;
@@ -11718,7 +11718,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-4>,
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-5>,
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#recommendation-1> ;
-    pred:summary "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. She predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive. Quote: \"Older people may continue to watch CNN, but Gen Z will not.\""@en ;
+    pred:summary "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. Headlee predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive. Quote: \"Older people may continue to watch CNN, but Gen Z will not.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/> .
 
 <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#piece> a pred:Piece ;
@@ -11744,7 +11744,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#recommendation-5> ;
-    pred:summary "Kodner argues that unbundling, selling smaller products separately, is a proven revenue route, citing the New York Times' non-news subscriptions and Substack. He predicts established publishers will sell standalone, lower-priced newsletters in 2027 as a cheap way to build paid relationships with readers not ready for full subscriptions, using Haaretz's early results as evidence. Quote: \"Email delivery is probably the best way to find audience segments and communicate with them.\""@en ;
+    pred:summary "Kodner argues that unbundling, selling smaller products separately, is a proven revenue route, citing the New York Times' non-news subscriptions and Substack. Kodner predicts established publishers will sell standalone, lower-priced newsletters in 2027 as a cheap way to build paid relationships with readers not ready for full subscriptions, using Haaretz's early results as evidence. Quote: \"Email delivery is probably the best way to find audience segments and communicate with them.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#piece>,
         <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/> .
@@ -11794,7 +11794,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#prediction-1>,
         <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#recommendation-2> ;
-    pred:summary "Wick holds up a Boston Globe feature about a western Massachusetts bar's pandemic masking dispute as proof that delightful, specific local storytelling can pay off commercially. She predicts more local outlets in 2027 will pair accountability reporting with vivid storytelling and humour. Quote: \"Still, it can sometimes feel like all vegetables and no dessert.\""@en ;
+    pred:summary "Wick holds up a Boston Globe feature about a western Massachusetts bar's pandemic masking dispute as proof that delightful, specific local storytelling can pay off commercially. Wick predicts more local outlets in 2027 will pair accountability reporting with vivid storytelling and humour. Quote: \"Still, it can sometimes feel like all vegetables and no dessert.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#piece>,
         <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/> .
@@ -11888,7 +11888,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-4> ;
-    pred:summary "After the closure of the Corporation for Public Broadcasting, Rispoli argues the moment calls not for restoration but for reinventing public media for a post-broadcast era. He predicts 2027 will begin a revival built on an alliance between public media and a growing civic media field, linking state funding campaigns to federal action. Quote: \"In 2027, this possibility will begin turning into reality.\""@en ;
+    pred:summary "After the closure of the Corporation for Public Broadcasting, Rispoli argues the moment calls not for restoration but for reinventing public media for a post-broadcast era. Rispoli predicts 2027 will begin a revival built on an alliance between public media and a growing civic media field, linking state funding campaigns to federal action. Quote: \"In 2027, this possibility will begin turning into reality.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/> .
 
 <https://promptugal.news/id/pred/person/alexandra-borchardt> a pred:Person ;
@@ -11980,7 +11980,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#prediction-2>,
         <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#recommendation-2> ;
-    pred:summary "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting his own earlier predictions about democracy-focused coverage missed, he expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers. Quote: \"The public cares deeply about corruption.\""@en ;
+    pred:summary "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting Donohue's own earlier predictions about democracy-focused coverage missed, Donohue expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers. Quote: \"The public cares deeply about corruption.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/> .
 
@@ -12005,7 +12005,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#recommendation-4> ;
-    pred:summary "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. She calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027. Quote: \"It means no longer staying in the safe zone.\""@en ;
+    pred:summary "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. Brown calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027. Quote: \"It means no longer staying in the safe zone.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/> .
 
@@ -12065,7 +12065,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#recommendation-5> ;
-    pred:summary "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on her planning background and Tom Rosenstiel's argument that journalism should help people improve communities, she predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox. Quote: \"Journalism has a last-mile problem.\""@en ;
+    pred:summary "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on Ignaczak's planning background and Tom Rosenstiel's argument that journalism should help people improve communities, Ignaczak predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox. Quote: \"Journalism has a last-mile problem.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/> .
 
 <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#piece> a pred:Piece ;
@@ -12108,7 +12108,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#recommendation-3> ;
-    pred:summary "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do. Quote: \"Instead of chasing scale, smart publishers will prioritize deepening relationships with their communities and audiences.\""@en ;
+    pred:summary "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something Mader doubts AI can do. Quote: \"Instead of chasing scale, smart publishers will prioritize deepening relationships with their communities and audiences.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#piece> a pred:Piece ;
@@ -12155,7 +12155,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#recommendation-4> ;
-    pred:summary "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. He predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs. Quote: \"Nobody else makes immaculate bits at our scale.\""@en ;
+    pred:summary "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. Karolian predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs. Quote: \"Nobody else makes immaculate bits at our scale.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/> .
 
@@ -12201,7 +12201,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#recommendation-3> ;
-    pred:summary "White argues that news subscriptions have been sold nearly entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. She expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers. Quote: \"Subscription is one-way and built for volume, while membership is two-way\""@en ;
+    pred:summary "White argues that news subscriptions have been sold nearly entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. White expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers. Quote: \"Subscription is one-way and built for volume, while membership is two-way\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/> .
 
@@ -12224,7 +12224,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#recommendation-3> ;
-    pred:summary "Werkmeister observes that more journalism students already run their own content channels, so 2027 cohorts will collectively command far bigger followings than before. He argues schools should build one-to-one creator coaching into traditional degrees rather than spin off separate programmes, since journalism training still offers story skills, ethics and a trust signal. The line between content and journalism now depends on the individual post, not on credentials. Quote: \"Creators can cross that journalism line from one post to the next.\""@en ;
+    pred:summary "Werkmeister observes that more journalism students already run their own content channels, so 2027 cohorts will collectively command far bigger followings than before. Werkmeister argues schools should build one-to-one creator coaching into traditional degrees rather than spin off separate programmes, since journalism training still offers story skills, ethics and a trust signal. The line between content and journalism now depends on the individual post, not on credentials. Quote: \"Creators can cross that journalism line from one post to the next.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/> .
 
@@ -12271,7 +12271,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#recommendation-4> ;
-    pred:summary "Mina argues that the attention economy is saturated and audiences' capacity for news is strained, so journalism should invest in demand-side work: finding out what people actually need and building lasting relationships around it. Drawing on the idea of an 'intention economy', she warns that generative AI firms will compete to shape what users ask next, and says local outlets, embedded in their communities, are well placed to respond. Quote: \"Searls’s intention economy is a vision and not a current reality.\""@en ;
+    pred:summary "Mina argues that the attention economy is saturated and audiences' capacity for news is strained, so journalism should invest in demand-side work: finding out what people actually need and building lasting relationships around it. Drawing on the idea of an 'intention economy', Mina warns that generative AI firms will compete to shape what users ask next, and says local outlets, embedded in their communities, are well placed to respond. Quote: \"Searls’s intention economy is a vision and not a current reality.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#piece>,
         <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/> .
@@ -12529,7 +12529,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#prediction-2>,
         <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#recommendation-2> ;
-    pred:summary "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, he wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed. Quote: \"Much distrust of media is downstream of partisanship\""@en ;
+    pred:summary "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, Holcomb wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed. Quote: \"Much distrust of media is downstream of partisanship\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/> .
 
 <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim> a pred:Claim ;
@@ -12538,7 +12538,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#org-new-york-times-marketplace-vox>,
         <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#org-vox> ;
     pred:kind "claim" ;
-    pred:summary "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. She argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives."@en ;
+    pred:summary "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. Chittal argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#prediction-1> .
 
 <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> a pred:Piece ;
@@ -12620,7 +12620,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#recommendation-3> ;
-    pred:summary "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must rethink delivery, and predicts that in 2027 more will use humour deliberately to build readership and loyalty. Drawing on satire's long history and Poynter's own meme experience, she says humour attracts people who would scroll past news and can speak truth to power. Quote: \"Humor offers audiences and journalists catharsis, and also connection.\""@en ;
+    pred:summary "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must rethink delivery, and predicts that in 2027 more will use humour deliberately to build readership and loyalty. Drawing on satire's long history and Poynter's own meme experience, Johnson says humour attracts people who would scroll past news and can speak truth to power. Quote: \"Humor offers audiences and journalists catharsis, and also connection.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/> .
 
 <https://promptugal.news/id/pred/person/joy-mayer> a pred:Person ;
@@ -12695,7 +12695,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#org-morgan-state-university>,
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#org-tiny-news-collective> ;
     pred:kind "claim" ;
-    pred:summary "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. She predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive."@en ;
+    pred:summary "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. Headlee predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-1>,
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-2>,
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-3>,
@@ -12722,7 +12722,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#recommendation-4> ;
-    pred:summary "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. He predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix. Quote: \"Publishers should be experimenting as much as possible.\""@en ;
+    pred:summary "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. Salanga predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix. Quote: \"Publishers should be experimenting as much as possible.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/> .
 
@@ -12735,7 +12735,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/no-more-gates/#org-society-for-the-promotion-of-good-grammar>,
         <https://www.niemanlab.org/2026/12/no-more-gates/#org-wikipedia> ;
     pred:kind "claim" ;
-    pred:summary "Adair argues that attaching '-gate' to scandals, a habit dating from Watergate, is a lazy cliché that has spread to hundreds of unrelated controversies despite years of criticism. He playfully predicts that in 2027 headline writers and pundits will finally recognise it as lame and stop using it."@en ;
+    pred:summary "Adair argues that attaching '-gate' to scandals, a habit dating from Watergate, is a lazy cliché that has spread to hundreds of unrelated controversies despite years of criticism. Adair playfully predicts that in 2027 headline writers and pundits will finally recognise it as lame and stop using it."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/no-more-gates/#prediction-1> .
 
 <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim> a pred:Claim ;
@@ -12746,7 +12746,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#org-realreal-and-thredup>,
         <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#org-whammy-videotheque-be-kind-cinefile-and-vidots> ;
     pred:kind "claim" ;
-    pred:summary "McNeil argues physical media is enduring, valued now for quality and durability rather than trendiness. As online content becomes more formulaic and AI-generated, she expects renewed interest in print magazines, including vintage issues, and in the cohesive vision of well-edited titles, particularly among younger readers used to consuming media piecemeal."@en ;
+    pred:summary "McNeil argues physical media is enduring, valued now for quality and durability rather than trendiness. As online content becomes more formulaic and AI-generated, McNeil expects renewed interest in print magazines, including vintage issues, and in the cohesive vision of well-edited titles, particularly among younger readers used to consuming media piecemeal."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#prediction-1>,
         <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#prediction-2>,
         <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#prediction-3>,
@@ -12781,7 +12781,7 @@ pred:Theme a owl:Class ;
     rdfs:label "Kung argues that AI is becoming a political and economic weapon, pushing nations towards…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/#org-associated-press> ;
     pred:kind "claim" ;
-    pred:summary "Kung argues that AI is becoming a political and economic weapon, pushing nations towards domestic technologies. He predicts this regional tribalism will slow journalists' adoption of useful AI tools and hinder cross-border sharing, and calls for an equitable global approach to AI adoption in news."@en ;
+    pred:summary "Kung argues that AI is becoming a political and economic weapon, pushing nations towards domestic technologies. Kung predicts this regional tribalism will slow journalists' adoption of useful AI tools and hinder cross-border sharing, and calls for an equitable global approach to AI adoption in news."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/#prediction-1> .
 
 <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#claim> a pred:Claim ;
@@ -12820,7 +12820,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#recommendation-3> ;
-    pred:summary "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. She sees creator standards moving from neutrality towards transparency about bias. Quote: \"Creators have an audience that decides, post by post, whether to keep believing them.\""@en ;
+    pred:summary "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. Lobdell sees creator standards moving from neutrality towards transparency about bias. Quote: \"Creators have an audience that decides, post by post, whether to keep believing them.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#piece>,
         <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/> .
@@ -12829,7 +12829,7 @@ pred:Theme a owl:Class ;
     rdfs:label "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#org-university-of-maryland-philip-merrill-college-of-journalism> ;
     pred:kind "claim" ;
-    pred:summary "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but he cautions against simply satisfying readers, since journalism should provoke and help people ask better questions."@en ;
+    pred:summary "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but Trielli cautions against simply satisfying readers, since journalism should provoke and help people ask better questions."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#prediction-1>,
         <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#prediction-2> .
 
@@ -12849,7 +12849,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#prediction-2>,
         <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#recommendation-2> ;
-    pred:summary "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but he cautions against simply satisfying readers, since journalism should provoke and help people ask better questions. Quote: \"Rather than provide simple answers, we might prefer to help our readers ask better questions.\""@en ;
+    pred:summary "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but Trielli cautions against simply satisfying readers, since journalism should provoke and help people ask better questions. Quote: \"Rather than provide simple answers, we might prefer to help our readers ask better questions.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/> .
 
@@ -12872,7 +12872,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#recommendation-3> ;
-    pred:summary "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, she rejects the resignation she heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants. Quote: \"Local news remains in crisis, as it has been now for decades.\""@en ;
+    pred:summary "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, Turner rejects the resignation Turner heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants. Quote: \"Local news remains in crisis, as it has been now for decades.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/> .
 
 <https://promptugal.news/id/pred/person/daniel-trielli> a pred:Person ;
@@ -12897,7 +12897,7 @@ pred:Theme a owl:Class ;
     pred:cites <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#org-boston-globe>,
         <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#org-instagram-tiktok-youtube> ;
     pred:kind "claim" ;
-    pred:summary "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on her own path to becoming the Globe's first social video journalist after a viral video, she predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards."@en ;
+    pred:summary "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on Sweeney's own path to becoming the Globe's first social video journalist after a viral video, Sweeney predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#prediction-1>,
         <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#prediction-2>,
         <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#prediction-3> .
@@ -13012,7 +13012,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#recommendation-4> ;
-    pred:summary "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. She hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks. Quote: \"Let's stop pretending creators are a different species of communicators.\""@en ;
+    pred:summary "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. Mayer hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks. Quote: \"Let's stop pretending creators are a different species of communicators.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/> .
 
@@ -13045,7 +13045,7 @@ pred:Theme a owl:Class ;
     rdfs:label "Lowe argues that AI now completes routine tasks like archive and records searches in…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#org-florida-a-m-university> ;
     pred:kind "claim" ;
-    pred:summary "Lowe argues that AI now completes routine tasks like archive and records searches in moments, freeing time but removing the learning those tasks once carried, such as patience, verification and news judgement. With fewer editors and coaches and rising expectations of young journalists, she predicts 2027's debate will move from whether trainees use AI to how mentorship and experience are preserved, and calls for a new apprenticeship pathway rather than a rebuilt old one."@en ;
+    pred:summary "Lowe argues that AI now completes routine tasks like archive and records searches in moments, freeing time but removing the learning those tasks once carried, such as patience, verification and news judgement. With fewer editors and coaches and rising expectations of young journalists, Lowe predicts 2027's debate will move from whether trainees use AI to how mentorship and experience are preserved, and calls for a new apprenticeship pathway rather than a rebuilt old one."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#prediction-1>,
         <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#prediction-2> .
 
@@ -13058,7 +13058,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#org-radio-catskill-and-wiox-community-radio>,
         <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#org-san-antonio-report-and-texas-public-radio> ;
     pred:kind "claim" ;
-    pred:summary "Langner says US public media faces a choice between fragmentation and collaboration after federal funding was rescinded and the Corporation for Public Broadcasting closed. He is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which he believes will make the system more resilient."@en ;
+    pred:summary "Langner says US public media faces a choice between fragmentation and collaboration after federal funding was rescinded and the Corporation for Public Broadcasting closed. Langner is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which Langner believes will make the system more resilient."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#prediction-1>,
         <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#prediction-2> .
 
@@ -13081,7 +13081,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#recommendation-5>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#recommendation-6> ;
-    pred:summary "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. She surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix. Quote: \"Sometimes, all it takes is an experiment.\""@en ;
+    pred:summary "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. Glickhouse surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix. Quote: \"Sometimes, all it takes is an experiment.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/> .
 
 <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim> a pred:Claim ;
@@ -13145,7 +13145,7 @@ pred:Theme a owl:Class ;
     pred:cites <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#org-boston-globe>,
         <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#org-l-a-material> ;
     pred:kind "claim" ;
-    pred:summary "Wick holds up a Boston Globe feature about a western Massachusetts bar's pandemic masking dispute as proof that delightful, specific local storytelling can pay off commercially. She predicts more local outlets in 2027 will pair accountability reporting with vivid storytelling and humour."@en ;
+    pred:summary "Wick holds up a Boston Globe feature about a western Massachusetts bar's pandemic masking dispute as proof that delightful, specific local storytelling can pay off commercially. Wick predicts more local outlets in 2027 will pair accountability reporting with vivid storytelling and humour."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#prediction-1> .
 
 <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> a pred:Piece ;
@@ -13261,7 +13261,7 @@ pred:Theme a owl:Class ;
     pred:cites <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#org-brookline-news>,
         <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#org-pangram> ;
     pred:kind "claim" ;
-    pred:summary "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. He acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions."@en ;
+    pred:summary "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. Mintz acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-1>,
         <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-2>,
         <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-3> .
@@ -13286,7 +13286,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#org-reynolds-journalism-institute-rji>,
         <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#org-yeseo> ;
     pred:kind "claim" ;
-    pred:summary "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. He criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things."@en ;
+    pred:summary "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. Restivo criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#prediction-1>,
         <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#prediction-2> .
 
@@ -13296,7 +13296,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#org-calmatters>,
         <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#org-us-congress> ;
     pred:kind "claim" ;
-    pred:summary "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting his own earlier predictions about democracy-focused coverage missed, he expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers."@en ;
+    pred:summary "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting Donohue's own earlier predictions about democracy-focused coverage missed, Donohue expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#prediction-1>,
         <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#prediction-2> .
 
@@ -13364,7 +13364,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#org-current>,
         <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#org-google-pinpoint> ;
     pred:kind "claim" ;
-    pred:summary "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do."@en ;
+    pred:summary "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something Mader doubts AI can do."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#prediction-1>,
         <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#prediction-2> .
 
@@ -13398,7 +13398,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/#org-nyc-mayor-s-office>,
         <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/#org-university-of-calgary> ;
     pred:kind "claim" ;
-    pred:summary "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially oriented form, as audiences tire of misleading AI visuals and distrust claims of objectivity. Pointing to Mona Chalabi's appointment as New York City's first public artist-in-residence and to W.E.B. Du Bois's hand-drawn data portraits, she frames this as a return to earlier practice."@en ;
+    pred:summary "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially oriented form, as audiences tire of misleading AI visuals and distrust claims of objectivity. Pointing to Mona Chalabi's appointment as New York City's first public artist-in-residence and to W.E.B. Du Bois's hand-drawn data portraits, Rudd frames this as a return to earlier practice."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/#prediction-1> .
 
 <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim> a pred:Claim ;
@@ -13408,7 +13408,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#org-cnn>,
         <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#org-reuters-institute> ;
     pred:kind "claim" ;
-    pred:summary "Werkmeister observes that more journalism students already run their own content channels, so 2027 cohorts will collectively command far bigger followings than before. He argues schools should build one-to-one creator coaching into traditional degrees rather than spin off separate programmes, since journalism training still offers story skills, ethics and a trust signal. The line between content and journalism now depends on the individual post, not on credentials."@en ;
+    pred:summary "Werkmeister observes that more journalism students already run their own content channels, so 2027 cohorts will collectively command far bigger followings than before. Werkmeister argues schools should build one-to-one creator coaching into traditional degrees rather than spin off separate programmes, since journalism training still offers story skills, ethics and a trust signal. The line between content and journalism now depends on the individual post, not on credentials."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#prediction-1>,
         <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#prediction-2> .
 
@@ -13430,14 +13430,14 @@ pred:Theme a owl:Class ;
     pred:cites <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#org-instagram>,
         <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#org-news-creator-corps> ;
     pred:kind "claim" ;
-    pred:summary "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. She sees creator standards moving from neutrality towards transparency about bias."@en ;
+    pred:summary "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. Lobdell sees creator standards moving from neutrality towards transparency about bias."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#prediction-1> .
 
 <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#claim> a pred:Claim ;
     rdfs:label "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#org-nevada-independent> ;
     pred:kind "claim" ;
-    pred:summary "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. He predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans."@en ;
+    pred:summary "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. Ralston predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#prediction-1>,
         <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#prediction-2>,
         <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#prediction-3> .
@@ -13459,10 +13459,10 @@ pred:Theme a owl:Class ;
     pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim> a pred:Claim ;
-    rdfs:label "Drawing on her dissertation research with OSINT investigative journalists, Connelly…"@en ;
+    rdfs:label "Drawing on Connelly's dissertation research with OSINT investigative journalists…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#org-bloomberg> ;
     pred:kind "claim" ;
-    pred:summary "Drawing on her dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public."@en ;
+    pred:summary "Drawing on Connelly's dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#prediction-1>,
         <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#prediction-2> .
 
@@ -13472,7 +13472,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#org-minnesota-journalism-center-university-of-minnesota>,
         <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#org-pew-research-center> ;
     pred:kind "claim" ;
-    pred:summary "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. He acknowledges this is expensive and unproven as a business."@en ;
+    pred:summary "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. Toff acknowledges this is expensive and unproven as a business."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#prediction-1>,
         <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#prediction-2>,
         <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#prediction-3>,
@@ -13485,7 +13485,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#org-fox-news>,
         <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#org-pew-research-center-and-gallup> ;
     pred:kind "claim" ;
-    pred:summary "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, he wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed."@en ;
+    pred:summary "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, Holcomb wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#prediction-1>,
         <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#prediction-2> .
 
@@ -13499,7 +13499,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#org-press-forward>,
         <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#org-texas-public-radio-and-san-antonio-report> ;
     pred:kind "claim" ;
-    pred:summary "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration."@en ;
+    pred:summary "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and Hoffman predicts 2027 will start a phase of radical collaboration."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#prediction-1> .
 
 <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#claim> a pred:Claim ;
@@ -13507,7 +13507,7 @@ pred:Theme a owl:Class ;
     pred:cites <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#org-calmatters>,
         <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#org-texas-state-university> ;
     pred:kind "claim" ;
-    pred:summary "Royal predicts that media-related degrees will shift towards content creation and product management, though slowly. Content creation is a natural fit already reflected in new courses, while product management is harder, requiring coding, AI and product strategy skills. She argues for one integrated, flexible curriculum rather than new degrees for every technological shift."@en ;
+    pred:summary "Royal predicts that media-related degrees will shift towards content creation and product management, though slowly. Content creation is a natural fit already reflected in new courses, while product management is harder, requiring coding, AI and product strategy skills. Royal argues for one integrated, flexible curriculum rather than new degrees for every technological shift."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#prediction-1>,
         <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#prediction-2> .
 
@@ -13517,7 +13517,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#org-corporation-for-public-broadcasting>,
         <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#org-us-congress> ;
     pred:kind "claim" ;
-    pred:summary "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. She calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027."@en ;
+    pred:summary "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. Brown calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#prediction-1>,
         <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#prediction-2> .
 
@@ -13554,7 +13554,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#org-reporters-without-borders-rsf>,
         <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#org-tiny-news-collective> ;
     pred:kind "claim" ;
-    pred:summary "Bui argues that quality reporting alone will not keep small and solo newsrooms alive; what they lack is operational infrastructure such as payroll, bookkeeping, fundraising, succession planning and staff benefits. She calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants."@en ;
+    pred:summary "Bui argues that quality reporting alone will not keep small and solo newsrooms alive; what they lack is operational infrastructure such as payroll, bookkeeping, fundraising, succession planning and staff benefits. Bui calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#prediction-1> .
 
 <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim> a pred:Claim ;
@@ -13602,7 +13602,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#recommendation-4> ;
-    pred:summary "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and she urges the industry not to be divided by Big Tech's familiar tactics. Quote: \"Its recipe is to sow discord and exploit rivalries.\""@en ;
+    pred:summary "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and Montoya urges the industry not to be divided by Big Tech's familiar tactics. Quote: \"Its recipe is to sow discord and exploit rivalries.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim> a pred:Claim ;
@@ -13614,7 +13614,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#org-simppl>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#org-simulmatics-corporation> ;
     pred:kind "claim" ;
-    pred:summary "Mehta argues that 'simulation intelligence', using digital twins of people run many times to estimate responses, is a more useful frame than superintelligence. Drawing on its history in physics, economics and robotics, he predicts newsrooms will adopt LLM-based simulations to model audience responses, while warning that changing conditions limit such predictions."@en ;
+    pred:summary "Mehta argues that 'simulation intelligence', using digital twins of people run many times to estimate responses, is a more useful frame than superintelligence. Drawing on its history in physics, economics and robotics, Mehta predicts newsrooms will adopt LLM-based simulations to model audience responses, while warning that changing conditions limit such predictions."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#prediction-1> .
 
 <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#claim> a pred:Claim ;
@@ -13622,17 +13622,17 @@ pred:Theme a owl:Class ;
     pred:cites <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#org-appliedxl>,
         <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#org-boston-globe-media> ;
     pred:kind "claim" ;
-    pred:summary "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. He predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs."@en ;
+    pred:summary "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. Karolian predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#prediction-1>,
         <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#prediction-2> .
 
 <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#claim> a pred:Claim ;
-    rdfs:label "Revisiting his bleak 2025 outlook, Sleight says local news remains grim, AI…"@en ;
+    rdfs:label "Revisiting Sleight's bleak 2025 outlook, Sleight says local news remains grim, AI…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#org-atlantic-and-the-wall-street-journal>,
         <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#org-nvidia>,
         <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#org-stuntbox-llc> ;
     pred:kind "claim" ;
-    pred:summary "Revisiting his bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech. Media owners who complied early with the administration will not become defenders of journalism, so journalists and independent institutions must band together and refuse to treat the damage as permanent."@en ;
+    pred:summary "Revisiting Sleight's bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech. Media owners who complied early with the administration will not become defenders of journalism, so journalists and independent institutions must band together and refuse to treat the damage as permanent."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#prediction-1>,
         <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#prediction-2>,
         <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#prediction-3>,
@@ -13643,7 +13643,7 @@ pred:Theme a owl:Class ;
     pred:cites <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#org-wikimedia-foundation>,
         <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#org-wikipedia> ;
     pred:kind "claim" ;
-    pred:summary "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. She predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one."@en ;
+    pred:summary "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. Meehan predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#prediction-1>,
         <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#prediction-2> .
 
@@ -13671,7 +13671,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#org-village-media>,
         <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#org-youtube> ;
     pred:kind "claim" ;
-    pred:summary "Mina argues that the attention economy is saturated and audiences' capacity for news is strained, so journalism should invest in demand-side work: finding out what people actually need and building lasting relationships around it. Drawing on the idea of an 'intention economy', she warns that generative AI firms will compete to shape what users ask next, and says local outlets, embedded in their communities, are well placed to respond."@en ;
+    pred:summary "Mina argues that the attention economy is saturated and audiences' capacity for news is strained, so journalism should invest in demand-side work: finding out what people actually need and building lasting relationships around it. Drawing on the idea of an 'intention economy', Mina warns that generative AI firms will compete to shape what users ask next, and says local outlets, embedded in their communities, are well placed to respond."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#prediction-1>,
         <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#prediction-2> .
 
@@ -13714,7 +13714,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#org-social-finance>,
         <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#org-state-of-california> ;
     pred:kind "claim" ;
-    pred:summary "Krewson argues that California's new journalist tax credit, which requires recipients to carry media liability insurance, will have a welcome side effect: pushing independent publishers to insure themselves against lawsuits that could otherwise destroy them. He welcomes the financial boost but is more excited about the reduction in legal risk, and notes insurance may also unlock local news financing."@en ;
+    pred:summary "Krewson argues that California's new journalist tax credit, which requires recipients to carry media liability insurance, will have a welcome side effect: pushing independent publishers to insure themselves against lawsuits that could otherwise destroy them. Krewson welcomes the financial boost but is more excited about the reduction in legal risk, and notes insurance may also unlock local news financing."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#prediction-1> .
 
 <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim> a pred:Claim ;
@@ -13725,7 +13725,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#org-tiktok>,
         <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#org-trusting-news> ;
     pred:kind "claim" ;
-    pred:summary "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. She hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks."@en ;
+    pred:summary "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. Mayer hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#prediction-1> .
 
 <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim> a pred:Claim ;
@@ -13750,7 +13750,7 @@ pred:Theme a owl:Class ;
     pred:cites <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#org-stanford-university>,
         <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#org-university-of-chicago-press> ;
     pred:kind "claim" ;
-    pred:summary "Christin argues that 'influencer' lumps together very different careers, and that a creator's revenue model shapes what they publish. From seven years of research she identifies hucksters (sponsorship), entertainers (platform ad shares) and gurus (direct audience payments), each with distinct content incentives that AI is amplifying."@en ;
+    pred:summary "Christin argues that 'influencer' lumps together very different careers, and that a creator's revenue model shapes what they publish. From seven years of research Christin identifies hucksters (sponsorship), entertainers (platform ad shares) and gurus (direct audience payments), each with distinct content incentives that AI is amplifying."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#prediction-1>,
         <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#prediction-2> .
 
@@ -13762,7 +13762,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#org-press-forward>,
         <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#org-state-of-california> ;
     pred:kind "claim" ;
-    pred:summary "Darr argues that local news produces wide civic benefits, from crowdfunding success to lower loneliness and fairer mortgage lending, that clicks and pageviews cannot capture. As funders and policymakers increasingly treat local news as civic infrastructure, they will want evidence of civic return. He urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms."@en ;
+    pred:summary "Darr argues that local news produces wide civic benefits, from crowdfunding success to lower loneliness and fairer mortgage lending, that clicks and pageviews cannot capture. As funders and policymakers increasingly treat local news as civic infrastructure, they will want evidence of civic return. Darr urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#prediction-1>,
         <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#prediction-2>,
         <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#prediction-3> .
@@ -13772,7 +13772,7 @@ pred:Theme a owl:Class ;
     pred:cites <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#org-audio-insurgent>,
         <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#org-magnificent-noise> ;
     pred:kind "claim" ;
-    pred:summary "As podcasting has shifted towards video, the industry has split between video advocates and audio purists. Nuzum argues both miss the point: the purpose is to get people to listen, which he frames as an attentive state of mind rather than a medium, and video is useful only when it deepens that connection."@en ;
+    pred:summary "As podcasting has shifted towards video, the industry has split between video advocates and audio purists. Nuzum argues both miss the point: the purpose is to get people to listen, which Nuzum frames as an attentive state of mind rather than a medium, and video is useful only when it deepens that connection."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#prediction-1> .
 
 <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#claim> a pred:Claim ;
@@ -13793,7 +13793,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-open-markets-institute>,
         <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-openai> ;
     pred:kind "claim" ;
-    pred:summary "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and she urges the industry not to be divided by Big Tech's familiar tactics."@en ;
+    pred:summary "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and Montoya urges the industry not to be divided by Big Tech's familiar tactics."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#prediction-1>,
         <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#prediction-2> .
 
@@ -13818,7 +13818,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#org-openai>,
         <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#org-palantir> ;
     pred:kind "claim" ;
-    pred:summary "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. He predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix."@en ;
+    pred:summary "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. Salanga predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#prediction-1>,
         <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#prediction-2> .
 
@@ -13885,7 +13885,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#org-onion>,
         <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#org-poynter-institute> ;
     pred:kind "claim" ;
-    pred:summary "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must rethink delivery, and predicts that in 2027 more will use humour deliberately to build readership and loyalty. Drawing on satire's long history and Poynter's own meme experience, she says humour attracts people who would scroll past news and can speak truth to power."@en ;
+    pred:summary "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must rethink delivery, and predicts that in 2027 more will use humour deliberately to build readership and loyalty. Drawing on satire's long history and Poynter's own meme experience, Johnson says humour attracts people who would scroll past news and can speak truth to power."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#prediction-1>,
         <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#prediction-2> .
 
@@ -13904,7 +13904,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#org-macarthur-foundation>,
         <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#org-puck-feed-me-the-bulwark> ;
     pred:kind "claim" ;
-    pred:summary "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, she rejects the resignation she heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants."@en ;
+    pred:summary "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, Turner rejects the resignation Turner heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#prediction-1> .
 
 <https://promptugal.news/id/pred/org/anthropic> a pred:Organisation ;
@@ -14025,7 +14025,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#recommendation-3> ;
-    pred:summary "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""@en ;
+    pred:summary "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and Hoffman predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/> .
 
 <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim> a pred:Claim ;
@@ -14044,7 +14044,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#org-newsgeist>,
         <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#org-report-for-america> ;
     pred:kind "claim" ;
-    pred:summary "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide outlets often cover only the capital and serve political or advertising interests rather than residents. Truly local coverage must start with listening to communities about the problems they want solved, and she expects demand for genuinely local news to grow in 2027."@en ;
+    pred:summary "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide outlets often cover only the capital and serve political or advertising interests rather than residents. Truly local coverage must start with listening to communities about the problems they want solved, and Ladd expects demand for genuinely local news to grow in 2027."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#prediction-1>,
         <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#prediction-2> .
 
@@ -14076,16 +14076,16 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-library-newsroom-project>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#org-spotlight-pa-and-the-51st> ;
     pred:kind "claim" ;
-    pred:summary "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. She surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix."@en ;
+    pred:summary "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. Glickhouse surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#prediction-1> .
 
 <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim> a pred:Claim ;
-    rdfs:label "Having seen much of her own reporting vanish through CMS migrations, acquisitions and…"@en ;
+    rdfs:label "Having seen much of Lacey's own reporting vanish through CMS migrations, acquisitions and…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#org-atlantic>,
         <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#org-charleston-conference>,
         <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#org-flaming-hydra> ;
     pred:kind "claim" ;
-    pred:summary "Having seen much of her own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. She urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content."@en ;
+    pred:summary "Having seen much of Lacey's own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. Lacey urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#prediction-1>,
         <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#prediction-2> .
 
@@ -14098,7 +14098,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/#org-sahan-journal>,
         <https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/#org-sinclair> ;
     pred:kind "claim" ;
-    pred:summary "Chan argues that journalism's slow, tradition-bound habits mean new ideas go unfunded while AI races ahead, so newsrooms default to cost cutting rather than learning what audiences need. She calls on wealthy tech figures to pool multiyear, risk-tolerant funding for audience-led experiments, pointing to outlets that grew by serving community needs."@en ;
+    pred:summary "Chan argues that journalism's slow, tradition-bound habits mean new ideas go unfunded while AI races ahead, so newsrooms default to cost cutting rather than learning what audiences need. Chan calls on wealthy tech figures to pool multiyear, risk-tolerant funding for audience-led experiments, pointing to outlets that grew by serving community needs."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/#prediction-1> .
 
 <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> a pred:Claim ;
@@ -14135,7 +14135,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#org-montclair-state-university>,
         <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#org-public-media-groundwork-project> ;
     pred:kind "claim" ;
-    pred:summary "After the closure of the Corporation for Public Broadcasting, Rispoli argues the moment calls not for restoration but for reinventing public media for a post-broadcast era. He predicts 2027 will begin a revival built on an alliance between public media and a growing civic media field, linking state funding campaigns to federal action."@en ;
+    pred:summary "After the closure of the Corporation for Public Broadcasting, Rispoli argues the moment calls not for restoration but for reinventing public media for a post-broadcast era. Rispoli predicts 2027 will begin a revival built on an alliance between public media and a growing civic media field, linking state funding campaigns to federal action."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-1>,
         <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-2>,
         <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-3> .
@@ -14189,7 +14189,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#recommendation-4> ;
-    pred:summary "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. He acknowledges this is expensive and unproven as a business. Quote: \"It is not enough to merely meet audiences where they are.\""@en ;
+    pred:summary "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. Toff acknowledges this is expensive and unproven as a business. Quote: \"It is not enough to merely meet audiences where they are.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/> .
 
@@ -14227,7 +14227,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-project-c>,
         <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-republican-national-committee> ;
     pred:kind "claim" ;
-    pred:summary "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. She argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges."@en ;
+    pred:summary "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. Nelson argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#prediction-1>,
         <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#prediction-2> .
 
@@ -14256,7 +14256,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#recommendation-4> ;
-    pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. He predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration. Quote: \"Running open models on hardware inside the newsroom is key to journalistic independence.\""@en ;
+    pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. Grut predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration. Quote: \"Running open models on hardware inside the newsroom is key to journalistic independence.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/> .
 
 <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#claim> a pred:Claim ;
@@ -14266,7 +14266,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#org-iowa-press-forward-chapter>,
         <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#org-press-forward> ;
     pred:kind "claim" ;
-    pred:summary "Anglin argues that support for local news is broadening from national foundations to local donors, with Press Forward chapters across 50 regions and states pooling money for newsrooms. She predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity."@en ;
+    pred:summary "Anglin argues that support for local news is broadening from national foundations to local donors, with Press Forward chapters across 50 regions and states pooling money for newsrooms. Anglin predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#prediction-1> .
 
 <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#claim> a pred:Claim ;
@@ -14274,7 +14274,7 @@ pred:Theme a owl:Class ;
     pred:cites <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#org-civic-action-toolbox>,
         <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#org-planet-detroit> ;
     pred:kind "claim" ;
-    pred:summary "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on her planning background and Tom Rosenstiel's argument that journalism should help people improve communities, she predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox."@en ;
+    pred:summary "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on Ignaczak's planning background and Tom Rosenstiel's argument that journalism should help people improve communities, Ignaczak predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#prediction-1> .
 
 <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim> a pred:Claim ;
@@ -14323,7 +14323,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-wan-ifra-and-ebu>,
         <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-we-publish> ;
     pred:kind "claim" ;
-    pred:summary "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish."@en ;
+    pred:summary "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, Borchardt expects cooperation with peers and the public to flourish."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-1>,
         <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-2>,
         <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-3>,
@@ -14352,7 +14352,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#recommendation-5> ;
-    pred:summary "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. She argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges. Quote: \"Bias is allowed, but hiding it is not.\""@en ;
+    pred:summary "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. Nelson argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges. Quote: \"Bias is allowed, but hiding it is not.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/> .
 
 <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim> a pred:Claim ;
@@ -14365,7 +14365,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#org-meta>,
         <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#org-schibsted> ;
     pred:kind "claim" ;
-    pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. He predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration."@en ;
+    pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. Grut predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prediction-1>,
         <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prediction-2>,
         <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prediction-3>,
@@ -14377,7 +14377,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/journalism-will-confront-its-crisis-of-imagination/#org-reuters-institute>,
         <https://www.niemanlab.org/2026/12/journalism-will-confront-its-crisis-of-imagination/#org-solutions-journalism-network> ;
     pred:kind "claim" ;
-    pred:summary "Workneh argues that rising news avoidance is partly self-inflicted: a crisis-driven, negative news agenda leaves people discouraged and powerless. She predicts newsrooms will rethink where they direct editorial attention, giving more weight to responses to problems and the conditions for progress, especially as AI makes editorial judgment journalism's core value."@en ;
+    pred:summary "Workneh argues that rising news avoidance is partly self-inflicted: a crisis-driven, negative news agenda leaves people discouraged and powerless. Workneh predicts newsrooms will rethink where they direct editorial attention, giving more weight to responses to problems and the conditions for progress, especially as AI makes editorial judgment journalism's core value."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/journalism-will-confront-its-crisis-of-imagination/#prediction-1>,
         <https://www.niemanlab.org/2026/12/journalism-will-confront-its-crisis-of-imagination/#prediction-2>,
         <https://www.niemanlab.org/2026/12/journalism-will-confront-its-crisis-of-imagination/#prediction-3> .
@@ -14395,7 +14395,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-times-uk>,
         <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-tortoise-media> ;
     pred:kind "claim" ;
-    pred:summary "Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. She predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide."@en ;
+    pred:summary "Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. Verma predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#prediction-1>,
         <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#prediction-2> .
 
@@ -14406,7 +14406,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#org-politico>,
         <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#org-x> ;
     pred:kind "claim" ;
-    pred:summary "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. He predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre."@en ;
+    pred:summary "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. Kwong predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#prediction-1>,
         <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#prediction-2>,
         <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#prediction-3> .
@@ -14449,7 +14449,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-hearst-sfgate>,
         <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-washington-post> ;
     pred:kind "claim" ;
-    pred:summary "White argues that news subscriptions have been sold nearly entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. She expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers."@en ;
+    pred:summary "White argues that news subscriptions have been sold nearly entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. White expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#prediction-1>,
         <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#prediction-2> .
 
@@ -14548,7 +14548,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#org-scroll-in>,
         <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#org-us-department-of-justice> ;
     pred:kind "claim" ;
-    pred:summary "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice. Citing peers worldwide, he calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms."@en ;
+    pred:summary "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice. Citing peers worldwide, Nguyen calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#prediction-1>,
         <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#prediction-2> .
 
@@ -14596,7 +14596,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#org-new-york-times>,
         <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#org-substack> ;
     pred:kind "claim" ;
-    pred:summary "Kodner argues that unbundling, selling smaller products separately, is a proven revenue route, citing the New York Times' non-news subscriptions and Substack. He predicts established publishers will sell standalone, lower-priced newsletters in 2027 as a cheap way to build paid relationships with readers not ready for full subscriptions, using Haaretz's early results as evidence."@en ;
+    pred:summary "Kodner argues that unbundling, selling smaller products separately, is a proven revenue route, citing the New York Times' non-news subscriptions and Substack. Kodner predicts established publishers will sell standalone, lower-priced newsletters in 2027 as a cheap way to build paid relationships with readers not ready for full subscriptions, using Haaretz's early results as evidence."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#prediction-1>,
         <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#prediction-2>,
         <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#prediction-3> .
@@ -15169,7 +15169,7 @@ pred:Claim a owl:Class ;
     rdf:object <https://promptugal.news/id/pred/org/bloomberg> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#piece> ;
-    pred:note "Author's employer, where she leads AI strategy for content creation products"@en .
+    pred:note "Author's employer, where Connelly leads AI strategy for content creation products"@en .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/gretel-kahn> ;
@@ -15469,7 +15469,7 @@ pred:Claim a owl:Class ;
     rdf:object <https://promptugal.news/id/pred/org/atlantic> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#piece> ;
-    pred:note "Author's employer; her library work began through her role there"@en .
+    pred:note "Author's employer; Lacey's library work began through Lacey's role there"@en .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
@@ -16159,7 +16159,7 @@ pred:Claim a owl:Class ;
     rdf:object <https://promptugal.news/id/pred/org/boston-globe> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#piece> ;
-    pred:note "Author's employer; created her social video role after audience demand."@en .
+    pred:note "Author's employer; created Sweeney's social video role after audience demand."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece> ;

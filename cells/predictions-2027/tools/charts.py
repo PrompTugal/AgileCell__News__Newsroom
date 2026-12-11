@@ -140,6 +140,17 @@ def clip(s, n):
     return s if len(s) <= n else s[: n - 1].rstrip() + "…"
 
 
+def clip_words(s, n):
+    """Truncate at a word boundary, ending with an ellipsis, within n characters."""
+    s = " ".join(str(s or "").split())
+    if len(s) <= n:
+        return s
+    cut = s[: n - 1]
+    if " " in cut[n // 2:]:
+        cut = cut[: cut.rfind(" ")]
+    return cut.rstrip(" ,;:.-") + "…"
+
+
 def bar_path(x, y, w, h, r=4):
     """A bar anchored at x with a rounded data end on the right."""
     r = min(r, w, h / 2)
@@ -274,17 +285,19 @@ def chart_contradictions(records, cons):
         a = [name(s) for s in c["a"]["slugs"]]
         b = [name(s) for s in c["b"]["slugs"]]
         n = max(len(a), len(b), 1)
-        h = 40 + 20 * n
+        h = 58 + 20 * n
         body.append('<line class="grid" x1="24" x2="%d" y1="%d" y2="%d"/>' % (W - 24, y, y))
+        # Title on its own line, the two positions on the line below, each kept to its half.
         body.append('<text class="t" x="%.1f" y="%d" font-size="13" font-weight="600" text-anchor="middle">%s</text>'
-                    % (cx, y + 20, escape(clip(c["title"], 70))))
-        body.append('<text class="t2" x="24" y="%d" font-size="11">%s</text>' % (y + 20, escape(clip(c["a"]["position"], 34))))
-        body.append('<text class="t2" x="%d" y="%d" font-size="11" text-anchor="end">%s</text>'
-                    % (W - 24, y + 20, escape(clip(c["b"]["position"], 34))))
-        my = y + 26 + 10 * n
+                    % (cx, y + 20, escape(clip_words(c["title"], 80))))
+        body.append('<text class="t2" x="24" y="%d" font-size="11"><title>%s</title>%s</text>'
+                    % (y + 38, escape(c["a"]["position"]), escape(clip_words(c["a"]["position"], 50))))
+        body.append('<text class="t2" x="%d" y="%d" font-size="11" text-anchor="end"><title>%s</title>%s</text>'
+                    % (W - 24, y + 38, escape(c["b"]["position"]), escape(clip_words(c["b"]["position"], 50))))
+        my = y + 44 + 10 * n
         for side, names, cls, x_text, x_dot, anchor in (("a", a, "a", 40, 200, "start"), ("b", b, "b", W - 40, W - 200, "end")):
             for i, nm in enumerate(names):
-                yy = y + 40 + 20 * i
+                yy = y + 58 + 20 * i
                 body.append('<path class="l%s" d="M%d,%d C%.1f,%d %.1f,%.1f %.1f,%.1f" fill="none" stroke-width="2" opacity=".55"/>'
                             % (cls, x_dot, yy - 4, (x_dot + cx) / 2, yy - 4, (x_dot + cx) / 2, my, cx + (-14 if side == "a" else 14), my))
                 body.append('<g><title>%s: %s</title><circle class="s%s" cx="%d" cy="%d" r="5"/></g>'

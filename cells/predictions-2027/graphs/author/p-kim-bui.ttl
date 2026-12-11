@@ -85,7 +85,7 @@
     rdfs:label "Independence needs a new definition"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/kerri-hoffman> ;
     pred:kind "piece" ;
-    pred:summary "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""@en .
+    pred:summary "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and Hoffman predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""@en .
 
 <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#piece> a pred:Piece ;
     rdfs:label "Let’s stop waiting for good journalism to save journalism"@en ;
@@ -102,7 +102,7 @@
         <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#recommendation-5> ;
-    pred:summary "Bui argues that quality reporting alone will not keep small and solo newsrooms alive; what they lack is operational infrastructure such as payroll, bookkeeping, fundraising, succession planning and staff benefits. She calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants. Quote: \"Good journalism isn’t going to save journalism.\""@en ;
+    pred:summary "Bui argues that quality reporting alone will not keep small and solo newsrooms alive; what they lack is operational infrastructure such as payroll, bookkeeping, fundraising, succession planning and staff benefits. Bui calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants. Quote: \"Good journalism isn’t going to save journalism.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece>,
         <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#piece> .
 
@@ -142,7 +142,7 @@
         <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#org-reporters-without-borders-rsf>,
         <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#org-tiny-news-collective> ;
     pred:kind "claim" ;
-    pred:summary "Bui argues that quality reporting alone will not keep small and solo newsrooms alive; what they lack is operational infrastructure such as payroll, bookkeeping, fundraising, succession planning and staff benefits. She calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants."@en ;
+    pred:summary "Bui argues that quality reporting alone will not keep small and solo newsrooms alive; what they lack is operational infrastructure such as payroll, bookkeeping, fundraising, succession planning and staff benefits. Bui calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#prediction-1> .
 
 [] a rdf:Statement ;

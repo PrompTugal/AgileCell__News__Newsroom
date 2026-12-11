@@ -126,7 +126,7 @@
     rdfs:label "Newsrooms stop accepting generative AI as the solution to the industry's problems"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/james-salanga> ;
     pred:kind "piece" ;
-    pred:summary "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. He predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix. Quote: \"Publishers should be experimenting as much as possible.\""@en ;
+    pred:summary "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. Salanga predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix. Quote: \"Publishers should be experimenting as much as possible.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#piece> a pred:Piece ;
@@ -147,7 +147,7 @@
     rdfs:label "Own the immaculate bit"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/matt-karolian> ;
     pred:kind "piece" ;
-    pred:summary "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. He predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs. Quote: \"Nobody else makes immaculate bits at our scale.\""@en ;
+    pred:summary "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. Karolian predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs. Quote: \"Nobody else makes immaculate bits at our scale.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> .
 
 <https://promptugal.news/id/pred/person/aimee-rinehart> a pred:Person ;
@@ -219,7 +219,7 @@
         <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#recommendation-4> ;
-    pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. He predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration. Quote: \"Running open models on hardware inside the newsroom is key to journalistic independence.\""@en .
+    pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. Grut predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration. Quote: \"Running open models on hardware inside the newsroom is key to journalistic independence.\""@en .
 
 <https://promptugal.news/id/pred/person/stale-grut> a pred:Person ;
     rdfs:label "Ståle Grut"@en ;
@@ -236,7 +236,7 @@
         <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#org-meta>,
         <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#org-schibsted> ;
     pred:kind "claim" ;
-    pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. He predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration."@en ;
+    pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. Grut predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prediction-1>,
         <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prediction-2>,
         <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prediction-3>,

@@ -18,7 +18,7 @@
         <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#recommendation-3> ;
-    pred:summary "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do. Quote: \"Instead of chasing scale, smart publishers will prioritize deepening relationships with their communities and audiences.\""@en ;
+    pred:summary "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something Mader doubts AI can do. Quote: \"Instead of chasing scale, smart publishers will prioritize deepening relationships with their communities and audiences.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/> .
 
 <https://promptugal.news/id/pred/person/christiaan-mader> a pred:Person ;
@@ -99,9 +99,9 @@
     pred:summary "Use AI selectively for investigative and support tasks."@en .
 
 <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#prediction-1> a pred:Prediction ;
-    rdfs:label "His inbox will fill with AI product pitches he does not want"@en ;
+    rdfs:label "Mader's inbox will fill with AI product pitches Mader does not want"@en ;
     pred:kind "prediction" ;
-    pred:summary "His inbox will fill with AI product pitches he does not want."@en .
+    pred:summary "Mader's inbox will fill with AI product pitches Mader does not want."@en .
 
 <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#prediction-2> a pred:Prediction ;
     rdfs:label "Smart publishers will prioritise deeper community relationships over scale"@en ;
@@ -115,7 +115,7 @@
         <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#org-current>,
         <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#org-google-pinpoint> ;
     pred:kind "claim" ;
-    pred:summary "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do."@en ;
+    pred:summary "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something Mader doubts AI can do."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#prediction-1>,
         <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#prediction-2> .
 

@@ -18,7 +18,7 @@
         <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#recommendation-3> ;
-    pred:summary "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on her own path to becoming the Globe's first social video journalist after a viral video, she predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards. Quote: \"It also lets viewers know that you’re human.\""@en ;
+    pred:summary "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on Sweeney's own path to becoming the Globe's first social video journalist after a viral video, Sweeney predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards. Quote: \"It also lets viewers know that you’re human.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/> .
 
 <https://promptugal.news/id/pred/person/emily-sweeney> a pred:Person ;
@@ -54,13 +54,13 @@
     rdfs:label "The Boston Globe"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/boston-globe> ;
     pred:kind "organisation" ;
-    pred:summary "Author's employer; created her social video role after audience demand."@en .
+    pred:summary "Author's employer; created Sweeney's social video role after audience demand."@en .
 
 <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#org-instagram-tiktok-youtube> a pred:Organisation ;
     rdfs:label "Instagram, TikTok, YouTube"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/instagram-tiktok-youtube> ;
     pred:kind "organisation" ;
-    pred:summary "Platforms where her Globe videos appear."@en .
+    pred:summary "Platforms where Sweeney's Globe videos appear."@en .
 
 <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Introduce journalists to audiences and show the editing and fact-checking process"@en ;
@@ -100,7 +100,7 @@
     pred:cites <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#org-boston-globe>,
         <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#org-instagram-tiktok-youtube> ;
     pred:kind "claim" ;
-    pred:summary "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on her own path to becoming the Globe's first social video journalist after a viral video, she predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards."@en ;
+    pred:summary "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on Sweeney's own path to becoming the Globe's first social video journalist after a viral video, Sweeney predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#prediction-1>,
         <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#prediction-2>,
         <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#prediction-3> .

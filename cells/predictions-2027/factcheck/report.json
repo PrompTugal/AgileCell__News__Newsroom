@@ -12,9 +12,9 @@
     "listed_in_index": 103,
     "extracts_without_record": [],
     "issues_by_severity": {
-      "high": 0,
+      "high": 65,
       "medium": 27,
-      "low": 136,
+      "low": 63,
       "info": 119
     },
     "issues_by_check": {
@@ -23,6 +23,7 @@
         "medium": 1
       },
       "fidelity": {
+        "high": 65,
         "info": 16
       },
       "numbers": {
@@ -35,12 +36,12 @@
         "medium": 8
       },
       "style": {
-        "low": 75,
-        "medium": 4
+        "medium": 4,
+        "low": 2
       }
     },
     "slugs_clean": [],
-    "style_rewrites": 51
+    "style_rewrites": 45
   },
   "digest": {
     "disagreements": [
@@ -494,23 +495,24 @@
     "a-california-policy-byproduct-toughens-up-independent-publishers": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'He': confirm the page uses it for this person",
-          "text": "He welcomes the financial boost but is more excited about the reduction in legal risk, and notes insurance may also unlock local news financing."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Krewson argues that California's new journalist tax credit, which requires recipients to carry media liability insurance, will have a welcome side effect: pushing independent publishers to insure themselves against lawsuits that could otherwise destroy them. He welcomes the financial boost but is more excited about the reduction in legal risk, and notes insurance may also unlock local news financing.",
+          "after": "Krewson argues that California's new journalist tax credit, which requires recipients to carry media liability insurance, will have a welcome side effect: pushing independent publishers to insure themselves against lawsuits that could otherwise destroy them. Krewson welcomes the financial boost but is more excited about the reduction in legal risk, and notes insurance may also unlock local news financing."
         },
         {
           "check": "people",
@@ -660,23 +662,24 @@
     "ai-detectors-become-must-have-software-for-anyone-working-in-journalism": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'He': confirm the page uses it for this person",
-          "text": "He acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. He acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions.",
+          "after": "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. Mintz acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions."
         },
         {
           "check": "people",
@@ -701,30 +704,30 @@
     "ai-isnt-just-a-tool-its-a-team-sport": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
         "style": "issues"
       },
       "passed": [
         "digest",
-        "fidelity",
         "numbers"
       ],
       "issues": [
+        {
+          "check": "fidelity",
+          "severity": "high",
+          "field": "thesis",
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice. Citing peers worldwide, he calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms.",
+          "after": "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice. Citing peers worldwide, Nguyen calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms."
+        },
         {
           "check": "style",
           "severity": "low",
           "field": "thesis",
           "message": "superlative 'greatest' (rule says superlatives 'and so on')",
           "text": "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice."
-        },
-        {
-          "check": "style",
-          "severity": "low",
-          "field": "thesis",
-          "message": "pronoun 'he': confirm the page uses it for this person",
-          "text": "Citing peers worldwide, he calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms."
         },
         {
           "check": "people",
@@ -751,30 +754,32 @@
     "ai-will-make-the-best-journalists-even-more-essential": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'her': confirm the page uses it for this person",
-          "text": "Drawing on her dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Drawing on her dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public.",
+          "after": "Drawing on Connelly's dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public."
         },
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "entities[0].said",
-          "message": "pronoun 'she': confirm the page uses it for this person",
-          "text": "Author's employer, where she leads AI strategy for content creation products"
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Author's employer, where she leads AI strategy for content creation products",
+          "after": "Author's employer, where Connelly leads AI strategy for content creation products"
         },
         {
           "check": "people",
@@ -799,44 +804,40 @@
     "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'her': confirm the page uses it for this person",
-          "text": "Drawing on her own path to becoming the Globe's first social video journalist after a viral video, she predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on her own path to becoming the Globe's first social video journalist after a viral video, she predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards.",
+          "after": "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on Sweeney's own path to becoming the Globe's first social video journalist after a viral video, Sweeney predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards."
         },
         {
-          "check": "style",
-          "severity": "low",
-          "field": "thesis",
-          "message": "pronoun 'she': confirm the page uses it for this person",
-          "text": "Drawing on her own path to becoming the Globe's first social video journalist after a viral video, she predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards."
-        },
-        {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "entities[0].said",
-          "message": "pronoun 'her': confirm the page uses it for this person",
-          "text": "Author's employer; created her social video role after audience demand."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Author's employer; created her social video role after audience demand.",
+          "after": "Author's employer; created Sweeney's social video role after audience demand."
         },
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "entities[1].said",
-          "message": "pronoun 'her': confirm the page uses it for this person",
-          "text": "Platforms where her Globe videos appear."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Platforms where her Globe videos appear.",
+          "after": "Platforms where Sweeney's Globe videos appear."
         },
         {
           "check": "people",
@@ -957,19 +958,21 @@
         "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'He': confirm the page uses it for this person",
-          "text": "He acknowledges this is expensive and unproven as a business."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. He acknowledges this is expensive and unproven as a business.",
+          "after": "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. Toff acknowledges this is expensive and unproven as a business."
         },
         {
           "check": "fidelity",
@@ -1053,19 +1056,21 @@
         "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'He': confirm the page uses it for this person",
-          "text": "He criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. He criticises rigid structures and industry 'herding' around shared best practices, and says progress needs more people trying new things.",
+          "after": "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. Restivo criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things."
         },
         {
           "check": "fidelity",
@@ -1081,11 +1086,6 @@
         }
       ],
       "style_rewrites": [
-        {
-          "field": "thesis",
-          "before": "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. He criticises rigid structures and industry 'herding' around shared best practices, and says progress needs more people trying new things.",
-          "after": "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. He criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things."
-        },
         {
           "field": "claims[3]",
           "before": "Many organisational structures are too rigid, and herding turns best practices into mere shared practices.",
@@ -1144,16 +1144,24 @@
     "cooperation-is-the-new-competition": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "issues",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity"
+        "style"
       ],
       "issues": [
+        {
+          "check": "fidelity",
+          "severity": "high",
+          "field": "thesis",
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Borchardt argues that political, technological and capability pressures are making it unworkable for most media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish.",
+          "after": "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, Borchardt expects cooperation with peers and the public to flourish."
+        },
         {
           "check": "numbers",
           "severity": "medium",
@@ -1166,13 +1174,6 @@
           "field": "author.role_as_stated",
           "message": "bio is 21 words; keep name, role, organisation",
           "text": "Alexandra Borchardt is an independent media researcher, board director, and honorary professor for leadership and digitalization at TUM School of Management."
-        },
-        {
-          "check": "style",
-          "severity": "low",
-          "field": "thesis",
-          "message": "pronoun 'she': confirm the page uses it for this person",
-          "text": "Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish."
         },
         {
           "check": "people",
@@ -1188,41 +1189,29 @@
           "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
-      "style_rewrites": [
-        {
-          "field": "thesis",
-          "before": "Borchardt argues that political, technological and capability pressures are making it unworkable for most media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish.",
-          "after": "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish."
-        }
-      ]
+      "style_rewrites": []
     },
     "corruption-reporting-roars-back-into-style": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'his': confirm the page uses it for this person",
-          "text": "Admitting his own earlier predictions about democracy-focused coverage missed, he expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers."
-        },
-        {
-          "check": "style",
-          "severity": "low",
-          "field": "thesis",
-          "message": "pronoun 'he': confirm the page uses it for this person",
-          "text": "Admitting his own earlier predictions about democracy-focused coverage missed, he expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting his own earlier predictions about democracy-focused coverage missed, he expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers.",
+          "after": "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting Donohue's own earlier predictions about democracy-focused coverage missed, Donohue expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers."
         },
         {
           "check": "people",
@@ -1266,30 +1255,32 @@
     "creator-journalism-will-become-just-journalism": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'She': confirm the page uses it for this person",
-          "text": "She hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. She hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks.",
+          "after": "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. Mayer hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks."
         },
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "entities[1].said",
-          "message": "pronoun 'he': confirm the page uses it for this person",
-          "text": "Published Ed Yong's essay on whether he counted as a science journalist."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Published Ed Yong's essay on whether he counted as a science journalist.",
+          "after": "Published Ed Yong's essay on whether Yong counted as a science journalist."
         },
         {
           "check": "people",
@@ -1378,23 +1369,24 @@
     "establishment-media-will-court-the-right": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'he': confirm the page uses it for this person",
-          "text": "Since newsroom trust-building practices have not clearly reversed mistrust, he wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, he wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed.",
+          "after": "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, Holcomb wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed."
         },
         {
           "check": "people",
@@ -1408,23 +1400,24 @@
     "everyone-will-try-to-credential-news-creators-in-2027-nobody-should": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'She': confirm the page uses it for this person",
-          "text": "She argues governments, parties, platforms and the legacy journalism industry should all be denied that power."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. She argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges.",
+          "after": "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. Nelson argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges."
         },
         {
           "check": "people",
@@ -1468,23 +1461,24 @@
     "independence-needs-a-new-definition": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'she': confirm the page uses it for this person",
-          "text": "Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration.",
+          "after": "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and Hoffman predicts 2027 will start a phase of radical collaboration."
         },
         {
           "check": "people",
@@ -1511,30 +1505,32 @@
     "influencers-are-not-one-thing": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'she': confirm the page uses it for this person",
-          "text": "From seven years of research she identifies hucksters (sponsorship), entertainers (platform ad shares) and gurus (direct audience payments), each with distinct content incentives that AI is amplifying."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Christin argues that 'influencer' lumps together very different careers, and that a creator's revenue model shapes what they publish. From seven years of research she identifies hucksters (sponsorship), entertainers (platform ad shares) and gurus (direct audience payments), each with distinct content incentives that AI is amplifying.",
+          "after": "Christin argues that 'influencer' lumps together very different careers, and that a creator's revenue model shapes what they publish. From seven years of research Christin identifies hucksters (sponsorship), entertainers (platform ad shares) and gurus (direct audience payments), each with distinct content incentives that AI is amplifying."
         },
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "entities[1].said",
-          "message": "pronoun 'her': confirm the page uses it for this person",
-          "text": "Publisher of her book 'Gurus, Hucksters, Entertainers'"
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Publisher of her book 'Gurus, Hucksters, Entertainers'",
+          "after": "Publisher of Christin's book 'Gurus, Hucksters, Entertainers'"
         },
         {
           "check": "people",
@@ -1548,23 +1544,24 @@
     "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'She': confirm the page uses it for this person",
-          "text": "She argues for one integrated, flexible curriculum rather than new degrees for every technological shift."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Royal predicts that media-related degrees will shift towards content creation and product management, though slowly. Content creation is a natural fit already reflected in new courses, while product management is harder, requiring coding, AI and product strategy skills. She argues for one integrated, flexible curriculum rather than new degrees for every technological shift.",
+          "after": "Royal predicts that media-related degrees will shift towards content creation and product management, though slowly. Content creation is a natural fit already reflected in new courses, while product management is harder, requiring coding, AI and product strategy skills. Royal argues for one integrated, flexible curriculum rather than new degrees for every technological shift."
         },
         {
           "check": "people",
@@ -1578,15 +1575,23 @@
     "journalism-escapes-the-ai-subsidy-trap": {
       "checks": {
         "digest": "issues",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "issues",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
-        "fidelity"
+        "style"
       ],
       "issues": [
+        {
+          "check": "fidelity",
+          "severity": "high",
+          "field": "thesis",
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. He predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration.",
+          "after": "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. Grut predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration."
+        },
         {
           "check": "numbers",
           "severity": "low",
@@ -1598,13 +1603,6 @@
           "severity": "low",
           "field": "numbers[2]",
           "message": "evidence entry has no figure: 'mere months'"
-        },
-        {
-          "check": "style",
-          "severity": "low",
-          "field": "thesis",
-          "message": "pronoun 'He': confirm the page uses it for this person",
-          "text": "He predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration."
         },
         {
           "check": "digest",
@@ -1632,22 +1630,23 @@
     "journalism-exits-the-safe-zone": {
       "checks": {
         "digest": "issues",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'She': confirm the page uses it for this person",
-          "text": "She calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. She calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects most to do so in 2027.",
+          "after": "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. Brown calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027."
         },
         {
           "check": "digest",
@@ -1665,11 +1664,6 @@
       ],
       "style_rewrites": [
         {
-          "field": "thesis",
-          "before": "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. She calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects most to do so in 2027.",
-          "after": "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. She calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027."
-        },
-        {
           "field": "predictions[1]",
           "before": "Most news organisations will pursue collective action and collaboration in the coming year.",
           "after": "The majority of news organisations will pursue collective action and collaboration in the coming year."
@@ -1679,23 +1673,24 @@
     "journalism-remains-bad-at-self-promotion": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "entities[0].said",
-          "message": "pronoun 'he': confirm the page uses it for this person",
-          "text": "Author's outlet, where he engages the community directly"
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Author's outlet, where he engages the community directly",
+          "after": "Author's outlet, where Pierre-Pierre engages the community directly"
         },
         {
           "check": "people",
@@ -1716,23 +1711,24 @@
     "journalism-will-confront-its-crisis-of-imagination": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'She': confirm the page uses it for this person",
-          "text": "She predicts newsrooms will rethink where they direct editorial attention, giving more weight to responses to problems and the conditions for progress, especially as AI makes editorial judgment journalism's core value."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Workneh argues that rising news avoidance is partly self-inflicted: a crisis-driven, negative news agenda leaves people discouraged and powerless. She predicts newsrooms will rethink where they direct editorial attention, giving more weight to responses to problems and the conditions for progress, especially as AI makes editorial judgment journalism's core value.",
+          "after": "Workneh argues that rising news avoidance is partly self-inflicted: a crisis-driven, negative news agenda leaves people discouraged and powerless. Workneh predicts newsrooms will rethink where they direct editorial attention, giving more weight to responses to problems and the conditions for progress, especially as AI makes editorial judgment journalism's core value."
         },
         {
           "check": "people",
@@ -1752,23 +1748,24 @@
     "journalism-will-rebuild-the-apprenticeship-ladder": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'she': confirm the page uses it for this person",
-          "text": "With fewer editors and coaches and rising expectations of young journalists, she predicts 2027's debate will move from whether trainees use AI to how mentorship and experience are preserved, and calls for a new apprenticeship pathway rather than a rebuilt old one."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Lowe argues that AI now completes routine tasks like archive and records searches in moments, freeing time but removing the learning those tasks once carried, such as patience, verification and news judgement. With fewer editors and coaches and rising expectations of young journalists, she predicts 2027's debate will move from whether trainees use AI to how mentorship and experience are preserved, and calls for a new apprenticeship pathway rather than a rebuilt old one.",
+          "after": "Lowe argues that AI now completes routine tasks like archive and records searches in moments, freeing time but removing the learning those tasks once carried, such as patience, verification and news judgement. With fewer editors and coaches and rising expectations of young journalists, Lowe predicts 2027's debate will move from whether trainees use AI to how mentorship and experience are preserved, and calls for a new apprenticeship pathway rather than a rebuilt old one."
         },
         {
           "check": "people",
@@ -1895,19 +1892,21 @@
         "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'She': confirm the page uses it for this person",
-          "text": "She calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Bui argues that quality reporting alone will not keep small and solo newsrooms alive; what they lack is operational infrastructure such as payroll, bookkeeping, fundraising, succession planning and staff benefits. She calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants.",
+          "after": "Bui argues that quality reporting alone will not keep small and solo newsrooms alive; what they lack is operational infrastructure such as payroll, bookkeeping, fundraising, succession planning and staff benefits. Bui calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants."
         },
         {
           "check": "people",
@@ -1940,30 +1939,31 @@
     "local-news-funding-builds-learning-in": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
+        {
+          "check": "fidelity",
+          "severity": "high",
+          "field": "thesis",
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Darr argues that local news produces wide civic benefits, from crowdfunding success to lower loneliness and fairer mortgage lending, that clicks and pageviews cannot capture. As funders and policymakers increasingly treat local news as civic infrastructure, they will want evidence of civic return. He urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms.",
+          "after": "Darr argues that local news produces wide civic benefits, from crowdfunding success to lower loneliness and fairer mortgage lending, that clicks and pageviews cannot capture. As funders and policymakers increasingly treat local news as civic infrastructure, they will want evidence of civic return. Darr urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms."
+        },
         {
           "check": "people",
           "severity": "medium",
           "field": "author.role_as_stated",
           "message": "bio is 23 words; keep name, role, organisation",
           "text": "Joshua P. Darr is director of Local NExT Lab and an associate professor in the Newhouse School of Public Communications at Syracuse University."
-        },
-        {
-          "check": "style",
-          "severity": "low",
-          "field": "thesis",
-          "message": "pronoun 'He': confirm the page uses it for this person",
-          "text": "He urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms."
         },
         {
           "check": "people",
@@ -1977,22 +1977,23 @@
     "local-news-funding-goes-local": {
       "checks": {
         "digest": "issues",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'She': confirm the page uses it for this person",
-          "text": "She predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Anglin argues that support for local news is broadening from national foundations to local donors, with Press Forward chapters across 50 regions and states pooling money for newsrooms. She predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity.",
+          "after": "Anglin argues that support for local news is broadening from national foundations to local donors, with Press Forward chapters across 50 regions and states pooling money for newsrooms. Anglin predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity."
         },
         {
           "check": "people",
@@ -2019,30 +2020,24 @@
     "local-news-learns-to-finish-the-job": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'her': confirm the page uses it for this person",
-          "text": "Drawing on her planning background and Tom Rosenstiel's argument that journalism should help people improve communities, she predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox."
-        },
-        {
-          "check": "style",
-          "severity": "low",
-          "field": "thesis",
-          "message": "pronoun 'she': confirm the page uses it for this person",
-          "text": "Drawing on her planning background and Tom Rosenstiel's argument that journalism should help people improve communities, she predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on her planning background and Tom Rosenstiel's argument that journalism should help people improve communities, she predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox.",
+          "after": "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on Ignaczak's planning background and Tom Rosenstiel's argument that journalism should help people improve communities, Ignaczak predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox."
         },
         {
           "check": "people",
@@ -2067,35 +2062,29 @@
     "local-public-media-organizations-come-together": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "issues",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity"
+        "style"
       ],
       "issues": [
+        {
+          "check": "fidelity",
+          "severity": "high",
+          "field": "thesis",
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Langner says US public media faces a choice between fragmentation and collaboration after federal funding was rescinded and the Corporation for Public Broadcasting closed. He is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which he believes will make the system more resilient.",
+          "after": "Langner says US public media faces a choice between fragmentation and collaboration after federal funding was rescinded and the Corporation for Public Broadcasting closed. Langner is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which Langner believes will make the system more resilient."
+        },
         {
           "check": "numbers",
           "severity": "low",
           "field": "numbers[0]",
           "message": "evidence entry has no figure: 'just over a year'"
-        },
-        {
-          "check": "style",
-          "severity": "low",
-          "field": "thesis",
-          "message": "pronoun 'He': confirm the page uses it for this person",
-          "text": "He is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which he believes will make the system more resilient."
-        },
-        {
-          "check": "style",
-          "severity": "low",
-          "field": "thesis",
-          "message": "pronoun 'he': confirm the page uses it for this person",
-          "text": "He is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which he believes will make the system more resilient."
         },
         {
           "check": "people",
@@ -2109,29 +2098,30 @@
     "local-will-really-mean-local": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "issues",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity"
+        "style"
       ],
       "issues": [
+        {
+          "check": "fidelity",
+          "severity": "high",
+          "field": "thesis",
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide outlets often cover only the capital and serve political or advertising interests rather than residents. Truly local coverage must start with listening to communities about the problems they want solved, and she expects demand for genuinely local news to grow in 2027.",
+          "after": "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide outlets often cover only the capital and serve political or advertising interests rather than residents. Truly local coverage must start with listening to communities about the problems they want solved, and Ladd expects demand for genuinely local news to grow in 2027."
+        },
         {
           "check": "numbers",
           "severity": "medium",
           "field": "thesis",
           "message": "'24' has no evidence entry in numbers",
-          "text": "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide outlets often cover only the capital and serve political or advertising interests rather than residents. Truly local coverage must start with listening to communities about the problems they want solved, and she expects demand for genuinely local news to grow in 2027."
-        },
-        {
-          "check": "style",
-          "severity": "low",
-          "field": "thesis",
-          "message": "pronoun 'she': confirm the page uses it for this person",
-          "text": "Truly local coverage must start with listening to communities about the problems they want solved, and she expects demand for genuinely local news to grow in 2027."
+          "text": "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide outlets often cover only the capital and serve political or advertising interests rather than residents. Truly local coverage must start with listening to communities about the problems they want solved, and Ladd expects demand for genuinely local news to grow in 2027."
         },
         {
           "check": "people",
@@ -2217,23 +2207,24 @@
     "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'he': confirm the page uses it for this person",
-          "text": "Nuzum argues both miss the point: the purpose is to get people to listen, which he frames as an attentive state of mind rather than a medium, and video is useful only when it deepens that connection."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "As podcasting has shifted towards video, the industry has split between video advocates and audio purists. Nuzum argues both miss the point: the purpose is to get people to listen, which he frames as an attentive state of mind rather than a medium, and video is useful only when it deepens that connection.",
+          "after": "As podcasting has shifted towards video, the industry has split between video advocates and audio purists. Nuzum argues both miss the point: the purpose is to get people to listen, which Nuzum frames as an attentive state of mind rather than a medium, and video is useful only when it deepens that connection."
         },
         {
           "check": "people",
@@ -2254,23 +2245,24 @@
     "mistrust-of-national-outlets-will-grow": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'She': confirm the page uses it for this person",
-          "text": "She predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. She predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are best placed to survive.",
+          "after": "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. Headlee predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive."
         },
         {
           "check": "people",
@@ -2281,11 +2273,6 @@
       ],
       "style_rewrites": [
         {
-          "field": "thesis",
-          "before": "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. She predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are best placed to survive.",
-          "after": "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. She predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive."
-        },
-        {
           "field": "predictions[4]",
           "before": "Local outlets posting natively on social platforms will be best positioned to survive.",
           "after": "Local outlets posting natively on social platforms will be well positioned to survive."
@@ -2295,36 +2282,31 @@
     "my-inbox-will-be-lousy-with-ai-products-i-dont-want": {
       "checks": {
         "digest": "issues",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'he': confirm the page uses it for this person",
-          "text": "Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Mader argues that most AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do.",
+          "after": "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something Mader doubts AI can do."
         },
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "predictions[0]",
-          "message": "pronoun 'His': confirm the page uses it for this person",
-          "text": "His inbox will fill with AI product pitches he does not want."
-        },
-        {
-          "check": "style",
-          "severity": "low",
-          "field": "predictions[0]",
-          "message": "pronoun 'he': confirm the page uses it for this person",
-          "text": "His inbox will fill with AI product pitches he does not want."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "His inbox will fill with AI product pitches he does not want.",
+          "after": "Mader's inbox will fill with AI product pitches Mader does not want."
         },
         {
           "check": "digest",
@@ -2342,11 +2324,6 @@
       ],
       "style_rewrites": [
         {
-          "field": "thesis",
-          "before": "Mader argues that most AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do.",
-          "after": "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do."
-        },
-        {
           "field": "claims[1]",
           "before": "Most vendor pitches focus on increasing reporters' output, likely written by AI themselves.",
           "after": "The majority of vendor pitches focus on increasing reporters' output, likely written by AI themselves."
@@ -2356,22 +2333,23 @@
     "news-organizations-will-finally-understand-the-value-of-what-they-produce": {
       "checks": {
         "digest": "issues",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'She': confirm the page uses it for this person",
-          "text": "She predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. She predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide.",
+          "after": "Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. Verma predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide."
         },
         {
           "check": "people",
@@ -2426,19 +2404,21 @@
         "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'she': confirm the page uses it for this person",
-          "text": "Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and she urges the industry not to be divided by Big Tech's familiar tactics."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and she urges the industry not to be divided by Big Tech's familiar tactics.",
+          "after": "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and Montoya urges the industry not to be divided by Big Tech's familiar tactics."
         },
         {
           "check": "fidelity",
@@ -2458,23 +2438,24 @@
     "news-orgs-will-think-about-how-to-not-get-bricked": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'She': confirm the page uses it for this person",
-          "text": "She argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. She argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives.",
+          "after": "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. Chittal argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives."
         },
         {
           "check": "people",
@@ -2488,16 +2469,24 @@
     "newsroom-ai-agents-should-help-people-talk-about-the-news": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "issues",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity"
+        "style"
       ],
       "issues": [
+        {
+          "check": "fidelity",
+          "severity": "high",
+          "field": "thesis",
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. He predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre.",
+          "after": "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. Kwong predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre."
+        },
         {
           "check": "people",
           "severity": "medium",
@@ -2510,13 +2499,6 @@
           "severity": "low",
           "field": "numbers[0]",
           "message": "figure 'roughly 1,600' marked 'author, unsourced (page links The Canadian Encyclopedia on Farm Radio Forum)' yet has a link (https://thecanadianencyclopedia.ca/en/article/farm-radio-forum); decide which"
-        },
-        {
-          "check": "style",
-          "severity": "low",
-          "field": "thesis",
-          "message": "pronoun 'He': confirm the page uses it for this person",
-          "text": "He predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre."
         },
         {
           "check": "people",
@@ -2615,23 +2597,24 @@
     "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'He': confirm the page uses it for this person",
-          "text": "He predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. He predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix.",
+          "after": "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. Salanga predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix."
         },
         {
           "check": "people",
@@ -2675,23 +2658,24 @@
     "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'She': confirm the page uses it for this person",
-          "text": "She surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. She surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix.",
+          "after": "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. Glickhouse surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix."
         },
         {
           "check": "people",
@@ -2736,23 +2720,24 @@
     "newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'he': confirm the page uses it for this person",
-          "text": "Drawing on its history in physics, economics and robotics, he predicts newsrooms will adopt LLM-based simulations to model audience responses, while warning that changing conditions limit such predictions."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Mehta argues that 'simulation intelligence', using digital twins of people run many times to estimate responses, is a more useful frame than superintelligence. Drawing on its history in physics, economics and robotics, he predicts newsrooms will adopt LLM-based simulations to model audience responses, while warning that changing conditions limit such predictions.",
+          "after": "Mehta argues that 'simulation intelligence', using digital twins of people run many times to estimate responses, is a more useful frame than superintelligence. Drawing on its history in physics, economics and robotics, Mehta predicts newsrooms will adopt LLM-based simulations to model audience responses, while warning that changing conditions limit such predictions."
         },
         {
           "check": "people",
@@ -2773,29 +2758,30 @@
     "no-more-gates": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "issues",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity"
+        "style"
       ],
       "issues": [
+        {
+          "check": "fidelity",
+          "severity": "high",
+          "field": "thesis",
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Adair argues that attaching '-gate' to scandals, a habit dating from Watergate, is a lazy cliché that has spread to hundreds of unrelated controversies despite years of criticism. He playfully predicts that in 2027 headline writers and pundits will finally recognise it as lame and stop using it.",
+          "after": "Adair argues that attaching '-gate' to scandals, a habit dating from Watergate, is a lazy cliché that has spread to hundreds of unrelated controversies despite years of criticism. Adair playfully predicts that in 2027 headline writers and pundits will finally recognise it as lame and stop using it."
+        },
         {
           "check": "numbers",
           "severity": "low",
           "field": "claims[3]",
           "message": "year '2012' has no evidence entry",
           "text": "Critics, including a 2012 Chicago Tribune column, have long complained about it."
-        },
-        {
-          "check": "style",
-          "severity": "low",
-          "field": "thesis",
-          "message": "pronoun 'He': confirm the page uses it for this person",
-          "text": "He playfully predicts that in 2027 headline writers and pundits will finally recognise it as lame and stop using it."
         },
         {
           "check": "people",
@@ -2809,23 +2795,24 @@
     "nostalgic-consumption-of-magazines": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'she': confirm the page uses it for this person",
-          "text": "As online content becomes more formulaic and AI-generated, she expects renewed interest in print magazines, including vintage issues, and in the cohesive vision of well-edited titles, particularly among younger readers used to consuming media piecemeal."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "McNeil argues physical media is enduring, valued now for quality and durability rather than trendiness. As online content becomes more formulaic and AI-generated, she expects renewed interest in print magazines, including vintage issues, and in the cohesive vision of well-edited titles, particularly among younger readers used to consuming media piecemeal.",
+          "after": "McNeil argues physical media is enduring, valued now for quality and durability rather than trendiness. As online content becomes more formulaic and AI-generated, McNeil expects renewed interest in print magazines, including vintage issues, and in the cohesive vision of well-edited titles, particularly among younger readers used to consuming media piecemeal."
         },
         {
           "check": "people",
@@ -2870,51 +2857,40 @@
     "our-journalism-should-outlive-us": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'her': confirm the page uses it for this person",
-          "text": "Having seen much of her own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Having seen much of her own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. She urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content.",
+          "after": "Having seen much of Lacey's own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. Lacey urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content."
         },
         {
-          "check": "style",
-          "severity": "low",
-          "field": "thesis",
-          "message": "pronoun 'She': confirm the page uses it for this person",
-          "text": "She urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content."
-        },
-        {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "entities[0].said",
-          "message": "pronoun 'her': confirm the page uses it for this person",
-          "text": "Author's employer; her library work began through her role there"
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Author's employer; her library work began through her role there",
+          "after": "Author's employer; Lacey's library work began through Lacey's role there"
         },
         {
-          "check": "style",
-          "severity": "low",
-          "field": "entities[0].said",
-          "message": "pronoun 'her': confirm the page uses it for this person",
-          "text": "Author's employer; her library work began through her role there"
-        },
-        {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "entities[1].said",
-          "message": "pronoun 'she': confirm the page uses it for this person",
-          "text": "Where she encountered library technology publishers should know about"
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Where she encountered library technology publishers should know about",
+          "after": "Where Lacey encountered library technology publishers should know about"
         },
         {
           "check": "people",
@@ -2928,23 +2904,23 @@
     "own-the-immaculate-bit": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
         "style": "issues"
       },
       "passed": [
         "digest",
-        "fidelity",
         "numbers"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'He': confirm the page uses it for this person",
-          "text": "He predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. He predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs.",
+          "after": "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. Karolian predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs."
         },
         {
           "check": "style",
@@ -3049,23 +3025,24 @@
     "publishers-unbundle-their-newsletters": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'He': confirm the page uses it for this person",
-          "text": "He predicts established publishers will sell standalone, lower-priced newsletters in 2027 as a cheap way to build paid relationships with readers not ready for full subscriptions, using Haaretz's early results as evidence."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Kodner argues that unbundling, selling smaller products separately, is a proven revenue route, citing the New York Times' non-news subscriptions and Substack. He predicts established publishers will sell standalone, lower-priced newsletters in 2027 as a cheap way to build paid relationships with readers not ready for full subscriptions, using Haaretz's early results as evidence.",
+          "after": "Kodner argues that unbundling, selling smaller products separately, is a proven revenue route, citing the New York Times' non-news subscriptions and Substack. Kodner predicts established publishers will sell standalone, lower-priced newsletters in 2027 as a cheap way to build paid relationships with readers not ready for full subscriptions, using Haaretz's early results as evidence."
         },
         {
           "check": "people",
@@ -3185,23 +3162,24 @@
     "regional-ai-powers-on-the-rise": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'He': confirm the page uses it for this person",
-          "text": "He predicts this regional tribalism will slow journalists' adoption of useful AI tools and hinder cross-border sharing, and calls for an equitable global approach to AI adoption in news."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Kung argues that AI is becoming a political and economic weapon, pushing nations towards domestic technologies. He predicts this regional tribalism will slow journalists' adoption of useful AI tools and hinder cross-border sharing, and calls for an equitable global approach to AI adoption in news.",
+          "after": "Kung argues that AI is becoming a political and economic weapon, pushing nations towards domestic technologies. Kung predicts this regional tribalism will slow journalists' adoption of useful AI tools and hinder cross-border sharing, and calls for an equitable global approach to AI adoption in news."
         },
         {
           "check": "people",
@@ -3221,29 +3199,30 @@
     "shattered-is-a-choice": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "issues",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity"
+        "style"
       ],
       "issues": [
+        {
+          "check": "fidelity",
+          "severity": "high",
+          "field": "thesis",
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Revisiting his bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech. Media owners who complied early with the administration will not become defenders of journalism, so journalists and independent institutions must band together and refuse to treat the damage as permanent.",
+          "after": "Revisiting Sleight's bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech. Media owners who complied early with the administration will not become defenders of journalism, so journalists and independent institutions must band together and refuse to treat the damage as permanent."
+        },
         {
           "check": "numbers",
           "severity": "low",
           "field": "thesis",
           "message": "year '2025' has no evidence entry",
-          "text": "Revisiting his bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech. Media owners who complied early with the administration will not become defenders of journalism, so journalists and independent institutions must band together and refuse to treat the damage as permanent."
-        },
-        {
-          "check": "style",
-          "severity": "low",
-          "field": "thesis",
-          "message": "pronoun 'his': confirm the page uses it for this person",
-          "text": "Revisiting his bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech."
+          "text": "Revisiting Sleight's bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech. Media owners who complied early with the administration will not become defenders of journalism, so journalists and independent institutions must band together and refuse to treat the damage as permanent."
         },
         {
           "check": "people",
@@ -3343,28 +3322,29 @@
     "something-wild-needs-to-happen": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "issues",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity"
+        "style"
       ],
       "issues": [
+        {
+          "check": "fidelity",
+          "severity": "high",
+          "field": "thesis",
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Chan argues that journalism's slow, tradition-bound habits mean new ideas go unfunded while AI races ahead, so newsrooms default to cost cutting rather than learning what audiences need. She calls on wealthy tech figures to pool multiyear, risk-tolerant funding for audience-led experiments, pointing to outlets that grew by serving community needs.",
+          "after": "Chan argues that journalism's slow, tradition-bound habits mean new ideas go unfunded while AI races ahead, so newsrooms default to cost cutting rather than learning what audiences need. Chan calls on wealthy tech figures to pool multiyear, risk-tolerant funding for audience-led experiments, pointing to outlets that grew by serving community needs."
+        },
         {
           "check": "numbers",
           "severity": "low",
           "field": "numbers[0]",
           "message": "figure 'more than 90' marked 'author, unsourced (nearby link to Nieman Lab report on McClatchy)' yet has a link (https://www.niemanlab.org/2026/11/after-gutting-newsrooms-mcclatchy-plans-to-rebuild-itself-around-ai/); decide which"
-        },
-        {
-          "check": "style",
-          "severity": "low",
-          "field": "thesis",
-          "message": "pronoun 'She': confirm the page uses it for this person",
-          "text": "She calls on wealthy tech figures to pool multiyear, risk-tolerant funding for audience-led experiments, pointing to outlets that grew by serving community needs."
         },
         {
           "check": "people",
@@ -3378,23 +3358,24 @@
     "stronger-together-with-a-people-first-internet": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'She': confirm the page uses it for this person",
-          "text": "She predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. She predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one.",
+          "after": "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. Meehan predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one."
         },
         {
           "check": "people",
@@ -3432,16 +3413,24 @@
     "subscriptions-stop-being-about-access": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "issues",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity"
+        "style"
       ],
       "issues": [
+        {
+          "check": "fidelity",
+          "severity": "high",
+          "field": "thesis",
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "White argues that news subscriptions have been sold almost entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. She expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers.",
+          "after": "White argues that news subscriptions have been sold nearly entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. White expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers."
+        },
         {
           "check": "numbers",
           "severity": "medium",
@@ -3455,13 +3444,6 @@
           "message": "figure 'about 85%' cites 'Audiencers review' with no link from the page; confirm the page names it"
         },
         {
-          "check": "style",
-          "severity": "low",
-          "field": "thesis",
-          "message": "pronoun 'She': confirm the page uses it for this person",
-          "text": "She expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers."
-        },
-        {
           "check": "people",
           "severity": "info",
           "field": "author.role",
@@ -3469,11 +3451,6 @@
         }
       ],
       "style_rewrites": [
-        {
-          "field": "thesis",
-          "before": "White argues that news subscriptions have been sold almost entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. She expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers.",
-          "after": "White argues that news subscriptions have been sold nearly entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. She expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers."
-        },
         {
           "field": "claims[0]",
           "before": "Most paywalls frame the reader's choice around access, typically a prompt to continue reading.",
@@ -3550,23 +3527,24 @@
     "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'She': confirm the page uses it for this person",
-          "text": "She predicts more local outlets in 2027 will pair accountability reporting with vivid storytelling and humour."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Wick holds up a Boston Globe feature about a western Massachusetts bar's pandemic masking dispute as proof that delightful, specific local storytelling can pay off commercially. She predicts more local outlets in 2027 will pair accountability reporting with vivid storytelling and humour.",
+          "after": "Wick holds up a Boston Globe feature about a western Massachusetts bar's pandemic masking dispute as proof that delightful, specific local storytelling can pay off commercially. Wick predicts more local outlets in 2027 will pair accountability reporting with vivid storytelling and humour."
         },
         {
           "check": "people",
@@ -3591,16 +3569,24 @@
     "the-future-of-data-visualization-is-hand-drawn": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "issues",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity"
+        "style"
       ],
       "issues": [
+        {
+          "check": "fidelity",
+          "severity": "high",
+          "field": "thesis",
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially oriented form, as audiences tire of misleading AI visuals and distrust claims of objectivity. Pointing to Mona Chalabi's appointment as New York City's first public artist-in-residence and to W.E.B. Du Bois's hand-drawn data portraits, she frames this as a return to earlier practice.",
+          "after": "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially oriented form, as audiences tire of misleading AI visuals and distrust claims of objectivity. Pointing to Mona Chalabi's appointment as New York City's first public artist-in-residence and to W.E.B. Du Bois's hand-drawn data portraits, Rudd frames this as a return to earlier practice."
+        },
         {
           "check": "numbers",
           "severity": "medium",
@@ -3613,13 +3599,6 @@
           "field": "author.role_as_stated",
           "message": "bio is 22 words; keep name, role, organisation",
           "text": "Annie Rudd is an associate professor at the University of Calgary and author of the upcoming Candid: A History of Unposed Photography."
-        },
-        {
-          "check": "style",
-          "severity": "low",
-          "field": "thesis",
-          "message": "pronoun 'she': confirm the page uses it for this person",
-          "text": "Du Bois's hand-drawn data portraits, she frames this as a return to earlier practice."
         },
         {
           "check": "people",
@@ -3643,19 +3622,21 @@
         "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'she': confirm the page uses it for this person",
-          "text": "Drawing on satire's long history and Poynter's own meme experience, she says humour attracts people who would scroll past news and can speak truth to power."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must rethink delivery, and predicts that in 2027 more will use humour deliberately to build readership and loyalty. Drawing on satire's long history and Poynter's own meme experience, she says humour attracts people who would scroll past news and can speak truth to power.",
+          "after": "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must rethink delivery, and predicts that in 2027 more will use humour deliberately to build readership and loyalty. Drawing on satire's long history and Poynter's own meme experience, Johnson says humour attracts people who would scroll past news and can speak truth to power."
         },
         {
           "check": "fidelity",
@@ -3702,19 +3683,21 @@
         "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'He': confirm the page uses it for this person",
-          "text": "He argues schools should build one-to-one creator coaching into traditional degrees rather than spin off separate programmes, since journalism training still offers story skills, ethics and a trust signal."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Werkmeister observes that more journalism students already run their own content channels, so 2027 cohorts will collectively command far bigger followings than before. He argues schools should build one-to-one creator coaching into traditional degrees rather than spin off separate programmes, since journalism training still offers story skills, ethics and a trust signal. The line between content and journalism now depends on the individual post, not on credentials.",
+          "after": "Werkmeister observes that more journalism students already run their own content channels, so 2027 cohorts will collectively command far bigger followings than before. Werkmeister argues schools should build one-to-one creator coaching into traditional degrees rather than spin off separate programmes, since journalism training still offers story skills, ethics and a trust signal. The line between content and journalism now depends on the individual post, not on credentials."
         },
         {
           "check": "fidelity",
@@ -3764,29 +3747,30 @@
     "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it": {
       "checks": {
         "digest": "issues",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
+        {
+          "check": "fidelity",
+          "severity": "high",
+          "field": "entities[0].said",
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Author's institution and initiative, mentioned in his bio.",
+          "after": "Author's institution and initiative, mentioned in Beckett's bio."
+        },
         {
           "check": "people",
           "severity": "medium",
           "field": "author.role_as_stated",
           "message": "bio is 23 words; keep name, role, organisation",
           "text": "Charlie Beckett is the director of JournalismAI at the London School of Economics and the author of Reimagining Journalism in the AI Era."
-        },
-        {
-          "check": "style",
-          "severity": "low",
-          "field": "entities[0].said",
-          "message": "pronoun 'his': confirm the page uses it for this person",
-          "text": "Author's institution and initiative, mentioned in his bio."
         },
         {
           "check": "people",
@@ -3868,23 +3852,24 @@
     "the-year-of-public-medias-revival": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'He': confirm the page uses it for this person",
-          "text": "He predicts 2027 will begin a revival built on an alliance between public media and a growing civic media field, linking state funding campaigns to federal action."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "After the closure of the Corporation for Public Broadcasting, Rispoli argues the moment calls not for restoration but for reinventing public media for a post-broadcast era. He predicts 2027 will begin a revival built on an alliance between public media and a growing civic media field, linking state funding campaigns to federal action.",
+          "after": "After the closure of the Corporation for Public Broadcasting, Rispoli argues the moment calls not for restoration but for reinventing public media for a post-broadcast era. Rispoli predicts 2027 will begin a revival built on an alliance between public media and a growing civic media field, linking state funding campaigns to federal action."
         },
         {
           "check": "people",
@@ -3995,23 +3980,24 @@
     "transparency-goes-mainstream": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'She': confirm the page uses it for this person",
-          "text": "She sees creator standards moving from neutrality towards transparency about bias."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. She sees creator standards moving from neutrality towards transparency about bias.",
+          "after": "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. Lobdell sees creator standards moving from neutrality towards transparency about bias."
         },
         {
           "check": "people",
@@ -4025,23 +4011,24 @@
     "validation-culture-gets-worse": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'He': confirm the page uses it for this person",
-          "text": "He predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. He predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans.",
+          "after": "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. Ralston predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans."
         },
         {
           "check": "people",
@@ -4088,19 +4075,21 @@
         "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'she': confirm the page uses it for this person",
-          "text": "Drawing on the idea of an 'intention economy', she warns that generative AI firms will compete to shape what users ask next, and says local outlets, embedded in their communities, are well placed to respond."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Mina argues that the attention economy is saturated and audiences' capacity for news is strained, so journalism should invest in demand-side work: finding out what people actually need and building lasting relationships around it. Drawing on the idea of an 'intention economy', she warns that generative AI firms will compete to shape what users ask next, and says local outlets, embedded in their communities, are well placed to respond.",
+          "after": "Mina argues that the attention economy is saturated and audiences' capacity for news is strained, so journalism should invest in demand-side work: finding out what people actually need and building lasting relationships around it. Drawing on the idea of an 'intention economy', Mina warns that generative AI firms will compete to shape what users ask next, and says local outlets, embedded in their communities, are well placed to respond."
         },
         {
           "check": "fidelity",
@@ -4126,23 +4115,24 @@
     "well-adapt-to-an-audience-that-is-unlearning-how-to-read": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'he': confirm the page uses it for this person",
-          "text": "News organisations are responding with summaries and chatbots, but he cautions against simply satisfying readers, since journalism should provoke and help people ask better questions."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but he cautions against simply satisfying readers, since journalism should provoke and help people ask better questions.",
+          "after": "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but Trielli cautions against simply satisfying readers, since journalism should provoke and help people ask better questions."
         },
         {
           "check": "people",
@@ -4162,30 +4152,24 @@
     "well-see-a-for-profit-boom-in-local-news": {
       "checks": {
         "digest": "pass",
-        "fidelity": "pass",
+        "fidelity": "issues",
         "numbers": "pass",
         "people": "issues",
-        "style": "issues"
+        "style": "pass"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "numbers"
+        "numbers",
+        "style"
       ],
       "issues": [
         {
-          "check": "style",
-          "severity": "low",
+          "check": "fidelity",
+          "severity": "high",
           "field": "thesis",
-          "message": "pronoun 'she': confirm the page uses it for this person",
-          "text": "Material, she rejects the resignation she heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants."
-        },
-        {
-          "check": "style",
-          "severity": "low",
-          "field": "thesis",
-          "message": "pronoun 'she': confirm the page uses it for this person",
-          "text": "Material, she rejects the resignation she heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants."
+          "message": "record differs from extract beyond the house-style rewrites",
+          "before": "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, she rejects the resignation she heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants.",
+          "after": "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, Turner rejects the resignation Turner heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants."
         },
         {
           "check": "people",

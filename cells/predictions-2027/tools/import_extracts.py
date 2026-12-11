@@ -52,6 +52,25 @@ def clean(s, protect=()):
         s = s.replace(tok, ph)
     return s
 
+PRONOUN_KEEP = {  # pronouns about someone other than the author: rewritten by hand
+    "whether he counted as a science journalist": "whether Yong counted as a science journalist",
+}
+OBJ_AFTER = r"(?=\s*(?:[.,;:)]|$|\b(?:to|in|on|as|for|with|from|at|and|or|by|into|about)\b))"
+
+def neutral(s, surname):
+    """The lead's ruling: no he/she about the author in our paraphrase; use the surname."""
+    if not s:
+        return s
+    for old, new in PRONOUN_KEEP.items():
+        s = s.replace(old, new)
+    poss = surname + "'s"
+    s = re.sub(r"\b(himself|herself)\b", surname, s)
+    s = re.sub(r"\b(His|Her)\b", poss, s)
+    s = re.sub(r"\bher\b" + OBJ_AFTER, surname, s)
+    s = re.sub(r"\b(his|her)\b", poss, s)
+    s = re.sub(r"\b(He|She|he|she|him)\b", surname, s)
+    return s
+
 NOT_A_FIGURE = re.compile(r"in linked article|no figure|not stated|^\W*$", re.I)
 IS_FIGURE = re.compile(r"\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|half|third|quarter|fifth|seventh"
                        r"|dozens?|hundreds?|thousands?|millions?|billions?|doubled|tripled|percent|months?|year)\b", re.I)
@@ -74,7 +93,12 @@ def convert(d, commit):
             n["illustrative"] = True
         nums.append(n)
     figs = [n["value"] for n in nums]
-    c = lambda t: clean(t, figs)
+    surname = name.split()[-1]
+    c = lambda t: neutral(clean(t, figs), surname)
+    for n in nums:
+        n["measures"] = neutral(n["measures"], surname)
+        if n.get("as_cited_by") and not n.get("source_url"):
+            n["link"] = "cited, unlinked"
     themes = THEME_ASSIGNMENTS.get(d["slug"]) or sorted({TAG_THEMES[t] for t in d.get("tags", []) if t in TAG_THEMES}) or ["the-rest"]
     preds = []
     for p in d.get("predictions", []):

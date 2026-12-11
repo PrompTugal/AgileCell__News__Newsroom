@@ -46,7 +46,7 @@
         <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#prediction-1>,
         <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#recommendation-2> ;
-    pred:summary "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. She argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives. Quote: \"Every minute that people spend consuming our journalism must feel worthwhile.\""@en ;
+    pred:summary "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. Chittal argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives. Quote: \"Every minute that people spend consuming our journalism must feel worthwhile.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> .
 
 <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#recommendation-1> a pred:Recommendation ;
@@ -76,7 +76,7 @@
     rdfs:label "Newsrooms will go offline to AI-proof their audience strategy"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/rachel-glickhouse> ;
     pred:kind "piece" ;
-    pred:summary "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. She surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix. Quote: \"Sometimes, all it takes is an experiment.\""@en .
+    pred:summary "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. Glickhouse surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix. Quote: \"Sometimes, all it takes is an experiment.\""@en .
 
 <https://promptugal.news/id/pred/person/rachel-glickhouse> a pred:Person ;
     rdfs:label "Rachel Glickhouse"@en ;
@@ -89,7 +89,7 @@
         <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#org-new-york-times-marketplace-vox>,
         <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#org-vox> ;
     pred:kind "claim" ;
-    pred:summary "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. She argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives."@en ;
+    pred:summary "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. Chittal argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#prediction-1> .
 
 [] a rdf:Statement ;

@@ -25,7 +25,7 @@
     rdfs:label "Bet on the builders. Your future depends on it."@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ryan-restivo> ;
     pred:kind "piece" ;
-    pred:summary "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. He criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things. Quote: \"Innovation in journalism comes from understanding the jobs people face and optimizing for that.\""@en ;
+    pred:summary "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. Restivo criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things. Quote: \"Innovation in journalism comes from understanding the jobs people face and optimizing for that.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> .
 
 <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#piece> a pred:Piece ;
@@ -143,7 +143,7 @@
     rdfs:label "Journalism escapes the AI subsidy trap"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/stale-grut> ;
     pred:kind "piece" ;
-    pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. He predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration. Quote: \"Running open models on hardware inside the newsroom is key to journalistic independence.\""@en .
+    pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. Grut predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration. Quote: \"Running open models on hardware inside the newsroom is key to journalistic independence.\""@en .
 
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#prediction-1> a pred:Prediction ;
     rdfs:label "Staff at small outlets will drive news innovation starting in 2027"@en ;

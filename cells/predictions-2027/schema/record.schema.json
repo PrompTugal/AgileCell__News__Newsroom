@@ -114,6 +114,12 @@
               "string",
               "null"
             ]
+          },
+          "link": {
+            "enum": [
+              "cited, unlinked"
+            ],
+            "description": "A cited study the page names but does not link: shown as 'as cited by <author>; the page gives no link'."
           }
         }
       }
