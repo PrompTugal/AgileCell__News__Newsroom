@@ -26,12 +26,534 @@
   },
   "spend": {
     "cap_usd": 40,
-    "image_calls": [],
+    "image_calls": [
+      {
+        "slug": "dear-google-can-we-talk",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.038854
+      },
+      {
+        "slug": "civic-media-becomes-a-field-of-its-own",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040478
+      },
+      {
+        "slug": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039945
+      },
+      {
+        "slug": "civic-media-becomes-a-field-of-its-own",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.041385
+      },
+      {
+        "slug": "we-cant-keep-trying-to-reach-audiences-where-they-are",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039549
+      },
+      {
+        "slug": "make-another-bet-on-visual-journalism",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.038304
+      },
+      {
+        "slug": "no-more-gates",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039543
+      },
+      {
+        "slug": "local-news-funding-goes-local",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.041347
+      },
+      {
+        "slug": "creators-will-write-their-own-rules",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040505
+      },
+      {
+        "slug": "a-year-of-scrappy-innovations-and-experiments",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039641
+      },
+      {
+        "slug": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040523
+      },
+      {
+        "slug": "cooperation-is-the-new-competition",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039866
+      },
+      {
+        "slug": "something-wild-needs-to-happen",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039259
+      },
+      {
+        "slug": "journalism-exits-the-safe-zone",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039348
+      },
+      {
+        "slug": "lets-stop-waiting-for-good-journalism-to-save-journalism",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.038865
+      },
+      {
+        "slug": "news-orgs-will-think-about-how-to-not-get-bricked",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039241
+      },
+      {
+        "slug": "ai-will-make-the-best-journalists-even-more-essential",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039113
+      },
+      {
+        "slug": "influencers-are-not-one-thing",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040756
+      },
+      {
+        "slug": "the-year-ai-upends-the-natural-order",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040203
+      },
+      {
+        "slug": "local-news-funding-builds-learning-in",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.038926
+      },
+      {
+        "slug": "corruption-reporting-roars-back-into-style",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039008
+      },
+      {
+        "slug": "the-podcast-industry-stops-arguing-with-the-future",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040392
+      },
+      {
+        "slug": "audience-development-starts-to-get-interesting",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040242
+      },
+      {
+        "slug": "journalisms-class-divides-will-become-harder-to-ignore",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039517
+      },
+      {
+        "slug": "let-journalism-play-were-allowed-to-enjoy-this",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.038908
+      },
+      {
+        "slug": "media-companies-move-past-storytelling-to-the-next-level-closeness",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039638
+      },
+      {
+        "slug": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039145
+      },
+      {
+        "slug": "the-backlash-against-ai-slop-is-just-getting-started",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039639
+      },
+      {
+        "slug": "journalism-escapes-the-ai-subsidy-trap",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040538
+      },
+      {
+        "slug": "subscriptions-in-a-world-of-agents",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039119
+      },
+      {
+        "slug": "mistrust-of-national-outlets-will-grow",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039237
+      },
+      {
+        "slug": "now-we-will-all-build",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039078
+      },
+      {
+        "slug": "establishment-media-will-court-the-right",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039639
+      },
+      {
+        "slug": "independence-needs-a-new-definition",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039348
+      },
+      {
+        "slug": "local-news-learns-to-finish-the-job",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039379
+      },
+      {
+        "slug": "young-reporters-will-find-their-sources-outside-the-journalism-bubble",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.038944
+      },
+      {
+        "slug": "the-future-of-news-is-funnier",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039045
+      },
+      {
+        "slug": "journalists-will-have-to-prove-theyre-human",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.03883
+      },
+      {
+        "slug": "own-the-immaculate-bit",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039303
+      },
+      {
+        "slug": "publishers-build-a-creator-army-to-defend-their-subs-business",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040267
+      },
+      {
+        "slug": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039473
+      },
+      {
+        "slug": "humans-will-wrest-editorial-power-from-platforms",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.044387
+      },
+      {
+        "slug": "were-going-to-tackle-the-proximity-paradox",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040074
+      },
+      {
+        "slug": "another-ai-future-is-possible",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039142
+      },
+      {
+        "slug": "a-california-policy-byproduct-toughens-up-independent-publishers",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.053264,
+        "estimated": true
+      },
+      {
+        "slug": "publishers-unbundle-their-newsletters",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040472
+      },
+      {
+        "slug": "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040203
+      },
+      {
+        "slug": "regional-ai-powers-on-the-rise",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.03892
+      },
+      {
+        "slug": "newsroom-ai-agents-should-help-people-talk-about-the-news",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039575
+      },
+      {
+        "slug": "our-journalism-should-outlive-us",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.038932
+      },
+      {
+        "slug": "local-will-really-mean-local",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039774
+      },
+      {
+        "slug": "local-public-media-organizations-come-together",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039064
+      },
+      {
+        "slug": "transparency-goes-mainstream",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039409
+      },
+      {
+        "slug": "journalism-will-rebuild-the-apprenticeship-ladder",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039139
+      },
+      {
+        "slug": "my-inbox-will-be-lousy-with-ai-products-i-dont-want",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.038987
+      },
+      {
+        "slug": "creator-journalism-will-become-just-journalism",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039753
+      },
+      {
+        "slug": "nostalgic-consumption-of-magazines",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.0396
+      },
+      {
+        "slug": "stronger-together-with-a-people-first-internet",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039543
+      },
+      {
+        "slug": "newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039448
+      },
+      {
+        "slug": "we-move-past-the-attention-economy",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039724
+      },
+      {
+        "slug": "ai-detectors-become-must-have-software-for-anyone-working-in-journalism",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039498
+      },
+      {
+        "slug": "news-orgs-steer-ai-development-away-from-big-techs-capture",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.038882
+      },
+      {
+        "slug": "a-watergate-moment-for-sports-journalism",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040551
+      },
+      {
+        "slug": "news-orgs-find-new-ways-to-get-more-doers",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039551
+      },
+      {
+        "slug": "the-year-that-local-news-becomes-an-investable-asset",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.04033
+      },
+      {
+        "slug": "partisan-media-will-compete-to-narrate-american-discontent",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039164
+      },
+      {
+        "slug": "ai-isnt-just-a-tool-its-a-team-sport",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040793
+      },
+      {
+        "slug": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039038
+      },
+      {
+        "slug": "publishers-will-start-seeing-bots-as-customers",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040453
+      },
+      {
+        "slug": "journalism-remains-bad-at-self-promotion",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.038843
+      },
+      {
+        "slug": "the-year-we-learn-to-stop-worrying-and-love-audience-capture",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039424
+      },
+      {
+        "slug": "small-newsrooms-will-redefine-what-ai-literacy-means-for-them",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039453
+      },
+      {
+        "slug": "when-the-border-is-everywhere-border-journalism-needs-particular-care",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039259
+      },
+      {
+        "slug": "validation-culture-gets-worse",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039204
+      },
+      {
+        "slug": "reality-bites",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039139
+      },
+      {
+        "slug": "bet-on-the-builders-your-future-depends-on-it",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.038635
+      },
+      {
+        "slug": "newsrooms-will-choose-open-ai-models-that-do-less",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040717
+      },
+      {
+        "slug": "the-year-of-public-medias-revival",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039109
+      },
+      {
+        "slug": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.038963
+      },
+      {
+        "slug": "the-future-of-data-visualization-is-hand-drawn",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039064
+      },
+      {
+        "slug": "public-media-and-nonprofit-news-outlets-will-increase-their-partnerships",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.0394
+      },
+      {
+        "slug": "to-survive-ai-newsrooms-build-community-offline",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.038383
+      },
+      {
+        "slug": "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039167
+      },
+      {
+        "slug": "another-year-of-pretending-newsrooms-never-promised-to-diversify",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.03962
+      },
+      {
+        "slug": "newsrooms-will-plan-tools-the-way-they-plan-content",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039697
+      },
+      {
+        "slug": "shattered-is-a-choice",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039352
+      },
+      {
+        "slug": "creator-collaborations-will-price-out-most-of-news-media",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.038821
+      },
+      {
+        "slug": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039292
+      },
+      {
+        "slug": "a-critical-year-for-keeping-the-opposition-honest",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040318
+      },
+      {
+        "slug": "artisanal-organic-all-natural-news",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.038873
+      },
+      {
+        "slug": "the-builder-journalist-is-the-new-creator-journalist",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.038779
+      },
+      {
+        "slug": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039636
+      },
+      {
+        "slug": "well-adapt-to-an-audience-that-is-unlearning-how-to-read",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.038542
+      },
+      {
+        "slug": "california-continues-to-be-a-bright-spot-for-local-news",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039851
+      },
+      {
+        "slug": "well-see-a-for-profit-boom-in-local-news",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039302
+      },
+      {
+        "slug": "newsrooms-bad-romance-with-prediction-markets",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039886
+      },
+      {
+        "slug": "news-organizations-will-finally-understand-the-value-of-what-they-produce",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040652
+      },
+      {
+        "slug": "the-next-j-school-class-already-has-millions-of-followers",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039268
+      },
+      {
+        "slug": "subscriptions-stop-being-about-access",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039973
+      },
+      {
+        "slug": "behold-a-new-cottage-industry-of-journalism-entrepreneurs",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039875
+      },
+      {
+        "slug": "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040548
+      },
+      {
+        "slug": "journalism-will-confront-its-crisis-of-imagination",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.04048
+      },
+      {
+        "slug": "without-investment-the-spanish-language-gap-will-widen",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039902
+      },
+      {
+        "slug": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.03933
+      }
+    ],
     "video_calls": [],
     "totals": {
-      "image_calls": 0,
+      "image_calls": 104,
       "video_calls": 0,
-      "usd_estimate": 0
+      "usd_estimate": 4.132767
     }
   },
   "phases": {
