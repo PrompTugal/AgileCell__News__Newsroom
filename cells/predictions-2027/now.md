@@ -1,20 +1,21 @@
 # Now
 
-Updated 2026-12-11, about 20:15 UTC.
+Updated 2026-12-11, about 20:30 UTC.
 
-## Done
-- Phase 1: 103 records from the lead's extracts (28892c9f32f); fact-check 0 high, 27 medium for the lead
-  (`factcheck/report.md`).
-- Phase 2: 103 prediction graphs, 103 author graphs, the corpus graph; `graphs/all.ttl` 14,451 triples; SPARQL.
-- Phase 3: `analysis/`: themes (analyst's assignments now drive records and graphs), 110 relations
-  (24 contradicts, 65 supports, 21 extends), 9 contradictions, evidence strength, stakes, 16 checkable
-  predictions, gaps (our view holds: nobody proposes sources owning and licensing their data).
-- Phase 4 (part): four corpus charts in `visuals/charts/`.
-- Phase 5: vault `wh0vdu7y` live, pushed after every phase; write key sealed and signed to cl-1.maestro.
+## Done (all seven phases)
+1. Corpus: 103 records from the lead's per-page extracts; fact-check 0 high (`factcheck/report.md`).
+2. Graphs: 103 per prediction, 103 per author, one corpus graph; JSON and Turtle (14,451 triples); SPARQL.
+3. Analysis: themes, 110 relations, 9 contradictions, evidence strength, stakes, 16 checkable predictions, gaps.
+4. Visuals: 103 infographics (107 image calls, about 4.25 USD), four corpus charts.
+5. Vault `wh0vdu7y` (read key in `cell.json`): app, data, RDF, analysis, visuals, articles, video.
+   Write key sealed and signed to cl-1.maestro.
+6. Articles: hub, seven themes, the contradictions, Our view (by the lead), evidence pack.
+7. Video: `video/explainer.mp4`, 102 s, captions burned in, no voice.
 
 ## Next
-- Phase 4: one infographic per prediction (logged in `cell.json`, cap $40), chart label fix.
-- Phase 6: draft articles. Phase 7: the video.
+- The lead reviews and takes the drafts to Dinis; publishing goes through cl-6.editor.
+- Pieces Nieman Lab adds by 17 December: rerun `tools/import_extracts.py` on new extracts, then the
+  build chain (corpus, analysis, graphs, Turtle, charts, vault).
 
 ## Blocked
-- Nothing. Page-level confirmations are with the lead.
+- Nothing.

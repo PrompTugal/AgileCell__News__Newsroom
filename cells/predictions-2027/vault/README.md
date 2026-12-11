@@ -42,3 +42,7 @@ Built with `tools/build_vault.py` in the cell repo. Read access is by the vault'
 ## Articles
 
 `articles/`: the PrompTugal drafts. `our-view.md` goes on top, then `hub.md`, the seven theme articles and `the-contradictions.md`. Drafts: publishing goes through the newsroom, not the vault.
+
+## Video
+
+`video/explainer.mp4`: a 102-second explainer built from our infographics and charts, captions burned in and in `explainer.srt`. No voice, no music.
