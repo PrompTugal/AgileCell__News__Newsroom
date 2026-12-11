@@ -38,3 +38,7 @@ source; where a piece cites a study it reads "as cited by" the author. Authors a
 them. No author photos and no Nieman Lab logo or design.
 
 Built with `tools/build_vault.py` in the cell repo. Read access is by the vault's public read key.
+
+## Articles
+
+`articles/`: the PrompTugal drafts. `our-view.md` goes on top, then `hub.md`, the seven theme articles and `the-contradictions.md`. Drafts: publishing goes through the newsroom, not the vault.
