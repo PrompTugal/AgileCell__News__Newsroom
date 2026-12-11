@@ -1,5 +1,11 @@
 {
-  "note": "Every prediction the records flag as checkable, to score in December 2027.",
+  "note": "Every prediction the records flag as checkable, to score in December 2027. Criterion, deadline and evidence allowed were frozen on 2026-12-11, before any result; 'operationalised' says where we made a vague prediction measurable (our choice).",
+  "frozen": {
+    "on": "2026-12-11",
+    "sha256": "afba0b6789258d00dd984d0094104816a01ecabe116248cba5360082b10ea999",
+    "scoring_rules": "Score each item in December 2027 from the evidence allowed, published by its deadline; evidence about an event dated on or before the deadline may be read until 31 January 2028. Each result is met, not met or unresolved (no allowed evidence either way). A criterion is not changed after freezing; a correction is added as a dated note beside the result.",
+    "digest_of": "sha256 of compact, key-sorted UTF-8 JSON of [{slug, prediction, criterion, deadline, evidence_allowed, operationalised} per item, in order]"
+  },
   "count": 16,
   "items": [
     {
@@ -7,6 +13,10 @@
       "author": "Dale R. Anglin",
       "prediction": "More local foundations will fund local news for the first time in 2027.",
       "how_to_check": "Count local foundations funding local news for the first time in 2027, from Press Forward's chapter reports and impact report.",
+      "criterion": "Count local foundations named as funding local news for the first time in calendar 2027. Met if the count is three or more.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "Press Forward's chapter reports, impact report and announcements; the foundations' own grant announcements or annual reports; reporting by a named news outlet that names the foundation.",
+      "operationalised": "Our choice: the record says \"more\" without a number, and no 2026 baseline is in the record, so we set three named first-time local funders as the bar.",
       "link": "https://www.niemanlab.org/2026/12/local-news-funding-goes-local/",
       "score_in": "December 2027",
       "result": null
@@ -16,6 +26,10 @@
       "author": "Alexandra Borchardt",
       "prediction": "Many more organisations will join coalitions such as SPUR.",
       "how_to_check": "Compare SPUR coalition membership in December 2027 with December 2026.",
+      "criterion": "Compare the published member list of the SPUR coalition on 31 December 2027 with its earliest published list of 2027. Met if membership is at least 50 percent larger.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "SPUR's own published member list and announcements; archived snapshots of that list (Internet Archive); press releases of joining members.",
+      "operationalised": "Our choice: \"many more organisations\" read as at least 50 percent more members, and \"coalitions such as SPUR\" scored on SPUR alone, the coalition the record names.",
       "link": "https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/",
       "score_in": "December 2027",
       "result": null
@@ -25,6 +39,10 @@
       "author": "Melanie C. Green",
       "prediction": "The incoming Congress may fund local journalism as a public good, with states following.",
       "how_to_check": "Check whether Congress passed or funded a measure for local journalism as a public good in 2027, and any state follow-ons.",
+      "criterion": "Met if, between 3 January and 31 December 2027, a federal law or appropriation is enacted that funds local journalism expressly. States following is scored apart: noted if one or more states enact new funding for local journalism in 2027 after the federal measure.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "Enacted text on congress.gov or in the Federal Register; state legislature records of enacted bills; reporting by a named news outlet citing the bill.",
+      "operationalised": "Our choice: the record says Congress \"may\" fund local journalism; we score whether it did. A bill introduced but not enacted does not count; funding for public broadcasting in general does not count unless the text names local journalism.",
       "link": "https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/",
       "score_in": "December 2027",
       "result": null
@@ -34,6 +52,10 @@
       "author": "M. Scott Havens",
       "prediction": "By the end of 2027, at least one major news publisher will have built a significant new distribution channel through agent and AI platform integrations.",
       "how_to_check": "Look for a major publisher reporting a significant distribution channel through agent or AI platform integrations by 31 December 2027.",
+      "criterion": "Met if a major news publisher reports, by 31 December 2027, readers, subscribers or revenue it attributes to distribution through AI agents or AI platform integrations (for example through MCP or an AI assistant's app directory), described by the publisher as a significant or material channel.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "The publisher's own earnings releases, annual reports, investor presentations or on-record statements; reporting by a named news outlet quoting the publisher.",
+      "operationalised": "Our choice: \"major\" means a national or global news brand or a publisher with one million or more paying digital subscribers; \"significant\" means the publisher itself gives a figure or calls the channel material. An announced integration with no reported use does not count.",
       "link": "https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/",
       "score_in": "December 2027",
       "result": null
@@ -43,6 +65,10 @@
       "author": "Mallory Johns",
       "prediction": "Rewire News Group will expand its professional development fund.",
       "how_to_check": "Check Rewire News Group's announcements for an expanded professional development fund in 2027.",
+      "criterion": "Met if Rewire News Group announces or reports, during 2027, a professional development fund larger than before in money, number of recipients or scope.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "Rewire News Group's own announcements, website, annual report or tax filings; reporting by a named news outlet.",
+      "operationalised": "Our choice: \"expand\" means any stated increase in budget, recipients or scope; the record gives no size.",
       "link": "https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/",
       "score_in": "December 2027",
       "result": null
@@ -52,6 +78,10 @@
       "author": "Liz Kelly Nelson",
       "prediction": "The DNC will need to decide how it selects creators for its 2028 debates.",
       "how_to_check": "Check whether the DNC published how it selects creators for its 2028 debates.",
+      "criterion": "Met if, by 31 December 2027, the DNC publishes or states on the record the criteria or process it uses to select creators or influencers for its 2028 primary debates.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "DNC statements, rules or press releases; reporting by a named news outlet quoting the DNC.",
+      "operationalised": "Our choice: \"will need to decide\" is scored as a published decision. If the DNC drops creators from its debates and says so, we record that as a decision too.",
       "link": "https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/",
       "score_in": "December 2027",
       "result": null
@@ -61,6 +91,10 @@
       "author": "Lior Kodner",
       "prediction": "Haaretz will launch three more newsletter subscriptions next year.",
       "how_to_check": "Count new Haaretz newsletter subscription products launched in 2027; the prediction is three.",
+      "criterion": "Count new paid, newsletter-only subscription products launched by Haaretz (any of its three sites) between 1 January and 31 December 2027. Met if the count is three or more.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "Haaretz's own announcements and product or subscription pages, with archived snapshots; reporting by a named news outlet.",
+      "operationalised": "\"Next year\" read as calendar 2027, the year after the piece.",
       "link": "https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/",
       "score_in": "December 2027",
       "result": null
@@ -70,6 +104,10 @@
       "author": "Emi Kolawole",
       "prediction": "Three to five announced partnerships between notable journalists and former big-tech responsible AI specialists will appear within a year.",
       "how_to_check": "Count announced partnerships between notable journalists and former big-tech responsible AI specialists in 2027; the prediction is three to five.",
+      "criterion": "Count companies or partnerships announced between 11 December 2026 and 31 December 2027 that pair a journalist with a former responsible AI or trust and safety specialist from a large technology firm as co-founders or partners. Met if the count is three or more; we report the count.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "Founders' or companies' own announcements, funding press releases, company websites; reporting by a named news or trade outlet.",
+      "operationalised": "Our choice: \"notable journalist\" means someone with a byline career at a national or regional outlet; \"big tech\" means Alphabet, Amazon, Apple, Meta, Microsoft or a frontier AI lab; \"within a year\" read as by December 2027, as the record's thesis says. Three to five is the record's range; more than five also counts as met.",
       "link": "https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/",
       "score_in": "December 2027",
       "result": null
@@ -79,6 +117,10 @@
       "author": "Chris Krewson",
       "prediction": "California's tax credit will make media liability insurance more common among independent publishers.",
       "how_to_check": "Compare the share of LION publishers without media liability insurance in its 2027 audits with the 40 percent cited.",
+      "criterion": "Met if LION Publishers' audit data published by 31 December 2027 shows that fewer than about 40 percent of the publishers it works with lack media liability insurance (the record's baseline).",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "LION Publishers' Audits figures and reports; on-record statements by LION; data from the California Franchise Tax Board on the credit, as context only.",
+      "operationalised": "Our choice: \"more common\" scored on the one baseline the record gives, LION's share without insurance; a fall below 40 percent counts as met. If LION publishes no new figure, the item is unresolved, not false.",
       "link": "https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/",
       "score_in": "December 2027",
       "result": null
@@ -88,6 +130,10 @@
       "author": "Karina Montoya",
       "prediction": "Regulatory processes such as the CMA's review of the Google remedy and Brazil's CADE reforms will remain key battlegrounds.",
       "how_to_check": "Check whether the CMA's Google remedy review and Brazil's CADE reforms were active publisher battlegrounds in 2027.",
+      "criterion": "Met if, during 2027, the CMA's Google remedy process and CADE's Google proceedings each have at least one public step (consultation, decision or hearing) and in each at least one publisher or publisher association files a submission or takes a public position.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "The CMA's and CADE's case pages and published submissions; statements by publisher associations; reporting by a named news outlet.",
+      "operationalised": "Our choice: \"key battlegrounds\" read as active proceedings with publishers taking part in them.",
       "link": "https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/",
       "score_in": "December 2027",
       "result": null
@@ -97,6 +143,10 @@
       "author": "Amalie Nash",
       "prediction": "Village Media will launch digital news sites in 15 US markets across three states.",
       "how_to_check": "Count Village Media's US digital news sites launched by end 2027; the prediction is 15 markets in three states.",
+      "criterion": "Count US digital news sites launched by Village Media and live on 31 December 2027. Met if they cover 15 markets in three or more states.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "Village Media's and the Knight Foundation's announcements; the sites themselves, with archived snapshots; reporting by a named news outlet.",
+      "operationalised": "Our choice: the record gives no date; we use the end of 2027, the year the piece is about.",
       "link": "https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/",
       "score_in": "December 2027",
       "result": null
@@ -106,6 +156,10 @@
       "author": "Aimee Rinehart",
       "prediction": "By 2027 even small newsrooms will test open-source models, some running them locally.",
       "how_to_check": "Look for small newsrooms reporting tests of open-source models, including local runs, in 2027 surveys or case studies.",
+      "criterion": "Met if surveys, reports or case studies published in 2027 name three or more small newsrooms testing open-weight models, with one or more of them running a model locally.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "Industry surveys and reports by named journalism organisations; case studies and posts by the newsrooms; conference talks with published slides or recordings.",
+      "operationalised": "Our choice: \"small newsroom\" means fewer than 25 editorial staff; \"test\" means a documented trial on real work; three named newsrooms is our bar for \"even small newsrooms\".",
       "link": "https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/",
       "score_in": "December 2027",
       "result": null
@@ -115,6 +169,10 @@
       "author": "Larry Ryckman",
       "prediction": "The Colorado Sun's journalists will be far more visible in person across Colorado in 2027.",
       "how_to_check": "Count The Colorado Sun's in-person events and listening sessions in 2027 against 2026.",
+      "criterion": "Count The Colorado Sun's in-person events and listening sessions in calendar 2027 and in calendar 2026. Met if 2027 has at least 50 percent more.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "The Colorado Sun's events page and announcements, with archived snapshots; its newsletters; reporting by a named news outlet.",
+      "operationalised": "Our choice: \"far more visible in person\" measured as the number of in-person events and listening sessions, with 50 percent more as the bar for \"far more\".",
       "link": "https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/",
       "score_in": "December 2027",
       "result": null
@@ -124,6 +182,10 @@
       "author": "Richard Tofel",
       "prediction": "The 2028 race will feature open nomination contests in both parties for the first time since 2016, with no dominant front-runner.",
       "how_to_check": "Check whether both parties' 2028 nomination contests are open, with no dominant front-runner, at end 2027.",
+      "criterion": "On 31 December 2027, for each party: two or more declared candidates for the 2028 presidential nomination, and no candidate above 40 percent in a published national primary polling average. Met if both parties pass.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "FEC candidate filings or the candidates' own declarations; a national primary polling average published by a named poll aggregator or news outlet.",
+      "operationalised": "Our choice: the contests run into 2028, so we score the state of the race at the end of 2027; \"no dominant front-runner\" means no one above 40 percent in the average.",
       "link": "https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/",
       "score_in": "December 2027",
       "result": null
@@ -133,6 +195,10 @@
       "author": "Julia Turner",
       "prediction": "More local outlets will experiment with for-profit and hybrid models in 2027.",
       "how_to_check": "Count local outlets launching or converting to for-profit or hybrid models in 2027.",
+      "criterion": "Count US local news outlets launched as, or converted to, for-profit or hybrid models in 2027 and in 2026, from the same source. Met if 2027 is higher.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "A published tracker or report that counts launches by business model for both years (for example LION Publishers' or Medill's State of Local News data); the outlets' own announcements to support a count.",
+      "operationalised": "Our choice: \"more\" read as more than in 2026 in the same source. If no source counts both years, the item is unresolved, not false.",
       "link": "https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/",
       "score_in": "December 2027",
       "result": null
@@ -142,6 +208,10 @@
       "author": "Ariel Zirulnick",
       "prediction": "The Bell will launch in Miami in 2027.",
       "how_to_check": "Check whether The Bell launched in Miami in 2027.",
+      "criterion": "Met if The Bell publishes its first news to the public in Miami (website, newsletter or messaging channel) between 1 January and 31 December 2027.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "The Bell's own website, newsletter or channel, with archived snapshots; its announcements; reporting by a named news outlet.",
+      "operationalised": null,
       "link": "https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/",
       "score_in": "December 2027",
       "result": null

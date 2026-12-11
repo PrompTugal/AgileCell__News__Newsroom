@@ -32,6 +32,7 @@ The read key cannot change the vault. The commands below need Python 3; the trip
 | 24 | disagreement edges re-labelled from contradicts on 2026-12-11 | `analysis/relations.json` | `24` |
 | 9 (1 / 5 / 3) | disagreements: incompatible, tension, complementary | `analysis/disagreements.json` | `9 Counter({'tension': 5, 'complementary': 3, 'incompatible': 1})` |
 | 16 | checkable predictions | `analysis/checkable.json`, `data/records/` | `16` |
+| sha256 | the frozen criteria, deadlines and evidence rules of the 16 | `analysis/checkable.json` | `afba0b6789258d00dd984d0094104816a01ecabe116248cba5360082b10ea999` |
 | 14,623 | RDF triples, all graphs in one file | `data/rdf/all.ttl` | `14623` |
 | 36 / 22 / 15 / 15 / 11 / 8 / 20 = 127 | pieces per theme: business models, provenance, builders, sceptics, agents, AI must pay, the rest | `analysis/themes.json`, `data/records/` | see below |
 
@@ -88,6 +89,13 @@ Checkable predictions, from the analysis and from the flags in the records:
 ```
 python3 -c "import json;print(len(json.load(open('analysis/checkable.json'))['items']))"
 python3 -c "import json,glob;print(sum(p['checkable'] for f in glob.glob('data/records/*.json') for p in json.load(open(f))['predictions']))"
+```
+
+The frozen criteria for the 16 (criterion, deadline, evidence allowed; frozen on 11 December 2026): their
+sha256 should be `afba0b6789258d00dd984d0094104816a01ecabe116248cba5360082b10ea999`:
+
+```
+python3 -c "import json,hashlib;i=json.load(open('analysis/checkable.json'))['items'];k=('slug','prediction','criterion','deadline','evidence_allowed','operationalised');print(hashlib.sha256(json.dumps([{x:t.get(x) for x in k} for t in i],ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest())"
 ```
 
 Triples, parsed with rdflib:

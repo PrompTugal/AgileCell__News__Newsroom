@@ -48,6 +48,13 @@ disagreement, yet one publisher could charge AI bots and build its own network. 
 were called contradictions; each re-labelled edge keeps its earlier label (`was`, and `pred:previousLabel`
 in RDF).
 
+## Checkable predictions, frozen
+
+`analysis/checkable.json` and `checkable.md` list the 16 predictions the records flag as checkable. On 11
+December 2026, before any result, each got a measurable criterion, a deadline and the evidence allowed;
+where a prediction is vague, `operationalised` says how we made it measurable (our choice). sha256 of the
+frozen content: `afba0b6789258d00dd984d0094104816a01ecabe116248cba5360082b10ea999` (see `RECOUNT.md` to recompute it).
+
 ## Type of evidence
 
 `analysis/evidence.json` gives each piece an `evidence_type`: data, mixed, anecdote or opinion. It is the type

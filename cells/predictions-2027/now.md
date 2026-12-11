@@ -19,7 +19,9 @@ Updated 2026-12-11, about 21:05 UTC. Title: 🟢 ▶️ 📰 cl-1.newsroom.predi
 - Task 2 done: `evidence_strength` is `evidence_type` in the 103 records, the schema and the importer;
   `strength` is `evidence_type` (`by_type`) in `analysis/evidence.json`; "type of evidence, not its quality" in
   the READMEs, app and chart.
-- Next: checkable criteria frozen; vault `build/`; vault `reviews/`.
+- Task 3 done: the 16 checkable predictions frozen on 2026-12-11 (criterion, deadline 2027-12-31, evidence
+  allowed; our operationalisation marked); sha256 afba0b678925... in `analysis/README.md`.
+- Next: vault `build/`; vault `reviews/`.
 
 ## Next
 - Media moved to the vault only (Dinis, 21:58 UTC): infographics, video, frames and PrompTugal images untracked from Git; `tools/fetch_media.py` restores them with the public read key.

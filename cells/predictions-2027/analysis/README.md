@@ -15,7 +15,7 @@ quotes here; every list links to the original.
 | `disagreements.json` | the nine disagreements, each with a `type` (incompatible, tension, complementary), a one-line `reason`, both sides' positions, slugs and authors. Until 11 December 2026 this file was `contradictions.json` (key `contradictions`); the vault app still reads the old name if the new one is missing | build.py from judgement |
 | `evidence.json` | `evidence_type` per piece (data, mixed, anecdote, opinion) with a note; summary by type (`by_type`) and by theme. The type of evidence a piece offers, not a measure of its quality. Until 11 December 2026 the field was `strength` (`by_strength`), and `evidence_strength` in the records | build.py |
 | `stakes.json` | where the author's stated organisation gains if the prediction comes true | build.py from judgement |
-| `checkable.json`, `checkable.md` | every checkable prediction, with how to check, to score in December 2027 | build.py |
+| `checkable.json`, `checkable.md` | every checkable prediction, with how to check and, frozen on 11 December 2026, a measurable criterion, a deadline and the evidence allowed; to score in December 2027 | build.py |
 | `gaps.md` | what none of the 103 records say, including our view | hand |
 
 Run `python3 analysis/build.py` from the cell folder after any corpus or judgement change. Add
@@ -52,6 +52,17 @@ Run `python3 analysis/build.py` from the cell folder after any corpus or judgeme
 - **Stakes.** From `author.role_as_stated` only. "None evident" where the stated role gives no
   organisation that gains.
 - **Checkable.** Every prediction the records flag `checkable`, with a method written by hand.
+- **Frozen before any result (11 December 2026).** For each of the 16, `judgement/checkable.json`
+  (`frozen`) fixes a measurable criterion, a deadline (31 December 2027 for all 16) and the evidence
+  allowed (which sources count). The criteria use only the records' wording. Where a prediction is vague
+  ("more", "many more", "far more", "major", "significant", "may"), `operationalised` says how we made it
+  measurable, with a threshold; that is our choice, not the author's. Scoring rules: evidence published by
+  the deadline, or about an event dated by it and read by 31 January 2028; each result is met, not met or
+  unresolved. sha256 of the frozen content: `afba0b6789258d00dd984d0094104816a01ecabe116248cba5360082b10ea999`, computed by `build.py` over compact, key-sorted
+  UTF-8 JSON of `[{slug, prediction, criterion, deadline, evidence_allowed, operationalised}]` per item in
+  order, and stored in `checkable.json` (`frozen.sha256`). `build.py` warns (and `--strict` fails) if the
+  frozen content no longer matches that sum. A criterion is not changed after freezing; a correction goes
+  beside the result as a dated note.
 
 ## Counts
 
@@ -78,4 +89,4 @@ records added at 28892c9f32f). Havens and Kolawole's checkable predictions are i
 - Quotes and figures still carry `quote_status: as-extracted`; the fact-check (the cell's own assessment,
   an agent checking records against the lead's extracts, not an independent review) may change evidence notes.
 - Gaps are "not in our records"; confirm against the extracts before an article states them.
-- `checkable.json` has an empty `result` per item, to fill in December 2027.
+- `checkable.json` has an empty `result` per item, to fill in December 2027 against the frozen criteria.

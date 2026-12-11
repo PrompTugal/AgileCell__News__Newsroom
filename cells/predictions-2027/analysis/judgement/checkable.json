@@ -1,5 +1,5 @@
 {
-  "note": "Hand-written method for each checkable prediction, keyed '<slug>#<index in predictions>'. build.py lists every checkable prediction and marks any without a method as pending.",
+  "note": "Hand-written method for each checkable prediction, keyed '<slug>#<index in predictions>'. 'frozen' holds, for each, a measurable criterion, a deadline and the evidence allowed, fixed on 2026-12-11 before any result is known. Where a prediction is vague, 'operationalised' says how we made it measurable; that is our choice, not the author's. build.py checks the frozen content against frozen_sha256 and warns if it changes.",
   "how": {
     "local-news-funding-goes-local#0": "Count local foundations funding local news for the first time in 2027, from Press Forward's chapter reports and impact report.",
     "cooperation-is-the-new-competition#2": "Compare SPUR coalition membership in December 2027 with December 2026.",
@@ -17,5 +17,106 @@
     "a-critical-year-for-keeping-the-opposition-honest#0": "Check whether both parties' 2028 nomination contests are open, with no dominant front-runner, at end 2027.",
     "well-see-a-for-profit-boom-in-local-news#0": "Count local outlets launching or converting to for-profit or hybrid models in 2027.",
     "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust#2": "Check whether The Bell launched in Miami in 2027."
+  },
+  "frozen_on": "2026-12-11",
+  "frozen_sha256": "afba0b6789258d00dd984d0094104816a01ecabe116248cba5360082b10ea999",
+  "scoring_rules": "Score each item in December 2027 from the evidence allowed, published by its deadline; evidence about an event dated on or before the deadline may be read until 31 January 2028. Each result is met, not met or unresolved (no allowed evidence either way). A criterion is not changed after freezing; a correction is added as a dated note beside the result.",
+  "frozen": {
+    "local-news-funding-goes-local#0": {
+      "criterion": "Count local foundations named as funding local news for the first time in calendar 2027. Met if the count is three or more.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "Press Forward's chapter reports, impact report and announcements; the foundations' own grant announcements or annual reports; reporting by a named news outlet that names the foundation.",
+      "operationalised": "Our choice: the record says \"more\" without a number, and no 2026 baseline is in the record, so we set three named first-time local funders as the bar."
+    },
+    "cooperation-is-the-new-competition#2": {
+      "criterion": "Compare the published member list of the SPUR coalition on 31 December 2027 with its earliest published list of 2027. Met if membership is at least 50 percent larger.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "SPUR's own published member list and announcements; archived snapshots of that list (Internet Archive); press releases of joining members.",
+      "operationalised": "Our choice: \"many more organisations\" read as at least 50 percent more members, and \"coalitions such as SPUR\" scored on SPUR alone, the coalition the record names."
+    },
+    "the-backlash-against-ai-slop-is-just-getting-started#1": {
+      "criterion": "Met if, between 3 January and 31 December 2027, a federal law or appropriation is enacted that funds local journalism expressly. States following is scored apart: noted if one or more states enact new funding for local journalism in 2027 after the federal measure.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "Enacted text on congress.gov or in the Federal Register; state legislature records of enacted bills; reporting by a named news outlet citing the bill.",
+      "operationalised": "Our choice: the record says Congress \"may\" fund local journalism; we score whether it did. A bill introduced but not enacted does not count; funding for public broadcasting in general does not count unless the text names local journalism."
+    },
+    "subscriptions-in-a-world-of-agents#1": {
+      "criterion": "Met if a major news publisher reports, by 31 December 2027, readers, subscribers or revenue it attributes to distribution through AI agents or AI platform integrations (for example through MCP or an AI assistant's app directory), described by the publisher as a significant or material channel.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "The publisher's own earnings releases, annual reports, investor presentations or on-record statements; reporting by a named news outlet quoting the publisher.",
+      "operationalised": "Our choice: \"major\" means a national or global news brand or a publisher with one million or more paying digital subscribers; \"significant\" means the publisher itself gives a figure or calls the channel material. An announced integration with no reported use does not count."
+    },
+    "young-reporters-will-find-their-sources-outside-the-journalism-bubble#2": {
+      "criterion": "Met if Rewire News Group announces or reports, during 2027, a professional development fund larger than before in money, number of recipients or scope.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "Rewire News Group's own announcements, website, annual report or tax filings; reporting by a named news outlet.",
+      "operationalised": "Our choice: \"expand\" means any stated increase in budget, recipients or scope; the record gives no size."
+    },
+    "everyone-will-try-to-credential-news-creators-in-2027-nobody-should#1": {
+      "criterion": "Met if, by 31 December 2027, the DNC publishes or states on the record the criteria or process it uses to select creators or influencers for its 2028 primary debates.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "DNC statements, rules or press releases; reporting by a named news outlet quoting the DNC.",
+      "operationalised": "Our choice: \"will need to decide\" is scored as a published decision. If the DNC drops creators from its debates and says so, we record that as a decision too."
+    },
+    "publishers-unbundle-their-newsletters#2": {
+      "criterion": "Count new paid, newsletter-only subscription products launched by Haaretz (any of its three sites) between 1 January and 31 December 2027. Met if the count is three or more.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "Haaretz's own announcements and product or subscription pages, with archived snapshots; reporting by a named news outlet.",
+      "operationalised": "\"Next year\" read as calendar 2027, the year after the piece."
+    },
+    "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter#1": {
+      "criterion": "Count companies or partnerships announced between 11 December 2026 and 31 December 2027 that pair a journalist with a former responsible AI or trust and safety specialist from a large technology firm as co-founders or partners. Met if the count is three or more; we report the count.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "Founders' or companies' own announcements, funding press releases, company websites; reporting by a named news or trade outlet.",
+      "operationalised": "Our choice: \"notable journalist\" means someone with a byline career at a national or regional outlet; \"big tech\" means Alphabet, Amazon, Apple, Meta, Microsoft or a frontier AI lab; \"within a year\" read as by December 2027, as the record's thesis says. Three to five is the record's range; more than five also counts as met."
+    },
+    "a-california-policy-byproduct-toughens-up-independent-publishers#0": {
+      "criterion": "Met if LION Publishers' audit data published by 31 December 2027 shows that fewer than about 40 percent of the publishers it works with lack media liability insurance (the record's baseline).",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "LION Publishers' Audits figures and reports; on-record statements by LION; data from the California Franchise Tax Board on the credit, as context only.",
+      "operationalised": "Our choice: \"more common\" scored on the one baseline the record gives, LION's share without insurance; a fall below 40 percent counts as met. If LION publishes no new figure, the item is unresolved, not false."
+    },
+    "news-orgs-steer-ai-development-away-from-big-techs-capture#1": {
+      "criterion": "Met if, during 2027, the CMA's Google remedy process and CADE's Google proceedings each have at least one public step (consultation, decision or hearing) and in each at least one publisher or publisher association files a submission or takes a public position.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "The CMA's and CADE's case pages and published submissions; statements by publisher associations; reporting by a named news outlet.",
+      "operationalised": "Our choice: \"key battlegrounds\" read as active proceedings with publishers taking part in them."
+    },
+    "the-year-that-local-news-becomes-an-investable-asset#2": {
+      "criterion": "Count US digital news sites launched by Village Media and live on 31 December 2027. Met if they cover 15 markets in three or more states.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "Village Media's and the Knight Foundation's announcements; the sites themselves, with archived snapshots; reporting by a named news outlet.",
+      "operationalised": "Our choice: the record gives no date; we use the end of 2027, the year the piece is about."
+    },
+    "newsrooms-will-choose-open-ai-models-that-do-less#0": {
+      "criterion": "Met if surveys, reports or case studies published in 2027 name three or more small newsrooms testing open-weight models, with one or more of them running a model locally.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "Industry surveys and reports by named journalism organisations; case studies and posts by the newsrooms; conference talks with published slides or recordings.",
+      "operationalised": "Our choice: \"small newsroom\" means fewer than 25 editorial staff; \"test\" means a documented trial on real work; three named newsrooms is our bar for \"even small newsrooms\"."
+    },
+    "to-survive-ai-newsrooms-build-community-offline#0": {
+      "criterion": "Count The Colorado Sun's in-person events and listening sessions in calendar 2027 and in calendar 2026. Met if 2027 has at least 50 percent more.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "The Colorado Sun's events page and announcements, with archived snapshots; its newsletters; reporting by a named news outlet.",
+      "operationalised": "Our choice: \"far more visible in person\" measured as the number of in-person events and listening sessions, with 50 percent more as the bar for \"far more\"."
+    },
+    "a-critical-year-for-keeping-the-opposition-honest#0": {
+      "criterion": "On 31 December 2027, for each party: two or more declared candidates for the 2028 presidential nomination, and no candidate above 40 percent in a published national primary polling average. Met if both parties pass.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "FEC candidate filings or the candidates' own declarations; a national primary polling average published by a named poll aggregator or news outlet.",
+      "operationalised": "Our choice: the contests run into 2028, so we score the state of the race at the end of 2027; \"no dominant front-runner\" means no one above 40 percent in the average."
+    },
+    "well-see-a-for-profit-boom-in-local-news#0": {
+      "criterion": "Count US local news outlets launched as, or converted to, for-profit or hybrid models in 2027 and in 2026, from the same source. Met if 2027 is higher.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "A published tracker or report that counts launches by business model for both years (for example LION Publishers' or Medill's State of Local News data); the outlets' own announcements to support a count.",
+      "operationalised": "Our choice: \"more\" read as more than in 2026 in the same source. If no source counts both years, the item is unresolved, not false."
+    },
+    "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust#2": {
+      "criterion": "Met if The Bell publishes its first news to the public in Miami (website, newsletter or messaging channel) between 1 January and 31 December 2027.",
+      "deadline": "2027-12-31",
+      "evidence_allowed": "The Bell's own website, newsletter or channel, with archived snapshots; its announcements; reporting by a named news outlet.",
+      "operationalised": null
+    }
   }
 }
