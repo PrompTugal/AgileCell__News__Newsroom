@@ -1,0 +1,40 @@
+{
+  "slug": "ai-isnt-just-a-tool-its-a-team-sport",
+  "url": "https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/",
+  "author": {
+    "name": "Duy Nguyen",
+    "id": "duy-nguyen",
+    "role": null,
+    "organisation": "NYT"
+  },
+  "headline": null,
+  "thesis": "AI work in newsrooms is a team effort: the Epstein Files Engine involved hundreds of journalists and fed dozens of stories, and ProPublica has open-sourced tools.",
+  "numbers": [],
+  "entities": [
+    {
+      "name": "Epstein Files Engine",
+      "kind": "product",
+      "said": "used by hundreds of journalists for dozens of stories"
+    },
+    {
+      "name": "ProPublica",
+      "kind": "organisation",
+      "said": "open-sourced its tools"
+    }
+  ],
+  "quote": null,
+  "tags": [
+    "collaboration",
+    "open-source",
+    "investigations"
+  ],
+  "themes": [
+    "builders-and-open-models"
+  ],
+  "verification": {
+    "status": "unverified-digest",
+    "read_at": null,
+    "checked_at": null,
+    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell."
+  }
+}

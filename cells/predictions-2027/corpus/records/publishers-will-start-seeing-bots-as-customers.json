@@ -1,0 +1,92 @@
+{
+  "slug": "publishers-will-start-seeing-bots-as-customers",
+  "url": "https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/",
+  "author": {
+    "name": "Pete Pachal",
+    "id": "pete-pachal",
+    "role": null,
+    "organisation": null
+  },
+  "headline": null,
+  "thesis": "Publishers will treat AI bots as paying customers, because AI summaries cut click-through and bot traffic is climbing fast relative to human visits.",
+  "numbers": [
+    {
+      "value": "8%",
+      "measures": "click-through rate when an AI summary is shown",
+      "source": "Pew",
+      "as_cited_by": "Pete Pachal"
+    },
+    {
+      "value": "15%",
+      "measures": "click-through rate without an AI summary",
+      "source": "Pew",
+      "as_cited_by": "Pete Pachal"
+    },
+    {
+      "value": "1 per 200",
+      "measures": "bots per human visitors, the earlier figure in the 2025 rise",
+      "source": "TollBit",
+      "as_cited_by": "Pete Pachal"
+    },
+    {
+      "value": "1 per 31",
+      "measures": "bots per human visitors after the rise during 2025",
+      "source": "TollBit",
+      "as_cited_by": "Pete Pachal"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Pew",
+      "kind": "organisation",
+      "said": "source of the click-through comparison"
+    },
+    {
+      "name": "TollBit",
+      "kind": "organisation",
+      "said": "source of the bot-to-human ratio; named among the ways to charge bots"
+    },
+    {
+      "name": "ProRata/Gist",
+      "kind": "product",
+      "said": "named among the ways publishers can be paid by AI"
+    },
+    {
+      "name": "Cloudflare Pay Per Use",
+      "kind": "product",
+      "said": "named among the ways to charge bots"
+    },
+    {
+      "name": "Parallel",
+      "kind": "organisation",
+      "said": "named among the bot payment options"
+    },
+    {
+      "name": "Microsoft marketplace",
+      "kind": "product",
+      "said": "named among the bot payment options"
+    },
+    {
+      "name": "Google",
+      "kind": "organisation",
+      "said": "named for payments to publishers"
+    }
+  ],
+  "quote": "you can't take AI visibility to the bank and cash it",
+  "tags": [
+    "bots",
+    "licensing",
+    "click-through",
+    "ai-summaries",
+    "payments"
+  ],
+  "themes": [
+    "ai-must-pay"
+  ],
+  "verification": {
+    "status": "unverified-digest",
+    "read_at": null,
+    "checked_at": null,
+    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell."
+  }
+}

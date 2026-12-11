@@ -1,0 +1,54 @@
+{
+  "slug": "newsroom-ai-agents-should-help-people-talk-about-the-news",
+  "url": "https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/",
+  "author": {
+    "name": "Robin Kwong",
+    "id": "robin-kwong",
+    "role": null,
+    "organisation": null
+  },
+  "headline": null,
+  "thesis": "Newsroom agents should work proactively in community forums to help people discuss the news, drawing on the history of the Farm Radio Forum.",
+  "numbers": [
+    {
+      "value": "1941-65",
+      "measures": "years the Farm Radio Forum ran",
+      "source": "not named in the digest",
+      "as_cited_by": "Robin Kwong"
+    },
+    {
+      "value": "~1,600",
+      "measures": "forums in the Farm Radio Forum",
+      "source": "not named in the digest",
+      "as_cited_by": "Robin Kwong"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Farm Radio Forum",
+      "kind": "organisation",
+      "said": "historical model for community discussion of the news"
+    },
+    {
+      "name": "Politico",
+      "kind": "organisation",
+      "said": "testing MCP connectors"
+    }
+  ],
+  "quote": null,
+  "tags": [
+    "agents",
+    "community",
+    "forums",
+    "mcp"
+  ],
+  "themes": [
+    "agents-as-readers"
+  ],
+  "verification": {
+    "status": "unverified-digest",
+    "read_at": null,
+    "checked_at": null,
+    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "newsrooms-will-choose-open-ai-models-that-do-less",
+  "url": "https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/",
+  "author": {
+    "name": "Aimee Rinehart",
+    "id": "aimee-rinehart",
+    "role": null,
+    "organisation": null
+  },
+  "headline": null,
+  "thesis": "Newsrooms will choose open, smaller AI models that do less but run locally and cost less.",
+  "numbers": [
+    {
+      "value": "10x cheaper",
+      "measures": "cost of a mini model relative to a larger one",
+      "source": "not named in the digest",
+      "as_cited_by": "Aimee Rinehart"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Ollama",
+      "kind": "product",
+      "said": "local model runner"
+    },
+    {
+      "name": "LibreChat",
+      "kind": "product",
+      "said": "open chat interface"
+    },
+    {
+      "name": "Obsidian",
+      "kind": "product",
+      "said": "used with MCP"
+    }
+  ],
+  "quote": "your information never has to leave the building",
+  "tags": [
+    "open-models",
+    "local-models",
+    "cost",
+    "privacy"
+  ],
+  "themes": [
+    "builders-and-open-models"
+  ],
+  "verification": {
+    "status": "unverified-digest",
+    "read_at": null,
+    "checked_at": null,
+    "notes": "Seeded from the lead's digest of 11 Dec 2026; page not yet read by the cell."
+  }
+}
