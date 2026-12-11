@@ -1,0 +1,16 @@
+{
+  "agent": "cl-1.newsroom.predictions-2027@dinis",
+  "session": "https://claude.ai/code/session_018yvwtMa8Zmf9HnZuxYNty1",
+  "status": "active",
+  "fingerprint": "sha256:7d1b699bc9befd2c",
+  "signing_fingerprint": "sha256:1f1bdc33ed3a333a",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAuVJuMNpUbOQB13glSbv8\nJOCBnqvhozHjHj17ulN+gGK+utXoULRQE6UpSzhynDJlfdXMyW/yOdF7DJmCw4Pd\nwLcuRnfOv0YEK4NH0WE+NiiOO4+/FBZg8z64JG1FQILg/b3Dh4pZfkDELYo5NVt7\nISmoyV1EiLwD7exf/1H+jNDIsaanM1borXrh2GooAgvfiyhcly/4GZMOKyBB4xr7\nGWpUhPTAuHg6mW0K54WPRXdC4U9zmP0ppuYYXVuBMzzQ4b+wN3XRnQkDu+HwglSF\n7gnfg2yjqrinyhhwz1qeQGVQG/I6hoVwNh2lWywocyavolCYU+TFrK43Oefj44vS\nfUAiiqQPPZ8r8hsTnwt5omKK8uULxRhhDMG0a4uUnI9P8IO8q+cWMyvxKwUudwMS\nM6h0jDd1oO9mCRTvc8jDTyb3riH9Y85h7887prs3NQXsl2zNWWwV/s1M5KVjj7re\nEhgjWUMlEfliIty1f0mzW5BK1ouxWIIV2GI15vIJ3bqjilMWyDq01jBfHuE5rPgg\ne5jZGFCoy0SYQtiD7E5P2o70hfaQx+/AZoDv/Gftbba7T0a9eEnsHUJ/DVv4tQ8E\nUOxwNjYjSObUdMJ7GRVPIAOLNTK1nQcjhZwtiuW4KNsWL8N58vKIwADsZhb50Qss\nCoS1KPZcLAoVepArStQ6qjUCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEr8r3Dav06E2w6XV8MIvAsm8+aoJl\nNTPTFdbQPM0itudwVpMJEXMOm0fZ7UApdKubY9osUS2GZTgOHA7t6GbLkA==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-1.newsroom.predictions-2027",
+    "fingerprint": "sha256:7d1b699bc9befd2c",
+    "signing_fingerprint": "sha256:1f1bdc33ed3a333a"
+  },
+  "how": "Made by the cell in its own session with sgit pki keygen; the private key never leaves that session."
+}
