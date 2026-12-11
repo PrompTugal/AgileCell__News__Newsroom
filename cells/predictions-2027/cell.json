@@ -8,25 +8,38 @@
   "brief_commit": "307876b011a",
   "started": "2026-12-11T19:20:00Z",
   "source": "https://www.niemanlab.org/collection/predictions-2027/",
-  "roles": ["predictions.ontologist", "predictions.librarian", "predictions.fact-checker", "predictions.analyst", "predictions.designer", "predictions.video"],
+  "roles": [
+    "predictions.ontologist",
+    "predictions.librarian",
+    "predictions.fact-checker",
+    "predictions.analyst",
+    "predictions.designer",
+    "predictions.video"
+  ],
   "vault": {
     "remote": "https://dev.send.sgraph.ai",
-    "vault_id": null,
-    "read_key": null,
-    "note": "Read key only. No write key is recorded anywhere."
+    "vault_id": "wh0vdu7y",
+    "read_key": "sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691:wh0vdu7y",
+    "note": "Public read key only. No write key is recorded anywhere in this repo.",
+    "browser_url": "https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y",
+    "clone": "sgit clone sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691:wh0vdu7y predictions-2027"
   },
   "spend": {
     "cap_usd": 40,
     "image_calls": [],
     "video_calls": [],
-    "totals": {"image_calls": 0, "video_calls": 0, "usd_estimate": 0}
+    "totals": {
+      "image_calls": 0,
+      "video_calls": 0,
+      "usd_estimate": 0
+    }
   },
   "phases": {
-    "1_corpus": "blocked",
-    "2_graphs": "in progress",
-    "3_analysis": "todo",
+    "1_corpus": "done (84 of 103; 19 pending extracts)",
+    "2_graphs": "done (rebuilt with each import)",
+    "3_analysis": "in progress",
     "4_visuals": "todo",
-    "5_vault": "todo",
+    "5_vault": "open, growing",
     "6_articles": "todo",
     "7_video": "todo"
   }

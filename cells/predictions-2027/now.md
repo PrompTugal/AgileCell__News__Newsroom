@@ -14,7 +14,7 @@ Updated 2026-12-11, about 20:00 UTC.
 ## Next
 - Fact-check pass over quotes and figures against the extracts.
 - Phase 3: analysis, with `analysis/relations.json` for agreement and contradiction edges.
-- Create the public-read vault and push the app; it grows as phases land.
+- Vault open (wh0vdu7y, read key in cell.json): app, 84 records, graphs and RDF pushed. It grows as phases land.
 - Import the remaining 19 extracts when the lead pushes them.
 
 ## Blocked
