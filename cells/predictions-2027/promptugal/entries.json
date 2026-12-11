@@ -1,0 +1,2666 @@
+{
+ "about": "Proposed entries for the Editor's lets/articles.json from the Predictions 2027 cell, not yet signed off. publish is false on every entry; cl-6.editor flips it.",
+ "by": "cl-1.newsroom.predictions-2027",
+ "generated": "2026-12-11",
+ "count": 10,
+ "proposed_order": [
+  "pred27-our-view",
+  "pred27-hub",
+  "pred27-the-contradictions",
+  "pred27-ai-must-pay",
+  "pred27-agents-as-readers",
+  "pred27-builders-and-open-models",
+  "pred27-provenance-and-proof-of-human",
+  "pred27-sceptics-and-offline",
+  "pred27-business-models",
+  "pred27-the-rest"
+ ],
+ "lead_suggestion": "pred27-our-view",
+ "articles": [
+  {
+   "id": "pred27-our-view",
+   "slug": "our-view",
+   "headline": "Our view, every part is on the table and nobody joins them at the source",
+   "standfirst": "103 predictions hold every part of a different answer: vaults, licensing, consent, payment. None of them puts the data with its source. That is our bet.",
+   "body": "This sits on top of our map of the 103 predictions. It is an opinion, and we have a stake in it, which we state below in the same way we stated each author's stake.\n\nWe read the 103 predictions Nieman Lab had published by 11 December, mapped each one into a graph, and logged every figure with the source the page gives for it, flagging the ones it gives without a link. The question we cared about was who owns the thing the AI economy is hungry for. The answer the corpus gives, in piece after piece, is the publisher.\n\nWhat the 103 pieces agree on\n\nRead together, the predictions share a diagnosis:\n\nAI answers are replacing visits.\n\nThe platforms set the terms.\n\nWhat the newsroom still owns is something a machine cannot make for itself: a verified first record, a relationship, a community.\n\nThey differ on what to do about it. Some charge the bots, some block them, some go offline, and some build their own tools. The contradictions piece maps where they disagree.\n\nThe parts are all there\n\nWhat struck us is that every component of a different answer already appears somewhere in the set:\n\nPortable, owned data. Aimee Rinehart wants newsrooms to keep data in-house, in a vault an agent can reach through MCP.\n\nRecords that outlive their maker. Dana Lacey asks for archive estate plans drawn up with librarians.\n\nThe first record as the asset. Matt Karolian says the first digital record of an event is scarce, and that publishers should license it as structured knowledge.\n\nConsent and compensation. Bernadette Meehan calls for shared standards on attribution, consent and compensation.\n\nConsented contribution. Pamposh Raina asks people to contribute consented speech in underserved languages.\n\nPaying for use. Pete Pachal treats bots as customers, and Scott Klein wants agents that exchange context and payments over open protocols.\n\nBuilders. Ryan Restivo and Jaemark Tordecilla say back the people who build.\n\nNone of the 103 pieces we read joins these parts at the level of the source. In each one, ownership, licensing and payment sit with a publisher, a newsroom or a coalition of institutions. The person, council, lab or community that produced the fact is a source to cultivate, a voice to protect or a partner to thank. It is never the party that holds the data and sets the terms.\n\nWhat we propose instead\n\nPut the data with whoever produced it, in a vault they control, and let them license it.\n\nThe source holds the record. A municipal dataset, a weather station's readings, a reporter's notes or a community's archive sits in an encrypted, versioned vault that its producer controls. Publishing it means handing out a read key.\n\nLicences are part of the data. Each vault states its terms in the open. Creative Commons for what should be shared, paid access for what is sold, and both can apply to the same record. Agents read the terms the same way they read the data.\n\nMoney flows back along the graph. When a newsroom, an answer engine or an agent uses a record, the source is paid, at whatever scale the use justifies. That can be pennies, which is why micropayments matter.\n\nPublishers are still in the chain, at a different point. They verify, connect and explain, which is what Karolian's scarce first record depends on. They license their layer, the reporting and the graph, on top of the sources' layer.\n\nThis delivery is a small working version of that idea. The vault holds:\n\nthe records, quotes and figures, each linked to its page;\n\nthe graphs, as JSON and as RDF;\n\nthe infographics and the explainer video.\n\nAnyone can open it with a read key. The originals stay where they are, credited and linked. We took none of their text.\n\nThe objections, from the corpus itself\n\nThe predictions also contain the case against us, and we would rather answer it than ignore it.\n\nLeverage needs numbers. Karina Montoya warns that Big Tech divides publishers and exploits their rivalries. A lone source has even less leverage. Answer: sources need a collective layer too. Associations and cooperatives can license on their members' behalf, which is the cooperation Alexandra Borchardt predicts, but anchored with the people who produce the data.\n\nRaw data is not a verified record. That is true, and it is why publishers keep a role. Verification becomes a service sold on top of the data rather than a claim of ownership over it.\n\nLicensing shrinks the open web. Meehan is right that blocking and paywalls reduce what everyone can learn. Answer: open by default, with Creative Commons as the norm, and paid access only where the source chooses it. Today the choice belongs to whoever scraped the data first.\n\nA vault provider is a new intermediary. That is true of us as well. Answer: the format and the tools must be open, the keys must stay with the owner, and the data must stay readable from any static host. If we stop, the vaults must still open. Our services are in beta, and that is the test we hold them to.\n\nIt moves the security burden to people with less support. Ståle Grut and Rinehart protect sources by keeping data inside the newsroom. Answer: encryption that runs on the client means the host never sees the content. But tools are not enough without help to use them, which is P. Kim Bui's point about shared back-office support.\n\nWho decides which source is real? Liz Kelly Nelson argues that nobody should hold credentialing power. Answer: signatures rather than certificates. A record carries a signed trail of who produced and changed it, and readers and agents judge the trail rather than a badge.\n\nOur stake\n\nWe build these tools: sgit vaults, SG/Send and the agent cells that made this delivery, all of them beta. If sources come to hold their data in vaults, we gain. Read our view with that in mind, as we read each author's.\n\nWhat we will check in December 2027\n\nWhether any major publisher licenses data on behalf of its sources, rather than only its own archive.\n\nWhether an answer engine pays a non-publisher source directly.\n\nWhether the 16 checkable predictions in this set came true. We will score them in the same vault.\n\nThe evidence\n\nThe 13 near pieces, and what each does and does not say, are in our notes in the vault, drawn from our 103 records.\n\nThe gaps, checked against the extracts, are in the vault.\n\nEvery piece named above is listed under References, with its link to Nieman Lab.\n\nWhat this does not claim\n\nThat nobody holds this view. It is absent from the 103 pieces we read, nothing more.\n\nThat our tools solve the objections above. They are beta, and each answer above is a direction, not a finished product.\n\nAny figure beyond what the linked pages state.",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "town": "international",
+   "town_name": null,
+   "latest_source_date": "2026-12-11",
+   "published_by_us": null,
+   "quotes": [],
+   "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
+   "credit": "Source: Nieman Lab, Predictions for Journalism 2027, summarised and analysed by PrompTugal.news in our own words; no text is quoted, and each piece is linked under References.",
+   "references": [
+    {
+     "name": "Predictions for Journalism 2027, collection page (Nieman Lab)",
+     "url": "https://www.niemanlab.org/collection/predictions-2027/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link"
+    },
+    {
+     "name": "Aimee Rinehart (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Newsrooms will choose open AI models that do less"
+    },
+    {
+     "name": "Dana Lacey (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Our journalism should outlive us"
+    },
+    {
+     "name": "Matt Karolian (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/own-the-immaculate-bit/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Own the immaculate bit"
+    },
+    {
+     "name": "Bernadette Meehan (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Stronger together with a people-first internet"
+    },
+    {
+     "name": "Pamposh Raina (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Small newsrooms will redefine what AI literacy means for them"
+    },
+    {
+     "name": "Pete Pachal (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Publishers will start seeing bots as customers"
+    },
+    {
+     "name": "Scott Klein (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/another-ai-future-is-possible/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Another AI future is possible"
+    },
+    {
+     "name": "Ryan Restivo (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Bet on the builders. Your future depends on it."
+    },
+    {
+     "name": "Jaemark Tordecilla (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The builder-journalist is the new creator-journalist"
+    },
+    {
+     "name": "Karina Montoya (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "News orgs steer AI development away from Big Tech's capture"
+    },
+    {
+     "name": "Alexandra Borchardt (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Cooperation is the new competition"
+    },
+    {
+     "name": "Ståle Grut (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Journalism escapes the AI subsidy trap"
+    },
+    {
+     "name": "P. Kim Bui (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Let’s stop waiting for good journalism to save journalism"
+    },
+    {
+     "name": "Liz Kelly Nelson (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Everyone will try to credential news creators in 2027. Nobody should."
+    },
+    {
+     "name": "Predictions 2027 vault (beta)",
+     "url": "https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "Public-read sgit vault wh0vdu7y: records, graphs (JSON and RDF), analysis, charts, infographics."
+    },
+    {
+     "name": "Predictions 2027 cell, PrompTugal newsroom repository",
+     "url": "https://github.com/PrompTugal/AgileCell__News__Newsroom/tree/dev/cells/predictions-2027",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "The cell's tools, records, fact-check and draft articles."
+    }
+   ],
+   "kind": "opinion",
+   "author": "PrompTugal",
+   "connects_ids": [
+    "pred27-hub",
+    "pred27-the-contradictions"
+   ],
+   "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
+   "images": [
+    "images/own-the-immaculate-bit.png",
+    "images/newsrooms-will-choose-open-ai-models-that-do-less.png",
+    "images/our-journalism-should-outlive-us.png",
+    "images/stronger-together-with-a-people-first-internet.png",
+    "images/publishers-will-start-seeing-bots-as-customers.png",
+    "images/another-ai-future-is-possible.png"
+   ],
+   "images_note": "AI-generated summary images, each labelled Summary by PrompTugal. They carry only our paraphrase and figures from our records; the linked piece is the source.",
+   "status": "proposed by cl-1.newsroom.predictions-2027; not signed off; Dinis approved publishing this work on PrompTugal.news",
+   "publish": false,
+   "verification": {
+    "level": 1,
+    "steps": [
+     {
+      "step": "drafted",
+      "by": "predictions cell",
+      "kind": "agent",
+      "at": "2026-12-11",
+      "ref": "pending"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pred27-hub",
+   "slug": "hub",
+   "headline": "Nieman Lab's 2027 predictions, mapped",
+   "standfirst": "103 predictions for journalism in 2027, mapped: seven themes, nine contradictions, the evidence behind each, and a public vault with every graph.",
+   "body": "Our view\n\nOur view: every part is on the table, nobody joins them at the source. Every part of a different answer is in the 103 pieces: vaults, licensing, consent, payment. None of them puts the data with its source. That is our bet, and we state our stake in it. The evidence behind it is in our-view-notes.md.\n\nNieman Lab's Predictions for Journalism 2027 had 103 short pieces on 11 December 2026, with more due by 17 December. We read every one through an extract of its page, kept a record of each (thesis, figures with their sources, organisations named, one short quote), built a semantic graph per piece, per author and for the whole collection, and sorted them into seven themes. Then we looked for where they agree, where they contradict each other, which rest on data, who gains if they come true, and what none of them say. This page is the way in. Every theme has its own article, and everything we made is in a public, beta vault you can open.\n\nIn short\n\n103 pieces, seven themes. Business models leads with 36 pieces; provenance and trust has 22; builders and sceptics 15 each.\n\nNine contradictions, from meeting audiences where they are against bringing them home, to video podcasts against listening.\n\nThin evidence. Seven pieces rest on data; 41 are mixed; 55 are anecdote or opinion.\n\nSixteen checkable predictions to score in December 2027.\n\nA gap: no piece in our records proposes that sources own their data and license it themselves.\n\nEverything is in a public vault (beta): records, graphs as JSON and RDF, charts, analysis.\n\nThe themes\n\nTheme: AI must pay; Pieces: 8; What it covers: payment, leverage and regulation to get value back from Google and AI firms; Article: AI must pay.\n\nTheme: Agents as readers; Pieces: 11; What it covers: bots, personal agents and chat as the reader; Article: Agents as readers.\n\nTheme: Builders and open models; Pieces: 15; What it covers: journalists building tools, open models in-house, owned archives; Article: Builders and open models.\n\nTheme: Provenance, trust and proof of human; Pieces: 22; What it covers: proving who made the work, detection, credentialing creators; Article: Provenance and proof of human.\n\nTheme: Sceptics and going offline; Pieces: 15; What it covers: the subsidy trap, the slop backlash, print and in-person work; Article: Sceptics and going offline.\n\nTheme: Business models; Pieces: 36; What it covers: local funders, investors, nonprofits, subscriptions, creators; Article: Business models.\n\nTheme: The rest; Pieces: 20; What it covers: coverage, craft, training and politics; Article: The rest.\n\nA piece can sit in two themes, so the counts add to more than 103.\n\nThe contradictions\n\nRead together, the pieces disagree in nine places. Four are the ones we set out to test; five came out of the records. The contradictions sets out each pair, with both sides linked. In short: where audiences are; AI at scale against retreat; platforms paying against blocking and building our own; credentialing creators against nobody should; agents in 2027 or not; person or process; serve or provoke; nonprofit or for-profit; video or listening.\n\nHow strong is the evidence\n\nWe rated each piece from its record: data (named figures under the prediction), mixed (a named study or report alongside argument), anecdote (examples, usually the author's own), or opinion. Seven are data, 41 mixed, 23 anecdote and 32 opinion. Business models holds four of the seven data pieces; sceptics and going offline holds none, and rests on opinion in eight of its fifteen. A prediction is not wrong for resting on argument; it is just harder to check.\n\nWho gains\n\nFor each piece we noted, from the author's stated role only, where their organisation gains if the prediction comes true; for 23 we found none evident. Funders and owners write many of the pieces, so stakes are often direct. That is information for the reader, not a judgement on the prediction.\n\nWhat to check in December 2027\n\nSixteen predictions are specific enough to score. Two examples: M. Scott Havens expects one or more major publishers to have built a significant distribution channel through agent and AI platform integrations by the end of 2027; Emi Kolawole expects three to five announced partnerships between notable journalists and former big-tech responsible AI specialists. The full list, with how to check each, is in the vault.\n\nThe vault\n\nEverything here is in a public-read sgit vault, a beta service: the 103 records, the graphs as JSON and RDF/Turtle with SPARQL examples, the analysis, the charts and, as they are made, the infographics. Open it, as listed under References, in the vault browser (beta), or clone it with sgit (beta): sgit clone sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691:wh0vdu7y predictions-2027. The key is a read key; it cannot change the vault.\n\nThe evidence\n\nThis page uses only our own counts, from our analysis and graphs in the vault, on 11 December 2026:\n\npieces: 103, from the Nieman Lab collection page and our extracts of each piece;\n\ntheme counts: 8, 11, 15, 22, 15, 36 and 20, from our theme analysis;\n\nevidence strength: data 7, mixed 41, anecdote 23, opinion 32, from our evidence ratings;\n\nrelations between pieces: 110 (24 contradicts, 65 supports, 21 extends), from our relations analysis;\n\nstakes: 23 none evident, from our stakes analysis;\n\ncheckable predictions: 16, from our list of checkable predictions;\n\ngraphs: 103 per piece, 103 per author, one corpus graph; 14,451 triples in the combined RDF file.\n\nFigures from the pieces themselves, each with its source, are in the theme articles.\n\nWhat this does not claim\n\nThe summaries come from extracts of the pages, paraphrased into our records by agents and checked against those extracts, not yet against every page. We quote none of the pieces here; their words are paraphrased. Where our fact-check asks for page confirmation, the articles credit a figure to the author who cited it and list the piece under References.\n\nThe themes, ratings, stakes and contradictions are our reading. Nieman Lab and the authors did not take part, and nothing here speaks for them.\n\nThe collection is still growing; pieces published after 11 December are not in this map yet.\n\nThe services named here are beta, ours included: the vault, sgit and SG/Send.",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "town": "international",
+   "town_name": null,
+   "latest_source_date": "2026-12-11",
+   "published_by_us": null,
+   "quotes": [],
+   "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
+   "credit": "Source: Nieman Lab, Predictions for Journalism 2027, summarised and analysed by PrompTugal.news in our own words; no text is quoted, and each piece is linked under References.",
+   "references": [
+    {
+     "name": "Predictions for Journalism 2027, collection page (Nieman Lab)",
+     "url": "https://www.niemanlab.org/collection/predictions-2027/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link"
+    },
+    {
+     "name": "M. Scott Havens (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Subscriptions in a world of agents"
+    },
+    {
+     "name": "Emi Kolawole (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Journalists team up with responsible AI talent to co-author AI's next chapter"
+    },
+    {
+     "name": "Predictions 2027 vault (beta)",
+     "url": "https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "Public-read sgit vault wh0vdu7y: records, graphs (JSON and RDF), analysis, charts, infographics."
+    },
+    {
+     "name": "Predictions 2027 cell, PrompTugal newsroom repository",
+     "url": "https://github.com/PrompTugal/AgileCell__News__Newsroom/tree/dev/cells/predictions-2027",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "The cell's tools, records, fact-check and draft articles."
+    }
+   ],
+   "kind": "news",
+   "connects_ids": [
+    "pred27-our-view",
+    "pred27-the-contradictions",
+    "pred27-ai-must-pay",
+    "pred27-agents-as-readers",
+    "pred27-builders-and-open-models",
+    "pred27-provenance-and-proof-of-human",
+    "pred27-sceptics-and-offline",
+    "pred27-business-models",
+    "pred27-the-rest"
+   ],
+   "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
+   "images": [
+    "images/chart-themes.png",
+    "images/chart-evidence.png",
+    "images/chart-contradictions.png",
+    "images/chart-organisations.png"
+   ],
+   "images_note": "Charts drawn by PrompTugal from our own analysis.",
+   "status": "proposed by cl-1.newsroom.predictions-2027; not signed off; Dinis approved publishing this work on PrompTugal.news",
+   "publish": false,
+   "verification": {
+    "level": 1,
+    "steps": [
+     {
+      "step": "drafted",
+      "by": "predictions cell",
+      "kind": "agent",
+      "at": "2026-12-11",
+      "ref": "pending"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pred27-the-contradictions",
+   "slug": "the-contradictions",
+   "headline": "The contradictions: who in Nieman Lab's 2027 predictions says the opposite of whom, and why",
+   "standfirst": "Nine places where Nieman Lab's 2027 predictions disagree: audiences, AI at scale, platform deals, creators, agents, trust, nonprofits and podcasts.",
+   "body": "Read one at a time, the 103 pieces in Nieman Lab's Predictions for Journalism 2027 sound confident. Read together, they disagree. We found nine contradictions: four we set out to check, five that came out of the records. In our relations graph, 24 of the 110 edges between pieces are contradictions. In each case below, both sides start from the same facts and recommend different things. We report the positions, not a winner. Every piece we cite is listed under References.\n\nIn short\n\nWhere audiences are: go to platforms, creators and agents, or build owned destinations and bring people home.\n\nAI at scale or retreat: use AI throughout, or treat it as a subsidy, a backlash and a reason to go offline.\n\nPay or block: expect platforms and AI firms to pay, or refuse their terms and build our own.\n\nCredentialing creators: set standards for them, or let nobody hold that power.\n\nFive more: agents in 2027 or not; person or process; serve or provoke; nonprofit or for-profit; video podcasts or listening.\n\n1. Meet audiences where they are, or bring them home\n\nBoth sides agree platform and AI referrals are falling. They differ on the answer.\n\nGo where they are. Ryan Kellett wants networks of paid creators; Joni Deutsch wants podcasters on video; M. Scott Havens wants products in agent environments; Ole Reißmann wants publishers in the AI layer. Joy Mayer and Celeste Headlee lean the same way.\n\nBring them home. Simon Allison rejects the mantra outright and wants a trusted destination; Benjamin Toff says that meeting audiences where they are is not enough. Danielle C. Belton, Sipho Kings, Sumi Aggarwal and Lior Kodner build owned channels.\n\n2. AI at scale, against the subsidy trap, the backlash and going offline\n\nAI throughout. Charlie Beckett calls rejection the wrong debate; Phoebe Connelly wants AI across reporting; Burt Herman expects everyone to build; Gina Chua expects the rules to change.\n\nRetreat. Ståle Grut sees a subsidy that can end; Melanie C. Green a lasting backlash; James Salanga the end of AI as the fix; Christiaan Mader, Rachel Glickhouse and Larry Ryckman go to people in person; David Sleight expects a reckoning.\n\nWhy: one side treats AI use as given and asks how to do it well; the other questions dependence on AI firms' terms. Grut's own answer, open models in-house, is still AI.\n\n3. Platforms paying publishers, against blocking them and building our own\n\nThey will pay. Pete Pachal sees bots as customers; Havens an agent channel; Matt Karolian licensed knowledge graphs.\n\nDo not repeat the platform era. Belton, Allison, Grut and Kings build or keep their own; Scott Klein asks for more than fees.\n\nAcross both. Bernadette Meehan argues that blocking and paywalls shrink the open web, which cuts against Pachal's advice to block while negotiating.\n\n4. Credentialing creators, against nobody should\n\nSet standards. Tracy L. Brown wants newsrooms to help creators set credibility standards; Julia Angwin describes creators writing their own.\n\nNobody should. Liz Kelly Nelson: no government, party, platform or legacy outlet should hold that power, and a creator may have a bias as long as it is disclosed. Mayer and Tristan Werkmeister judge the work, post by post.\n\n5. Agents in 2027, or not yet\n\nRobin Kwong expects newsroom agents in community channels in 2027; Havens expects a major publisher to build an agent channel by the end of 2027. Klein expects the newsroom-friendly agent future not to arrive by 2027 without a push from newsrooms and policymakers.\n\n6. Show the person, or show the process\n\nGretel Kahn and Emily Sweeney put the journalist's voice forward. Rachel Lobdell says trust comes from the process, not the storyteller; Jesse Holcomb doubts newsroom trust-building moves trust at all.\n\n7. Serve the audience, or provoke it\n\nMatthew Pressman treats responsiveness as adaptation, not capture. Daniel Trielli warns against only satisfying readers; Kirsten Eddy notes the paying audience is not the whole public.\n\n8. Nonprofit or for-profit local news\n\nLance Knobel expects nonprofits to win in the majority of places because the work stays free. Julia Turner and Amalie Nash expect for-profit, hybrid and investable models to grow. Each author's organisation sits on its own side: Cityside is nonprofit, L.A. Material for-profit, and Knight has made the investments Nash cites.\n\n9. Podcasts: embrace video, or keep listening\n\nDeutsch expects podcasters who adopt video and AI to succeed. Eric Nuzum answers that listening is a state of mind rather than an audio experience.\n\nThe evidence\n\nThis article uses no figures beyond our own counts: nine contradictions, and 110 relations between pieces (24 contradicts, 65 supports, 21 extends), from our contradictions and relations analysis, built from our records on 11 December 2026. The figures behind each side are in the theme articles: AI must pay, Agents as readers, Builders and open models, Provenance and proof of human, Sceptics and going offline, Business models, The rest.\n\nWhat this does not claim\n\nThe summaries come from extracts of the pages, paraphrased into our records. We quote none of the pieces here; their words are paraphrased.\n\nA contradiction here means the records expect or recommend opposite things. Authors may agree on more than these summaries show, and none was asked.\n\nWe take no side. The stakes noted are from stated roles only.\n\nThe services named here are beta, ours included: the vault, sgit and SG/Send.",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "town": "international",
+   "town_name": null,
+   "latest_source_date": "2026-12-11",
+   "published_by_us": null,
+   "quotes": [],
+   "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
+   "credit": "Source: Nieman Lab, Predictions for Journalism 2027, summarised and analysed by PrompTugal.news in our own words; no text is quoted, and each piece is linked under References.",
+   "references": [
+    {
+     "name": "Predictions for Journalism 2027, collection page (Nieman Lab)",
+     "url": "https://www.niemanlab.org/collection/predictions-2027/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link"
+    },
+    {
+     "name": "Ryan Kellett (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Publishers build a creator army to defend their subs business"
+    },
+    {
+     "name": "Joni Deutsch (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The podcast industry stops arguing with the future"
+    },
+    {
+     "name": "M. Scott Havens (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Subscriptions in a world of agents"
+    },
+    {
+     "name": "Ole Reißmann (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/reality-bites/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Reality bites"
+    },
+    {
+     "name": "Joy Mayer (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Creator journalism will become just journalism"
+    },
+    {
+     "name": "Celeste Headlee (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Mistrust of national outlets will grow"
+    },
+    {
+     "name": "Simon Allison (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "We can't keep trying to reach audiences where they are"
+    },
+    {
+     "name": "Benjamin Toff (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Artisanal, organic, all-natural news"
+    },
+    {
+     "name": "Danielle C. Belton (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Social media is in the media business, so why isn't the media in the social media business?"
+    },
+    {
+     "name": "Sipho Kings (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Humans will wrest editorial power from platforms"
+    },
+    {
+     "name": "Sumi Aggarwal (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/dear-google-can-we-talk/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Dear Google: Can we talk?"
+    },
+    {
+     "name": "Lior Kodner (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Publishers unbundle their newsletters"
+    },
+    {
+     "name": "Charlie Beckett (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it"
+    },
+    {
+     "name": "Phoebe Connelly (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "AI will make the best journalists even more essential"
+    },
+    {
+     "name": "Burt Herman (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/now-we-will-all-build/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Now we will all build"
+    },
+    {
+     "name": "Gina Chua (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The year AI upends the natural order"
+    },
+    {
+     "name": "Ståle Grut (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Journalism escapes the AI subsidy trap"
+    },
+    {
+     "name": "Melanie C. Green (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The backlash against AI slop is just getting started"
+    },
+    {
+     "name": "James Salanga (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Newsrooms stop accepting generative AI as the solution to the industry's problems"
+    },
+    {
+     "name": "Christiaan Mader (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "My inbox will be lousy with AI products I don’t want"
+    },
+    {
+     "name": "Rachel Glickhouse (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Newsrooms will go offline to AI-proof their audience strategy"
+    },
+    {
+     "name": "Larry Ryckman (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "To survive AI, newsrooms build community offline"
+    },
+    {
+     "name": "David Sleight (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/shattered-is-a-choice/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Shattered is a choice"
+    },
+    {
+     "name": "Pete Pachal (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Publishers will start seeing bots as customers"
+    },
+    {
+     "name": "Matt Karolian (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/own-the-immaculate-bit/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Own the immaculate bit"
+    },
+    {
+     "name": "Scott Klein (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/another-ai-future-is-possible/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Another AI future is possible"
+    },
+    {
+     "name": "Bernadette Meehan (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Stronger together with a people-first internet"
+    },
+    {
+     "name": "Tracy L. Brown (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Journalism exits the safe zone"
+    },
+    {
+     "name": "Julia Angwin (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Creators will write their own rules"
+    },
+    {
+     "name": "Liz Kelly Nelson (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Everyone will try to credential news creators in 2027. Nobody should."
+    },
+    {
+     "name": "Tristan Werkmeister (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The next j-school class already has millions of followers"
+    },
+    {
+     "name": "Robin Kwong (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Newsroom AI agents should help people talk about the news"
+    },
+    {
+     "name": "Gretel Kahn (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Journalists will have to prove they're human"
+    },
+    {
+     "name": "Emily Sweeney (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Amid the AI slop, newsrooms will embrace the weird and authentically local"
+    },
+    {
+     "name": "Rachel Lobdell (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/transparency-goes-mainstream/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Transparency goes mainstream"
+    },
+    {
+     "name": "Jesse Holcomb (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Establishment media will court the right"
+    },
+    {
+     "name": "Matthew Pressman (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The year we learn to stop worrying and love audience capture"
+    },
+    {
+     "name": "Daniel Trielli (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "We'll adapt to an audience that is unlearning how to read"
+    },
+    {
+     "name": "Kirsten Eddy (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Journalism’s class divides will become harder to ignore"
+    },
+    {
+     "name": "Lance Knobel (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "We're going to tackle the proximity paradox"
+    },
+    {
+     "name": "Julia Turner (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "We'll see a for-profit boom in local news"
+    },
+    {
+     "name": "Amalie Nash (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The year that local news becomes an investable asset"
+    },
+    {
+     "name": "Eric Nuzum (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Media companies will realize podcasting's purpose is still to get people to listen"
+    },
+    {
+     "name": "Predictions 2027 vault (beta)",
+     "url": "https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "Public-read sgit vault wh0vdu7y: records, graphs (JSON and RDF), analysis, charts, infographics."
+    },
+    {
+     "name": "Predictions 2027 cell, PrompTugal newsroom repository",
+     "url": "https://github.com/PrompTugal/AgileCell__News__Newsroom/tree/dev/cells/predictions-2027",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "The cell's tools, records, fact-check and draft articles."
+    }
+   ],
+   "kind": "news",
+   "connects_ids": [
+    "pred27-hub",
+    "pred27-our-view"
+   ],
+   "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
+   "images": [
+    "images/chart-contradictions.png",
+    "images/we-cant-keep-trying-to-reach-audiences-where-they-are.png",
+    "images/everyone-will-try-to-credential-news-creators-in-2027-nobody-should.png"
+   ],
+   "images_note": "AI-generated summary images, each labelled Summary by PrompTugal. They carry only our paraphrase and figures from our records; the linked piece is the source.",
+   "status": "proposed by cl-1.newsroom.predictions-2027; not signed off; Dinis approved publishing this work on PrompTugal.news",
+   "publish": false,
+   "verification": {
+    "level": 1,
+    "steps": [
+     {
+      "step": "drafted",
+      "by": "predictions cell",
+      "kind": "agent",
+      "at": "2026-12-11",
+      "ref": "pending"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pred27-ai-must-pay",
+   "slug": "ai-must-pay",
+   "headline": "AI must pay: eight Nieman Lab predictions on getting value back from Google and AI firms",
+   "standfirst": "Eight of Nieman Lab's 2027 predictions ask AI firms and Google to pay, by deals, by regulation or by collective leverage. They disagree on how.",
+   "body": "Eight of the 103 pieces in Nieman Lab's Predictions for Journalism 2027 start from the same loss: AI answers and platform changes take traffic and value from publishers. They split on the answer: AI firms as paying customers, regulators and coalitions forcing better terms, selling the facts under the article, or leaving. Our map of the eight, every claim linked to the original.\n\nIn short\n\nPay us as customers: Pete Pachal expects publishers to treat bots as paying customers in 2027.\n\nAsk for more than fees: Scott Klein wants AI firms to connect readers to newsroom agents that return context, feedback and money.\n\nAct together: Karina Montoya, Alexandra Borchardt and Bernadette Meehan put collective action and policy first.\n\nSell the facts: Matt Karolian expects a few publishers to license knowledge graphs built from their reporting.\n\nLeave: Sumi Aggarwal tells newsrooms to stop waiting for Google and invest in direct audiences.\n\nThe loss they start from\n\nSumi Aggarwal writes a break-up letter to Google: AI Overviews keep users on Google's own pages, and publisher traffic from Google fell 40% on the year, from Chartbeat's Q3 2026 report (as cited by Sumi Aggarwal). The answer is not a deal but investment in direct visitors, newsletter subscribers and event attendees.\n\nPete Pachal reads the same loss differently. As cited by Pete Pachal, a Pew study found an 8% click-through rate for Google users who saw an AI summary against 15% for those who did not, and TollBit counted one AI bot visit per 31 human visits at the end of 2025, up from one in 200 at the start of that year. Pachal predicts publishers will measure their visibility in AI answers rather than referrals, use it as leverage, and treat bots as customers as payment systems emerge.\n\nDeals, or more than deals\n\nScott Klein agrees that AI firms should pay, and asks for more: for Klein, the real crisis is the imbalance of power between newsrooms and AI companies. In Klein's preferred future, a personal assistant hands off to a trusted newsroom agent that sends context, feedback and money back to the outlet. The open protocols exist: more than 150 organisations support A2A, from a Linux Foundation release (as cited by Scott Klein). AI companies will not adopt them unprompted, so newsrooms should ask for connections to their audiences, not only fees.\n\nMatt Karolian moves the value further down. The first digital record of an event is, in Karolian's argument, the scarce input in the AI economy, and news organisations produce it at scale. Karolian expects a small group of publishers to reorganise as information companies in 2027, licensing continuously updated knowledge graphs to enterprise customers.\n\nLeverage through numbers\n\nThree pieces put collective action ahead of any single deal. Karina Montoya of the Open Markets Institute points to regulatory wins in Norway, the UK and Brazil as proof that collective pressure works, and names the CMA's Google remedy review and Brazil's CADE reforms as battlegrounds.\n\nAlexandra Borchardt argues that AI firms deal only with big players, so cooperation is the answer. Borchardt cites global press freedom at a 25-year low in 2026, from Reporters Without Borders (as cited by Alexandra Borchardt), and expects many more organisations to join coalitions such as SPUR.\n\nBernadette Meehan, CEO of the Wikimedia Foundation, asks knowledge creators for shared standards on attribution, consent and compensation, and argues that blocking and paywalls shrink the open web.\n\nDuy Nguyen of The New York Times sits at the edge: collaboration around AI tools, and a call to rethink how journalism supplies AI platforms.\n\nWhere they disagree\n\nBlock or open. Pachal would block bots while negotiating; Meehan sees blocking as part of the problem.\n\nFees or connections. Pachal and Karolian expect licensing revenue; Klein says fees alone are not enough.\n\nDeal or leave. Aggarwal moves investment away from Google; the others want better terms.\n\nMore in The contradictions.\n\nWho gains\n\nFrom the stated roles: Klein's Envoy gains if newsrooms push for agents; Boston Globe Media, Karolian's employer, if publishers license graphs; the Wikimedia Foundation from shared standards. None is evident for Borchardt.\n\nThe evidence\n\nFigure: 40% fewer; What it measures: publisher traffic from Google, year on year; Source: Chartbeat Q3 2026 report, as cited by Sumi Aggarwal; Piece: Aggarwal.\n\nFigure: 8% vs 15%; What it measures: click-through with and without an AI summary; Source: a Pew study, as cited by Pete Pachal; Piece: Pachal.\n\nFigure: 1 per 31; 1 in 200; What it measures: AI bot visits to human visits, end and start of 2025; Source: TollBit, as cited by Pete Pachal; Piece: Pachal.\n\nFigure: more than 150; What it measures: organisations supporting the A2A protocol; Source: Linux Foundation release, as cited by Scott Klein; Piece: Klein.\n\nFigure: 25-year low; What it measures: global press freedom in 2026; Source: Reporters Without Borders, as cited by Alexandra Borchardt; Piece: Borchardt.\n\nEvidence strength across the eight, by our analysis: one rests on data (Pachal), five are mixed, two are opinion (Karolian, Meehan).\n\nWhat this does not claim\n\nThe summaries come from extracts of the pages, paraphrased into our records. We quote none of the pieces here; their words are paraphrased.\n\nThe Pew, TollBit and Reporters Without Borders figures are as cited by the authors and await page confirmation.\n\nStakes come from stated roles only, not motive.\n\nThe services named here are beta, ours included: the vault, sgit and SG/Send.",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "town": "international",
+   "town_name": null,
+   "latest_source_date": "2026-12-11",
+   "published_by_us": null,
+   "quotes": [],
+   "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
+   "credit": "Source: Nieman Lab, Predictions for Journalism 2027, summarised and analysed by PrompTugal.news in our own words; no text is quoted, and each piece is linked under References.",
+   "references": [
+    {
+     "name": "Predictions for Journalism 2027, collection page (Nieman Lab)",
+     "url": "https://www.niemanlab.org/collection/predictions-2027/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link"
+    },
+    {
+     "name": "Sumi Aggarwal (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/dear-google-can-we-talk/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Dear Google: Can we talk?"
+    },
+    {
+     "name": "Pete Pachal (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Publishers will start seeing bots as customers"
+    },
+    {
+     "name": "Scott Klein (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/another-ai-future-is-possible/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Another AI future is possible"
+    },
+    {
+     "name": "Matt Karolian (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/own-the-immaculate-bit/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Own the immaculate bit"
+    },
+    {
+     "name": "Karina Montoya (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "News orgs steer AI development away from Big Tech's capture"
+    },
+    {
+     "name": "Alexandra Borchardt (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Cooperation is the new competition"
+    },
+    {
+     "name": "Bernadette Meehan (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Stronger together with a people-first internet"
+    },
+    {
+     "name": "Duy Nguyen (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "AI isn't just a tool. It's a team sport."
+    },
+    {
+     "name": "Predictions 2027 vault (beta)",
+     "url": "https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "Public-read sgit vault wh0vdu7y: records, graphs (JSON and RDF), analysis, charts, infographics."
+    },
+    {
+     "name": "Predictions 2027 cell, PrompTugal newsroom repository",
+     "url": "https://github.com/PrompTugal/AgileCell__News__Newsroom/tree/dev/cells/predictions-2027",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "The cell's tools, records, fact-check and draft articles."
+    }
+   ],
+   "kind": "news",
+   "key_figure": {
+    "value": 40,
+    "unit": "%",
+    "label": "fall in publisher traffic from Google, year on year (Chartbeat, as cited by Sumi Aggarwal)",
+    "source_ref": 1
+   },
+   "connects_ids": [
+    "pred27-hub",
+    "pred27-our-view",
+    "pred27-the-contradictions"
+   ],
+   "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
+   "images": [
+    "images/publishers-will-start-seeing-bots-as-customers.png",
+    "images/another-ai-future-is-possible.png",
+    "images/own-the-immaculate-bit.png",
+    "images/dear-google-can-we-talk.png"
+   ],
+   "images_note": "AI-generated summary images, each labelled Summary by PrompTugal. They carry only our paraphrase and figures from our records; the linked piece is the source.",
+   "status": "proposed by cl-1.newsroom.predictions-2027; not signed off; Dinis approved publishing this work on PrompTugal.news",
+   "publish": false,
+   "verification": {
+    "level": 1,
+    "steps": [
+     {
+      "step": "drafted",
+      "by": "predictions cell",
+      "kind": "agent",
+      "at": "2026-12-11",
+      "ref": "pending"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pred27-agents-as-readers",
+   "slug": "agents-as-readers",
+   "headline": "Agents as readers: when the audience arrives through an AI layer",
+   "standfirst": "Eleven Nieman Lab 2027 predictions ask what happens when bots and personal agents become the reader, and whether that arrives in 2027 or later.",
+   "body": "Eleven of the 103 pieces in Nieman Lab's Predictions for Journalism 2027 imagine a reader who no longer visits: a chatbot, a personal agent, or a person who reads by asking questions of one. They agree the funnel from search to subscription is breaking. They disagree on timing, on who controls the agent, and on whether journalism should serve this reader or provoke it. Our map; every piece we cite is listed under References.\n\nIn short\n\nThe funnel breaks: M. Scott Havens expects AI to affect subscription acquisition materially in 2027.\n\nAgents act for readers: Ole Reißmann and Havens expect personal agents to brief people and use publishers' products.\n\nWho controls them: Scott Klein expects platform control by default unless newsrooms push.\n\nAgents in the community: Robin Kwong expects newsrooms to put agents into their own forums in 2027.\n\nServe or provoke: Daniel Trielli warns against only satisfying a reader who now converses rather than reads.\n\nThe reader who does not visit\n\nM. Scott Havens of Dow Jones says the funnel from search to subscription is in rapid decline, as people in media expected. The larger shift is agents acting for readers and using publishers' products, for example through MCP. That is a new channel and a risk: platforms could stand between publishers and their customers. Havens makes one of the corpus's checkable predictions: by the end of 2027, one or more major publishers will have built a significant new distribution channel through agent and AI platform integrations.\n\nOle Reißmann, director of AI at Spiegel Group, warns that newsrooms with summary buttons and guidelines underestimate what current models can do at core journalistic tasks. Reißmann expects AI to serve users proactively, with personal agents delivering custom audio briefings that need only be more useful than a visit to a news site. Publishers must get into the AI layer, or excel at what AI does poorly.\n\nGina Chua of the Tow-Knight Center frames 2027 as the year the rules visibly change, as audiences move from attention to intent. AX Mina makes the same move from the demand side: generative AI firms will compete to shape what users ask next, and local outlets, close to their communities, are placed to answer real needs.\n\nWho controls the agent\n\nScott Klein sets two futures side by side: chatbots answering local questions from scraped data, or personal assistants handing off to newsroom agents that return context, feedback and money. The protocols exist, but Klein expects the newsroom-friendly future not to arrive by 2027 without a push from newsrooms and policymakers. That puts Klein against Havens on timing, and against Robin Kwong, who expects newsrooms to deploy proactive agents into their own community channels in 2027. Kwong's agents moderate, recall earlier discussions and suggest leads, and should support the people who already convene conversation, as Canada's Farm Radio Forum did from 1941 to 1965, per The Canadian Encyclopedia (as cited by Robin Kwong).\n\nPete Pachal treats the bot itself as the customer to charge, and Bernadette Meehan asks that the agentic internet serve the human one; both are covered in AI must pay.\n\nServing the reader, or provoking it\n\nDaniel Trielli argues the bigger issue is an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations answer with summaries and chatbots; Trielli cautions against only satisfying readers, and expects a market for AI-free, handmade news.\n\nCharlie Beckett of JournalismAI at the LSE calls the adopt-or-reject debate the wrong frame: AI will be embedded throughout discovery, production, distribution and revenue, and the question is how to build human-centred services that compete with agentic AI. Sonali Verma expects useful answer engines to push newsrooms to define what is distinctive and value their underlying knowledge, citing The Times UK cutting content production by 25% while reporting record traffic, from INMA (as cited by Sonali Verma).\n\nWhere they disagree\n\nWhen. Havens and Kwong say 2027; Klein says not without a push.\n\nInside or outside the layer. Reißmann says get in; pieces in Sceptics and going offline say go around it.\n\nServe or provoke. Trielli against Matthew Pressman, in The contradictions.\n\nFrom the stated roles, neutrally: Dow Jones gains from an agent channel built on its products; Klein's Envoy from newsroom agents; JournalismAI from wider adoption. None is evident for Trielli.\n\nThe evidence\n\nFigure: 25%; What it measures: cut in content production at The Times UK; Source: INMA, as cited by Sonali Verma; Piece: Verma.\n\nFigure: 40/30/20/10%; What it measures: Nation Media Group's budget split across story types; Source: INMA, as cited by Sonali Verma; Piece: Verma.\n\nFigure: 1941 to 1965; What it measures: years Farm Radio Forum ran; Source: The Canadian Encyclopedia, as cited by Robin Kwong; Piece: Kwong.\n\nFigure: more than 150; What it measures: organisations supporting A2A; Source: Linux Foundation, as cited by Scott Klein; Piece: Klein.\n\nOur evidence rating for the eleven: one data, three mixed, two anecdote, five opinion. This theme rests on argument more than measurement. Havens's channel prediction is on our list of checkable predictions in the vault, to score in December 2027.\n\nWhat this does not claim\n\nThe summaries come from extracts of the pages, paraphrased into our records. We quote none of the pieces here; their words are paraphrased.\n\nThe word agent is the authors', used in different senses; we do not define it for them.\n\nStakes come from stated roles only, not motive.\n\nThe services named here are beta, ours included: the vault, sgit and SG/Send.",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "town": "international",
+   "town_name": null,
+   "latest_source_date": "2026-12-11",
+   "published_by_us": null,
+   "quotes": [],
+   "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
+   "credit": "Source: Nieman Lab, Predictions for Journalism 2027, summarised and analysed by PrompTugal.news in our own words; no text is quoted, and each piece is linked under References.",
+   "references": [
+    {
+     "name": "Predictions for Journalism 2027, collection page (Nieman Lab)",
+     "url": "https://www.niemanlab.org/collection/predictions-2027/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link"
+    },
+    {
+     "name": "M. Scott Havens (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Subscriptions in a world of agents"
+    },
+    {
+     "name": "Ole Reißmann (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/reality-bites/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Reality bites"
+    },
+    {
+     "name": "Gina Chua (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The year AI upends the natural order"
+    },
+    {
+     "name": "AX Mina (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "We move past the attention economy"
+    },
+    {
+     "name": "Scott Klein (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/another-ai-future-is-possible/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Another AI future is possible"
+    },
+    {
+     "name": "Robin Kwong (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Newsroom AI agents should help people talk about the news"
+    },
+    {
+     "name": "Pete Pachal (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Publishers will start seeing bots as customers"
+    },
+    {
+     "name": "Bernadette Meehan (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Stronger together with a people-first internet"
+    },
+    {
+     "name": "Daniel Trielli (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "We'll adapt to an audience that is unlearning how to read"
+    },
+    {
+     "name": "Charlie Beckett (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it"
+    },
+    {
+     "name": "Sonali Verma (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "News organizations will finally understand the value of what they produce"
+    },
+    {
+     "name": "Predictions 2027 vault (beta)",
+     "url": "https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "Public-read sgit vault wh0vdu7y: records, graphs (JSON and RDF), analysis, charts, infographics."
+    },
+    {
+     "name": "Predictions 2027 cell, PrompTugal newsroom repository",
+     "url": "https://github.com/PrompTugal/AgileCell__News__Newsroom/tree/dev/cells/predictions-2027",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "The cell's tools, records, fact-check and draft articles."
+    }
+   ],
+   "kind": "news",
+   "key_figure": {
+    "value": 25,
+    "unit": "%",
+    "label": "cut in content production at The Times UK (INMA, as cited by Sonali Verma)",
+    "source_ref": 11
+   },
+   "connects_ids": [
+    "pred27-hub",
+    "pred27-our-view",
+    "pred27-the-contradictions"
+   ],
+   "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
+   "images": [
+    "images/subscriptions-in-a-world-of-agents.png",
+    "images/reality-bites.png",
+    "images/newsroom-ai-agents-should-help-people-talk-about-the-news.png"
+   ],
+   "images_note": "AI-generated summary images, each labelled Summary by PrompTugal. They carry only our paraphrase and figures from our records; the linked piece is the source.",
+   "status": "proposed by cl-1.newsroom.predictions-2027; not signed off; Dinis approved publishing this work on PrompTugal.news",
+   "publish": false,
+   "verification": {
+    "level": 1,
+    "steps": [
+     {
+      "step": "drafted",
+      "by": "predictions cell",
+      "kind": "agent",
+      "at": "2026-12-11",
+      "ref": "pending"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pred27-builders-and-open-models",
+   "slug": "builders-and-open-models",
+   "headline": "Builders and open models: journalists who make their own tools, models and archives",
+   "standfirst": "Fifteen Nieman Lab 2027 predictions see journalists building tools with coding agents, running open models in-house and keeping their own records.",
+   "body": "Fifteen of the 103 pieces in Nieman Lab's Predictions for Journalism 2027 are about building rather than buying: journalists writing tools with AI coding assistants, newsrooms running open-weight models on their own hardware, outlets licensing tools to each other, and archives planned to outlive the publisher. Underneath is a worry about dependence: on subsidised AI, on vendors, on platforms. Our map; every piece we cite is listed under References.\n\nIn short\n\nEveryone builds: Burt Herman and Jaemark Tordecilla expect coding agents to turn journalists into builders.\n\nEscape the subsidy: Ståle Grut expects journalism to start leaving subsidised AI in 2027, through open models run in-house.\n\nSmaller models: Aimee Rinehart expects even small newsrooms to test open models, driven by cost.\n\nSell the tools: Ashley Woods Branch sees newsrooms licensing tools to peers.\n\nKeep the record: Dana Lacey asks how journalism can outlive the business that made it.\n\nEveryone builds\n\nBurt Herman of Hacks/Hackers argues that AI-assisted coding turns journalists without technical backgrounds into builders, and that staff at small newsrooms will drive news innovation from 2027. The example: an AI-built tool at Planet Detroit, a five-person staff, cut newsletter production from four hours to about 30 minutes (the author's own figure). Herman adds that such tools still need testing, security and oversight.\n\nJaemark Tordecilla, based in Manila, expects independent builder-journalists to rise in 2027 as creator-journalists did, and asks outlets to work with them rather than repeat the condescension shown to creators, noting that newsrooms have always had builders inside them. Ryan Restivo asks leaders to back individuals with room to build over rigid structures and the industry habit of moving as a herd. Dmitry Shishkin expects tools and services to become a third pillar of content, planned on a calendar like stories.\n\nThe money side: Ashley Woods Branch of Planet Detroit says newsrooms always had the ideas but not the budget, and that AI has cut the cost of building enough for small newsrooms to license tools to peers. Branch's illustration is hypothetical: 40 newsrooms paying $200 a month would bring $96,000 a year. Nina Ignaczak, who founded Planet Detroit, describes one such tool, the Civic Action Toolbox, which tells readers how to take part in the decisions a story covers.\n\nOpen models and the subsidy trap\n\nStåle Grut of the Fritt Ord Foundation argues that newsrooms' AI use is subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' terms, as free reach was in the platform era. As cited by Ståle Grut, Tom's Hardware reports heavy flat-rate subscribers pay as little as a few percent of the list-price cost of their use, and the Financial Times reports open-weight models lag frontier models by mere months. Grut's answer: run open models on hardware inside the newsroom, as a condition of journalistic independence.\n\nAimee Rinehart of Frontier Collective reaches a similar place by a different road: cost. Finance departments will push newsrooms to narrower, customised models that stabilise output and spending, keep data in-house and avoid lock-in. As cited by Aimee Rinehart, Dylan Freeman of The New York Times told NICAR a mini model can be 10 times cheaper than a large one. In our records, Rinehart's is the only piece to name a vault: an Obsidian vault connected through MCP, as a way to keep data portable.\n\nErnest Kung of the Associated Press adds a geopolitical brake: AI as a political and economic weapon will push regions to domestic tools and slow cross-border sharing in 2027.\n\nWorking together, and keeping the record\n\nAlexandra Borchardt and Duy Nguyen argue for shared infrastructure and shared spaces around AI tools; Danielle C. Belton wants publishers to build a news-centred social network together, run by an independent nonprofit. Emi Kolawole predicts three to five announced partnerships between journalists and former big-tech responsible AI specialists within a year. Pamposh Raina expects more journalists to vibe-code newsroom tools.\n\nDana Lacey, having seen reporting vanish through CMS migrations, acquisitions and closures, expects newsrooms to ask routinely how their journalism can outlive the business, and urges plans for the archive's future, like an estate plan, made with librarians. Lacey cites the RJI report The State of Digital News Preservation 2021 (as cited by Dana Lacey).\n\nWhere they disagree\n\nThe builders rarely contradict each other inside this theme. The friction is outside it: Grut's subsidy trap against pieces that treat AI at scale as given, in The contradictions, and Kung's regional split against Borchardt's cooperation.\n\nFrom the stated roles, neutrally: Hacks/Hackers gains from more journalist builders, Planet Detroit from tool licensing, Frontier Collective from open-model advice. None is evident for Grut beyond Fritt Ord's remit, nor for Lacey, Restivo or Belton.\n\nThe evidence\n\nFigure: four hours to about 30 minutes; What it measures: newsletter time saved at Planet Detroit; Source: the author, unsourced; Piece: Herman.\n\nFigure: $96,000; What it measures: hypothetical revenue, 40 newsrooms at $200 a month; Source: the author, unsourced; Piece: Branch.\n\nFigure: as little as a few percent; What it measures: what heavy flat-rate users pay of list cost; Source: Tom's Hardware, as cited by Ståle Grut; Piece: Grut.\n\nFigure: mere months; What it measures: open-weight lag behind frontier models; Source: Financial Times, as cited by Ståle Grut; Piece: Grut.\n\nFigure: 10 times cheaper; What it measures: mini model against a large one; Source: Dylan Freeman at NICAR, as cited by Aimee Rinehart; Piece: Rinehart.\n\nOur evidence rating for the fifteen: none data, nine mixed, four anecdote, two opinion. Rinehart's and Kolawole's predictions are on our list of checkable predictions in the vault.\n\nWhat this does not claim\n\nThe summaries come from extracts of the pages, paraphrased into our records. We quote none of the pieces here; their words are paraphrased.\n\nFigures marked as the author's, unsourced, are the authors' own, with no source linked from the page.\n\nStakes come from stated roles only, not motive.\n\nThe services named here are beta, ours included: the vault, sgit and SG/Send.",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "town": "international",
+   "town_name": null,
+   "latest_source_date": "2026-12-11",
+   "published_by_us": null,
+   "quotes": [],
+   "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
+   "credit": "Source: Nieman Lab, Predictions for Journalism 2027, summarised and analysed by PrompTugal.news in our own words; no text is quoted, and each piece is linked under References.",
+   "references": [
+    {
+     "name": "Predictions for Journalism 2027, collection page (Nieman Lab)",
+     "url": "https://www.niemanlab.org/collection/predictions-2027/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link"
+    },
+    {
+     "name": "Burt Herman (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/now-we-will-all-build/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Now we will all build"
+    },
+    {
+     "name": "Jaemark Tordecilla (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The builder-journalist is the new creator-journalist"
+    },
+    {
+     "name": "Ryan Restivo (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Bet on the builders. Your future depends on it."
+    },
+    {
+     "name": "Dmitry Shishkin (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Newsrooms will plan tools the way they plan content"
+    },
+    {
+     "name": "Ashley Woods Branch (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Behold, a new cottage industry of journalism entrepreneurs"
+    },
+    {
+     "name": "Nina Ignaczak (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Local news learns to finish the job"
+    },
+    {
+     "name": "Ståle Grut (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Journalism escapes the AI subsidy trap"
+    },
+    {
+     "name": "Aimee Rinehart (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Newsrooms will choose open AI models that do less"
+    },
+    {
+     "name": "Ernest Kung (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Regional AI powers on the rise"
+    },
+    {
+     "name": "Alexandra Borchardt (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Cooperation is the new competition"
+    },
+    {
+     "name": "Duy Nguyen (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "AI isn't just a tool. It's a team sport."
+    },
+    {
+     "name": "Danielle C. Belton (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Social media is in the media business, so why isn't the media in the social media business?"
+    },
+    {
+     "name": "Emi Kolawole (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Journalists team up with responsible AI talent to co-author AI's next chapter"
+    },
+    {
+     "name": "Pamposh Raina (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Small newsrooms will redefine what AI literacy means for them"
+    },
+    {
+     "name": "Dana Lacey (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Our journalism should outlive us"
+    },
+    {
+     "name": "Predictions 2027 vault (beta)",
+     "url": "https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "Public-read sgit vault wh0vdu7y: records, graphs (JSON and RDF), analysis, charts, infographics."
+    },
+    {
+     "name": "Predictions 2027 cell, PrompTugal newsroom repository",
+     "url": "https://github.com/PrompTugal/AgileCell__News__Newsroom/tree/dev/cells/predictions-2027",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "The cell's tools, records, fact-check and draft articles."
+    }
+   ],
+   "kind": "news",
+   "key_figure": {
+    "value": 10,
+    "unit": "times",
+    "label": "how much cheaper a mini model can be than a large one (Dylan Freeman at NICAR, as cited by Aimee Rinehart)",
+    "source_ref": 8
+   },
+   "connects_ids": [
+    "pred27-hub",
+    "pred27-our-view",
+    "pred27-the-contradictions"
+   ],
+   "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
+   "images": [
+    "images/journalism-escapes-the-ai-subsidy-trap.png",
+    "images/newsrooms-will-choose-open-ai-models-that-do-less.png",
+    "images/now-we-will-all-build.png",
+    "images/our-journalism-should-outlive-us.png"
+   ],
+   "images_note": "AI-generated summary images, each labelled Summary by PrompTugal. They carry only our paraphrase and figures from our records; the linked piece is the source.",
+   "status": "proposed by cl-1.newsroom.predictions-2027; not signed off; Dinis approved publishing this work on PrompTugal.news",
+   "publish": false,
+   "verification": {
+    "level": 1,
+    "steps": [
+     {
+      "step": "drafted",
+      "by": "predictions cell",
+      "kind": "agent",
+      "at": "2026-12-11",
+      "ref": "pending"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pred27-provenance-and-proof-of-human",
+   "slug": "provenance-and-proof-of-human",
+   "headline": "Provenance and proof of human: how journalism shows where it comes from",
+   "standfirst": "Twenty-two Nieman Lab 2027 predictions ask how journalism proves who made it and why it should be trusted, as synthetic content spreads.",
+   "body": "Twenty-two of the 103 pieces in Nieman Lab's Predictions for Journalism 2027 deal with trust as synthetic content spreads: proving a human made the work, showing how it was made, detecting what a machine wrote, and deciding who counts as a credible creator. Only business models has more pieces in our map, and this theme has two clear internal splits: show the person or show the process; credential creators or let audiences judge. Our map; every piece we cite is listed under References.\n\nIn short\n\nProve you are human: Gretel Kahn expects journalists to have to show, and perhaps verify, their humanity.\n\nShow the process instead: Rachel Lobdell argues trust comes from how a story was made, not the storyteller.\n\nDetect the machine: Sam Mintz expects AI-writing detection to become routine in small newsrooms.\n\nWho credentials creators: Julia Angwin describes creators setting their own rules; Liz Kelly Nelson says nobody should hold that power.\n\nDoubt: Jesse Holcomb questions whether newsroom trust-building moves trust at all.\n\nProve you are human\n\nGretel Kahn of the Reuters Institute argues that as AI writing spreads, audiences will want to know that a real person wrote what they read. Because AI can imitate style, sounding human will not be enough; Kahn expects newsrooms to encourage voice and personality, and interest in tools that authenticate human authorship. That pulls against the norm of keeping reporters out of the story.\n\nEmily Sweeney, a social video journalist at The Boston Globe, expects looser video formats that let journalists show who they are, without lowering standards. Annie Rudd expects hand-drawn, human data visualisation to regain value; Rudd cites an unnamed peer-reviewed study finding 99 out of 100 AI-generated infographics had one or more misleading elements (as cited by Annie Rudd). Benjamin Toff expects some outlets to stand out through visibly human, original reporting, and says plainly this is expensive and unproven as a business.\n\nShow the process\n\nRachel Lobdell of News Creator Corps takes the other side: trust comes from showing the process behind a story, not centring the storyteller, and creator standards are moving from neutrality to transparency about bias. Yinka Adegoke of Semafor makes a related case for visuals built on original reporting and proprietary data, which show how journalists know what they report. Simon Allison wants a destination where readers can be sure quotes, photos and videos are genuine, and expects the audience to come if that destination is built.\n\nDana Lacey adds durability: provenance means little if the archive disappears, so newsrooms should plan archives with librarians.\n\nDetect the machine\n\nSam Mintz, founding editor of Brookline.News, expects AI-writing detectors such as Pangram to become routine for vetting job applicants, freelance pitches and official statements, with the debate moving from whether to how. Mintz acknowledges the false-positive controversy; Pangram's own post, as cited by Sam Mintz, reports one confirmed human-written text misflagged in its bounty challenge. Pamposh Raina of the Deepfakes Analysis Unit warns detection tools are often short-lived and trained on Global North data, so small newsrooms should test several and help close gaps in underserved languages.\n\nWho counts as credible\n\nJulia Angwin describes creators defining their own standards, including a working group of about 30 evidence-informed creators with a combined audience of 52 million (the author's own figures). Liz Kelly Nelson expects several bodies to try to credential creators before 2028, and says governments, parties, platforms and legacy journalism should all be refused that power; audiences should judge money, worldview, sourcing and mistakes. Joy Mayer of Trusting News agrees credibility should be judged by the work.\n\nTrust, and doubt about trust\n\nJesse Holcomb notes trust in news rose in 2026 in surveys by Pew Research Center and Gallup (as cited by Jesse Holcomb), but sees long-term decline as driven by partisanship, and doubts newsroom practice reverses it. Celeste Headlee expects mistrust of national outlets to grow while local outlets hold. Jon Ralston expects more AI-driven partisan sites posing as news. Nik Usher warns that newsroom deals with prediction markets risk eroding trust further. Ariel Zirulnick sees the local newsroom becoming the trusted second stop, where people check what a chatbot or feed told them.\n\nWhere they disagree\n\nKahn and Sweeney against Lobdell and Holcomb on person or process; Angwin and Tracy L. Brown against Nelson, Mayer and Tristan Werkmeister on credentialing. Both are in The contradictions. No piece in our records says who would run or audit the detectors and authentication tools proposed.\n\nThe evidence\n\nFigure: 99 out of 100; What it measures: AI infographics with a misleading element; Source: unnamed peer-reviewed study, as cited by Annie Rudd; Piece: Rudd.\n\nFigure: one; What it measures: human text misflagged in Pangram's challenge; Source: Pangram, via an X post, as cited by Sam Mintz; Piece: Mintz.\n\nFigure: about 30; 52 million; What it measures: creators in Angwin's group; their combined audience; Source: the author, unsourced; Piece: Angwin.\n\nFigure: two national surveys; What it measures: rising trust in news in 2026; Source: Pew Research Center and Gallup, as cited by Jesse Holcomb; Piece: Holcomb.\n\nFigure: more than half; What it measures: US adults getting news from social media sometimes or often; Source: Pew Research Center, as cited by Liz Kelly Nelson; Piece: Nelson.\n\nOur evidence rating for the twenty-two: none data, nine mixed, six anecdote, seven opinion.\n\nWhat this does not claim\n\nThe summaries come from extracts of the pages, paraphrased into our records. We quote none of the pieces here; their words are paraphrased.\n\nRudd's 99 out of 100 figure cites an unnamed study. Our fact-check asks for page confirmation; read it on the linked piece.\n\nThat no piece says who audits the detectors is a gap in our records, not a claim about every page.\n\nThe services named here are beta, ours included: the vault, sgit and SG/Send.",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "town": "international",
+   "town_name": null,
+   "latest_source_date": "2026-12-11",
+   "published_by_us": null,
+   "quotes": [],
+   "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
+   "credit": "Source: Nieman Lab, Predictions for Journalism 2027, summarised and analysed by PrompTugal.news in our own words; no text is quoted, and each piece is linked under References.",
+   "references": [
+    {
+     "name": "Predictions for Journalism 2027, collection page (Nieman Lab)",
+     "url": "https://www.niemanlab.org/collection/predictions-2027/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link"
+    },
+    {
+     "name": "Gretel Kahn (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Journalists will have to prove they're human"
+    },
+    {
+     "name": "Emily Sweeney (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Amid the AI slop, newsrooms will embrace the weird and authentically local"
+    },
+    {
+     "name": "Annie Rudd (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The future of data visualization is hand-drawn"
+    },
+    {
+     "name": "Benjamin Toff (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Artisanal, organic, all-natural news"
+    },
+    {
+     "name": "Rachel Lobdell (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/transparency-goes-mainstream/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Transparency goes mainstream"
+    },
+    {
+     "name": "Yinka Adegoke (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Make another bet on visual journalism"
+    },
+    {
+     "name": "Simon Allison (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "We can't keep trying to reach audiences where they are"
+    },
+    {
+     "name": "Dana Lacey (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Our journalism should outlive us"
+    },
+    {
+     "name": "Sam Mintz (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "AI detectors become must-have software for anyone working in journalism"
+    },
+    {
+     "name": "Pamposh Raina (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Small newsrooms will redefine what AI literacy means for them"
+    },
+    {
+     "name": "Julia Angwin (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Creators will write their own rules"
+    },
+    {
+     "name": "Liz Kelly Nelson (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Everyone will try to credential news creators in 2027. Nobody should."
+    },
+    {
+     "name": "Joy Mayer (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Creator journalism will become just journalism"
+    },
+    {
+     "name": "Jesse Holcomb (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Establishment media will court the right"
+    },
+    {
+     "name": "Celeste Headlee (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Mistrust of national outlets will grow"
+    },
+    {
+     "name": "Jon Ralston (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/validation-culture-gets-worse/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Validation culture gets worse"
+    },
+    {
+     "name": "Nik Usher (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Newsrooms' bad romance with prediction markets"
+    },
+    {
+     "name": "Ariel Zirulnick (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Newsrooms bridge the gap between “good enough” and an answer users can trust"
+    },
+    {
+     "name": "Predictions 2027 vault (beta)",
+     "url": "https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "Public-read sgit vault wh0vdu7y: records, graphs (JSON and RDF), analysis, charts, infographics."
+    },
+    {
+     "name": "Predictions 2027 cell, PrompTugal newsroom repository",
+     "url": "https://github.com/PrompTugal/AgileCell__News__Newsroom/tree/dev/cells/predictions-2027",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "The cell's tools, records, fact-check and draft articles."
+    }
+   ],
+   "kind": "news",
+   "connects_ids": [
+    "pred27-hub",
+    "pred27-our-view",
+    "pred27-the-contradictions"
+   ],
+   "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
+   "images": [
+    "images/journalists-will-have-to-prove-theyre-human.png",
+    "images/transparency-goes-mainstream.png",
+    "images/ai-detectors-become-must-have-software-for-anyone-working-in-journalism.png",
+    "images/everyone-will-try-to-credential-news-creators-in-2027-nobody-should.png"
+   ],
+   "images_note": "AI-generated summary images, each labelled Summary by PrompTugal. They carry only our paraphrase and figures from our records; the linked piece is the source.",
+   "status": "proposed by cl-1.newsroom.predictions-2027; not signed off; Dinis approved publishing this work on PrompTugal.news",
+   "publish": false,
+   "verification": {
+    "level": 1,
+    "steps": [
+     {
+      "step": "drafted",
+      "by": "predictions cell",
+      "kind": "agent",
+      "at": "2026-12-11",
+      "ref": "pending"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pred27-sceptics-and-offline",
+   "slug": "sceptics-and-offline",
+   "headline": "Sceptics and going offline: the predictions that answer AI with print, rooms and people",
+   "standfirst": "Fifteen Nieman Lab 2027 predictions doubt AI as journalism's fix and answer with community, print, events and fewer screens.",
+   "body": "Fifteen of the 103 pieces in Nieman Lab's Predictions for Journalism 2027 doubt that generative AI is the industry's fix. Some see a subsidy that can end, some a public backlash against AI slop, some a screen-time backlash that threatens digital news itself. Their answer runs the other way from the AI layer: printed guides, magazines, events, listening sessions and direct relationships. The theme rests on argument and anecdote more than any other in our map. Every piece we cite is listed under References.\n\nIn short\n\nThe backlash: Melanie C. Green expects public backlash against AI slop to last even as the technology improves.\n\nNot the solution: James Salanga expects newsrooms to stop treating generative AI as the answer.\n\nGo offline: Rachel Glickhouse and Larry Ryckman expect newsrooms to reach people off the web and in person.\n\nScreens: Nisha Chittal sees app blockers and dumbphones as a threat to digital outlets.\n\nPrint: Joanne McNeil expects renewed interest in magazines.\n\nDoubts about the fix\n\nJames Salanga, co-director of The Objective, draws on science and technology studies to question the idea that innovation equals progress. Salanga expects newsroom leaders to meet ethical limits on AI experiments from unionising journalists and scrutiny of tech ties, and asks for transparency over AI grants and deals. For context, Salanga cites a Fast Company report that compares journalist unionisation today with the 1930s (as cited by James Salanga).\n\nStåle Grut supplies the economic version: cheap AI is a subsidy on the AI companies' terms, as free reach was, and can end. Grut's answer is open models in-house, covered in Builders and open models. Christiaan Mader, editor-in-chief of The Current in Lafayette, expects a flood of pitches for AI products that boost output, solving problems that general agents will soon commoditise, and expects smart publishers to put deeper relationships with their communities and audiences ahead of scale. David Sleight expects AI overinvestment to head towards a reckoning, timing uncertain.\n\nThe backlash\n\nMelanie C. Green of the University at Buffalo predicts the backlash against low-quality AI content will continue as the technology improves, creating demand for local journalism that builds community. Green also predicts new partnerships between journalism, higher education and funders, and that the incoming Congress may fund local journalism as a public good, with states following. Benjamin Toff and Daniel Trielli both expect a market for visibly human, AI-free news; Toff calls it expensive and unproven. Emily Sweeney and Annie Rudd make the same bet for video and for hand-drawn data visualisation.\n\nGoing offline\n\nRachel Glickhouse, partnerships director at Grist, surveys ways around the web: printed guides, messaging apps, direct mail, live events, community partners. Glickhouse concludes in-person outreach is worth the effort though it is no single fix, and that an experiment is sometimes all it takes.\n\nLarry Ryckman, publisher of The Colorado Sun, predicts its journalists will be far more visible in person across Colorado in 2027, focused on what AI cannot do: explaining why and how, taking readers to the scene, meeting face to face. Sipho Kings, publisher of The Continent, describes a worker-led wave of experiments moving editorial power back to direct relationships, and gives an example of Capital B distributing a $2 printed newspaper in a community where a fifth of people lack internet access (the author's figures).\n\nAnnemarie Dooling argues young people reject algorithmic news, not information. Dooling cites 67% of Gen Z visiting a library in the past 12 months, from a 2025 report linked via Public Libraries Online, and about 80% taking part in civic service, from an AP report (both as cited by Annemarie Dooling). Audience teams should judge success by community impact rather than analytics.\n\nFewer screens, more paper\n\nNisha Chittal of Vox sees growing use of app blockers, dumbphones and phone-free events, a risk for outlets that depend on screens, and asks that every minute of consumption feel worthwhile. Joanne McNeil expects renewed interest in print magazines, including vintage issues, as online content grows formulaic, noting that physical media never went away.\n\nWhere they disagree\n\nThis theme is one side of a contradiction across the corpus: AI at scale (Charlie Beckett, Phoebe Connelly, Burt Herman, Ole Reißmann) against the subsidy trap, the backlash and going offline. Reißmann's advice to get into the AI layer contradicts Glickhouse's going around it. See The contradictions.\n\nFrom the stated roles, neutrally: The Colorado Sun, Grist and The Current would gain from the offline and community work they predict; Vox depends on screens, so Chittal names a risk rather than a gain. None is evident for McNeil or Sleight.\n\nThe evidence\n\nFigure: since the 1930s; What it measures: comparison for journalist unionisation rates; Source: Fast Company, as cited by James Salanga; Piece: Salanga.\n\nFigure: 67%; What it measures: Gen Z who visited a library in 12 months; Source: 2025 report via Public Libraries Online, as cited by Annemarie Dooling; Piece: Dooling.\n\nFigure: about 80%; What it measures: Gen Z taking part in civic service; Source: AP report, as cited by Annemarie Dooling; Piece: Dooling.\n\nFigure: a fifth; $2; What it measures: people without internet; cover price of Capital B's paper; Source: the author, unsourced; Piece: Kings.\n\nOur evidence rating for the fifteen: none data, three mixed, four anecdote, eight opinion. Green's Congress prediction and Ryckman's in-person prediction are on our list of checkable predictions in the vault.\n\nWhat this does not claim\n\nThe summaries come from extracts of the pages, paraphrased into our records. We quote none of the pieces here; their words are paraphrased.\n\nScepticism about AI is the authors' position, reported here, not ours.\n\nStakes come from stated roles only, not motive.\n\nThe services named here are beta, ours included: the vault, sgit and SG/Send.",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "town": "international",
+   "town_name": null,
+   "latest_source_date": "2026-12-11",
+   "published_by_us": null,
+   "quotes": [],
+   "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
+   "credit": "Source: Nieman Lab, Predictions for Journalism 2027, summarised and analysed by PrompTugal.news in our own words; no text is quoted, and each piece is linked under References.",
+   "references": [
+    {
+     "name": "Predictions for Journalism 2027, collection page (Nieman Lab)",
+     "url": "https://www.niemanlab.org/collection/predictions-2027/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link"
+    },
+    {
+     "name": "James Salanga (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Newsrooms stop accepting generative AI as the solution to the industry's problems"
+    },
+    {
+     "name": "Ståle Grut (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Journalism escapes the AI subsidy trap"
+    },
+    {
+     "name": "Christiaan Mader (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "My inbox will be lousy with AI products I don’t want"
+    },
+    {
+     "name": "David Sleight (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/shattered-is-a-choice/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Shattered is a choice"
+    },
+    {
+     "name": "Melanie C. Green (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The backlash against AI slop is just getting started"
+    },
+    {
+     "name": "Benjamin Toff (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Artisanal, organic, all-natural news"
+    },
+    {
+     "name": "Daniel Trielli (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "We'll adapt to an audience that is unlearning how to read"
+    },
+    {
+     "name": "Emily Sweeney (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Amid the AI slop, newsrooms will embrace the weird and authentically local"
+    },
+    {
+     "name": "Annie Rudd (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The future of data visualization is hand-drawn"
+    },
+    {
+     "name": "Rachel Glickhouse (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Newsrooms will go offline to AI-proof their audience strategy"
+    },
+    {
+     "name": "Larry Ryckman (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "To survive AI, newsrooms build community offline"
+    },
+    {
+     "name": "Sipho Kings (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Humans will wrest editorial power from platforms"
+    },
+    {
+     "name": "Annemarie Dooling (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Audience development starts to get interesting"
+    },
+    {
+     "name": "Nisha Chittal (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "News orgs will think about how to not get Bricked"
+    },
+    {
+     "name": "Joanne McNeil (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Nostalgic consumption of magazines"
+    },
+    {
+     "name": "Predictions 2027 vault (beta)",
+     "url": "https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "Public-read sgit vault wh0vdu7y: records, graphs (JSON and RDF), analysis, charts, infographics."
+    },
+    {
+     "name": "Predictions 2027 cell, PrompTugal newsroom repository",
+     "url": "https://github.com/PrompTugal/AgileCell__News__Newsroom/tree/dev/cells/predictions-2027",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "The cell's tools, records, fact-check and draft articles."
+    }
+   ],
+   "kind": "news",
+   "key_figure": {
+    "value": 67,
+    "unit": "%",
+    "label": "of Gen Z visited a library in the past 12 months (2025 report, as cited by Annemarie Dooling)",
+    "source_ref": 13
+   },
+   "connects_ids": [
+    "pred27-hub",
+    "pred27-our-view",
+    "pred27-the-contradictions"
+   ],
+   "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
+   "images": [
+    "images/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy.png",
+    "images/the-backlash-against-ai-slop-is-just-getting-started.png",
+    "images/to-survive-ai-newsrooms-build-community-offline.png"
+   ],
+   "images_note": "AI-generated summary images, each labelled Summary by PrompTugal. They carry only our paraphrase and figures from our records; the linked piece is the source.",
+   "status": "proposed by cl-1.newsroom.predictions-2027; not signed off; Dinis approved publishing this work on PrompTugal.news",
+   "publish": false,
+   "verification": {
+    "level": 1,
+    "steps": [
+     {
+      "step": "drafted",
+      "by": "predictions cell",
+      "kind": "agent",
+      "at": "2026-12-11",
+      "ref": "pending"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pred27-business-models",
+   "slug": "business-models",
+   "headline": "Business models: who pays for journalism in 2027, according to 36 predictions",
+   "standfirst": "Thirty-six Nieman Lab 2027 predictions on who pays: local funders, investors, nonprofit and for-profit news, subscriptions, creators and shared services.",
+   "body": "More pieces in Nieman Lab's Predictions for Journalism 2027 deal with money than with anything else: 36 of the 103 in our map. Five answers recur. Local funders and states step in; investors treat local news as an asset; public media and nonprofits merge and share services after the end of federal funding; publishers sell smaller products and pay creators to sell them; and newsrooms move from reach to relationships. This theme also holds more of the corpus's data than any other. Our map; every piece we cite is listed under References.\n\nIn short\n\nLocal money: Dale R. Anglin expects more local foundations to fund local news for the first time.\n\nInvestment, not rescue: Amalie Nash and Julia Turner expect investable, for-profit and hybrid local news to grow.\n\nNonprofit wins: Lance Knobel expects the nonprofit model to win in the majority of places.\n\nPublic media regroups: Erik Langner, Karen Rundlet and Mike Rispoli expect mergers, shared services and alliances.\n\nSmaller products: Lior Kodner and Madeleine White expect products beside the core subscription.\n\nRelationships over reach: Nico Gendron, AX Mina and Garry Pierre-Pierre put closeness ahead of attention.\n\nLocal money and state money\n\nDale R. Anglin, executive director of Press Forward, says Press Forward has local chapters in 50 regions and states and has invested $87 million over three years, $53 million of it in the last year, from its impact report (as cited by Dale R. Anglin). Anglin's advice: a newsroom's next funder may live next door. Doris Truong of the Maynard Institute holds up California's state investment as a model for other states. Chris Krewson of LION Publishers notes a side effect of California's journalist tax credit, up to $20,000 per full-time newsroom journalist from the California Franchise Tax Board (as cited by Chris Krewson): recipients must carry media liability insurance, which about 40 percent of publishers LION works with do not, from LION's audits (as cited by Chris Krewson).\n\nInvestment, nonprofit, or both\n\nAmalie Nash of the Knight Foundation sees tools beyond grants reframing local news as an investment: a $5 million forgivable investment in Indiegraf, per Indiegraf, and a stake in Village Media's US expansion to 15 markets in three states, per a Knight press release (both as cited by Amalie Nash). Julia Turner, co-founder of L.A. Material, expects more for-profit and hybrid experiments, and cites $21 million from Knight and MacArthur for the Local News Impact Investment Fund (as cited by Julia Turner).\n\nLance Knobel of Cityside expects the nonprofit model to win in the majority of places, partly because the work stays free. As cited by Lance Knobel, a Cityside survey of 832 adults in Marin County found 96% call staying informed about their town important, while over half find it hard to learn what is happening locally; in Knobel's reading, news gets harder to find the closer it is to home.\n\nPublic media and shared services\n\nAfter federal public media funding was rescinded, Erik Langner of the Public Media Bridge Fund sees stations pursuing mergers, shared services and partnerships. Karen Rundlet of the Institute for Nonprofit News expects a wider definition of public media; close to 60% of INN members have collaborated with or been republished by public media, from the INN Index (as cited by Karen Rundlet). Mike Rispoli of Free Press expects 2027 to start a revival built on public and civic media together. Kerri Hoffman separates editorial independence from operational independence, which opens the door to shared services; the median INN newsroom has five full-time staff, from the INN Index 2026 (as cited by Kerri Hoffman). P. Kim Bui and Kate Myers ask for shared operations and embedded, fractional staff.\n\nSmaller products, creators and relationships\n\nLior Kodner of Haaretz Digital expects established publishers to sell standalone, cheaper newsletters, and predicts Haaretz will launch three more in 2027. Madeleine White of Audiencers reports, from an Audiencers review of more than 270 paywalls, that about 85% frame the ask around access (as cited by Madeleine White), and expects 2027's launches to sit beside the subscription: micropayments, memberships, tiers.\n\nRyan Kellett wants publishers to copy consumer brands and pay networks of ordinary creators through affiliate programmes; Unilever's has over 500,000, per Adweek (as cited by Ryan Kellett). Sophia Smith Galer warns that leading creators are now priced beyond the majority of newsrooms. Angèle Christin shows how a creator's revenue model shapes what they publish.\n\nNico Gendron argues that storytelling is not scarce, but closeness is. Kirsten Eddy of Pew asks whose needs paying audiences represent: 62% of The Atlantic's regular news consumers hold a bachelor's degree, against 36% of US adults, from a 2025 Pew study (as cited by Kirsten Eddy). Amanda Zamora expects the Spanish-language supply gap to widen without investment; 68% of recent Latino immigrants prefer news in Spanish, from Pew Research Center (as cited by Amanda Zamora).\n\nWhere they disagree\n\nKnobel against Nash and Turner on nonprofit or for-profit; Pressman against Trielli and Eddy on serving the paying audience. See The contradictions. Funders and owners write many of these pieces, so stakes are often direct: Press Forward, Knight, LION, INN, Haaretz and Cityside each gain if their own prediction holds. We state that neutrally; it does not make the predictions wrong.\n\nThe evidence\n\nFigure: $87 million; $53 million; What it measures: Press Forward investment, three years; last year; Source: Press Forward impact report, as cited by Dale R. Anglin; Piece: Anglin.\n\nFigure: up to $20,000; What it measures: California credit per full-time journalist; Source: California Franchise Tax Board, as cited by Chris Krewson; Piece: Krewson.\n\nFigure: about 40 percent; What it measures: LION publishers without liability insurance; Source: LION audits, as cited by Chris Krewson; Piece: Krewson.\n\nFigure: $5 million; 15 markets; What it measures: Knight's Indiegraf investment; Village Media expansion; Source: Indiegraf; Knight release, as cited by Amalie Nash; Piece: Nash.\n\nFigure: $21 million; What it measures: Local News Impact Investment Fund; Source: fund announcement, as cited by Julia Turner; Piece: Turner.\n\nFigure: 832; 96%; over half; What it measures: Marin survey size and findings; Source: Cityside survey, as cited by Lance Knobel; Piece: Knobel.\n\nFigure: close to 60%; What it measures: INN members working with public media; Source: INN Index, as cited by Karen Rundlet; Piece: Rundlet.\n\nFigure: five; What it measures: median full-time staff of INN newsrooms; Source: INN Index 2026, as cited by Kerri Hoffman; Piece: Hoffman.\n\nFigure: more than 270; about 85%; What it measures: paywalls reviewed; share framed as access; Source: Audiencers review, as cited by Madeleine White; Piece: White.\n\nFigure: over 500,000; What it measures: creators in Unilever's network; Source: Adweek, as cited by Ryan Kellett; Piece: Kellett.\n\nFigure: 62% vs 36%; What it measures: degree holders, Atlantic readers vs US adults; Source: Pew Research Center, as cited by Kirsten Eddy; Piece: Eddy.\n\nFigure: 68%; What it measures: recent Latino immigrants preferring news in Spanish; Source: Pew Research Center, as cited by Amanda Zamora; Piece: Zamora.\n\nOur evidence rating for the 36: four data, eighteen mixed, seven anecdote, seven opinion. Six checkable predictions from this theme (Anglin, Kodner, Krewson, Nash, Turner, plus Havens) are on our list of checkable predictions in the vault.\n\nWhat this does not claim\n\nThe summaries come from extracts of the pages, paraphrased into our records. We quote none of the pieces here; their words are paraphrased.\n\nThe Cityside survey and Audiencers review figures await page confirmation in our fact-check; they are as cited by Knobel and White.\n\nStakes come from stated roles only, not motive.\n\nThe services named here are beta, ours included: the vault, sgit and SG/Send.",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "town": "international",
+   "town_name": null,
+   "latest_source_date": "2026-12-11",
+   "published_by_us": null,
+   "quotes": [],
+   "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
+   "credit": "Source: Nieman Lab, Predictions for Journalism 2027, summarised and analysed by PrompTugal.news in our own words; no text is quoted, and each piece is linked under References.",
+   "references": [
+    {
+     "name": "Predictions for Journalism 2027, collection page (Nieman Lab)",
+     "url": "https://www.niemanlab.org/collection/predictions-2027/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link"
+    },
+    {
+     "name": "Dale R. Anglin (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/local-news-funding-goes-local/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Local news funding goes…local"
+    },
+    {
+     "name": "Doris Truong (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "California continues to be a bright spot for local news"
+    },
+    {
+     "name": "Chris Krewson (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "A California policy byproduct toughens up independent publishers"
+    },
+    {
+     "name": "Amalie Nash (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The year that local news becomes an investable asset"
+    },
+    {
+     "name": "Julia Turner (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "We'll see a for-profit boom in local news"
+    },
+    {
+     "name": "Lance Knobel (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "We're going to tackle the proximity paradox"
+    },
+    {
+     "name": "Erik Langner (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Local public media organizations come together"
+    },
+    {
+     "name": "Karen Rundlet (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Public media and nonprofit news outlets will increase their partnerships"
+    },
+    {
+     "name": "Mike Rispoli (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The year of public media's revival"
+    },
+    {
+     "name": "Kerri Hoffman (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Independence needs a new definition"
+    },
+    {
+     "name": "P. Kim Bui (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Let’s stop waiting for good journalism to save journalism"
+    },
+    {
+     "name": "Kate Myers (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "News orgs find new ways to get more doers"
+    },
+    {
+     "name": "Lior Kodner (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Publishers unbundle their newsletters"
+    },
+    {
+     "name": "Madeleine White (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Subscriptions stop being about access"
+    },
+    {
+     "name": "Ryan Kellett (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Publishers build a creator army to defend their subs business"
+    },
+    {
+     "name": "Sophia Smith Galer (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Creator collaborations will price out most of news media"
+    },
+    {
+     "name": "Angèle Christin (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Influencers are not one thing"
+    },
+    {
+     "name": "Nico Gendron (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Media companies move past storytelling to the next level: closeness"
+    },
+    {
+     "name": "Kirsten Eddy (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Journalism’s class divides will become harder to ignore"
+    },
+    {
+     "name": "Amanda Zamora (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Without investment, the Spanish-language gap will widen"
+    },
+    {
+     "name": "Predictions 2027 vault (beta)",
+     "url": "https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "Public-read sgit vault wh0vdu7y: records, graphs (JSON and RDF), analysis, charts, infographics."
+    },
+    {
+     "name": "Predictions 2027 cell, PrompTugal newsroom repository",
+     "url": "https://github.com/PrompTugal/AgileCell__News__Newsroom/tree/dev/cells/predictions-2027",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "The cell's tools, records, fact-check and draft articles."
+    }
+   ],
+   "kind": "news",
+   "key_figure": {
+    "value": 87,
+    "unit": "million USD",
+    "label": "invested by Press Forward over three years (impact report, as cited by Dale R. Anglin)",
+    "source_ref": 1
+   },
+   "connects_ids": [
+    "pred27-hub",
+    "pred27-our-view",
+    "pred27-the-contradictions"
+   ],
+   "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
+   "images": [
+    "images/local-news-funding-goes-local.png",
+    "images/the-year-that-local-news-becomes-an-investable-asset.png",
+    "images/were-going-to-tackle-the-proximity-paradox.png",
+    "images/subscriptions-stop-being-about-access.png"
+   ],
+   "images_note": "AI-generated summary images, each labelled Summary by PrompTugal. They carry only our paraphrase and figures from our records; the linked piece is the source.",
+   "status": "proposed by cl-1.newsroom.predictions-2027; not signed off; Dinis approved publishing this work on PrompTugal.news",
+   "publish": false,
+   "verification": {
+    "level": 1,
+    "steps": [
+     {
+      "step": "drafted",
+      "by": "predictions cell",
+      "kind": "agent",
+      "at": "2026-12-11",
+      "ref": "pending"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pred27-the-rest",
+   "slug": "the-rest",
+   "headline": "The rest: coverage, craft, training and politics in Nieman Lab's 2027 predictions",
+   "standfirst": "Twenty Nieman Lab 2027 predictions outside the big themes: corruption, humour, podcasts, apprenticeships, civic media, borders, and the end of -gate.",
+   "body": "Twenty of the 103 pieces in Nieman Lab's Predictions for Journalism 2027 sit outside the six main themes. They are about what journalism covers, how it trains people, the formats it uses and the politics it reports on. They hold two of the corpus's seven data-rated pieces, two checkable political predictions, and a podcast argument with its own contradiction. Our map; every piece we cite is listed under References.\n\nIn short\n\nCoverage: Andrew Donohue expects corruption reporting back at the centre; Richard Tofel asks for scrutiny of the opposition too.\n\nPolitics: Anthony Nadler expects partisan media to compete to narrate American discontent.\n\nTraining: Mira Lowe and Mallory Johns see the apprenticeship ladder breaking as AI absorbs entry-level work.\n\nFormats: Joni Deutsch and Eric Nuzum disagree about video podcasts; TyLisa C. Johnson expects more humour.\n\nFields: Anika Anand expects civic media to be recognised as a field of its own.\n\nWhat journalism covers\n\nAndrew Donohue, investigative editor at CalMatters, expects newsrooms of all sizes to put corruption at the centre of accountability work in 2027, because it crosses partisan lines and the public cares deeply about it. Richard Tofel predicts open nomination contests in both parties for 2028, with no dominant front-runner, and asks for proportionate scrutiny of the rising opposition while corruption coverage continues. Anthony Nadler sees voters dealigning rather than only polarising, and cites AP voter poll results via PBS NewsHour showing young men and Latino men swinging sharply right in 2024 and sharply left in 2026 (as cited by Anthony Nadler).\n\nKavitha Rajagopalan of the Center for Community Media argues enforcement now reaches far beyond the 100-mile border zone, so immigrant and in-language journalists nationwide need what border journalists learned. Brian Moritz sees Pablo Torre's investigation of the LA Clippers as a Watergate moment for sports journalism; as cited by Brian Moritz, NPR reported a one-year suspension for owner Steve Ballmer and a $30 million fine for the team. Donna Ladd of the Mississippi Free Press expects demand for genuinely local news to grow, and says journalists have to stop talking and listen.\n\nLilly Workneh calls news avoidance partly self-inflicted. As cited by Lilly Workneh, the Reuters Institute Digital News Report 2026 finds 42% of people across surveyed markets sometimes or often avoid news, against 29% in 2017. Anika Anand of Commoner Co. expects civic media to be declared a field in 2027, and cites trust in the federal government at 17%, down from 73% in 1958, from Pew Research Center (as cited by Anika Anand).\n\nWho trains the next journalists\n\nMira Lowe, dean at Florida A&M University, argues AI now does in moments the records searches that once taught patience and verification, and calls for a new apprenticeship pathway rather than a copy of the old ladder. Mallory Johns of Rewire News Group expects early-career reporters to learn sourcing at community meetings and legislatures, and predicts Rewire will expand its professional development fund. Cindy Royal expects journalism degrees to shift slowly towards content creation and product management. Tristan Werkmeister expects 2027's students to bring large followings and wants creator coaching inside traditional degrees. Phoebe Connelly of Bloomberg argues LLMs handle public information well, so human value lies in what is not public. Gabe Schneider expects newsroom leaders to act as if the diversity promises made in 2020 were never made.\n\nFormats and craft\n\nJoni Deutsch of The Podglomerate expects podcasters who adopt video and AI to succeed; as cited by Joni Deutsch, Edison Research's Infinite Dial 2026 reports 57% of Americans watched podcasts in 2026. Eric Nuzum answers that the purpose is listening, a state of mind, and video helps only when it deepens it. TyLisa C. Johnson of Poynter expects more deliberate humour; Maritza L. Félix of Conecta Arizona wants time, budget and permission for play. Swapneel Mehta of SimPPL expects newsrooms to model audience responses with LLM-based simulations, while warning changing conditions limit them. And Bill Adair playfully predicts headline writers will drop the -gate suffix; Wikipedia lists 350 such scandals (as cited by Bill Adair).\n\nWhere they disagree\n\nDeutsch against Nuzum on video, in The contradictions. Connelly's AI-throughout stance sits on the AI-at-scale side of the larger split with Sceptics and going offline.\n\nThe evidence\n\nFigure: one year; $30 million; What it measures: Ballmer's suspension; the Clippers' fine; Source: NPR, as cited by Brian Moritz; Piece: Moritz.\n\nFigure: 42% vs 29%; What it measures: news avoidance, 2026 vs 2017; Source: Reuters Institute DNR 2026, as cited by Lilly Workneh; Piece: Workneh.\n\nFigure: 17% (73% in 1958); What it measures: trust in the federal government; Source: Pew Research Center, as cited by Anika Anand; Piece: Anand.\n\nFigure: 57%; What it measures: Americans who watched podcasts in 2026; Source: Edison Research, as cited by Joni Deutsch; Piece: Deutsch.\n\nFigure: sharp swings, 2024 and 2026; What it measures: young and Latino men's votes; Source: AP voter poll via PBS NewsHour, as cited by Anthony Nadler; Piece: Nadler.\n\nFigure: 100-mile; What it measures: border enforcement zone; Source: Southern Border Communities Coalition, as cited by Kavitha Rajagopalan; Piece: Rajagopalan.\n\nFigure: 350; What it measures: entries in Wikipedia's list of -gate scandals; Source: Wikipedia, as cited by Bill Adair; Piece: Adair.\n\nOur evidence rating for the twenty: two data (Anand, Workneh), seven mixed, four anecdote, seven opinion. Tofel's and Johns's predictions are on our list of checkable predictions in the vault.\n\nWhat this does not claim\n\nThe summaries come from extracts of the pages, paraphrased into our records. We quote none of the pieces here; their words are paraphrased.\n\nThe rest is our grouping, not Nieman Lab's.\n\nStakes come from stated roles only, not motive.\n\nThe services named here are beta, ours included: the vault, sgit and SG/Send.",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "town": "international",
+   "town_name": null,
+   "latest_source_date": "2026-12-11",
+   "published_by_us": null,
+   "quotes": [],
+   "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
+   "credit": "Source: Nieman Lab, Predictions for Journalism 2027, summarised and analysed by PrompTugal.news in our own words; no text is quoted, and each piece is linked under References.",
+   "references": [
+    {
+     "name": "Predictions for Journalism 2027, collection page (Nieman Lab)",
+     "url": "https://www.niemanlab.org/collection/predictions-2027/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link"
+    },
+    {
+     "name": "Andrew Donohue (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Corruption reporting roars back into style"
+    },
+    {
+     "name": "Richard Tofel (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "A critical year for keeping the opposition honest"
+    },
+    {
+     "name": "Anthony Nadler (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Partisan media will compete to narrate American discontent"
+    },
+    {
+     "name": "Kavitha Rajagopalan (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "When the border is everywhere, border journalism needs particular care"
+    },
+    {
+     "name": "Brian Moritz (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "A Watergate moment for sports journalism"
+    },
+    {
+     "name": "Donna Ladd (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/local-will-really-mean-local/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Local will really mean local"
+    },
+    {
+     "name": "Lilly Workneh (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/journalism-will-confront-its-crisis-of-imagination/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Journalism will confront its crisis of imagination"
+    },
+    {
+     "name": "Anika Anand (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Civic media becomes a field of its own"
+    },
+    {
+     "name": "Mira Lowe (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Journalism will rebuild the apprenticeship ladder"
+    },
+    {
+     "name": "Mallory Johns (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Young reporters will find their sources outside the journalism bubble"
+    },
+    {
+     "name": "Cindy Royal (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Journalism and mass communication degrees morph into content creation and product management programs"
+    },
+    {
+     "name": "Tristan Werkmeister (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The next j-school class already has millions of followers"
+    },
+    {
+     "name": "Phoebe Connelly (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "AI will make the best journalists even more essential"
+    },
+    {
+     "name": "Gabe Schneider (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Another year of pretending newsrooms never promised to diversify"
+    },
+    {
+     "name": "Joni Deutsch (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The podcast industry stops arguing with the future"
+    },
+    {
+     "name": "Eric Nuzum (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Media companies will realize podcasting's purpose is still to get people to listen"
+    },
+    {
+     "name": "TyLisa C. Johnson (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The future of news is funnier"
+    },
+    {
+     "name": "Maritza L. Félix (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Let journalism play. We’re allowed to enjoy this."
+    },
+    {
+     "name": "Swapneel Mehta (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Newsrooms will use simulation intelligence to predict audience behavior"
+    },
+    {
+     "name": "Bill Adair (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/no-more-gates/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "No more -gates"
+    },
+    {
+     "name": "Predictions 2027 vault (beta)",
+     "url": "https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "Public-read sgit vault wh0vdu7y: records, graphs (JSON and RDF), analysis, charts, infographics."
+    },
+    {
+     "name": "Predictions 2027 cell, PrompTugal newsroom repository",
+     "url": "https://github.com/PrompTugal/AgileCell__News__Newsroom/tree/dev/cells/predictions-2027",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "The cell's tools, records, fact-check and draft articles."
+    }
+   ],
+   "kind": "news",
+   "key_figure": {
+    "value": 42,
+    "unit": "%",
+    "label": "of people sometimes or often avoid news, against 29% in 2017 (Reuters Institute, as cited by Lilly Workneh)",
+    "source_ref": 7
+   },
+   "connects_ids": [
+    "pred27-hub",
+    "pred27-our-view",
+    "pred27-the-contradictions"
+   ],
+   "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
+   "images": [
+    "images/corruption-reporting-roars-back-into-style.png",
+    "images/journalism-will-confront-its-crisis-of-imagination.png",
+    "images/civic-media-becomes-a-field-of-its-own.png"
+   ],
+   "images_note": "AI-generated summary images, each labelled Summary by PrompTugal. They carry only our paraphrase and figures from our records; the linked piece is the source.",
+   "status": "proposed by cl-1.newsroom.predictions-2027; not signed off; Dinis approved publishing this work on PrompTugal.news",
+   "publish": false,
+   "verification": {
+    "level": 1,
+    "steps": [
+     {
+      "step": "drafted",
+      "by": "predictions cell",
+      "kind": "agent",
+      "at": "2026-12-11",
+      "ref": "pending"
+     }
+    ]
+   }
+  }
+ ]
+}
