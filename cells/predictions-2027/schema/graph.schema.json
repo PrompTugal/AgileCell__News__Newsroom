@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/PrompTugal/AgileCell__News__Newsroom/cells/predictions-2027/schema/graph.schema.json",
+  "title": "Predictions 2027 graph (prediction, author or corpus)",
+  "description": "The one JSON shape every graph in graphs/ uses. Kinds and relations come from vocabulary.json; tools/build_graphs.py also checks which kinds each relation may join.",
+  "type": "object",
+  "required": ["id", "kind", "title", "source_url", "built_from", "nodes", "edges"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$", "description": "The piece slug, the author id, or 'corpus'."},
+    "kind": {"enum": ["prediction", "author", "corpus"]},
+    "title": {"type": "string", "minLength": 1},
+    "source_url": {"type": ["string", "null"], "pattern": "^https://", "description": "The article URL; for author and corpus graphs, the article when there is one piece, else the collection page."},
+    "built_from": {"enum": ["unverified-digest", "read", "fact-checked"], "description": "The record verification status; for author and corpus graphs, the weakest status among the records used."},
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "kind", "summary"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9:/_-]*$"},
+          "label": {"type": "string", "minLength": 1},
+          "kind": {"enum": ["claim", "evidence", "organisation", "product", "person", "prediction", "recommendation", "theme", "piece"]},
+          "summary": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["from", "to", "rel"],
+        "additionalProperties": false,
+        "properties": {
+          "from": {"type": "string"},
+          "to": {"type": "string"},
+          "rel": {"enum": ["supports", "cites", "contradicts", "extends", "depends-on", "answers", "example-of", "authored-by", "affiliated-with", "states"]},
+          "note": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  }
+}

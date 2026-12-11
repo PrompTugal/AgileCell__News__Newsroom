@@ -1,0 +1,332 @@
+#!/usr/bin/env python3
+"""Corpus charts for the Predictions 2027 cell, drawn as SVG.
+
+Reads corpus/corpus.json and, when present, analysis/*.json, and writes to visuals/charts/:
+  themes.svg          pieces per theme (one series, one axis)
+  evidence.svg        evidence strength by theme (stacked, ordinal blue ramp)
+  organisations.svg   organisations named by two or more pieces
+  contradictions.svg  who says the opposite of whom (two sides per row)
+Each chart carries its own light and dark colours (prefers-color-scheme). Charts whose inputs are
+missing are skipped with a note. Palette: the dataviz reference palette, checked with the validator
+(slots 1 and 2 for the two sides, ordinal ramp 250/500/700 light and 200/400/600 dark).
+
+Usage: python3 tools/charts.py [--cell DIR] [--out DIR]
+"""
+import argparse
+import json
+import os
+import sys
+from html import escape
+
+THEMES = [
+    ("ai-must-pay", "AI must pay"),
+    ("agents-as-readers", "Agents as readers"),
+    ("builders-and-open-models", "Builders and open models"),
+    ("provenance-and-proof-of-human", "Provenance and proof of human"),
+    ("sceptics-and-offline", "Sceptics and going offline"),
+    ("business-models", "Business models"),
+    ("the-rest", "The rest"),
+]
+THEME_LABEL = dict(THEMES)
+STRENGTHS = [("data", "Rests on data"), ("mixed", "Data and anecdote"), ("anecdote", "Rests on anecdote")]
+
+FONT = 'system-ui, -apple-system, "Segoe UI", sans-serif'
+# Light and dark roles. Ordinal ramp: data darkest in light mode, lightest in dark mode.
+STYLE = """
+.pc{--ink:#191919;--ink2:#666666;--grid:#e7e7e7;--base:#c2c2c2;--surf:#ffffff;--s1:#257de0;--s2:#f47230;
+--o-data:#0e3d7e;--o-mixed:#2370cd;--o-anecdote:#84b9f3;font-family:%s}
+@media (prefers-color-scheme: dark){.pc{--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--base:#474747;--surf:#191919;
+--s1:#338ced;--s2:#e76624;--o-data:#9dc8f7;--o-mixed:#338ced;--o-anecdote:#1757ac}}
+.pc .bg{fill:var(--surf)}.pc .t{fill:var(--ink)}.pc .t2{fill:var(--ink2)}.pc .grid{stroke:var(--grid)}
+.pc .base{stroke:var(--base)}.pc .bar{fill:var(--s1)}.pc .sa{fill:var(--s1)}.pc .sb{fill:var(--s2)}
+.pc .la{stroke:var(--s1)}.pc .lb{stroke:var(--s2)}.pc .o-data{fill:var(--o-data)}.pc .o-mixed{fill:var(--o-mixed)}
+.pc .o-anecdote{fill:var(--o-anecdote)}.pc .gap{stroke:var(--surf)}
+""" % FONT.replace('"', "&quot;")
+
+
+def load(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return None
+
+
+def first(d, *keys):
+    for k in keys:
+        if isinstance(d, dict) and d.get(k) not in (None, "", []):
+            return d[k]
+    return None
+
+
+def norm_strength(v):
+    if isinstance(v, (int, float)):
+        return "data" if v >= 2 else "mixed" if v >= 1 else "anecdote"
+    v = str(v or "").lower()
+    if v.startswith(("data", "strong", "high", "evidence")):
+        return "data"
+    if v.startswith(("mix", "some", "medium", "moderate", "partial")):
+        return "mixed"
+    if v.startswith(("anec", "weak", "low", "opinion", "none", "assert")):
+        return "anecdote"
+    return None
+
+
+def load_evidence(analysis_dir):
+    """Return {slug: strength} from analysis/evidence*.json, tolerant of a few shapes."""
+    for name in ("evidence.json", "evidence_strength.json", "evidence-strength.json"):
+        d = load(os.path.join(analysis_dir, name))
+        if d is None:
+            continue
+        rows = d
+        if isinstance(d, dict):
+            rows = first(d, "records", "pieces", "items", "evidence")
+            if rows is None:
+                rows = [dict(v, slug=k) if isinstance(v, dict) else {"slug": k, "strength": v}
+                        for k, v in d.items() if k not in ("source", "built_at", "note", "notes", "scale")]
+        out = {}
+        for r in rows or []:
+            if not isinstance(r, dict):
+                continue
+            s = norm_strength(first(r, "strength", "evidence", "level", "rating", "score", "grade"))
+            if r.get("slug") and s:
+                out[r["slug"]] = s
+        if out:
+            return out
+    return {}
+
+
+def side_slugs(side):
+    if isinstance(side, list):
+        items = side
+    else:
+        items = first(side, "slugs", "pieces", "records", "authors", "who") or []
+    out = []
+    for i in items:
+        if isinstance(i, str):
+            out.append(i)
+        elif isinstance(i, dict) and first(i, "slug", "id"):
+            out.append(first(i, "slug", "id"))
+    return out
+
+
+def load_contradictions(analysis_dir):
+    d = load(os.path.join(analysis_dir, "contradictions.json"))
+    if d is None:
+        return []
+    rows = first(d, "contradictions", "items", "pairs") if isinstance(d, dict) else d
+    out = []
+    for i, c in enumerate(rows or []):
+        if not isinstance(c, dict):
+            continue
+        sides = c.get("sides")
+        a = first(c, "a", "side_a", "for", "left")
+        b = first(c, "b", "side_b", "against", "right")
+        if (a is None or b is None) and isinstance(sides, list) and len(sides) >= 2:
+            a, b = sides[0], sides[1]
+        if a is None or b is None:
+            continue
+        pos = lambda s: (first(s, "position", "claim", "label", "says", "summary") if isinstance(s, dict) else None) or ""
+        out.append({"id": c.get("id") or "c%d" % i,
+                    "title": first(c, "title", "label", "topic", "name") or "Contradiction %d" % (i + 1),
+                    "why": first(c, "why", "explanation", "summary", "note") or "",
+                    "a": {"position": pos(a), "slugs": side_slugs(a)},
+                    "b": {"position": pos(b), "slugs": side_slugs(b)}})
+    return out
+
+
+def clip(s, n):
+    s = str(s or "")
+    return s if len(s) <= n else s[: n - 1].rstrip() + "…"
+
+
+def bar_path(x, y, w, h, r=4):
+    """A bar anchored at x with a rounded data end on the right."""
+    r = min(r, w, h / 2)
+    if w <= 0:
+        return ""
+    return ("M%.1f,%.1f H%.1f Q%.1f,%.1f %.1f,%.1f V%.1f Q%.1f,%.1f %.1f,%.1f H%.1f Z"
+            % (x, y, x + w - r, x + w, y, x + w, y + r, y + h - r, x + w, y + h, x + w - r, y + h, x))
+
+
+def svg_doc(w, h, title, caption, body):
+    assert len(caption) <= 120, caption
+    uid = "pc-" + "".join(ch for ch in title.lower() if ch.isalnum())[:16]
+    return ('<svg xmlns="http://www.w3.org/2000/svg" class="pc" viewBox="0 0 %d %d" width="%d" height="%d" '
+            'role="img" aria-labelledby="{u}-t {u}-d"><title id="{u}-t">%s</title><desc id="{u}-d">%s</desc>'.replace("{u}", uid)
+            '<style>%s</style><rect class="bg" width="%d" height="%d" rx="8"/>'
+            '<text class="t" x="24" y="34" font-size="17" font-weight="600">%s</text>'
+            '<text class="t2" x="24" y="56" font-size="13">%s</text>%s</svg>\n'
+            % (w, h, w, h, escape(title), escape(caption), STYLE, w, h, escape(title), escape(caption), body))
+
+
+def hbar_chart(rows, title, caption, label_w=230):
+    """rows: [(label, value, tooltip)] one series, one axis."""
+    W, top, rh = 720, 92, 30
+    H = top + rh * len(rows) + 44
+    x0, x1 = 24 + label_w, W - 60
+    vmax = max([v for _, v, _ in rows] + [1])
+    step = 1 if vmax <= 8 else 2 if vmax <= 16 else 5 if vmax <= 40 else 10
+    body = []
+    t = 0
+    while t <= vmax:
+        x = x0 + (x1 - x0) * t / vmax
+        body.append('<line class="grid" x1="%.1f" x2="%.1f" y1="%d" y2="%d" stroke-width="1"/>' % (x, x, top - 8, H - 40))
+        body.append('<text class="t2" x="%.1f" y="%d" font-size="11" text-anchor="middle">%d</text>' % (x, H - 24, t))
+        t += step
+    body.append('<line class="base" x1="%d" x2="%d" y1="%d" y2="%d" stroke-width="1"/>' % (x0, x0, top - 8, H - 40))
+    for i, (label, v, tip) in enumerate(rows):
+        y = top + i * rh
+        w = (x1 - x0) * v / vmax
+        body.append('<text class="t" x="%d" y="%d" font-size="13" text-anchor="end">%s</text>'
+                    % (x0 - 10, y + 16, escape(clip(label, 34))))
+        body.append('<g><title>%s</title><rect x="%d" y="%d" width="%d" height="%d" fill="transparent"/>'
+                    '<path class="bar" d="%s"/></g>' % (escape(tip), x0, y, x1 - x0 + 50, rh, bar_path(x0, y + 6, w, rh - 12)))
+        body.append('<text class="t" x="%.1f" y="%d" font-size="12">%d</text>' % (x0 + w + 6, y + 16, v))
+    return svg_doc(W, H, title, caption, "".join(body))
+
+
+def chart_themes(records):
+    counts = {k: 0 for k, _ in THEMES}
+    for r in records:
+        for t in r.get("themes") or []:
+            if t in counts:
+                counts[t] += 1
+    rows = [(THEME_LABEL[k], counts[k], "%s: %d pieces" % (THEME_LABEL[k], counts[k])) for k, _ in THEMES]
+    return hbar_chart(rows, "Pieces per theme",
+                      "Count of the %d pieces mapped; a piece can sit in more than one theme." % len(records))
+
+
+def chart_organisations(records):
+    seen = {}
+    for r in records:
+        names = {(e.get("name") or "").strip() for e in r.get("entities") or [] if e.get("kind") == "organisation"}
+        for n in names:
+            if n:
+                seen.setdefault(n.lower(), [n, set()])[1].add(r.get("slug"))
+    rows = sorted(((v[0], len(v[1])) for v in seen.values() if len(v[1]) >= 2), key=lambda x: (-x[1], x[0].lower()))
+    if not rows:
+        return None
+    rows = rows[:25]
+    return hbar_chart([(n, c, "%s: named in %d pieces" % (n, c)) for n, c in rows],
+                      "Organisations named by two or more pieces",
+                      "Pieces that name each organisation; up to 25 shown.")
+
+
+def chart_evidence(records, ev):
+    if not ev:
+        return None
+    W, top, rh, label_w = 720, 116, 30, 230
+    x0, x1 = 24 + label_w, W - 60
+    data = []
+    for k, label in THEMES:
+        c = {s: 0 for s, _ in STRENGTHS}
+        for r in records:
+            if k in (r.get("themes") or []) and ev.get(r.get("slug")):
+                c[ev[r["slug"]]] += 1
+        data.append((label, c))
+    vmax = max([sum(c.values()) for _, c in data] + [1])
+    H = top + rh * len(data) + 44
+    body = []
+    lx = 24
+    for s, lab in STRENGTHS:  # legend above the plot
+        body.append('<rect class="o-%s" x="%d" y="72" width="12" height="12" rx="2"/>'
+                    '<text class="t2" x="%d" y="82" font-size="12">%s</text>' % (s, lx, lx + 18, lab))
+        lx += 18 + len(lab) * 7 + 22
+    step = 1 if vmax <= 8 else 2 if vmax <= 16 else 5 if vmax <= 40 else 10
+    t = 0
+    while t <= vmax:
+        x = x0 + (x1 - x0) * t / vmax
+        body.append('<line class="grid" x1="%.1f" x2="%.1f" y1="%d" y2="%d"/>' % (x, x, top - 8, H - 40))
+        body.append('<text class="t2" x="%.1f" y="%d" font-size="11" text-anchor="middle">%d</text>' % (x, H - 24, t))
+        t += step
+    body.append('<line class="base" x1="%d" x2="%d" y1="%d" y2="%d"/>' % (x0, x0, top - 8, H - 40))
+    for i, (label, c) in enumerate(data):
+        y = top + i * rh
+        body.append('<text class="t" x="%d" y="%d" font-size="13" text-anchor="end">%s</text>' % (x0 - 10, y + 16, escape(label)))
+        x = x0
+        segs = [(s, c[s]) for s, _ in STRENGTHS if c[s]]
+        for j, (s, v) in enumerate(segs):
+            w = (x1 - x0) * v / vmax
+            d = bar_path(x, y + 6, w, rh - 12) if j == len(segs) - 1 else \
+                "M%.1f,%d h%.1f v%d h%.1f Z" % (x, y + 6, w, rh - 12, -w)
+            body.append('<g><title>%s, %s: %d</title><path class="o-%s" d="%s"/></g>'
+                        % (escape(label), dict(STRENGTHS)[s].lower(), v, s, d))
+            if j:  # 2px surface gap between segments
+                body.append('<line class="gap" x1="%.1f" x2="%.1f" y1="%d" y2="%d" stroke-width="2"/>' % (x, x, y + 6, y + rh - 6))
+            x += w
+        total = sum(c.values())
+        body.append('<text class="t" x="%.1f" y="%d" font-size="12">%d</text>' % (x + 6, y + 16, total))
+    return svg_doc(W, H, "Evidence strength by theme", "Pieces in each theme by what their case rests on, as rated in the analysis.", "".join(body))
+
+
+def chart_contradictions(records, cons):
+    if not cons:
+        return None
+    by_slug = {r.get("slug"): r for r in records}
+    name = lambda s: ((by_slug.get(s) or {}).get("author") or {}).get("name") or s
+    W = 720
+    cx = W / 2
+    y = 92
+    body = []
+    for c in cons:
+        a = [name(s) for s in c["a"]["slugs"]]
+        b = [name(s) for s in c["b"]["slugs"]]
+        n = max(len(a), len(b), 1)
+        h = 40 + 20 * n
+        body.append('<line class="grid" x1="24" x2="%d" y1="%d" y2="%d"/>' % (W - 24, y, y))
+        body.append('<text class="t" x="%.1f" y="%d" font-size="13" font-weight="600" text-anchor="middle">%s</text>'
+                    % (cx, y + 20, escape(clip(c["title"], 70))))
+        body.append('<text class="t2" x="24" y="%d" font-size="11">%s</text>' % (y + 20, escape(clip(c["a"]["position"], 34))))
+        body.append('<text class="t2" x="%d" y="%d" font-size="11" text-anchor="end">%s</text>'
+                    % (W - 24, y + 20, escape(clip(c["b"]["position"], 34))))
+        my = y + 26 + 10 * n
+        for side, names, cls, x_text, x_dot, anchor in (("a", a, "a", 40, 200, "start"), ("b", b, "b", W - 40, W - 200, "end")):
+            for i, nm in enumerate(names):
+                yy = y + 40 + 20 * i
+                body.append('<path class="l%s" d="M%d,%d C%.1f,%d %.1f,%.1f %.1f,%.1f" fill="none" stroke-width="2" opacity=".55"/>'
+                            % (cls, x_dot, yy - 4, (x_dot + cx) / 2, yy - 4, (x_dot + cx) / 2, my, cx + (-14 if side == "a" else 14), my))
+                body.append('<g><title>%s: %s</title><circle class="s%s" cx="%d" cy="%d" r="5"/></g>'
+                            % (escape(nm), escape(c[side]["position"]), cls, x_dot, yy - 4))
+                body.append('<text class="t" x="%d" y="%d" font-size="12" text-anchor="%s">%s</text>'
+                            % (x_text if side == "a" else x_text, yy, anchor, escape(clip(nm, 22))))
+        body.append('<text class="t2" x="%.1f" y="%.1f" font-size="12" text-anchor="middle">vs</text>' % (cx, my + 4))
+        y += h + 8
+    H = y + 40
+    body.append('<circle class="sa" cx="30" cy="%d" r="5"/><text class="t2" x="40" y="%d" font-size="12">One side</text>' % (H - 24, H - 20))
+    body.append('<circle class="sb" cx="130" cy="%d" r="5"/><text class="t2" x="140" y="%d" font-size="12">The other side</text>' % (H - 24, H - 20))
+    return svg_doc(W, H, "The contradictions", "Who says the opposite of whom; authors as named on Nieman Lab.", "".join(body))
+
+
+def main(argv=None):
+    here = os.path.dirname(os.path.abspath(__file__))
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--cell", default=os.path.dirname(here), help="the cell folder (default: parent of tools/)")
+    ap.add_argument("--out", default=None, help="output folder (default: <cell>/visuals/charts)")
+    a = ap.parse_args(argv)
+    out = a.out or os.path.join(a.cell, "visuals", "charts")
+    corpus = load(os.path.join(a.cell, "corpus", "corpus.json"))
+    if not corpus or not corpus.get("records"):
+        print("charts: skipped, no corpus/corpus.json yet")
+        return 0
+    records = corpus["records"]
+    analysis = os.path.join(a.cell, "analysis")
+    charts = {
+        "themes.svg": chart_themes(records),
+        "organisations.svg": chart_organisations(records),
+        "evidence.svg": chart_evidence(records, load_evidence(analysis)),
+        "contradictions.svg": chart_contradictions(records, load_contradictions(analysis)),
+    }
+    os.makedirs(out, exist_ok=True)
+    for name, svg in charts.items():
+        if svg is None:
+            print("charts: %-20s skipped (input missing)" % name)
+            continue
+        with open(os.path.join(out, name), "w", encoding="utf-8") as f:
+            f.write(svg)
+        print("charts: %-20s %6d bytes" % (name, len(svg.encode())))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

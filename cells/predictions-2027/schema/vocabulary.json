@@ -1,0 +1,196 @@
+{
+  "title": "Predictions 2027 graph vocabulary",
+  "version": "1.0.0",
+  "namespace": "https://promptugal.news/ns/pred#",
+  "prefix": "pred",
+  "id_base": "https://promptugal.news/id/pred/",
+  "graph_kinds": ["prediction", "author", "corpus"],
+  "statuses": ["unverified-digest", "read", "fact-checked"],
+  "node_kinds": {
+    "claim": {
+      "class": "Claim",
+      "label": "claim",
+      "comment": "An argument a piece makes; in a prediction graph, the thesis in our paraphrase.",
+      "see_also": ["https://schema.org/Claim"],
+      "from_brief": true
+    },
+    "evidence": {
+      "class": "Evidence",
+      "label": "evidence",
+      "comment": "One number and its source. The label is the value as written; the summary says what it measures and who it comes from.",
+      "see_also": ["http://www.w3.org/ns/prov#Entity"],
+      "from_brief": true
+    },
+    "organisation": {
+      "class": "Organisation",
+      "label": "organisation",
+      "comment": "An organisation named in a piece, or the author's organisation as stated on the page.",
+      "see_also": ["https://schema.org/Organization", "http://www.w3.org/ns/prov#Agent"],
+      "from_brief": true
+    },
+    "product": {
+      "class": "Product",
+      "label": "product",
+      "comment": "A product or service named in a piece.",
+      "see_also": ["https://schema.org/Product"],
+      "from_brief": true
+    },
+    "person": {
+      "class": "Person",
+      "label": "person",
+      "comment": "The author of a piece, from the public bio on the page. No other people are modelled.",
+      "see_also": ["https://schema.org/Person", "http://www.w3.org/ns/prov#Person"],
+      "from_brief": true
+    },
+    "prediction": {
+      "class": "Prediction",
+      "label": "prediction",
+      "comment": "A forecast a piece makes about 2027 or later, in our paraphrase. The summary says whether it is checkable and by when.",
+      "see_also": ["https://schema.org/Claim"],
+      "from_brief": true
+    },
+    "recommendation": {
+      "class": "Recommendation",
+      "label": "recommendation",
+      "comment": "Something a piece says newsrooms or others should do, in our paraphrase.",
+      "see_also": [],
+      "from_brief": true
+    },
+    "theme": {
+      "class": "Theme",
+      "label": "theme",
+      "comment": "One of the cell's seven themes; used in the corpus graph.",
+      "see_also": ["http://www.w3.org/2004/02/skos/core#Concept", "https://schema.org/DefinedTerm"],
+      "from_brief": false,
+      "why": "The corpus graph is asked to show themes."
+    },
+    "piece": {
+      "class": "Piece",
+      "label": "piece",
+      "comment": "One Nieman Lab Predictions 2027 piece; its IRI is a fragment of the article URL.",
+      "see_also": ["https://schema.org/OpinionNewsArticle", "http://www.w3.org/ns/prov#Entity"],
+      "from_brief": false,
+      "why": "The corpus graph links pieces to each other and to themes, so the piece needs to be a node."
+    }
+  },
+  "edge_types": {
+    "supports": {
+      "property": "supports",
+      "label": "supports",
+      "comment": "The source gives a reason to believe the target. Between pieces or authors: they agree.",
+      "see_also": [],
+      "from_brief": true,
+      "allowed": [
+        ["evidence", "claim"], ["evidence", "prediction"], ["evidence", "recommendation"],
+        ["claim", "prediction"], ["claim", "claim"], ["claim", "recommendation"],
+        ["piece", "piece"], ["person", "person"]
+      ]
+    },
+    "cites": {
+      "property": "cites",
+      "label": "cites",
+      "comment": "The source names the target organisation or product, or takes a figure from it.",
+      "see_also": ["https://schema.org/citation"],
+      "from_brief": true,
+      "allowed": [
+        ["claim", "organisation"], ["claim", "product"],
+        ["prediction", "organisation"], ["prediction", "product"],
+        ["recommendation", "organisation"], ["recommendation", "product"],
+        ["evidence", "organisation"], ["evidence", "product"],
+        ["piece", "organisation"], ["piece", "product"]
+      ]
+    },
+    "contradicts": {
+      "property": "contradicts",
+      "label": "contradicts",
+      "comment": "The source says the opposite of the target. Between pieces or authors: they disagree.",
+      "see_also": [],
+      "from_brief": true,
+      "allowed": [
+        ["claim", "claim"], ["prediction", "prediction"], ["claim", "prediction"], ["prediction", "claim"],
+        ["evidence", "claim"], ["evidence", "prediction"],
+        ["piece", "piece"], ["person", "person"]
+      ]
+    },
+    "extends": {
+      "property": "extends",
+      "label": "extends",
+      "comment": "The source builds on the target and goes further.",
+      "see_also": ["https://schema.org/isBasedOn"],
+      "from_brief": true,
+      "allowed": [
+        ["claim", "claim"], ["prediction", "prediction"], ["prediction", "claim"], ["recommendation", "recommendation"],
+        ["piece", "piece"], ["person", "person"]
+      ]
+    },
+    "depends-on": {
+      "property": "depends-on",
+      "label": "depends on",
+      "comment": "The source only holds if the target holds.",
+      "see_also": ["http://www.w3.org/ns/prov#wasInfluencedBy"],
+      "from_brief": true,
+      "allowed": [
+        ["prediction", "claim"], ["prediction", "prediction"], ["prediction", "organisation"], ["prediction", "product"],
+        ["recommendation", "claim"], ["recommendation", "prediction"], ["claim", "claim"]
+      ]
+    },
+    "answers": {
+      "property": "answers",
+      "label": "answers",
+      "comment": "The source is a response to the problem the target describes.",
+      "see_also": [],
+      "from_brief": true,
+      "allowed": [
+        ["recommendation", "claim"], ["recommendation", "prediction"], ["claim", "claim"], ["piece", "piece"]
+      ]
+    },
+    "example-of": {
+      "property": "example-of",
+      "label": "example of",
+      "comment": "The source is an instance of the target: an illustrative figure for a claim, or a piece of a theme.",
+      "see_also": [],
+      "from_brief": true,
+      "allowed": [
+        ["evidence", "claim"], ["evidence", "prediction"],
+        ["organisation", "claim"], ["product", "claim"],
+        ["piece", "theme"]
+      ]
+    },
+    "authored-by": {
+      "property": "authored-by",
+      "label": "authored by",
+      "comment": "The piece was written by the person.",
+      "see_also": ["https://schema.org/author", "http://www.w3.org/ns/prov#wasAttributedTo"],
+      "from_brief": false,
+      "why": "The person node is the author only; without this edge nothing says whose piece it is.",
+      "allowed": [["piece", "person"]]
+    },
+    "affiliated-with": {
+      "property": "affiliated-with",
+      "label": "affiliated with",
+      "comment": "The person works for, or is stated on the page as part of, the organisation.",
+      "see_also": ["https://schema.org/affiliation", "http://www.w3.org/ns/prov#actedOnBehalfOf"],
+      "from_brief": false,
+      "why": "The author graph must show the author's organisation and its stake; cites or supports would misstate that link.",
+      "allowed": [["person", "organisation"]]
+    },
+    "states": {
+      "property": "states",
+      "label": "states",
+      "comment": "The piece makes this claim, prediction or recommendation.",
+      "see_also": ["http://www.w3.org/ns/prov#wasDerivedFrom"],
+      "from_brief": false,
+      "why": "Links a piece to what it says, so claims, predictions and evidence can be grouped by piece, author and theme.",
+      "allowed": [["piece", "claim"], ["piece", "prediction"], ["piece", "recommendation"]]
+    }
+  },
+  "themes": {
+    "ai-must-pay": {"label": "AI must pay", "summary": "AI companies should pay for, license or stop taking journalism."},
+    "agents-as-readers": {"label": "Agents as readers", "summary": "Software agents become a reading audience and a distribution channel."},
+    "builders-and-open-models": {"label": "Builders and open models", "summary": "Newsrooms build their own tools, often on open models."},
+    "provenance-and-proof-of-human": {"label": "Provenance and proof of human", "summary": "Showing where content comes from and that people made it."},
+    "sceptics-and-offline": {"label": "Sceptics and going offline", "summary": "Doubts about AI and platforms, and a turn to offline and in-person work."},
+    "business-models": {"label": "Business models", "summary": "How journalism is paid for: subscriptions, philanthropy, partnerships, creators."},
+    "the-rest": {"label": "The rest", "summary": "Pieces outside the six main themes."}
+  }
+}
