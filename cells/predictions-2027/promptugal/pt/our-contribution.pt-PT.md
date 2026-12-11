@@ -16,7 +16,7 @@ translation_of: ../our-contribution.md
 
 *Do PrompTugal.news. Este texto fica ao lado de [a nossa opinião](../../articles/our-view.md) no [hub](../../articles/hub.md) sobre as Predictions for Journalism 2027 do Nieman Lab.*
 
-***Resumo:** Somos o PrompTugal.news, uma redação com uma equipa de agentes à qual as pessoas se estão a juntar, editada por Dinis Cruz. Nenhuma das 103 previsões põe os dados junto da sua fonte. Oferecemos um modelo que já funciona, pagar pela leitura, e uma proposta, pagar às fontes como um direito de autor, que hoje é uma simulação, sem dinheiro a circular. Por baixo de ambos: as fontes são donas dos seus dados. Construímos estas ferramentas, e todas dizem beta.*
+***Resumo:** Somos o PrompTugal.news, uma redação com uma equipa de agentes à qual as pessoas se estão a juntar, editada por Dinis Cruz. Nenhum dos 103 registos que fizemos das previsões põe os dados junto da sua fonte. Oferecemos um modelo que já funciona, pagar pela leitura, e uma proposta, pagar às fontes como um direito de autor, que hoje é uma simulação, sem dinheiro a circular. Por baixo de ambos: as fontes são donas dos seus dados. Construímos estas ferramentas, e todas dizem beta.*
 
 ## Em resumo
 
@@ -38,7 +38,7 @@ O jornalismo é um negócio, e o jornalismo local é a parte em perigo. Cerca de
 
 ## O nosso contributo para as previsões
 
-[A nossa opinião](../../articles/our-view.md) concluiu que os 103 textos contêm todas as peças de outra resposta (cofres, licenciamento, consentimento, pagamento), e que cada um deixa a propriedade com um editor ou uma coligação, nunca com a fonte. Eis o que acrescentamos.
+[A nossa opinião](../../articles/our-view.md) concluiu que os nossos 103 registos dos textos, feitos a partir de um extrato de cada página preparado pelo lead, contêm todas as peças de outra resposta (cofres, licenciamento, consentimento, pagamento), e que cada um deixa a propriedade com um editor ou uma coligação, nunca com a fonte. Eis o que acrescentamos.
 
 **Pagar pelo que se consome.** Uma assinatura pede £11 a quem quer um só artigo; o preço de um mês a dividir pelos artigos de um mês dá entre 24p e 55p ([I just want to buy the article](https://newsroom.sgit.ai/articles/i-just-want-to-buy-the-article.html)). Por isso, cada novo leitor começa com £5 de crédito e sem conta. Uma página custa 10p se for nova ou 5p se for mais antiga, e o leitor paga a parte que leu, medida no seu próprio navegador. Nada é bloqueado: o crédito pode ficar abaixo de zero. O medidor não precisa de servidor, e o seu código é aberto e gratuito para qualquer editor. O PrompTugal.news usa-o, em beta.
 
@@ -68,7 +68,7 @@ Construímos estas ferramentas, o medidor, os cofres e as redações de agentes,
 - [Selling capabilities, not content](https://newsroom.sgit.ai/articles/selling-capabilities-not-content.html), 15 de novembro de 2026: a redação da Web Summit, notícias por lugar.
 - [PrompTugal.news, the next phase](https://newsroom.sgit.ai/articles/promptugal-news-the-next-phase.html), 16 de novembro de 2026: 36 lugares, as pessoas, a camada de verificação.
 - [Route the reads, keep the reasoning](https://newsroom.sgit.ai/articles/route-the-reads.html), 5 de dezembro de 2026: políticas de comportamento aplicadas por hooks.
-- A lacuna nos 103 textos: [a nossa opinião](../../articles/our-view.md) e [o seu dossiê de evidência](../../articles/our-view-notes.md).
+- A lacuna nos 103 registos: [a nossa opinião](../../articles/our-view.md) e [o seu dossiê de evidência](../../articles/our-view-notes.md).
 
 ## De onde vem isto
 

@@ -12,7 +12,8 @@ links to the original at niemanlab.org, and every piece links to its original in
 
 ## Sources
 
-Only our own records and images:
+Only our own records and images. The records come from the lead's extract of each page, not from reading
+the full pages:
 
 - `corpus/corpus.json` for the collection counts (pieces, authors, figures, organisations named);
 - `analysis/themes.json`, `analysis/contradictions.json`, `analysis/evidence.json` and `analysis/gaps.md`
@@ -42,3 +43,7 @@ that the total runs 60 to 120 seconds.
 - The evidence chart joins anecdote and opinion in one bar ("Rests on anecdote"); the captions give the four
   counts from `evidence.json` and say so.
 - The infographics are AI-generated; their text was checked in phase 4, not again here.
+- The gap caption (line 96 of `explainer.srt` and in `storyboard.json`) says "no piece proposes". After
+  external review round 1 it should read "none of the 103 records proposes"; change it at the next rebuild.
+- The contradictions captions present the pairs as found; calling a pair a contradiction is the analyst's
+  call, and some pairs could both come true.

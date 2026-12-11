@@ -1,7 +1,7 @@
 # Analysis (phase 3)
 
 predictions.analyst, cell `cl-1.newsroom.predictions-2027`. Source: our records only
-(`corpus/corpus.json`), never the article pages and never memory. Nieman Lab's text stays theirs: no new
+(`corpus/corpus.json`), made from the lead's extract of each page; never the full article pages and never memory. Nieman Lab's text stays theirs: no new
 quotes here; every list links to the original.
 
 ## Files
@@ -16,7 +16,7 @@ quotes here; every list links to the original.
 | `evidence.json` | strength per piece (data, mixed, anecdote, opinion) with a note; summary by strength and by theme | build.py |
 | `stakes.json` | where the author's stated organisation gains if the prediction comes true | build.py from judgement |
 | `checkable.json`, `checkable.md` | every checkable prediction, with how to check, to score in December 2027 | build.py |
-| `gaps.md` | what none of them say, including our view | hand |
+| `gaps.md` | what none of the 103 records say, including our view | hand |
 
 Run `python3 analysis/build.py` from the cell folder after any corpus or judgement change. Add
 `--strict` to fail on warnings.
@@ -31,10 +31,14 @@ Run `python3 analysis/build.py` from the cell folder after any corpus or judgeme
   labelled "Provenance, trust and proof of human" so trust pieces belong there.
 - **Relations.** Supports means two pieces argue the same point; extends means one builds on or narrows
   the other; contradicts means they expect or recommend opposite things. Each edge carries one neutral
-  sentence. Only edges visible in both records were drawn.
+  sentence. Contradicts is the analyst's call, and some pairs could both come true: Pachal (bots as
+  customers) and Belton (owned networks) sit on opposite sides of the platforms contradiction
+  (`pay-vs-block-and-build` in `contradictions.json`), yet one publisher could charge AI bots and build
+  its own network. Only edges visible in both records were drawn.
 - **Contradictions.** The brief's four, plus five found in the records (agents in 2027 or not; show the
   person or the process; serve or provoke the audience; nonprofit or for-profit local news; podcast
-  video). Positions are paraphrased from the records.
+  video). Positions are paraphrased from the records; which pairs count as contradictions is the
+  analyst's judgement, not a test.
 - **Evidence.** Start from the record's `evidence_strength`. A piece citing a named study or report is at
   least mixed; "data" needs named figures under the prediction. Corrections carry a note. `build.py`
   flags any opinion or anecdote piece with a named source that has no judgement yet.
@@ -64,7 +68,7 @@ records added at 28892c9f32f). Havens and Kolawole's checkable predictions are i
 
 - The collection was due to grow until 17 December; new records get themes, stakes and evidence from the
   record until judged, and `build.py` lists them as pending.
-- Quotes and figures still carry `quote_status: as-extracted`; the fact-checker's pass may change
-  evidence notes.
+- Quotes and figures still carry `quote_status: as-extracted`; the fact-check (the cell's own assessment,
+  an agent checking records against the lead's extracts, not an independent review) may change evidence notes.
 - Gaps are "not in our records"; confirm against the extracts before an article states them.
 - `checkable.json` has an empty `result` per item, to fill in December 2027.

@@ -74,7 +74,7 @@ Evidence strength across the eight, by our analysis: one rests on data (Pachal),
 
 ## What this does not claim
 
-- **The summaries come from extracts of the pages,** paraphrased into our records. We quote none of the pieces here; their words are paraphrased.
+- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages; we paraphrased them into our records. We quote none of the pieces here; their words are paraphrased.
 - **The Pew, TollBit and Reporters Without Borders figures are as cited by the authors** and await page confirmation.
 - **Stakes come from stated roles only,** not motive.
 - **The services named here are beta,** ours included: the vault, sgit and SG/Send.

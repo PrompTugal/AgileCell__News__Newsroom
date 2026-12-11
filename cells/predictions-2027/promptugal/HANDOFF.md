@@ -14,10 +14,10 @@ contradictions, the seven themes, and last the two pt-PT drafts.
 
 | Order | id | Kind | What it is |
 | --- | --- | --- | --- |
-| 1 | pred27-our-view | opinion, author PrompTugal | Our view: every part of a different answer is in the 103 pieces; none puts the data with its source. The lead's argument and wording, kept except where the rules required a change. States our stake. |
+| 1 | pred27-our-view | opinion, author PrompTugal | Our view: every part of a different answer is in the 103 pieces; none of the 103 records puts the data with its source. The lead's argument and wording, kept except where the rules required a change. States our stake. |
 | 2 | pred27-our-contribution | opinion, author PrompTugal | Pay by the read (monetised page by page), pay the sources (proposed, simulated), sources own their data. With Dinis's answers as editor (below). |
 | 3 | pred27-hub | news | The way in: 103 pieces, seven themes, nine contradictions, evidence strength, who gains, 16 checkable predictions, the vault. Connects to every other entry. |
-| 4 | pred27-the-contradictions | news | Nine places where the pieces disagree, both sides named. |
+| 4 | pred27-the-contradictions | news | Nine places where the pieces disagree, both sides named. Contradicts is the analyst's call; some pairs could both come true. |
 | 5 | pred27-ai-must-pay | news | 8 pieces: getting value back from Google and AI firms. Key figure 40% (Aggarwal). |
 | 6 | pred27-agents-as-readers | news | 11 pieces: bots and personal agents as the reader. Key figure 25% (Verma). |
 | 7 | pred27-builders-and-open-models | news | 15 pieces: building tools, open models in-house, archives. Key figure 10 times (Rinehart). |
@@ -62,7 +62,7 @@ in person on 11 December 2026, as PrompTugal's editor, and the article now state
 
 Plus a new editorial rule, in the article where it discusses pay by the read: **we choose page by page what we
 monetise, and anything a source says cannot be monetised is not.** A source's no-monetise is always respected. The
-royalty model stays proposed, not in place (a simulation, no money moves). 897 prose words; `articles/check.py` passes.
+royalty model stays proposed, not in place (a simulation, no money moves). 913 prose words; `articles/check.py` passes.
 
 ## pt-PT drafts
 
@@ -82,7 +82,10 @@ including this package; until then, Dinis's answers above stand.
 
 ## Checks done
 
-- **Cell fact-check:** 0 high issues across the 103 records, against the lead's extracts (`factcheck/report.md`).
+- **Cell fact-check (the cell's own assessment, not an independent review):** an agent checked the 103 records against
+  the lead's extracts, not the pages, and found 0 high issues (`factcheck/report.md`).
+- **Source of the work:** extracts of each page, made by the lead; the cell did not read the full pages.
+- **Recount:** every headline number has a file and a one-line command in the vault's `RECOUNT.md`.
 - **Quotes removed for the site:** every direct quote and quoted phrase in the lead's drafts is paraphrased (the
   exact edits are in `edits.json`), and repository paths are replaced with words.
 - **Site validator passes** (`node promptugal/check.mjs`, which imports `checkStories` and `fromArticles` from the

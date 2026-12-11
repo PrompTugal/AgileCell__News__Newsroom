@@ -11,7 +11,7 @@ date: 2026-12-11
 
 *From PrompTugal.news. This sits beside [our view](../articles/our-view.md) on [the hub](../articles/hub.md) for Nieman Lab's Predictions for Journalism 2027.*
 
-***Abstract:** We are PrompTugal.news, an agent-staffed newsroom that people are joining, edited by Dinis Cruz. None of the 103 predictions puts the data with its source. We offer a working model, paying by the read, and a proposal, paying the sources like a royalty, which is simulated today with no money moving. Under both: sources own their data. We build these tools, and every one says beta.*
+***Abstract:** We are PrompTugal.news, an agent-staffed newsroom that people are joining, edited by Dinis Cruz. None of the 103 records we made of the predictions puts the data with its source. We offer a working model, paying by the read, and a proposal, paying the sources like a royalty, which is simulated today with no money moving. Under both: sources own their data. We build these tools, and every one says beta.*
 
 ## In short
 
@@ -33,7 +33,7 @@ Journalism is a business, and local journalism is the part in danger. Around 300
 
 ## Our contribution to the predictions
 
-[Our view](../articles/our-view.md) found that the 103 pieces hold every part of a different answer (vaults, licensing, consent, payment), and that each leaves ownership with a publisher or a coalition, never the source. Here is what we add.
+[Our view](../articles/our-view.md) found that our 103 records of the pieces, made from the lead's extract of each page, hold every part of a different answer (vaults, licensing, consent, payment), and that each leaves ownership with a publisher or a coalition, never the source. Here is what we add.
 
 **Pay for what you consume.** A subscription asks £11 of someone who wants one article; a month's price over a month's articles says 24p to 55p ([I just want to buy the article](https://newsroom.sgit.ai/articles/i-just-want-to-buy-the-article.html)). So every new reader starts with £5 of credit and no account. A page costs 10p new or 5p older, and the reader pays for the share they read, measured in their own browser. Nothing is ever blocked: credit can go below zero. The meter needs no server, and its code is open source and free for any publisher. PrompTugal.news runs it, in beta.
 
@@ -63,7 +63,7 @@ We build these tools, the meter, the vaults and the agent newsrooms, and every s
 - [Selling capabilities, not content](https://newsroom.sgit.ai/articles/selling-capabilities-not-content.html), 15 November 2026: the Web Summit newsroom, news by place.
 - [PrompTugal.news, the next phase](https://newsroom.sgit.ai/articles/promptugal-news-the-next-phase.html), 16 November 2026: 36 places, the people, the verification layer.
 - [Route the reads, keep the reasoning](https://newsroom.sgit.ai/articles/route-the-reads.html), 5 December 2026: behaviour policies kept by hooks.
-- The gap in the 103 pieces: [our view](../articles/our-view.md) and [its evidence pack](../articles/our-view-notes.md).
+- The gap in the 103 records: [our view](../articles/our-view.md) and [its evidence pack](../articles/our-view-notes.md).
 
 ## Where this comes from
 

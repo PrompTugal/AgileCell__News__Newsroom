@@ -67,7 +67,7 @@ Our evidence rating for the eleven: one data, three mixed, two anecdote, five op
 
 ## What this does not claim
 
-- **The summaries come from extracts of the pages,** paraphrased into our records. We quote none of the pieces here; their words are paraphrased.
+- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages; we paraphrased them into our records. We quote none of the pieces here; their words are paraphrased.
 - **The word agent is the authors',** used in different senses; we do not define it for them.
 - **Stakes come from stated roles only,** not motive.
 - **The services named here are beta,** ours included: the vault, sgit and SG/Send.

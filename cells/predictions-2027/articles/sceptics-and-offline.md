@@ -65,7 +65,7 @@ Our evidence rating for the fifteen: none data, three mixed, four anecdote, eigh
 
 ## What this does not claim
 
-- **The summaries come from extracts of the pages,** paraphrased into our records. Quotes are as extracted.
+- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages; we paraphrased them into our records. Quotes are as extracted.
 - **Scepticism about AI is the authors' position,** reported here, not ours.
 - **Stakes come from stated roles only,** not motive.
 - **The services named here are beta,** ours included: the vault, sgit and SG/Send.

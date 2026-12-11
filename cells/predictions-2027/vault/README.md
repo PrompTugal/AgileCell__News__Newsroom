@@ -3,7 +3,8 @@
 A beta service by PrompTugal. This encrypted sgit vault maps Nieman Lab's Predictions for Journalism 2027
 (<https://www.niemanlab.org/collection/predictions-2027/>): what each piece argues, the figures it rests on,
 who agrees and who says the opposite. Nieman Lab's text is theirs; every piece links to the original. The
-summaries, graphs and charts are ours, built by an agile cell of AI agents.
+summaries, graphs and charts are ours, built by an agile cell of AI agents from extracts of each page made
+by the cell's lead, not from reading the full pages.
 
 Open the vault and the app starts (`app.json`). Everything below is also readable as plain files.
 
@@ -19,7 +20,8 @@ Open the vault and the app starts (`app.json`). Everything below is also readabl
 | `data/graphs/prediction/<slug>.json` | One graph per piece: claims, evidence, organisations, products, the author, recommendations. |
 | `data/graphs/author/<author-id>.json` | One graph per author: what they predict, why, their evidence, who they agree or disagree with. |
 | `data/graphs/corpus.json` | The corpus graph: themes, shared organisations, agreement and contradiction between pieces. |
-| `data/rdf/...` | The same graphs as RDF/Turtle (`prediction/`, `author/`, `corpus.ttl`) and SPARQL examples. |
+| `data/rdf/...` | The same graphs as RDF/Turtle (`prediction/`, `author/`, `corpus.ttl`, and everything in one file, `all.ttl`) and SPARQL examples. |
+| `RECOUNT.md` | Each headline number, the file that holds it and a one-line command to recount it. |
 | `analysis/` | Themes, contradictions, evidence strength, stakes, gaps and checkable predictions. |
 | `visuals/infographics/<slug>.png` | One infographic per piece, from our paraphrase and the piece's own figures. |
 | `visuals/charts/*.svg` | Corpus charts: pieces per theme, evidence strength by theme, organisations named, the contradictions. |
@@ -29,7 +31,22 @@ Graph JSON shape: `{"id","kind":"prediction|author|corpus","title","source_url",
 ## Status of a record
 
 `verification.status` is one of `unverified-digest` (seeded from a first-pass digest; the app shows a banner
-saying so), `read` (built from the page) or `fact-checked` (quote and figures checked against the page).
+saying so), `extracted` (built from the lead's extract of the page; every record today) or `fact-checked`
+(quote and figures checked against the page; none yet). The cell's fact-check is its own assessment, an
+agent checking the records against the lead's extracts, not an independent review and not a check against
+the pages.
+
+## Contradictions are a judgement
+
+A pair marked contradicts (in `analysis/relations.json` and `analysis/contradictions.json`) is the analyst's
+call that two records expect or recommend opposite things. Some pairs could both come true: Pachal (bots as
+customers) and Belton (owned networks) sit on opposite sides of the platforms contradiction, yet one
+publisher could charge AI bots and build its own network.
+
+## Recount
+
+`RECOUNT.md` lists every headline number with the file that holds it and a command that recounts it from a
+clone. The numbers are counts of our records, not of the Nieman Lab pages.
 
 ## Rules we keep
 

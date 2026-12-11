@@ -8,7 +8,7 @@ date: 2026-12-11
 
 # The contradictions: who in Nieman Lab's 2027 predictions says the opposite of whom, and why
 
-***Abstract:** Read one at a time, the 103 pieces in Nieman Lab's Predictions for Journalism 2027 sound confident. Read together, they disagree. We found nine contradictions: four the brief asked us to check, five that came out of the records. In our relations graph, 24 of the 110 edges between pieces are contradictions. In each case below, both sides start from the same facts and recommend different things. We report the positions, not a winner. Every claim is linked to the original.*
+***Abstract:** Taken one at a time, the 103 pieces in Nieman Lab's Predictions for Journalism 2027 sound confident in the lead's extracts. Taken together, they disagree. Our analyst marks nine contradictions: four the brief asked us to check, five that came out of the records. In our relations graph, 24 of the 110 edges between pieces are marked contradicts, and that label is the analyst's call. In each case below, both sides start from the same facts and recommend different things. We report the positions, not a winner. Every claim is linked to the original.*
 
 ## In short
 
@@ -75,8 +75,9 @@ This article uses no figures beyond our own counts: nine contradictions, and 110
 
 ## What this does not claim
 
-- **The summaries come from extracts of the pages,** paraphrased into our records. Quotes are as extracted.
-- **A contradiction here means the records expect or recommend opposite things.** Authors may agree on more than these summaries show, and none was asked.
+- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages; we paraphrased them into our records. Quotes are as extracted.
+- **A contradiction here means the records expect or recommend opposite things,** and calling a pair contradictory is the analyst's call. Authors may agree on more than these summaries show, and none was asked.
+- **Some pairs could both come true.** Pete Pachal's bots as customers and Danielle C. Belton's owned networks sit on opposite sides of the platforms contradiction, yet one publisher could charge AI bots and build its own network.
 - **We take no side.** The stakes noted are from stated roles only.
 - **The services named here are beta,** ours included: the vault, sgit and SG/Send.
 

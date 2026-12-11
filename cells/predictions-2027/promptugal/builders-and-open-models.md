@@ -68,7 +68,7 @@ Our evidence rating for the fifteen: none data, nine mixed, four anecdote, two o
 
 ## What this does not claim
 
-- **The summaries come from extracts of the pages,** paraphrased into our records. We quote none of the pieces here; their words are paraphrased.
+- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages; we paraphrased them into our records. We quote none of the pieces here; their words are paraphrased.
 - **Figures marked as the author's, unsourced, are the authors' own,** with no source linked from the page.
 - **Stakes come from stated roles only,** not motive.
 - **The services named here are beta,** ours included: the vault, sgit and SG/Send.

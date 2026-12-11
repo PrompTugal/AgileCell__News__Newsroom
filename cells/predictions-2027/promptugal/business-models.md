@@ -74,8 +74,8 @@ Our evidence rating for the 36: four data, eighteen mixed, seven anecdote, seven
 
 ## What this does not claim
 
-- **The summaries come from extracts of the pages,** paraphrased into our records. We quote none of the pieces here; their words are paraphrased.
-- **The Cityside survey and Audiencers review figures await page confirmation** in our fact-check; they are as cited by Knobel and White.
+- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages; we paraphrased them into our records. We quote none of the pieces here; their words are paraphrased.
+- **The Cityside survey and Audiencers review figures await page confirmation** in our fact-check, the cell's own assessment against the lead's extracts; they are as cited by Knobel and White.
 - **Stakes come from stated roles only,** not motive.
 - **The services named here are beta,** ours included: the vault, sgit and SG/Send.
 

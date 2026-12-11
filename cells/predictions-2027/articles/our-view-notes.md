@@ -12,9 +12,9 @@ date: 2026-12-11
 
 ## The gap
 
-No record proposes that the people and communities journalism draws on (sources, witnesses, contributors, readers) hold their own data in vaults and license it themselves. Every proposal about ownership, licensing or payment in the corpus sits with the publisher, the newsroom or a coalition of institutions. None sits with the individual source.
+None of the 103 records proposes that the people and communities journalism draws on (sources, witnesses, contributors, readers) hold their own data in vaults and license it themselves. Every proposal about ownership, licensing or payment in the corpus sits with the publisher, the newsroom or a coalition of institutions. None sits with the individual source.
 
-The parts are all present somewhere: portable vaults (Rinehart), owned archives (Lacey), licensing (Karolian, Pachal), consent with compensation (Meehan), consented contribution (Raina), individual builders (Restivo, Tordecilla). No piece joins them, and none moves ownership to the source.
+The parts are all present somewhere: portable vaults (Rinehart), owned archives (Lacey), licensing (Karolian, Pachal), consent with compensation (Meehan), consented contribution (Raina), individual builders (Restivo, Tordecilla). None of the 103 records joins them, and none moves ownership to the source.
 
 ## The pieces that come near it, in order
 
@@ -35,11 +35,11 @@ The parts are all present somewhere: portable vaults (Rinehart), owned archives 
 
 ## Neighbouring gaps (from `analysis/gaps.md`)
 
-- **Readers' privacy and their own data.** No record mentions privacy, encryption or readers controlling their data, though several recommend collecting audience contact details (for example [Sumi Aggarwal](https://www.niemanlab.org/2026/12/dear-google-can-we-talk/)).
-- **Paying or crediting sources.** Sources appear as networks to build ([Mallory Johns](https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/)), people to protect (Grut, [Phoebe Connelly](https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/)) or partners ([Garry Pierre-Pierre](https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/)); none proposes paying or licensing from them.
+- **Readers' privacy and their own data.** None of the 103 records mentions privacy, encryption or readers controlling their data, though several recommend collecting audience contact details (for example [Sumi Aggarwal](https://www.niemanlab.org/2026/12/dear-google-can-we-talk/)).
+- **Paying or crediting sources.** Sources appear as networks to build ([Mallory Johns](https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/)), people to protect (Grut, [Phoebe Connelly](https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/)) or partners ([Garry Pierre-Pierre](https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/)); none of the 103 records proposes paying or licensing from them.
 - **Member or community ownership.** Ownership talk is nonprofit against for-profit, investment and mergers.
-- **Open licences.** No record proposes Creative Commons or other open licensing as an answer to AI.
-- **Who verifies the verifiers.** Detection and authentication are proposed ([Sam Mintz](https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/), Raina, [Gretel Kahn](https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/)), but no record says who runs or audits them.
+- **Open licences.** None of the 103 records proposes Creative Commons or other open licensing as an answer to AI.
+- **Who verifies the verifiers.** Detection and authentication are proposed ([Sam Mintz](https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/), Raina, [Gretel Kahn](https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/)), but none of the 103 records says who runs or audits them.
 
 ## The counter-arguments the corpus offers
 
@@ -57,12 +57,12 @@ Our view should answer these, or at least name them.
 ## Notes for the lead
 
 - **Our stake, stated as we state the authors':** PrompTugal builds vaults, sgit and SG/Send, all beta. We gain if sources hold their data in vaults. Say so in the piece.
-- **Tone:** the gap is an absence in 103 short pieces, not proof that nobody holds the view. Phrase it as: none of the 103 pieces we read proposes it.
-- **Use the parts:** a fair framing, in our reading, is that the corpus already contains every component, and that nobody joins them at the level of the source.
+- **Tone:** the gap is an absence in our 103 records, made from the lead's extracts of each page, not proof that the view is absent everywhere. Phrase it as: none of the 103 records proposes it.
+- **Use the parts:** a fair framing, in our reading, is that the corpus already contains every component, and that none of the 103 records joins them at the level of the source.
 - **Quotes:** if the article quotes any piece, use only the record's own quote, 20 words or fewer, one per piece, with the link.
 
 ## What these notes do not claim
 
-- The summaries come from extracts of the pages, paraphrased into our records; quotes are as extracted.
+- The summaries come from extracts of each page, made by the lead, not from reading the full pages; we paraphrased them into our records, and quotes are as extracted.
 - The gaps are gaps in our records and need checking against the extracts before an article states them.
 - The services named here are beta, ours included: the vault, sgit and SG/Send.

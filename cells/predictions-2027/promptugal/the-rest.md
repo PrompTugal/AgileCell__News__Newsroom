@@ -62,7 +62,7 @@ Our evidence rating for the twenty: two data (Anand, Workneh), seven mixed, four
 
 ## What this does not claim
 
-- **The summaries come from extracts of the pages,** paraphrased into our records. We quote none of the pieces here; their words are paraphrased.
+- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages; we paraphrased them into our records. We quote none of the pieces here; their words are paraphrased.
 - **The rest is our grouping,** not Nieman Lab's.
 - **Stakes come from stated roles only,** not motive.
 - **The services named here are beta,** ours included: the vault, sgit and SG/Send.

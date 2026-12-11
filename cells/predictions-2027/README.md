@@ -1,7 +1,8 @@
 # Predictions 2027 cell
 
 `cl-1.newsroom.predictions-2027@dinis`: maps Nieman Lab's Predictions for Journalism 2027
-(<https://www.niemanlab.org/collection/predictions-2027/>) into a corpus, semantic graphs, an analysis,
+(<https://www.niemanlab.org/collection/predictions-2027/>), from the lead's extract of each page rather than
+the full pages, into a corpus, semantic graphs, an analysis,
 visuals, a public-read vault, draft articles and a short explainer video.
 
 Brief: `admin/notes/2026-12-11__predictions-2027/brief.md` in `SGit-AI/SGit-AI__Website__Newsroom` (dev).
@@ -15,7 +16,7 @@ Brief: `admin/notes/2026-12-11__predictions-2027/brief.md` in `SGit-AI/SGit-AI__
 | `graphs/` | per prediction, per author and corpus graphs, JSON and Turtle, SPARQL examples |
 | `analysis/` | themes, contradictions, evidence strength, stakes, gaps, checkable predictions |
 | `visuals/` | infographics and corpus charts |
-| `vault/` | the vault app (`index.html`, `app.json`) and its data |
+| `vault/` | the vault app (`index.html`, `app.json`), its README and `RECOUNT.md` (how to recount each headline number) |
 | `articles/` | PrompTugal draft articles (not published from here) |
 | `video/` | the explainer |
 | `tools/` | the scripts that build and check all of the above |
@@ -27,5 +28,6 @@ Media (the 103 infographics, the video and its frames, the PrompTugal images) li
 ## Rules
 
 Nieman Lab's text is theirs: paraphrase, one or two quotes of 20 words or fewer per piece, always a link.
-Every number carries its source. The cell contacts nobody and posts nothing. No secrets, no write keys.
+Every number carries its source. The fact-check in `factcheck/` is the cell's own assessment against the
+lead's extracts, not an independent review; contradictions are the analyst's call. The cell contacts nobody and posts nothing. No secrets, no write keys.
 Status is in `now.md`.

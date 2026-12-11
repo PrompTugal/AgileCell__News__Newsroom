@@ -44,7 +44,7 @@ date: 2026-12-11
 
 ## Where they disagree
 
-Kahn and Sweeney against Lobdell and Holcomb on person or process; Angwin and Tracy L. Brown against Nelson, Mayer and Tristan Werkmeister on credentialing. Both are in [The contradictions](the-contradictions.md). No piece in our records says who would run or audit the detectors and authentication tools proposed.
+Kahn and Sweeney against Lobdell and Holcomb on person or process; Angwin and Tracy L. Brown against Nelson, Mayer and Tristan Werkmeister on credentialing. Both are in [The contradictions](the-contradictions.md). None of the 103 records says who would run or audit the detectors and authentication tools proposed.
 
 ## The evidence
 
@@ -66,9 +66,9 @@ Our evidence rating for the twenty-two: none data, nine mixed, six anecdote, sev
 
 ## What this does not claim
 
-- **The summaries come from extracts of the pages,** paraphrased into our records. Quotes are as extracted.
-- **Rudd's 99 out of 100 figure cites an unnamed study.** Our fact-check asks for page confirmation; read it on the linked piece.
-- **That no piece says who audits the detectors is a gap in our records,** not a claim about every page.
+- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages; we paraphrased them into our records. Quotes are as extracted.
+- **Rudd's 99 out of 100 figure cites an unnamed study.** Our fact-check, the cell's own assessment against the lead's extracts, asks for page confirmation; see the linked piece.
+- **That none of the 103 records says who audits the detectors is a gap in our records,** not a claim about every page.
 - **The services named here are beta,** ours included: the vault, sgit and SG/Send.
 
 ## Where this comes from

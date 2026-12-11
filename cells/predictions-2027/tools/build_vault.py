@@ -8,7 +8,7 @@ vault/index.html's FALLBACK placeholder, then runs the vault-app contract checks
   - the injected JSON has no raw newline and cannot close the script tag.
 
 Layout written:
-  index.html  app.json  README.md
+  index.html  app.json  README.md  RECOUNT.md (each headline number, its file and a recount command)
   data/corpus.json  data/records/<slug>.json
   data/graphs/{prediction,author}/<id>.json  data/graphs/corpus.json
   data/rdf/{prediction,author}/<id>.ttl  data/rdf/corpus.ttl  data/rdf/*.rq (SPARQL examples)
@@ -32,7 +32,7 @@ import sys
 import tempfile
 
 PLACEHOLDER = "const FALLBACK = /*__DATA__*/{};"
-MANAGED = ["index.html", "app.json", "README.md", "data", "analysis", "visuals", "articles", "video", "promptugal"]
+MANAGED = ["index.html", "app.json", "README.md", "RECOUNT.md", "data", "analysis", "visuals", "articles", "video", "promptugal"]
 
 
 def load(path):
@@ -172,7 +172,7 @@ def main(argv=None):
     ap.add_argument("out", help="vault working tree to write into (created if missing)")
     ap.add_argument("--cell", default=os.path.dirname(here), help="the cell folder (default: parent of tools/)")
     ap.add_argument("--app", default=os.path.join(os.path.dirname(here), "vault"),
-                    help="folder holding index.html, app.json and README.md (default: <tools>/../vault)")
+                    help="folder holding index.html, app.json, README.md and RECOUNT.md (default: <tools>/../vault)")
     ap.add_argument("--charts", action="store_true", help="run tools/charts.py first")
     ap.add_argument("--max-bundle-mb", type=float, default=4.0, help="cap for the inlined data copy")
     a = ap.parse_args(argv)
@@ -194,7 +194,7 @@ def main(argv=None):
             os.remove(p)
 
     written = []
-    for name in ("app.json", "README.md"):
+    for name in ("app.json", "README.md", "RECOUNT.md"):
         shutil.copy2(os.path.join(src_vault, name), os.path.join(out, name))
         written.append(os.path.join(out, name))
     d = os.path.join(out, "data")

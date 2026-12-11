@@ -114,6 +114,12 @@ def collect_refs(text, corpus, vault_url):
                 "name": f"{label} (SGit newsroom, beta)", "url": url, "published": DATE, "date_kind": "read",
                 "date_read": DATE, "use": "our_record", "rights": "our own record",
             })
+        elif not rec and url.startswith("https://sovereignweb-site.github.io/") and url not in own:
+            own.append(url)  # the cell's delivery site (F-0036), linked from the hub: our record
+            own_refs.append({
+                "name": "Predictions 2027 delivery site (beta)", "url": url, "published": DATE, "date_kind": "read",
+                "date_read": DATE, "use": "our_record", "rights": "our own record",
+            })
         elif not rec and url.startswith("http") and url not in (COLLECTION, vault_url) and url not in own:
             raise SystemExit(f"link outside the corpus: {url}")
     refs += own_refs
