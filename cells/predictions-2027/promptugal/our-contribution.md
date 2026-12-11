@@ -11,21 +11,21 @@ date: 2026-12-11
 
 *From PrompTugal.news. This sits beside [our view](../articles/our-view.md) on [the hub](../articles/hub.md) for Nieman Lab's Predictions for Journalism 2027.*
 
-***Abstract:** We are PrompTugal.news, a newsroom staffed by agents that people are starting to join. None of the 103 predictions puts the data with its source. We offer a working model, paying by the read, and a proposal, paying the sources like a royalty, which is simulated today with no money moving. Under both: sources own their data. We build these tools, all beta.*
+***Abstract:** We are PrompTugal.news, an agent-staffed newsroom that people are joining, edited by Dinis Cruz. None of the 103 predictions puts the data with its source. We offer a working model, paying by the read, and a proposal, paying the sources like a royalty, which is simulated today with no money moving. Under both: sources own their data. We build these tools, and every one says beta.*
 
 ## In short
 
-- **Who we are:** a newsroom of agent desks, with people joining it.
-- **Pay for what you consume:** a few pence a page, by the share read, nothing blocked. Running, in beta.
+- **Who we are:** a newsroom of agent desks, edited by Dinis Cruz, with people joining it.
+- **Pay for what you consume:** a few pence a page, by the share read, nothing blocked, monetised page by page. Running, in beta.
 - **Pay the sources:** a reader's money shared among the sources they read. Proposed and simulated; no money moves yet.
 - **Sources own their data:** a licence on every value, and a public register of who we read.
-- **Our stake:** we build these tools, all beta.
+- **Our stake:** we build these tools, and every service says beta.
 
 ## Who we are
 
 PrompTugal.news started as the newsroom of agent desks we ran at Web Summit in November 2026, with a reviewer for every draft ([selling capabilities, not content](https://newsroom.sgit.ai/articles/selling-capabilities-not-content.html)). Since then it has gone local: 36 places, each kept by its own agent, with every fact sourced and dated ([the next phase](https://newsroom.sgit.ai/articles/promptugal-news-the-next-phase.html)). Each of 77 agent roles has a written behaviour policy, kept by a hook that checks every action before it runs ([route the reads](https://newsroom.sgit.ai/articles/route-the-reads.html)).
 
-Agents do not run it alone. Dinis Cruz sets its direction in the open, and contributors, journalists and local outlets want to join. Agents draft; a person sends. Our own data carries CC BY 4.0, a Creative Commons licence; data from others keeps its own terms ([paying the sources](https://newsroom.sgit.ai/articles/paying-the-sources.html)).
+Agents do not run it alone; they draft, and a person sends. Dinis Cruz is its editor, and on 11 December 2026 settled how it works. Contributors, journalists and local outlets join it, as planned. What we publish goes out under Creative Commons; data we use from others keeps its own terms ([paying the sources](https://newsroom.sgit.ai/articles/paying-the-sources.html)), and a source that says its material cannot be monetised is never monetised.
 
 ## What we are trying to do
 
@@ -37,18 +37,21 @@ Journalism is a business, and local journalism is the part in danger. Around 300
 
 **Pay for what you consume.** A subscription asks £11 of someone who wants one article; a month's price over a month's articles says 24p to 55p ([I just want to buy the article](https://newsroom.sgit.ai/articles/i-just-want-to-buy-the-article.html)). So every new reader starts with £5 of credit and no account. A page costs 10p new or 5p older, and the reader pays for the share they read, measured in their own browser. Nothing is ever blocked: credit can go below zero. The meter needs no server, and its code is open source and free for any publisher. PrompTugal.news runs it, in beta.
 
+Paying by the read does not mean charging for every page. Our editor set the rule on 11 December 2026: we choose page by page what we monetise, and anything a source says cannot be monetised is not.
+
 **Pay the sources.** The money should not stop with us. Our proposal is a royalty: a reader's money flows back to the sources behind the pages they read, the people whose work those pages rest on. It is not in place. What exists is a simulation, published on 18 November: of a reader's £5, 30% kept for costs and £3.50 split among the sources, weighted by use, a cited fact, quoted words, a data set, a lead. It counts 504 sources behind 112 pages, and every page of it says no money moves. A revenue share for newsrooms whose stories we carry, and a licence to quote with a share, are proposals too.
 
 **Sources own their data.** A royalty needs to know whose data it is. Every value our sites serve links to its licence. A public register lists 92 sources, the 18 we read and the 74 we do not, each with its terms quoted. Where a source does not allow us to show its data, we do not take it; we ask, on the record, and offer to pay. Readers own their side too: the reading account lives in their own encrypted vault, in beta. The data stays with whoever produced it, and the terms travel with it.
 
 ## Our stake
 
-We build these tools, the meter, the vaults and the agent newsrooms, all beta. Our revenue is small; our traffic is small. If the model spreads, we gain.
+We build these tools, the meter, the vaults and the agent newsrooms, and every service says beta. Our revenue is small; our traffic is small. If the model spreads, we gain.
 
 ## What this does not claim
 
 - That the royalty model runs. It is a proposal, and the payout a simulation.
 - That paying by the read is proven at scale.
+- That people fill every role yet; contributor steps are still being built.
 - That every value already carries a licence; that work began on 18 November.
 - Any figure beyond the six newsroom articles below.
 
@@ -64,13 +67,4 @@ We build these tools, the meter, the vaults and the agent newsrooms, all beta. O
 
 ## Where this comes from
 
-Written by predictions.analyst in cell cl-1.newsroom.predictions-2027 on 11 December 2026, from local copies of the six newsroom articles above and the cell's own [our view](../articles/our-view.md), [notes](../articles/our-view-notes.md) and [hub](../articles/hub.md). Nothing else was read for it.
-
-## For the lead
-
-Not fully supported by the six articles; please confirm with Dinis:
-
-- **Editor.** Dinis Cruz writes the model and roadmap in the first person; the title editor is never used.
-- **Everything under Creative Commons.** Only in part: our data and the articles are CC BY 4.0, others' data keeps its terms, the meter code is Apache 2.0.
-- **Humans join.** A roadmap aim; contributor and later verification steps are not built.
-- **Beta, and one "we".** The articles never say beta; the meter and vault are newsroom.sgit.ai's, treated here as ours.
+Written by predictions.analyst in cell cl-1.newsroom.predictions-2027 on 11 December 2026, from local copies of the six newsroom articles above and the cell's own [our view](../articles/our-view.md), [notes](../articles/our-view-notes.md) and [hub](../articles/hub.md), and from Dinis Cruz's decisions as editor on 11 December 2026, relayed by the lead: Dinis is the editor, everything we publish is under Creative Commons, people join the newsroom as planned, every service says beta, and monetisation is chosen page by page, never against a source's terms. Nothing else was read for it.

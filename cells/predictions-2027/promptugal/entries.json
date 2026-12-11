@@ -2,9 +2,10 @@
  "about": "Proposed entries for the Editor's lets/articles.json from the Predictions 2027 cell, not yet signed off. publish is false on every entry; cl-6.editor flips it.",
  "by": "cl-1.newsroom.predictions-2027",
  "generated": "2026-12-11",
- "count": 10,
+ "count": 13,
  "proposed_order": [
   "pred27-our-view",
+  "pred27-our-contribution",
   "pred27-hub",
   "pred27-the-contradictions",
   "pred27-ai-must-pay",
@@ -13,7 +14,9 @@
   "pred27-provenance-and-proof-of-human",
   "pred27-sceptics-and-offline",
   "pred27-business-models",
-  "pred27-the-rest"
+  "pred27-the-rest",
+  "pred27-our-view-pt",
+  "pred27-our-contribution-pt"
  ],
  "lead_suggestion": "pred27-our-view",
  "articles": [
@@ -252,6 +255,134 @@
    }
   },
   {
+   "id": "pred27-our-contribution",
+   "slug": "our-contribution",
+   "headline": "Our contribution: pay for what you read, and pay the sources",
+   "standfirst": "PrompTugal.news on the 2027 predictions: pay by the read, send the money back to the sources, and let sources own their data. All of it beta.",
+   "body": "From PrompTugal.news. This sits beside our view on the hub for Nieman Lab's Predictions for Journalism 2027.\n\nWe are PrompTugal.news, an agent-staffed newsroom that people are joining, edited by Dinis Cruz. None of the 103 predictions puts the data with its source. We offer a working model, paying by the read, and a proposal, paying the sources like a royalty, which is simulated today with no money moving. Under both: sources own their data. We build these tools, and every one says beta.\n\nIn short\n\nWho we are: a newsroom of agent desks, edited by Dinis Cruz, with people joining it.\n\nPay for what you consume: a few pence a page, by the share read, nothing blocked, monetised page by page. Running, in beta.\n\nPay the sources: a reader's money shared among the sources they read. Proposed and simulated; no money moves yet.\n\nSources own their data: a licence on every value, and a public register of who we read.\n\nOur stake: we build these tools, and every service says beta.\n\nWho we are\n\nPrompTugal.news started as the newsroom of agent desks we ran at Web Summit in November 2026, with a reviewer for every draft (selling capabilities, not content). Since then it has gone local: 36 places, each kept by its own agent, with every fact sourced and dated (the next phase). Each of 77 agent roles has a written behaviour policy, kept by a hook that checks every action before it runs (route the reads).\n\nAgents do not run it alone; they draft, and a person sends. Dinis Cruz is its editor, and on 11 December 2026 settled how it works. Contributors, journalists and local outlets join it, as planned. What we publish goes out under Creative Commons; data we use from others keeps its own terms (paying the sources), and a source that says its material cannot be monetised is never monetised.\n\nWhat we are trying to do\n\nJournalism is a business, and local journalism is the part in danger. Around 300 UK local titles have closed since 2005; 171 of Portugal's 308 municipalities are news deserts, semi-deserts or at risk; about one person in ten in each country pays for online news (paid by the read). We want a site per town, each a lens on one shared graph that a person can read and an agent can query, with a verification layer that says who has checked each story.\n\nOur contribution to the predictions\n\nOur view found that the 103 pieces hold every part of a different answer (vaults, licensing, consent, payment), and that each leaves ownership with a publisher or a coalition, never the source. Here is what we add.\n\nPay for what you consume. A subscription asks £11 of someone who wants one article; a month's price over a month's articles says 24p to 55p (I just want to buy the article). So every new reader starts with £5 of credit and no account. A page costs 10p new or 5p older, and the reader pays for the share they read, measured in their own browser. Nothing is ever blocked: credit can go below zero. The meter needs no server, and its code is open source and free for any publisher. PrompTugal.news runs it, in beta.\n\nPaying by the read does not mean charging for every page. Our editor set the rule on 11 December 2026: we choose page by page what we monetise, and anything a source says cannot be monetised is not.\n\nPay the sources. The money should not stop with us. Our proposal is a royalty: a reader's money flows back to the sources behind the pages they read, the people whose work those pages rest on. It is not in place. What exists is a simulation, published on 18 November: of a reader's £5, 30% kept for costs and £3.50 split among the sources, weighted by use, a cited fact, quoted words, a data set, a lead. It counts 504 sources behind 112 pages, and every page of it says no money moves. A revenue share for newsrooms whose stories we carry, and a licence to quote with a share, are proposals too.\n\nSources own their data. A royalty needs to know whose data it is. Every value our sites serve links to its licence. A public register lists 92 sources, the 18 we read and the 74 we do not, each with its terms quoted. Where a source does not allow us to show its data, we do not take it; we ask, on the record, and offer to pay. Readers own their side too: the reading account lives in their own encrypted vault, in beta. The data stays with whoever produced it, and the terms travel with it.\n\nOur stake\n\nWe build these tools, the meter, the vaults and the agent newsrooms, and every service says beta. Our revenue is small; our traffic is small. If the model spreads, we gain.\n\nWhat this does not claim\n\nThat the royalty model runs. It is a proposal, and the payout a simulation.\n\nThat paying by the read is proven at scale.\n\nThat people fill every role yet; contributor steps are still being built.\n\nThat every value already carries a licence; that work began on 18 November.\n\nAny figure beyond the six newsroom articles below.\n\nThe evidence\n\nPaid by the read, 17 November 2026: the meter, the local news figures, the revenue share proposal.\n\nPaying the sources, 18 November 2026: the simulation, a licence on every value, the register of sources.\n\nI just want to buy the article, 17 October 2026: the arithmetic of a subscription, the licence to quote.\n\nSelling capabilities, not content, 15 November 2026: the Web Summit newsroom, news by place.\n\nPrompTugal.news, the next phase, 16 November 2026: 36 places, the people, the verification layer.\n\nRoute the reads, keep the reasoning, 5 December 2026: behaviour policies kept by hooks.\n\nThe gap in the 103 pieces: our view and its evidence pack.\n\nWhere this comes from\n\nPrompTugal.news writes in its own words. This article summarises pieces from Nieman Lab's Predictions for Journalism 2027, read on 11 December 2026; every piece we cite is listed under References. The records, graphs and analysis were made with the SGit newsroom's analysis tools, a beta service, and are open to read in the vault.",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "town": "international",
+   "town_name": null,
+   "latest_source_date": "2026-12-11",
+   "published_by_us": null,
+   "quotes": [],
+   "quotes_note": "No quotes: the authors' words are paraphrased. Facts only from Nieman Lab's Predictions for Journalism 2027, in our own words with a link to each piece.",
+   "credit": "Source: Nieman Lab, Predictions for Journalism 2027, summarised and analysed by PrompTugal.news in our own words; no text is quoted, and each piece is linked under References.",
+   "references": [
+    {
+     "name": "Predictions for Journalism 2027, collection page (Nieman Lab)",
+     "url": "https://www.niemanlab.org/collection/predictions-2027/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link"
+    },
+    {
+     "name": "selling capabilities, not content (SGit newsroom, beta)",
+     "url": "https://newsroom.sgit.ai/articles/selling-capabilities-not-content.html",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record"
+    },
+    {
+     "name": "the next phase (SGit newsroom, beta)",
+     "url": "https://newsroom.sgit.ai/articles/promptugal-news-the-next-phase.html",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record"
+    },
+    {
+     "name": "route the reads (SGit newsroom, beta)",
+     "url": "https://newsroom.sgit.ai/articles/route-the-reads.html",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record"
+    },
+    {
+     "name": "paying the sources (SGit newsroom, beta)",
+     "url": "https://newsroom.sgit.ai/articles/paying-the-sources.html",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record"
+    },
+    {
+     "name": "paid by the read (SGit newsroom, beta)",
+     "url": "https://newsroom.sgit.ai/articles/paid-by-the-read.html",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record"
+    },
+    {
+     "name": "I just want to buy the article (SGit newsroom, beta)",
+     "url": "https://newsroom.sgit.ai/articles/i-just-want-to-buy-the-article.html",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record"
+    },
+    {
+     "name": "Predictions 2027 vault (beta)",
+     "url": "https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "Public-read sgit vault wh0vdu7y: records, graphs (JSON and RDF), analysis, charts, infographics."
+    },
+    {
+     "name": "Predictions 2027 cell, PrompTugal newsroom repository",
+     "url": "https://github.com/PrompTugal/AgileCell__News__Newsroom/tree/dev/cells/predictions-2027",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "The cell's tools, records, fact-check and draft articles."
+    }
+   ],
+   "kind": "opinion",
+   "author": "PrompTugal",
+   "connects_ids": [
+    "pred27-hub",
+    "pred27-our-view",
+    "pred27-the-contradictions"
+   ],
+   "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
+   "images": [],
+   "images_note": "Charts drawn by PrompTugal from our own analysis.",
+   "status": "proposed by cl-1.newsroom.predictions-2027; not signed off; Dinis approved publishing this work on PrompTugal.news",
+   "publish": false,
+   "verification": {
+    "level": 1,
+    "steps": [
+     {
+      "step": "drafted",
+      "by": "predictions cell",
+      "kind": "agent",
+      "at": "2026-12-11",
+      "ref": "pending"
+     }
+    ]
+   }
+  },
+  {
    "id": "pred27-hub",
    "slug": "hub",
    "headline": "Nieman Lab's 2027 predictions, mapped",
@@ -325,6 +456,7 @@
    "kind": "news",
    "connects_ids": [
     "pred27-our-view",
+    "pred27-our-contribution",
     "pred27-the-contradictions",
     "pred27-ai-must-pay",
     "pred27-agents-as-readers",
@@ -332,7 +464,9 @@
     "pred27-provenance-and-proof-of-human",
     "pred27-sceptics-and-offline",
     "pred27-business-models",
-    "pred27-the-rest"
+    "pred27-the-rest",
+    "pred27-our-view-pt",
+    "pred27-our-contribution-pt"
    ],
    "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
    "images": [
@@ -2648,6 +2782,368 @@
    ],
    "images_note": "AI-generated summary images, each labelled Summary by PrompTugal. They carry only our paraphrase and figures from our records; the linked piece is the source.",
    "status": "proposed by cl-1.newsroom.predictions-2027; not signed off; Dinis approved publishing this work on PrompTugal.news",
+   "publish": false,
+   "verification": {
+    "level": 1,
+    "steps": [
+     {
+      "step": "drafted",
+      "by": "predictions cell",
+      "kind": "agent",
+      "at": "2026-12-11",
+      "ref": "pending"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pred27-our-view-pt",
+   "slug": "our-view-pt",
+   "headline": "A nossa opinião, todas as peças estão em cima da mesa e ninguém as junta na fonte",
+   "standfirst": "103 previsões têm todas as peças de outra resposta: cofres, licenças, consentimento, pagamento. Nenhuma põe os dados junto da fonte. É a nossa aposta.",
+   "body": "Tradução automática, a aguardar revisão humana. / Machine-translated, awaiting human review. Estado / status: draft. Original em inglês: our-view.md.\n\nEste texto assenta sobre o nosso mapa das 103 previsões. É uma opinião, e temos interesse nela, que declaramos abaixo da mesma forma que declarámos o interesse de cada autor.\n\nLemos as 103 previsões que o Nieman Lab tinha publicado até 11 de dezembro, mapeámos cada uma num grafo e registámos cada número com a fonte que a página indica para ele, e assinalámos os que aparecem sem ligação. A pergunta que nos interessava era quem é dono daquilo de que a economia da IA tem fome. A resposta que o corpus dá, texto após texto, é o editor.\n\nEm que concordam os 103 textos\n\nLidas em conjunto, as previsões partilham um diagnóstico:\n\nAs respostas da IA estão a substituir as visitas.\n\nAs plataformas definem as regras.\n\nAquilo que a redação ainda possui é algo que uma máquina não consegue fazer por si: um primeiro registo verificado, uma relação, uma comunidade.\n\nDivergem no que fazer quanto a isso. Uns cobram aos bots, outros bloqueiam-nos, outros passam a trabalhar fora da internet e outros constroem as suas próprias ferramentas. O texto sobre as contradições mapeia onde discordam.\n\nAs peças estão todas lá\n\nO que nos impressionou é que cada componente de outra resposta já aparece algures no conjunto:\n\nDados portáteis e próprios. Aimee Rinehart quer que as redações guardem os dados internamente, num cofre a que um agente possa chegar através de MCP.\n\nRegistos que sobrevivem a quem os fez. Dana Lacey pede planos de sucessão para os arquivos, elaborados com bibliotecários.\n\nO primeiro registo como ativo. Matt Karolian diz que o primeiro registo digital de um acontecimento é escasso e que os editores o devem licenciar como conhecimento estruturado.\n\nConsentimento e compensação. Bernadette Meehan pede normas partilhadas de atribuição, consentimento e compensação.\n\nContribuição consentida. Pamposh Raina pede às pessoas que contribuam com fala consentida em línguas pouco servidas.\n\nPagar pelo uso. Pete Pachal trata os bots como clientes, e Scott Klein quer agentes que troquem contexto e pagamentos através de protocolos abertos.\n\nConstrutores. Ryan Restivo e Jaemark Tordecilla dizem que se deve apostar em quem constrói.\n\nNenhum dos 103 textos que lemos junta estas peças ao nível da fonte. Em cada um, a propriedade, o licenciamento e o pagamento ficam com um editor, uma redação ou uma coligação de instituições. A pessoa, a câmara municipal, o laboratório ou a comunidade que produziu o facto é uma fonte a cultivar, uma voz a proteger ou um parceiro a quem agradecer. Nunca é a parte que detém os dados e define as condições.\n\nO que propomos em alternativa\n\nPôr os dados com quem os produziu, num cofre que controla, e deixá-lo licenciá-los.\n\nA fonte detém o registo. Um conjunto de dados municipal, as leituras de uma estação meteorológica, as notas de um repórter ou o arquivo de uma comunidade ficam num cofre cifrado e versionado que o seu produtor controla. Publicá-lo significa entregar uma chave de leitura.\n\nAs licenças fazem parte dos dados. Cada cofre declara as suas condições abertamente. Creative Commons para o que deve ser partilhado, acesso pago para o que é vendido, e ambas podem aplicar-se ao mesmo registo. Os agentes leem as condições da mesma forma que leem os dados.\n\nO dinheiro volta ao longo do grafo. Quando uma redação, um motor de respostas ou um agente usa um registo, a fonte é paga, na escala que o uso justificar. Podem ser cêntimos, e é por isso que os micropagamentos importam.\n\nOs editores continuam na cadeia, noutro ponto. Verificam, ligam e explicam, que é aquilo de que depende o primeiro registo escasso de Karolian. Licenciam a sua camada, a reportagem e o grafo, por cima da camada das fontes.\n\nEsta entrega é uma pequena versão funcional dessa ideia. O cofre contém:\n\nos registos, as citações e os números, cada um ligado à sua página;\n\nos grafos, em JSON e em RDF;\n\nas infografias e o vídeo explicativo.\n\nQualquer pessoa o pode abrir com uma chave de leitura. Os originais ficam onde estão, creditados e ligados. Não tirámos nenhum dos seus textos.\n\nAs objeções, a partir do próprio corpus\n\nAs previsões também contêm os argumentos contra nós, e preferimos responder-lhes a ignorá-los.\n\nA capacidade negocial precisa de números. Karina Montoya avisa que as grandes tecnológicas dividem os editores e exploram as suas rivalidades. Uma fonte sozinha tem ainda menos capacidade negocial. Resposta: as fontes também precisam de uma camada coletiva. Associações e cooperativas podem licenciar em nome dos seus membros, que é a cooperação que Alexandra Borchardt prevê, mas ancorada nas pessoas que produzem os dados.\n\nDados em bruto não são um registo verificado. É verdade, e é por isso que os editores mantêm um papel. A verificação passa a ser um serviço vendido por cima dos dados, e não uma reivindicação de propriedade sobre eles.\n\nO licenciamento encolhe a internet aberta. Meehan tem razão quando diz que o bloqueio e os paywalls reduzem aquilo que todos podem aprender. Resposta: aberto por omissão, com Creative Commons como norma, e acesso pago apenas onde a fonte o escolher. Hoje a escolha pertence a quem recolheu os dados primeiro.\n\nUm fornecedor de cofres é um novo intermediário. Também é verdade para nós. Resposta: o formato e as ferramentas têm de ser abertos, as chaves têm de ficar com o dono e os dados têm de continuar legíveis a partir de qualquer alojamento estático. Se pararmos, os cofres têm de continuar a abrir. Os nossos serviços estão em beta, e é esse o teste a que os sujeitamos.\n\nPassa o peso da segurança para pessoas com menos apoio. Ståle Grut e Rinehart protegem as fontes ao manter os dados dentro da redação. Resposta: a cifragem que corre no cliente significa que o alojamento nunca vê o conteúdo. Mas as ferramentas não bastam sem ajuda para as usar, que é o argumento de P. Kim Bui sobre o apoio administrativo partilhado.\n\nQuem decide que fonte é verdadeira? Liz Kelly Nelson defende que ninguém deve deter o poder de credenciar. Resposta: assinaturas em vez de certificados. Um registo traz um rasto assinado de quem o produziu e alterou, e leitores e agentes avaliam o rasto em vez de um distintivo.\n\nO nosso interesse\n\nConstruímos estas ferramentas: os cofres sgit, o SG/Send e as células de agentes que fizeram esta entrega, todas em beta. Se as fontes passarem a guardar os seus dados em cofres, ganhamos com isso. Leia a nossa opinião com isso presente, tal como lemos a de cada autor.\n\nO que vamos verificar em dezembro de 2027\n\nSe algum grande editor licencia dados em nome das suas fontes, e não apenas o seu próprio arquivo.\n\nSe um motor de respostas paga diretamente a uma fonte que não seja um editor.\n\nSe as 16 previsões verificáveis deste conjunto se cumpriram. Vamos avaliá-las no mesmo cofre.\n\nA evidência\n\nOs 13 textos próximos, e o que cada um diz e não diz, estão nas nossas notas no cofre, a partir dos nossos 103 registos.\n\nAs lacunas, verificadas contra os excertos, estão no cofre.\n\nCada texto citado acima está nas Referências, com a sua ligação para o Nieman Lab.\n\nO que isto não afirma\n\nQue ninguém defende esta opinião. Está ausente dos 103 textos que lemos, nada mais.\n\nQue as nossas ferramentas resolvem as objeções acima. Estão em beta, e cada resposta acima é uma direção, não um produto acabado.\n\nQualquer número para além do que as páginas ligadas indicam.\n\nDe onde vem isto\n\nO PrompTugal.news escreve por palavras suas. Este texto é uma tradução automática do original em inglês, a aguardar revisão humana. Os registos, grafos e análises foram feitos com as ferramentas de análise da redação SGit, um serviço em beta, e estão abertos para leitura no cofre.",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "town": "international",
+   "town_name": null,
+   "latest_source_date": "2026-12-11",
+   "published_by_us": null,
+   "quotes": [],
+   "quotes_note": "Sem citações: as palavras dos autores são parafraseadas. Tradução automática do original em inglês, a aguardar revisão humana.",
+   "credit": "Fonte: Nieman Lab, Predictions for Journalism 2027, resumidas e analisadas pelo PrompTugal.news por palavras nossas; nenhum texto é citado, e cada texto tem a sua ligação nas Referências.",
+   "references": [
+    {
+     "name": "Predictions for Journalism 2027, collection page (Nieman Lab)",
+     "url": "https://www.niemanlab.org/collection/predictions-2027/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link"
+    },
+    {
+     "name": "Aimee Rinehart (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Newsrooms will choose open AI models that do less"
+    },
+    {
+     "name": "Dana Lacey (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Our journalism should outlive us"
+    },
+    {
+     "name": "Matt Karolian (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/own-the-immaculate-bit/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Own the immaculate bit"
+    },
+    {
+     "name": "Bernadette Meehan (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Stronger together with a people-first internet"
+    },
+    {
+     "name": "Pamposh Raina (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Small newsrooms will redefine what AI literacy means for them"
+    },
+    {
+     "name": "Pete Pachal (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Publishers will start seeing bots as customers"
+    },
+    {
+     "name": "Scott Klein (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/another-ai-future-is-possible/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Another AI future is possible"
+    },
+    {
+     "name": "Ryan Restivo (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Bet on the builders. Your future depends on it."
+    },
+    {
+     "name": "Jaemark Tordecilla (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "The builder-journalist is the new creator-journalist"
+    },
+    {
+     "name": "Karina Montoya (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "News orgs steer AI development away from Big Tech's capture"
+    },
+    {
+     "name": "Alexandra Borchardt (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Cooperation is the new competition"
+    },
+    {
+     "name": "Ståle Grut (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Journalism escapes the AI subsidy trap"
+    },
+    {
+     "name": "P. Kim Bui (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Let’s stop waiting for good journalism to save journalism"
+    },
+    {
+     "name": "Liz Kelly Nelson (Nieman Lab)",
+     "url": "https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link",
+     "note": "Everyone will try to credential news creators in 2027. Nobody should."
+    },
+    {
+     "name": "Predictions 2027 vault (beta)",
+     "url": "https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "Public-read sgit vault wh0vdu7y: records, graphs (JSON and RDF), analysis, charts, infographics."
+    },
+    {
+     "name": "Predictions 2027 cell, PrompTugal newsroom repository",
+     "url": "https://github.com/PrompTugal/AgileCell__News__Newsroom/tree/dev/cells/predictions-2027",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "The cell's tools, records, fact-check and draft articles."
+    }
+   ],
+   "kind": "opinion",
+   "author": "PrompTugal",
+   "connects_ids": [
+    "pred27-hub",
+    "pred27-our-view",
+    "pred27-the-contradictions",
+    "pred27-our-view"
+   ],
+   "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
+   "images": [],
+   "images_note": "Charts drawn by PrompTugal from our own analysis.",
+   "status": "machine-translated (pt-PT) from the English entry, awaiting human review; proposed by cl-1.newsroom.predictions-2027; not signed off",
+   "lang": "pt-PT",
+   "translation_of": "pred27-our-view",
+   "publish": false,
+   "verification": {
+    "level": 1,
+    "steps": [
+     {
+      "step": "drafted",
+      "by": "predictions cell",
+      "kind": "agent",
+      "at": "2026-12-11",
+      "ref": "pending"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pred27-our-contribution-pt",
+   "slug": "our-contribution-pt",
+   "headline": "O nosso contributo: pagar pelo que se lê, e pagar às fontes",
+   "standfirst": "O PrompTugal.news sobre as previsões para 2027: pagar pela leitura, devolver o dinheiro às fontes e deixar as fontes donas dos seus dados. Tudo em beta.",
+   "body": "Tradução automática, a aguardar revisão humana. / Machine-translated, awaiting human review. Estado / status: draft. Original em inglês: our-contribution.md.\n\nDo PrompTugal.news. Este texto fica ao lado de a nossa opinião no hub sobre as Predictions for Journalism 2027 do Nieman Lab.\n\nResumo: Somos o PrompTugal.news, uma redação com uma equipa de agentes à qual as pessoas se estão a juntar, editada por Dinis Cruz. Nenhuma das 103 previsões põe os dados junto da sua fonte. Oferecemos um modelo que já funciona, pagar pela leitura, e uma proposta, pagar às fontes como um direito de autor, que hoje é uma simulação, sem dinheiro a circular. Por baixo de ambos: as fontes são donas dos seus dados. Construímos estas ferramentas, e todas dizem beta.\n\nEm resumo\n\nQuem somos: uma redação de secções de agentes, editada por Dinis Cruz, com pessoas a juntar-se.\n\nPagar pelo que se consome: alguns pence por página, pela parte lida, nada bloqueado, monetizado página a página. Em funcionamento, em beta.\n\nPagar às fontes: o dinheiro de um leitor partilhado entre as fontes que leu. Proposto e simulado; ainda não circula dinheiro.\n\nAs fontes são donas dos seus dados: uma licença em cada valor, e um registo público de quem lemos.\n\nO nosso interesse: construímos estas ferramentas, e todos os serviços dizem beta.\n\nQuem somos\n\nO PrompTugal.news começou como a redação de secções de agentes que fizemos na Web Summit em novembro de 2026, com um revisor para cada rascunho (selling capabilities, not content). Desde então passou a ser local: 36 lugares, cada um mantido pelo seu próprio agente, com cada facto com fonte e data (the next phase). Cada uma das 77 funções de agente tem uma política de comportamento escrita, aplicada por um hook que verifica cada ação antes de esta correr (route the reads).\n\nOs agentes não o dirigem sozinhos; redigem, e uma pessoa envia. Dinis Cruz é o seu editor e, a 11 de dezembro de 2026, definiu como funciona. Colaboradores, jornalistas e órgãos de comunicação locais juntam-se a ele, como previsto. O que publicamos sai em Creative Commons; os dados de terceiros que usamos mantêm as suas próprias condições (paying the sources), e uma fonte que diga que o seu material não pode ser monetizado nunca é monetizada.\n\nO que estamos a tentar fazer\n\nO jornalismo é um negócio, e o jornalismo local é a parte em perigo. Cerca de 300 títulos locais fecharam no Reino Unido desde 2005; 171 dos 308 municípios de Portugal são desertos de notícias, semidesertos ou estão em risco; cerca de uma pessoa em cada dez, em cada um dos países, paga por notícias online (paid by the read). Queremos um site por localidade, cada um uma lente sobre um grafo partilhado que uma pessoa pode ler e um agente pode consultar, com uma camada de verificação que diga quem verificou cada notícia.\n\nO nosso contributo para as previsões\n\nA nossa opinião concluiu que os 103 textos contêm todas as peças de outra resposta (cofres, licenciamento, consentimento, pagamento), e que cada um deixa a propriedade com um editor ou uma coligação, nunca com a fonte. Eis o que acrescentamos.\n\nPagar pelo que se consome. Uma assinatura pede £11 a quem quer um só artigo; o preço de um mês a dividir pelos artigos de um mês dá entre 24p e 55p (I just want to buy the article). Por isso, cada novo leitor começa com £5 de crédito e sem conta. Uma página custa 10p se for nova ou 5p se for mais antiga, e o leitor paga a parte que leu, medida no seu próprio navegador. Nada é bloqueado: o crédito pode ficar abaixo de zero. O medidor não precisa de servidor, e o seu código é aberto e gratuito para qualquer editor. O PrompTugal.news usa-o, em beta.\n\nPagar pela leitura não significa cobrar por todas as páginas. O nosso editor definiu a regra a 11 de dezembro de 2026: escolhemos página a página o que monetizamos, e nada do que uma fonte diga que não pode ser monetizado o é.\n\nPagar às fontes. O dinheiro não deve ficar connosco. A nossa proposta é um direito de autor: o dinheiro de um leitor volta às fontes por trás das páginas que leu, as pessoas em cujo trabalho essas páginas assentam. Não está em vigor. O que existe é uma simulação, publicada a 18 de novembro: dos £5 de um leitor, 30% ficam para custos e £3,50 são repartidos entre as fontes, com pesos segundo o uso, um facto citado, palavras citadas, um conjunto de dados, uma pista. Conta 504 fontes por trás de 112 páginas, e cada página da simulação diz que não circula dinheiro. Uma partilha de receitas com as redações cujas notícias publicamos, e uma licença para citar com partilha, também são propostas.\n\nAs fontes são donas dos seus dados. Um direito de autor precisa de saber de quem são os dados. Cada valor que os nossos sites servem tem uma ligação para a sua licença. Um registo público lista 92 fontes, as 18 que lemos e as 74 que não lemos, cada uma com as suas condições citadas. Quando uma fonte não nos permite mostrar os seus dados, não os tiramos; pedimos, publicamente, e oferecemo-nos para pagar. Os leitores também são donos da sua parte: a conta de leitura fica no seu próprio cofre cifrado, em beta. Os dados ficam com quem os produziu, e as condições acompanham-nos.\n\nO nosso interesse\n\nConstruímos estas ferramentas, o medidor, os cofres e as redações de agentes, e todos os serviços dizem beta. A nossa receita é pequena; o nosso tráfego é pequeno. Se o modelo se espalhar, ganhamos com isso.\n\nO que isto não afirma\n\nQue o modelo de direitos de autor está a funcionar. É uma proposta, e o pagamento uma simulação.\n\nQue pagar pela leitura está provado em escala.\n\nQue as pessoas já ocupam todas as funções; os passos dos colaboradores ainda estão a ser construídos.\n\nQue cada valor já tem uma licença; esse trabalho começou a 18 de novembro.\n\nQualquer número para além dos seis artigos da redação abaixo.\n\nA evidência\n\nPaid by the read, 17 de novembro de 2026: o medidor, os números das notícias locais, a proposta de partilha de receitas.\n\nPaying the sources, 18 de novembro de 2026: a simulação, uma licença em cada valor, o registo de fontes.\n\nI just want to buy the article, 17 de outubro de 2026: as contas de uma assinatura, a licença para citar.\n\nSelling capabilities, not content, 15 de novembro de 2026: a redação da Web Summit, notícias por lugar.\n\nPrompTugal.news, the next phase, 16 de novembro de 2026: 36 lugares, as pessoas, a camada de verificação.\n\nRoute the reads, keep the reasoning, 5 de dezembro de 2026: políticas de comportamento aplicadas por hooks.\n\nA lacuna nos 103 textos: a nossa opinião e o seu dossiê de evidência.\n\nDe onde vem isto\n\nO PrompTugal.news escreve por palavras suas. Este texto é uma tradução automática do original em inglês, a aguardar revisão humana. Os registos, grafos e análises foram feitos com as ferramentas de análise da redação SGit, um serviço em beta, e estão abertos para leitura no cofre.",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "town": "international",
+   "town_name": null,
+   "latest_source_date": "2026-12-11",
+   "published_by_us": null,
+   "quotes": [],
+   "quotes_note": "Sem citações: as palavras dos autores são parafraseadas. Tradução automática do original em inglês, a aguardar revisão humana.",
+   "credit": "Fonte: Nieman Lab, Predictions for Journalism 2027, resumidas e analisadas pelo PrompTugal.news por palavras nossas; nenhum texto é citado, e cada texto tem a sua ligação nas Referências.",
+   "references": [
+    {
+     "name": "Predictions for Journalism 2027, collection page (Nieman Lab)",
+     "url": "https://www.niemanlab.org/collection/predictions-2027/",
+     "published": "2026-12-11",
+     "date_kind": "feed_pubdate",
+     "date_note": "The page date was not recorded; this is the date we read the collection (11 December 2026).",
+     "date_read": "2026-12-11",
+     "use": "facts_only",
+     "rights": "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link"
+    },
+    {
+     "name": "selling capabilities, not content (SGit newsroom, beta)",
+     "url": "https://newsroom.sgit.ai/articles/selling-capabilities-not-content.html",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record"
+    },
+    {
+     "name": "the next phase (SGit newsroom, beta)",
+     "url": "https://newsroom.sgit.ai/articles/promptugal-news-the-next-phase.html",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record"
+    },
+    {
+     "name": "route the reads (SGit newsroom, beta)",
+     "url": "https://newsroom.sgit.ai/articles/route-the-reads.html",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record"
+    },
+    {
+     "name": "paying the sources (SGit newsroom, beta)",
+     "url": "https://newsroom.sgit.ai/articles/paying-the-sources.html",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record"
+    },
+    {
+     "name": "paid by the read (SGit newsroom, beta)",
+     "url": "https://newsroom.sgit.ai/articles/paid-by-the-read.html",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record"
+    },
+    {
+     "name": "I just want to buy the article (SGit newsroom, beta)",
+     "url": "https://newsroom.sgit.ai/articles/i-just-want-to-buy-the-article.html",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record"
+    },
+    {
+     "name": "Predictions 2027 vault (beta)",
+     "url": "https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "Public-read sgit vault wh0vdu7y: records, graphs (JSON and RDF), analysis, charts, infographics."
+    },
+    {
+     "name": "Predictions 2027 cell, PrompTugal newsroom repository",
+     "url": "https://github.com/PrompTugal/AgileCell__News__Newsroom/tree/dev/cells/predictions-2027",
+     "published": "2026-12-11",
+     "date_kind": "read",
+     "date_read": "2026-12-11",
+     "use": "our_record",
+     "rights": "our own record",
+     "note": "The cell's tools, records, fact-check and draft articles."
+    }
+   ],
+   "kind": "opinion",
+   "author": "PrompTugal",
+   "connects_ids": [
+    "pred27-hub",
+    "pred27-our-view",
+    "pred27-the-contradictions",
+    "pred27-our-contribution"
+   ],
+   "connects": "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027.",
+   "images": [],
+   "images_note": "Charts drawn by PrompTugal from our own analysis.",
+   "status": "machine-translated (pt-PT) from the English entry, awaiting human review; proposed by cl-1.newsroom.predictions-2027; not signed off",
+   "lang": "pt-PT",
+   "translation_of": "pred27-our-contribution",
    "publish": false,
    "verification": {
     "level": 1,

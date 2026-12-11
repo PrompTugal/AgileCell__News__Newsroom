@@ -36,7 +36,20 @@ WHERE_FROM = ("PrompTugal.news writes in its own words. This article summarises 
               "are open to read in the vault.")
 IMAGE_NOTE = ("AI-generated summary images, each labelled Summary by PrompTugal. They carry only our paraphrase and "
               "figures from our records; the linked piece is the source.")
-DROP_SECTIONS = {"Infographics and graph", "Where this comes from", "For the lead"}
+DROP_SECTIONS = {"Infographics and graph", "Where this comes from", "For the lead", "De onde vem isto", "Para o lead"}
+# Portuguese (pt-PT) drafts: machine-translated, so the site texts are in Portuguese and say so.
+PT = {
+    "credit": ("Fonte: Nieman Lab, Predictions for Journalism 2027, resumidas e analisadas pelo PrompTugal.news por "
+               "palavras nossas; nenhum texto é citado, e cada texto tem a sua ligação nas Referências."),
+    "quotes_note": ("Sem citações: as palavras dos autores são parafraseadas. Tradução automática do original em "
+                    "inglês, a aguardar revisão humana."),
+    "where_from_head": "De onde vem isto",
+    "where_from": ("O PrompTugal.news escreve por palavras suas. Este texto é uma tradução automática do original em "
+                   "inglês, a aguardar revisão humana. Os registos, grafos e análises foram feitos com as ferramentas "
+                   "de análise da redação SGit, um serviço em beta, e estão abertos para leitura no cofre."),
+    "status": ("machine-translated (pt-PT) from the English entry, awaiting human review; proposed by "
+               "cl-1.newsroom.predictions-2027; not signed off"),
+}
 LINK = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
 
 
@@ -130,7 +143,7 @@ def plain(md):
             paras.append("; ".join(f"{h}: {c}" for h, c in zip(header, cells)) + ".")
         rows, header = [], None
     for line in md.splitlines():
-        s = line.strip()
+        s = re.sub(r"^>\s?", "", line.strip())  # a blockquote (the pt-PT translation notice) becomes a paragraph
         if s.startswith("|"):
             cells = [c.strip() for c in s.strip("|").split("|")]
             if header is None:
@@ -249,15 +262,16 @@ def main():
         images = image_list(art, by_slug)
         for im in images:
             (charts.add(im["chart"]) if "chart" in im else wanted.add(im["infographic"]))
-        body = plain(md_body) + "\n\nWhere this comes from\n\n" + WHERE_FROM
+        pt = PT if art.get("lang") == "pt-PT" else None
+        body = plain(md_body) + (f"\n\n{pt['where_from_head']}\n\n{pt['where_from']}" if pt else "\n\nWhere this comes from\n\n" + WHERE_FROM)
         standfirst = meta["teaser"]
         if len(standfirst) > 300:
             raise SystemExit(f"{slug}: standfirst over 300 characters")
         e = {
             "id": ids[slug], "slug": slug, "headline": meta["title"], "standfirst": standfirst, "body": body,
             "region": "International", "regions": ["International"], "town": "international", "town_name": None,
-            "latest_source_date": DATE, "published_by_us": None, "quotes": [], "quotes_note": QUOTES_NOTE,
-            "credit": CREDIT, "references": refs, "kind": art["kind"],
+            "latest_source_date": DATE, "published_by_us": None, "quotes": [], "quotes_note": pt["quotes_note"] if pt else QUOTES_NOTE,
+            "credit": pt["credit"] if pt else CREDIT, "references": refs, "kind": art["kind"],
         }
         if art.get("author"):
             e["author"] = art["author"]
@@ -269,11 +283,13 @@ def main():
             k["source_ref"] = index[piece]
             e["key_figure"] = k
         others = [ids[s] for s in manifest["order"] if s != slug and s in ids]
-        e["connects_ids"] = others if slug == "hub" else [ids[s] for s in ("hub", "our-view", "the-contradictions") if s != slug and s in ids]
+        e["connects_ids"] = others if slug == "hub" else [ids[s] for s in ("hub", "our-view", "the-contradictions", art.get("translation_of")) if s and s != slug and s in ids]
         e["connects"] = "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027."
         e["images"] = [f"images/{im['file']}" for im in images]
         e["images_note"] = IMAGE_NOTE if any("infographic" in i for i in images) else "Charts drawn by PrompTugal from our own analysis."
         e["status"] = "proposed by cl-1.newsroom.predictions-2027; not signed off; Dinis approved publishing this work on PrompTugal.news"
+        if pt:
+            e["lang"], e["translation_of"], e["status"] = "pt-PT", ids.get(art.get("translation_of")), pt["status"]
         e["publish"] = False
         e["verification"] = {"level": 1, "steps": [
             {"step": "drafted", "by": "predictions cell", "kind": "agent", "at": DATE, "ref": "pending"}]}
