@@ -63,3 +63,9 @@ the analysis:
 - The segment labels "Contradiction: ..." in `storyboard.json` become "Disagreement (tension): ...".
 - `tools/make_video.py` still reads `analysis/contradictions.json`; at the rebuild it must read
   `analysis/disagreements.json` (key `disagreements`, each with `type` and `reason`).
+- Cues 20 and 21, "How the pieces back their case: 7 rest on data, ..." and "Opinion means an argument with
+  no evidence offered.": the four counts are the type of evidence a piece offers, not its quality, and the
+  caption should say so ("The type of evidence each piece offers, not its quality: 7 data, 41 mixed, ...").
+  The chart frame comes from `evidence.svg`, now titled "Type of evidence by theme".
+- `tools/make_video.py` reads `summary.by_strength` from `analysis/evidence.json`; the key is now
+  `summary.by_type` (and `strength` per record is `evidence_type`).

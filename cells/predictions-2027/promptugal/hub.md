@@ -71,7 +71,7 @@ This page uses only our own counts, from our analysis and graphs in the vault, o
 
 - pieces: 103, from the Nieman Lab collection page and the extracts of each piece made by the lead;
 - theme counts: 8, 11, 15, 22, 15, 36 and 20, from our theme analysis;
-- evidence strength: data 7, mixed 41, anecdote 23, opinion 32, from our evidence ratings;
+- type of evidence: data 7, mixed 41, anecdote 23, opinion 32, from our evidence ratings;
 - relations between pieces: 110 (65 supports, 21 extends, 24 disagreements: 1 incompatible, 17 tension, 6 complementary), from our relations analysis;
 - disagreements: 9 (1 incompatible, 5 tension, 3 complementary), from our disagreements analysis;
 - stakes: 23 none evident, from our stakes analysis;

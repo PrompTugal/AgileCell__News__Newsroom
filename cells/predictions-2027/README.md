@@ -14,7 +14,7 @@ Brief: `admin/notes/2026-12-11__predictions-2027/brief.md` in `SGit-AI/SGit-AI__
 | `corpus/` | one JSON record per prediction, `corpus.json`, `index.md` |
 | `schema/` | the graph vocabulary (JSON and RDFS) |
 | `graphs/` | per prediction, per author and corpus graphs, JSON and Turtle, SPARQL examples |
-| `analysis/` | themes, disagreements (incompatible, tension, complementary), evidence strength, stakes, gaps, checkable predictions |
+| `analysis/` | themes, disagreements (incompatible, tension, complementary), type of evidence, stakes, gaps, checkable predictions |
 | `visuals/` | infographics and corpus charts |
 | `vault/` | the vault app (`index.html`, `app.json`), its README and `RECOUNT.md` (how to recount each headline number) |
 | `articles/` | PrompTugal draft articles (not published from here) |

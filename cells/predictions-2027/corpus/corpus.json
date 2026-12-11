@@ -1,6 +1,6 @@
 {
   "source": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_at": "2026-12-11T21:28:07Z",
+  "built_at": "2026-12-11T23:47:02Z",
   "count": 103,
   "status_counts": {
     "extracted": 103
@@ -82,7 +82,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -157,7 +157,7 @@
       "themes": [
         "provenance-and-proof-of-human"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -232,7 +232,7 @@
         "ai-must-pay",
         "business-models"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -304,7 +304,7 @@
       "themes": [
         "provenance-and-proof-of-human"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -422,7 +422,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "data",
+      "evidence_type": "data",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -522,7 +522,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -630,7 +630,7 @@
       "themes": [
         "provenance-and-proof-of-human"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -730,7 +730,7 @@
         "business-models",
         "provenance-and-proof-of-human"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -789,7 +789,7 @@
       "themes": [
         "agents-as-readers"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -896,7 +896,7 @@
         "builders-and-open-models",
         "business-models"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -1027,7 +1027,7 @@
         "ai-must-pay",
         "builders-and-open-models"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -1108,7 +1108,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -1186,7 +1186,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -1283,7 +1283,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -1346,7 +1346,7 @@
       "themes": [
         "sceptics-and-offline"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -1430,7 +1430,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -1517,7 +1517,7 @@
         "agents-as-readers",
         "provenance-and-proof-of-human"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -1578,7 +1578,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -1666,7 +1666,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -1772,7 +1772,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -1850,7 +1850,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -1963,7 +1963,7 @@
       "themes": [
         "sceptics-and-offline"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -2054,7 +2054,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "data",
+      "evidence_type": "data",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -2119,7 +2119,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -2219,7 +2219,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -2330,7 +2330,7 @@
       "themes": [
         "sceptics-and-offline"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -2405,7 +2405,7 @@
       "themes": [
         "sceptics-and-offline"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -2530,7 +2530,7 @@
         "builders-and-open-models",
         "sceptics-and-offline"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -2611,7 +2611,7 @@
         "agents-as-readers",
         "business-models"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -2703,7 +2703,7 @@
       "themes": [
         "provenance-and-proof-of-human"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -2797,7 +2797,7 @@
       "themes": [
         "builders-and-open-models"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -2892,7 +2892,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -2982,7 +2982,7 @@
       "themes": [
         "provenance-and-proof-of-human"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -3054,7 +3054,7 @@
       "themes": [
         "builders-and-open-models"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -3141,7 +3141,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -3236,7 +3236,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -3307,7 +3307,7 @@
       "themes": [
         "provenance-and-proof-of-human"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -3376,7 +3376,7 @@
         "ai-must-pay",
         "business-models"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -3490,7 +3490,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -3599,7 +3599,7 @@
       "themes": [
         "provenance-and-proof-of-human"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -3721,7 +3721,7 @@
         "sceptics-and-offline",
         "business-models"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -3829,7 +3829,7 @@
         "agents-as-readers",
         "ai-must-pay"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -3960,7 +3960,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "data",
+      "evidence_type": "data",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -4093,7 +4093,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "data",
+      "evidence_type": "data",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -4204,7 +4204,7 @@
         "builders-and-open-models",
         "provenance-and-proof-of-human"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -4303,7 +4303,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "data",
+      "evidence_type": "data",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -4358,7 +4358,7 @@
       "themes": [
         "builders-and-open-models"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -4455,7 +4455,7 @@
       "themes": [
         "agents-as-readers"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -4542,7 +4542,7 @@
         "builders-and-open-models",
         "provenance-and-proof-of-human"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -4636,7 +4636,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -4733,7 +4733,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -4795,7 +4795,7 @@
       "themes": [
         "provenance-and-proof-of-human"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -4854,7 +4854,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -4931,7 +4931,7 @@
       "themes": [
         "sceptics-and-offline"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -5016,7 +5016,7 @@
       "themes": [
         "provenance-and-proof-of-human"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -5104,7 +5104,7 @@
       "themes": [
         "sceptics-and-offline"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -5174,7 +5174,7 @@
         "ai-must-pay",
         "agents-as-readers"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -5270,7 +5270,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -5380,7 +5380,7 @@
         "business-models",
         "agents-as-readers"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -5463,7 +5463,7 @@
       "themes": [
         "provenance-and-proof-of-human"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -5558,7 +5558,7 @@
       "themes": [
         "ai-must-pay"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -5672,7 +5672,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -5734,7 +5734,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -5839,7 +5839,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -5973,7 +5973,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -6122,7 +6122,7 @@
         "builders-and-open-models",
         "ai-must-pay"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -6191,7 +6191,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -6310,7 +6310,7 @@
         "ai-must-pay",
         "agents-as-readers"
       ],
-      "evidence_strength": "data",
+      "evidence_type": "data",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -6402,7 +6402,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -6493,7 +6493,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -6607,7 +6607,7 @@
         "provenance-and-proof-of-human",
         "builders-and-open-models"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -6710,7 +6710,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -6776,7 +6776,7 @@
       "themes": [
         "provenance-and-proof-of-human"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -6845,7 +6845,7 @@
       "themes": [
         "agents-as-readers"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -6920,7 +6920,7 @@
       "themes": [
         "builders-and-open-models"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -7039,7 +7039,7 @@
       "themes": [
         "builders-and-open-models"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -7149,7 +7149,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -7216,7 +7216,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -7293,7 +7293,7 @@
         "provenance-and-proof-of-human",
         "sceptics-and-offline"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -7423,7 +7423,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -7487,7 +7487,7 @@
       "themes": [
         "sceptics-and-offline"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -7578,7 +7578,7 @@
       "themes": [
         "sceptics-and-offline"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -7671,7 +7671,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -7739,7 +7739,7 @@
       "themes": [
         "builders-and-open-models"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -7819,7 +7819,7 @@
       "themes": [
         "sceptics-and-offline"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -7887,7 +7887,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -7959,7 +7959,7 @@
         "provenance-and-proof-of-human",
         "sceptics-and-offline"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -8043,7 +8043,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -8126,7 +8126,7 @@
         "provenance-and-proof-of-human",
         "sceptics-and-offline"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -8216,7 +8216,7 @@
       "themes": [
         "builders-and-open-models"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -8291,7 +8291,7 @@
       "themes": [
         "provenance-and-proof-of-human"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -8351,7 +8351,7 @@
         "agents-as-readers",
         "sceptics-and-offline"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -8455,7 +8455,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -8541,7 +8541,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -8649,7 +8649,7 @@
         "business-models",
         "provenance-and-proof-of-human"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -8781,7 +8781,7 @@
         "business-models",
         "agents-as-readers"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -8858,7 +8858,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "opinion",
+      "evidence_type": "opinion",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -8977,7 +8977,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "mixed",
+      "evidence_type": "mixed",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -9044,7 +9044,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -9143,7 +9143,7 @@
         "builders-and-open-models",
         "business-models"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -9254,7 +9254,7 @@
       "themes": [
         "the-rest"
       ],
-      "evidence_strength": "data",
+      "evidence_type": "data",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -9378,7 +9378,7 @@
       "themes": [
         "business-models"
       ],
-      "evidence_strength": "data",
+      "evidence_type": "data",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",
@@ -9472,7 +9472,7 @@
       "themes": [
         "provenance-and-proof-of-human"
       ],
-      "evidence_strength": "anecdote",
+      "evidence_type": "anecdote",
       "verification": {
         "status": "extracted",
         "read_at": "2026-12-11",

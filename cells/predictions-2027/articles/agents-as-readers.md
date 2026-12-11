@@ -60,7 +60,7 @@ Our evidence rating for the eleven: one data, three mixed, two anecdote, five op
 ## Infographics and graph
 
 - Infographics (being generated in phase 4): `visuals/infographics/subscriptions-in-a-world-of-agents.png`, `visuals/infographics/reality-bites.png`, `visuals/infographics/newsroom-ai-agents-should-help-people-talk-about-the-news.png`.
-- Charts: [themes](../visuals/charts/themes.svg), [evidence strength](../visuals/charts/evidence.svg), [disagreements](../visuals/charts/disagreements.svg).
+- Charts: [themes](../visuals/charts/themes.svg), [type of evidence](../visuals/charts/evidence.svg), [disagreements](../visuals/charts/disagreements.svg).
 - Graphs: [graphs/corpus.json](../graphs/corpus.json); per piece, [graphs/prediction/subscriptions-in-a-world-of-agents.json](../graphs/prediction/subscriptions-in-a-world-of-agents.json).
 
 ## What this does not claim

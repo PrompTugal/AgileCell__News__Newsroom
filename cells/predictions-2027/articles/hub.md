@@ -63,7 +63,7 @@ This page uses only our own counts, from `analysis/` and `graphs/` on 11 Decembe
 
 - pieces: 103, from the Nieman Lab collection page and the lead's extracts;
 - theme counts: 8, 11, 15, 22, 15, 36 and 20, from `analysis/themes.json`;
-- evidence strength: data 7, mixed 41, anecdote 23, opinion 32, from `analysis/evidence.json`;
+- type of evidence: data 7, mixed 41, anecdote 23, opinion 32, from `analysis/evidence.json`;
 - relations between pieces: 110 (65 supports, 21 extends, 24 disagreements: 1 incompatible, 17 tension, 6 complementary), from `analysis/relations.json`;
 - disagreements: 9 (1 incompatible, 5 tension, 3 complementary), from `analysis/disagreements.json`;
 - stakes: 23 none evident, from `analysis/stakes.json`;
@@ -74,7 +74,7 @@ These are counts of our records, not of the Nieman Lab pages. Figures from the p
 
 ## Infographics and graph
 
-- Charts: [pieces per theme](../visuals/charts/themes.svg), [evidence strength](../visuals/charts/evidence.svg), [the disagreements map](../visuals/charts/disagreements.svg), [organisations named](../visuals/charts/organisations.svg).
+- Charts: [pieces per theme](../visuals/charts/themes.svg), [type of evidence](../visuals/charts/evidence.svg), [the disagreements map](../visuals/charts/disagreements.svg), [organisations named](../visuals/charts/organisations.svg).
 - Infographics, one per piece (being generated in phase 4): `visuals/infographics/<slug>.png`.
 - Graphs: the corpus graph [graphs/corpus.json](../graphs/corpus.json), and one per piece in `graphs/prediction/<slug>.json`.
 

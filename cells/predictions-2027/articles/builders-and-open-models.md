@@ -61,7 +61,7 @@ Our evidence rating for the fifteen: none data, nine mixed, four anecdote, two o
 ## Infographics and graph
 
 - Infographics (being generated in phase 4): `visuals/infographics/journalism-escapes-the-ai-subsidy-trap.png`, `visuals/infographics/newsrooms-will-choose-open-ai-models-that-do-less.png`, `visuals/infographics/now-we-will-all-build.png`, `visuals/infographics/our-journalism-should-outlive-us.png`.
-- Charts: [themes](../visuals/charts/themes.svg), [evidence strength](../visuals/charts/evidence.svg).
+- Charts: [themes](../visuals/charts/themes.svg), [type of evidence](../visuals/charts/evidence.svg).
 - Graphs: [graphs/corpus.json](../graphs/corpus.json); per piece, [graphs/prediction/journalism-escapes-the-ai-subsidy-trap.json](../graphs/prediction/journalism-escapes-the-ai-subsidy-trap.json).
 
 ## What this does not claim

@@ -1,6 +1,6 @@
 # Predictions for Journalism 2027: corpus index
 
-Source: <https://www.niemanlab.org/collection/predictions-2027/>. Built 2026-12-11T21:28:07Z. 103 records.
+Source: <https://www.niemanlab.org/collection/predictions-2027/>. Built 2026-12-11T23:47:02Z. 103 records.
 
 Records are built from the lead's per-page extracts (fetched 11 December 2026), one per piece. Theses, claims and recommendations are paraphrase. Quotes are as extracted (near-verbatim, 20 words or fewer) and are used only with a link to the original. Figures the page does not link carry the label `author, unsourced`. Status `fact-checked` means the quote and figures were checked again.
 

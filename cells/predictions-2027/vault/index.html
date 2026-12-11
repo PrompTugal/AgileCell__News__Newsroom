@@ -229,7 +229,7 @@ function normEvidence(d){
   let rows = Array.isArray(d) ? d : first(d,"records","pieces","items","evidence");
   if (!rows && typeof d === "object") rows = Object.entries(d).filter(([k]) => !["source","built_at","note","notes","scale"].includes(k)).map(([k,v]) => (v && typeof v === "object") ? Object.assign({slug:k}, v) : {slug:k, strength:v});
   const out = {};
-  (rows||[]).forEach(r => { if (!r || !r.slug) return; const s = normStrength(first(r,"strength","evidence","level","rating","score","grade")); if (s) out[r.slug] = {s, note:first(r,"note","why","basis","summary")||""}; });
+  (rows||[]).forEach(r => { if (!r || !r.slug) return; const s = normStrength(first(r,"evidence_type","strength","evidence","level","rating","score","grade")); if (s) out[r.slug] = {s, note:first(r,"note","why","basis","summary")||""}; });
   return out;
 }
 function sideSlugs(side){
@@ -565,7 +565,7 @@ function viewPrediction(m){
   // side column
   if (r.themes.length){ side.appendChild(h("h3", null, "Themes")); side.appendChild(h("div", {class:"chips"}, r.themes.map(t => h("button", {class:"chip", type:"button", onclick:() => go("pieces", t)}, THEME_LABEL[t] || t)))); }
   const ev = D.evidence[r.slug];
-  if (ev){ side.appendChild(h("h3", null, "Evidence strength")); side.appendChild(h("div", {class:"strength"}, h("i", {class:"sw-" + ev.s}), STRENGTHS.find(x => x[0] === ev.s)[1])); if (ev.note) side.appendChild(h("p", {class:"muted", style:"font-size:14px"}, ev.note)); }
+  if (ev){ side.appendChild(h("h3", null, "Type of evidence")); side.appendChild(h("div", {class:"strength"}, h("i", {class:"sw-" + ev.s}), STRENGTHS.find(x => x[0] === ev.s)[1])); if (ev.note) side.appendChild(h("p", {class:"muted", style:"font-size:14px"}, ev.note)); }
   if (r.entities.length){ side.appendChild(h("h3", null, "Named in the piece")); side.appendChild(h("ul", null, r.entities.map(e => h("li", null, h("b", null, e.name), " ", h("span", {class:"muted"}, e.said || ""))))); }
   if ((r.recommendations || []).length){ side.appendChild(h("h3", null, "What it recommends")); side.appendChild(h("ul", null, r.recommendations.map(x => h("li", null, x)))); }
   if ((r.predictions || []).length){ side.appendChild(h("h3", null, "What it predicts")); side.appendChild(h("ul", null, r.predictions.map(p => h("li", null, p.text, p.checkable ? h("span", {class:"tag"}, "checkable") : null)))); }
@@ -602,7 +602,7 @@ function viewAuthor(m){
 function viewDebate(m){
   const D = S.data;
   m.appendChild(h("h1", null, "Disagreements and evidence"));
-  m.appendChild(h("p", {class:"lede"}, "Where the pieces disagree, and what each case rests on: data, anecdote or both."));
+  m.appendChild(h("p", {class:"lede"}, "Where the pieces disagree, and the type of evidence each offers: data, anecdote, both, or argument."));
   m.appendChild(h("h2", null, "Where the pieces disagree"));
   m.appendChild(h("p", {class:"muted"}, "Each disagreement has a type, the analyst's call from the records: incompatible (both cannot be true), tension (they pull in different directions but can coexist) or complementary (different approaches that can coexist and even help each other)."));
   if (!D.disagreements.length) m.appendChild(h("div", {class:"placeholder"}, "The analysis is coming. The cell's analyst is still pairing the pieces that disagree; this page fills in when it lands."));
@@ -612,7 +612,8 @@ function viewDebate(m){
       c.reason ? h("p", {style:"margin-top:0;font-size:14px"}, h("b", null, "Why " + c.type + ": "), c.reason) : null,
       h("div", {class:"vs"}, side(c.a, "side-a"), h("div", {class:"mid"}, "against"), side(c.b, "side-b"))));
   });
-  m.appendChild(h("h2", null, "Evidence strength by theme"));
+  m.appendChild(h("h2", null, "Type of evidence by theme"));
+  m.appendChild(h("p", {class:"muted"}, "The type of evidence each piece offers (data, mixed, anecdote or opinion), as rated in the analysis. It is not a measure of the evidence's quality."));
   const ev = D.evidence;
   if (!Object.keys(ev).length){ m.appendChild(h("div", {class:"placeholder"}, "The analysis is coming. Each piece will be rated by whether it rests on data, anecdote or both.")); }
   else {

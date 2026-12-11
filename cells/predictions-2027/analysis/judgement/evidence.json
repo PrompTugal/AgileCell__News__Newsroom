@@ -1,96 +1,96 @@
 {
-  "note": "Hand corrections to the record's evidence_strength. Rule: a piece citing a named study or report is at least mixed; data means the prediction rests on named figures. Pieces not listed keep the record's rating.",
+  "note": "Hand corrections to the record's evidence_type (the type of evidence a piece offers, not its quality; until 2026-12-11 evidence_strength and strength here). Rule: a piece citing a named study or report is at least mixed; data means the prediction rests on named figures. Pieces not listed keep the record's rating.",
   "overrides": {
     "publishers-unbundle-their-newsletters": {
-      "strength": "mixed",
+      "evidence_type": "mixed",
       "note": "Recorded as data, but six of seven figures are the author's own Haaretz and market figures without a source; one market price is from a beehiiv report."
     },
     "we-move-past-the-attention-economy": {
-      "strength": "mixed",
+      "evidence_type": "mixed",
       "note": "Cites a named Chartbeat finding on search and private referrals, without a figure; the rest is argument."
     },
     "bet-on-the-builders-your-future-depends-on-it": {
-      "strength": "mixed",
+      "evidence_type": "mixed",
       "note": "Cites a named Pew Research Center finding, though it is tangential to the core argument about backing builders."
     },
     "our-journalism-should-outlive-us": {
-      "strength": "mixed",
+      "evidence_type": "mixed",
       "note": "Cites the named RJI report on digital news preservation alongside personal experience."
     },
     "artisanal-organic-all-natural-news": {
-      "strength": "mixed",
+      "evidence_type": "mixed",
       "note": "Cites a named Pew Research Center finding on falling attention to news; the differentiation case is argument and the author calls it unproven."
     },
     "lets-stop-waiting-for-good-journalism-to-save-journalism": {
-      "strength": "mixed",
+      "evidence_type": "mixed",
       "note": "Cites the named RSF World Press Freedom Index for context; the case for shared infrastructure rests on argument."
     },
     "the-next-j-school-class-already-has-millions-of-followers": {
-      "strength": "mixed",
+      "evidence_type": "mixed",
       "note": "Cites the Reuters Institute Digital News Report 2026 on trust in creators, with no figure."
     },
     "another-ai-future-is-possible": {
-      "strength": "mixed",
+      "evidence_type": "mixed",
       "note": "Cites a Linux Foundation release on A2A support and a study commissioned by German public broadcasters; the futures are argued."
     },
     "newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior": {
-      "strength": "mixed",
+      "evidence_type": "mixed",
       "note": "Cites a named arXiv paper on population-scale simulation; adoption by newsrooms is argued."
     },
     "the-future-of-news-is-funnier": {
-      "strength": "mixed",
+      "evidence_type": "mixed",
       "note": "Cites named Annenberg School research on humour and recall, with no figure, alongside examples."
     },
     "the-year-we-learn-to-stop-worrying-and-love-audience-capture": {
-      "strength": "mixed",
+      "evidence_type": "mixed",
       "note": "Cites Editor & Publisher on a Pew study of subscription fatigue, with no figure, alongside historical examples."
     },
     "media-companies-move-past-storytelling-to-the-next-level-closeness": {
-      "strength": "mixed",
+      "evidence_type": "mixed",
       "note": "Cites a named Press Gazette ranking of Substack's traffic; the closeness argument rests on examples."
     },
     "newsrooms-bad-romance-with-prediction-markets": {
-      "strength": "opinion",
+      "evidence_type": "opinion",
       "note": "Sources are news reports and a reference work for dates, not studies; the case is argument by pattern."
     },
     "no-more-gates": {
-      "strength": "opinion",
+      "evidence_type": "opinion",
       "note": "The one figure is a count from a Wikipedia list; the prediction is playful opinion."
     },
     "corruption-reporting-roars-back-into-style": {
-      "strength": "opinion",
+      "evidence_type": "opinion",
       "note": "Cites congressional testimony, not a study; the prediction is the author's judgement."
     },
     "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems": {
-      "strength": "opinion",
+      "evidence_type": "opinion",
       "note": "Cites a Fast Company report on unionisation for context; the case is argument from science and technology studies."
     },
     "local-news-funding-builds-learning-in": {
-      "strength": "mixed",
+      "evidence_type": "mixed",
       "note": "No figures recorded, but the thesis rests on research findings on civic benefits of local news; kept as mixed."
     },
     "influencers-are-not-one-thing": {
-      "strength": "mixed",
+      "evidence_type": "mixed",
       "note": "No external source, but rests on the author's seven years of research and interviews with hundreds of creators."
     },
     "a-california-policy-byproduct-toughens-up-independent-publishers": {
-      "strength": "data",
+      "evidence_type": "data",
       "note": "Rests on LION's audit figure for uninsured publishers and the California Franchise Tax Board's credit terms."
     },
     "newsroom-ai-agents-should-help-people-talk-about-the-news": {
-      "strength": "anecdote",
+      "evidence_type": "anecdote",
       "note": "The named source is an encyclopedia entry on Farm Radio Forum, a historical example rather than a study; kept as anecdote."
     },
     "ai-detectors-become-must-have-software-for-anyone-working-in-journalism": {
-      "strength": "anecdote",
+      "evidence_type": "anecdote",
       "note": "The named source is a vendor's post about one misflagged text; the case rests on the author's newsroom experience."
     },
     "a-watergate-moment-for-sports-journalism": {
-      "strength": "anecdote",
+      "evidence_type": "anecdote",
       "note": "Named sources are news reports and the podcast about one story; the prediction rests on that single case."
     },
     "well-see-a-for-profit-boom-in-local-news": {
-      "strength": "anecdote",
+      "evidence_type": "anecdote",
       "note": "The named source is a fund announcement; the case rests on the founding of the author's own outlet."
     }
   }

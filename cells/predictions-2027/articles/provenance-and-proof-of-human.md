@@ -61,7 +61,7 @@ Our evidence rating for the twenty-two: none data, nine mixed, six anecdote, sev
 ## Infographics and graph
 
 - Infographics (being generated in phase 4): `visuals/infographics/journalists-will-have-to-prove-theyre-human.png`, `visuals/infographics/transparency-goes-mainstream.png`, `visuals/infographics/ai-detectors-become-must-have-software-for-anyone-working-in-journalism.png`, `visuals/infographics/everyone-will-try-to-credential-news-creators-in-2027-nobody-should.png`.
-- Charts: [themes](../visuals/charts/themes.svg), [disagreements](../visuals/charts/disagreements.svg), [evidence strength](../visuals/charts/evidence.svg).
+- Charts: [themes](../visuals/charts/themes.svg), [disagreements](../visuals/charts/disagreements.svg), [type of evidence](../visuals/charts/evidence.svg).
 - Graphs: [graphs/corpus.json](../graphs/corpus.json); per piece, [graphs/prediction/journalists-will-have-to-prove-theyre-human.json](../graphs/prediction/journalists-will-have-to-prove-theyre-human.json).
 
 ## What this does not claim

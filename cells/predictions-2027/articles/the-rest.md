@@ -55,7 +55,7 @@ Our evidence rating for the twenty: two data (Anand, Workneh), seven mixed, four
 ## Infographics and graph
 
 - Infographics (being generated in phase 4): `visuals/infographics/corruption-reporting-roars-back-into-style.png`, `visuals/infographics/journalism-will-confront-its-crisis-of-imagination.png`, `visuals/infographics/civic-media-becomes-a-field-of-its-own.png`.
-- Charts: [themes](../visuals/charts/themes.svg), [evidence strength](../visuals/charts/evidence.svg).
+- Charts: [themes](../visuals/charts/themes.svg), [type of evidence](../visuals/charts/evidence.svg).
 - Graphs: [graphs/corpus.json](../graphs/corpus.json); per piece, [graphs/prediction/civic-media-becomes-a-field-of-its-own.json](../graphs/prediction/civic-media-becomes-a-field-of-its-own.json).
 
 ## What this does not claim

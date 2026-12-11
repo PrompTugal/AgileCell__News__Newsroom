@@ -70,7 +70,7 @@ From the stated roles: Klein's Envoy gains if newsrooms push for agents; Boston 
 | more than 150 | organisations supporting the A2A protocol | Linux Foundation release, as cited by Scott Klein | Klein |
 | 25-year low | global press freedom in 2026 | Reporters Without Borders, as cited by Alexandra Borchardt | Borchardt |
 
-Evidence strength across the eight, by our analysis: one rests on data (Pachal), five are mixed, two are opinion (Karolian, Meehan).
+Type of evidence across the eight, by our analysis (the type, not its quality): one rests on data (Pachal), five are mixed, two are opinion (Karolian, Meehan).
 
 ## What this does not claim
 

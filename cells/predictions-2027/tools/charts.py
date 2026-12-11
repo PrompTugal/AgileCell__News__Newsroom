@@ -3,7 +3,7 @@
 
 Reads corpus/corpus.json and, when present, analysis/*.json, and writes to visuals/charts/:
   themes.svg          pieces per theme (one series, one axis)
-  evidence.svg        evidence strength by theme (stacked, ordinal blue ramp)
+  evidence.svg        type of evidence by theme (stacked, ordinal blue ramp); the type, not its quality
   organisations.svg   organisations named by two or more pieces
   disagreements.svg   the nine disagreements, two sides per row, coloured by type (incompatible,
                       tension, complementary); until 2026-12-11 contradictions.svg
@@ -78,7 +78,7 @@ def norm_strength(v):
 
 
 def load_evidence(analysis_dir):
-    """Return {slug: strength} from analysis/evidence*.json, tolerant of a few shapes."""
+    """Return {slug: evidence type} from analysis/evidence*.json, tolerant of a few shapes."""
     for name in ("evidence.json", "evidence_strength.json", "evidence-strength.json"):
         d = load(os.path.join(analysis_dir, name))
         if d is None:
@@ -93,7 +93,7 @@ def load_evidence(analysis_dir):
         for r in rows or []:
             if not isinstance(r, dict):
                 continue
-            s = norm_strength(first(r, "strength", "evidence", "level", "rating", "score", "grade"))
+            s = norm_strength(first(r, "evidence_type", "strength", "evidence", "level", "rating", "score", "grade"))
             if r.get("slug") and s:
                 out[r["slug"]] = s
         if out:
@@ -280,7 +280,7 @@ def chart_evidence(records, ev):
             x += w
         total = sum(c.values())
         body.append('<text class="t" x="%.1f" y="%d" font-size="12">%d</text>' % (x + 6, y + 16, total))
-    return svg_doc(W, H, "Evidence strength by theme", "Pieces in each theme by what their case rests on, as rated in the analysis.", "".join(body))
+    return svg_doc(W, H, "Type of evidence by theme", "Pieces in each theme by the type of evidence they offer, not its quality.", "".join(body))
 
 
 def chart_disagreements(records, cons):

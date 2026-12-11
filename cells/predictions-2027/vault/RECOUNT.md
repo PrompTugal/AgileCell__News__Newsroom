@@ -26,7 +26,7 @@ The read key cannot change the vault. The commands below need Python 3; the trip
 | Number | What it counts | File in the vault | Expected output |
 | --- | --- | --- | --- |
 | 103 | records, one per piece | `data/corpus.json`, `data/records/` | `103` |
-| 7 / 41 / 23 / 32 | evidence strength: data, mixed, anecdote, opinion | `analysis/evidence.json` | `Counter({'mixed': 41, 'opinion': 32, 'anecdote': 23, 'data': 7})` |
+| 7 / 41 / 23 / 32 | type of evidence (not its quality): data, mixed, anecdote, opinion | `analysis/evidence.json` | `Counter({'mixed': 41, 'opinion': 32, 'anecdote': 23, 'data': 7})` |
 | 12 | evidence ratings the analyst corrected from the record | `analysis/evidence.json` | `12` |
 | 110 (65 / 21 / 1 / 17 / 6) | relations between pieces: supports, extends, and 24 disagreements: incompatible, tension, complementary | `analysis/relations.json` | `110 Counter({'supports': 65, 'extends': 21, 'tension': 17, 'complementary': 6, 'incompatible': 1})` |
 | 24 | disagreement edges re-labelled from contradicts on 2026-12-11 | `analysis/relations.json` | `24` |
@@ -44,20 +44,26 @@ python3 -c "import json;print(len(json.load(open('data/corpus.json'))['records']
 python3 -c "import glob;print(len(glob.glob('data/records/*.json')))"
 ```
 
-Evidence strength, after the analyst's corrections:
+Type of evidence, after the analyst's corrections (the type a piece offers, not a measure of its quality):
 
 ```
-python3 -c "import json,collections as c;print(c.Counter(r['strength'] for r in json.load(open('analysis/evidence.json'))['records']))"
+python3 -c "import json,collections as c;print(c.Counter(r['evidence_type'] for r in json.load(open('analysis/evidence.json'))['records']))"
 ```
 
-The 12 corrections (each record keeps the strength it had before, in `recorded`, and a note):
+The 12 corrections (each record keeps the type it had before, in `recorded`, and a note):
 
 ```
 python3 -c "import json;print(sum(r['corrected'] for r in json.load(open('analysis/evidence.json'))['records']))"
 ```
 
-The records in `data/records/` keep the strength as first recorded (data 8, mixed 29, anecdote 29,
+The records in `data/records/` keep the type as first recorded, in `evidence_type` (data 8, mixed 29, anecdote 29,
 opinion 37); `analysis/evidence.json` holds the rating after correction, which is the one the articles use.
+
+```
+python3 -c "import json,glob,collections as c;print(c.Counter(json.load(open(f))['evidence_type'] for f in glob.glob('data/records/*.json')))"
+```
+
+Expected: `Counter({'opinion': 37, 'mixed': 29, 'anecdote': 29, 'data': 8})`.
 
 Relations, by kind:
 

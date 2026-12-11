@@ -7,7 +7,7 @@ Reads:
   analysis/judgement/relations.json     between-piece edges (supports, extends, and the three disagreement
                                         types: incompatible, tension, complementary)
   analysis/judgement/disagreements.json the nine disagreements, side by side, each with a type and a reason
-  analysis/judgement/evidence.json      corrections to a record's evidence_strength, with notes
+  analysis/judgement/evidence.json      corrections to a record's evidence_type, with notes
   analysis/judgement/stakes.json        where the author's stated organisation gains
   analysis/judgement/checkable.json     how to check each checkable prediction
 
@@ -32,7 +32,7 @@ from pathlib import Path
 CELL = Path(__file__).resolve().parent.parent
 THEME_IDS = ["ai-must-pay", "agents-as-readers", "builders-and-open-models",
              "provenance-and-proof-of-human", "sceptics-and-offline", "business-models", "the-rest"]
-STRENGTHS = ["data", "mixed", "anecdote", "opinion"]
+EVIDENCE_TYPES = ["data", "mixed", "anecdote", "opinion"]  # the type of evidence, not its quality
 DISAGREE = ["incompatible", "tension", "complementary"]  # until 2026-12-11 one type, "contradicts"
 RELS = {"supports", "extends", *DISAGREE}
 BANNED = re.compile(r"\b(perfect|perfectly|best|most|largest|unusually|simple|almost|mostly)\b", re.I)
@@ -142,33 +142,33 @@ def build_evidence(records, judge, themes_of):
     over = judge.get("overrides", {})
     rows, flags = [], []
     for r in records:
-        s, recorded = r["slug"], r.get("evidence_strength")
+        s, recorded = r["slug"], r.get("evidence_type")
         src = named_sources(r)
         nums = len(r.get("numbers") or [])
         if s in over:
-            strength, note = over[s]["strength"], over[s]["note"]
+            etype, note = over[s]["evidence_type"], over[s]["note"]
         else:
-            strength = recorded
+            etype = recorded
             note = (f"As recorded: {nums} figure(s), {len(src)} with a named source"
                     + (f" ({'; '.join(src)})." if src else "."))
             if recorded in ("opinion", "anecdote") and src:
                 flags.append(s)
-        if strength not in STRENGTHS:
-            raise SystemExit(f"evidence: {s} has strength {strength}")
-        rows.append({"slug": s, "author": r["author"]["name"], "strength": strength,
-                     "recorded": recorded, "corrected": strength != recorded, "note": note})
+        if etype not in EVIDENCE_TYPES:
+            raise SystemExit(f"evidence: {s} has evidence_type {etype}")
+        rows.append({"slug": s, "author": r["author"]["name"], "evidence_type": etype,
+                     "recorded": recorded, "corrected": etype != recorded, "note": note})
     if flags:
         warn(f"evidence: rated opinion/anecdote but cite a named source, no judgement yet: {flags}")
-    by_theme = OrderedDict((t, OrderedDict((k, 0) for k in STRENGTHS)) for t in THEME_IDS)
+    by_theme = OrderedDict((t, OrderedDict((k, 0) for k in EVIDENCE_TYPES)) for t in THEME_IDS)
     for row in rows:
         for t in themes_of[row["slug"]]:
-            by_theme[t][row["strength"]] += 1
+            by_theme[t][row["evidence_type"]] += 1
     summary = {"pieces": len(rows),
-               "by_strength": OrderedDict((k, sum(1 for x in rows if x["strength"] == k)) for k in STRENGTHS),
+               "by_type": OrderedDict((k, sum(1 for x in rows if x["evidence_type"] == k)) for k in EVIDENCE_TYPES),
                "corrected": sum(1 for x in rows if x["corrected"]),
                "by_theme": by_theme,
                "to_review": flags}
-    return {"note": "Scale: data (rests on named figures), mixed (some named sources plus argument or own experience), "
+    return {"note": "The type of evidence a piece offers, not a measure of its quality. Types: data (rests on named figures), mixed (some named sources plus argument or own experience), "
                     "anecdote (examples and own experience), opinion (argument). A piece citing a named study or report is at least mixed.",
             "records": rows, "summary": summary}
 
@@ -232,7 +232,7 @@ def counts_block(records, themes, rels, contra, ev, stakes, chk):
              f"{rc['complementary']} complementary).",
              f"- Disagreements: {len(contra['disagreements'])} ("
              + ", ".join(f"{sum(1 for c in contra['disagreements'] if c['type'] == t)} {t}" for t in DISAGREE) + ").",
-             "- Evidence: " + ", ".join(f"{k} {v}" for k, v in ev["summary"]["by_strength"].items())
+             "- Type of evidence: " + ", ".join(f"{k} {v}" for k, v in ev["summary"]["by_type"].items())
              + f"; {ev['summary']['corrected']} corrected from the record.",
              f"- Stakes: {stakes['summary']['none_evident']} none evident; {len(stakes['summary']['pending'])} pending.",
              f"- Checkable predictions: {chk['count']}.",

@@ -133,7 +133,9 @@ def convert(d, commit):
         "recommendations": [c(r) for r in d.get("recommendations", [])],
         "predictions": preds,
         "tags": d.get("tags", []), "themes": themes,
-        "evidence_strength": d.get("evidence_strength"),
+        # The extracts call it evidence_strength; the records say evidence_type (the type of evidence a piece
+        # offers, not its quality; renamed 2026-12-11, external review round 1, part 2).
+        "evidence_type": d.get("evidence_type", d.get("evidence_strength")),
         "verification": {"status": "extracted", "read_at": d.get("fetched"), "checked_at": None,
                          "extract": f"SGit-AI/SGit-AI__Website__Newsroom@{commit}:admin/notes/2026-12-11__predictions-2027/extracts/{d['slug']}.json",
                          "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."

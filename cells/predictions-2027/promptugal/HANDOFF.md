@@ -16,7 +16,7 @@ disagreements, the seven themes, and last the two pt-PT drafts.
 | --- | --- | --- | --- |
 | 1 | pred27-our-view | opinion, author PrompTugal | Our view: every part of a different answer is in the 103 pieces; none of the 103 records puts the data with its source. The lead's argument and wording, kept except where the rules required a change. States our stake. |
 | 2 | pred27-our-contribution | opinion, author PrompTugal | Pay by the read (monetised page by page), pay the sources (proposed, simulated), sources own their data. With Dinis's answers as editor (below). |
-| 3 | pred27-hub | news | The way in: 103 pieces, seven themes, nine disagreements, evidence strength, who gains, 16 checkable predictions, the vault. Connects to every other entry. |
+| 3 | pred27-hub | news | The way in: 103 pieces, seven themes, nine disagreements, type of evidence, who gains, 16 checkable predictions, the vault. Connects to every other entry. |
 | 4 | pred27-the-contradictions | news | The disagreements (the id and slug keep their old name): nine places where the pieces disagree, both sides named, each with a type, the analyst's call: 1 incompatible (agents in 2027, which December 2027 can decide), 5 tension, 3 complementary. |
 | 5 | pred27-ai-must-pay | news | 8 pieces: getting value back from Google and AI firms. Key figure 40% (Aggarwal). |
 | 6 | pred27-agents-as-readers | news | 11 pieces: bots and personal agents as the reader. Key figure 25% (Verma). |

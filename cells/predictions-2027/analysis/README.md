@@ -13,7 +13,7 @@ quotes here; every list links to the original.
 | `themes.json` | seven themes with summary, slugs and count; `assignments` (slug to one or two theme ids); `changed_from_import` | build.py |
 | `relations.json` | between-piece edges `{from_slug, to_slug, rel, why}`, and for a disagreement edge `reason`, `was` and `relabelled`; read by `tools/build_graphs.py` | build.py from judgement |
 | `disagreements.json` | the nine disagreements, each with a `type` (incompatible, tension, complementary), a one-line `reason`, both sides' positions, slugs and authors. Until 11 December 2026 this file was `contradictions.json` (key `contradictions`); the vault app still reads the old name if the new one is missing | build.py from judgement |
-| `evidence.json` | strength per piece (data, mixed, anecdote, opinion) with a note; summary by strength and by theme | build.py |
+| `evidence.json` | `evidence_type` per piece (data, mixed, anecdote, opinion) with a note; summary by type (`by_type`) and by theme. The type of evidence a piece offers, not a measure of its quality. Until 11 December 2026 the field was `strength` (`by_strength`), and `evidence_strength` in the records | build.py |
 | `stakes.json` | where the author's stated organisation gains if the prediction comes true | build.py from judgement |
 | `checkable.json`, `checkable.md` | every checkable prediction, with how to check, to score in December 2027 | build.py |
 | `gaps.md` | what none of the 103 records say, including our view | hand |
@@ -46,7 +46,7 @@ Run `python3 analysis/build.py` from the cell folder after any corpus or judgeme
   (`agents-timing`), 5 tension, 3 complementary (`pay-vs-block-and-build`, `personality-vs-process`,
   `podcast-video`). The Havens and Klein edge is a tension: one publisher's agent channel can exist
   alongside Klein's view. Every re-labelled edge and group keeps `was` and `relabelled` (2026-12-11).
-- **Evidence.** Start from the record's `evidence_strength`. A piece citing a named study or report is at
+- **Type of evidence.** This is the type of evidence a piece offers for its case, not a measure of how good that evidence is: a piece rated data can rest on weak figures, and an opinion piece can be sound argument. Start from the record's `evidence_type`. A piece citing a named study or report is at
   least mixed; "data" needs named figures under the prediction. Corrections carry a note. `build.py`
   flags any opinion or anecdote piece with a named source that has no judgement yet.
 - **Stakes.** From `author.role_as_stated` only. "None evident" where the stated role gives no
@@ -61,7 +61,7 @@ Run `python3 analysis/build.py` from the cell folder after any corpus or judgeme
 - Theme assignments changed from the import: 0.
 - Relations: 110 (65 supports, 21 extends, 24 disagreements: 1 incompatible, 17 tension, 6 complementary).
 - Disagreements: 9 (1 incompatible, 5 tension, 3 complementary).
-- Evidence: data 7, mixed 41, anecdote 23, opinion 32; 12 corrected from the record.
+- Type of evidence: data 7, mixed 41, anecdote 23, opinion 32; 12 corrected from the record.
 - Stakes: 23 none evident; 0 pending.
 - Checkable predictions: 16.
 <!-- counts:end -->

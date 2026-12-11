@@ -251,7 +251,7 @@
       },
       "description": "Supporting claims, paraphrased."
     },
-    "evidence_strength": {
+    "evidence_type": {
       "enum": [
         "data",
         "mixed",
@@ -259,7 +259,7 @@
         "opinion",
         null
       ],
-      "description": "How the piece supports its thesis, as judged at extraction."
+      "description": "The type of evidence the piece offers for its thesis, as judged at extraction: data, mixed, anecdote or opinion. It is the type, not a measure of the evidence's quality. Until 2026-12-11 this field was evidence_strength."
     },
     "quote_status": {
       "enum": [

@@ -67,7 +67,7 @@ Our evidence rating for the 36: four data, eighteen mixed, seven anecdote, seven
 ## Infographics and graph
 
 - Infographics (being generated in phase 4): `visuals/infographics/local-news-funding-goes-local.png`, `visuals/infographics/the-year-that-local-news-becomes-an-investable-asset.png`, `visuals/infographics/were-going-to-tackle-the-proximity-paradox.png`, `visuals/infographics/subscriptions-stop-being-about-access.png`.
-- Charts: [themes](../visuals/charts/themes.svg), [evidence strength](../visuals/charts/evidence.svg), [organisations named](../visuals/charts/organisations.svg).
+- Charts: [themes](../visuals/charts/themes.svg), [type of evidence](../visuals/charts/evidence.svg), [organisations named](../visuals/charts/organisations.svg).
 - Graphs: [graphs/corpus.json](../graphs/corpus.json); per piece, [graphs/prediction/the-year-that-local-news-becomes-an-investable-asset.json](../graphs/prediction/the-year-that-local-news-becomes-an-investable-asset.json).
 
 ## What this does not claim

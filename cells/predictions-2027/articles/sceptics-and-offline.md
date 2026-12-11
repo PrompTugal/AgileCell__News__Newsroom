@@ -60,7 +60,7 @@ Our evidence rating for the fifteen: none data, three mixed, four anecdote, eigh
 ## Infographics and graph
 
 - Infographics (being generated in phase 4): `visuals/infographics/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy.png`, `visuals/infographics/the-backlash-against-ai-slop-is-just-getting-started.png`, `visuals/infographics/to-survive-ai-newsrooms-build-community-offline.png`.
-- Charts: [themes](../visuals/charts/themes.svg), [evidence strength](../visuals/charts/evidence.svg), [disagreements](../visuals/charts/disagreements.svg).
+- Charts: [themes](../visuals/charts/themes.svg), [type of evidence](../visuals/charts/evidence.svg), [disagreements](../visuals/charts/disagreements.svg).
 - Graphs: [graphs/corpus.json](../graphs/corpus.json); per piece, [graphs/prediction/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy.json](../graphs/prediction/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy.json).
 
 ## What this does not claim
