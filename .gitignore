@@ -1,2 +1,7 @@
 __pycache__/
 *.pyc
+# Media lives in the vault (wh0vdu7y), not in Git: restore with cells/predictions-2027/tools/fetch_media.py
+cells/predictions-2027/visuals/infographics/*.png
+cells/predictions-2027/video/*.mp4
+cells/predictions-2027/video/frames/*.png
+cells/predictions-2027/promptugal/images/

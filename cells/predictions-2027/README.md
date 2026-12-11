@@ -20,6 +20,10 @@ Brief: `admin/notes/2026-12-11__predictions-2027/brief.md` in `SGit-AI/SGit-AI__
 | `video/` | the explainer |
 | `tools/` | the scripts that build and check all of the above |
 
+## Media
+
+Media (the 103 infographics, the video and its frames, the PrompTugal images) lives in the vault `wh0vdu7y`, not in Git (Dinis, 11 Dec 2026). Anyone can open it in the vault browser or clone it with the public read key in `cell.json`; `python3 tools/fetch_media.py` restores it into this folder.
+
 ## Rules
 
 Nieman Lab's text is theirs: paraphrase, one or two quotes of 20 words or fewer per piece, always a link.

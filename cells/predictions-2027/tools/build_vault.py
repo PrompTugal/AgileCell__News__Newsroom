@@ -32,7 +32,7 @@ import sys
 import tempfile
 
 PLACEHOLDER = "const FALLBACK = /*__DATA__*/{};"
-MANAGED = ["index.html", "app.json", "README.md", "data", "analysis", "visuals", "articles", "video"]
+MANAGED = ["index.html", "app.json", "README.md", "data", "analysis", "visuals", "articles", "video", "promptugal"]
 
 
 def load(path):
@@ -214,7 +214,11 @@ def main(argv=None):
         "infographics": copy_glob(os.path.join(cell, "visuals", "infographics", "*.png"), os.path.join(out, "visuals", "infographics"), written),
         "charts": copy_glob(os.path.join(cell, "visuals", "charts", "*.svg"), os.path.join(out, "visuals", "charts"), written),
         "video": copy_glob(os.path.join(cell, "video", "explainer.*"), os.path.join(out, "video"), written)
-                 + copy_glob(os.path.join(cell, "video", "*.md"), os.path.join(out, "video"), written),
+                 + copy_glob(os.path.join(cell, "video", "*.md"), os.path.join(out, "video"), written)
+                 + copy_glob(os.path.join(cell, "video", "frames", "*.png"), os.path.join(out, "video", "frames"), written),
+        "promptugal": copy_glob(os.path.join(cell, "promptugal", "*.*"), os.path.join(out, "promptugal"), written)
+                      + copy_glob(os.path.join(cell, "promptugal", "images", "*"), os.path.join(out, "promptugal", "images"), written)
+                      + copy_glob(os.path.join(cell, "promptugal", "pt", "*"), os.path.join(out, "promptugal", "pt"), written),
         "articles": copy_glob(os.path.join(cell, "articles", "*.md"), os.path.join(out, "articles"), written),
     }
 

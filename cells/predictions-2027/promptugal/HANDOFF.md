@@ -113,6 +113,10 @@ including this package; until then, Dinis's answers above stand.
 7. **Our view says we took none of the authors' text;** the vault records do hold one short quote per piece, as
    extracted. Worth a line from the lead if that matters for the rights ruling.
 
+## Images
+
+The images are not in Git: they are in the vault at `promptugal/images/` (open it with the public read key below, or run `python3 tools/fetch_media.py` in the cell folder to restore `promptugal/images/` locally).
+
 ## The vault
 
 - Open the map: https://dev.vault.sgraph.ai/#sgit_public_read_4949ab03345f9a5eaf057b6e34d52bd7147a3e43c21528d0c113bb5b6c67a691%3Awh0vdu7y
