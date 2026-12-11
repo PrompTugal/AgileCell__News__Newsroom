@@ -11,7 +11,7 @@ The site renders a story body as plain text split into paragraphs on blank lines
 the body is the full article as plain paragraphs: headings become their own short paragraph, list items and table
 rows become sentences, links become their text (every link is listed under References instead).
 
-Usage: python3 tools/package_promptugal.py [--cell DIR] [--no-images]
+Usage: python3 tools/package_promptugal.py [--cell DIR] [--no-images] [--out DIR] [--manifest FILE]
 Then:  node promptugal/check.mjs   (the site's own validator, plus the style check)
 """
 import argparse
@@ -224,11 +224,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cell", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
     ap.add_argument("--no-images", action="store_true")
+    ap.add_argument("--out", help="output folder (default <cell>/promptugal)")
+    ap.add_argument("--manifest", help="manifest file (default <cell>/promptugal/manifest.json)")
     a = ap.parse_args()
     cell = os.path.abspath(a.cell)
-    out = os.path.join(cell, "promptugal")
-    manifest = load(os.path.join(out, "manifest.json"))
-    edits = load(os.path.join(out, "edits.json"))
+    home = os.path.join(cell, "promptugal")
+    out = os.path.abspath(a.out) if a.out else home
+    manifest = load(a.manifest or os.path.join(home, "manifest.json"))
+    edits = load(os.path.join(home, "edits.json"))
     vault = load(os.path.join(cell, "cell.json"))["vault"]
     corpus = load(os.path.join(cell, "corpus/corpus.json"))["records"]
     by_slug = {r["slug"]: r for r in corpus}
@@ -294,7 +297,8 @@ def main():
     with open(os.path.join(out, "entries.json"), "w", encoding="utf-8") as f:
         json.dump(doc, f, indent=1, ensure_ascii=False)
         f.write("\n")
-    print(f"wrote {len(entries)} entries, {len(entries)} reader versions, {len(wanted)} infographics, {len(charts)} charts to {out}")
+    written = sum(1 for x in manifest["articles"] if not x.get("keep_reader_version"))
+    print(f"wrote {len(entries)} entries, {written} reader versions, {len(wanted)} infographics, {len(charts)} charts to {out}")
 
 
 if __name__ == "__main__":
