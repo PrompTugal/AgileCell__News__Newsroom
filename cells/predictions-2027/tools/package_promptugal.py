@@ -246,7 +246,7 @@ def main():
         images = image_list(art, by_slug)
         for im in images:
             (charts.add(im["chart"]) if "chart" in im else wanted.add(im["infographic"]))
-        body = plain(md_body)
+        body = plain(md_body) + "\n\nWhere this comes from\n\n" + WHERE_FROM
         standfirst = meta["teaser"]
         if len(standfirst) > 300:
             raise SystemExit(f"{slug}: standfirst over 300 characters")

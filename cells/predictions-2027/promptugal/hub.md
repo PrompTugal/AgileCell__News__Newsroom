@@ -18,7 +18,7 @@ status: proposed, not yet signed off
 
 ## Our view
 
-**Our view: every part is on the table, nobody joins them at the source.** Every part of a different answer is in the 103 pieces: vaults, licensing, consent, payment. None of them puts the data with its source. That is our bet, and we state our stake in it. The evidence behind it is in our-view-notes.md.
+**Our view: every part is on the table, nobody joins them at the source.** Every part of a different answer is in the 103 pieces: vaults, licensing, consent, payment. None of them puts the data with its source. That is our bet, and we state our stake in it. The evidence behind it is in our notes in the vault.
 
 *Nieman Lab's Predictions for Journalism 2027 had 103 short pieces on 11 December 2026, with more due by 17 December. We read every one through an extract of its page, kept a record of each (thesis, figures with their sources, organisations named, one short quote), built a semantic graph per piece, per author and for the whole collection, and sorted them into seven themes. Then we looked for where they agree, where they contradict each other, which rest on data, who gains if they come true, and what none of them say. This page is the way in. Every theme has its own article, and everything we made is in a public, beta vault you can open.*
 
@@ -47,7 +47,7 @@ A piece can sit in two themes, so the counts add to more than 103.
 
 ## The contradictions
 
-Read together, the pieces disagree in nine places. Four are the ones we set out to test; five came out of the records. The contradictions sets out each pair, with both sides linked. In short: where audiences are; AI at scale against retreat; platforms paying against blocking and building our own; credentialing creators against nobody should; agents in 2027 or not; person or process; serve or provoke; nonprofit or for-profit; video or listening.
+Read together, the pieces disagree in nine places. Four are the ones we set out to test; five came out of the records. Our article The contradictions sets out each pair, with both sides named. In short: where audiences are; AI at scale against retreat; platforms paying against blocking and building our own; credentialing creators against nobody should; agents in 2027 or not; person or process; serve or provoke; nonprofit or for-profit; video or listening.
 
 ## How strong is the evidence
 

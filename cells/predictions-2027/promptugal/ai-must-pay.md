@@ -16,7 +16,7 @@ status: proposed, not yet signed off
 
 *PrompTugal.news · 11 December 2026*
 
-*Eight of the 103 pieces in Nieman Lab's Predictions for Journalism 2027 start from the same loss: AI answers and platform changes take traffic and value from publishers. They split on the answer: AI firms as paying customers, regulators and coalitions forcing better terms, selling the facts under the article, or leaving. Our map of the eight, every claim linked to the original.*
+*Eight of the 103 pieces in Nieman Lab's Predictions for Journalism 2027 start from the same loss: AI answers and platform changes take traffic and value from publishers. They split on the answer: AI firms as paying customers, regulators and coalitions forcing better terms, selling the facts under the article, or leaving. Our map of the eight; every piece we cite is listed under References.*
 
 ## In short
 
