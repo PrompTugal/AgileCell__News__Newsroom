@@ -415,14 +415,20 @@
     {
       "from": "newsroom-ai-agents-should-help-people-talk-about-the-news/piece",
       "to": "another-ai-future-is-possible/piece",
-      "rel": "contradicts",
-      "note": "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push."
+      "rel": "incompatible",
+      "note": "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push.",
+      "reason": "As forecasts on newsroom agents in 2027: Kwong expects newsrooms to deploy agents in their community channels in 2027, Klein expects the agent future for local news not to arrive by 2027; on our reading both cannot hold, decidable by December 2027.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:robin-kwong",
       "to": "person:scott-klein",
-      "rel": "contradicts",
-      "note": "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push."
+      "rel": "incompatible",
+      "note": "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push.",
+      "reason": "As forecasts on newsroom agents in 2027: Kwong expects newsrooms to deploy agents in their community channels in 2027, Klein expects the agent future for local news not to arrive by 2027; on our reading both cannot hold, decidable by December 2027.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "subscriptions-in-a-world-of-agents/piece",
@@ -432,14 +438,20 @@
     {
       "from": "subscriptions-in-a-world-of-agents/piece",
       "to": "another-ai-future-is-possible/piece",
-      "rel": "contradicts",
-      "note": "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action."
+      "rel": "tension",
+      "note": "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action.",
+      "reason": "One major publisher building an agent channel (Havens) can coexist with Klein's view that the agent future for local news is not here by 2027 and platform control is the default.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:m-scott-havens",
       "to": "person:scott-klein",
-      "rel": "contradicts",
-      "note": "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action."
+      "rel": "tension",
+      "note": "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action.",
+      "reason": "One major publisher building an agent channel (Havens) can coexist with Klein's view that the agent future for local news is not here by 2027 and platform control is the default.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     }
   ]
 }

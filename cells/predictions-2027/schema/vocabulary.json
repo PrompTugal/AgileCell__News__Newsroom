@@ -1,6 +1,6 @@
 {
   "title": "Predictions 2027 graph vocabulary",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "namespace": "https://promptugal.news/ns/pred#",
   "prefix": "pred",
   "id_base": "https://promptugal.news/id/pred/",
@@ -81,9 +81,8 @@
       "see_also": [],
       "from_brief": true,
       "allowed": [
-        ["evidence", "claim"], ["evidence", "prediction"], ["evidence", "recommendation"],
-        ["claim", "prediction"], ["claim", "claim"], ["claim", "recommendation"],
-        ["piece", "piece"], ["person", "person"]
+        ["evidence", "claim"], ["evidence", "prediction"], ["evidence", "recommendation"], ["claim", "prediction"],
+        ["claim", "claim"], ["claim", "recommendation"], ["piece", "piece"], ["person", "person"]
       ]
     },
     "cites": {
@@ -93,23 +92,45 @@
       "see_also": ["https://schema.org/citation"],
       "from_brief": true,
       "allowed": [
-        ["claim", "organisation"], ["claim", "product"],
-        ["prediction", "organisation"], ["prediction", "product"],
-        ["recommendation", "organisation"], ["recommendation", "product"],
-        ["evidence", "organisation"], ["evidence", "product"],
+        ["claim", "organisation"], ["claim", "product"], ["prediction", "organisation"], ["prediction", "product"],
+        ["recommendation", "organisation"], ["recommendation", "product"], ["evidence", "organisation"], ["evidence", "product"],
         ["piece", "organisation"], ["piece", "product"]
       ]
     },
-    "contradicts": {
-      "property": "contradicts",
-      "label": "contradicts",
-      "comment": "The source says the opposite of the target. Between pieces or authors: they disagree.",
+    "incompatible": {
+      "property": "incompatible",
+      "label": "incompatible with",
+      "comment": "The source and the target cannot both be true: as forecasts or claims, one rules the other out. Between pieces or authors: a disagreement that events can decide.",
       "see_also": [],
-      "from_brief": true,
+      "from_brief": false,
+      "why": "Split from the brief's contradicts on 2026-12-11 (external review round 1, part 2): contradicts lumped together pairs that cannot both hold with pairs that only pull apart.",
       "allowed": [
         ["claim", "claim"], ["prediction", "prediction"], ["claim", "prediction"], ["prediction", "claim"],
-        ["evidence", "claim"], ["evidence", "prediction"],
-        ["piece", "piece"], ["person", "person"]
+        ["evidence", "claim"], ["evidence", "prediction"], ["piece", "piece"], ["person", "person"]
+      ]
+    },
+    "tension": {
+      "property": "tension",
+      "label": "in tension with",
+      "comment": "The source and the target pull in different directions, in what they expect or recommend, but both can hold at once. Between pieces or authors: they disagree on emphasis or strategy.",
+      "see_also": [],
+      "from_brief": false,
+      "why": "Split from the brief's contradicts on 2026-12-11 (external review round 1, part 2).",
+      "allowed": [
+        ["claim", "claim"], ["prediction", "prediction"], ["claim", "prediction"], ["prediction", "claim"],
+        ["evidence", "claim"], ["evidence", "prediction"], ["piece", "piece"], ["person", "person"]
+      ]
+    },
+    "complementary": {
+      "property": "complementary",
+      "label": "complementary to",
+      "comment": "The source and the target take different approaches that can coexist and even help each other. Between pieces or authors: framed as opposed, yet one can serve the other.",
+      "see_also": [],
+      "from_brief": false,
+      "why": "Split from the brief's contradicts on 2026-12-11 (external review round 1, part 2).",
+      "allowed": [
+        ["claim", "claim"], ["prediction", "prediction"], ["claim", "prediction"], ["prediction", "claim"],
+        ["evidence", "claim"], ["evidence", "prediction"], ["piece", "piece"], ["person", "person"]
       ]
     },
     "extends": {
@@ -151,8 +172,7 @@
       "see_also": [],
       "from_brief": true,
       "allowed": [
-        ["evidence", "claim"], ["evidence", "prediction"],
-        ["organisation", "claim"], ["product", "claim"],
+        ["evidence", "claim"], ["evidence", "prediction"], ["organisation", "claim"], ["product", "claim"],
         ["piece", "theme"]
       ]
     },
@@ -181,16 +201,53 @@
       "see_also": ["http://www.w3.org/ns/prov#wasDerivedFrom"],
       "from_brief": false,
       "why": "Links a piece to what it says, so claims, predictions and evidence can be grouped by piece, author and theme.",
-      "allowed": [["piece", "claim"], ["piece", "prediction"], ["piece", "recommendation"]]
+      "allowed": [
+        ["piece", "claim"], ["piece", "prediction"], ["piece", "recommendation"]
+      ]
+    }
+  },
+  "retired_edge_types": {
+    "contradicts": {
+      "property": "contradicts",
+      "label": "contradicts",
+      "comment": "The source says the opposite of the target. Between pieces or authors: they disagree.",
+      "retired": "2026-12-11",
+      "replaced_by": ["incompatible", "tension", "complementary"],
+      "note": "Not used in any graph after 2026-12-11. Each re-labelled edge keeps was: contradicts and the date (JSON) and pred:previousLabel and pred:relabelledOn (RDF).",
+      "allowed": [
+        ["claim", "claim"], ["prediction", "prediction"], ["claim", "prediction"], ["prediction", "claim"],
+        ["evidence", "claim"], ["evidence", "prediction"], ["piece", "piece"], ["person", "person"]
+      ]
     }
   },
   "themes": {
-    "ai-must-pay": {"label": "AI must pay", "summary": "AI companies should pay for, license or stop taking journalism."},
-    "agents-as-readers": {"label": "Agents as readers", "summary": "Software agents become a reading audience and a distribution channel."},
-    "builders-and-open-models": {"label": "Builders and open models", "summary": "Newsrooms build their own tools, often on open models."},
-    "provenance-and-proof-of-human": {"label": "Provenance and proof of human", "summary": "Showing where content comes from and that people made it."},
-    "sceptics-and-offline": {"label": "Sceptics and going offline", "summary": "Doubts about AI and platforms, and a turn to offline and in-person work."},
-    "business-models": {"label": "Business models", "summary": "How journalism is paid for: subscriptions, philanthropy, partnerships, creators."},
-    "the-rest": {"label": "The rest", "summary": "Pieces outside the six main themes."}
+    "ai-must-pay": {
+      "label": "AI must pay",
+      "summary": "AI companies should pay for, license or stop taking journalism."
+    },
+    "agents-as-readers": {
+      "label": "Agents as readers",
+      "summary": "Software agents become a reading audience and a distribution channel."
+    },
+    "builders-and-open-models": {
+      "label": "Builders and open models",
+      "summary": "Newsrooms build their own tools, often on open models."
+    },
+    "provenance-and-proof-of-human": {
+      "label": "Provenance and proof of human",
+      "summary": "Showing where content comes from and that people made it."
+    },
+    "sceptics-and-offline": {
+      "label": "Sceptics and going offline",
+      "summary": "Doubts about AI and platforms, and a turn to offline and in-person work."
+    },
+    "business-models": {
+      "label": "Business models",
+      "summary": "How journalism is paid for: subscriptions, philanthropy, partnerships, creators."
+    },
+    "the-rest": {
+      "label": "The rest",
+      "summary": "Pieces outside the six main themes."
+    }
   }
 }

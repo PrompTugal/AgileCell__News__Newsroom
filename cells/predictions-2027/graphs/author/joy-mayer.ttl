@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#evidence-1> a pred:Evidence ;
     rdfs:label "more than 100"@en ;
@@ -143,7 +144,7 @@
 <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> a pred:Piece ;
     rdfs:label "Creator journalism will become just journalism"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/joy-mayer> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
+    pred:complementary <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim>,
         <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim-1>,
@@ -161,7 +162,7 @@
 
 <https://promptugal.news/id/pred/person/joy-mayer> a pred:Person ;
     rdfs:label "Joy Mayer"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/benjamin-toff> ;
+    pred:complementary <https://promptugal.news/id/pred/person/benjamin-toff> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/liz-kelly-nelson> .
@@ -178,22 +179,19 @@
     pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#prediction-1> .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> ;
-    pred:note "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/joy-mayer> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/tristan-werkmeister> ;
     pred:note "Werkmeister says the line between content and journalism depends on the post, not credentials, in line with Mayer."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/benjamin-toff> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/joy-mayer> ;
-    pred:note "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces."@en .
+    rdf:object <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> ;
+    pred:note "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Toff calls meeting people where they are not enough and uses social channels as showcases for owned spaces, so Mayer's reach can feed Toff's destination."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> ;
@@ -206,6 +204,15 @@
     rdf:predicate pred:supports ;
     rdf:subject <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> ;
     pred:note "Both argue credibility should be judged by the work, including funding and sourcing, not by who is accepted as a journalist."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/benjamin-toff> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://promptugal.news/id/pred/person/joy-mayer> ;
+    pred:note "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Toff calls meeting people where they are not enough and uses social channels as showcases for owned spaces, so Mayer's reach can feed Toff's destination."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> ;

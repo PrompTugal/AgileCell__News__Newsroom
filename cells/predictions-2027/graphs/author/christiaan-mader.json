@@ -271,14 +271,20 @@
     {
       "from": "reality-bites/piece",
       "to": "my-inbox-will-be-lousy-with-ai-products-i-dont-want/piece",
-      "rel": "contradicts",
-      "note": "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work."
+      "rel": "tension",
+      "note": "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work.",
+      "reason": "Mader also expects AI agents to take over routine reporting, the capability Reißmann stresses; they differ on where to put effort, not on what AI can do.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:ole-reimann",
       "to": "person:christiaan-mader",
-      "rel": "contradicts",
-      "note": "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work."
+      "rel": "tension",
+      "note": "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work.",
+      "reason": "Mader also expects AI agents to take over routine reporting, the capability Reißmann stresses; they differ on where to put effort, not on what AI can do.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "to-survive-ai-newsrooms-build-community-offline/piece",

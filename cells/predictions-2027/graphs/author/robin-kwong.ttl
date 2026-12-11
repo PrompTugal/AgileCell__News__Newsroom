@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#evidence-1> a pred:Evidence ;
     rdfs:label "roughly 1,600"@en ;
@@ -63,7 +64,7 @@
 <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#piece> a pred:Piece ;
     rdfs:label "Newsroom AI agents should help people talk about the news"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/robin-kwong> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
+    pred:incompatible <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim>,
         <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim-1>,
@@ -120,7 +121,7 @@
 
 <https://promptugal.news/id/pred/person/robin-kwong> a pred:Person ;
     rdfs:label "Robin Kwong"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/scott-klein> ;
+    pred:incompatible <https://promptugal.news/id/pred/person/scott-klein> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
@@ -169,13 +170,19 @@
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/scott-klein> ;
-    rdf:predicate pred:contradicts ;
+    rdf:predicate pred:incompatible ;
     rdf:subject <https://promptugal.news/id/pred/person/robin-kwong> ;
-    pred:note "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push."@en .
+    pred:note "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "As forecasts on newsroom agents in 2027: Kwong expects newsrooms to deploy agents in their community channels in 2027, Klein expects the agent future for local news not to arrive by 2027; on our reading both cannot hold, decidable by December 2027."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
-    rdf:predicate pred:contradicts ;
+    rdf:predicate pred:incompatible ;
     rdf:subject <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#piece> ;
-    pred:note "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push."@en .
+    pred:note "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "As forecasts on newsroom agents in 2027: Kwong expects newsrooms to deploy agents in their community channels in 2027, Klein expects the agent future for local news not to arrive by 2027; on our reading both cannot hold, decidable by December 2027."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 

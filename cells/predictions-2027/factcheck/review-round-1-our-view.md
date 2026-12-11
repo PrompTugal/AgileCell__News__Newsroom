@@ -28,3 +28,19 @@ the cell has not edited it. These lines would carry the same five changes applie
 - L89: "Que esta opinião não existe em lado nenhum. Está ausente dos 103 registos, feitos a partir dos extratos do lead, nada mais."
 
 Note: the hub's link to Our view already uses the new title; the two match once Our view changes.
+
+## Part 2
+
+External review round 1, part 2 (11 December 2026): the cell's own texts now say "disagreements" for the
+nine groups, each with a type (incompatible, tension, complementary), and "type of evidence" for what was
+"evidence strength". Our view is the lead's text and the cell has not edited it. The lines it would need:
+
+### articles/our-view.md
+- L23: "The [disagreements](the-contradictions.md) piece maps where they disagree: by the analyst's call, one
+  is a forecast that 2027 can settle, and the other eight can coexist; Pachal's bots as customers and
+  Belton's owned networks, for example, could both come true." (The link target keeps its file name.)
+
+### promptugal/pt/our-view.pt-PT.md
+- L28: "O texto sobre as [divergências](../../articles/the-contradictions.md) mapeia onde discordam: por decisão
+  do analista, uma é uma previsão que 2027 pode decidir, e as outras oito podem coexistir; os bots como
+  clientes de Pachal e as redes próprias de Belton, por exemplo, podem cumprir-se ambos."

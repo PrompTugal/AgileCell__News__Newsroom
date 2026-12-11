@@ -10,14 +10,14 @@ Eleven articles in English and two pt-PT drafts, 13 proposed entries for `lets/a
 `publish: false`, each with a reader version `<slug>.md` (the pt-PT drafts in `pt/`) and its images in `images/`.
 
 Order (`proposed_order` in `entries.json`): Our view on top, Our contribution beside it, then the hub, the
-contradictions, the seven themes, and last the two pt-PT drafts.
+disagreements, the seven themes, and last the two pt-PT drafts.
 
 | Order | id | Kind | What it is |
 | --- | --- | --- | --- |
 | 1 | pred27-our-view | opinion, author PrompTugal | Our view: every part of a different answer is in the 103 pieces; none of the 103 records puts the data with its source. The lead's argument and wording, kept except where the rules required a change. States our stake. |
 | 2 | pred27-our-contribution | opinion, author PrompTugal | Pay by the read (monetised page by page), pay the sources (proposed, simulated), sources own their data. With Dinis's answers as editor (below). |
-| 3 | pred27-hub | news | The way in: 103 pieces, seven themes, nine contradictions, evidence strength, who gains, 16 checkable predictions, the vault. Connects to every other entry. |
-| 4 | pred27-the-contradictions | news | Nine places where the pieces disagree, both sides named. Contradicts is the analyst's call; some pairs could both come true. |
+| 3 | pred27-hub | news | The way in: 103 pieces, seven themes, nine disagreements, evidence strength, who gains, 16 checkable predictions, the vault. Connects to every other entry. |
+| 4 | pred27-the-contradictions | news | The disagreements (the id and slug keep their old name): nine places where the pieces disagree, both sides named, each with a type, the analyst's call: 1 incompatible (agents in 2027, which December 2027 can decide), 5 tension, 3 complementary. |
 | 5 | pred27-ai-must-pay | news | 8 pieces: getting value back from Google and AI firms. Key figure 40% (Aggarwal). |
 | 6 | pred27-agents-as-readers | news | 11 pieces: bots and personal agents as the reader. Key figure 25% (Verma). |
 | 7 | pred27-builders-and-open-models | news | 15 pieces: building tools, open models in-house, archives. Key figure 10 times (Rinehart). |
@@ -31,7 +31,7 @@ contradictions, the seven themes, and last the two pt-PT drafts.
 Every entry is town `international`, region and regions `International` (the AI, Tech and Cyber panel; the kicker
 reads International · Nieman Lab), `latest_source_date` 2026-12-11, `published_by_us` null, `quotes` [] with a
 `quotes_note`, a `credit` line naming Nieman Lab's Predictions for Journalism 2027 as the source, summarised in our
-words, and `connects_ids` (the hub to all; each other entry to the hub, Our view and the contradictions; a pt-PT entry also to its English
+words, and `connects_ids` (the hub to all; each other entry to the hub, Our view and the disagreements; a pt-PT entry also to its English
 original).
 
 References: the collection page and every Nieman Lab piece the article cites, each `use: facts_only`,
@@ -40,7 +40,7 @@ References: the collection page and every Nieman Lab piece the article cites, ea
 (browser URL) and the cell folder on GitHub. Each `key_figure.source_ref` indexes the piece it comes from.
 
 Body: the site splits a body into paragraphs on blank lines (`render.mjs` `paras`), so each body is the full
-article as plain paragraphs (5,400 to 8,000 characters): headings are short paragraphs of their own, list items and
+article as plain paragraphs (about 5,900 to 8,600 characters): headings are short paragraphs of their own, list items and
 table rows are sentences, and there are no links (every link is under References). The Markdown versions keep the
 tables and formatting.
 

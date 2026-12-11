@@ -356,14 +356,20 @@
     {
       "from": "creator-journalism-will-become-just-journalism/piece",
       "to": "artisanal-organic-all-natural-news/piece",
-      "rel": "contradicts",
-      "note": "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces."
+      "rel": "complementary",
+      "note": "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces.",
+      "reason": "Toff calls meeting people where they are not enough and uses social channels as showcases for owned spaces, so Mayer's reach can feed Toff's destination.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:joy-mayer",
       "to": "person:benjamin-toff",
-      "rel": "contradicts",
-      "note": "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces."
+      "rel": "complementary",
+      "note": "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces.",
+      "reason": "Toff calls meeting people where they are not enough and uses social channels as showcases for owned spaces, so Mayer's reach can feed Toff's destination.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "subscriptions-in-a-world-of-agents/piece",
@@ -373,14 +379,20 @@
     {
       "from": "subscriptions-in-a-world-of-agents/piece",
       "to": "artisanal-organic-all-natural-news/piece",
-      "rel": "contradicts",
-      "note": "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products."
+      "rel": "complementary",
+      "note": "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products.",
+      "reason": "Havens also advises guarding the direct customer relationship and Toff uses outside channels as showcases for owned products; both lead readers back to the publisher.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:m-scott-havens",
       "to": "person:benjamin-toff",
-      "rel": "contradicts",
-      "note": "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products."
+      "rel": "complementary",
+      "note": "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products.",
+      "reason": "Havens also advises guarding the direct customer relationship and Toff uses outside channels as showcases for owned products; both lead readers back to the publisher.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
@@ -407,14 +419,20 @@
     {
       "from": "ai-will-make-the-best-journalists-even-more-essential/piece",
       "to": "artisanal-organic-all-natural-news/piece",
-      "rel": "contradicts",
-      "note": "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting."
+      "rel": "tension",
+      "note": "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting.",
+      "reason": "Toff predicts that some outlets will replace newsrooms with AI and others will stress human reporting, so Connelly's newsrooms and Toff's outlets can exist at once.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:phoebe-connelly",
       "to": "person:benjamin-toff",
-      "rel": "contradicts",
-      "note": "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting."
+      "rel": "tension",
+      "note": "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting.",
+      "reason": "Toff predicts that some outlets will replace newsrooms with AI and others will stress human reporting, so Connelly's newsrooms and Toff's outlets can exist at once.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",

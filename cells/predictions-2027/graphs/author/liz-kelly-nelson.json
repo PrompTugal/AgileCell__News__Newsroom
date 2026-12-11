@@ -404,14 +404,20 @@
     {
       "from": "journalism-exits-the-safe-zone/piece",
       "to": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
-      "rel": "contradicts",
-      "note": "Brown calls on news outlets to help creators establish credibility standards; Nelson argues the legacy journalism industry should not be given power to credential creators."
+      "rel": "tension",
+      "note": "Brown calls on news outlets to help creators establish credibility standards; Nelson argues the legacy journalism industry should not be given power to credential creators.",
+      "reason": "Brown wants news outlets to help creators set standards; Nelson denies the legacy industry the power to credential, yet offers four filters of its own; help with standards is not the same as a credential.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:tracy-l-brown",
       "to": "person:liz-kelly-nelson",
-      "rel": "contradicts",
-      "note": "Brown calls on news outlets to help creators establish credibility standards; Nelson argues the legacy journalism industry should not be given power to credential creators."
+      "rel": "tension",
+      "note": "Brown calls on news outlets to help creators establish credibility standards; Nelson argues the legacy journalism industry should not be given power to credential creators.",
+      "reason": "Brown wants news outlets to help creators set standards; Nelson denies the legacy industry the power to credential, yet offers four filters of its own; help with standards is not the same as a credential.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "creators-will-write-their-own-rules/piece",

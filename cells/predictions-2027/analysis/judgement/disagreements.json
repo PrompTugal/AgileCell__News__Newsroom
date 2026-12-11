@@ -1,8 +1,13 @@
 {
-  "contradictions": [
+  "note": "The nine disagreements between pieces (until 11 December 2026 called contradictions; the file was analysis/judgement/contradictions.json). type is incompatible (both cannot be true), tension (pull in different directions but can coexist) or complementary (different approaches that can coexist and even help each other); reason gives the call in one line. The type is the analyst's judgement from the records.",
+  "disagreements": [
     {
       "id": "where-audiences-are",
       "title": "Meet audiences where they are, or bring them home",
+      "type": "tension",
+      "reason": "Both sides agree referrals are falling and both want a lasting tie with readers; Toff and Havens use outside channels to lead people home, so the two answers can run side by side.",
+      "was": "contradiction",
+      "relabelled": "2026-12-11",
       "why": "Both sides agree platform and AI referrals are falling. They differ on the answer: go to where people already are (creators, YouTube, chatbots, social feeds, agents) or build owned, trusted destinations and move audiences there.",
       "a": {
         "position": "Go where audiences already are: creators, video platforms, chatbots, social feeds and agent environments.",
@@ -30,6 +35,10 @@
     {
       "id": "ai-at-scale-vs-retreat",
       "title": "AI at scale against the subsidy trap, the backlash and going offline",
+      "type": "tension",
+      "reason": "AI in use across newsrooms and a backlash, a subsidy risk or offline work can all happen at once; Grut's own answer, open models in house, is still AI.",
+      "was": "contradiction",
+      "relabelled": "2026-12-11",
       "why": "One side treats AI use across the newsroom as given and asks how to do it well; the other questions dependence on AI firms' terms, expects a backlash against AI content, or answers AI by going to print and in-person work.",
       "a": {
         "position": "AI will be everywhere in newsrooms; use it throughout reporting and building, and get into the AI layer.",
@@ -60,6 +69,10 @@
     {
       "id": "pay-vs-block-and-build",
       "title": "Platforms paying publishers against blocking them and building our own",
+      "type": "complementary",
+      "reason": "Payment deals and owned networks concern different channels, and Klein keeps blocking as one tool while asking for more than fees; one publisher could charge bots and build its own network.",
+      "was": "contradiction",
+      "relabelled": "2026-12-11",
       "why": "Both sides want value back from AI and platforms. One expects payment, licensing and integration deals; the other distrusts deals on the platforms' terms and argues for owned networks, owned models and leverage beyond fees. Meehan cuts across both: blocking and paywalls shrink the open web.",
       "a": {
         "position": "AI firms and platforms will pay: bots as customers, licensing, agent integrations.",
@@ -83,6 +96,10 @@
     {
       "id": "credentialing-creators",
       "title": "Credentialing creators against nobody should",
+      "type": "tension",
+      "reason": "Help with standards (Brown, Angwin) and no credentials (Nelson) pull apart on who holds the power, yet Nelson's four filters are a kind of standard too.",
+      "was": "contradiction",
+      "relabelled": "2026-12-11",
       "why": "With creators reaching large audiences before the 2028 cycle, some want shared credibility standards for them, set by creators or with newsroom help; Nelson argues no government, party, platform or legacy outlet should hold that power and audiences should judge the work.",
       "a": {
         "position": "Creators should meet defined credibility standards, set by creators themselves or with help from news organisations.",
@@ -103,6 +120,10 @@
     {
       "id": "agents-timing",
       "title": "Agents in 2027, or not yet",
+      "type": "incompatible",
+      "reason": "A forecast disagreement: Kwong expects newsroom agents in 2027 and Klein expects the agent future for local news not to arrive by 2027; on our reading both cannot hold, decidable by December 2027. Havens's single publisher channel could coexist with Klein's view (that edge is a tension).",
+      "was": "contradiction",
+      "relabelled": "2026-12-11",
       "why": "Kwong and Havens expect newsroom agents and agent distribution channels within 2027; Klein expects the agent future that benefits local news not to arrive by 2027, and perhaps never without a push from newsrooms and policymakers.",
       "a": {
         "position": "Newsroom agents and agent distribution channels arrive in 2027.",
@@ -121,6 +142,10 @@
     {
       "id": "personality-vs-process",
       "title": "Show the person, or show the process",
+      "type": "complementary",
+      "reason": "Showing the journalist and showing the process can go together, as Sweeney's record recommends both; Holcomb's doubt that newsroom practice moves trust is a tension with both sides.",
+      "was": "contradiction",
+      "relabelled": "2026-12-11",
       "why": "Both sides want visible humanity against synthetic content. Kahn and Sweeney put the journalist's voice forward; Lobdell argues trust comes from the process, not the storyteller, and Holcomb doubts trust-building practices move trust at all.",
       "a": {
         "position": "Let journalists show voice and personality to prove they are human.",
@@ -140,6 +165,10 @@
     {
       "id": "serve-or-provoke",
       "title": "Serve the audience, or provoke it",
+      "type": "tension",
+      "reason": "Knowing the audience (Pressman) and not simply satisfying it (Trielli) pull in different directions but can coexist in one newsroom; Eddy asks whose needs are served.",
+      "was": "contradiction",
+      "relabelled": "2026-12-11",
       "why": "Pressman treats audience responsiveness as adaptation; Trielli warns against giving readers what they want; Eddy notes the paying audience is not the whole public.",
       "a": {
         "position": "Knowing and serving the audience is adaptation, not capture.",
@@ -158,6 +187,10 @@
     {
       "id": "nonprofit-vs-for-profit",
       "title": "Nonprofit or for-profit local news",
+      "type": "tension",
+      "reason": "Knobel's undated majority view and Turner's and Nash's growth in for-profit and investable models can both hold: more experiments while nonprofits stay the majority.",
+      "was": "contradiction",
+      "relabelled": "2026-12-11",
       "why": "Knobel expects the nonprofit model to win in the majority of places because work stays free; Turner and Nash expect investment, for-profit and hybrid models to grow.",
       "a": {
         "position": "Nonprofit local news wins in the majority of places.",
@@ -176,6 +209,10 @@
     {
       "id": "podcast-video",
       "title": "Podcasts: embrace video, or keep listening",
+      "type": "complementary",
+      "reason": "Nuzum treats listening as the goal across audio and video and says new skills are worth the reach; Deutsch also stresses storytelling; video can serve listening.",
+      "was": "contradiction",
+      "relabelled": "2026-12-11",
       "why": "Deutsch expects podcasters who adopt video and AI to succeed; Nuzum argues the purpose is listening and video is useful only when it deepens it.",
       "a": {
         "position": "Embrace video, captions and AI discovery.",

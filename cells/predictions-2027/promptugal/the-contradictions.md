@@ -1,6 +1,6 @@
 ---
-title: The contradictions: who in Nieman Lab's 2027 predictions says the opposite of whom, and why
-teaser: Nine places where Nieman Lab's 2027 predictions disagree: audiences, AI at scale, platform deals, creators, agents, trust, nonprofits and podcasts.
+title: The disagreements: where Nieman Lab's 2027 predictions pull apart, and which can both come true
+teaser: Nine places where Nieman Lab's 2027 predictions disagree: one forecast that 2027 can settle, five tensions, three approaches that can help each other.
 kind: news
 date: 2026-12-11
 lang: en-GB
@@ -10,13 +10,13 @@ status: proposed, not yet signed off
 
 *International · Nieman Lab*
 
-# The contradictions: who in Nieman Lab's 2027 predictions says the opposite of whom, and why
+# The disagreements: where Nieman Lab's 2027 predictions pull apart, and which can both come true
 
-**Nine places where Nieman Lab's 2027 predictions disagree: audiences, AI at scale, platform deals, creators, agents, trust, nonprofits and podcasts.**
+**Nine places where Nieman Lab's 2027 predictions disagree: one forecast that 2027 can settle, five tensions, three approaches that can help each other.**
 
 *PrompTugal.news · 11 December 2026*
 
-*Taken one at a time, the 103 pieces in Nieman Lab's Predictions for Journalism 2027 sound confident in the lead's extracts. Taken together, they disagree. Our analyst marks nine contradictions: four we set out to check, five that came out of the records. In our relations graph, 24 of the 110 edges between pieces are marked contradicts, and that label is the analyst's call. In each case below, both sides start from the same facts and recommend different things. We report the positions, not a winner. Every piece we cite is listed under References.*
+*Taken one at a time, the 103 pieces in Nieman Lab's Predictions for Journalism 2027 sound confident in the lead's extracts. Taken together, they disagree. Our analyst marks nine disagreements: four we set out to check, five that came out of the records. Each has a type, the analyst's call from the records: incompatible (both cannot be true), tension (they pull in different directions but can coexist) or complementary (different approaches that can coexist and even help each other). Only one, on when newsroom agents arrive, is incompatible, and December 2027 can decide it; five are tensions and three are complementary. In our relations graph, 24 of the 110 edges between pieces are disagreements: 1 incompatible, 17 tension, 6 complementary. We report the positions, not a winner. Every piece we cite is listed under References.*
 
 ## In short
 
@@ -25,15 +25,18 @@ status: proposed, not yet signed off
 - **Pay or block:** expect platforms and AI firms to pay, or refuse their terms and build our own.
 - **Credentialing creators:** set standards for them, or let nobody hold that power.
 - **Five more:** agents in 2027 or not; person or process; serve or provoke; nonprofit or for-profit; video podcasts or listening.
+- **Types:** incompatible, agents in 2027 or not; complementary, pay or block, person or process, and video or listening; tension, the other five.
 
 ## 1. Meet audiences where they are, or bring them home
 
-Both sides agree platform and AI referrals are falling. They differ on the answer.
+Type: tension. Both sides agree platform and AI referrals are falling. They differ on the answer, but both want a lasting tie with readers, and Toff and Havens use outside channels to lead people back.
 
 - **Go where they are.** Ryan Kellett wants networks of paid creators; Joni Deutsch wants podcasters on video; M. Scott Havens wants products in agent environments; Ole Reißmann wants publishers in the AI layer. Joy Mayer and Celeste Headlee lean the same way.
 - **Bring them home.** Simon Allison rejects the mantra outright and wants a trusted destination; Benjamin Toff says that meeting audiences where they are is not enough. Danielle C. Belton, Sipho Kings, Sumi Aggarwal and Lior Kodner build owned channels.
 
 ## 2. AI at scale, against the subsidy trap, the backlash and going offline
+
+Type: tension. AI in use across newsrooms and a backlash, a subsidy risk or offline work can all happen at once.
 
 - **AI throughout.** Charlie Beckett calls rejection the wrong debate; Phoebe Connelly wants AI across reporting; Burt Herman expects everyone to build; Gina Chua expects the rules to change.
 - **Retreat.** Ståle Grut sees a subsidy that can end; Melanie C. Green a lasting backlash; James Salanga the end of AI as the fix; Christiaan Mader, Rachel Glickhouse and Larry Ryckman go to people in person; David Sleight expects a reckoning.
@@ -42,50 +45,54 @@ Why: one side treats AI use as given and asks how to do it well; the other quest
 
 ## 3. Platforms paying publishers, against blocking them and building our own
 
+Type: complementary. Payment deals and owned networks concern different channels, and Klein keeps blocking as one tool while asking for more than fees.
+
 - **They will pay.** Pete Pachal sees bots as customers; Havens an agent channel; Matt Karolian licensed knowledge graphs.
 - **Do not repeat the platform era.** Belton, Allison, Grut and Kings build or keep their own; Scott Klein asks for more than fees.
-- **Across both.** Bernadette Meehan argues that blocking and paywalls shrink the open web, which cuts against Pachal's advice to block while negotiating.
+- **Across both.** Bernadette Meehan argues that blocking and paywalls shrink the open web, a tension with Pachal's advice to block while negotiating; both want AI firms to pay.
 
 ## 4. Credentialing creators, against nobody should
+
+Type: tension. The two sides pull apart on who holds the power, yet Nelson's four filters are a kind of standard too.
 
 - **Set standards.** Tracy L. Brown wants newsrooms to help creators set credibility standards; Julia Angwin describes creators writing their own.
 - **Nobody should.** Liz Kelly Nelson: no government, party, platform or legacy outlet should hold that power, and a creator may have a bias as long as it is disclosed. Mayer and Tristan Werkmeister judge the work, post by post.
 
 ## 5. Agents in 2027, or not yet
 
-Robin Kwong expects newsroom agents in community channels in 2027; Havens expects a major publisher to build an agent channel by the end of 2027. Klein expects the newsroom-friendly agent future not to arrive by 2027, and perhaps never without a push from newsrooms and policymakers.
+Type: incompatible, as forecasts; December 2027 can decide it. Robin Kwong expects newsroom agents in community channels in 2027; Havens expects a major publisher to build an agent channel by the end of 2027. Klein expects the newsroom-friendly agent future not to arrive by 2027, and perhaps never without a push from newsrooms and policymakers. On our reading, Kwong's forecast and Klein's cannot both hold. Havens's single publisher channel could exist alongside Klein's view, so that pair is a tension.
 
 ## 6. Show the person, or show the process
 
-Gretel Kahn and Emily Sweeney put the journalist's voice forward. Rachel Lobdell says trust comes from the process, not the storyteller; Jesse Holcomb doubts newsroom trust-building moves trust at all.
+Type: complementary. Sweeney's record recommends both: introduce journalists and show the fact-checking process. Gretel Kahn and Emily Sweeney put the journalist's voice forward. Rachel Lobdell says trust comes from the process, not the storyteller; Jesse Holcomb doubts newsroom trust-building moves trust at all.
 
 ## 7. Serve the audience, or provoke it
 
-Matthew Pressman treats responsiveness as adaptation, not capture. Daniel Trielli warns against only satisfying readers; Kirsten Eddy notes the paying audience is not the whole public.
+Type: tension. Matthew Pressman treats responsiveness as adaptation, not capture. Daniel Trielli warns against only satisfying readers; Kirsten Eddy notes the paying audience is not the whole public.
 
 ## 8. Nonprofit or for-profit local news
 
-Lance Knobel expects nonprofits to win in the majority of places because the work stays free. Julia Turner and Amalie Nash expect for-profit, hybrid and investable models to grow. Each author's organisation sits on its own side: Cityside is nonprofit, L.A. Material for-profit, and Knight has made the investments Nash cites.
+Type: tension. More for-profit experiments in 2027 and a nonprofit majority can both be true. Lance Knobel expects nonprofits to win in the majority of places because the work stays free. Julia Turner and Amalie Nash expect for-profit, hybrid and investable models to grow. Each author's organisation sits on its own side: Cityside is nonprofit, L.A. Material for-profit, and Knight has made the investments Nash cites.
 
 ## 9. Podcasts: embrace video, or keep listening
 
-Deutsch expects podcasters who adopt video and AI to succeed. Eric Nuzum answers that listening is a state of mind rather than an audio experience.
+Type: complementary. Nuzum treats listening as the goal across audio and video, so video can serve it. Deutsch expects podcasters who adopt video and AI to succeed. Eric Nuzum answers that listening is a state of mind rather than an audio experience.
 
 ## The evidence
 
-This article uses no figures beyond our own counts: nine contradictions, and 110 relations between pieces (24 contradicts, 65 supports, 21 extends), from our contradictions and relations analysis, built from our records on 11 December 2026. The figures behind each side are in the theme articles: AI must pay, Agents as readers, Builders and open models, Provenance and proof of human, Sceptics and going offline, Business models, The rest.
+This article uses no figures beyond our own counts: nine disagreements (1 incompatible, 5 tension, 3 complementary), and 110 relations between pieces (65 supports, 21 extends, 24 disagreements: 1 incompatible, 17 tension, 6 complementary), from our disagreements and relations analysis, built from our records on 11 December 2026. Until 11 December 2026 the nine were called contradictions and the 24 edges contradicts; each edge keeps that earlier label. The figures behind each side are in the theme articles: AI must pay, Agents as readers, Builders and open models, Provenance and proof of human, Sceptics and going offline, Business models, The rest.
 
 ## What this does not claim
 
 - **The summaries come from extracts of each page, made by the lead,** not from reading the full pages; we paraphrased them into our records. We quote none of the pieces here; their words are paraphrased.
-- **A contradiction here means the records expect or recommend opposite things,** and calling a pair contradictory is the analyst's call. Authors may agree on more than these summaries show, and none was asked.
-- **Some pairs could both come true.** Pete Pachal's bots as customers and Danielle C. Belton's owned networks sit on opposite sides of the platforms contradiction, yet one publisher could charge AI bots and build its own network.
+- **A disagreement here means the records expect or recommend different things,** and its type is the analyst's call from the records. Authors may agree on more than these summaries show, and none was asked.
+- **Eight of the nine can both come true.** Pete Pachal's bots as customers and Danielle C. Belton's owned networks sit on opposite sides of the platforms disagreement, yet one publisher could charge AI bots and build its own network. Only the agents forecast is incompatible, and only on our reading of both records.
 - **We take no side.** The stakes noted are from stated roles only.
 - **The services named here are beta,** ours included: the vault, sgit and SG/Send.
 
 ## Images
 
-![Chart by PrompTugal: contradictions, from our analysis of the 103 pieces](images/chart-contradictions.png)
+![Chart by PrompTugal: disagreements, from our analysis of the 103 pieces](images/chart-disagreements.png)
 
 ![Summary by PrompTugal of the prediction by Simon Allison](images/we-cant-keep-trying-to-reach-audiences-where-they-are.png)
 

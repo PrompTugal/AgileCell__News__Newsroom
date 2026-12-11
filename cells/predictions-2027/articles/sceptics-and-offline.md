@@ -42,7 +42,7 @@ date: 2026-12-11
 
 ## Where they disagree
 
-This theme is one side of a contradiction across the corpus: AI at scale (Charlie Beckett, Phoebe Connelly, Burt Herman, Ole Reißmann) against the subsidy trap, the backlash and going offline. Reißmann's advice to get into the AI layer contradicts Glickhouse's going around it. See [The contradictions](the-contradictions.md).
+This theme is one side of a disagreement across the corpus, a tension rather than a contradiction: AI at scale (Charlie Beckett, Phoebe Connelly, Burt Herman, Ole Reißmann) against the subsidy trap, the backlash and going offline. Reißmann's advice to get into the AI layer pulls against Glickhouse's going around it, though Reißmann's own alternative, doing well what AI does poorly, is close to Glickhouse's route. See [The disagreements](the-contradictions.md).
 
 From the stated roles, neutrally: The Colorado Sun, Grist and The Current would gain from the offline and community work they predict; Vox depends on screens, so Chittal names a risk rather than a gain. None is evident for McNeil or Sleight.
 
@@ -60,7 +60,7 @@ Our evidence rating for the fifteen: none data, three mixed, four anecdote, eigh
 ## Infographics and graph
 
 - Infographics (being generated in phase 4): `visuals/infographics/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy.png`, `visuals/infographics/the-backlash-against-ai-slop-is-just-getting-started.png`, `visuals/infographics/to-survive-ai-newsrooms-build-community-offline.png`.
-- Charts: [themes](../visuals/charts/themes.svg), [evidence strength](../visuals/charts/evidence.svg), [contradictions](../visuals/charts/contradictions.svg).
+- Charts: [themes](../visuals/charts/themes.svg), [evidence strength](../visuals/charts/evidence.svg), [disagreements](../visuals/charts/disagreements.svg).
 - Graphs: [graphs/corpus.json](../graphs/corpus.json); per piece, [graphs/prediction/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy.json](../graphs/prediction/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy.json).
 
 ## What this does not claim

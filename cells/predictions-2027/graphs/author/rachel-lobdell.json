@@ -291,14 +291,20 @@
     {
       "from": "journalists-will-have-to-prove-theyre-human/piece",
       "to": "transparency-goes-mainstream/piece",
-      "rel": "contradicts",
-      "note": "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller."
+      "rel": "complementary",
+      "note": "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller.",
+      "reason": "Showing the journalist and showing the process can go together: Sweeney's record recommends both introducing journalists and showing the fact-checking process.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:gretel-kahn",
       "to": "person:rachel-lobdell",
-      "rel": "contradicts",
-      "note": "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller."
+      "rel": "complementary",
+      "note": "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller.",
+      "reason": "Showing the journalist and showing the process can go together: Sweeney's record recommends both introducing journalists and showing the fact-checking process.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "establishment-media-will-court-the-right/piece",
@@ -308,14 +314,20 @@
     {
       "from": "establishment-media-will-court-the-right/piece",
       "to": "transparency-goes-mainstream/piece",
-      "rel": "contradicts",
-      "note": "Holcomb finds newsroom trust-building practices have not clearly reversed mistrust; Lobdell expects transparency about process and bias to earn trust."
+      "rel": "tension",
+      "note": "Holcomb finds newsroom trust-building practices have not clearly reversed mistrust; Lobdell expects transparency about process and bias to earn trust.",
+      "reason": "Holcomb doubts that newsroom trust-building practices reverse mistrust driven by partisanship; Lobdell expects transparency to become the norm for creators; the norm can spread without moving trust.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:jesse-holcomb",
       "to": "person:rachel-lobdell",
-      "rel": "contradicts",
-      "note": "Holcomb finds newsroom trust-building practices have not clearly reversed mistrust; Lobdell expects transparency about process and bias to earn trust."
+      "rel": "tension",
+      "note": "Holcomb finds newsroom trust-building practices have not clearly reversed mistrust; Lobdell expects transparency about process and bias to earn trust.",
+      "reason": "Holcomb doubts that newsroom trust-building practices reverse mistrust driven by partisanship; Lobdell expects transparency to become the norm for creators; the norm can spread without moving trust.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     }
   ]
 }

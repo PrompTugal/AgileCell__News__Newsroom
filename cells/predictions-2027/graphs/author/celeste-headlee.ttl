@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim-1> a pred:Claim ;
     rdfs:label "Colleagues were indifferent to a nationwide FAA ground stop, showing a raised threshold…"@en ;
@@ -72,7 +73,6 @@
 <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#piece> a pred:Piece ;
     rdfs:label "Mistrust of national outlets will grow"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/celeste-headlee> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     pred:extends <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#piece> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim>,
@@ -87,7 +87,8 @@
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-4>,
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-5>,
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#recommendation-1> ;
-    pred:summary "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. Headlee predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive. Quote: \"Older people may continue to watch CNN, but Gen Z will not.\""@en .
+    pred:summary "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. Headlee predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive. Quote: \"Older people may continue to watch CNN, but Gen Z will not.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> .
 
 <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-1> a pred:Prediction ;
     rdfs:label "Crisis coverage will thin, with major stories leaving front pages faster"@en ;
@@ -122,10 +123,10 @@
 
 <https://promptugal.news/id/pred/person/celeste-headlee> a pred:Person ;
     rdfs:label "Celeste Headlee"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/simon-allison> ;
     pred:extends <https://promptugal.news/id/pred/person/jesse-holcomb> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/simon-allison> .
 
 <https://promptugal.news/id/pred/person/jesse-holcomb> a pred:Person ;
     rdfs:label "Jesse Holcomb"@en ;
@@ -153,22 +154,28 @@
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-5> .
 
 [] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/simon-allison> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/celeste-headlee> ;
+    pred:note "Headlee expects local outlets that post natively on social platforms to be well placed; Allison argues against building strategy around third-party platforms."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Headlee forecasts that local outlets native to social platforms will do well; Allison advises against a platform strategy; the forecast can hold while the advice is followed elsewhere."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#piece> ;
+    pred:note "Headlee expects local outlets that post natively on social platforms to be well placed; Allison argues against building strategy around third-party platforms."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Headlee forecasts that local outlets native to social platforms will do well; Allison advises against a platform strategy; the forecast can hold while the advice is followed elsewhere."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/jesse-holcomb> ;
     rdf:predicate pred:extends ;
     rdf:subject <https://promptugal.news/id/pred/person/celeste-headlee> ;
     pred:note "Headlee adds a widening gap between trusted local outlets and distrusted national ones to Holcomb's account of trust."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/simon-allison> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/celeste-headlee> ;
-    pred:note "Headlee expects local outlets that post natively on social platforms to be well placed; Allison argues against building strategy around third-party platforms."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#piece> ;
-    pred:note "Headlee expects local outlets that post natively on social platforms to be well placed; Allison argues against building strategy around third-party platforms."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#piece> ;

@@ -1,3 +1,4 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
@@ -5,6 +6,7 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 pred:Product a owl:Class ;
     rdfs:label "product"@en ;
@@ -36,6 +38,15 @@ pred:built-from a owl:DatatypeProperty ;
     rdfs:comment "The verification status of the record a piece node was built from: unverified-digest, extracted, read or fact-checked."@en ;
     rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
 
+pred:contradicts a owl:ObjectProperty ;
+    rdfs:label "contradicts"@en ;
+    dcterms:isReplacedBy pred:complementary,
+        pred:incompatible,
+        pred:tension ;
+    rdfs:comment "The source says the opposite of the target. Between pieces or authors: they disagree. Retired 2026-12-11: Not used in any graph after 2026-12-11. Each re-labelled edge keeps was: contradicts and the date (JSON) and pred:previousLabel and pred:relabelledOn (RDF)."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    owl:deprecated true .
+
 pred:depends-on a owl:ObjectProperty ;
     rdfs:label "depends on"@en ;
     rdfs:comment "The source only holds if the target holds. Joins: prediction to claim; prediction to prediction; prediction to organisation; prediction to product; recommendation to claim; recommendation to prediction; claim to claim."@en ;
@@ -55,6 +66,21 @@ pred:kind a owl:DatatypeProperty ;
 pred:note a owl:DatatypeProperty ;
     rdfs:label "note"@en ;
     rdfs:comment "Free text on an edge, such as why two pieces agree or disagree; attached to an rdf:Statement."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:previousLabel a owl:DatatypeProperty ;
+    rdfs:label "previousLabel"@en ;
+    rdfs:comment "Provenance: the edge type an edge had before it was re-labelled (for example contradicts); attached to an rdf:Statement."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:reason a owl:DatatypeProperty ;
+    rdfs:label "reason"@en ;
+    rdfs:comment "The analyst's one-line reason for an incompatible, tension or complementary edge; attached to an rdf:Statement."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:relabelledOn a owl:DatatypeProperty ;
+    rdfs:label "relabelledOn"@en ;
+    rdfs:comment "Provenance: the date an edge was re-labelled (xsd:date); attached to an rdf:Statement."@en ;
     rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
 
 pred:states a owl:ObjectProperty ;
@@ -4658,7 +4684,7 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "Media companies will realize podcasting's purpose is still to get people to listen"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/eric-nuzum> ;
     pred:built-from "extracted" ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#piece> ;
+    pred:complementary <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#claim>,
@@ -5236,8 +5262,8 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "Newsroom AI agents should help people talk about the news"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/robin-kwong> ;
     pred:built-from "extracted" ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers> ;
+    pred:incompatible <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim>,
         <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim-1>,
@@ -9103,7 +9129,7 @@ pred:summary a owl:DatatypeProperty ;
 
 <https://promptugal.news/id/pred/person/eric-nuzum> a pred:Person ;
     rdfs:label "Eric Nuzum"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/joni-deutsch> ;
+    pred:complementary <https://promptugal.news/id/pred/person/joni-deutsch> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
@@ -9175,7 +9201,7 @@ pred:summary a owl:DatatypeProperty ;
 
 <https://promptugal.news/id/pred/person/robin-kwong> a pred:Person ;
     rdfs:label "Robin Kwong"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/scott-klein> ;
+    pred:incompatible <https://promptugal.news/id/pred/person/scott-klein> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
@@ -10765,17 +10791,17 @@ pred:summary a owl:DatatypeProperty ;
 
 <https://promptugal.news/id/pred/person/bernadette-meehan> a pred:Person ;
     rdfs:label "Bernadette Meehan"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/pete-pachal> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en ;
-    pred:supports <https://promptugal.news/id/pred/person/karina-montoya> .
+    pred:supports <https://promptugal.news/id/pred/person/karina-montoya> ;
+    pred:tension <https://promptugal.news/id/pred/person/pete-pachal> .
 
 <https://promptugal.news/id/pred/person/celeste-headlee> a pred:Person ;
     rdfs:label "Celeste Headlee"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/simon-allison> ;
     pred:extends <https://promptugal.news/id/pred/person/jesse-holcomb> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/simon-allison> .
 
 <https://promptugal.news/id/pred/person/dale-r-anglin> a pred:Person ;
     rdfs:label "Dale R. Anglin"@en ;
@@ -10798,10 +10824,10 @@ pred:summary a owl:DatatypeProperty ;
 
 <https://promptugal.news/id/pred/person/ethan-toven-lindsey> a pred:Person ;
     rdfs:label "Ethan Toven-Lindsey"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/tylisa-c-johnson> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en ;
-    pred:supports <https://promptugal.news/id/pred/person/benjamin-toff> .
+    pred:supports <https://promptugal.news/id/pred/person/benjamin-toff> ;
+    pred:tension <https://promptugal.news/id/pred/person/tylisa-c-johnson> .
 
 <https://promptugal.news/id/pred/person/joanne-mcneil> a pred:Person ;
     rdfs:label "Joanne McNeil"@en ;
@@ -10857,10 +10883,10 @@ pred:summary a owl:DatatypeProperty ;
 
 <https://promptugal.news/id/pred/person/phoebe-connelly> a pred:Person ;
     rdfs:label "Phoebe Connelly"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/benjamin-toff> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en ;
-    pred:supports <https://promptugal.news/id/pred/person/charlie-beckett> .
+    pred:supports <https://promptugal.news/id/pred/person/charlie-beckett> ;
+    pred:tension <https://promptugal.news/id/pred/person/benjamin-toff> .
 
 <https://promptugal.news/id/pred/person/richard-tofel> a pred:Person ;
     rdfs:label "Richard Tofel"@en ;
@@ -10876,15 +10902,20 @@ pred:summary a owl:DatatypeProperty ;
 
 <https://promptugal.news/id/pred/person/tracy-l-brown> a pred:Person ;
     rdfs:label "Tracy L. Brown"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/liz-kelly-nelson> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en ;
-    pred:supports <https://promptugal.news/id/pred/person/alexandra-borchardt> .
+    pred:supports <https://promptugal.news/id/pred/person/alexandra-borchardt> ;
+    pred:tension <https://promptugal.news/id/pred/person/liz-kelly-nelson> .
 
 <https://promptugal.news/id/pred/person/yinka-adegoke> a pred:Person ;
     rdfs:label "Yinka Adegoke"@en ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
+
+pred:incompatible a owl:ObjectProperty ;
+    rdfs:label "incompatible with"@en ;
+    rdfs:comment "The source and the target cannot both be true: as forecasts or claims, one rules the other out. Between pieces or authors: a disagreement that events can decide. Joins: claim to claim; prediction to prediction; claim to prediction; prediction to claim; evidence to claim; evidence to prediction; piece to piece; person to person."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
 
 <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#piece> a pred:Piece ;
     rdfs:label "A critical year for keeping the opposition honest"@en ;
@@ -10940,7 +10971,6 @@ pred:summary a owl:DatatypeProperty ;
     pred:authored-by <https://promptugal.news/id/pred/person/phoebe-connelly> ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/bloomberg> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim>,
@@ -10957,6 +10987,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-4> ;
     pred:summary "Drawing on Connelly's dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public. Quote: \"LLMs are a means to an end.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> ;
+    pred:tension <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/> .
 
 <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#piece> a pred:Piece ;
@@ -11274,8 +11305,6 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "Reality bites"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ole-reimann> ;
     pred:built-from "extracted" ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#piece>,
-        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/reality-bites/#claim>,
@@ -11291,6 +11320,8 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/reality-bites/#recommendation-3> ;
     pred:summary "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly. Quote: \"AI has become pretty good at some of the things journalists do.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
+    pred:tension <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#piece>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/reality-bites/> .
 
 <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> a pred:Piece ;
@@ -11320,7 +11351,6 @@ pred:summary a owl:DatatypeProperty ;
     pred:authored-by <https://promptugal.news/id/pred/person/bernadette-meehan> ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/wikipedia> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
         <https://promptugal.news/id/pred/theme/ai-must-pay> ;
     pred:kind "piece" ;
@@ -11338,6 +11368,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-4> ;
     pred:summary "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. Meehan predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one. Quote: \"The promise of artificial intelligence should be to make human-produced knowledge more valuable, not less.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> ;
+    pred:tension <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/> .
 
 <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-conde-nast> a pred:Organisation ;
@@ -11362,7 +11393,6 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "We're going to tackle the proximity paradox"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/lance-knobel> ;
     pred:built-from "extracted" ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim>,
@@ -11377,6 +11407,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#recommendation-4> ;
     pred:summary "A Cityside survey in Marin County found people overwhelmingly value local news yet find it harder to get information the closer to home it is, a pattern called the proximity paradox. Knobel argues local newsrooms, which will never return to past staffing levels, must be ruthlessly selective, exploit their physical closeness to communities and invest as much in audience development as in reporting. Quote: \"The closer to home, the tougher it is to find news and information.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/> .
 
 <https://promptugal.news/id/pred/person/aimee-rinehart> a pred:Person ;
@@ -11435,9 +11466,9 @@ pred:summary a owl:DatatypeProperty ;
 
 <https://promptugal.news/id/pred/person/joni-deutsch> a pred:Person ;
     rdfs:label "Joni Deutsch"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/simon-allison> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/simon-allison> .
 
 <https://promptugal.news/id/pred/person/kate-myers> a pred:Person ;
     rdfs:label "Kate Myers"@en ;
@@ -11447,9 +11478,9 @@ pred:summary a owl:DatatypeProperty ;
 
 <https://promptugal.news/id/pred/person/lance-knobel> a pred:Person ;
     rdfs:label "Lance Knobel"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/julia-turner> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/julia-turner> .
 
 <https://promptugal.news/id/pred/person/madeleine-white> a pred:Person ;
     rdfs:label "Madeleine White"@en ;
@@ -11459,9 +11490,9 @@ pred:summary a owl:DatatypeProperty ;
 
 <https://promptugal.news/id/pred/person/matthew-pressman> a pred:Person ;
     rdfs:label "Matthew Pressman"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/daniel-trielli> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/daniel-trielli> .
 
 <https://promptugal.news/id/pred/person/mike-rispoli> a pred:Person ;
     rdfs:label "Mike Rispoli"@en ;
@@ -11471,9 +11502,9 @@ pred:summary a owl:DatatypeProperty ;
 
 <https://promptugal.news/id/pred/person/nico-gendron> a pred:Person ;
     rdfs:label "Nico Gendron"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/ryan-kellett> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/ryan-kellett> .
 
 <https://promptugal.news/id/pred/person/nina-ignaczak> a pred:Person ;
     rdfs:label "Nina Ignaczak"@en ;
@@ -11483,11 +11514,11 @@ pred:summary a owl:DatatypeProperty ;
 
 <https://promptugal.news/id/pred/person/ole-reimann> a pred:Person ;
     rdfs:label "Ole Reißmann"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/christiaan-mader>,
-        <https://promptugal.news/id/pred/person/rachel-glickhouse> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en ;
-    pred:supports <https://promptugal.news/id/pred/person/daniel-trielli> .
+    pred:supports <https://promptugal.news/id/pred/person/daniel-trielli> ;
+    pred:tension <https://promptugal.news/id/pred/person/christiaan-mader>,
+        <https://promptugal.news/id/pred/person/rachel-glickhouse> .
 
 <https://promptugal.news/id/pred/person/sam-mintz> a pred:Person ;
     rdfs:label "Sam Mintz"@en ;
@@ -11702,7 +11733,6 @@ pred:summary a owl:DatatypeProperty ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/cnn>,
         <https://promptugal.news/id/pred/org/tiny-news-collective> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
     pred:extends <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#piece> ;
     pred:kind "piece" ;
@@ -11719,6 +11749,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-5>,
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#recommendation-1> ;
     pred:summary "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. Headlee predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive. Quote: \"Older people may continue to watch CNN, but Gen Z will not.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/> .
 
 <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#piece> a pred:Piece ;
@@ -11805,7 +11836,6 @@ pred:summary a owl:DatatypeProperty ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/kqed>,
         <https://promptugal.news/id/pred/org/youtube> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#claim>,
@@ -11820,6 +11850,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#recommendation-2> ;
     pred:summary "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's feed, Toven-Lindsey argues publishers should stop fighting entertainment for attention in social feeds. As feeds fill with low-quality AI content, real journalism will stand out by contrast, and audiences will enjoy both while knowing which is which. Quote: \"I didn't hate them.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
+    pred:tension <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/> .
 
 <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#piece> a pred:Piece ;
@@ -11827,7 +11858,6 @@ pred:summary a owl:DatatypeProperty ;
     pred:authored-by <https://promptugal.news/id/pred/person/joni-deutsch> ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/youtube> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#claim>,
@@ -11841,6 +11871,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#recommendation-4> ;
     pred:summary "Reflecting on the 2026 Resonate Podcast Festival, Deutsch argues that fears about AI, video and clips need not make podcasting less human or less audio-centred. Video improves accessibility and reach, AI recommendations and video metadata aid discovery, and ethically used AI tools free time for creativity, so podcasters who embrace these changes will succeed in 2027. Quote: \"So long as editorial guardrails are enacted, AI won’t replace human creativity.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/> .
 
 <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#piece> a pred:Piece ;
@@ -11991,7 +12022,6 @@ pred:summary a owl:DatatypeProperty ;
     pred:cites <https://promptugal.news/id/pred/org/chicago-public-media>,
         <https://promptugal.news/id/pred/org/corporation-for-public-broadcasting>,
         <https://promptugal.news/id/pred/org/us-congress> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim>,
@@ -12007,6 +12037,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#recommendation-4> ;
     pred:summary "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. Brown calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027. Quote: \"It means no longer staying in the safe zone.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#piece> ;
+    pred:tension <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/> .
 
 <https://www.niemanlab.org/2026/12/journalism-will-confront-its-crisis-of-imagination/#org-reuters-institute> a pred:Organisation ;
@@ -12019,7 +12050,7 @@ pred:summary a owl:DatatypeProperty ;
     rdfs:label "Journalists will have to prove they're human"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/gretel-kahn> ;
     pred:built-from "extracted" ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
+    pred:complementary <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim>,
@@ -12234,7 +12265,6 @@ pred:summary a owl:DatatypeProperty ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/columbia-journalism-review>,
         <https://promptugal.news/id/pred/org/new-york-times> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim>,
@@ -12247,6 +12277,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#recommendation-2> ;
     pred:summary "Journalists have long feared that pandering to audiences undermines independent news judgment, a worry now labelled audience capture. Pressman argues the concern is old, that subscription fatigue and niche media make audience responsiveness unavoidable, and that knowing and serving the audience should be seen as adaptation rather than capitulation. Quote: \"Knowing what your audience wants and trying to give it to them isn't a bad thing.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/> .
 
 <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#piece> a pred:Piece ;
@@ -12448,7 +12479,7 @@ pred:summary a owl:DatatypeProperty ;
 
 <https://promptugal.news/id/pred/person/gretel-kahn> a pred:Person ;
     rdfs:label "Gretel Kahn"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/rachel-lobdell> ;
+    pred:complementary <https://promptugal.news/id/pred/person/rachel-lobdell> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
@@ -12460,9 +12491,9 @@ pred:summary a owl:DatatypeProperty ;
 
 <https://promptugal.news/id/pred/person/jesse-holcomb> a pred:Person ;
     rdfs:label "Jesse Holcomb"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/rachel-lobdell> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/rachel-lobdell> .
 
 <https://promptugal.news/id/pred/person/julia-angwin> a pred:Person ;
     rdfs:label "Julia Angwin"@en ;
@@ -12472,11 +12503,11 @@ pred:summary a owl:DatatypeProperty ;
 
 <https://promptugal.news/id/pred/person/m-scott-havens> a pred:Person ;
     rdfs:label "M. Scott Havens"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/benjamin-toff>,
-        <https://promptugal.news/id/pred/person/scott-klein>,
-        <https://promptugal.news/id/pred/person/sipho-kings> ;
+    pred:complementary <https://promptugal.news/id/pred/person/benjamin-toff> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/scott-klein>,
+        <https://promptugal.news/id/pred/person/sipho-kings> .
 
 <https://promptugal.news/id/pred/person/matt-karolian> a pred:Person ;
     rdfs:label "Matt Karolian"@en ;
@@ -12516,7 +12547,6 @@ pred:summary a owl:DatatypeProperty ;
     pred:authored-by <https://promptugal.news/id/pred/person/jesse-holcomb> ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/cnn> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#claim>,
@@ -12530,6 +12560,7 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#recommendation-2> ;
     pred:summary "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, Holcomb wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed. Quote: \"Much distrust of media is downstream of partisanship\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/> .
 
 <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim> a pred:Claim ;
@@ -12546,9 +12577,7 @@ pred:summary a owl:DatatypeProperty ;
     pred:authored-by <https://promptugal.news/id/pred/person/m-scott-havens> ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/wall-street-journal> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece>,
-        <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece>,
-        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece> ;
+    pred:complementary <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
         <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
@@ -12566,6 +12595,8 @@ pred:summary a owl:DatatypeProperty ;
         <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#recommendation-5> ;
     pred:summary "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece>,
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/> .
 
 <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-audiencers> a pred:Organisation ;
@@ -12625,7 +12656,7 @@ pred:summary a owl:DatatypeProperty ;
 
 <https://promptugal.news/id/pred/person/joy-mayer> a pred:Person ;
     rdfs:label "Joy Mayer"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/benjamin-toff> ;
+    pred:complementary <https://promptugal.news/id/pred/person/benjamin-toff> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/liz-kelly-nelson> .
@@ -12637,7 +12668,7 @@ pred:summary a owl:DatatypeProperty ;
 
 <https://promptugal.news/id/pred/person/pete-pachal> a pred:Person ;
     rdfs:label "Pete Pachal"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/danielle-c-belton> ;
+    pred:complementary <https://promptugal.news/id/pred/person/danielle-c-belton> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/m-scott-havens> .
@@ -12671,7 +12702,6 @@ pred:Theme a owl:Class ;
         <https://promptugal.news/id/pred/org/substack>,
         <https://promptugal.news/id/pred/org/wall-street-journal>,
         <https://promptugal.news/id/pred/org/washington-post> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim>,
@@ -12685,6 +12715,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#recommendation-2> ;
     pred:summary "Gendron argues that while brands and newsrooms have embraced storytelling, stories are no longer scarce; closeness through direct, ongoing conversation with audiences is. Creator roles and comment sections have not delivered it, but community infrastructure such as Substack Chat has, and media firms that treat audiences as peers will prove more resilient. Quote: \"While storytelling isn't scarce, closeness is.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/> .
 
 <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim> a pred:Claim ;
@@ -12757,7 +12788,7 @@ pred:Theme a owl:Class ;
     pred:authored-by <https://promptugal.news/id/pred/person/pete-pachal> ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/google> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> ;
+    pred:complementary <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers>,
         <https://promptugal.news/id/pred/theme/ai-must-pay> ;
     pred:kind "piece" ;
@@ -12883,9 +12914,9 @@ pred:Theme a owl:Class ;
 
 <https://promptugal.news/id/pred/person/ryan-kellett> a pred:Person ;
     rdfs:label "Ryan Kellett"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/simon-allison> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/simon-allison> .
 
 <https://promptugal.news/id/pred/theme/ai-must-pay> a pred:Theme ;
     rdfs:label "AI must pay"@en ;
@@ -12998,7 +13029,7 @@ pred:Theme a owl:Class ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/atlantic>,
         <https://promptugal.news/id/pred/org/trusting-news> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
+    pred:complementary <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim>,
@@ -13152,8 +13183,6 @@ pred:Theme a owl:Class ;
     rdfs:label "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/charlie-beckett> ;
     pred:built-from "extracted" ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece>,
-        <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim>,
@@ -13166,6 +13195,8 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#recommendation-2> ;
     pred:summary "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI. Quote: \"The real battle is not to keep the AI tech out of newsrooms.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece>,
+        <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/> .
 
 <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#piece> a pred:Piece ;
@@ -13227,10 +13258,10 @@ pred:Theme a owl:Class ;
 
 <https://promptugal.news/id/pred/person/charlie-beckett> a pred:Person ;
     rdfs:label "Charlie Beckett"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/james-salanga>,
-        <https://promptugal.news/id/pred/person/melanie-c-green> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/james-salanga>,
+        <https://promptugal.news/id/pred/person/melanie-c-green> .
 
 <https://promptugal.news/id/pred/person/melanie-c-green> a pred:Person ;
     rdfs:label "Melanie C. Green"@en ;
@@ -13374,7 +13405,6 @@ pred:Theme a owl:Class ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/independent-journalism-atlas>,
         <https://promptugal.news/id/pred/org/washington-post> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim>,
@@ -13390,6 +13420,7 @@ pred:Theme a owl:Class ;
         <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#recommendation-4> ;
     pred:summary "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition. Quote: \"The reality is that the days of free attention are waning\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     schema:url <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/> .
 
 <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/#claim> a pred:Claim ;
@@ -13454,7 +13485,7 @@ pred:Theme a owl:Class ;
 
 <https://promptugal.news/id/pred/person/burt-herman> a pred:Person ;
     rdfs:label "Burt Herman"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/stale-grut> ;
+    pred:complementary <https://promptugal.news/id/pred/person/stale-grut> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
@@ -13849,7 +13880,7 @@ pred:Theme a owl:Class ;
     pred:built-from "extracted" ;
     pred:cites <https://promptugal.news/id/pred/org/anthropic>,
         <https://promptugal.news/id/pred/org/planet-detroit> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
+    pred:complementary <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
     pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim>,
@@ -14139,6 +14170,11 @@ pred:Theme a owl:Class ;
     pred:supports <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-1>,
         <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-2>,
         <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-3> .
+
+pred:complementary a owl:ObjectProperty ;
+    rdfs:label "complementary to"@en ;
+    rdfs:comment "The source and the target take different approaches that can coexist and even help each other. Between pieces or authors: framed as opposed, yet one can serve the other. Joins: claim to claim; prediction to prediction; claim to prediction; prediction to claim; evidence to claim; evidence to prediction; piece to piece; person to person."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
 
 <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim> a pred:Claim ;
     rdfs:label "Moritz argues that Pablo Torre's podcast investigation into the LA Clippers, which led…"@en ;
@@ -14611,14 +14647,19 @@ pred:Theme a owl:Class ;
     pred:kind "theme" ;
     pred:summary "Showing where content comes from and that people made it."@en .
 
-<https://promptugal.news/ns/pred> a owl:Ontology ;
-    rdfs:label "Predictions 2027 graph vocabulary"@en ;
-    owl:versionInfo "1.0.0" .
-
 <https://promptugal.news/id/pred/org/new-york-times> a pred:Organisation ;
     rdfs:label "The New York Times"@en ;
     pred:kind "organisation" ;
     pred:summary "Named in 9 pieces."@en .
+
+<https://promptugal.news/ns/pred> a owl:Ontology ;
+    rdfs:label "Predictions 2027 graph vocabulary"@en ;
+    owl:versionInfo "1.1.0" .
+
+pred:tension a owl:ObjectProperty ;
+    rdfs:label "in tension with"@en ;
+    rdfs:comment "The source and the target pull in different directions, in what they expect or recommend, but both can hold at once. Between pieces or authors: they disagree on emphasis or strategy. Joins: claim to claim; prediction to prediction; claim to prediction; prediction to claim; evidence to claim; evidence to prediction; piece to piece; person to person."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
 
 <https://promptugal.news/id/pred/theme/business-models> a pred:Theme ;
     rdfs:label "Business models"@en ;
@@ -14630,11 +14671,6 @@ pred:extends a owl:ObjectProperty ;
     rdfs:comment "The source builds on the target and goes further. Joins: claim to claim; prediction to prediction; prediction to claim; recommendation to recommendation; piece to piece; person to person."@en ;
     rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
     rdfs:seeAlso schema:isBasedOn .
-
-pred:contradicts a owl:ObjectProperty ;
-    rdfs:label "contradicts"@en ;
-    rdfs:comment "The source says the opposite of the target. Between pieces or authors: they disagree. Joins: claim to claim; prediction to prediction; claim to prediction; prediction to claim; evidence to claim; evidence to prediction; piece to piece; person to person."@en ;
-    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
 
 pred:Person a owl:Class ;
     rdfs:label "person"@en ;
@@ -14698,6 +14734,15 @@ pred:Claim a owl:Class ;
     pred:note "Source of social media news use figure."@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/james-salanga> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/charlie-beckett> ;
+    pred:note "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Beckett expects AI everywhere in newsrooms and Salanga expects it to stop being treated as the solution; AI can be in use without being the solution."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/washington-post> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#piece> ;
@@ -14710,22 +14755,13 @@ pred:Claim a owl:Class ;
     pred:note "Rudd expects audiences tired of misleading AI visuals to value human-made data visualisation, in line with Green's backlash against slop."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/julia-turner> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/lance-knobel> ;
-    pred:note "Knobel expects the nonprofit model to win for local news in the majority of places; Turner expects a for-profit and hybrid boom."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/rachel-glickhouse> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/ole-reimann> ;
-    pred:note "Reißmann urges publishers to get into the AI layer where users now are; Glickhouse expects newsrooms to reach audiences by bypassing the web altogether."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> ;
-    pred:note "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces."@en .
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#piece> ;
+    pred:note "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Toff predicts that some outlets will replace newsrooms with AI and others will stress human reporting, so Connelly's newsrooms and Toff's outlets can exist at once."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
@@ -14752,16 +14788,19 @@ pred:Claim a owl:Class ;
     pred:note "Usher's account of tech partners discarding newsrooms once they gain legitimacy matches Grut's warning that subsidised terms vanish, as platform reach did."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/liz-kelly-nelson> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/tracy-l-brown> ;
-    pred:note "Brown calls on news outlets to help creators establish credibility standards; Nelson argues the legacy journalism industry should not be given power to credential creators."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/pew-research-center> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#piece> ;
     pred:note "Author's employer; research on demographics and news habits"@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/tylisa-c-johnson> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/ethan-toven-lindsey> ;
+    pred:note "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Toven-Lindsey advises leaving the attention contest in feeds and Johnson advises humour in feeds; different outlets can do each."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/joy-mayer> ;
@@ -14774,12 +14813,6 @@ pred:Claim a owl:Class ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/alexandra-borchardt> ;
     pred:note "Both expect collective action on AI policy to be the industry's lever with big AI firms."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/joni-deutsch> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/eric-nuzum> ;
-    pred:note "Deutsch expects podcasters who embrace video to succeed; Nuzum argues the goal is listening and video helps only when it deepens that."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/charlie-beckett> ;
@@ -14806,10 +14839,28 @@ pred:Claim a owl:Class ;
     pred:note "linked feature on influencer-style news"@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/rachel-lobdell> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://promptugal.news/id/pred/person/gretel-kahn> ;
+    pred:note "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Showing the journalist and showing the process can go together: Sweeney's record recommends both introducing journalists and showing the fact-checking process."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/nina-ignaczak> ;
     rdf:predicate pred:extends ;
     rdf:subject <https://promptugal.news/id/pred/person/ashley-woods-branch> ;
     pred:note "Branch describes licensing the Civic Action Toolbox that Ignaczak built to other newsrooms."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/joni-deutsch> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://promptugal.news/id/pred/person/eric-nuzum> ;
+    pred:note "Deutsch expects podcasters who embrace video to succeed; Nuzum argues the goal is listening and video helps only when it deepens that."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Nuzum treats listening as the goal across audio and video and says new skills are worth the reach; Deutsch also stresses authentic storytelling; both use video in service of listening."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
@@ -14824,16 +14875,19 @@ pred:Claim a owl:Class ;
     pred:note "investor in the Fund"@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#piece> ;
-    pred:note "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/kerri-hoffman> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/karen-rundlet> ;
     pred:note "Both expect mergers, shared services, joint fundraising and partnership across nonprofit and public media."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/rachel-glickhouse> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/ole-reimann> ;
+    pred:note "Reißmann urges publishers to get into the AI layer where users now are; Glickhouse expects newsrooms to reach audiences by bypassing the web altogether."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Reißmann's own record offers two routes, the AI layer or what AI does poorly; Glickhouse takes the second, so the two are rival strategies, not opposite facts."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
@@ -14878,6 +14932,15 @@ pred:Claim a owl:Class ;
     pred:note "Both expect collaboration among former competitors to replace going it alone."@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
+    pred:note "Kellett would reach audiences through networks of everyday creators on their platforms; Allison argues journalism should stop chasing audiences on third-party platforms."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Kellett's creators send people back to the subscription, Allison's destination keeps them home; both serve an owned product, but they disagree on whether to build on other people's platforms."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#piece> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#piece> ;
@@ -14920,16 +14983,43 @@ pred:Claim a owl:Class ;
     pred:note "Author's for-profit local outlet launched in 2026."@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/sipho-kings> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/m-scott-havens> ;
+    pred:note "Havens advises openness to AI and agent partnerships that bring readers; Kings argues that repeating the social media playbook with AI firms yields products audiences neither trust nor pay for."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Havens advises openness to agent partnerships while guarding the customer relationship; Kings warns against repeating the platform playbook with AI firms; they pull apart on how far to trust partners."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/pete-pachal> ;
     rdf:predicate pred:extends ;
     rdf:subject <https://promptugal.news/id/pred/person/scott-klein> ;
     pred:note "Klein agrees AI firms should pay but asks for more than licensing fees: connections that return context, feedback and money to newsroom agents."@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/julia-turner> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/lance-knobel> ;
+    pred:note "Knobel expects the nonprofit model to win for local news in the majority of places; Turner expects a for-profit and hybrid boom."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Knobel's undated view that nonprofits win in the majority of places and Turner's forecast that more outlets will try for-profit models in 2027 can both be true."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/liz-kelly-nelson> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/angele-christin> ;
     pred:note "Christin's finding that revenue model shapes content supports Nelson's money filter."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> ;
+    pred:note "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Toff calls meeting people where they are not enough and uses social channels as showcases for owned spaces, so Mayer's reach can feed Toff's destination."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/amalie-nash> ;
@@ -14974,12 +15064,6 @@ pred:Claim a owl:Class ;
     pred:note "Christin's call for financial transparency from creators, platforms and brands supports the funding disclosure Angwin describes."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/benjamin-toff> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/joy-mayer> ;
-    pred:note "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/calmatters> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#piece> ;
@@ -14990,6 +15074,15 @@ pred:Claim a owl:Class ;
     rdf:predicate pred:supports ;
     rdf:subject <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#piece> ;
     pred:note "Both treat the underlying knowledge behind published articles as core value news organisations should recognise and use."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/reality-bites/#piece> ;
+    pred:note "Reißmann urges publishers to get into the AI layer where users now are; Glickhouse expects newsrooms to reach audiences by bypassing the web altogether."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Reißmann's own record offers two routes, the AI layer or what AI does poorly; Glickhouse takes the second, so the two are rival strategies, not opposite facts."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/news-creator-corps> ;
@@ -15004,16 +15097,28 @@ pred:Claim a owl:Class ;
     pred:note "Both argue AI companies will not change course unprompted and that newsrooms must use current leverage and policy."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/tylisa-c-johnson> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/ethan-toven-lindsey> ;
-    pred:note "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news."@en .
+    rdf:object <https://promptugal.news/id/pred/person/scott-klein> ;
+    rdf:predicate pred:incompatible ;
+    rdf:subject <https://promptugal.news/id/pred/person/robin-kwong> ;
+    pred:note "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "As forecasts on newsroom agents in 2027: Kwong expects newsrooms to deploy agents in their community channels in 2027, Klein expects the agent future for local news not to arrive by 2027; on our reading both cannot hold, decidable by December 2027."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/anika-anand> ;
     rdf:predicate pred:extends ;
     rdf:subject <https://promptugal.news/id/pred/person/mike-rispoli> ;
     pred:note "Rispoli ties Anand's new civic media field to an alliance with public media in post-CPB policy."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#piece> ;
+    pred:note "Kellett expects publishers to build creator networks; Gendron says creator roles have not delivered closeness and points to community infrastructure instead."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Kellett builds creator networks for retention; Gendron finds creator roles have not delivered closeness and prefers community tools; both can be tried, but they disagree on what works."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/tiny-news-collective> ;
@@ -15040,16 +15145,37 @@ pred:Claim a owl:Class ;
     pred:note "Author's Lafayette newsroom, building community through lunches."@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
+    rdf:predicate pred:incompatible ;
+    rdf:subject <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#piece> ;
+    pred:note "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "As forecasts on newsroom agents in 2027: Kwong expects newsrooms to deploy agents in their community channels in 2027, Klein expects the agent future for local news not to arrive by 2027; on our reading both cannot hold, decidable by December 2027."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#piece> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#piece> ;
     pred:note "Both expect journalism degrees to build in content creation and creator skills."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
-    rdf:predicate pred:contradicts ;
+    rdf:object <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece> ;
+    rdf:predicate pred:tension ;
     rdf:subject <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> ;
-    pred:note "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action."@en .
+    pred:note "Havens advises openness to AI and agent partnerships that bring readers; Kings argues that repeating the social media playbook with AI firms yields products audiences neither trust nor pay for."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Havens advises openness to agent partnerships while guarding the customer relationship; Kings warns against repeating the platform playbook with AI firms; they pull apart on how far to trust partners."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/simon-allison> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/celeste-headlee> ;
+    pred:note "Headlee expects local outlets that post natively on social platforms to be well placed; Allison argues against building strategy around third-party platforms."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Headlee forecasts that local outlets native to social platforms will do well; Allison advises against a platform strategy; the forecast can hold while the advice is followed elsewhere."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
@@ -15068,6 +15194,15 @@ pred:Claim a owl:Class ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#piece> ;
     pred:note "described as having collapsed after defunding"@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#piece> ;
+    pred:note "Brown calls on news outlets to help creators establish credibility standards; Nelson argues the legacy journalism industry should not be given power to credential creators."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Brown wants news outlets to help creators set standards; Nelson denies the legacy industry the power to credential, yet offers four filters of its own; help with standards is not the same as a credential."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> ;
@@ -15106,10 +15241,28 @@ pred:Claim a owl:Class ;
     pred:note "Cited on 2024 global elections"@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/ryan-kellett> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/nico-gendron> ;
+    pred:note "Kellett expects publishers to build creator networks; Gendron says creator roles have not delivered closeness and points to community infrastructure instead."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Kellett builds creator networks for retention; Gendron finds creator roles have not delivered closeness and prefers community tools; both can be tried, but they disagree on what works."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/reuters-institute> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#piece> ;
     pred:note "linked for research on news avoidance"@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/pete-pachal> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/bernadette-meehan> ;
+    pred:note "Pachal recommends blocking bots where needed while negotiating; Meehan argues defensive paywalls and blocking shrink the open web."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Pachal advises blocking bots while negotiating; Meehan says blocking shrinks the open web; both ask AI firms to pay, through different means."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/chicago-public-media> ;
@@ -15118,22 +15271,10 @@ pred:Claim a owl:Class ;
     pred:note "runs a neighbourhood steward programme for chicago.com, paying residents to act as community connectors"@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> ;
-    pred:note "Knobel expects the nonprofit model to win for local news in the majority of places; Turner expects a for-profit and hybrid boom."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/planet-detroit> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#piece> ;
     pred:note "Author's newsroom; had a record audience and revenue year."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/benjamin-toff> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/phoebe-connelly> ;
-    pred:note "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
@@ -15149,9 +15290,21 @@ pred:Claim a owl:Class ;
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#piece> ;
-    rdf:predicate pred:contradicts ;
+    rdf:predicate pred:tension ;
     rdf:subject <https://www.niemanlab.org/2026/12/reality-bites/#piece> ;
-    pred:note "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work."@en .
+    pred:note "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Mader also expects AI agents to take over routine reporting, the capability Reißmann stresses; they differ on where to put effort, not on what AI can do."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#piece> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#piece> ;
+    pred:note "Deutsch expects podcasters who embrace video to succeed; Nuzum argues the goal is listening and video helps only when it deepens that."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Nuzum treats listening as the goal across audio and video and says new skills are worth the reach; Deutsch also stresses authentic storytelling; both use video in service of listening."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/rachel-glickhouse> ;
@@ -15178,16 +15331,19 @@ pred:Claim a owl:Class ;
     pred:note "Mintz adds detection software to Kahn's interest in tools that authenticate human authorship."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/james-salanga> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/charlie-beckett> ;
-    pred:note "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/madeleine-white> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/lior-kodner> ;
     pred:note "Both expect publishers to sell products beside the core subscription, such as paid newsletters and tiers."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/danielle-c-belton> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://promptugal.news/id/pred/person/pete-pachal> ;
+    pred:note "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Pachal's bots as paying customers and Belton's jointly owned social network concern different channels; one publisher could do both."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#piece> ;
@@ -15196,16 +15352,19 @@ pred:Claim a owl:Class ;
     pred:note "Both see specific, local, character-driven work as an advantage in 2027."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/danielle-c-belton> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/pete-pachal> ;
-    pred:note "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/sipho-kings> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/joanne-mcneil> ;
     pred:note "Both see print and physical formats gaining value as online content becomes formulaic or AI-generated."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/rachel-lobdell> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/jesse-holcomb> ;
+    pred:note "Holcomb finds newsroom trust-building practices have not clearly reversed mistrust; Lobdell expects transparency about process and bias to earn trust."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Holcomb doubts that newsroom trust-building practices reverse mistrust driven by partisanship; Lobdell expects transparency to become the norm for creators; the norm can spread without moving trust."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/news-creator-corps> ;
@@ -15220,6 +15379,15 @@ pred:Claim a owl:Class ;
     pred:note "Both see print and physical formats gaining value as online content becomes formulaic or AI-generated."@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/simon-allison> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/joni-deutsch> ;
+    pred:note "Deutsch advises optimising for discovery on YouTube, chatbots and video; Allison argues that orienting to platforms has bent journalism to opaque algorithms."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Deutsch and Allison give opposite advice on platform discovery; a newsroom could follow either in part, so both can stand."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#piece> ;
@@ -15230,6 +15398,15 @@ pred:Claim a owl:Class ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/tracy-l-brown> ;
     pred:note "Both expect the majority of outlets to turn to collective action and collaboration in 2027."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#piece> ;
+    pred:note "Headlee expects local outlets that post natively on social platforms to be well placed; Allison argues against building strategy around third-party platforms."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Headlee forecasts that local outlets native to social platforms will do well; Allison advises against a platform strategy; the forecast can hold while the advice is followed elsewhere."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/washington-post> ;
@@ -15310,12 +15487,6 @@ pred:Claim a owl:Class ;
     pred:note "Krewson adds a side effect of California's journalist tax credit, media liability insurance, to Truong's case for California's model."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/rachel-lobdell> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/jesse-holcomb> ;
-    pred:note "Holcomb finds newsroom trust-building practices have not clearly reversed mistrust; Lobdell expects transparency about process and bias to earn trust."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/calmatters> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#piece> ;
@@ -15344,12 +15515,6 @@ pred:Claim a owl:Class ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/sipho-kings> ;
     pred:note "Both argue that editorial power should move from platforms to direct relationships with audiences."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> ;
-    pred:note "Havens advises openness to AI and agent partnerships that bring readers; Kings argues that repeating the social media playbook with AI firms yields products audiences neither trust nor pay for."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/state-of-california> ;
@@ -15382,22 +15547,10 @@ pred:Claim a owl:Class ;
     pred:note "Both put subscriber retention and the value of the relationship ahead of access and acquisition."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/christiaan-mader> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/ole-reimann> ;
-    pred:note "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/anthropic> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece> ;
     pred:note "Cited as listing and minting millionaires during the author's San Francisco visit, and as an example of AI firms built on taking digital human knowledge."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#piece> ;
-    pred:note "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/julia-turner> ;
@@ -15454,16 +15607,19 @@ pred:Claim a owl:Class ;
     pred:note "Branch adds a business model to Herman's builders: licensing tools to peer newsrooms."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/benjamin-toff> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/m-scott-havens> ;
-    pred:note "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/anthropic> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
     pred:note "Cut worldwide access to new models after a US export-control directive, restoring it weeks later largely on metered billing."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/benjamin-toff> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://promptugal.news/id/pred/person/joy-mayer> ;
+    pred:note "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Toff calls meeting people where they are not enough and uses social channels as showcases for owned spaces, so Mayer's reach can feed Toff's destination."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/atlantic> ;
@@ -15490,12 +15646,6 @@ pred:Claim a owl:Class ;
     pred:note "Criticised for prioritising AI Overviews and cutting publisher traffic."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#piece> ;
-    pred:note "Brown calls on news outlets to help creators establish credibility standards; Nelson argues the legacy journalism industry should not be given power to credential creators."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/knight-foundation> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#piece> ;
@@ -15508,10 +15658,28 @@ pred:Claim a owl:Class ;
     pred:note "referral source whose click timing shapes newsroom decisions"@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> ;
+    pred:note "Knobel expects the nonprofit model to win for local news in the majority of places; Turner expects a for-profit and hybrid boom."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Knobel's undated view that nonprofits win in the majority of places and Turner's forecast that more outlets will try for-profit models in 2027 can both be true."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/karina-montoya> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/scott-klein> ;
     pred:note "Both argue AI companies will not change course unprompted and that newsrooms must use current leverage and policy."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> ;
+    pred:note "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "One major publisher building an agent channel (Havens) can coexist with Klein's view that the agent future for local news is not here by 2027 and platform control is the default."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/openai> ;
@@ -15542,12 +15710,6 @@ pred:Claim a owl:Class ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
     pred:note "Cited for a study on how AI is changing work."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/ryan-kellett> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/nico-gendron> ;
-    pred:note "Kellett expects publishers to build creator networks; Gendron says creator roles have not delivered closeness and points to community infrastructure instead."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/associated-press> ;
@@ -15604,6 +15766,15 @@ pred:Claim a owl:Class ;
     pred:note "Data showing falling search traffic and growth in internal and private social referrals"@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/benjamin-toff> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://promptugal.news/id/pred/person/m-scott-havens> ;
+    pred:note "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Havens also advises guarding the direct customer relationship and Toff uses outside channels as showcases for owned products; both lead readers back to the publisher."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#piece> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#piece> ;
@@ -15626,6 +15797,15 @@ pred:Claim a owl:Class ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/no-more-gates/#piece> ;
     pred:note "Hosts the list of -gate entries."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/daniel-trielli> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/matthew-pressman> ;
+    pred:note "Pressman treats serving what audiences want as necessary adaptation; Trielli warns against simply satisfying readers and wants journalism to provoke."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Pressman wants to know and serve what audiences need; Trielli warns against simply satisfying them; a newsroom can do the first while keeping the second in mind."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/mcclatchy> ;
@@ -15730,34 +15910,16 @@ pred:Claim a owl:Class ;
     pred:note "Smith Galer expects top creators to be priced out of reach, leaving the smaller creators Kellett already recommends."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
-    pred:note "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/benjamin-toff> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/ethan-toven-lindsey> ;
     pred:note "Both expect feeds to fill with AI content and real journalism to define itself by contrast."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#piece> ;
-    pred:note "Holcomb finds newsroom trust-building practices have not clearly reversed mistrust; Lobdell expects transparency about process and bias to earn trust."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/kerri-hoffman> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/duy-nguyen> ;
     pred:note "Both call for radical collaboration in 2027."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/simon-allison> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/joni-deutsch> ;
-    pred:note "Deutsch advises optimising for discovery on YouTube, chatbots and video; Allison argues that orienting to platforms has bent journalism to opaque algorithms."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/stale-grut> ;
@@ -15814,18 +15976,6 @@ pred:Claim a owl:Class ;
     pred:note "Zirulnick turns an audience that starts with chatbots into a role: the local newsroom as the trusted second stop for verification."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
-    pred:note "Kellett would reach audiences through networks of everyday creators on their platforms; Allison argues journalism should stop chasing audiences on third-party platforms."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/pete-pachal> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/bernadette-meehan> ;
-    pred:note "Pachal recommends blocking bots where needed while negotiating; Meehan argues defensive paywalls and blocking shrink the open web."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/cnn> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#piece> ;
@@ -15868,10 +16018,28 @@ pred:Claim a owl:Class ;
     pred:note "Belton turns the case for journalism's own destination into a concrete proposal: a publisher-built, nonprofit news social network."@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/simon-allison> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/ryan-kellett> ;
+    pred:note "Kellett would reach audiences through networks of everyday creators on their platforms; Allison argues journalism should stop chasing audiences on third-party platforms."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Kellett's creators send people back to the subscription, Allison's destination keeps them home; both serve an owned product, but they disagree on whether to build on other people's platforms."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/facebook> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     pred:note "example of a platform whose content people come to doubt"@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
+    pred:note "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Pachal's bots as paying customers and Belton's jointly owned social network concern different channels; one publisher could do both."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
@@ -15892,12 +16060,6 @@ pred:Claim a owl:Class ;
     pred:note "used by the author to check a California LLC fee"@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#piece> ;
-    pred:note "Kellett expects publishers to build creator networks; Gendron says creator roles have not delivered closeness and points to community infrastructure instead."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#piece> ;
     rdf:predicate pred:extends ;
     rdf:subject <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#piece> ;
@@ -15914,12 +16076,6 @@ pred:Claim a owl:Class ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#piece> ;
     pred:note "cited for reporting that newsletter subscriber growth has slowed"@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/melanie-c-green> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/charlie-beckett> ;
-    pred:note "Beckett sees AI ubiquity as the frame for 2027; Green expects a lasting public backlash against AI content and demand for human, community journalism."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/james-salanga> ;
@@ -15952,6 +16108,24 @@ pred:Claim a owl:Class ;
     pred:note "Both expect partisan voices and confirmation-seeking audiences to shape the information space in 2027."@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#piece> ;
+    pred:note "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Toven-Lindsey advises leaving the attention contest in feeds and Johnson advises humour in feeds; different outlets can do each."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#piece> ;
+    pred:note "Pressman treats serving what audiences want as necessary adaptation; Trielli warns against simply satisfying readers and wants journalism to provoke."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Pressman wants to know and serve what audiences need; Trielli warns against simply satisfying them; a newsroom can do the first while keeping the second in mind."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/guardian> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#piece> ;
@@ -15962,12 +16136,6 @@ pred:Claim a owl:Class ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/emily-sweeney> ;
     pred:note "Both expect newsrooms to let journalists show who they are as AI content spreads."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#piece> ;
-    pred:note "Pachal recommends blocking bots where needed while negotiating; Meehan argues defensive paywalls and blocking shrink the open web."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/melanie-c-green> ;
@@ -16018,12 +16186,6 @@ pred:Claim a owl:Class ;
     pred:note "Author's former employer; cut about a third of staff in 2026."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/simon-allison> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/ryan-kellett> ;
-    pred:note "Kellett would reach audiences through networks of everyday creators on their platforms; Allison argues journalism should stop chasing audiences on third-party platforms."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/itroms> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#piece> ;
@@ -16052,12 +16214,6 @@ pred:Claim a owl:Class ;
     rdf:predicate pred:extends ;
     rdf:subject <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#piece> ;
     pred:note "Dooling adds print, zines, wheatpastes and volunteering to Glickhouse's list of ways to reach people off the web."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/scott-klein> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/robin-kwong> ;
-    pred:note "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/melanie-c-green> ;
@@ -16132,12 +16288,6 @@ pred:Claim a owl:Class ;
     pred:note "Cited for reporting on sportsbook practices."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/sipho-kings> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/m-scott-havens> ;
-    pred:note "Havens advises openness to AI and agent partnerships that bring readers; Kings argues that repeating the social media playbook with AI firms yields products audiences neither trust nor pay for."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/semafor> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#piece> ;
@@ -16148,12 +16298,6 @@ pred:Claim a owl:Class ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#piece> ;
     pred:note "Earlier platform that harmed publishers."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
-    pred:note "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/boston-globe> ;
@@ -16180,12 +16324,6 @@ pred:Claim a owl:Class ;
     pred:note "Model of unbundling via cooking, sports and games subscriptions."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> ;
-    pred:note "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/new-york-times> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> ;
@@ -16196,6 +16334,24 @@ pred:Claim a owl:Class ;
     rdf:predicate pred:extends ;
     rdf:subject <https://promptugal.news/id/pred/person/kirsten-eddy> ;
     pred:note "Eddy notes that the audiences who pay skew affluent and educated, which complicates Pressman's case for serving the audience."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> ;
+    pred:note "Beckett sees AI ubiquity as the frame for 2027; Green expects a lasting public backlash against AI content and demand for human, community journalism."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Beckett's ubiquitous AI and Green's lasting backlash against AI content can both happen; Beckett also wants AI to serve human journalism."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/liz-kelly-nelson> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/tracy-l-brown> ;
+    pred:note "Brown calls on news outlets to help creators establish credibility standards; Nelson argues the legacy journalism industry should not be given power to credential creators."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Brown wants news outlets to help creators set standards; Nelson denies the legacy industry the power to credential, yet offers four filters of its own; help with standards is not the same as a credential."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/jaemark-tordecilla> ;
@@ -16214,18 +16370,6 @@ pred:Claim a owl:Class ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/sumi-aggarwal> ;
     pred:note "Aggarwal's call to shift investment from Google to loyal, direct audiences matches Allison's case against chasing platforms."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/rachel-lobdell> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/gretel-kahn> ;
-    pred:note "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/reality-bites/#piece> ;
-    pred:note "Reißmann urges publishers to get into the AI layer where users now are; Glickhouse expects newsrooms to reach audiences by bypassing the web altogether."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/reuters-institute> ;
@@ -16306,12 +16450,6 @@ pred:Claim a owl:Class ;
     pred:note "Poll on why people do not use chatbots"@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> ;
-    pred:note "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/san-antonio-report-and-texas-public-radio> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#piece> ;
@@ -16342,22 +16480,34 @@ pred:Claim a owl:Class ;
     pred:note "AI summaries cut clicks; experimenting with paying publishers for AI features."@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/benjamin-toff> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/phoebe-connelly> ;
+    pred:note "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Toff predicts that some outlets will replace newsrooms with AI and others will stress human reporting, so Connelly's newsrooms and Toff's outlets can exist at once."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/macarthur-foundation> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#piece> ;
     pred:note "anchor funder of the Fund"@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
+    pred:note "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Grut's answer to the subsidy is open models run in house and shared tools; that keeps Herman's cheap building going on the newsroom's own terms."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/new-york-times> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#piece> ;
     pred:note "AI editor reported overspending on large models; built News Agent on LibreChat; warned photographers about Photoshop AI."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> ;
-    pred:note "Beckett sees AI ubiquity as the frame for 2027; Green expects a lasting public backlash against AI content and demand for human, community journalism."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/reuters-institute> ;
@@ -16372,6 +16522,15 @@ pred:Claim a owl:Class ;
     pred:note "Both see accountability reporting on the powerful drawing audiences and a new generation."@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/melanie-c-green> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/charlie-beckett> ;
+    pred:note "Beckett sees AI ubiquity as the frame for 2027; Green expects a lasting public backlash against AI content and demand for human, community journalism."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Beckett's ubiquitous AI and Green's lasting backlash against AI content can both happen; Beckett also wants AI to serve human journalism."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/wall-street-journal> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> ;
@@ -16382,6 +16541,15 @@ pred:Claim a owl:Class ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#piece> ;
     pred:note "Moved its photo department to Capture One with limited approved functions."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> ;
+    pred:note "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Beckett expects AI everywhere in newsrooms and Salanga expects it to stop being treated as the solution; AI can be in use without being the solution."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
@@ -16402,10 +16570,13 @@ pred:Claim a owl:Class ;
     pred:note "Its impact report calls local news essential civic infrastructure."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/daniel-trielli> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/matthew-pressman> ;
-    pred:note "Pressman treats serving what audiences want as necessary adaptation; Trielli warns against simply satisfying readers and wants journalism to provoke."@en .
+    rdf:object <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> ;
+    pred:note "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Havens also advises guarding the direct customer relationship and Toff uses outside channels as showcases for owned products; both lead readers back to the publisher."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> ;
@@ -16438,16 +16609,19 @@ pred:Claim a owl:Class ;
     pred:note "Both argue local newsrooms must be selective and prove closeness to the communities they serve."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/simon-allison> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/celeste-headlee> ;
-    pred:note "Headlee expects local outlets that post natively on social platforms to be well placed; Allison argues against building strategy around third-party platforms."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#piece> ;
     pred:note "Both expect mergers, shared services, joint fundraising and partnership across nonprofit and public media."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#piece> ;
+    pred:note "Holcomb finds newsroom trust-building practices have not clearly reversed mistrust; Lobdell expects transparency about process and bias to earn trust."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Holcomb doubts that newsroom trust-building practices reverse mistrust driven by partisanship; Lobdell expects transparency to become the norm for creators; the norm can spread without moving trust."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/nico-gendron> ;
@@ -16456,22 +16630,10 @@ pred:Claim a owl:Class ;
     pred:note "Both expect durable audience relationships to matter more than attention or reach."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/stale-grut> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/burt-herman> ;
-    pred:note "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/atlantic> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/no-more-gates/#piece> ;
     pred:note "Editor Jeffrey Goldberg was in the Signal chat behind 'Signalgate'."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#piece> ;
-    pred:note "Deutsch expects podcasters who embrace video to succeed; Nuzum argues the goal is listening and video helps only when it deepens that."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> ;
@@ -16492,12 +16654,6 @@ pred:Claim a owl:Class ;
     pred:note "Both expect strong demand for trusted, human-made local journalism as AI content spreads."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#piece> ;
-    pred:note "Pressman treats serving what audiences want as necessary adaptation; Trielli warns against simply satisfying readers and wants journalism to provoke."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/kavitha-rajagopalan> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/amanda-zamora> ;
@@ -16514,12 +16670,6 @@ pred:Claim a owl:Class ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
     pred:note "Created the A2A agent protocol, now run by an independent foundation."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#piece> ;
-    pred:note "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#piece> ;
@@ -16540,10 +16690,13 @@ pred:Claim a owl:Class ;
     pred:note "crowdsources tips on MUNI and serves reporting via its own chatbot"@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#piece> ;
-    pred:note "Headlee expects local outlets that post natively on social platforms to be well placed; Allison argues against building strategy around third-party platforms."@en .
+    rdf:object <https://promptugal.news/id/pred/person/scott-klein> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/m-scott-havens> ;
+    pred:note "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "One major publisher building an agent channel (Havens) can coexist with Klein's view that the agent future for local news is not here by 2027 and platform control is the default."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/washington-post> ;
@@ -16594,10 +16747,28 @@ pred:Claim a owl:Class ;
     pred:note "Canadian operator expanding into US markets with Knight backing"@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> ;
+    pred:note "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Showing the journalist and showing the process can go together: Sweeney's record recommends both introducing journalists and showing the fact-checking process."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/org/village-media> ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#piece> ;
     pred:note "Builds advertising around habitual, repeatable audiences"@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#piece> ;
+    pred:note "Pachal recommends blocking bots where needed while negotiating; Meehan argues defensive paywalls and blocking shrink the open web."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Pachal advises blocking bots while negotiating; Meehan says blocking shrinks the open web; both ask AI firms to pay, through different means."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/mike-rispoli> ;
@@ -16610,6 +16781,15 @@ pred:Claim a owl:Class ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/ax-mina> ;
     pred:note "Both describe a shift from competing for attention to competing over user intent shaped by AI tools."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#piece> ;
+    pred:note "Deutsch advises optimising for discovery on YouTube, chatbots and video; Allison argues that orienting to platforms has bent journalism to opaque algorithms."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Deutsch and Allison give opposite advice on platform discovery; a newsroom could follow either in part, so both can stand."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/daniel-trielli> ;
@@ -16666,6 +16846,24 @@ pred:Claim a owl:Class ;
     pred:note "Rudd narrows Adegoke's case for visual journalism to human-made, socially oriented data visualisation."@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/stale-grut> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://promptugal.news/id/pred/person/burt-herman> ;
+    pred:note "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Grut's answer to the subsidy is open models run in house and shared tools; that keeps Herman's cheap building going on the newsroom's own terms."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/christiaan-mader> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/ole-reimann> ;
+    pred:note "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Mader also expects AI agents to take over routine reporting, the capability Reißmann stresses; they differ on where to put effort, not on what AI can do."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#piece> ;
@@ -16682,18 +16880,6 @@ pred:Claim a owl:Class ;
     rdf:predicate pred:cites ;
     rdf:subject <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#piece> ;
     pred:note "A leading US platform for podcast consumption and valuable for search."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/scott-klein> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/m-scott-havens> ;
-    pred:note "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#piece> ;
-    pred:note "Deutsch advises optimising for discovery on YouTube, chatbots and video; Allison argues that orienting to platforms has bent journalism to opaque algorithms."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> ;
@@ -16820,12 +17006,6 @@ pred:Claim a owl:Class ;
     rdf:predicate pred:extends ;
     rdf:subject <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#piece> ;
     pred:note "Ignaczak's civic pathway newsroom is a working instance of the participation Anand's civic media field aims at."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> ;
-    pred:note "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;

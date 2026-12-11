@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#piece> a pred:Piece ;
     rdfs:label "Audience development starts to get interesting"@en ;
@@ -140,9 +141,9 @@
 <https://www.niemanlab.org/2026/12/reality-bites/#piece> a pred:Piece ;
     rdfs:label "Reality bites"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ole-reimann> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;
     pred:kind "piece" ;
-    pred:summary "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly. Quote: \"AI has become pretty good at some of the things journalists do.\""@en .
+    pred:summary "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly. Quote: \"AI has become pretty good at some of the things journalists do.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> .
 
 <https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/#piece> a pred:Piece ;
     rdfs:label "To survive AI, newsrooms build community offline"@en ;
@@ -171,9 +172,9 @@
 
 <https://promptugal.news/id/pred/person/ole-reimann> a pred:Person ;
     rdfs:label "Ole Reißmann"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/rachel-glickhouse> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/rachel-glickhouse> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#prediction-1> a pred:Prediction ;
     rdfs:label "More newsrooms will pursue strategies that get journalism to audiences while avoiding the…"@en ;
@@ -223,9 +224,21 @@
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/rachel-glickhouse> ;
-    rdf:predicate pred:contradicts ;
+    rdf:predicate pred:tension ;
     rdf:subject <https://promptugal.news/id/pred/person/ole-reimann> ;
-    pred:note "Reißmann urges publishers to get into the AI layer where users now are; Glickhouse expects newsrooms to reach audiences by bypassing the web altogether."@en .
+    pred:note "Reißmann urges publishers to get into the AI layer where users now are; Glickhouse expects newsrooms to reach audiences by bypassing the web altogether."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Reißmann's own record offers two routes, the AI layer or what AI does poorly; Glickhouse takes the second, so the two are rival strategies, not opposite facts."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/reality-bites/#piece> ;
+    pred:note "Reißmann urges publishers to get into the AI layer where users now are; Glickhouse expects newsrooms to reach audiences by bypassing the web altogether."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Reißmann's own record offers two routes, the AI layer or what AI does poorly; Glickhouse takes the second, so the two are rival strategies, not opposite facts."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/rachel-glickhouse> ;
@@ -256,12 +269,6 @@
     rdf:predicate pred:extends ;
     rdf:subject <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#piece> ;
     pred:note "Dooling adds print, zines, wheatpastes and volunteering to Glickhouse's list of ways to reach people off the web."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/reality-bites/#piece> ;
-    pred:note "Reißmann urges publishers to get into the AI layer where users now are; Glickhouse expects newsrooms to reach audiences by bypassing the web altogether."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;

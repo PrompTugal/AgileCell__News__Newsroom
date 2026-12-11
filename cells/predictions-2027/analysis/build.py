@@ -4,14 +4,15 @@
 Reads:
   corpus/corpus.json                    the records (mechanical source of truth)
   analysis/judgement/themes.json        theme labels, summaries and per-piece assignments
-  analysis/judgement/relations.json     between-piece edges (supports, contradicts, extends)
-  analysis/judgement/contradictions.json  the contradictions, side by side
+  analysis/judgement/relations.json     between-piece edges (supports, extends, and the three disagreement
+                                        types: incompatible, tension, complementary)
+  analysis/judgement/disagreements.json the nine disagreements, side by side, each with a type and a reason
   analysis/judgement/evidence.json      corrections to a record's evidence_strength, with notes
   analysis/judgement/stakes.json        where the author's stated organisation gains
   analysis/judgement/checkable.json     how to check each checkable prediction
 
 Writes, in analysis/:
-  themes.json, relations.json, contradictions.json, evidence.json, stakes.json,
+  themes.json, relations.json, disagreements.json, evidence.json, stakes.json,
   checkable.json, checkable.md, and the counts block in README.md.
 
 Counts are mechanical; judgement stays in the judgement files. When new records arrive, run
@@ -32,7 +33,8 @@ CELL = Path(__file__).resolve().parent.parent
 THEME_IDS = ["ai-must-pay", "agents-as-readers", "builders-and-open-models",
              "provenance-and-proof-of-human", "sceptics-and-offline", "business-models", "the-rest"]
 STRENGTHS = ["data", "mixed", "anecdote", "opinion"]
-RELS = {"supports", "contradicts", "extends"}
+DISAGREE = ["incompatible", "tension", "complementary"]  # until 2026-12-11 one type, "contradicts"
+RELS = {"supports", "extends", *DISAGREE}
 BANNED = re.compile(r"\b(perfect|perfectly|best|most|largest|unusually|simple|almost|mostly)\b", re.I)
 UNSOURCED = ("author", "unnamed", "not stated")
 
@@ -106,7 +108,9 @@ def build_relations(rels, by_slug):
             continue
         if r["from_slug"] == r["to_slug"]:
             raise SystemExit(f"relations[{i}]: a piece cannot relate to itself")
-        kept.append({k: r[k] for k in ("from_slug", "to_slug", "rel", "why")})
+        if r["rel"] in DISAGREE and not r.get("reason"):
+            raise SystemExit(f"relations[{i}]: a {r['rel']} edge needs a one-line reason")
+        kept.append({k: r[k] for k in ("from_slug", "to_slug", "rel", "why", "reason", "was", "relabelled") if k in r})
     pairs = Counter(tuple(sorted((r["from_slug"], r["to_slug"]))) for r in kept)
     for p, n in pairs.items():
         if n > 1:
@@ -114,18 +118,24 @@ def build_relations(rels, by_slug):
     return kept
 
 
-def build_contradictions(judge, by_slug):
+def build_disagreements(judge, by_slug):
     out = []
-    for c in judge.get("contradictions", []):
+    for c in judge.get("disagreements", []):
         c = json.loads(json.dumps(c))
+        if c.get("type") not in DISAGREE or not c.get("reason"):
+            raise SystemExit(f"disagreements/{c.get('id')}: needs a type ({', '.join(DISAGREE)}) and a reason")
         for side in ("a", "b"):
             keep = [s for s in c[side]["slugs"] if s in by_slug]
             for s in set(c[side]["slugs"]) - set(keep):
-                warn(f"contradictions/{c['id']}/{side}: {s} not in the corpus; dropped")
+                warn(f"disagreements/{c['id']}/{side}: {s} not in the corpus; dropped")
             c[side]["slugs"] = keep
             c[side]["authors"] = [by_slug[s]["author"]["name"] for s in keep]
         out.append(c)
-    return {"contradictions": out}
+    return {"note": judge.get("note", ""), "types": {
+                "incompatible": "both cannot be true",
+                "tension": "pull in different directions but can coexist",
+                "complementary": "different approaches that can coexist and even help each other"},
+            "disagreements": out}
 
 
 def build_evidence(records, judge, themes_of):
@@ -217,8 +227,11 @@ def counts_block(records, themes, rels, contra, ev, stakes, chk):
              f"- Pieces in the corpus: {len(records)}.",
              "- Themes (a piece may sit in two): " + ", ".join(f"{t['label']} {t['count']}" for t in themes["themes"]) + ".",
              f"- Theme assignments changed from the import: {len(themes['changed_from_import'])}.",
-             f"- Relations: {len(rels)} ({rc['contradicts']} contradicts, {rc['supports']} supports, {rc['extends']} extends).",
-             f"- Contradictions: {len(contra['contradictions'])}.",
+             f"- Relations: {len(rels)} ({rc['supports']} supports, {rc['extends']} extends, "
+             f"{sum(rc[t] for t in DISAGREE)} disagreements: {rc['incompatible']} incompatible, {rc['tension']} tension, "
+             f"{rc['complementary']} complementary).",
+             f"- Disagreements: {len(contra['disagreements'])} ("
+             + ", ".join(f"{sum(1 for c in contra['disagreements'] if c['type'] == t)} {t}" for t in DISAGREE) + ").",
              "- Evidence: " + ", ".join(f"{k} {v}" for k, v in ev["summary"]["by_strength"].items())
              + f"; {ev['summary']['corrected']} corrected from the record.",
              f"- Stakes: {stakes['summary']['none_evident']} none evident; {len(stakes['summary']['pending'])} pending.",
@@ -229,7 +242,7 @@ def counts_block(records, themes, rels, contra, ev, stakes, chk):
 
 def style_check(cell):
     texts = []
-    for name in ("themes.json", "relations.json", "contradictions.json", "evidence.json", "stakes.json", "checkable.json"):
+    for name in ("themes.json", "relations.json", "disagreements.json", "evidence.json", "stakes.json", "checkable.json"):
         d = load(cell / "analysis" / "judgement" / name)
         if d is None:
             continue
@@ -240,7 +253,7 @@ def style_check(cell):
             elif isinstance(x, list):
                 for v in x:
                     walk(v, key)
-            elif isinstance(x, str) and key not in ("from_slug", "to_slug", "id", "slugs") and not re.fullmatch(r"[a-z0-9-]+", x):
+            elif isinstance(x, str) and key not in ("from_slug", "to_slug", "id", "slugs", "was") and not re.fullmatch(r"[a-z0-9-]+", x):
                 texts.append((name, x))
         walk(d)
     for name in ("gaps.md", "README.md"):
@@ -267,14 +280,14 @@ def main():
 
     themes, themes_of = build_themes(records, j("themes.json"))
     rels = build_relations(load(an / "judgement" / "relations.json", []), by_slug)
-    contra = build_contradictions(j("contradictions.json"), by_slug)
+    contra = build_disagreements(j("disagreements.json"), by_slug)
     ev = build_evidence(records, j("evidence.json"), themes_of)
     stakes = build_stakes(records, j("stakes.json"))
     chk = build_checkable(records, j("checkable.json"))
 
     write_json(an / "themes.json", themes)
     write_json(an / "relations.json", rels)
-    write_json(an / "contradictions.json", contra)
+    write_json(an / "disagreements.json", contra)
     write_json(an / "evidence.json", ev)
     write_json(an / "stakes.json", stakes)
     write_json(an / "checkable.json", chk)

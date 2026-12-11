@@ -51,7 +51,7 @@ Nico Gendron argues that storytelling is not scarce, but closeness is. Kirsten E
 
 ## Where they disagree
 
-Knobel against Nash and Turner on nonprofit or for-profit; Pressman against Trielli and Eddy on serving the paying audience. See The contradictions. Funders and owners write many of these pieces, so stakes are often direct: Press Forward, Knight, LION, INN, Haaretz and Cityside each gain if their own prediction holds. We state that neutrally; it does not make the predictions wrong.
+Knobel against Nash and Turner on nonprofit or for-profit; Pressman against Trielli and Eddy on serving the paying audience. Both are tensions that can coexist; see The disagreements. Funders and owners write many of these pieces, so stakes are often direct: Press Forward, Knight, LION, INN, Haaretz and Cityside each gain if their own prediction holds. We state that neutrally; it does not make the predictions wrong.
 
 ## The evidence
 

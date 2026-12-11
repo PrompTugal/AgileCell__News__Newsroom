@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#evidence-1> a pred:Evidence ;
     rdfs:label "more than 150 organizations"@en ;
@@ -99,26 +100,26 @@
 <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#piece> a pred:Piece ;
     rdfs:label "Newsroom AI agents should help people talk about the news"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/robin-kwong> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
+    pred:incompatible <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
     pred:kind "piece" ;
     pred:summary "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. Kwong predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre. Quote: \"We create products for news to be consumed, rather than socialized and passed on.\""@en .
 
 <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> a pred:Piece ;
     rdfs:label "Subscriptions in a world of agents"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/m-scott-havens> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
     pred:kind "piece" ;
-    pred:summary "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""@en .
+    pred:summary "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> .
 
 <https://promptugal.news/id/pred/person/m-scott-havens> a pred:Person ;
     rdfs:label "M. Scott Havens"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/scott-klein> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/scott-klein> .
 
 <https://promptugal.news/id/pred/person/robin-kwong> a pred:Person ;
     rdfs:label "Robin Kwong"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/scott-klein> ;
+    pred:incompatible <https://promptugal.news/id/pred/person/scott-klein> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
@@ -218,10 +219,22 @@
     pred:note "Both argue AI companies will not change course unprompted and that newsrooms must use current leverage and policy."@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/scott-klein> ;
+    rdf:predicate pred:incompatible ;
+    rdf:subject <https://promptugal.news/id/pred/person/robin-kwong> ;
+    pred:note "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "As forecasts on newsroom agents in 2027: Kwong expects newsrooms to deploy agents in their community channels in 2027, Klein expects the agent future for local news not to arrive by 2027; on our reading both cannot hold, decidable by December 2027."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> ;
-    pred:note "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action."@en .
+    rdf:predicate pred:incompatible ;
+    rdf:subject <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#piece> ;
+    pred:note "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "As forecasts on newsroom agents in 2027: Kwong expects newsrooms to deploy agents in their community channels in 2027, Klein expects the agent future for local news not to arrive by 2027; on our reading both cannot hold, decidable by December 2027."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/karina-montoya> ;
@@ -230,22 +243,22 @@
     pred:note "Both argue AI companies will not change course unprompted and that newsrooms must use current leverage and policy."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/scott-klein> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/robin-kwong> ;
-    pred:note "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#piece> ;
-    pred:note "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push."@en .
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> ;
+    pred:note "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "One major publisher building an agent channel (Havens) can coexist with Klein's view that the agent future for local news is not here by 2027 and platform control is the default."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/scott-klein> ;
-    rdf:predicate pred:contradicts ;
+    rdf:predicate pred:tension ;
     rdf:subject <https://promptugal.news/id/pred/person/m-scott-havens> ;
-    pred:note "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action."@en .
+    pred:note "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "One major publisher building an agent channel (Havens) can coexist with Klein's view that the agent future for local news is not here by 2027 and platform control is the default."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;

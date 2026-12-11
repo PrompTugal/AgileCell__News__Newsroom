@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#evidence-1> a pred:Evidence ;
     rdfs:label "more than 500"@en ;
@@ -23,7 +24,7 @@
 <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> a pred:Piece ;
     rdfs:label "Publishers will start seeing bots as customers"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/pete-pachal> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> ;
+    pred:complementary <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> ;
     pred:kind "piece" ;
     pred:summary "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms. Quote: \"AI isn’t a threat. It’s simply how people consume information today.\""@en .
 
@@ -113,7 +114,7 @@
 
 <https://promptugal.news/id/pred/person/pete-pachal> a pred:Person ;
     rdfs:label "Pete Pachal"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/danielle-c-belton> ;
+    pred:complementary <https://promptugal.news/id/pred/person/danielle-c-belton> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
@@ -171,9 +172,12 @@
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/danielle-c-belton> ;
-    rdf:predicate pred:contradicts ;
+    rdf:predicate pred:complementary ;
     rdf:subject <https://promptugal.news/id/pred/person/pete-pachal> ;
-    pred:note "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them."@en .
+    pred:note "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Pachal's bots as paying customers and Belton's jointly owned social network concern different channels; one publisher could do both."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
@@ -189,7 +193,10 @@
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> ;
-    rdf:predicate pred:contradicts ;
+    rdf:predicate pred:complementary ;
     rdf:subject <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
-    pred:note "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them."@en .
+    pred:note "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Pachal's bots as paying customers and Belton's jointly owned social network concern different channels; one publisher could do both."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 

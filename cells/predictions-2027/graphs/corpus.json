@@ -2541,32 +2541,47 @@
     {
       "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
       "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
-      "rel": "contradicts",
-      "note": "Kellett would reach audiences through networks of everyday creators on their platforms; Allison argues journalism should stop chasing audiences on third-party platforms."
+      "rel": "tension",
+      "note": "Kellett would reach audiences through networks of everyday creators on their platforms; Allison argues journalism should stop chasing audiences on third-party platforms.",
+      "reason": "Kellett's creators send people back to the subscription, Allison's destination keeps them home; both serve an owned product, but they disagree on whether to build on other people's platforms.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "the-podcast-industry-stops-arguing-with-the-future/piece",
       "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
-      "rel": "contradicts",
-      "note": "Deutsch advises optimising for discovery on YouTube, chatbots and video; Allison argues that orienting to platforms has bent journalism to opaque algorithms."
+      "rel": "tension",
+      "note": "Deutsch advises optimising for discovery on YouTube, chatbots and video; Allison argues that orienting to platforms has bent journalism to opaque algorithms.",
+      "reason": "Deutsch and Allison give opposite advice on platform discovery; a newsroom could follow either in part, so both can stand.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "creator-journalism-will-become-just-journalism/piece",
       "to": "artisanal-organic-all-natural-news/piece",
-      "rel": "contradicts",
-      "note": "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces."
+      "rel": "complementary",
+      "note": "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces.",
+      "reason": "Toff calls meeting people where they are not enough and uses social channels as showcases for owned spaces, so Mayer's reach can feed Toff's destination.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "mistrust-of-national-outlets-will-grow/piece",
       "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
-      "rel": "contradicts",
-      "note": "Headlee expects local outlets that post natively on social platforms to be well placed; Allison argues against building strategy around third-party platforms."
+      "rel": "tension",
+      "note": "Headlee expects local outlets that post natively on social platforms to be well placed; Allison argues against building strategy around third-party platforms.",
+      "reason": "Headlee forecasts that local outlets native to social platforms will do well; Allison advises against a platform strategy; the forecast can hold while the advice is followed elsewhere.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "subscriptions-in-a-world-of-agents/piece",
       "to": "artisanal-organic-all-natural-news/piece",
-      "rel": "contradicts",
-      "note": "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products."
+      "rel": "complementary",
+      "note": "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products.",
+      "reason": "Havens also advises guarding the direct customer relationship and Toff uses outside channels as showcases for owned products; both lead readers back to the publisher.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "artisanal-organic-all-natural-news/piece",
@@ -2601,38 +2616,56 @@
     {
       "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
       "to": "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/piece",
-      "rel": "contradicts",
-      "note": "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution."
+      "rel": "tension",
+      "note": "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution.",
+      "reason": "Beckett expects AI everywhere in newsrooms and Salanga expects it to stop being treated as the solution; AI can be in use without being the solution.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
       "to": "the-backlash-against-ai-slop-is-just-getting-started/piece",
-      "rel": "contradicts",
-      "note": "Beckett sees AI ubiquity as the frame for 2027; Green expects a lasting public backlash against AI content and demand for human, community journalism."
+      "rel": "tension",
+      "note": "Beckett sees AI ubiquity as the frame for 2027; Green expects a lasting public backlash against AI content and demand for human, community journalism.",
+      "reason": "Beckett's ubiquitous AI and Green's lasting backlash against AI content can both happen; Beckett also wants AI to serve human journalism.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "now-we-will-all-build/piece",
       "to": "journalism-escapes-the-ai-subsidy-trap/piece",
-      "rel": "contradicts",
-      "note": "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."
+      "rel": "complementary",
+      "note": "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end.",
+      "reason": "Grut's answer to the subsidy is open models run in house and shared tools; that keeps Herman's cheap building going on the newsroom's own terms.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "reality-bites/piece",
       "to": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
-      "rel": "contradicts",
-      "note": "Reißmann urges publishers to get into the AI layer where users now are; Glickhouse expects newsrooms to reach audiences by bypassing the web altogether."
+      "rel": "tension",
+      "note": "Reißmann urges publishers to get into the AI layer where users now are; Glickhouse expects newsrooms to reach audiences by bypassing the web altogether.",
+      "reason": "Reißmann's own record offers two routes, the AI layer or what AI does poorly; Glickhouse takes the second, so the two are rival strategies, not opposite facts.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "reality-bites/piece",
       "to": "my-inbox-will-be-lousy-with-ai-products-i-dont-want/piece",
-      "rel": "contradicts",
-      "note": "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work."
+      "rel": "tension",
+      "note": "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work.",
+      "reason": "Mader also expects AI agents to take over routine reporting, the capability Reißmann stresses; they differ on where to put effort, not on what AI can do.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "ai-will-make-the-best-journalists-even-more-essential/piece",
       "to": "artisanal-organic-all-natural-news/piece",
-      "rel": "contradicts",
-      "note": "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting."
+      "rel": "tension",
+      "note": "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting.",
+      "reason": "Toff predicts that some outlets will replace newsrooms with AI and others will stress human reporting, so Connelly's newsrooms and Toff's outlets can exist at once.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "ai-will-make-the-best-journalists-even-more-essential/piece",
@@ -2733,8 +2766,11 @@
     {
       "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
       "to": "the-future-of-news-is-funnier/piece",
-      "rel": "contradicts",
-      "note": "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news."
+      "rel": "tension",
+      "note": "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news.",
+      "reason": "Toven-Lindsey advises leaving the attention contest in feeds and Johnson advises humour in feeds; different outlets can do each.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
@@ -2745,20 +2781,29 @@
     {
       "from": "publishers-will-start-seeing-bots-as-customers/piece",
       "to": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/piece",
-      "rel": "contradicts",
-      "note": "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them."
+      "rel": "complementary",
+      "note": "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them.",
+      "reason": "Pachal's bots as paying customers and Belton's jointly owned social network concern different channels; one publisher could do both.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "subscriptions-in-a-world-of-agents/piece",
       "to": "humans-will-wrest-editorial-power-from-platforms/piece",
-      "rel": "contradicts",
-      "note": "Havens advises openness to AI and agent partnerships that bring readers; Kings argues that repeating the social media playbook with AI firms yields products audiences neither trust nor pay for."
+      "rel": "tension",
+      "note": "Havens advises openness to AI and agent partnerships that bring readers; Kings argues that repeating the social media playbook with AI firms yields products audiences neither trust nor pay for.",
+      "reason": "Havens advises openness to agent partnerships while guarding the customer relationship; Kings warns against repeating the platform playbook with AI firms; they pull apart on how far to trust partners.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "stronger-together-with-a-people-first-internet/piece",
       "to": "publishers-will-start-seeing-bots-as-customers/piece",
-      "rel": "contradicts",
-      "note": "Pachal recommends blocking bots where needed while negotiating; Meehan argues defensive paywalls and blocking shrink the open web."
+      "rel": "tension",
+      "note": "Pachal recommends blocking bots where needed while negotiating; Meehan argues defensive paywalls and blocking shrink the open web.",
+      "reason": "Pachal advises blocking bots while negotiating; Meehan says blocking shrinks the open web; both ask AI firms to pay, through different means.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "another-ai-future-is-possible/piece",
@@ -2823,20 +2868,29 @@
     {
       "from": "newsroom-ai-agents-should-help-people-talk-about-the-news/piece",
       "to": "another-ai-future-is-possible/piece",
-      "rel": "contradicts",
-      "note": "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push."
+      "rel": "incompatible",
+      "note": "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push.",
+      "reason": "As forecasts on newsroom agents in 2027: Kwong expects newsrooms to deploy agents in their community channels in 2027, Klein expects the agent future for local news not to arrive by 2027; on our reading both cannot hold, decidable by December 2027.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "subscriptions-in-a-world-of-agents/piece",
       "to": "another-ai-future-is-possible/piece",
-      "rel": "contradicts",
-      "note": "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action."
+      "rel": "tension",
+      "note": "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action.",
+      "reason": "One major publisher building an agent channel (Havens) can coexist with Klein's view that the agent future for local news is not here by 2027 and platform control is the default.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "journalism-exits-the-safe-zone/piece",
       "to": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
-      "rel": "contradicts",
-      "note": "Brown calls on news outlets to help creators establish credibility standards; Nelson argues the legacy journalism industry should not be given power to credential creators."
+      "rel": "tension",
+      "note": "Brown calls on news outlets to help creators establish credibility standards; Nelson argues the legacy journalism industry should not be given power to credential creators.",
+      "reason": "Brown wants news outlets to help creators set standards; Nelson denies the legacy industry the power to credential, yet offers four filters of its own; help with standards is not the same as a credential.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "creators-will-write-their-own-rules/piece",
@@ -2889,8 +2943,11 @@
     {
       "from": "journalists-will-have-to-prove-theyre-human/piece",
       "to": "transparency-goes-mainstream/piece",
-      "rel": "contradicts",
-      "note": "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller."
+      "rel": "complementary",
+      "note": "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller.",
+      "reason": "Showing the journalist and showing the process can go together: Sweeney's record recommends both introducing journalists and showing the fact-checking process.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
@@ -2913,8 +2970,11 @@
     {
       "from": "establishment-media-will-court-the-right/piece",
       "to": "transparency-goes-mainstream/piece",
-      "rel": "contradicts",
-      "note": "Holcomb finds newsroom trust-building practices have not clearly reversed mistrust; Lobdell expects transparency about process and bias to earn trust."
+      "rel": "tension",
+      "note": "Holcomb finds newsroom trust-building practices have not clearly reversed mistrust; Lobdell expects transparency about process and bias to earn trust.",
+      "reason": "Holcomb doubts that newsroom trust-building practices reverse mistrust driven by partisanship; Lobdell expects transparency to become the norm for creators; the norm can spread without moving trust.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "partisan-media-will-compete-to-narrate-american-discontent/piece",
@@ -2937,8 +2997,11 @@
     {
       "from": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/piece",
       "to": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
-      "rel": "contradicts",
-      "note": "Pressman treats serving what audiences want as necessary adaptation; Trielli warns against simply satisfying readers and wants journalism to provoke."
+      "rel": "tension",
+      "note": "Pressman treats serving what audiences want as necessary adaptation; Trielli warns against simply satisfying readers and wants journalism to provoke.",
+      "reason": "Pressman wants to know and serve what audiences need; Trielli warns against simply satisfying them; a newsroom can do the first while keeping the second in mind.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "journalisms-class-divides-will-become-harder-to-ignore/piece",
@@ -2949,8 +3012,11 @@
     {
       "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
       "to": "the-podcast-industry-stops-arguing-with-the-future/piece",
-      "rel": "contradicts",
-      "note": "Deutsch expects podcasters who embrace video to succeed; Nuzum argues the goal is listening and video helps only when it deepens that."
+      "rel": "complementary",
+      "note": "Deutsch expects podcasters who embrace video to succeed; Nuzum argues the goal is listening and video helps only when it deepens that.",
+      "reason": "Nuzum treats listening as the goal across audio and video and says new skills are worth the reach; Deutsch also stresses authentic storytelling; both use video in service of listening.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "the-future-of-data-visualization-is-hand-drawn/piece",
@@ -2973,8 +3039,11 @@
     {
       "from": "media-companies-move-past-storytelling-to-the-next-level-closeness/piece",
       "to": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
-      "rel": "contradicts",
-      "note": "Kellett expects publishers to build creator networks; Gendron says creator roles have not delivered closeness and points to community infrastructure instead."
+      "rel": "tension",
+      "note": "Kellett expects publishers to build creator networks; Gendron says creator roles have not delivered closeness and points to community infrastructure instead.",
+      "reason": "Kellett builds creator networks for retention; Gendron finds creator roles have not delivered closeness and prefers community tools; both can be tried, but they disagree on what works.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "creator-collaborations-will-price-out-most-of-news-media/piece",
@@ -2997,8 +3066,11 @@
     {
       "from": "were-going-to-tackle-the-proximity-paradox/piece",
       "to": "well-see-a-for-profit-boom-in-local-news/piece",
-      "rel": "contradicts",
-      "note": "Knobel expects the nonprofit model to win for local news in the majority of places; Turner expects a for-profit and hybrid boom."
+      "rel": "tension",
+      "note": "Knobel expects the nonprofit model to win for local news in the majority of places; Turner expects a for-profit and hybrid boom.",
+      "reason": "Knobel's undated view that nonprofits win in the majority of places and Turner's forecast that more outlets will try for-profit models in 2027 can both be true.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "the-year-that-local-news-becomes-an-investable-asset/piece",

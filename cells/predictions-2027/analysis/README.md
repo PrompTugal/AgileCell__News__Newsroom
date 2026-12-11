@@ -8,11 +8,11 @@ quotes here; every list links to the original.
 
 | File | What | Made by |
 | --- | --- | --- |
-| `judgement/*.json` | the analyst's hand judgement: theme labels and assignments, relations, contradictions, evidence corrections, stakes, check methods | hand |
+| `judgement/*.json` | the analyst's hand judgement: theme labels and assignments, relations, disagreements, evidence corrections, stakes, check methods | hand |
 | `build.py` | reads the corpus and the judgement, counts, validates slugs, checks house style, writes the files below | script |
 | `themes.json` | seven themes with summary, slugs and count; `assignments` (slug to one or two theme ids); `changed_from_import` | build.py |
-| `relations.json` | between-piece edges `{from_slug, to_slug, rel, why}`; read by `tools/build_graphs.py` | build.py from judgement |
-| `contradictions.json` | who says the opposite of whom, and why, with both sides' slugs and authors | build.py from judgement |
+| `relations.json` | between-piece edges `{from_slug, to_slug, rel, why}`, and for a disagreement edge `reason`, `was` and `relabelled`; read by `tools/build_graphs.py` | build.py from judgement |
+| `disagreements.json` | the nine disagreements, each with a `type` (incompatible, tension, complementary), a one-line `reason`, both sides' positions, slugs and authors. Until 11 December 2026 this file was `contradictions.json` (key `contradictions`); the vault app still reads the old name if the new one is missing | build.py from judgement |
 | `evidence.json` | strength per piece (data, mixed, anecdote, opinion) with a note; summary by strength and by theme | build.py |
 | `stakes.json` | where the author's stated organisation gains if the prediction comes true | build.py from judgement |
 | `checkable.json`, `checkable.md` | every checkable prediction, with how to check, to score in December 2027 | build.py |
@@ -30,15 +30,22 @@ Run `python3 analysis/build.py` from the cell folder after any corpus or judgeme
   readers"; Rajagopalan and Johns leave "Business models" for "The rest". The "Provenance" theme is
   labelled "Provenance, trust and proof of human" so trust pieces belong there.
 - **Relations.** Supports means two pieces argue the same point; extends means one builds on or narrows
-  the other; contradicts means they expect or recommend opposite things. Each edge carries one neutral
-  sentence. Contradicts is the analyst's call, and some pairs could both come true: Pachal (bots as
-  customers) and Belton (owned networks) sit on opposite sides of the platforms contradiction
-  (`pay-vs-block-and-build` in `contradictions.json`), yet one publisher could charge AI bots and build
-  its own network. Only edges visible in both records were drawn.
-- **Contradictions.** The brief's four, plus five found in the records (agents in 2027 or not; show the
+  the other. Where they disagree, the edge has one of three types: incompatible (both cannot be true),
+  tension (they pull in different directions but can coexist) or complementary (different approaches
+  that can coexist and even help each other). Each edge carries one neutral sentence (`why`), and each
+  disagreement edge a one-line `reason` for its type. Only edges visible in both records were drawn.
+- **Disagreements.** The brief's four, plus five found in the records (agents in 2027 or not; show the
   person or the process; serve or provoke the audience; nonprofit or for-profit local news; podcast
-  video). Positions are paraphrased from the records; which pairs count as contradictions is the
-  analyst's judgement, not a test.
+  video). Positions are paraphrased from the records; the type of each is the analyst's judgement from
+  the records, not a test.
+- **Re-adjudication, 11 December 2026 (external review round 1, part 2).** Until then all 24 disagreement
+  edges were `contradicts` and the nine groups were "contradictions". A reviewer pointed out that eight of
+  the nine are tensions or approaches that can coexist, and that agents in 2027 (Kwong, Havens against
+  Klein) is a forecast disagreement 2027 can decide. Each edge and group was re-read against the records
+  only: 1 edge incompatible (Kwong and Klein), 17 tension, 6 complementary; groups 1 incompatible
+  (`agents-timing`), 5 tension, 3 complementary (`pay-vs-block-and-build`, `personality-vs-process`,
+  `podcast-video`). The Havens and Klein edge is a tension: one publisher's agent channel can exist
+  alongside Klein's view. Every re-labelled edge and group keeps `was` and `relabelled` (2026-12-11).
 - **Evidence.** Start from the record's `evidence_strength`. A piece citing a named study or report is at
   least mixed; "data" needs named figures under the prediction. Corrections carry a note. `build.py`
   flags any opinion or anecdote piece with a named source that has no judgement yet.
@@ -52,8 +59,8 @@ Run `python3 analysis/build.py` from the cell folder after any corpus or judgeme
 - Pieces in the corpus: 103.
 - Themes (a piece may sit in two): AI must pay 8, Agents as readers 11, Builders and open models 15, Provenance, trust and proof of human 22, Sceptics and going offline 15, Business models 36, The rest 20.
 - Theme assignments changed from the import: 0.
-- Relations: 110 (24 contradicts, 65 supports, 21 extends).
-- Contradictions: 9.
+- Relations: 110 (65 supports, 21 extends, 24 disagreements: 1 incompatible, 17 tension, 6 complementary).
+- Disagreements: 9 (1 incompatible, 5 tension, 3 complementary).
 - Evidence: data 7, mixed 41, anecdote 23, opinion 32; 12 corrected from the record.
 - Stakes: 23 none evident; 0 pending.
 - Checkable predictions: 16.

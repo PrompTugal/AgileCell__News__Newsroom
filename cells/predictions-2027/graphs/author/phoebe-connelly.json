@@ -254,14 +254,20 @@
     {
       "from": "ai-will-make-the-best-journalists-even-more-essential/piece",
       "to": "artisanal-organic-all-natural-news/piece",
-      "rel": "contradicts",
-      "note": "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting."
+      "rel": "tension",
+      "note": "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting.",
+      "reason": "Toff predicts that some outlets will replace newsrooms with AI and others will stress human reporting, so Connelly's newsrooms and Toff's outlets can exist at once.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:phoebe-connelly",
       "to": "person:benjamin-toff",
-      "rel": "contradicts",
-      "note": "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting."
+      "rel": "tension",
+      "note": "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting.",
+      "reason": "Toff predicts that some outlets will replace newsrooms with AI and others will stress human reporting, so Connelly's newsrooms and Toff's outlets can exist at once.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",

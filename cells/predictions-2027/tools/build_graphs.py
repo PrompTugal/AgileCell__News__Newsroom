@@ -29,7 +29,8 @@ CELL = Path(__file__).resolve().parent.parent
 SCHEMA = CELL / "schema"
 COLLECTION_URL = "https://www.niemanlab.org/collection/predictions-2027/"
 STATUS_ORDER = ["unverified-digest", "extracted", "read", "fact-checked"]
-PIECE_RELS = {"supports", "contradicts", "extends"}
+PIECE_RELS = {"supports", "extends", "incompatible", "tension", "complementary"}  # contradicts split 2026-12-11
+PROVENANCE = ("reason", "was", "relabelled")  # carried from analysis/relations.json onto the edge
 
 
 class BuildError(Exception):
@@ -120,7 +121,7 @@ class Graph:
     def add_node(self, node):
         return self.node(node["id"], node["label"], node["kind"], node["summary"])
 
-    def edge(self, src, rel, dst, note=None):
+    def edge(self, src, rel, dst, note=None, extra=None):
         key = (src, rel, dst)
         if key in self._edges or src == dst:
             return
@@ -128,6 +129,9 @@ class Graph:
         e = {"from": src, "to": dst, "rel": rel}
         if note:
             e["note"] = note
+        for k in PROVENANCE:
+            if extra and extra.get(k):
+                e[k] = extra[k]
         self.data["edges"].append(e)
 
 
@@ -238,7 +242,7 @@ def build_author(aid, recs, pred_graphs, relations, by_slug):
         for e in pg["edges"]:
             src = e["from"] if ":" in e["from"] else f"{r['slug']}/{e['from']}"
             dst = e["to"] if ":" in e["to"] else f"{r['slug']}/{e['to']}"
-            g.edge(src, e["rel"], dst, e.get("note"))
+            g.edge(src, e["rel"], dst, e.get("note"), e)
     for rel in relations:
         a, b = rel["from_slug"], rel["to_slug"]
         if a not in mine and b not in mine:
@@ -250,10 +254,10 @@ def build_author(aid, recs, pred_graphs, relations, by_slug):
                 person = next(n for n in pred_graphs[s]["nodes"] if n["kind"] == "person")
                 g.add_node(person)
                 g.edge(f"{s}/piece", "authored-by", person["id"])
-        g.edge(f"{a}/piece", rel["rel"], f"{b}/piece", rel.get("why"))
+        g.edge(f"{a}/piece", rel["rel"], f"{b}/piece", rel.get("why"), rel)
         pa, pb = f"person:{author_id(by_slug[a])}", f"person:{author_id(by_slug[b])}"
         if pa != pb:
-            g.edge(pa, rel["rel"], pb, rel.get("why"))
+            g.edge(pa, rel["rel"], pb, rel.get("why"), rel)
     return g.data
 
 
@@ -287,7 +291,7 @@ def build_corpus(records, pred_graphs, relations, vocab):
         for s in slugs:
             g.edge(f"{s}/piece", "cites", oid, shared[key][s]["said"])
     for rel in relations:
-        g.edge(f"{rel['from_slug']}/piece", rel["rel"], f"{rel['to_slug']}/piece", rel.get("why"))
+        g.edge(f"{rel['from_slug']}/piece", rel["rel"], f"{rel['to_slug']}/piece", rel.get("why"), rel)
     return g.data
 
 

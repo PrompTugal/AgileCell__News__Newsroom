@@ -46,7 +46,7 @@ Three pieces put collective action ahead of any single deal. [Karina Montoya](ht
 - **Fees or connections.** Pachal and Karolian expect licensing revenue; Klein says fees alone are not enough.
 - **Deal or leave.** Aggarwal moves investment away from Google; the others want better terms.
 
-More in [The contradictions](the-contradictions.md).
+More in [The disagreements](the-contradictions.md).
 
 ## Who gains
 
@@ -67,7 +67,7 @@ Evidence strength across the eight, by our analysis: one rests on data (Pachal),
 ## Infographics and graph
 
 - Infographics (being generated in phase 4): `visuals/infographics/publishers-will-start-seeing-bots-as-customers.png`, `visuals/infographics/another-ai-future-is-possible.png`, `visuals/infographics/own-the-immaculate-bit.png`, `visuals/infographics/dear-google-can-we-talk.png`.
-- Charts: [themes](../visuals/charts/themes.svg), [contradictions](../visuals/charts/contradictions.svg), [organisations named](../visuals/charts/organisations.svg).
+- Charts: [themes](../visuals/charts/themes.svg), [disagreements](../visuals/charts/disagreements.svg), [organisations named](../visuals/charts/organisations.svg).
 - Graphs: the corpus graph [graphs/corpus.json](../graphs/corpus.json), and per piece, for example [graphs/prediction/another-ai-future-is-possible.json](../graphs/prediction/another-ai-future-is-possible.json).
 
 ## What this does not claim

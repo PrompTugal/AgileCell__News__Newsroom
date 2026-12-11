@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#evidence-1> a pred:Evidence ;
     rdfs:label "a fifth of people"@en ;
@@ -122,9 +123,9 @@
 <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> a pred:Piece ;
     rdfs:label "Subscriptions in a world of agents"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/m-scott-havens> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece> ;
     pred:kind "piece" ;
-    pred:summary "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""@en .
+    pred:summary "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece> .
 
 <https://promptugal.news/id/pred/person/joanne-mcneil> a pred:Person ;
     rdfs:label "Joanne McNeil"@en ;
@@ -134,9 +135,9 @@
 
 <https://promptugal.news/id/pred/person/m-scott-havens> a pred:Person ;
     rdfs:label "M. Scott Havens"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/sipho-kings> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/sipho-kings> .
 
 <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#prediction-1> a pred:Prediction ;
     rdfs:label "Editorial power will shift away from platforms towards direct human-to-human…"@en ;
@@ -208,6 +209,24 @@
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/sipho-kings> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/m-scott-havens> ;
+    pred:note "Havens advises openness to AI and agent partnerships that bring readers; Kings argues that repeating the social media playbook with AI firms yields products audiences neither trust nor pay for."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Havens advises openness to agent partnerships while guarding the customer relationship; Kings warns against repeating the platform playbook with AI firms; they pull apart on how far to trust partners."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> ;
+    pred:note "Havens advises openness to AI and agent partnerships that bring readers; Kings argues that repeating the social media playbook with AI firms yields products audiences neither trust nor pay for."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Havens advises openness to agent partnerships while guarding the customer relationship; Kings warns against repeating the platform playbook with AI firms; they pull apart on how far to trust partners."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/sipho-kings> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/joanne-mcneil> ;
     pred:note "Both see print and physical formats gaining value as online content becomes formulaic or AI-generated."@en .
@@ -223,16 +242,4 @@
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/sipho-kings> ;
     pred:note "Both argue that editorial power should move from platforms to direct relationships with audiences."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> ;
-    pred:note "Havens advises openness to AI and agent partnerships that bring readers; Kings argues that repeating the social media playbook with AI firms yields products audiences neither trust nor pay for."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/sipho-kings> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/m-scott-havens> ;
-    pred:note "Havens advises openness to AI and agent partnerships that bring readers; Kings argues that repeating the social media playbook with AI firms yields products audiences neither trust nor pay for."@en .
 

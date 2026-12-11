@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#evidence-1> a pred:Evidence ;
     rdfs:label "millions"@en ;
@@ -97,15 +98,15 @@
 <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#piece> a pred:Piece ;
     rdfs:label "The news industry will stop worrying and learn to love AI slop"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ethan-toven-lindsey> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#piece> ;
     pred:kind "piece" ;
-    pred:summary "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's feed, Toven-Lindsey argues publishers should stop fighting entertainment for attention in social feeds. As feeds fill with low-quality AI content, real journalism will stand out by contrast, and audiences will enjoy both while knowing which is which. Quote: \"I didn't hate them.\""@en .
+    pred:summary "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's feed, Toven-Lindsey argues publishers should stop fighting entertainment for attention in social feeds. As feeds fill with low-quality AI content, real journalism will stand out by contrast, and audiences will enjoy both while knowing which is which. Quote: \"I didn't hate them.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#piece> .
 
 <https://promptugal.news/id/pred/person/ethan-toven-lindsey> a pred:Person ;
     rdfs:label "Ethan Toven-Lindsey"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/tylisa-c-johnson> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/tylisa-c-johnson> .
 
 <https://promptugal.news/id/pred/person/julia-wick> a pred:Person ;
     rdfs:label "Julia Wick"@en ;
@@ -158,22 +159,28 @@
         <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#prediction-2> .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#piece> ;
-    pred:note "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/tylisa-c-johnson> ;
-    rdf:predicate pred:contradicts ;
+    rdf:predicate pred:tension ;
     rdf:subject <https://promptugal.news/id/pred/person/ethan-toven-lindsey> ;
-    pred:note "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news."@en .
+    pred:note "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Toven-Lindsey advises leaving the attention contest in feeds and Johnson advises humour in feeds; different outlets can do each."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#piece> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#piece> ;
     pred:note "Both expect more outlets to use humour, with Wick pairing it with accountability reporting."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#piece> ;
+    pred:note "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Toven-Lindsey advises leaving the attention contest in feeds and Johnson advises humour in feeds; different outlets can do each."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/tylisa-c-johnson> ;

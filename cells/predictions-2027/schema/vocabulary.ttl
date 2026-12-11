@@ -1,9 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 pred:Claim a owl:Class ;
     rdfs:label "claim"@en ;
@@ -94,8 +96,12 @@ pred:cites a owl:ObjectProperty ;
 
 pred:contradicts a owl:ObjectProperty ;
     rdfs:label "contradicts"@en ;
-    rdfs:comment "The source says the opposite of the target. Between pieces or authors: they disagree. Joins: claim to claim; prediction to prediction; claim to prediction; prediction to claim; evidence to claim; evidence to prediction; piece to piece; person to person."@en ;
-    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+    dcterms:isReplacedBy pred:complementary,
+        pred:incompatible,
+        pred:tension ;
+    rdfs:comment "The source says the opposite of the target. Between pieces or authors: they disagree. Retired 2026-12-11: Not used in any graph after 2026-12-11. Each re-labelled edge keeps was: contradicts and the date (JSON) and pred:previousLabel and pred:relabelledOn (RDF)."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    owl:deprecated true .
 
 pred:depends-on a owl:ObjectProperty ;
     rdfs:label "depends on"@en ;
@@ -124,6 +130,21 @@ pred:note a owl:DatatypeProperty ;
     rdfs:comment "Free text on an edge, such as why two pieces agree or disagree; attached to an rdf:Statement."@en ;
     rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
 
+pred:previousLabel a owl:DatatypeProperty ;
+    rdfs:label "previousLabel"@en ;
+    rdfs:comment "Provenance: the edge type an edge had before it was re-labelled (for example contradicts); attached to an rdf:Statement."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:reason a owl:DatatypeProperty ;
+    rdfs:label "reason"@en ;
+    rdfs:comment "The analyst's one-line reason for an incompatible, tension or complementary edge; attached to an rdf:Statement."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:relabelledOn a owl:DatatypeProperty ;
+    rdfs:label "relabelledOn"@en ;
+    rdfs:comment "Provenance: the date an edge was re-labelled (xsd:date); attached to an rdf:Statement."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
 pred:states a owl:ObjectProperty ;
     rdfs:label "states"@en ;
     rdfs:comment "The piece makes this claim, prediction or recommendation. Joins: piece to claim; piece to prediction; piece to recommendation."@en ;
@@ -140,7 +161,22 @@ pred:supports a owl:ObjectProperty ;
     rdfs:comment "The source gives a reason to believe the target. Between pieces or authors: they agree. Joins: evidence to claim; evidence to prediction; evidence to recommendation; claim to prediction; claim to claim; claim to recommendation; piece to piece; person to person."@en ;
     rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
 
+pred:complementary a owl:ObjectProperty ;
+    rdfs:label "complementary to"@en ;
+    rdfs:comment "The source and the target take different approaches that can coexist and even help each other. Between pieces or authors: framed as opposed, yet one can serve the other. Joins: claim to claim; prediction to prediction; claim to prediction; prediction to claim; evidence to claim; evidence to prediction; piece to piece; person to person."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:incompatible a owl:ObjectProperty ;
+    rdfs:label "incompatible with"@en ;
+    rdfs:comment "The source and the target cannot both be true: as forecasts or claims, one rules the other out. Between pieces or authors: a disagreement that events can decide. Joins: claim to claim; prediction to prediction; claim to prediction; prediction to claim; evidence to claim; evidence to prediction; piece to piece; person to person."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:tension a owl:ObjectProperty ;
+    rdfs:label "in tension with"@en ;
+    rdfs:comment "The source and the target pull in different directions, in what they expect or recommend, but both can hold at once. Between pieces or authors: they disagree on emphasis or strategy. Joins: claim to claim; prediction to prediction; claim to prediction; prediction to claim; evidence to claim; evidence to prediction; piece to piece; person to person."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
 <https://promptugal.news/ns/pred> a owl:Ontology ;
     rdfs:label "Predictions 2027 graph vocabulary"@en ;
-    owl:versionInfo "1.0.0" .
+    owl:versionInfo "1.1.0" .
 

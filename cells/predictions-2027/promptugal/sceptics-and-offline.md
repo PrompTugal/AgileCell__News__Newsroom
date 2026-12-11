@@ -50,7 +50,7 @@ Nisha Chittal of Vox sees growing use of app blockers, dumbphones and phone-free
 
 ## Where they disagree
 
-This theme is one side of a contradiction across the corpus: AI at scale (Charlie Beckett, Phoebe Connelly, Burt Herman, Ole Reißmann) against the subsidy trap, the backlash and going offline. Reißmann's advice to get into the AI layer contradicts Glickhouse's going around it. See The contradictions.
+This theme is one side of a disagreement across the corpus, a tension rather than a contradiction: AI at scale (Charlie Beckett, Phoebe Connelly, Burt Herman, Ole Reißmann) against the subsidy trap, the backlash and going offline. Reißmann's advice to get into the AI layer pulls against Glickhouse's going around it, though Reißmann's own alternative, doing well what AI does poorly, is close to Glickhouse's route. See The disagreements.
 
 From the stated roles, neutrally: The Colorado Sun, Grist and The Current would gain from the offline and community work they predict; Vox depends on screens, so Chittal names a risk rather than a gain. None is evident for McNeil or Sleight.
 

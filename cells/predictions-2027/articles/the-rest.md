@@ -8,7 +8,7 @@ date: 2026-12-11
 
 # The rest: coverage, craft, training and politics in Nieman Lab's 2027 predictions
 
-***Abstract:** Twenty of the 103 pieces in Nieman Lab's Predictions for Journalism 2027 sit outside the six main themes. They are about what journalism covers, how it trains people, the formats it uses and the politics it reports on. They hold two of the corpus's seven data-rated pieces, two checkable predictions (one of them political), and a podcast argument with its own contradiction. Our map, every claim linked to the original.*
+***Abstract:** Twenty of the 103 pieces in Nieman Lab's Predictions for Journalism 2027 sit outside the six main themes. They are about what journalism covers, how it trains people, the formats it uses and the politics it reports on. They hold two of the corpus's seven data-rated pieces, two checkable predictions (one of them political), and a podcast argument with its own disagreement. Our map, every claim linked to the original.*
 
 ## In short
 
@@ -36,7 +36,7 @@ date: 2026-12-11
 
 ## Where they disagree
 
-Deutsch against Nuzum on video, in [The contradictions](the-contradictions.md). Connelly's AI-throughout stance sits on the AI-at-scale side of the larger split with [Sceptics and going offline](sceptics-and-offline.md).
+Deutsch against Nuzum on video, two approaches that can help each other, in [The disagreements](the-contradictions.md). Connelly's AI-throughout stance sits on the AI-at-scale side of the larger split with [Sceptics and going offline](sceptics-and-offline.md).
 
 ## The evidence
 

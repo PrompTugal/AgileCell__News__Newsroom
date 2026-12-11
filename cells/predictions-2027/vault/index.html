@@ -12,7 +12,7 @@
   --warn-bg:#fff4d6;--warn-line:#e0a800;--warn-ink:#4a3600;
   --k1:#257de0;--k2:#f47230;--k3:#00b894;--kn:#8a8a8a;
   --o-data:#0e3d7e;--o-mixed:#2370cd;--o-anecdote:#84b9f3;--o-opinion:#c9ced6;
-  --edge:#b8b5ae;--edge-x:#ec4647;
+  --edge:#b8b5ae;--edge-x:#ec4647;--edge-t:#f47230;--edge-c:#00b894;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --serif:ui-serif,Georgia,"Times New Roman",serif;
   --measure:700px;
@@ -25,7 +25,7 @@
     --warn-bg:#2b2410;--warn-line:#d28e05;--warn-ink:#f5dc9c;
     --k1:#338ced;--k2:#e76624;--k3:#00a888;--kn:#8f8f8f;
     --o-data:#9dc8f7;--o-mixed:#338ced;--o-anecdote:#1757ac;--o-opinion:#5b6472;
-    --edge:#555;--edge-x:#eb6263;
+    --edge:#555;--edge-x:#eb6263;--edge-t:#e76624;--edge-c:#00a888;
   }
 }
 *{box-sizing:border-box}
@@ -107,6 +107,10 @@ figcaption{font-size:13px;color:var(--ink2);margin-top:6px}
 .graph .lab.hub{font-weight:650;font-size:13px}
 .graph .e{stroke:var(--edge);stroke-width:1.5;fill:none}
 .graph .e.x{stroke:var(--edge-x);stroke-dasharray:5 4;stroke-width:2}
+.graph .e.t{stroke:var(--edge-t);stroke-dasharray:5 4;stroke-width:2}
+.graph .e.c{stroke:var(--edge-c);stroke-dasharray:2 3;stroke-width:2}
+.dtype{display:inline-block;font-size:12px;font-weight:600;border-radius:4px;padding:1px 6px;margin-right:6px;color:var(--ink);border:1px solid var(--edge)}
+.dtype.incompatible{border-color:var(--edge-x)}.dtype.tension{border-color:var(--edge-t)}.dtype.complementary{border-color:var(--edge-c)}
 .graph .n{stroke:var(--surf);stroke-width:2;cursor:pointer}
 .graph .n.k1{fill:var(--k1)}.graph .n.k2{fill:var(--k2)}.graph .n.k3{fill:var(--k3)}.graph .n.kn{fill:var(--kn)}
 .graph .hit{fill:transparent;cursor:pointer}
@@ -157,7 +161,7 @@ footer p{max-width:var(--measure);margin:0 0 6px}
       <button type="button" data-view="overview">Overview</button>
       <button type="button" data-view="pieces">Predictions</button>
       <button type="button" data-view="authors">Authors</button>
-      <button type="button" data-view="debate">Contradictions and evidence</button>
+      <button type="button" data-view="debate">Disagreements and evidence</button>
     </nav>
     <div class="search" role="search">
       <label class="sr" for="q">Search authors, themes and pieces</label>
@@ -232,16 +236,16 @@ function sideSlugs(side){
   const items = Array.isArray(side) ? side : (first(side,"slugs","pieces","records","authors","who") || []);
   return items.map(i => typeof i === "string" ? i : (i && (i.slug || i.id))).filter(Boolean);
 }
-function normContradictions(d){
+function normDisagreements(d){
   if (!d) return [];
-  const rows = Array.isArray(d) ? d : (first(d,"contradictions","items","pairs") || []);
+  const rows = Array.isArray(d) ? d : (first(d,"disagreements","contradictions","items","pairs") || []);
   const pos = s => (s && !Array.isArray(s) && first(s,"position","claim","label","says","summary")) || "";
   return rows.map((c,i) => {
     if (!c || typeof c !== "object") return null;
     let a = first(c,"a","side_a","for","left"), b = first(c,"b","side_b","against","right");
     if ((!a || !b) && Array.isArray(c.sides) && c.sides.length >= 2){ a = c.sides[0]; b = c.sides[1]; }
     if (!a || !b) return null;
-    return {id:c.id||("c"+i), title:first(c,"title","label","topic","name")||("Contradiction "+(i+1)), why:first(c,"why","explanation","summary","note")||"",
+    return {id:c.id||("c"+i), type:c.type||"", reason:c.reason||"", title:first(c,"title","label","topic","name")||("Disagreement "+(i+1)), why:first(c,"why","explanation","summary","note")||"",
       a:{position:pos(a), slugs:sideSlugs(a)}, b:{position:pos(b), slugs:sideSlugs(b)}};
   }).filter(Boolean);
 }
@@ -264,7 +268,7 @@ function prepare(raw){
   records.forEach(r => new Set(r.entities.filter(e => e.kind === "organisation").map(e => (e.name||"").trim()).filter(Boolean)).forEach(n => { const k = n.toLowerCase(); (orgs[k] = orgs[k] || {name:n, slugs:[]}).slugs.push(r.slug); }));
   return {corpus, records, bySlug, authors, orgs,
     graphs: raw.graphs || {prediction:{}, author:{}, corpus:null},
-    evidence: normEvidence(an.evidence), contradictions: normContradictions(an.contradictions), themeNotes: normThemes(an.themes),
+    evidence: normEvidence(an.evidence), disagreements: normDisagreements(an.disagreements || an.contradictions), themeNotes: normThemes(an.themes),
     infographics: raw.infographics || null, charts: raw.charts || {}, built_at: raw.built_at || corpus.built_at || ""};
 }
 async function upgradeFromVault(){
@@ -274,7 +278,7 @@ async function upgradeFromVault(){
   if (!corpus || !Array.isArray(corpus.records)) return;
   const raw = Object.assign({}, FALLBACK, {corpus});
   raw.analysis = Object.assign({}, FALLBACK.analysis || {});
-  for (const [k, paths] of [["evidence",["analysis/evidence.json","analysis/evidence_strength.json","analysis/evidence-strength.json"]],["contradictions",["analysis/contradictions.json"]],["themes",["analysis/themes.json"]]]){
+  for (const [k, paths] of [["evidence",["analysis/evidence.json","analysis/evidence_strength.json","analysis/evidence-strength.json"]],["disagreements",["analysis/disagreements.json","analysis/contradictions.json"]],["themes",["analysis/themes.json"]]]){
     for (const p of paths){ const d = await readJSON(p); if (d){ raw.analysis[k] = d; break; } }
   }
   const corpusGraph = await readJSON("data/graphs/corpus.json");
@@ -413,11 +417,11 @@ function drawGraph(host, g, opts){
   const edgeEls = [];
   E.forEach(([a,b,ei]) => {
     const e = edges[ei] || {};
-    const ln = s("line", {class:"e" + (e.rel === "contradicts" ? " x" : ""), x1:P[a].x, y1:P[a].y, x2:P[b].x, y2:P[b].y});
-    const tt = s("title"); tt.textContent = (nodes[a].label || "") + " " + (e.rel || "") + " " + (nodes[b].label || "") + (e.note ? ": " + e.note : ""); ln.appendChild(tt);
+    const ln = s("line", {class:"e" + ({incompatible:" x", contradicts:" x", tension:" t", complementary:" c"}[e.rel] || ""), x1:P[a].x, y1:P[a].y, x2:P[b].x, y2:P[b].y});
+    const tt = s("title"); tt.textContent = (nodes[a].label || "") + " " + (e.rel || "") + " " + (nodes[b].label || "") + (e.note ? ": " + e.note : "") + (e.reason ? " Why this type: " + e.reason : ""); ln.appendChild(tt);
     gE.appendChild(ln); edgeEls.push([a, b, ln]);
   });
-  const info = h("div", {class:"nodeinfo", "aria-live":"polite"}, h("span", {class:"muted"}, (nodes.length > 40 ? "Pieces are unlabelled here to keep it legible. " : "") + "Hover or tap a node to read it. Dashed red lines are contradictions."));
+  const info = h("div", {class:"nodeinfo", "aria-live":"polite"}, h("span", {class:"muted"}, (nodes.length > 40 ? "Pieces are unlabelled here to keep it legible. " : "") + "Hover or tap a node to read it. Dashed lines are disagreements: red incompatible, orange tension; dotted green complementary."));
   const nodeEls = [], labels = [];
   const degree = {}; E.forEach(([a,b]) => { degree[a] = (degree[a]||0) + 1; degree[b] = (degree[b]||0) + 1; });
   const labelAll = nodes.length <= 40;
@@ -481,9 +485,9 @@ function viewOverview(m){
   const unver = D.records.filter(r => r.verification && r.verification.status === "unverified-digest").length;
   const nums = D.records.reduce((a, r) => a + r.numbers.length, 0);
   m.appendChild(h("h1", null, "Nieman Lab's 2027 predictions, mapped"));
-  m.appendChild(h("p", {class:"lede"}, "Every year Nieman Lab asks people in journalism what the next year holds. This is a map of the 2027 collection: what each piece argues, the figures it rests on, who agrees and who says the opposite. Each summary is ours; each piece links to the original."));
+  m.appendChild(h("p", {class:"lede"}, "Every year Nieman Lab asks people in journalism what the next year holds. This is a map of the 2027 collection: what each piece argues, the figures it rests on, who agrees and where they disagree. Each summary is ours; each piece links to the original."));
   m.appendChild(h("div", {class:"stats"},
-    [[n, "pieces mapped"], [Object.keys(D.authors).length, "authors"], [nums, "figures with sources"], [Object.values(D.orgs).filter(o => o.slugs.length >= 2).length, "organisations named twice or more"], [D.contradictions.length, "contradictions"]]
+    [[n, "pieces mapped"], [Object.keys(D.authors).length, "authors"], [nums, "figures with sources"], [Object.values(D.orgs).filter(o => o.slugs.length >= 2).length, "organisations named twice or more"], [D.disagreements.length, "disagreements"]]
       .map(([v, l]) => h("div", {class:"stat"}, h("b", null, String(v)), h("span", null, l)))));
   if (unver) m.appendChild(h("p", {class:"muted"}, unver === n ? "All " + n + " pieces are still seeded from a first-pass digest and each is marked as such; they are being read against the pages now." : unver + " of " + n + " pieces are still seeded from a first-pass digest and marked as such; the rest have been read against the page."));
   m.appendChild(h("h2", null, "The themes"));
@@ -528,7 +532,7 @@ function viewAuthors(m){
     h("div", {class:"by"}, [a.role, a.organisation].filter(Boolean).join(", ") || " "),
     h("div", {class:"by"}, a.slugs.map(sl => S.data.bySlug[sl].title).join("; "))))));
 }
-function contraFor(slug){ return S.data.contradictions.filter(c => c.a.slugs.includes(slug) || c.b.slugs.includes(slug)); }
+function contraFor(slug){ return S.data.disagreements.filter(c => c.a.slugs.includes(slug) || c.b.slugs.includes(slug)); }
 function viewPrediction(m){
   const D = S.data, r = D.bySlug[S.slug];
   if (!r){ m.appendChild(h("p", null, "That piece is not in the map.")); return; }
@@ -566,7 +570,7 @@ function viewPrediction(m){
   if ((r.recommendations || []).length){ side.appendChild(h("h3", null, "What it recommends")); side.appendChild(h("ul", null, r.recommendations.map(x => h("li", null, x)))); }
   if ((r.predictions || []).length){ side.appendChild(h("h3", null, "What it predicts")); side.appendChild(h("ul", null, r.predictions.map(p => h("li", null, p.text, p.checkable ? h("span", {class:"tag"}, "checkable") : null)))); }
   const cs = contraFor(r.slug);
-  if (cs.length){ side.appendChild(h("h3", null, "Who says the opposite")); side.appendChild(h("ul", null, cs.map(c => { const other = c.a.slugs.includes(r.slug) ? c.b : c.a; return h("li", null, c.title + ": ", ...other.slugs.filter(sl => D.bySlug[sl]).map((sl, i) => h("span", null, i ? ", " : "", pieceLink(D.bySlug[sl], {byAuthor:true})))); }))); }
+  if (cs.length){ side.appendChild(h("h3", null, "Who disagrees")); side.appendChild(h("ul", null, cs.map(c => { const other = c.a.slugs.includes(r.slug) ? c.b : c.a; return h("li", null, c.type ? h("span", {class:"dtype " + c.type}, c.type) : null, c.title + ": ", ...other.slugs.filter(sl => D.bySlug[sl]).map((sl, i) => h("span", null, i ? ", " : "", pieceLink(D.bySlug[sl], {byAuthor:true})))); }))); }
   // pager
   const i = D.records.indexOf(r), prev = D.records[i - 1], next = D.records[i + 1];
   m.appendChild(h("div", {class:"pager"}, prev ? h("button", {class:"linkish", type:"button", onclick:() => go("prediction", prev.slug)}, "← " + prev.author.name) : h("span"), next ? h("button", {class:"linkish", type:"button", onclick:() => go("prediction", next.slug)}, next.author.name + " →") : h("span")));
@@ -589,7 +593,7 @@ function viewAuthor(m){
   if (cs.length){
     m.appendChild(h("h2", null, "Agreement and disagreement"));
     m.appendChild(h("ul", null, cs.map(([r, c]) => { const mine = c.a.slugs.includes(r.slug) ? c.a : c.b, other = mine === c.a ? c.b : c.a;
-      return h("li", null, h("b", null, c.title), ". Sides with “" + (mine.position || "one side") + "” against ", ...other.slugs.filter(sl => D.bySlug[sl]).map((sl, i) => h("span", null, i ? ", " : "", pieceLink(D.bySlug[sl], {byAuthor:true})))); })));
+      return h("li", null, c.type ? h("span", {class:"dtype " + c.type}, c.type) : null, h("b", null, c.title), ". Sides with “" + (mine.position || "one side") + "” against ", ...other.slugs.filter(sl => D.bySlug[sl]).map((sl, i) => h("span", null, i ? ", " : "", pieceLink(D.bySlug[sl], {byAuthor:true})))); })));
   }
   m.appendChild(h("h2", null, "The author graph"));
   const gh = h("div", {style:"max-width:900px"}); m.appendChild(gh);
@@ -597,13 +601,15 @@ function viewAuthor(m){
 }
 function viewDebate(m){
   const D = S.data;
-  m.appendChild(h("h1", null, "Contradictions and evidence"));
+  m.appendChild(h("h1", null, "Disagreements and evidence"));
   m.appendChild(h("p", {class:"lede"}, "Where the pieces disagree, and what each case rests on: data, anecdote or both."));
-  m.appendChild(h("h2", null, "Who says the opposite of whom"));
-  if (!D.contradictions.length) m.appendChild(h("div", {class:"placeholder"}, "The analysis is coming. The cell's analyst is still pairing the pieces that disagree; this page fills in when it lands."));
-  D.contradictions.forEach(c => {
+  m.appendChild(h("h2", null, "Where the pieces disagree"));
+  m.appendChild(h("p", {class:"muted"}, "Each disagreement has a type, the analyst's call from the records: incompatible (both cannot be true), tension (they pull in different directions but can coexist) or complementary (different approaches that can coexist and even help each other)."));
+  if (!D.disagreements.length) m.appendChild(h("div", {class:"placeholder"}, "The analysis is coming. The cell's analyst is still pairing the pieces that disagree; this page fills in when it lands."));
+  D.disagreements.forEach(c => {
     const side = (x, cls) => h("div", {class:cls}, h("div", {class:"pos"}, x.position || ""), h("ul", {class:"plain", style:"font-size:14px"}, x.slugs.filter(sl => D.bySlug[sl]).map(sl => h("li", null, pieceLink(D.bySlug[sl], {byAuthor:true}), h("span", {class:"muted"}, " · " + clip(D.bySlug[sl].title, 50))))));
-    m.appendChild(h("section", {class:"card", style:"margin-bottom:12px"}, h("h3", null, c.title), c.why ? h("p", {class:"muted", style:"margin-top:0;font-size:14px"}, c.why) : null,
+    m.appendChild(h("section", {class:"card", style:"margin-bottom:12px"}, h("h3", null, c.type ? h("span", {class:"dtype " + c.type}, c.type) : null, c.title), c.why ? h("p", {class:"muted", style:"margin-top:0;font-size:14px"}, c.why) : null,
+      c.reason ? h("p", {style:"margin-top:0;font-size:14px"}, h("b", null, "Why " + c.type + ": "), c.reason) : null,
       h("div", {class:"vs"}, side(c.a, "side-a"), h("div", {class:"mid"}, "against"), side(c.b, "side-b"))));
   });
   m.appendChild(h("h2", null, "Evidence strength by theme"));

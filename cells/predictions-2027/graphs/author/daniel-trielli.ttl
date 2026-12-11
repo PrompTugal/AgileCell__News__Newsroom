@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#piece> a pred:Piece ;
     rdfs:label "Newsrooms bridge the gap between “good enough” and an answer users can trust"@en ;
@@ -19,9 +20,9 @@
 <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#piece> a pred:Piece ;
     rdfs:label "The year we learn to stop worrying and love audience capture"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/matthew-pressman> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
     pred:kind "piece" ;
-    pred:summary "Journalists have long feared that pandering to audiences undermines independent news judgment, a worry now labelled audience capture. Pressman argues the concern is old, that subscription fatigue and niche media make audience responsiveness unavoidable, and that knowing and serving the audience should be seen as adaptation rather than capitulation. Quote: \"Knowing what your audience wants and trying to give it to them isn't a bad thing.\""@en .
+    pred:summary "Journalists have long feared that pandering to audiences undermines independent news judgment, a worry now labelled audience capture. Pressman argues the concern is old, that subscription fatigue and niche media make audience responsiveness unavoidable, and that knowing and serving the audience should be seen as adaptation rather than capitulation. Quote: \"Knowing what your audience wants and trying to give it to them isn't a bad thing.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> .
 
 <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#claim-1> a pred:Claim ;
     rdfs:label "Fears that new media threaten reading are long-standing, from TV to vertical video"@en ;
@@ -72,9 +73,9 @@
 
 <https://promptugal.news/id/pred/person/matthew-pressman> a pred:Person ;
     rdfs:label "Matthew Pressman"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/daniel-trielli> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/daniel-trielli> .
 
 <https://promptugal.news/id/pred/person/ole-reimann> a pred:Person ;
     rdfs:label "Ole Reißmann"@en ;
@@ -152,28 +153,34 @@
     pred:note "Both describe readers who now meet information through AI agents and chat rather than news sites."@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/daniel-trielli> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/matthew-pressman> ;
+    pred:note "Pressman treats serving what audiences want as necessary adaptation; Trielli warns against simply satisfying readers and wants journalism to provoke."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Pressman wants to know and serve what audiences need; Trielli warns against simply satisfying them; a newsroom can do the first while keeping the second in mind."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
     rdf:predicate pred:extends ;
     rdf:subject <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#piece> ;
     pred:note "Zirulnick turns an audience that starts with chatbots into a role: the local newsroom as the trusted second stop for verification."@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#piece> ;
+    pred:note "Pressman treats serving what audiences want as necessary adaptation; Trielli warns against simply satisfying readers and wants journalism to provoke."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Pressman wants to know and serve what audiences need; Trielli warns against simply satisfying them; a newsroom can do the first while keeping the second in mind."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/daniel-trielli> ;
     rdf:predicate pred:extends ;
     rdf:subject <https://promptugal.news/id/pred/person/ariel-zirulnick> ;
     pred:note "Zirulnick turns an audience that starts with chatbots into a role: the local newsroom as the trusted second stop for verification."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/daniel-trielli> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/matthew-pressman> ;
-    pred:note "Pressman treats serving what audiences want as necessary adaptation; Trielli warns against simply satisfying readers and wants journalism to provoke."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#piece> ;
-    pred:note "Pressman treats serving what audiences want as necessary adaptation; Trielli warns against simply satisfying readers and wants journalism to provoke."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/daniel-trielli> ;

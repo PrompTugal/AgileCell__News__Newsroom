@@ -52,7 +52,7 @@ Jesse Holcomb notes trust in news rose in 2026 in surveys by Pew Research Center
 
 ## Where they disagree
 
-Kahn and Sweeney against Lobdell and Holcomb on person or process; Angwin and Tracy L. Brown against Nelson, Mayer and Tristan Werkmeister on credentialing. Both are in The contradictions. None of the 103 records says who would run or audit the detectors and authentication tools proposed.
+Kahn and Sweeney against Lobdell and Holcomb on person or process; Angwin and Tracy L. Brown against Nelson, Mayer and Tristan Werkmeister on credentialing. Both are in The disagreements: person or process as complementary, credentialing as a tension. None of the 103 records says who would run or audit the detectors and authentication tools proposed.
 
 ## The evidence
 

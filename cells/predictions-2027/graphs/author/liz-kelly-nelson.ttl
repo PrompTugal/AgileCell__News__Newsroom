@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#evidence-1> a pred:Evidence ;
     rdfs:label "more than half"@en ;
@@ -125,9 +126,9 @@
 <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#piece> a pred:Piece ;
     rdfs:label "Journalism exits the safe zone"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/tracy-l-brown> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
     pred:kind "piece" ;
-    pred:summary "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. Brown calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027. Quote: \"It means no longer staying in the safe zone.\""@en .
+    pred:summary "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. Brown calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027. Quote: \"It means no longer staying in the safe zone.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> .
 
 <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> a pred:Piece ;
     rdfs:label "Transparency goes mainstream"@en ;
@@ -162,9 +163,9 @@
 
 <https://promptugal.news/id/pred/person/tracy-l-brown> a pred:Person ;
     rdfs:label "Tracy L. Brown"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/liz-kelly-nelson> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/liz-kelly-nelson> .
 
 <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-democratic-national-committee> a pred:Organisation ;
     rdfs:label "Democratic National Committee"@en ;
@@ -226,12 +227,6 @@
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/liz-kelly-nelson> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/tracy-l-brown> ;
-    pred:note "Brown calls on news outlets to help creators establish credibility standards; Nelson argues the legacy journalism industry should not be given power to credential creators."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/liz-kelly-nelson> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/angele-christin> ;
     pred:note "Christin's finding that revenue model shapes content supports Nelson's money filter."@en .
@@ -241,6 +236,15 @@
     rdf:predicate pred:supports ;
     rdf:subject <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
     pred:note "Lobdell's transparency about bias and sourcing matches Nelson's filters on worldview and sourcing."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#piece> ;
+    pred:note "Brown calls on news outlets to help creators establish credibility standards; Nelson argues the legacy journalism industry should not be given power to credential creators."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Brown wants news outlets to help creators set standards; Nelson denies the legacy industry the power to credential, yet offers four filters of its own; help with standards is not the same as a credential."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
@@ -255,16 +259,19 @@
     pred:note "Angwin describes creators writing their own standards and disclosing funding, which fits Nelson's money and sourcing filters while defining a standard Nelson would keep as a guidepost, not a badge."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#piece> ;
-    pred:note "Brown calls on news outlets to help creators establish credibility standards; Nelson argues the legacy journalism industry should not be given power to credential creators."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/liz-kelly-nelson> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/rachel-lobdell> ;
     pred:note "Lobdell's transparency about bias and sourcing matches Nelson's filters on worldview and sourcing."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/liz-kelly-nelson> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/tracy-l-brown> ;
+    pred:note "Brown calls on news outlets to help creators establish credibility standards; Nelson argues the legacy journalism industry should not be given power to credential creators."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Brown wants news outlets to help creators set standards; Nelson denies the legacy industry the power to credential, yet offers four filters of its own; help with standards is not the same as a credential."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;

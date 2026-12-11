@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#evidence-1> a pred:Evidence ;
     rdfs:label "over 500,000"@en ;
@@ -36,9 +37,9 @@
 <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#piece> a pred:Piece ;
     rdfs:label "Media companies move past \"storytelling\" to the next level: closeness"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/nico-gendron> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
     pred:kind "piece" ;
-    pred:summary "Gendron argues that while brands and newsrooms have embraced storytelling, stories are no longer scarce; closeness through direct, ongoing conversation with audiences is. Creator roles and comment sections have not delivered it, but community infrastructure such as Substack Chat has, and media firms that treat audiences as peers will prove more resilient. Quote: \"While storytelling isn't scarce, closeness is.\""@en .
+    pred:summary "Gendron argues that while brands and newsrooms have embraced storytelling, stories are no longer scarce; closeness through direct, ongoing conversation with audiences is. Creator roles and comment sections have not delivered it, but community infrastructure such as Substack Chat has, and media firms that treat audiences as peers will prove more resilient. Quote: \"While storytelling isn't scarce, closeness is.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> .
 
 <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim-1> a pred:Claim ;
     rdfs:label "Free attention is disappearing even for news sites that once had plenty"@en ;
@@ -145,9 +146,9 @@
 
 <https://promptugal.news/id/pred/person/nico-gendron> a pred:Person ;
     rdfs:label "Nico Gendron"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/ryan-kellett> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/ryan-kellett> .
 
 <https://promptugal.news/id/pred/person/sophia-smith-galer> a pred:Person ;
     rdfs:label "Sophia Smith Galer"@en ;
@@ -174,7 +175,6 @@
 <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> a pred:Piece ;
     rdfs:label "Publishers build a creator army to defend their subs business"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ryan-kellett> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim>,
         <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim-1>,
@@ -188,13 +188,14 @@
         <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#recommendation-4> ;
-    pred:summary "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition. Quote: \"The reality is that the days of free attention are waning\""@en .
+    pred:summary "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition. Quote: \"The reality is that the days of free attention are waning\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> .
 
 <https://promptugal.news/id/pred/person/ryan-kellett> a pred:Person ;
     rdfs:label "Ryan Kellett"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/simon-allison> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/simon-allison> .
 
 <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim> a pred:Claim ;
     rdfs:label "Kellett argues that as free attention wanes, publishers should borrow from consumer…"@en ;
@@ -209,10 +210,37 @@
     pred:supports <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#prediction-1> .
 
 [] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
+    pred:note "Kellett would reach audiences through networks of everyday creators on their platforms; Allison argues journalism should stop chasing audiences on third-party platforms."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Kellett's creators send people back to the subscription, Allison's destination keeps them home; both serve an owned product, but they disagree on whether to build on other people's platforms."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
     rdf:predicate pred:extends ;
     rdf:subject <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#piece> ;
     pred:note "Smith Galer expects top creators to be priced out of reach, leaving the smaller creators Kellett already recommends."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#piece> ;
+    pred:note "Kellett expects publishers to build creator networks; Gendron says creator roles have not delivered closeness and points to community infrastructure instead."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Kellett builds creator networks for retention; Gendron finds creator roles have not delivered closeness and prefers community tools; both can be tried, but they disagree on what works."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/ryan-kellett> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/nico-gendron> ;
+    pred:note "Kellett expects publishers to build creator networks; Gendron says creator roles have not delivered closeness and points to community infrastructure instead."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Kellett builds creator networks for retention; Gendron finds creator roles have not delivered closeness and prefers community tools; both can be tried, but they disagree on what works."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/ryan-kellett> ;
@@ -222,37 +250,22 @@
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/ryan-kellett> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/nico-gendron> ;
-    pred:note "Kellett expects publishers to build creator networks; Gendron says creator roles have not delivered closeness and points to community infrastructure instead."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/ryan-kellett> ;
     rdf:predicate pred:extends ;
     rdf:subject <https://promptugal.news/id/pred/person/sophia-smith-galer> ;
     pred:note "Smith Galer expects top creators to be priced out of reach, leaving the smaller creators Kellett already recommends."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
-    pred:note "Kellett would reach audiences through networks of everyday creators on their platforms; Allison argues journalism should stop chasing audiences on third-party platforms."@en .
+    rdf:object <https://promptugal.news/id/pred/person/simon-allison> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/ryan-kellett> ;
+    pred:note "Kellett would reach audiences through networks of everyday creators on their platforms; Allison argues journalism should stop chasing audiences on third-party platforms."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Kellett's creators send people back to the subscription, Allison's destination keeps them home; both serve an owned product, but they disagree on whether to build on other people's platforms."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#piece> ;
     pred:note "Both put subscriber retention and the value of the relationship ahead of access and acquisition."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#piece> ;
-    pred:note "Kellett expects publishers to build creator networks; Gendron says creator roles have not delivered closeness and points to community infrastructure instead."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/simon-allison> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/ryan-kellett> ;
-    pred:note "Kellett would reach audiences through networks of everyday creators on their platforms; Allison argues journalism should stop chasing audiences on third-party platforms."@en .
 

@@ -1,13 +1,14 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#piece> a pred:Piece ;
     rdfs:label "AI will make the best journalists even more essential"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/phoebe-connelly> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
     pred:kind "piece" ;
-    pred:summary "Drawing on Connelly's dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public. Quote: \"LLMs are a means to an end.\""@en .
+    pred:summary "Drawing on Connelly's dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public. Quote: \"LLMs are a means to an end.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> .
 
 <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#claim-1> a pred:Claim ;
     rdfs:label "Feeds are filling with synthetic posts designed to provoke outrage"@en ;
@@ -81,14 +82,14 @@
 <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> a pred:Piece ;
     rdfs:label "Creator journalism will become just journalism"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/joy-mayer> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
+    pred:complementary <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
     pred:kind "piece" ;
     pred:summary "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. Mayer hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks. Quote: \"Let's stop pretending creators are a different species of communicators.\""@en .
 
 <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> a pred:Piece ;
     rdfs:label "Subscriptions in a world of agents"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/m-scott-havens> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
+    pred:complementary <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
     pred:kind "piece" ;
     pred:summary "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""@en .
 
@@ -120,21 +121,21 @@
 
 <https://promptugal.news/id/pred/person/joy-mayer> a pred:Person ;
     rdfs:label "Joy Mayer"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/benjamin-toff> ;
+    pred:complementary <https://promptugal.news/id/pred/person/benjamin-toff> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
 <https://promptugal.news/id/pred/person/m-scott-havens> a pred:Person ;
     rdfs:label "M. Scott Havens"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/benjamin-toff> ;
+    pred:complementary <https://promptugal.news/id/pred/person/benjamin-toff> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
 <https://promptugal.news/id/pred/person/phoebe-connelly> a pred:Person ;
     rdfs:label "Phoebe Connelly"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/benjamin-toff> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/benjamin-toff> .
 
 <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#prediction-1> a pred:Prediction ;
     rdfs:label "Digital spaces will keep declining into AI-generated content"@en ;
@@ -208,9 +209,12 @@
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> ;
-    pred:note "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces."@en .
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#piece> ;
+    pred:note "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Toff predicts that some outlets will replace newsrooms with AI and others will stress human reporting, so Connelly's newsrooms and Toff's outlets can exist at once."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/benjamin-toff> ;
@@ -231,6 +235,15 @@
     pred:note "Both expect feeds to fill with AI content and real journalism to define itself by contrast."@en .
 
 [] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> ;
+    pred:note "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Toff calls meeting people where they are not enough and uses social channels as showcases for owned spaces, so Mayer's reach can feed Toff's destination."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/simon-allison> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/benjamin-toff> ;
@@ -238,27 +251,21 @@
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/benjamin-toff> ;
-    rdf:predicate pred:contradicts ;
+    rdf:predicate pred:complementary ;
     rdf:subject <https://promptugal.news/id/pred/person/joy-mayer> ;
-    pred:note "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces."@en .
+    pred:note "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Toff calls meeting people where they are not enough and uses social channels as showcases for owned spaces, so Mayer's reach can feed Toff's destination."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/benjamin-toff> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/phoebe-connelly> ;
-    pred:note "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#piece> ;
-    pred:note "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/benjamin-toff> ;
-    rdf:predicate pred:contradicts ;
+    rdf:predicate pred:complementary ;
     rdf:subject <https://promptugal.news/id/pred/person/m-scott-havens> ;
-    pred:note "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products."@en .
+    pred:note "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Havens also advises guarding the direct customer relationship and Toff uses outside channels as showcases for owned products; both lead readers back to the publisher."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/benjamin-toff> ;
@@ -267,14 +274,26 @@
     pred:note "Both expect feeds to fill with AI content and real journalism to define itself by contrast."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> ;
-    pred:note "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products."@en .
+    rdf:object <https://promptugal.news/id/pred/person/benjamin-toff> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/phoebe-connelly> ;
+    pred:note "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Toff predicts that some outlets will replace newsrooms with AI and others will stress human reporting, so Connelly's newsrooms and Toff's outlets can exist at once."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
     pred:note "Both argue against relying on reach in other people's spaces and for moving audiences to journalism's own trusted destination."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> ;
+    pred:note "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Havens also advises guarding the direct customer relationship and Toff uses outside channels as showcases for owned products; both lead readers back to the publisher."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 

@@ -42,7 +42,7 @@ date: 2026-12-11
 
 - **When.** Havens and Kwong say 2027; Klein says not by 2027, and perhaps never without a push.
 - **Inside or outside the layer.** Reißmann says get in; pieces in [Sceptics and going offline](sceptics-and-offline.md) say go around it.
-- **Serve or provoke.** Trielli against Matthew Pressman, in [The contradictions](the-contradictions.md).
+- **Serve or provoke.** Trielli against Matthew Pressman, in [The disagreements](the-contradictions.md).
 
 From the stated roles, neutrally: Dow Jones gains from an agent channel built on its products; Klein's Envoy from newsroom agents; JournalismAI from wider adoption. None is evident for Trielli.
 
@@ -60,7 +60,7 @@ Our evidence rating for the eleven: one data, three mixed, two anecdote, five op
 ## Infographics and graph
 
 - Infographics (being generated in phase 4): `visuals/infographics/subscriptions-in-a-world-of-agents.png`, `visuals/infographics/reality-bites.png`, `visuals/infographics/newsroom-ai-agents-should-help-people-talk-about-the-news.png`.
-- Charts: [themes](../visuals/charts/themes.svg), [evidence strength](../visuals/charts/evidence.svg), [contradictions](../visuals/charts/contradictions.svg).
+- Charts: [themes](../visuals/charts/themes.svg), [evidence strength](../visuals/charts/evidence.svg), [disagreements](../visuals/charts/disagreements.svg).
 - Graphs: [graphs/corpus.json](../graphs/corpus.json); per piece, [graphs/prediction/subscriptions-in-a-world-of-agents.json](../graphs/prediction/subscriptions-in-a-world-of-agents.json).
 
 ## What this does not claim

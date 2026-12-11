@@ -261,14 +261,20 @@
     {
       "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
       "to": "the-future-of-news-is-funnier/piece",
-      "rel": "contradicts",
-      "note": "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news."
+      "rel": "tension",
+      "note": "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news.",
+      "reason": "Toven-Lindsey advises leaving the attention contest in feeds and Johnson advises humour in feeds; different outlets can do each.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:ethan-toven-lindsey",
       "to": "person:tylisa-c-johnson",
-      "rel": "contradicts",
-      "note": "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news."
+      "rel": "tension",
+      "note": "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news.",
+      "reason": "Toven-Lindsey advises leaving the attention contest in feeds and Johnson advises humour in feeds; different outlets can do each.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     }
   ]
 }

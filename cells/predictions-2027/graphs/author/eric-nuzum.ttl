@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#evidence-1> a pred:Evidence ;
     rdfs:label "past two years"@en ;
@@ -51,7 +52,7 @@
 <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#piece> a pred:Piece ;
     rdfs:label "Media companies will realize podcasting's purpose is still to get people to listen"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/eric-nuzum> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#piece> ;
+    pred:complementary <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#piece> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#claim>,
         <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#claim-1>,
@@ -92,7 +93,7 @@
 
 <https://promptugal.news/id/pred/person/eric-nuzum> a pred:Person ;
     rdfs:label "Eric Nuzum"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/joni-deutsch> ;
+    pred:complementary <https://promptugal.news/id/pred/person/joni-deutsch> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
@@ -122,13 +123,19 @@
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/joni-deutsch> ;
-    rdf:predicate pred:contradicts ;
+    rdf:predicate pred:complementary ;
     rdf:subject <https://promptugal.news/id/pred/person/eric-nuzum> ;
-    pred:note "Deutsch expects podcasters who embrace video to succeed; Nuzum argues the goal is listening and video helps only when it deepens that."@en .
+    pred:note "Deutsch expects podcasters who embrace video to succeed; Nuzum argues the goal is listening and video helps only when it deepens that."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Nuzum treats listening as the goal across audio and video and says new skills are worth the reach; Deutsch also stresses authentic storytelling; both use video in service of listening."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#piece> ;
-    rdf:predicate pred:contradicts ;
+    rdf:predicate pred:complementary ;
     rdf:subject <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#piece> ;
-    pred:note "Deutsch expects podcasters who embrace video to succeed; Nuzum argues the goal is listening and video helps only when it deepens that."@en .
+    pred:note "Deutsch expects podcasters who embrace video to succeed; Nuzum argues the goal is listening and video helps only when it deepens that."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Nuzum treats listening as the goal across audio and video and says new skills are worth the reach; Deutsch also stresses authentic storytelling; both use video in service of listening."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 

@@ -321,14 +321,20 @@
     {
       "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
       "to": "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/piece",
-      "rel": "contradicts",
-      "note": "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution."
+      "rel": "tension",
+      "note": "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution.",
+      "reason": "Beckett expects AI everywhere in newsrooms and Salanga expects it to stop being treated as the solution; AI can be in use without being the solution.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:charlie-beckett",
       "to": "person:james-salanga",
-      "rel": "contradicts",
-      "note": "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution."
+      "rel": "tension",
+      "note": "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution.",
+      "reason": "Beckett expects AI everywhere in newsrooms and Salanga expects it to stop being treated as the solution; AI can be in use without being the solution.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "journalism-escapes-the-ai-subsidy-trap/piece",

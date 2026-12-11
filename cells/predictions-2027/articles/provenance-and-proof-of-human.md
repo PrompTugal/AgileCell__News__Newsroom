@@ -44,7 +44,7 @@ date: 2026-12-11
 
 ## Where they disagree
 
-Kahn and Sweeney against Lobdell and Holcomb on person or process; Angwin and Tracy L. Brown against Nelson, Mayer and Tristan Werkmeister on credentialing. Both are in [The contradictions](the-contradictions.md). None of the 103 records says who would run or audit the detectors and authentication tools proposed.
+Kahn and Sweeney against Lobdell and Holcomb on person or process; Angwin and Tracy L. Brown against Nelson, Mayer and Tristan Werkmeister on credentialing. Both are in [The disagreements](the-contradictions.md): person or process as complementary, credentialing as a tension. None of the 103 records says who would run or audit the detectors and authentication tools proposed.
 
 ## The evidence
 
@@ -61,7 +61,7 @@ Our evidence rating for the twenty-two: none data, nine mixed, six anecdote, sev
 ## Infographics and graph
 
 - Infographics (being generated in phase 4): `visuals/infographics/journalists-will-have-to-prove-theyre-human.png`, `visuals/infographics/transparency-goes-mainstream.png`, `visuals/infographics/ai-detectors-become-must-have-software-for-anyone-working-in-journalism.png`, `visuals/infographics/everyone-will-try-to-credential-news-creators-in-2027-nobody-should.png`.
-- Charts: [themes](../visuals/charts/themes.svg), [contradictions](../visuals/charts/contradictions.svg), [evidence strength](../visuals/charts/evidence.svg).
+- Charts: [themes](../visuals/charts/themes.svg), [disagreements](../visuals/charts/disagreements.svg), [evidence strength](../visuals/charts/evidence.svg).
 - Graphs: [graphs/corpus.json](../graphs/corpus.json); per piece, [graphs/prediction/journalists-will-have-to-prove-theyre-human.json](../graphs/prediction/journalists-will-have-to-prove-theyre-human.json).
 
 ## What this does not claim

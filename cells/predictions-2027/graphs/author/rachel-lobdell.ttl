@@ -1,18 +1,19 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#piece> a pred:Piece ;
     rdfs:label "Establishment media will court the right"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/jesse-holcomb> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
     pred:kind "piece" ;
-    pred:summary "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, Holcomb wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed. Quote: \"Much distrust of media is downstream of partisanship\""@en .
+    pred:summary "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, Holcomb wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed. Quote: \"Much distrust of media is downstream of partisanship\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> .
 
 <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> a pred:Piece ;
     rdfs:label "Journalists will have to prove they're human"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/gretel-kahn> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
+    pred:complementary <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
     pred:kind "piece" ;
     pred:summary "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story. Quote: \"Audiences will want to know that there is an actual person behind the words.\""@en .
 
@@ -76,15 +77,15 @@
 
 <https://promptugal.news/id/pred/person/gretel-kahn> a pred:Person ;
     rdfs:label "Gretel Kahn"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/rachel-lobdell> ;
+    pred:complementary <https://promptugal.news/id/pred/person/rachel-lobdell> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
 <https://promptugal.news/id/pred/person/jesse-holcomb> a pred:Person ;
     rdfs:label "Jesse Holcomb"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/rachel-lobdell> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/rachel-lobdell> .
 
 <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#piece> a pred:Piece ;
     rdfs:label "Creators will write their own rules"@en ;
@@ -147,6 +148,15 @@
     pred:supports <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#prediction-1> .
 
 [] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/rachel-lobdell> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://promptugal.news/id/pred/person/gretel-kahn> ;
+    pred:note "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Showing the journalist and showing the process can go together: Sweeney's record recommends both introducing journalists and showing the fact-checking process."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
@@ -154,15 +164,12 @@
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/rachel-lobdell> ;
-    rdf:predicate pred:contradicts ;
+    rdf:predicate pred:tension ;
     rdf:subject <https://promptugal.news/id/pred/person/jesse-holcomb> ;
-    pred:note "Holcomb finds newsroom trust-building practices have not clearly reversed mistrust; Lobdell expects transparency about process and bias to earn trust."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#piece> ;
-    pred:note "Holcomb finds newsroom trust-building practices have not clearly reversed mistrust; Lobdell expects transparency about process and bias to earn trust."@en .
+    pred:note "Holcomb finds newsroom trust-building practices have not clearly reversed mistrust; Lobdell expects transparency about process and bias to earn trust."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Holcomb doubts that newsroom trust-building practices reverse mistrust driven by partisanship; Lobdell expects transparency to become the norm for creators; the norm can spread without moving trust."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/julia-angwin> ;
@@ -178,15 +185,21 @@
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> ;
-    pred:note "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller."@en .
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#piece> ;
+    pred:note "Holcomb finds newsroom trust-building practices have not clearly reversed mistrust; Lobdell expects transparency about process and bias to earn trust."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Holcomb doubts that newsroom trust-building practices reverse mistrust driven by partisanship; Lobdell expects transparency to become the norm for creators; the norm can spread without moving trust."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/rachel-lobdell> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/gretel-kahn> ;
-    pred:note "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller."@en .
+    rdf:object <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> ;
+    pred:note "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Showing the journalist and showing the process can go together: Sweeney's record recommends both introducing journalists and showing the fact-checking process."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#piece> ;

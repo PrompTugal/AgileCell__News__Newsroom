@@ -6,7 +6,7 @@ for them.
 
 **These are counts of our records, not of the Nieman Lab pages.** Each record was made from an extract of its
 page, prepared by the cell's lead; the cell did not read the full pages. Themes, evidence ratings, relations
-and contradictions are the analyst's judgement, stored as data so they can be counted and challenged.
+and disagreements (with their types) are the analyst's judgement, stored as data so they can be counted and challenged.
 
 ## Get a copy
 
@@ -28,10 +28,11 @@ The read key cannot change the vault. The commands below need Python 3; the trip
 | 103 | records, one per piece | `data/corpus.json`, `data/records/` | `103` |
 | 7 / 41 / 23 / 32 | evidence strength: data, mixed, anecdote, opinion | `analysis/evidence.json` | `Counter({'mixed': 41, 'opinion': 32, 'anecdote': 23, 'data': 7})` |
 | 12 | evidence ratings the analyst corrected from the record | `analysis/evidence.json` | `12` |
-| 110 (24 / 65 / 21) | relations between pieces: contradicts, supports, extends | `analysis/relations.json` | `110 Counter({'supports': 65, 'contradicts': 24, 'extends': 21})` |
-| 9 | contradictions | `analysis/contradictions.json` | `9` |
+| 110 (65 / 21 / 1 / 17 / 6) | relations between pieces: supports, extends, and 24 disagreements: incompatible, tension, complementary | `analysis/relations.json` | `110 Counter({'supports': 65, 'extends': 21, 'tension': 17, 'complementary': 6, 'incompatible': 1})` |
+| 24 | disagreement edges re-labelled from contradicts on 2026-12-11 | `analysis/relations.json` | `24` |
+| 9 (1 / 5 / 3) | disagreements: incompatible, tension, complementary | `analysis/disagreements.json` | `9 Counter({'tension': 5, 'complementary': 3, 'incompatible': 1})` |
 | 16 | checkable predictions | `analysis/checkable.json`, `data/records/` | `16` |
-| 14,451 | RDF triples, all graphs in one file | `data/rdf/all.ttl` | `14451` |
+| 14,623 | RDF triples, all graphs in one file | `data/rdf/all.ttl` | `14623` |
 | 36 / 22 / 15 / 15 / 11 / 8 / 20 = 127 | pieces per theme: business models, provenance, builders, sceptics, agents, AI must pay, the rest | `analysis/themes.json`, `data/records/` | see below |
 
 ## The commands
@@ -64,10 +65,16 @@ Relations, by kind:
 python3 -c "import json,collections as c;e=json.load(open('analysis/relations.json'));print(len(e),c.Counter(x['rel'] for x in e))"
 ```
 
-Contradictions:
+The 24 re-labelled edges (each keeps `"was": "contradicts"` and the date):
 
 ```
-python3 -c "import json;print(len(json.load(open('analysis/contradictions.json'))['contradictions']))"
+python3 -c "import json;print(sum(x.get('was')=='contradicts' for x in json.load(open('analysis/relations.json'))))"
+```
+
+Disagreements, by type (until 11 December 2026 `analysis/contradictions.json`, nine contradictions):
+
+```
+python3 -c "import json,collections as c;d=json.load(open('analysis/disagreements.json'))['disagreements'];print(len(d),c.Counter(x['type'] for x in d))"
 ```
 
 Checkable predictions, from the analysis and from the flags in the records:
@@ -100,9 +107,9 @@ python3 -c "import json,glob,collections as c;n=c.Counter(t for f in glob.glob('
 
 - That the records match the pages. They match the lead's extracts; the cell's fact-check, its own
   assessment rather than an independent review, checked them against those extracts only.
-- That a pair marked contradicts cannot both come true. Contradicts is the analyst's call: Pachal (bots as
-  customers) and Belton (owned networks) sit on opposite sides of the platforms contradiction, yet one
-  publisher could do both.
+- That the type of a disagreement is right. Incompatible, tension and complementary are the analyst's call
+  from the records: Pachal (bots as customers) and Belton (owned networks) sit on opposite sides of the
+  platforms disagreement, marked complementary because one publisher could do both.
 - Anything about pieces Nieman Lab published after 11 December 2026.
 
 Checked on 11 December 2026 against a vault-shaped copy built with `tools/build_vault.py`: every command gave

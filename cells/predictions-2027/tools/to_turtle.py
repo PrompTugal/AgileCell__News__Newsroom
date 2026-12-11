@@ -20,18 +20,22 @@ import json
 import sys
 from pathlib import Path
 
-from rdflib import OWL, RDF, RDFS, BNode, Graph, Literal, Namespace, URIRef
+from rdflib import OWL, RDF, RDFS, XSD, BNode, Graph, Literal, Namespace, URIRef
 
 CELL = Path(__file__).resolve().parent.parent
 SCHEMA = CELL / "schema"
 SCHEMA_ORG = Namespace("https://schema.org/")
 PROV = Namespace("http://www.w3.org/ns/prov#")
 SKOS = Namespace("http://www.w3.org/2004/02/skos/core#")
+DCT = Namespace("http://purl.org/dc/terms/")
 ANNOTATIONS = {
     "summary": "A one or two sentence summary of the node, in our paraphrase.",
     "kind": "The node kind as written in the graph JSON (claim, evidence, ...).",
     "note": "Free text on an edge, such as why two pieces agree or disagree; attached to an rdf:Statement.",
     "built-from": "The verification status of the record a piece node was built from: unverified-digest, extracted, read or fact-checked.",
+    "reason": "The analyst's one-line reason for an incompatible, tension or complementary edge; attached to an rdf:Statement.",
+    "previousLabel": "Provenance: the edge type an edge had before it was re-labelled (for example contradicts); attached to an rdf:Statement.",
+    "relabelledOn": "Provenance: the date an edge was re-labelled (xsd:date); attached to an rdf:Statement.",
 }
 
 
@@ -47,6 +51,7 @@ def new_graph(pred):
     g.bind("prov", PROV)
     g.bind("skos", SKOS)
     g.bind("owl", OWL)
+    g.bind("dcterms", DCT)
     return g
 
 
@@ -74,6 +79,15 @@ def vocabulary_graph(vocab):
         g.add((p, RDFS.isDefinedBy, onto))
         for s in r["see_also"]:
             g.add((p, RDFS.seeAlso, URIRef(s)))
+    for rel, r in vocab.get("retired_edge_types", {}).items():
+        p = pred[r["property"]]
+        g.add((p, RDF.type, OWL.ObjectProperty))
+        g.add((p, RDFS.label, Literal(r["label"], lang="en")))
+        g.add((p, RDFS.comment, Literal(f"{r['comment']} Retired {r['retired']}: {r['note']}", lang="en")))
+        g.add((p, OWL.deprecated, Literal(True)))
+        g.add((p, RDFS.isDefinedBy, onto))
+        for new in r["replaced_by"]:
+            g.add((p, DCT.isReplacedBy, pred[vocab["edge_types"][new]["property"]]))
     for name, comment in ANNOTATIONS.items():
         p = pred[name]
         g.add((p, RDF.type, OWL.DatatypeProperty))
@@ -140,13 +154,20 @@ def graph_to_rdf(graph, vocab, iri, pred, rdf):
     for e in graph["edges"]:
         s, p, o = iri(graph, e["from"]), props[e["rel"]], iri(graph, e["to"])
         rdf.add((s, p, o))
-        if e.get("note"):
+        if e.get("note") or e.get("was") or e.get("reason"):
             st = BNode("st" + hashlib.sha1(f"{s} {p} {o}".encode()).hexdigest()[:16])
             rdf.add((st, RDF.type, RDF.Statement))
             rdf.add((st, RDF.subject, s))
             rdf.add((st, RDF.predicate, p))
             rdf.add((st, RDF.object, o))
-            rdf.add((st, pred.note, Literal(e["note"], lang="en")))
+            if e.get("note"):
+                rdf.add((st, pred.note, Literal(e["note"], lang="en")))
+            if e.get("reason"):
+                rdf.add((st, pred.reason, Literal(e["reason"], lang="en")))
+            if e.get("was"):
+                rdf.add((st, pred.previousLabel, Literal(e["was"])))
+            if e.get("relabelled"):
+                rdf.add((st, pred.relabelledOn, Literal(e["relabelled"], datatype=XSD.date)))
 
 
 def main(argv=None):

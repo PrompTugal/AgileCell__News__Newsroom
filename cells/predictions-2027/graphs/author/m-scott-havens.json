@@ -327,14 +327,20 @@
     {
       "from": "subscriptions-in-a-world-of-agents/piece",
       "to": "artisanal-organic-all-natural-news/piece",
-      "rel": "contradicts",
-      "note": "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products."
+      "rel": "complementary",
+      "note": "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products.",
+      "reason": "Havens also advises guarding the direct customer relationship and Toff uses outside channels as showcases for owned products; both lead readers back to the publisher.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:m-scott-havens",
       "to": "person:benjamin-toff",
-      "rel": "contradicts",
-      "note": "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products."
+      "rel": "complementary",
+      "note": "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products.",
+      "reason": "Havens also advises guarding the direct customer relationship and Toff uses outside channels as showcases for owned products; both lead readers back to the publisher.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "humans-will-wrest-editorial-power-from-platforms/piece",
@@ -344,14 +350,20 @@
     {
       "from": "subscriptions-in-a-world-of-agents/piece",
       "to": "humans-will-wrest-editorial-power-from-platforms/piece",
-      "rel": "contradicts",
-      "note": "Havens advises openness to AI and agent partnerships that bring readers; Kings argues that repeating the social media playbook with AI firms yields products audiences neither trust nor pay for."
+      "rel": "tension",
+      "note": "Havens advises openness to AI and agent partnerships that bring readers; Kings argues that repeating the social media playbook with AI firms yields products audiences neither trust nor pay for.",
+      "reason": "Havens advises openness to agent partnerships while guarding the customer relationship; Kings warns against repeating the platform playbook with AI firms; they pull apart on how far to trust partners.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:m-scott-havens",
       "to": "person:sipho-kings",
-      "rel": "contradicts",
-      "note": "Havens advises openness to AI and agent partnerships that bring readers; Kings argues that repeating the social media playbook with AI firms yields products audiences neither trust nor pay for."
+      "rel": "tension",
+      "note": "Havens advises openness to AI and agent partnerships that bring readers; Kings argues that repeating the social media playbook with AI firms yields products audiences neither trust nor pay for.",
+      "reason": "Havens advises openness to agent partnerships while guarding the customer relationship; Kings warns against repeating the platform playbook with AI firms; they pull apart on how far to trust partners.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "publishers-will-start-seeing-bots-as-customers/piece",
@@ -378,14 +390,20 @@
     {
       "from": "subscriptions-in-a-world-of-agents/piece",
       "to": "another-ai-future-is-possible/piece",
-      "rel": "contradicts",
-      "note": "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action."
+      "rel": "tension",
+      "note": "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action.",
+      "reason": "One major publisher building an agent channel (Havens) can coexist with Klein's view that the agent future for local news is not here by 2027 and platform control is the default.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:m-scott-havens",
       "to": "person:scott-klein",
-      "rel": "contradicts",
-      "note": "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action."
+      "rel": "tension",
+      "note": "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action.",
+      "reason": "One major publisher building an agent channel (Havens) can coexist with Klein's view that the agent future for local news is not here by 2027 and platform control is the default.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     }
   ]
 }

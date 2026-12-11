@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> a pred:Piece ;
     rdfs:label "Artisanal, organic, all-natural news"@en ;
@@ -26,16 +27,16 @@
 <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#piece> a pred:Piece ;
     rdfs:label "Mistrust of national outlets will grow"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/celeste-headlee> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     pred:kind "piece" ;
-    pred:summary "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. Headlee predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive. Quote: \"Older people may continue to watch CNN, but Gen Z will not.\""@en .
+    pred:summary "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. Headlee predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive. Quote: \"Older people may continue to watch CNN, but Gen Z will not.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> .
 
 <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> a pred:Piece ;
     rdfs:label "Publishers build a creator army to defend their subs business"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ryan-kellett> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     pred:kind "piece" ;
-    pred:summary "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition. Quote: \"The reality is that the days of free attention are waning\""@en .
+    pred:summary "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition. Quote: \"The reality is that the days of free attention are waning\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> .
 
 <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#piece> a pred:Piece ;
     rdfs:label "Publishers unbundle their newsletters"@en ;
@@ -54,9 +55,9 @@
 <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#piece> a pred:Piece ;
     rdfs:label "The podcast industry stops arguing with the future"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/joni-deutsch> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     pred:kind "piece" ;
-    pred:summary "Reflecting on the 2026 Resonate Podcast Festival, Deutsch argues that fears about AI, video and clips need not make podcasting less human or less audio-centred. Video improves accessibility and reach, AI recommendations and video metadata aid discovery, and ethically used AI tools free time for creativity, so podcasters who embrace these changes will succeed in 2027. Quote: \"So long as editorial guardrails are enacted, AI won’t replace human creativity.\""@en .
+    pred:summary "Reflecting on the 2026 Resonate Podcast Festival, Deutsch argues that fears about AI, video and clips need not make podcasting less human or less audio-centred. Video improves accessibility and reach, AI recommendations and video metadata aid discovery, and ethically used AI tools free time for creativity, so podcasters who embrace these changes will succeed in 2027. Quote: \"So long as editorial guardrails are enacted, AI won’t replace human creativity.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> .
 
 <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim-1> a pred:Claim ;
     rdfs:label "The belief that journalism fails because it does not reach audiences on their platforms…"@en ;
@@ -134,9 +135,9 @@
 
 <https://promptugal.news/id/pred/person/celeste-headlee> a pred:Person ;
     rdfs:label "Celeste Headlee"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/simon-allison> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/simon-allison> .
 
 <https://promptugal.news/id/pred/person/danielle-c-belton> a pred:Person ;
     rdfs:label "Danielle C. Belton"@en ;
@@ -146,9 +147,9 @@
 
 <https://promptugal.news/id/pred/person/joni-deutsch> a pred:Person ;
     rdfs:label "Joni Deutsch"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/simon-allison> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/simon-allison> .
 
 <https://promptugal.news/id/pred/person/lior-kodner> a pred:Person ;
     rdfs:label "Lior Kodner"@en ;
@@ -158,9 +159,9 @@
 
 <https://promptugal.news/id/pred/person/ryan-kellett> a pred:Person ;
     rdfs:label "Ryan Kellett"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/simon-allison> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/simon-allison> .
 
 <https://promptugal.news/id/pred/person/sipho-kings> a pred:Person ;
     rdfs:label "Sipho Kings"@en ;
@@ -212,6 +213,15 @@
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
+    pred:note "Kellett would reach audiences through networks of everyday creators on their platforms; Allison argues journalism should stop chasing audiences on third-party platforms."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Kellett's creators send people back to the subscription, Allison's destination keeps them home; both serve an owned product, but they disagree on whether to build on other people's platforms."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece> ;
     pred:note "Both argue that editorial power should move from platforms to direct relationships with audiences."@en .
@@ -221,6 +231,33 @@
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/benjamin-toff> ;
     pred:note "Both argue against relying on reach in other people's spaces and for moving audiences to journalism's own trusted destination."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/simon-allison> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/celeste-headlee> ;
+    pred:note "Headlee expects local outlets that post natively on social platforms to be well placed; Allison argues against building strategy around third-party platforms."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Headlee forecasts that local outlets native to social platforms will do well; Allison advises against a platform strategy; the forecast can hold while the advice is followed elsewhere."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/simon-allison> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/joni-deutsch> ;
+    pred:note "Deutsch advises optimising for discovery on YouTube, chatbots and video; Allison argues that orienting to platforms has bent journalism to opaque algorithms."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Deutsch and Allison give opposite advice on platform discovery; a newsroom could follow either in part, so both can stand."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#piece> ;
+    pred:note "Headlee expects local outlets that post natively on social platforms to be well placed; Allison argues against building strategy around third-party platforms."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Headlee forecasts that local outlets native to social platforms will do well; Allison advises against a platform strategy; the forecast can hold while the advice is followed elsewhere."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
@@ -242,27 +279,18 @@
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/simon-allison> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/joni-deutsch> ;
-    pred:note "Deutsch advises optimising for discovery on YouTube, chatbots and video; Allison argues that orienting to platforms has bent journalism to opaque algorithms."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
-    pred:note "Kellett would reach audiences through networks of everyday creators on their platforms; Allison argues journalism should stop chasing audiences on third-party platforms."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/simon-allison> ;
     rdf:predicate pred:extends ;
     rdf:subject <https://promptugal.news/id/pred/person/danielle-c-belton> ;
     pred:note "Belton turns the case for journalism's own destination into a concrete proposal: a publisher-built, nonprofit news social network."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/simon-allison> ;
-    rdf:predicate pred:contradicts ;
+    rdf:predicate pred:tension ;
     rdf:subject <https://promptugal.news/id/pred/person/ryan-kellett> ;
-    pred:note "Kellett would reach audiences through networks of everyday creators on their platforms; Allison argues journalism should stop chasing audiences on third-party platforms."@en .
+    pred:note "Kellett would reach audiences through networks of everyday creators on their platforms; Allison argues journalism should stop chasing audiences on third-party platforms."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Kellett's creators send people back to the subscription, Allison's destination keeps them home; both serve an owned product, but they disagree on whether to build on other people's platforms."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/simon-allison> ;
@@ -283,22 +311,13 @@
     pred:note "Both argue against relying on reach in other people's spaces and for moving audiences to journalism's own trusted destination."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/simon-allison> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/celeste-headlee> ;
-    pred:note "Headlee expects local outlets that post natively on social platforms to be well placed; Allison argues against building strategy around third-party platforms."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#piece> ;
-    pred:note "Headlee expects local outlets that post natively on social platforms to be well placed; Allison argues against building strategy around third-party platforms."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
-    rdf:predicate pred:contradicts ;
+    rdf:predicate pred:tension ;
     rdf:subject <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#piece> ;
-    pred:note "Deutsch advises optimising for discovery on YouTube, chatbots and video; Allison argues that orienting to platforms has bent journalism to opaque algorithms."@en .
+    pred:note "Deutsch advises optimising for discovery on YouTube, chatbots and video; Allison argues that orienting to platforms has bent journalism to opaque algorithms."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Deutsch and Allison give opposite advice on platform discovery; a newsroom could follow either in part, so both can stand."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;

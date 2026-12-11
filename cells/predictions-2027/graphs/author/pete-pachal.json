@@ -387,14 +387,20 @@
     {
       "from": "publishers-will-start-seeing-bots-as-customers/piece",
       "to": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/piece",
-      "rel": "contradicts",
-      "note": "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them."
+      "rel": "complementary",
+      "note": "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them.",
+      "reason": "Pachal's bots as paying customers and Belton's jointly owned social network concern different channels; one publisher could do both.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:pete-pachal",
       "to": "person:danielle-c-belton",
-      "rel": "contradicts",
-      "note": "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them."
+      "rel": "complementary",
+      "note": "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them.",
+      "reason": "Pachal's bots as paying customers and Belton's jointly owned social network concern different channels; one publisher could do both.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "stronger-together-with-a-people-first-internet/piece",
@@ -404,14 +410,20 @@
     {
       "from": "stronger-together-with-a-people-first-internet/piece",
       "to": "publishers-will-start-seeing-bots-as-customers/piece",
-      "rel": "contradicts",
-      "note": "Pachal recommends blocking bots where needed while negotiating; Meehan argues defensive paywalls and blocking shrink the open web."
+      "rel": "tension",
+      "note": "Pachal recommends blocking bots where needed while negotiating; Meehan argues defensive paywalls and blocking shrink the open web.",
+      "reason": "Pachal advises blocking bots while negotiating; Meehan says blocking shrinks the open web; both ask AI firms to pay, through different means.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:bernadette-meehan",
       "to": "person:pete-pachal",
-      "rel": "contradicts",
-      "note": "Pachal recommends blocking bots where needed while negotiating; Meehan argues defensive paywalls and blocking shrink the open web."
+      "rel": "tension",
+      "note": "Pachal recommends blocking bots where needed while negotiating; Meehan argues defensive paywalls and blocking shrink the open web.",
+      "reason": "Pachal advises blocking bots while negotiating; Meehan says blocking shrinks the open web; both ask AI firms to pay, through different means.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "another-ai-future-is-possible/piece",

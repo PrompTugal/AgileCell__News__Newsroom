@@ -50,7 +50,7 @@ Charlie Beckett of JournalismAI at the LSE calls the adopt-or-reject debate the 
 
 - **When.** Havens and Kwong say 2027; Klein says not by 2027, and perhaps never without a push.
 - **Inside or outside the layer.** Reißmann says get in; pieces in Sceptics and going offline say go around it.
-- **Serve or provoke.** Trielli against Matthew Pressman, in The contradictions.
+- **Serve or provoke.** Trielli against Matthew Pressman, in The disagreements.
 
 From the stated roles, neutrally: Dow Jones gains from an agent channel built on its products; Klein's Envoy from newsroom agents; JournalismAI from wider adoption. None is evident for Trielli.
 

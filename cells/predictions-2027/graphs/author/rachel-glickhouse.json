@@ -404,14 +404,20 @@
     {
       "from": "reality-bites/piece",
       "to": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
-      "rel": "contradicts",
-      "note": "Reißmann urges publishers to get into the AI layer where users now are; Glickhouse expects newsrooms to reach audiences by bypassing the web altogether."
+      "rel": "tension",
+      "note": "Reißmann urges publishers to get into the AI layer where users now are; Glickhouse expects newsrooms to reach audiences by bypassing the web altogether.",
+      "reason": "Reißmann's own record offers two routes, the AI layer or what AI does poorly; Glickhouse takes the second, so the two are rival strategies, not opposite facts.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:ole-reimann",
       "to": "person:rachel-glickhouse",
-      "rel": "contradicts",
-      "note": "Reißmann urges publishers to get into the AI layer where users now are; Glickhouse expects newsrooms to reach audiences by bypassing the web altogether."
+      "rel": "tension",
+      "note": "Reißmann urges publishers to get into the AI layer where users now are; Glickhouse expects newsrooms to reach audiences by bypassing the web altogether.",
+      "reason": "Reißmann's own record offers two routes, the AI layer or what AI does poorly; Glickhouse takes the second, so the two are rival strategies, not opposite facts.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "to-survive-ai-newsrooms-build-community-offline/piece",

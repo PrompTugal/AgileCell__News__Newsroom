@@ -69,7 +69,7 @@ def build_bundle(cell, max_bytes):
     corpus = load(os.path.join(cell, "corpus", "corpus.json")) or {"records": []}
     analysis = {}
     for key, names in (("evidence", ["evidence.json", "evidence_strength.json", "evidence-strength.json"]),
-                       ("contradictions", ["contradictions.json"]), ("themes", ["themes.json"])):
+                       ("disagreements", ["disagreements.json"]), ("themes", ["themes.json"])):
         for n in names:
             d = load(os.path.join(cell, "analysis", n))
             if d is not None:

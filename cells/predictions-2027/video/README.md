@@ -47,3 +47,19 @@ that the total runs 60 to 120 seconds.
   external review round 1 it should read "none of the 103 records proposes"; change it at the next rebuild.
 - The contradictions captions present the pairs as found; calling a pair a contradiction is the analyst's
   call, and some pairs could both come true.
+
+## Captions to change at the next rebuild (external review round 1, part 2)
+
+The video is not rebuilt now. These captions in `explainer.srt` (and `storyboard.json`) no longer match
+the analysis:
+
+- Cue 12, "9 contradictions: pieces that say the opposite of each other.": the nine groups are now
+  disagreements with a type: "9 disagreements: 1 incompatible, 5 tensions, 3 complementary." Eight of
+  the nine do not say the opposite of each other.
+- Cues 13 and 14, "The contradictions, 2 of 4." and "3 of 4.": "The disagreements, 2 of 4." and so on;
+  the frames come from `visuals/charts/disagreements.svg` (was `contradictions.svg`), now coloured by type.
+- Cues 16 to 19 (the two pairs shown, where audiences are and nonprofit or for-profit): both are tensions,
+  not opposites; the cue before them should say so ("Two of the tensions").
+- The segment labels "Contradiction: ..." in `storyboard.json` become "Disagreement (tension): ...".
+- `tools/make_video.py` still reads `analysis/contradictions.json`; at the rebuild it must read
+  `analysis/disagreements.json` (key `disagreements`, each with `type` and `reason`).

@@ -317,14 +317,20 @@
     {
       "from": "creator-journalism-will-become-just-journalism/piece",
       "to": "artisanal-organic-all-natural-news/piece",
-      "rel": "contradicts",
-      "note": "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces."
+      "rel": "complementary",
+      "note": "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces.",
+      "reason": "Toff calls meeting people where they are not enough and uses social channels as showcases for owned spaces, so Mayer's reach can feed Toff's destination.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:joy-mayer",
       "to": "person:benjamin-toff",
-      "rel": "contradicts",
-      "note": "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces."
+      "rel": "complementary",
+      "note": "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces.",
+      "reason": "Toff calls meeting people where they are not enough and uses social channels as showcases for owned spaces, so Mayer's reach can feed Toff's destination.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",

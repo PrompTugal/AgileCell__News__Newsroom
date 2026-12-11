@@ -1,6 +1,6 @@
 ---
 title: Nieman Lab's 2027 predictions, mapped
-teaser: 103 predictions for journalism in 2027, mapped: seven themes, nine contradictions, the evidence behind each, and a public vault with every graph.
+teaser: 103 predictions for journalism in 2027, mapped: seven themes, nine disagreements, the evidence behind each, and a public vault with every graph.
 status: draft
 cell: cl-1.newsroom.predictions-2027
 date: 2026-12-11
@@ -12,12 +12,12 @@ date: 2026-12-11
 
 **[Our view: every part is on the table, none of the 103 records joins them at the source](our-view.md).** Every part of a different answer is in the 103 pieces: vaults, licensing, consent, payment. None of the 103 records puts the data with its source. That is our bet, and we state our stake in it. The evidence behind it is in [our-view-notes.md](our-view-notes.md).
 
-***Abstract:** Nieman Lab's Predictions for Journalism 2027 had 103 short pieces on 11 December 2026, with more due by 17 December. We worked from an extract of each page made by the lead, not from the full pages, kept a record of each (thesis, figures with their sources, organisations named, one short quote), built a semantic graph per piece, per author and for the whole collection, and sorted them into seven themes. Then we looked for where they agree, where they contradict each other, which rest on data, who gains if they come true, and what none of the 103 records say. This page is the way in. Every theme has its own article, and everything we made is in a public, beta vault you can open.*
+***Abstract:** Nieman Lab's Predictions for Journalism 2027 had 103 short pieces on 11 December 2026, with more due by 17 December. We worked from an extract of each page made by the lead, not from the full pages, kept a record of each (thesis, figures with their sources, organisations named, one short quote), built a semantic graph per piece, per author and for the whole collection, and sorted them into seven themes. Then we looked for where they agree, where they disagree, which rest on data, who gains if they come true, and what none of the 103 records say. This page is the way in. Every theme has its own article, and everything we made is in a public, beta vault you can open.*
 
 ## In short
 
 - **103 pieces, seven themes.** Business models leads with 36 pieces; provenance and trust has 22; builders and sceptics 15 each.
-- **Nine contradictions,** from meeting audiences where they are against bringing them home, to video podcasts against listening.
+- **Nine disagreements,** from meeting audiences where they are against bringing them home, to video podcasts against listening; one is a forecast 2027 can settle, the other eight can coexist.
 - **Thin evidence.** Seven pieces rest on data; 41 are mixed; 55 are anecdote or opinion.
 - **Sixteen checkable predictions** to score in December 2027.
 - **A gap:** none of the 103 records proposes that sources own their data and license it themselves.
@@ -37,9 +37,9 @@ date: 2026-12-11
 
 A piece can sit in two themes, so the counts add to more than 103.
 
-## The contradictions
+## The disagreements
 
-Set side by side, our records disagree in nine places, by the analyst's call. Four are the ones the brief asked us to test; five came out of the records. [The contradictions](the-contradictions.md) sets out each pair, with both sides linked. In short: where audiences are; AI at scale against retreat; platforms paying against blocking and building our own; credentialing creators against nobody should; agents in 2027 or not; person or process; serve or provoke; nonprofit or for-profit; video or listening. Calling a pair a contradiction is the analyst's judgement, and some pairs could both come true: Pete Pachal's bots as customers and Danielle C. Belton's owned networks sit on opposite sides, yet one publisher could do both.
+Set side by side, our records disagree in nine places, by the analyst's call. Four are the ones the brief asked us to test; five came out of the records. [The disagreements](the-contradictions.md) sets out each pair, with both sides linked. In short: where audiences are; AI at scale against retreat; platforms paying against blocking and building our own; credentialing creators against nobody should; agents in 2027 or not; person or process; serve or provoke; nonprofit or for-profit; video or listening. Each has a type, the analyst's judgement from the records: one is incompatible (agents in 2027 or not, which December 2027 can decide), five are tensions that can coexist, and three are complementary approaches that can help each other, such as Pete Pachal's bots as customers and Danielle C. Belton's owned networks: one publisher could do both.
 
 ## How strong is the evidence
 
@@ -64,16 +64,17 @@ This page uses only our own counts, from `analysis/` and `graphs/` on 11 Decembe
 - pieces: 103, from the Nieman Lab collection page and the lead's extracts;
 - theme counts: 8, 11, 15, 22, 15, 36 and 20, from `analysis/themes.json`;
 - evidence strength: data 7, mixed 41, anecdote 23, opinion 32, from `analysis/evidence.json`;
-- relations between pieces: 110 (24 contradicts, 65 supports, 21 extends), from `analysis/relations.json`;
+- relations between pieces: 110 (65 supports, 21 extends, 24 disagreements: 1 incompatible, 17 tension, 6 complementary), from `analysis/relations.json`;
+- disagreements: 9 (1 incompatible, 5 tension, 3 complementary), from `analysis/disagreements.json`;
 - stakes: 23 none evident, from `analysis/stakes.json`;
 - checkable predictions: 16, from `analysis/checkable.json`;
-- graphs: 103 per piece, 103 per author, one corpus graph; 14,451 triples in `graphs/all.ttl`.
+- graphs: 103 per piece, 103 per author, one corpus graph; 14,623 triples in `graphs/all.ttl`.
 
 These are counts of our records, not of the Nieman Lab pages. Figures from the pieces themselves, each with its source, are in the theme articles.
 
 ## Infographics and graph
 
-- Charts: [pieces per theme](../visuals/charts/themes.svg), [evidence strength](../visuals/charts/evidence.svg), [the contradictions map](../visuals/charts/contradictions.svg), [organisations named](../visuals/charts/organisations.svg).
+- Charts: [pieces per theme](../visuals/charts/themes.svg), [evidence strength](../visuals/charts/evidence.svg), [the disagreements map](../visuals/charts/disagreements.svg), [organisations named](../visuals/charts/organisations.svg).
 - Infographics, one per piece (being generated in phase 4): `visuals/infographics/<slug>.png`.
 - Graphs: the corpus graph [graphs/corpus.json](../graphs/corpus.json), and one per piece in `graphs/prediction/<slug>.json`.
 
@@ -81,7 +82,7 @@ These are counts of our records, not of the Nieman Lab pages. Figures from the p
 
 - **The summaries come from extracts of each page, made by the lead,** not from reading the full pages. Agents paraphrased them into our records. Quotes are as extracted.
 - **The fact-check is the cell's own assessment:** an agent checking our records against the lead's extracts, not an independent review and not a check against the pages. Where it asks for page confirmation, the articles say "as cited by" and link the piece.
-- **The themes, ratings, stakes and contradictions are the analyst's judgement.** Nieman Lab and the authors did not take part, and nothing here speaks for them.
+- **The themes, ratings, stakes and disagreements, with their types, are the analyst's judgement.** Nieman Lab and the authors did not take part, and nothing here speaks for them.
 - **The collection is still growing;** pieces published after 11 December are not in this map yet.
 - **The services named here are beta,** ours included: the vault, sgit and SG/Send.
 

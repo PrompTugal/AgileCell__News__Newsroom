@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#piece> a pred:Piece ;
     rdfs:label "AI isn't just a tool. It's a team sport."@en ;
@@ -125,8 +126,6 @@
 <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> a pred:Piece ;
     rdfs:label "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/charlie-beckett> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece>,
-        <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim>,
         <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim-1>,
@@ -137,14 +136,25 @@
         <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#prediction-2>,
         <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#recommendation-2> ;
-    pred:summary "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI. Quote: \"The real battle is not to keep the AI tech out of newsrooms.\""@en .
+    pred:summary "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI. Quote: \"The real battle is not to keep the AI tech out of newsrooms.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece>,
+        <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> .
 
 <https://promptugal.news/id/pred/person/charlie-beckett> a pred:Person ;
     rdfs:label "Charlie Beckett"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/james-salanga>,
-        <https://promptugal.news/id/pred/person/melanie-c-green> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/james-salanga>,
+        <https://promptugal.news/id/pred/person/melanie-c-green> .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/james-salanga> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/charlie-beckett> ;
+    pred:note "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Beckett expects AI everywhere in newsrooms and Salanga expects it to stop being treated as the solution; AI can be in use without being the solution."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/charlie-beckett> ;
@@ -157,12 +167,6 @@
     rdf:predicate pred:supports ;
     rdf:subject <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#piece> ;
     pred:note "Both expect AI to reshape news structures in 2027 and urge newsrooms to explore new uses rather than resist."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/james-salanga> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/charlie-beckett> ;
-    pred:note "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/charlie-beckett> ;
@@ -183,12 +187,6 @@
     pred:note "Both expect AI to reshape news structures in 2027 and urge newsrooms to explore new uses rather than resist."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/melanie-c-green> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/charlie-beckett> ;
-    pred:note "Beckett sees AI ubiquity as the frame for 2027; Green expects a lasting public backlash against AI content and demand for human, community journalism."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#piece> ;
@@ -196,13 +194,28 @@
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> ;
-    rdf:predicate pred:contradicts ;
+    rdf:predicate pred:tension ;
     rdf:subject <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> ;
-    pred:note "Beckett sees AI ubiquity as the frame for 2027; Green expects a lasting public backlash against AI content and demand for human, community journalism."@en .
+    pred:note "Beckett sees AI ubiquity as the frame for 2027; Green expects a lasting public backlash against AI content and demand for human, community journalism."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Beckett's ubiquitous AI and Green's lasting backlash against AI content can both happen; Beckett also wants AI to serve human journalism."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/melanie-c-green> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/charlie-beckett> ;
+    pred:note "Beckett sees AI ubiquity as the frame for 2027; Green expects a lasting public backlash against AI content and demand for human, community journalism."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Beckett's ubiquitous AI and Green's lasting backlash against AI content can both happen; Beckett also wants AI to serve human journalism."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece> ;
-    rdf:predicate pred:contradicts ;
+    rdf:predicate pred:tension ;
     rdf:subject <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> ;
-    pred:note "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution."@en .
+    pred:note "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Beckett expects AI everywhere in newsrooms and Salanga expects it to stop being treated as the solution; AI can be in use without being the solution."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 

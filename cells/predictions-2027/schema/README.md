@@ -22,7 +22,18 @@ Added for the corpus graph:
 
 ## Edge types
 
-From the brief: `supports`, `cites`, `contradicts`, `extends`, `depends-on`, `answers`, `example-of`.
+From the brief: `supports`, `cites`, `extends`, `depends-on`, `answers`, `example-of`, and `contradicts`,
+which was split into three on 11 December 2026 (external review round 1, part 2; vocabulary 1.1.0):
+
+- `incompatible`: both cannot be true. As forecasts, events can decide between them.
+- `tension`: they pull in different directions (what they expect or recommend) but can coexist.
+- `complementary`: different approaches that can coexist and even help each other.
+
+The three join the same pairs of kinds `contradicts` did. A between-piece edge of one of these types
+carries the analyst's one-line `reason`. `contradicts` stays in `vocabulary.json` under
+`retired_edge_types` and in `vocabulary.ttl` as `owl:deprecated` with `dcterms:isReplacedBy` the three new
+properties; no graph uses it. Each of the 24 re-labelled edges keeps its history: `"was": "contradicts"`
+and `"relabelled": "2026-12-11"` in JSON, `pred:previousLabel` and `pred:relabelledOn` in RDF.
 
 Three additions, each because no edge type from the brief says it without misstating it:
 
@@ -51,14 +62,16 @@ Every graph (per piece, per author, corpus) has one shape, checked by `graph.sch
   "source_url": "article URL, or the collection page",
   "built_from": "unverified-digest | read | fact-checked",
   "nodes": [{"id": "…", "label": "…", "kind": "…", "summary": "…"}],
-  "edges": [{"from": "…", "to": "…", "rel": "…", "note": "optional"}]
+  "edges": [{"from": "…", "to": "…", "rel": "…", "note": "optional", "reason": "optional",
+             "was": "optional, earlier type", "relabelled": "optional, date"}]
 }
 ```
 
 - `built_from` is the record's verification status. For author and corpus graphs it is the weakest status
   among the records used, so a consumer can label any graph that rests on unverified records.
-- `note` carries free text on an edge, such as why two pieces disagree (from `analysis/relations.json`),
-  or what a piece says about a shared organisation.
+- `note` carries free text on an edge, such as what each of two pieces says (from `analysis/relations.json`),
+  or what a piece says about a shared organisation. `reason` says why a disagreement edge has its type;
+  `was` and `relabelled` record a change of type.
 - Node ids are deterministic:
   - in a prediction graph: `piece`, `claim` (the thesis), `prediction-N`, `evidence-N`,
     `recommendation-N` (numbered in record order), `org-<key>`, `prod-<key>`;
@@ -85,8 +98,8 @@ Every graph (per piece, per author, corpus) has one shape, checked by `graph.sch
   an author's own organisation counts only when the piece names it), and the between-piece edges from
   `analysis/relations.json`.
 
-`analysis/relations.json` is optional: `[{"from_slug", "to_slug", "rel": "supports|contradicts|extends",
-"why"}]`. A relation naming a piece with no record is skipped with a warning, or refused with `--strict`.
+`analysis/relations.json` is optional: `[{"from_slug", "to_slug", "rel":
+"supports|extends|incompatible|tension|complementary", "why", "reason"?, "was"?, "relabelled"?}]`. A relation naming a piece with no record is skipped with a warning, or refused with `--strict`.
 
 ## RDF
 
@@ -109,8 +122,9 @@ author with two pieces, or a theme across many, is one resource when graphs are 
 node in a prediction graph also has `rdfs:seeAlso` to its shared `org/<key>` IRI.
 
 Each node gets `rdf:type pred:<Class>`, `rdfs:label`, `pred:summary` and `pred:kind`; each edge is a
-`pred:<rel>` triple. Annotation properties: `pred:summary`, `pred:kind`, `pred:note` (on an
-`rdf:Statement` that restates an edge with a note) and `pred:built-from` (on piece nodes). Classes and
+`pred:<rel>` triple. Annotation properties: `pred:summary`, `pred:kind`, `pred:note`, `pred:reason`,
+`pred:previousLabel` and `pred:relabelledOn` (each on an `rdf:Statement` that restates an edge) and
+`pred:built-from` (on piece nodes). Classes and
 properties point to schema.org and PROV with `rdfs:seeAlso` only; no external ontology is imported.
 
 ## SPARQL
@@ -124,6 +138,8 @@ python3 tools/run_sparql.py            # all queries, or name some
 ```
 
 - `shared-organisations.rq`: organisations named by more than one piece;
-- `contradictions.rq`: every contradicts edge between pieces, with both authors and the reason;
+- `disagreements.rq` (until 11 December 2026 `contradictions.rq`): every incompatible, tension or
+  complementary edge between pieces, with both authors, the reason, the earlier label and the note;
+  24 rows (1 incompatible, 17 tension, 6 complementary), as the old query gave 24 contradicts rows;
 - `evidence-per-theme.rq`: evidence nodes per theme, and how many are illustrative;
 - `checkable-predictions.rq`: predictions marked checkable, with author and record status.

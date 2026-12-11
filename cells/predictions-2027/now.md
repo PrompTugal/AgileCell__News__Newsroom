@@ -4,13 +4,19 @@ Updated 2026-12-11, about 21:05 UTC. Title: 🟢 ▶️ 📰 cl-1.newsroom.predi
 
 ## Done (all seven phases)
 1. Corpus: 103 records from the lead's per-page extracts; fact-check 0 high (`factcheck/report.md`).
-2. Graphs: 103 per prediction, 103 per author, one corpus graph; JSON and Turtle (14,451 triples); SPARQL.
-3. Analysis: themes, 110 relations, 9 contradictions, evidence strength, stakes, 16 checkable predictions, gaps.
+2. Graphs: 103 per prediction, 103 per author, one corpus graph; JSON and Turtle (14,623 triples); SPARQL.
+3. Analysis: themes, 110 relations, 9 disagreements (1 incompatible, 5 tension, 3 complementary), evidence strength, stakes, 16 checkable predictions, gaps.
 4. Visuals: 103 infographics (107 image calls, about 4.25 USD), four corpus charts.
 5. Vault `wh0vdu7y` (read key in `cell.json`): app, data, RDF, analysis, visuals, articles, video.
    Write key sealed and signed to cl-1.maestro.
-6. Articles: hub, seven themes, the contradictions, Our view (by the lead), evidence pack.
+6. Articles: hub, seven themes, the disagreements, Our view (by the lead), evidence pack.
 7. Video: `video/explainer.mp4`, 102 s, captions burned in, no voice.
+
+## External review round 1, part 2 (in progress, 11 Dec)
+- Task 1 done: relations ontology, `contradicts` split into incompatible, tension, complementary; 24 edges and
+  nine groups re-adjudicated from the records (1/17/6 edges; 1/5/3 groups); `analysis/disagreements.json`;
+  chart `disagreements.svg`; vault app reads the new file. Video not rebuilt (captions to change in `video/README.md`).
+- Next: evidence_type rename; checkable criteria frozen; vault `build/`; vault `reviews/`.
 
 ## Next
 - Media moved to the vault only (Dinis, 21:58 UTC): infographics, video, frames and PrompTugal images untracked from Git; `tools/fetch_media.py` restores them with the public read key.

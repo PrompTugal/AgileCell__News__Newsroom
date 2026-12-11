@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#evidence-1> a pred:Evidence ;
     rdfs:label "as little as a few percent"@en ;
@@ -139,7 +140,7 @@
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> a pred:Piece ;
     rdfs:label "Now we will all build"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/burt-herman> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
+    pred:complementary <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
     pred:kind "piece" ;
     pred:summary "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight. Quote: \"Coding agents are generally good at helping people think of potential edge cases\""@en .
 
@@ -158,7 +159,7 @@
 
 <https://promptugal.news/id/pred/person/burt-herman> a pred:Person ;
     rdfs:label "Burt Herman"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/stale-grut> ;
+    pred:complementary <https://promptugal.news/id/pred/person/stale-grut> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
@@ -261,12 +262,6 @@
     pred:note "Both argue publishers should control their own core assets rather than repeat platform-era dependence."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
-    pred:note "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/stale-grut> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/james-salanga> ;
@@ -291,14 +286,26 @@
     pred:note "Both argue publishers should control their own core assets rather than repeat platform-era dependence."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/stale-grut> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/burt-herman> ;
-    pred:note "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."@en .
+    rdf:object <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
+    pred:note "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Grut's answer to the subsidy is open models run in house and shared tools; that keeps Herman's cheap building going on the newsroom's own terms."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece> ;
     pred:note "Both question newsroom dependence on AI companies' grants, credits and deals and ask for transparency or independence."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/stale-grut> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://promptugal.news/id/pred/person/burt-herman> ;
+    pred:note "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Grut's answer to the subsidy is open models run in house and shared tools; that keeps Herman's cheap building going on the newsroom's own terms."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 

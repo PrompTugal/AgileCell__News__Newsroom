@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#evidence-1> a pred:Evidence ;
     rdfs:label "four hours to about 30 minutes"@en ;
@@ -163,7 +164,7 @@
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> a pred:Piece ;
     rdfs:label "Now we will all build"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/burt-herman> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
+    pred:complementary <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim>,
         <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-1>,
@@ -180,7 +181,7 @@
 
 <https://promptugal.news/id/pred/person/burt-herman> a pred:Person ;
     rdfs:label "Burt Herman"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/stale-grut> ;
+    pred:complementary <https://promptugal.news/id/pred/person/stale-grut> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
@@ -221,12 +222,6 @@
     pred:note "Tordecilla extends Herman's builders to independent builder-journalists outside newsrooms."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
-    pred:note "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/burt-herman> ;
     rdf:predicate pred:extends ;
     rdf:subject <https://promptugal.news/id/pred/person/jaemark-tordecilla> ;
@@ -245,14 +240,26 @@
     pred:note "Both argue individuals given room to build will drive news innovation."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/stale-grut> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/burt-herman> ;
-    pred:note "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."@en .
+    rdf:object <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
+    pred:note "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Grut's answer to the subsidy is open models run in house and shared tools; that keeps Herman's cheap building going on the newsroom's own terms."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
     rdf:predicate pred:extends ;
     rdf:subject <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#piece> ;
     pred:note "Branch adds a business model to Herman's builders: licensing tools to peer newsrooms."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/stale-grut> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://promptugal.news/id/pred/person/burt-herman> ;
+    pred:note "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Grut's answer to the subsidy is open models run in house and shared tools; that keeps Herman's cheap building going on the newsroom's own terms."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 

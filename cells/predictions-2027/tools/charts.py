@@ -5,10 +5,12 @@ Reads corpus/corpus.json and, when present, analysis/*.json, and writes to visua
   themes.svg          pieces per theme (one series, one axis)
   evidence.svg        evidence strength by theme (stacked, ordinal blue ramp)
   organisations.svg   organisations named by two or more pieces
-  contradictions.svg  who says the opposite of whom (two sides per row)
+  disagreements.svg   the nine disagreements, two sides per row, coloured by type (incompatible,
+                      tension, complementary); until 2026-12-11 contradictions.svg
 Each chart carries its own light and dark colours (prefers-color-scheme). Charts whose inputs are
 missing are skipped with a note. Palette: the dataviz reference palette, checked with the validator
-(slots 1 and 2 for the two sides, ordinal ramp 250/500/700 light and 200/400/600 dark).
+(slots 1 to 3 for the three disagreement types, which validate all-pairs; ordinal ramp 250/500/700
+light and 200/400/600 dark).
 
 Usage: python3 tools/charts.py [--cell DIR] [--out DIR]
 """
@@ -33,13 +35,14 @@ STRENGTHS = [("data", "Rests on data"), ("mixed", "Data and anecdote"), ("anecdo
 FONT = 'system-ui, -apple-system, "Segoe UI", sans-serif'
 # Light and dark roles. Ordinal ramp: data darkest in light mode, lightest in dark mode.
 STYLE = """
-.pc{--ink:#191919;--ink2:#666666;--grid:#e7e7e7;--base:#c2c2c2;--surf:#ffffff;--s1:#257de0;--s2:#f47230;
+.pc{--ink:#191919;--ink2:#666666;--grid:#e7e7e7;--base:#c2c2c2;--surf:#ffffff;--s1:#257de0;--s2:#f47230;--s3:#00b894;
 --o-data:#0e3d7e;--o-mixed:#2370cd;--o-anecdote:#84b9f3;--o-opinion:#c9ced6;font-family:%s}
 @media (prefers-color-scheme: dark){.pc{--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--base:#474747;--surf:#191919;
---s1:#338ced;--s2:#e76624;--o-data:#9dc8f7;--o-mixed:#338ced;--o-anecdote:#1757ac;--o-opinion:#5b6472}}
+--s1:#338ced;--s2:#e76624;--s3:#00a888;--o-data:#9dc8f7;--o-mixed:#338ced;--o-anecdote:#1757ac;--o-opinion:#5b6472}}
 .pc .bg{fill:var(--surf)}.pc .t{fill:var(--ink)}.pc .t2{fill:var(--ink2)}.pc .grid{stroke:var(--grid)}
 .pc .base{stroke:var(--base)}.pc .bar{fill:var(--s1)}.pc .sa{fill:var(--s1)}.pc .sb{fill:var(--s2)}
-.pc .la{stroke:var(--s1)}.pc .lb{stroke:var(--s2)}.pc .o-data{fill:var(--o-data)}.pc .o-mixed{fill:var(--o-mixed)}
+.pc .sc{fill:var(--s3)}
+.pc .la{stroke:var(--s1)}.pc .lb{stroke:var(--s2)}.pc .lc{stroke:var(--s3)}.pc .o-data{fill:var(--o-data)}.pc .o-mixed{fill:var(--o-mixed)}
 .pc .o-anecdote{fill:var(--o-anecdote)}.pc .o-opinion{fill:var(--o-opinion)}.pc .gap{stroke:var(--surf)}
 """ % FONT.replace('"', "&quot;")
 
@@ -112,11 +115,17 @@ def side_slugs(side):
     return out
 
 
-def load_contradictions(analysis_dir):
-    d = load(os.path.join(analysis_dir, "contradictions.json"))
+# Disagreement types, in categorical slot order (tension 1, incompatible 2, complementary 3).
+TYPES = [("tension", "a", "Tension: can coexist"), ("incompatible", "b", "Incompatible: both cannot be true"),
+         ("complementary", "c", "Complementary: can help each other")]
+TYPE_CLS = {t: c for t, c, _ in TYPES}
+
+
+def load_disagreements(analysis_dir):
+    d = load(os.path.join(analysis_dir, "disagreements.json"))
     if d is None:
         return []
-    rows = first(d, "contradictions", "items", "pairs") if isinstance(d, dict) else d
+    rows = first(d, "disagreements", "items", "pairs") if isinstance(d, dict) else d
     out = []
     for i, c in enumerate(rows or []):
         if not isinstance(c, dict):
@@ -129,9 +138,9 @@ def load_contradictions(analysis_dir):
         if a is None or b is None:
             continue
         pos = lambda s: (first(s, "position", "claim", "label", "says", "summary") if isinstance(s, dict) else None) or ""
-        out.append({"id": c.get("id") or "c%d" % i,
-                    "title": first(c, "title", "label", "topic", "name") or "Contradiction %d" % (i + 1),
-                    "why": first(c, "why", "explanation", "summary", "note") or "",
+        out.append({"id": c.get("id") or "c%d" % i, "type": c.get("type") or "tension",
+                    "title": first(c, "title", "label", "topic", "name") or "Disagreement %d" % (i + 1),
+                    "why": first(c, "why", "explanation", "summary", "note") or "", "reason": c.get("reason") or "",
                     "a": {"position": pos(a), "slugs": side_slugs(a)},
                     "b": {"position": pos(b), "slugs": side_slugs(b)}})
     return out
@@ -274,7 +283,7 @@ def chart_evidence(records, ev):
     return svg_doc(W, H, "Evidence strength by theme", "Pieces in each theme by what their case rests on, as rated in the analysis.", "".join(body))
 
 
-def chart_contradictions(records, cons):
+def chart_disagreements(records, cons):
     if not cons:
         return None
     by_slug = {r.get("slug"): r for r in records}
@@ -290,14 +299,18 @@ def chart_contradictions(records, cons):
         h = 58 + 20 * n
         body.append('<line class="grid" x1="24" x2="%d" y1="%d" y2="%d"/>' % (W - 24, y, y))
         # Title on its own line, the two positions on the line below, each kept to its half.
+        cls = TYPE_CLS.get(c["type"], "a")
         body.append('<text class="t" x="%.1f" y="%d" font-size="13" font-weight="600" text-anchor="middle">%s</text>'
-                    % (cx, y + 20, escape(clip_words(c["title"], 80))))
+                    % (cx, y + 20, escape(clip_words(c["title"], 72))))
+        body.append('<g><title>%s</title><rect class="s%s" x="24" y="%d" width="10" height="10" rx="2"/>'
+                    '<text class="t2" x="38" y="%d" font-size="11">%s</text></g>'
+                    % (escape(c.get("reason") or c["type"]), cls, y + 11, y + 20, escape(c["type"])))
         body.append('<text class="t2" x="24" y="%d" font-size="11"><title>%s</title>%s</text>'
                     % (y + 38, escape(c["a"]["position"]), escape(clip_words(c["a"]["position"], 50))))
         body.append('<text class="t2" x="%d" y="%d" font-size="11" text-anchor="end"><title>%s</title>%s</text>'
                     % (W - 24, y + 38, escape(c["b"]["position"]), escape(clip_words(c["b"]["position"], 50))))
         my = y + 44 + 10 * n
-        for side, names, cls, x_text, x_dot, anchor in (("a", a, "a", 40, 200, "start"), ("b", b, "b", W - 40, W - 200, "end")):
+        for side, names, x_text, x_dot, anchor in (("a", a, 40, 200, "start"), ("b", b, W - 40, W - 200, "end")):
             for i, nm in enumerate(names):
                 yy = y + 58 + 20 * i
                 body.append('<path class="l%s" d="M%d,%d C%.1f,%d %.1f,%.1f %.1f,%.1f" fill="none" stroke-width="2" opacity=".55"/>'
@@ -309,9 +322,12 @@ def chart_contradictions(records, cons):
         body.append('<text class="t2" x="%.1f" y="%.1f" font-size="12" text-anchor="middle">vs</text>' % (cx, my + 4))
         y += h + 8
     H = y + 40
-    body.append('<circle class="sa" cx="30" cy="%d" r="5"/><text class="t2" x="40" y="%d" font-size="12">One side</text>' % (H - 24, H - 20))
-    body.append('<circle class="sb" cx="130" cy="%d" r="5"/><text class="t2" x="140" y="%d" font-size="12">The other side</text>' % (H - 24, H - 20))
-    return svg_doc(W, H, "The contradictions", "Who says the opposite of whom; authors as named on Nieman Lab.", "".join(body))
+    lx = 24
+    for t, cls, lab in TYPES:
+        body.append('<circle class="s%s" cx="%d" cy="%d" r="5"/><text class="t2" x="%d" y="%d" font-size="12">%s</text>'
+                    % (cls, lx + 6, H - 24, lx + 16, H - 20, escape(lab)))
+        lx += 16 + len(lab) * 6.4 + 22
+    return svg_doc(W, H, "The disagreements", "Where the pieces pull apart, coloured by type; authors as named on Nieman Lab.", "".join(body))
 
 
 def main(argv=None):
@@ -331,7 +347,7 @@ def main(argv=None):
         "themes.svg": chart_themes(records),
         "organisations.svg": chart_organisations(records),
         "evidence.svg": chart_evidence(records, load_evidence(analysis)),
-        "contradictions.svg": chart_contradictions(records, load_contradictions(analysis)),
+        "disagreements.svg": chart_disagreements(records, load_disagreements(analysis)),
     }
     os.makedirs(out, exist_ok=True)
     for name, svg in charts.items():

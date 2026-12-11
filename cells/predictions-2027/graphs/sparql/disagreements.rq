@@ -1,0 +1,24 @@
+# Every disagreement edge between pieces (incompatible, tension or complementary), with both authors,
+# the reason for the type, the earlier label and the note. Expected: 24 rows (1 incompatible,
+# 17 tension, 6 complementary), each with previous label "contradicts" (re-labelled 2026-12-11).
+# Until 2026-12-11 this was contradictions.rq, over the single type pred:contradicts.
+PREFIX pred: <https://promptugal.news/ns/pred#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?type ?author ?piece ?other_author ?other_piece ?reason ?previous ?why
+WHERE {
+  VALUES (?p ?type) { (pred:incompatible "incompatible") (pred:tension "tension") (pred:complementary "complementary") }
+  ?a ?p ?b .
+  ?a a pred:Piece ; rdfs:label ?piece ; pred:authored-by ?pa .
+  ?b a pred:Piece ; rdfs:label ?other_piece ; pred:authored-by ?pb .
+  ?pa rdfs:label ?author .
+  ?pb rdfs:label ?other_author .
+  OPTIONAL {
+    ?st rdf:subject ?a ; rdf:predicate ?p ; rdf:object ?b .
+    OPTIONAL { ?st pred:reason ?reason }
+    OPTIONAL { ?st pred:previousLabel ?previous }
+    OPTIONAL { ?st pred:note ?why }
+  }
+}
+ORDER BY ?type ?author ?other_author

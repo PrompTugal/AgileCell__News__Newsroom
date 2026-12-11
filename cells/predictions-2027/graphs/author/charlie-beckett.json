@@ -242,14 +242,20 @@
     {
       "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
       "to": "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/piece",
-      "rel": "contradicts",
-      "note": "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution."
+      "rel": "tension",
+      "note": "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution.",
+      "reason": "Beckett expects AI everywhere in newsrooms and Salanga expects it to stop being treated as the solution; AI can be in use without being the solution.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:charlie-beckett",
       "to": "person:james-salanga",
-      "rel": "contradicts",
-      "note": "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution."
+      "rel": "tension",
+      "note": "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution.",
+      "reason": "Beckett expects AI everywhere in newsrooms and Salanga expects it to stop being treated as the solution; AI can be in use without being the solution.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "the-backlash-against-ai-slop-is-just-getting-started/piece",
@@ -259,14 +265,20 @@
     {
       "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
       "to": "the-backlash-against-ai-slop-is-just-getting-started/piece",
-      "rel": "contradicts",
-      "note": "Beckett sees AI ubiquity as the frame for 2027; Green expects a lasting public backlash against AI content and demand for human, community journalism."
+      "rel": "tension",
+      "note": "Beckett sees AI ubiquity as the frame for 2027; Green expects a lasting public backlash against AI content and demand for human, community journalism.",
+      "reason": "Beckett's ubiquitous AI and Green's lasting backlash against AI content can both happen; Beckett also wants AI to serve human journalism.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:charlie-beckett",
       "to": "person:melanie-c-green",
-      "rel": "contradicts",
-      "note": "Beckett sees AI ubiquity as the frame for 2027; Green expects a lasting public backlash against AI content and demand for human, community journalism."
+      "rel": "tension",
+      "note": "Beckett sees AI ubiquity as the frame for 2027; Green expects a lasting public backlash against AI content and demand for human, community journalism.",
+      "reason": "Beckett's ubiquitous AI and Green's lasting backlash against AI content can both happen; Beckett also wants AI to serve human journalism.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "ai-will-make-the-best-journalists-even-more-essential/piece",

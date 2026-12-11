@@ -35,8 +35,11 @@
         "properties": {
           "from": {"type": "string"},
           "to": {"type": "string"},
-          "rel": {"enum": ["supports", "cites", "contradicts", "extends", "depends-on", "answers", "example-of", "authored-by", "affiliated-with", "states"]},
-          "note": {"type": "string", "minLength": 1}
+          "rel": {"enum": ["supports", "cites", "incompatible", "tension", "complementary", "extends", "depends-on", "answers", "example-of", "authored-by", "affiliated-with", "states"]},
+          "note": {"type": "string", "minLength": 1},
+          "reason": {"type": "string", "minLength": 1, "description": "For incompatible, tension and complementary edges between pieces or authors: the analyst's one-line reason for the type."},
+          "was": {"enum": ["contradicts"], "description": "Provenance: the edge's earlier type, before it was re-labelled."},
+          "relabelled": {"type": "string", "format": "date", "description": "Provenance: the date the edge was re-labelled from 'was'."}
         }
       }
     }

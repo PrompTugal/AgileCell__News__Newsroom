@@ -42,7 +42,7 @@ The money side: [Ashley Woods Branch](https://www.niemanlab.org/2026/12/behold-a
 
 ## Where they disagree
 
-The builders rarely contradict each other inside this theme. The friction is outside it: Grut's subsidy trap against pieces that treat AI at scale as given, in [The contradictions](the-contradictions.md), and Kung's regional split against Borchardt's cooperation.
+The builders rarely disagree with each other inside this theme. The friction is outside it: Grut's subsidy trap against pieces that treat AI at scale as given, a tension in [The disagreements](the-contradictions.md), and Kung's regional split against Borchardt's cooperation.
 
 From the stated roles, neutrally: Hacks/Hackers gains from more journalist builders, Planet Detroit from tool licensing, Frontier Collective from open-model advice. None is evident for Grut beyond Fritt Ord's remit, nor for Lacey, Restivo or Belton.
 

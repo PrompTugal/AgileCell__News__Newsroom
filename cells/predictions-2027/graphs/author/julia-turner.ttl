@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#evidence-1> a pred:Evidence ;
     rdfs:label "$21 million"@en ;
@@ -92,9 +93,9 @@
 <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> a pred:Piece ;
     rdfs:label "We're going to tackle the proximity paradox"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/lance-knobel> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> ;
     pred:kind "piece" ;
-    pred:summary "A Cityside survey in Marin County found people overwhelmingly value local news yet find it harder to get information the closer to home it is, a pattern called the proximity paradox. Knobel argues local newsrooms, which will never return to past staffing levels, must be ruthlessly selective, exploit their physical closeness to communities and invest as much in audience development as in reporting. Quote: \"The closer to home, the tougher it is to find news and information.\""@en .
+    pred:summary "A Cityside survey in Marin County found people overwhelmingly value local news yet find it harder to get information the closer to home it is, a pattern called the proximity paradox. Knobel argues local newsrooms, which will never return to past staffing levels, must be ruthlessly selective, exploit their physical closeness to communities and invest as much in audience development as in reporting. Quote: \"The closer to home, the tougher it is to find news and information.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> .
 
 <https://promptugal.news/id/pred/person/amalie-nash> a pred:Person ;
     rdfs:label "Amalie Nash"@en ;
@@ -104,9 +105,9 @@
 
 <https://promptugal.news/id/pred/person/lance-knobel> a pred:Person ;
     rdfs:label "Lance Knobel"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/julia-turner> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/julia-turner> .
 
 <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#prediction-1> a pred:Prediction ;
     rdfs:label "More local outlets will experiment with for-profit and hybrid models in 2027 "@en ;
@@ -146,21 +147,27 @@
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/julia-turner> ;
-    rdf:predicate pred:contradicts ;
+    rdf:predicate pred:tension ;
     rdf:subject <https://promptugal.news/id/pred/person/lance-knobel> ;
-    pred:note "Knobel expects the nonprofit model to win for local news in the majority of places; Turner expects a for-profit and hybrid boom."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> ;
-    pred:note "Knobel expects the nonprofit model to win for local news in the majority of places; Turner expects a for-profit and hybrid boom."@en .
+    pred:note "Knobel expects the nonprofit model to win for local news in the majority of places; Turner expects a for-profit and hybrid boom."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Knobel's undated view that nonprofits win in the majority of places and Turner's forecast that more outlets will try for-profit models in 2027 can both be true."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/julia-turner> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/amalie-nash> ;
     pred:note "Both describe funders moving from grants to investment in local news."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> ;
+    pred:note "Knobel expects the nonprofit model to win for local news in the majority of places; Turner expects a for-profit and hybrid boom."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Knobel's undated view that nonprofits win in the majority of places and Turner's forecast that more outlets will try for-profit models in 2027 can both be true."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> ;

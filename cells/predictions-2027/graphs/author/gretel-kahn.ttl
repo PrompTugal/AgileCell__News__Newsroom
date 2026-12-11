@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#piece> a pred:Piece ;
     rdfs:label "AI detectors become must-have software for anyone working in journalism"@en ;
@@ -115,7 +116,7 @@
 <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> a pred:Piece ;
     rdfs:label "Journalists will have to prove they're human"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/gretel-kahn> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
+    pred:complementary <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
     pred:kind "piece" ;
     pred:states <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim>,
         <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim-1>,
@@ -133,7 +134,7 @@
 
 <https://promptugal.news/id/pred/person/gretel-kahn> a pred:Person ;
     rdfs:label "Gretel Kahn"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/rachel-lobdell> ;
+    pred:complementary <https://promptugal.news/id/pred/person/rachel-lobdell> ;
     pred:kind "person" ;
     pred:summary "Author of the piece."@en .
 
@@ -148,6 +149,15 @@
         <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#prediction-3> .
 
 [] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/rachel-lobdell> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://promptugal.news/id/pred/person/gretel-kahn> ;
+    pred:note "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Showing the journalist and showing the process can go together: Sweeney's record recommends both introducing journalists and showing the fact-checking process."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
+
+[] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/gretel-kahn> ;
     rdf:predicate pred:extends ;
     rdf:subject <https://promptugal.news/id/pred/person/sam-mintz> ;
@@ -160,22 +170,19 @@
     pred:note "Both expect newsrooms to let journalists show who they are as AI content spreads."@en .
 
 [] a rdf:Statement ;
-    rdf:object <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> ;
-    pred:note "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/rachel-lobdell> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/gretel-kahn> ;
-    pred:note "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller."@en .
-
-[] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#piece> ;
     pred:note "Both expect newsrooms to let journalists show who they are as AI content spreads."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
+    rdf:predicate pred:complementary ;
+    rdf:subject <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> ;
+    pred:note "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Showing the journalist and showing the process can go together: Sweeney's record recommends both introducing journalists and showing the fact-checking process."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> ;

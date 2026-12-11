@@ -340,14 +340,20 @@
     {
       "from": "now-we-will-all-build/piece",
       "to": "journalism-escapes-the-ai-subsidy-trap/piece",
-      "rel": "contradicts",
-      "note": "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."
+      "rel": "complementary",
+      "note": "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end.",
+      "reason": "Grut's answer to the subsidy is open models run in house and shared tools; that keeps Herman's cheap building going on the newsroom's own terms.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:burt-herman",
       "to": "person:stale-grut",
-      "rel": "contradicts",
-      "note": "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."
+      "rel": "complementary",
+      "note": "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end.",
+      "reason": "Grut's answer to the subsidy is open models run in house and shared tools; that keeps Herman's cheap building going on the newsroom's own terms.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "the-builder-journalist-is-the-new-creator-journalist/piece",

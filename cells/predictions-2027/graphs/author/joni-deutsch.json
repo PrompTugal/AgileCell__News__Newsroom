@@ -325,14 +325,20 @@
     {
       "from": "the-podcast-industry-stops-arguing-with-the-future/piece",
       "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
-      "rel": "contradicts",
-      "note": "Deutsch advises optimising for discovery on YouTube, chatbots and video; Allison argues that orienting to platforms has bent journalism to opaque algorithms."
+      "rel": "tension",
+      "note": "Deutsch advises optimising for discovery on YouTube, chatbots and video; Allison argues that orienting to platforms has bent journalism to opaque algorithms.",
+      "reason": "Deutsch and Allison give opposite advice on platform discovery; a newsroom could follow either in part, so both can stand.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:joni-deutsch",
       "to": "person:simon-allison",
-      "rel": "contradicts",
-      "note": "Deutsch advises optimising for discovery on YouTube, chatbots and video; Allison argues that orienting to platforms has bent journalism to opaque algorithms."
+      "rel": "tension",
+      "note": "Deutsch advises optimising for discovery on YouTube, chatbots and video; Allison argues that orienting to platforms has bent journalism to opaque algorithms.",
+      "reason": "Deutsch and Allison give opposite advice on platform discovery; a newsroom could follow either in part, so both can stand.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
@@ -342,14 +348,20 @@
     {
       "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
       "to": "the-podcast-industry-stops-arguing-with-the-future/piece",
-      "rel": "contradicts",
-      "note": "Deutsch expects podcasters who embrace video to succeed; Nuzum argues the goal is listening and video helps only when it deepens that."
+      "rel": "complementary",
+      "note": "Deutsch expects podcasters who embrace video to succeed; Nuzum argues the goal is listening and video helps only when it deepens that.",
+      "reason": "Nuzum treats listening as the goal across audio and video and says new skills are worth the reach; Deutsch also stresses authentic storytelling; both use video in service of listening.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     },
     {
       "from": "person:eric-nuzum",
       "to": "person:joni-deutsch",
-      "rel": "contradicts",
-      "note": "Deutsch expects podcasters who embrace video to succeed; Nuzum argues the goal is listening and video helps only when it deepens that."
+      "rel": "complementary",
+      "note": "Deutsch expects podcasters who embrace video to succeed; Nuzum argues the goal is listening and video helps only when it deepens that.",
+      "reason": "Nuzum treats listening as the goal across audio and video and says new skills are worth the reach; Deutsch also stresses authentic storytelling; both use video in service of listening.",
+      "was": "contradicts",
+      "relabelled": "2026-12-11"
     }
   ]
 }

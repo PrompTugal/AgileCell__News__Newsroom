@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#claim-1> a pred:Claim ;
     rdfs:label "Many journalism AI products feel clumsy and could be replaced by general-purpose agents"@en ;
@@ -73,9 +74,9 @@
 <https://www.niemanlab.org/2026/12/reality-bites/#piece> a pred:Piece ;
     rdfs:label "Reality bites"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ole-reimann> ;
-    pred:contradicts <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#piece> ;
     pred:kind "piece" ;
-    pred:summary "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly. Quote: \"AI has become pretty good at some of the things journalists do.\""@en .
+    pred:summary "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly. Quote: \"AI has become pretty good at some of the things journalists do.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#piece> .
 
 <https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/#piece> a pred:Piece ;
     rdfs:label "To survive AI, newsrooms build community offline"@en ;
@@ -92,9 +93,9 @@
 
 <https://promptugal.news/id/pred/person/ole-reimann> a pred:Person ;
     rdfs:label "Ole Reißmann"@en ;
-    pred:contradicts <https://promptugal.news/id/pred/person/christiaan-mader> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Author of the piece."@en ;
+    pred:tension <https://promptugal.news/id/pred/person/christiaan-mader> .
 
 <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#prediction-1> a pred:Prediction ;
     rdfs:label "Mader expects an inbox full of AI product pitches nobody asked for"@en ;
@@ -141,21 +142,27 @@
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#piece> ;
-    rdf:predicate pred:contradicts ;
+    rdf:predicate pred:tension ;
     rdf:subject <https://www.niemanlab.org/2026/12/reality-bites/#piece> ;
-    pred:note "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work."@en .
-
-[] a rdf:Statement ;
-    rdf:object <https://promptugal.news/id/pred/person/christiaan-mader> ;
-    rdf:predicate pred:contradicts ;
-    rdf:subject <https://promptugal.news/id/pred/person/ole-reimann> ;
-    pred:note "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work."@en .
+    pred:note "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Mader also expects AI agents to take over routine reporting, the capability Reißmann stresses; they differ on where to put effort, not on what AI can do."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://promptugal.news/id/pred/person/christiaan-mader> ;
     rdf:predicate pred:supports ;
     rdf:subject <https://promptugal.news/id/pred/person/larry-ryckman> ;
     pred:note "Both prefer deeper in-person community relationships over output and scale as the answer to AI."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/christiaan-mader> ;
+    rdf:predicate pred:tension ;
+    rdf:subject <https://promptugal.news/id/pred/person/ole-reimann> ;
+    pred:note "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work."@en ;
+    pred:previousLabel "contradicts" ;
+    pred:reason "Mader also expects AI agents to take over routine reporting, the capability Reißmann stresses; they differ on where to put effort, not on what AI can do."@en ;
+    pred:relabelledOn "2026-12-11"^^xsd:date .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#piece> ;

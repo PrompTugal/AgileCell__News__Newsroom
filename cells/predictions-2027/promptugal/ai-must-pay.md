@@ -54,7 +54,7 @@ Duy Nguyen of The New York Times sits at the edge: collaboration around AI tools
 - **Fees or connections.** Pachal and Karolian expect licensing revenue; Klein says fees alone are not enough.
 - **Deal or leave.** Aggarwal moves investment away from Google; the others want better terms.
 
-More in The contradictions.
+More in The disagreements.
 
 ## Who gains
 
