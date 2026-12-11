@@ -18,6 +18,8 @@ Layout written:
   build/                   how the vault was built: vault/build/* (README, metadata.json with the cell commit
                            added, brief, digest, prompts) plus the cell's tools/*.py, analysis/build.py,
                            analysis/judgement/, articles/check.py and promptugal/check.mjs, copied now
+  reviews/                 vault/reviews/: the external review records and the newsroom's answers (copied
+                           there by tools/fetch_reviews.py), with a README on how the cell answered
 
 Only these managed paths are replaced in OUT_DIR; anything else there (for example sgit's own
 metadata) is left alone. Does not commit or push.
@@ -36,7 +38,7 @@ import tempfile
 
 PLACEHOLDER = "const FALLBACK = /*__DATA__*/{};"
 MANAGED = ["index.html", "app.json", "README.md", "RECOUNT.md", "data", "analysis", "visuals", "articles", "video", "promptugal",
-           "build"]
+           "build", "reviews"]
 
 
 def load(path):
@@ -88,6 +90,18 @@ def write_build(cell, src_vault, out, written):
         with open(meta_path, "w", encoding="utf-8") as f:
             json.dump(meta, f, ensure_ascii=False, indent=2)
             f.write("\n")
+    return n
+
+
+def copy_tree(src, dest, written):
+    n = 0
+    for root, _, files in os.walk(src):
+        for name in sorted(files):
+            rel = os.path.relpath(os.path.join(root, name), src)
+            os.makedirs(os.path.dirname(os.path.join(dest, rel)), exist_ok=True)
+            shutil.copy2(os.path.join(root, name), os.path.join(dest, rel))
+            written.append(os.path.join(dest, rel))
+            n += 1
     return n
 
 
@@ -256,6 +270,7 @@ def main(argv=None):
                       + copy_glob(os.path.join(cell, "promptugal", "pt", "*"), os.path.join(out, "promptugal", "pt"), written),
         "articles": copy_glob(os.path.join(cell, "articles", "*.md"), os.path.join(out, "articles"), written),
         "build": write_build(cell, src_vault, out, written),
+        "reviews": copy_tree(os.path.join(src_vault, "reviews"), os.path.join(out, "reviews"), written),
     }
 
     with open(os.path.join(src_vault, "index.html"), encoding="utf-8") as f:

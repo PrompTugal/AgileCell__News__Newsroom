@@ -12,7 +12,7 @@ Updated 2026-12-11, about 21:05 UTC. Title: 🟢 ▶️ 📰 cl-1.newsroom.predi
 6. Articles: hub, seven themes, the disagreements, Our view (by the lead), evidence pack.
 7. Video: `video/explainer.mp4`, 102 s, captions burned in, no voice.
 
-## External review round 1, part 2 (in progress, 11 Dec)
+## External review round 1, part 2 (11 Dec)
 - Task 1 done: relations ontology, `contradicts` split into incompatible, tension, complementary; 24 edges and
   nine groups re-adjudicated from the records (1/17/6 edges; 1/5/3 groups); `analysis/disagreements.json`;
   chart `disagreements.svg`; vault app reads the new file. Video not rebuilt (captions to change in `video/README.md`).
@@ -23,7 +23,10 @@ Updated 2026-12-11, about 21:05 UTC. Title: 🟢 ▶️ 📰 cl-1.newsroom.predi
   allowed; our operationalisation marked); sha256 afba0b678925... in `analysis/README.md`.
 - Task 4 done: `vault/build/` (README with pinned refs, metadata.json with versions and models, brief, digest,
   prompts, image prompt template); `tools/build_vault.py` copies it with the tools and judgement to the vault's `build/`.
-- Next: vault `reviews/`.
+- Task 6: `vault/reviews/` (README: source, public copies, how the cell answered; copied to the vault's
+  `reviews/`); `tools/fetch_reviews.py` copies the review files. Blocked: the newsroom folder
+  `admin/content/articles/reviews/predictions-2027-mapped/` is not on its `dev` yet (75a2b7c, v0.14.302).
+- Next: run `tools/fetch_reviews.py` once the newsroom's review folder lands; rebuild the vault.
 
 ## Next
 - Media moved to the vault only (Dinis, 21:58 UTC): infographics, video, frames and PrompTugal images untracked from Git; `tools/fetch_media.py` restores them with the public read key.
@@ -34,4 +37,4 @@ Updated 2026-12-11, about 21:05 UTC. Title: 🟢 ▶️ 📰 cl-1.newsroom.predi
   build chain (corpus, analysis, graphs, Turtle, charts, vault).
 
 ## Blocked
-- Nothing. Waiting on Dinis for the four Our contribution points and the media-in-Git question.
+- Review files for `vault/reviews/`: not yet on the newsroom's `dev` (75a2b7c). Otherwise waiting on Dinis for the four Our contribution points and the media-in-Git question.
