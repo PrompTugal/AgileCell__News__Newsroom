@@ -71,6 +71,8 @@ def neutral(s, surname):
     s = re.sub(r"\b(He|She|he|she|him)\b", surname, s)
     return s
 
+PAGE_WORDING = re.compile(r"\b(almost|mostly|most|largest|best|perfect|simple)\b|i[sz]ations?\b|izes?\b|izing\b", re.I)
+
 NOT_A_FIGURE = re.compile(r"in linked article|no figure|not stated|^\W*$", re.I)
 IS_FIGURE = re.compile(r"\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|half|third|quarter|fifth|seventh"
                        r"|dozens?|hundreds?|thousands?|millions?|billions?|doubled|tripled|percent|months?|year)\b", re.I)
@@ -89,6 +91,8 @@ def convert(d, commit):
              "source_url": e.get("source_url")}
         if "unsourced" not in src and not src.lower().startswith("author"):
             n["as_cited_by"] = name
+        if PAGE_WORDING.search(fig):
+            n["page_wording"] = True  # kept as the page words it; shown in quotation marks
         if ILLUSTRATIVE.search((e.get("measures") or "") + " " + fig):
             n["illustrative"] = True
         nums.append(n)

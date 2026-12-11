@@ -262,7 +262,7 @@ Applied by tools/import_extracts.py from corpus/style-overrides.json. Skim for c
   after: The majority of vendor pitches focus on increasing reporters' output, likely written by AI themselves.
 - my-inbox-will-be-lousy-with-ai-products-i-dont-want, predictions[0]:  
   before: His inbox will fill with AI product pitches he does not want.  
-  after: Mader's inbox will fill with AI product pitches Mader does not want.
+  after: Mader expects an inbox full of AI product pitches nobody asked for.
 - news-organizations-will-finally-understand-the-value-of-what-they-produce, thesis:  
   before: Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. She predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide.  
   after: Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. Verma predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide.

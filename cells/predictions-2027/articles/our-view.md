@@ -11,7 +11,7 @@ date: 2026-12-11
 
 *This sits on top of [the hub](hub.md). It is an opinion, and we have a stake in it, which we state below in the same way we stated each author's stake.*
 
-We read the 103 predictions Nieman Lab had published by 11 December, mapped each one into a graph, and checked every figure against the page it came from. The question we cared about was who owns the thing the AI economy is hungry for. The answer the corpus gives, in piece after piece, is the publisher.
+We read the 103 predictions Nieman Lab had published by 11 December, mapped each one into a graph, and logged every figure with the source the page gives for it, flagging the ones it gives without a link. The question we cared about was who owns the thing the AI economy is hungry for. The answer the corpus gives, in piece after piece, is the publisher.
 
 ## What the 103 pieces agree on
 

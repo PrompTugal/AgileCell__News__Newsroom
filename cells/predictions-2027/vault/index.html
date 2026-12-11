@@ -547,7 +547,7 @@ function viewPrediction(m){
     left.appendChild(h("h2", null, "The figures and their sources"));
     left.appendChild(h("div", {class:"tablewrap"}, h("table", null,
       h("thead", null, h("tr", null, h("th", null, "Figure"), h("th", null, "What it measures"), h("th", null, "Source"))),
-      h("tbody", null, r.numbers.map(x => h("tr", null, h("td", {class:"v"}, x.value), h("td", null, x.measures, x.illustrative ? h("span", {class:"tag"}, "illustrative") : null),
+      h("tbody", null, r.numbers.map(x => h("tr", null, h("td", {class:"v"}, x.page_wording ? "\u201c" + x.value + "\u201d" : x.value), h("td", null, x.measures, x.illustrative ? h("span", {class:"tag"}, "illustrative") : null),
         h("td", null, (x.source === "the author" || !x.source) ? "The author's own figure" : x.source + (x.as_cited_by && !/as cited by/i.test(x.source) ? ", as cited by " + x.as_cited_by : "") + (x.link === "cited, unlinked" ? "; the page gives no link" : ""))))))));
   } else left.appendChild(h("p", {class:"muted"}, "This piece cites no figures."));
   const fig = h("figure", {hidden:true});
