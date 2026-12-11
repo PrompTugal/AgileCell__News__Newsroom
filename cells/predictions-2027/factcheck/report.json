@@ -4,7 +4,7 @@
     "records": "corpus/records",
     "extracts": "/home/user/newsroom-src/admin/notes/2026-12-11__predictions-2027/extracts",
     "digest": "/home/user/newsroom-src/admin/notes/2026-12-11__predictions-2027/digest.md",
-    "extract_commit": "5f22045d069"
+    "extract_commit": "28892c9f32f"
   },
   "summary": {
     "records": 103,
@@ -12,24 +12,23 @@
     "listed_in_index": 103,
     "extracts_without_record": [],
     "issues_by_severity": {
-      "high": 8,
-      "medium": 58,
-      "low": 151,
+      "high": 7,
+      "medium": 41,
+      "low": 150,
       "info": 103
     },
     "issues_by_check": {
       "digest": {
-        "medium": 3,
-        "low": 16,
-        "high": 4
+        "low": 13,
+        "high": 1
       },
       "fidelity": {
-        "high": 4,
-        "medium": 10
+        "high": 6,
+        "medium": 8
       },
       "numbers": {
-        "medium": 34,
-        "low": 25
+        "low": 27,
+        "medium": 22
       },
       "people": {
         "info": 103,
@@ -54,20 +53,6 @@
         "message": "digest quotes \"you can't take AI visibility to the bank and cash it\"; extract quote is \"AI isn’t a threat. It’s simply how people consume information today.\"; the digest's words are not in the extract"
       },
       {
-        "line": 11,
-        "slug": "another-ai-future-is-possible",
-        "severity": "medium",
-        "kind": "figure",
-        "message": "digest figure '2' is in the extract's paraphrase but not its evidence list"
-      },
-      {
-        "line": 14,
-        "slug": "dear-google-can-we-talk",
-        "severity": "high",
-        "kind": "figure",
-        "message": "digest figure '3' is not in the extract at all"
-      },
-      {
         "line": 16,
         "slug": "news-organizations-will-finally-understand-the-value-of-what-they-produce",
         "severity": "low",
@@ -82,32 +67,11 @@
         "message": "digest spells 'Ole Reissmann', extract 'Ole Reißmann' (diacritics)"
       },
       {
-        "line": 20,
-        "slug": "reality-bites",
-        "severity": "low",
-        "kind": "quote",
-        "message": "digest quotes \"AI layer\"; extract quote is \"AI has become pretty good at some of the things journalists do.\""
-      },
-      {
         "line": 21,
         "slug": "newsroom-ai-agents-should-help-people-talk-about-the-news",
         "severity": "high",
         "kind": "figure",
-        "message": "digest figure '65,' is not in the extract at all"
-      },
-      {
-        "line": 21,
-        "slug": "newsroom-ai-agents-should-help-people-talk-about-the-news",
-        "severity": "medium",
-        "kind": "source",
-        "message": "digest names source '1941-65, ~1,600 forums'; extract sources: 'author, unsourced (page links The Canadian Encyclopedia on Farm Radio Forum) The Canadian Encyclopedia'"
-      },
-      {
-        "line": 23,
-        "slug": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust",
-        "severity": "low",
-        "kind": "quote",
-        "message": "digest quotes \"second stop\"; extract quote is \"Notice where they didn’t go: to a journalist.\""
+        "message": "digest figure '65' is not in the extract at all"
       },
       {
         "line": 25,
@@ -131,13 +95,6 @@
         "message": "digest quotes \"Claude does a lot of heavy lifting\"; extract quote is \"It was never our imagination that was the problem. It was the bottom line.\"; the digest's words are not in the extract"
       },
       {
-        "line": 35,
-        "slug": "newsrooms-will-choose-open-ai-models-that-do-less",
-        "severity": "high",
-        "kind": "figure",
-        "message": "digest figure '10x' is not in the extract at all"
-      },
-      {
         "line": 36,
         "slug": "journalism-escapes-the-ai-subsidy-trap",
         "severity": "low",
@@ -152,13 +109,6 @@
         "message": "digest quotes \"as little as a few percent\"; extract quote is \"Running open models on hardware inside the newsroom is key to journalistic independence.\"; the digest's words are not in the extract"
       },
       {
-        "line": 39,
-        "slug": "news-orgs-find-new-ways-to-get-more-doers",
-        "severity": "low",
-        "kind": "quote",
-        "message": "digest quotes \"doers\"; extract quote is \"Coaching imparts a method; consultants advise on a project.\""
-      },
-      {
         "line": 51,
         "slug": "my-inbox-will-be-lousy-with-ai-products-i-dont-want",
         "severity": "low",
@@ -171,13 +121,6 @@
         "severity": "low",
         "kind": "name",
         "message": "digest 'Melanie Green', extract 'Melanie C. Green'"
-      },
-      {
-        "line": 58,
-        "slug": "subscriptions-stop-being-about-access",
-        "severity": "high",
-        "kind": "figure",
-        "message": "digest figure '50x' is not in the extract at all"
       },
       {
         "line": 63,
@@ -199,13 +142,6 @@
         "severity": "low",
         "kind": "name",
         "message": "digest 'Danielle Belton', extract 'Danielle C. Belton'"
-      },
-      {
-        "line": 68,
-        "slug": "journalism-will-confront-its-crisis-of-imagination",
-        "severity": "medium",
-        "kind": "source",
-        "message": "digest names source 'Reuters DNR 2026'; extract sources: 'Reuters Institute Digital News Report 2026 Reuters Institute Digital News Report 2026 Reuters Institute Reuters Institute Digital News Report 2025 Solutions Journalism Network'"
       }
     ],
     "agreements": [
@@ -278,6 +214,10 @@
         "digest": "$96,000"
       },
       {
+        "slug": "newsrooms-will-choose-open-ai-models-that-do-less",
+        "digest": "10x"
+      },
+      {
         "slug": "the-future-of-data-visualization-is-hand-drawn",
         "digest": "99"
       },
@@ -292,6 +232,10 @@
       {
         "slug": "subscriptions-stop-being-about-access",
         "digest": "270"
+      },
+      {
+        "slug": "subscriptions-stop-being-about-access",
+        "digest": "50x"
       },
       {
         "slug": "publishers-unbundle-their-newsletters",
@@ -432,23 +376,23 @@
         },
         {
           "check": "numbers",
-          "severity": "medium",
+          "severity": "low",
           "field": "thesis",
-          "message": "'2028,' has no evidence entry in numbers",
+          "message": "year '2028' has no evidence entry",
           "text": "Tofel argues Trump's dominance of US politics is beginning to end and rising forces, notably Democrats, now need scrutiny too. With genuinely open nomination contests in both parties for 2028, 2027 is a critical year for political journalism, which should apply proportionate, sceptical but not cynical scrutiny to the opposition while not easing off corruption coverage."
-        },
-        {
-          "check": "numbers",
-          "severity": "medium",
-          "field": "predictions[0]",
-          "message": "'2016,' has no evidence entry in numbers",
-          "text": "The 2028 race will feature open nomination contests in both parties for the first time since 2016, with no dominant front-runner ."
         },
         {
           "check": "numbers",
           "severity": "low",
           "field": "predictions[0]",
           "message": "year '2028' has no evidence entry",
+          "text": "The 2028 race will feature open nomination contests in both parties for the first time since 2016, with no dominant front-runner ."
+        },
+        {
+          "check": "numbers",
+          "severity": "low",
+          "field": "predictions[0]",
+          "message": "year '2016' has no evidence entry",
           "text": "The 2028 race will feature open nomination contests in both parties for the first time since 2016, with no dominant front-runner ."
         },
         {
@@ -663,9 +607,9 @@
       "issues": [
         {
           "check": "fidelity",
-          "severity": "medium",
+          "severity": "high",
           "field": "predictions[0]",
-          "message": "generic 'most' -> 'the majority of' rewrite; check meaning and grammar",
+          "message": "style rewrite broke the sentence (doubled word)",
           "before": "The most forward-looking newsrooms will use AI across every part of the job next year.",
           "after": "The the majority of forward-looking newsrooms will use AI across every part of the job next year."
         },
@@ -756,31 +700,19 @@
     },
     "another-ai-future-is-possible": {
       "checks": {
-        "digest": "issues",
+        "digest": "pass",
         "fidelity": "pass",
-        "numbers": "issues",
+        "numbers": "pass",
         "people": "issues",
         "style": "pass"
       },
       "passed": [
+        "digest",
         "fidelity",
+        "numbers",
         "style"
       ],
       "issues": [
-        {
-          "check": "numbers",
-          "severity": "medium",
-          "field": "claims[0]",
-          "message": "'2' has no evidence entry in numbers",
-          "text": "Agent-to-agent protocols such as Google's A2A, now governed by an independent foundation, already make a decentralised network of newsroom agents technically possible."
-        },
-        {
-          "check": "digest",
-          "severity": "medium",
-          "field": "digest:figure",
-          "message": "digest figure '2' is in the extract's paraphrase but not its evidence list",
-          "digest_line": 11
-        },
         {
           "check": "people",
           "severity": "low",
@@ -825,13 +757,6 @@
       ],
       "issues": [
         {
-          "check": "numbers",
-          "severity": "medium",
-          "field": "claims[0]",
-          "message": "'2020,' has no evidence entry in numbers",
-          "text": "After 2020, many newsrooms apologised and pledged better coverage and staff that reflected their communities."
-        },
-        {
           "check": "style",
           "severity": "medium",
           "field": "numbers[1].measures",
@@ -856,6 +781,13 @@
           "field": "thesis",
           "message": "year '2020' has no evidence entry",
           "text": "The modest diversity commitments newsrooms made after George Floyd's murder in 2020 have been quietly abandoned. Schneider argues that in 2027 leaders preoccupied with revenue and new formats will act as if those promises were never made, and that equity requires sustained investment and continued outside pressure."
+        },
+        {
+          "check": "numbers",
+          "severity": "low",
+          "field": "claims[0]",
+          "message": "year '2020' has no evidence entry",
+          "text": "After 2020, many newsrooms apologised and pledged better coverage and staff that reflected their communities."
         },
         {
           "check": "people",
@@ -1200,9 +1132,9 @@
       "issues": [
         {
           "check": "fidelity",
-          "severity": "medium",
+          "severity": "high",
           "field": "headline",
-          "message": "style rewrite changed page text (headline or bio is the page's, not ours)",
+          "message": "style rewrite broke the sentence (doubled word)",
           "before": "Creator collaborations will price out most of news media",
           "after": "Creator collaborations will price out the majority of of news media"
         },
@@ -1304,24 +1236,18 @@
     },
     "dear-google-can-we-talk": {
       "checks": {
-        "digest": "issues",
+        "digest": "pass",
         "fidelity": "pass",
         "numbers": "issues",
         "people": "issues",
         "style": "pass"
       },
       "passed": [
+        "digest",
         "fidelity",
         "style"
       ],
       "issues": [
-        {
-          "check": "digest",
-          "severity": "high",
-          "field": "digest:figure",
-          "message": "digest figure '3' is not in the extract at all",
-          "digest_line": 14
-        },
         {
           "check": "numbers",
           "severity": "medium",
@@ -1704,24 +1630,18 @@
     },
     "journalism-will-confront-its-crisis-of-imagination": {
       "checks": {
-        "digest": "issues",
+        "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
         "people": "issues",
         "style": "issues"
       },
       "passed": [
+        "digest",
         "fidelity",
         "numbers"
       ],
       "issues": [
-        {
-          "check": "digest",
-          "severity": "medium",
-          "field": "digest:source",
-          "message": "digest names source 'Reuters DNR 2026'; extract sources: 'Reuters Institute Digital News Report 2026 Reuters Institute Digital News Report 2026 Reuters Institute Reuters Institute Digital News Report 2025 Solutions Journalism Network'",
-          "digest_line": 68
-        },
         {
           "check": "style",
           "severity": "low",
@@ -1802,23 +1722,17 @@
       "checks": {
         "digest": "pass",
         "fidelity": "pass",
-        "numbers": "issues",
+        "numbers": "pass",
         "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
+        "numbers",
         "style"
       ],
       "issues": [
-        {
-          "check": "numbers",
-          "severity": "medium",
-          "field": "predictions[0]",
-          "message": "'2027,' has no evidence entry in numbers",
-          "text": "By December 2027, former journalists and responsible AI engineers will co-found a new wave of user-centred AI companies."
-        },
         {
           "check": "people",
           "severity": "info",
@@ -2378,21 +2292,15 @@
       "checks": {
         "digest": "issues",
         "fidelity": "pass",
-        "numbers": "issues",
+        "numbers": "pass",
         "people": "issues",
         "style": "issues"
       },
       "passed": [
-        "fidelity"
+        "fidelity",
+        "numbers"
       ],
       "issues": [
-        {
-          "check": "numbers",
-          "severity": "medium",
-          "field": "thesis",
-          "message": "'2027,' has no evidence entry in numbers",
-          "text": "Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. She predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide."
-        },
         {
           "check": "style",
           "severity": "low",
@@ -2425,25 +2333,19 @@
     },
     "news-orgs-find-new-ways-to-get-more-doers": {
       "checks": {
-        "digest": "issues",
+        "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
         "people": "issues",
         "style": "pass"
       },
       "passed": [
+        "digest",
         "fidelity",
         "numbers",
         "style"
       ],
       "issues": [
-        {
-          "check": "digest",
-          "severity": "low",
-          "field": "digest:quote",
-          "message": "digest quotes \"doers\"; extract quote is \"Coaching imparts a method; consultants advise on a project.\"",
-          "digest_line": 39
-        },
         {
           "check": "people",
           "severity": "info",
@@ -2540,7 +2442,7 @@
           "check": "digest",
           "severity": "high",
           "field": "digest:figure",
-          "message": "digest figure '65,' is not in the extract at all",
+          "message": "digest figure '65' is not in the extract at all",
           "digest_line": 21
         },
         {
@@ -2549,13 +2451,6 @@
           "field": "author.role_as_stated",
           "message": "bio is 25 words; keep name, role, organisation",
           "text": "Robin Kwong is co-founder of Contemporary Narratives Lab and a fellow at the Shorenstein Center on Media, Politics and Public Policy at Harvard Kennedy School."
-        },
-        {
-          "check": "digest",
-          "severity": "medium",
-          "field": "digest:source",
-          "message": "digest names source '1941-65, ~1,600 forums'; extract sources: 'author, unsourced (page links The Canadian Encyclopedia on Farm Radio Forum) The Canadian Encyclopedia'",
-          "digest_line": 21
         },
         {
           "check": "numbers",
@@ -2631,13 +2526,14 @@
     },
     "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust": {
       "checks": {
-        "digest": "issues",
+        "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
         "people": "issues",
         "style": "pass"
       },
       "passed": [
+        "digest",
         "fidelity",
         "numbers",
         "style"
@@ -2649,13 +2545,6 @@
           "field": "author.role_as_stated",
           "message": "description of an organisation: 'a newsroom launching'",
           "text": "founder of The Bell, a newsroom launching in 2027 to give Miami parents school news they can act on"
-        },
-        {
-          "check": "digest",
-          "severity": "low",
-          "field": "digest:quote",
-          "message": "digest quotes \"second stop\"; extract quote is \"Notice where they didn’t go: to a journalist.\"",
-          "digest_line": 23
         },
         {
           "check": "people",
@@ -2709,25 +2598,19 @@
     },
     "newsrooms-will-choose-open-ai-models-that-do-less": {
       "checks": {
-        "digest": "issues",
+        "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
         "people": "issues",
         "style": "pass"
       },
       "passed": [
+        "digest",
         "fidelity",
         "numbers",
         "style"
       ],
       "issues": [
-        {
-          "check": "digest",
-          "severity": "high",
-          "field": "digest:figure",
-          "message": "digest figure '10x' is not in the extract at all",
-          "digest_line": 35
-        },
         {
           "check": "people",
           "severity": "info",
@@ -2808,29 +2691,16 @@
       "checks": {
         "digest": "pass",
         "fidelity": "pass",
-        "numbers": "issues",
+        "numbers": "pass",
         "people": "issues",
         "style": "issues"
       },
       "passed": [
         "digest",
-        "fidelity"
+        "fidelity",
+        "numbers"
       ],
       "issues": [
-        {
-          "check": "numbers",
-          "severity": "medium",
-          "field": "claims[3]",
-          "message": "'2' has no evidence entry in numbers",
-          "text": "Robotics firms train in simulation and transfer policies to the real world (Sim2Real)."
-        },
-        {
-          "check": "numbers",
-          "severity": "low",
-          "field": "claims[1]",
-          "message": "year '1950' has no evidence entry",
-          "text": "Simulation-based prediction dates to the 1950s Simulmatics Corporation, and a wave of startups now works in the field."
-        },
         {
           "check": "style",
           "severity": "low",
@@ -3272,13 +3142,6 @@
           "digest_line": 20
         },
         {
-          "check": "digest",
-          "severity": "low",
-          "field": "digest:quote",
-          "message": "digest quotes \"AI layer\"; extract quote is \"AI has become pretty good at some of the things journalists do.\"",
-          "digest_line": 20
-        },
-        {
           "check": "people",
           "severity": "info",
           "field": "author.role",
@@ -3527,23 +3390,17 @@
       "checks": {
         "digest": "pass",
         "fidelity": "pass",
-        "numbers": "issues",
+        "numbers": "pass",
         "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
+        "numbers",
         "style"
       ],
       "issues": [
-        {
-          "check": "numbers",
-          "severity": "medium",
-          "field": "predictions[1]",
-          "message": "'2027,' has no evidence entry in numbers",
-          "text": "By the end of 2027, at least one major news publisher will have built a significant new distribution channel through agent and AI platform integrations ."
-        },
         {
           "check": "people",
           "severity": "info",
@@ -3555,23 +3412,17 @@
     },
     "subscriptions-stop-being-about-access": {
       "checks": {
-        "digest": "issues",
+        "digest": "pass",
         "fidelity": "pass",
         "numbers": "issues",
         "people": "issues",
         "style": "issues"
       },
       "passed": [
+        "digest",
         "fidelity"
       ],
       "issues": [
-        {
-          "check": "digest",
-          "severity": "high",
-          "field": "digest:figure",
-          "message": "digest figure '50x' is not in the extract at all",
-          "digest_line": 58
-        },
         {
           "check": "numbers",
           "severity": "medium",
@@ -3650,23 +3501,17 @@
       "checks": {
         "digest": "pass",
         "fidelity": "pass",
-        "numbers": "issues",
+        "numbers": "pass",
         "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
+        "numbers",
         "style"
       ],
       "issues": [
-        {
-          "check": "numbers",
-          "severity": "medium",
-          "field": "thesis",
-          "message": "'2027,' has no evidence entry in numbers",
-          "text": "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators."
-        },
         {
           "check": "people",
           "severity": "low",
@@ -4108,23 +3953,17 @@
       "checks": {
         "digest": "pass",
         "fidelity": "pass",
-        "numbers": "issues",
+        "numbers": "pass",
         "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
+        "numbers",
         "style"
       ],
       "issues": [
-        {
-          "check": "numbers",
-          "severity": "medium",
-          "field": "thesis",
-          "message": "'2027,' has no evidence entry in numbers",
-          "text": "As AI summaries erode search traffic, newsrooms must focus on what AI cannot do: explaining why and how things happen, taking readers to the scene and meeting people face to face. Ryckman predicts The Colorado Sun and other newsrooms will be far more visible in person in 2027, building real community where readers help set the agenda."
-        },
         {
           "check": "people",
           "severity": "info",
@@ -4168,22 +4007,16 @@
       "checks": {
         "digest": "pass",
         "fidelity": "pass",
-        "numbers": "issues",
+        "numbers": "pass",
         "people": "issues",
         "style": "issues"
       },
       "passed": [
         "digest",
-        "fidelity"
+        "fidelity",
+        "numbers"
       ],
       "issues": [
-        {
-          "check": "numbers",
-          "severity": "medium",
-          "field": "thesis",
-          "message": "'2027,' has no evidence entry in numbers",
-          "text": "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. He predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans."
-        },
         {
           "check": "style",
           "severity": "low",
@@ -4281,22 +4114,16 @@
       "checks": {
         "digest": "pass",
         "fidelity": "pass",
-        "numbers": "issues",
+        "numbers": "pass",
         "people": "issues",
         "style": "issues"
       },
       "passed": [
         "digest",
-        "fidelity"
+        "fidelity",
+        "numbers"
       ],
       "issues": [
-        {
-          "check": "numbers",
-          "severity": "medium",
-          "field": "predictions[0]",
-          "message": "'2027,' has no evidence entry in numbers",
-          "text": "News organisations' AI summaries, chatbots and platform partnerships will grow in 2027, bringing benefits and risks."
-        },
         {
           "check": "style",
           "severity": "low",

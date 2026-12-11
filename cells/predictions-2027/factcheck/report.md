@@ -1,14 +1,14 @@
 # Fact-check: Predictions 2027 records
 
-Records 103, extracts 103 (commit 5f22045d069), listed on the collection page 103. Checked against the lead's extracts and digest only; no page was fetched, so every quote stays 'as extracted' until someone reads the page.
+Records 103, extracts 103 (commit 28892c9f32f), listed on the collection page 103. Checked against the lead's extracts and digest only; no page was fetched, so every quote stays 'as extracted' until someone reads the page.
 
-Issues: high 8, medium 58, low 151, info 103. Records with no issues: 0.
+Issues: high 7, medium 41, low 150, info 103. Records with no issues: 0.
 
 | Check | high | medium | low | info |
 |---|---|---|---|---|
-| digest | 4 | 3 | 16 | 0 |
-| fidelity | 4 | 10 | 0 | 0 |
-| numbers | 0 | 34 | 25 | 0 |
+| digest | 1 | 0 | 13 | 0 |
+| fidelity | 6 | 8 | 0 | 0 |
+| numbers | 0 | 22 | 27 | 0 |
 | people | 0 | 8 | 35 | 103 |
 | style | 0 | 3 | 75 | 0 |
 
@@ -16,17 +16,11 @@ Issues: high 8, medium 58, low 151, info 103. Records with no issues: 0.
 
 **a-critical-year-for-keeping-the-opposition-honest**
 - high, numbers[0].value: style rewrite changed a figure as written on the page ('almost nine of the last 12 years' -> 'nearly nine of the last 12 years')
-- medium, thesis: '2028,' has no evidence entry in numbers
-- medium, predictions[0]: '2016,' has no evidence entry in numbers
 
 **ai-will-make-the-best-journalists-even-more-essential**
-- medium, predictions[0]: generic 'most' -> 'the majority of' rewrite; check meaning and grammar ('The most forward-looking newsrooms will use AI across every part of the job next year.' -> 'The the majority of forward-looking newsrooms will use AI across every part of the job next year.')
-
-**another-ai-future-is-possible**
-- medium, claims[0]: '2' has no evidence entry in numbers
+- high, predictions[0]: style rewrite broke the sentence (doubled word) ('The most forward-looking newsrooms will use AI across every part of the job next year.' -> 'The the majority of forward-looking newsrooms will use AI across every part of the job next year.')
 
 **another-year-of-pretending-newsrooms-never-promised-to-diversify**
-- medium, claims[0]: '2020,' has no evidence entry in numbers
 - medium, numbers[1].measures: banned word 'largest'
 
 **behold-a-new-cottage-industry-of-journalism-entrepreneurs**
@@ -41,7 +35,7 @@ Issues: high 8, medium 58, low 151, info 103. Records with no issues: 0.
 - medium, author.role_as_stated: bio is 21 words; keep name, role, organisation
 
 **creator-collaborations-will-price-out-most-of-news-media**
-- medium, headline: style rewrite changed page text (headline or bio is the page's, not ours) ('Creator collaborations will price out most of news media' -> 'Creator collaborations will price out the majority of of news media')
+- high, headline: style rewrite broke the sentence (doubled word) ('Creator collaborations will price out most of news media' -> 'Creator collaborations will price out the majority of of news media')
 - medium, thesis: generic 'most' -> 'the majority of' rewrite; check meaning and grammar ('Smith Galer argues that newsrooms which held back from working with creators missed the moment when top talent was affordable, as leading creators have since professionalised and scaled. In 2027 most newsrooms will only afford small deals with smaller creators, while deeper partnerships like co-owned IP will be out of reach, and even smaller creators may decline if they can earn similar sums independently.' -> 'Smith Galer argues that newsrooms which held back from working with creators missed the moment when top talent was affordable, as leading creators have since professionalised and scaled. In 2027 the majority of newsrooms will only afford small deals with smaller creators, while deeper partnerships like co-owned IP will be out of reach, and even smaller creators may decline if they can earn similar sums independently.')
 
 **creators-will-write-their-own-rules**
@@ -52,9 +46,6 @@ Issues: high 8, medium 58, low 151, info 103. Records with no issues: 0.
 
 **journalism-exits-the-safe-zone**
 - high, numbers[0].value: style rewrite changed a figure as written on the page ('almost six decades' -> 'nearly six decades')
-
-**journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter**
-- medium, predictions[0]: '2027,' has no evidence entry in numbers
 
 **local-news-funding-builds-learning-in**
 - medium, author.role_as_stated: bio is 23 words; keep name, role, organisation
@@ -72,9 +63,6 @@ Issues: high 8, medium 58, low 151, info 103. Records with no issues: 0.
 **my-inbox-will-be-lousy-with-ai-products-i-dont-want**
 - medium, thesis: generic 'most' -> 'the majority of' rewrite; check meaning and grammar ('Mader argues that most AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do.' -> 'Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do.')
 
-**news-organizations-will-finally-understand-the-value-of-what-they-produce**
-- medium, thesis: '2027,' has no evidence entry in numbers
-
 **news-orgs-steer-ai-development-away-from-big-techs-capture**
 - medium, numbers[0]: figure '40 (in linked article address)' cites 'TechPolicy.press' with no link from the page; confirm the page names it
 - medium, numbers[0]: figure '40 (in linked article address)' is not stated in the piece (only in a link address); drop or re-check
@@ -84,9 +72,6 @@ Issues: high 8, medium 58, low 151, info 103. Records with no issues: 0.
 
 **newsrooms-bad-romance-with-prediction-markets**
 - medium, claims[5]: generic 'most' -> 'the majority of' rewrite; check meaning and grammar ('Treating market odds as public opinion is a logical error because most people do not trade.' -> 'Treating market odds as public opinion is a logical error because the majority of people do not trade.')
-
-**newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior**
-- medium, claims[3]: '2' has no evidence entry in numbers
 
 **partisan-media-will-compete-to-narrate-american-discontent**
 - high, numbers[1].value: style rewrite changed a figure as written on the page ('almost in half' -> 'nearly in half')
@@ -102,15 +87,9 @@ Issues: high 8, medium 58, low 151, info 103. Records with no issues: 0.
 **something-wild-needs-to-happen**
 - medium, claims[5]: '19' has no evidence entry in numbers
 
-**subscriptions-in-a-world-of-agents**
-- medium, predictions[1]: '2027,' has no evidence entry in numbers
-
 **subscriptions-stop-being-about-access**
 - medium, numbers[0]: figure 'more than 270' cites 'Audiencers review' with no link from the page; confirm the page names it
 - medium, numbers[1]: figure 'about 85%' cites 'Audiencers review' with no link from the page; confirm the page names it
-
-**the-builder-journalist-is-the-new-creator-journalist**
-- medium, thesis: '2027,' has no evidence entry in numbers
 
 **the-future-of-data-visualization-is-hand-drawn**
 - medium, numbers[0]: figure '99 out of 100' cites 'unnamed recent peer-reviewed study' with no link from the page; confirm the page names it
@@ -128,17 +107,8 @@ Issues: high 8, medium 58, low 151, info 103. Records with no issues: 0.
 **the-year-we-learn-to-stop-worrying-and-love-audience-capture**
 - medium, author.role_as_stated: bio is 24 words; keep name, role, organisation
 
-**to-survive-ai-newsrooms-build-community-offline**
-- medium, thesis: '2027,' has no evidence entry in numbers
-
-**validation-culture-gets-worse**
-- medium, thesis: '2027,' has no evidence entry in numbers
-
 **we-move-past-the-attention-economy**
 - medium, numbers[0]: figure 'no figure given' cites 'Chartbeat (Renaldo Smith)' with no link from the page; confirm the page names it
-
-**well-adapt-to-an-audience-that-is-unlearning-how-to-read**
-- medium, predictions[0]: '2027,' has no evidence entry in numbers
 
 **were-going-to-tackle-the-proximity-paradox**
 - medium, predictions[0]: generic 'most' -> 'the majority of' rewrite; check meaning and grammar ('The nonprofit model will win out for local news in most places, partly because outlets keep their work free (general belief, not dated).' -> 'The nonprofit model will win out for local news in the majority of places, partly because outlets keep their work free (general belief, not dated).')
@@ -157,31 +127,22 @@ Issues: high 8, medium 58, low 151, info 103. Records with no issues: 0.
 
 Figures, sources and quotes in the lead's digest that do not match the extract. Each is a lead to re-check on the page.
 
-- high, dear-google-can-we-talk (digest line 14), figure: digest figure '3' is not in the extract at all
-- high, newsroom-ai-agents-should-help-people-talk-about-the-news (digest line 21), figure: digest figure '65,' is not in the extract at all
-- high, newsrooms-will-choose-open-ai-models-that-do-less (digest line 35), figure: digest figure '10x' is not in the extract at all
-- high, subscriptions-stop-being-about-access (digest line 58), figure: digest figure '50x' is not in the extract at all
-- medium, another-ai-future-is-possible (digest line 11), figure: digest figure '2' is in the extract's paraphrase but not its evidence list
-- medium, newsroom-ai-agents-should-help-people-talk-about-the-news (digest line 21), source: digest names source '1941-65, ~1,600 forums'; extract sources: 'author, unsourced (page links The Canadian Encyclopedia on Farm Radio Forum) The Canadian Encyclopedia'
-- medium, journalism-will-confront-its-crisis-of-imagination (digest line 68), source: digest names source 'Reuters DNR 2026'; extract sources: 'Reuters Institute Digital News Report 2026 Reuters Institute Digital News Report 2026 Reuters Institute Reuters Institute Digital News Report 2025 Solutions Journalism Network'
+- high, newsroom-ai-agents-should-help-people-talk-about-the-news (digest line 21), figure: digest figure '65' is not in the extract at all
 - low, publishers-will-start-seeing-bots-as-customers (digest line 9), quote: digest quotes "you can't take AI visibility to the bank and cash it"; extract quote is "AI isn’t a threat. It’s simply how people consume information today."; the digest's words are not in the extract
 - low, news-organizations-will-finally-understand-the-value-of-what-they-produce (digest line 16), quote: digest quotes "News doesn't have a finance problem, it has a focus problem."; extract quote is "2027 will bring more examples like this and help us build sustainable news businesses."; the digest's words are not in the extract
 - low, reality-bites (digest line 20), name: digest spells 'Ole Reissmann', extract 'Ole Reißmann' (diacritics)
-- low, reality-bites (digest line 20), quote: digest quotes "AI layer"; extract quote is "AI has become pretty good at some of the things journalists do."
-- low, newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust (digest line 23), quote: digest quotes "second stop"; extract quote is "Notice where they didn’t go: to a journalist."
 - low, the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it (digest line 25), organisation: digest gives 'LSE JournalismAI'; extract bio: 'Charlie Beckett is the director of JournalismAI at the London School of Economics and the author of Reimagining Journalism in the AI Era.'
 - low, the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it (digest line 25), quote: digest quotes "revenue-raising"; extract quote is "The real battle is not to keep the AI tech out of newsrooms."; the digest's words are not in the extract
 - low, behold-a-new-cottage-industry-of-journalism-entrepreneurs (digest line 30), quote: digest quotes "Claude does a lot of heavy lifting"; extract quote is "It was never our imagination that was the problem. It was the bottom line."; the digest's words are not in the extract
 - low, journalism-escapes-the-ai-subsidy-trap (digest line 36), name: digest spells 'Stale Grut', extract 'Ståle Grut' (diacritics)
 - low, journalism-escapes-the-ai-subsidy-trap (digest line 36), quote: digest quotes "as little as a few percent"; extract quote is "Running open models on hardware inside the newsroom is key to journalistic independence."; the digest's words are not in the extract
-- low, news-orgs-find-new-ways-to-get-more-doers (digest line 39), quote: digest quotes "doers"; extract quote is "Coaching imparts a method; consultants advise on a project."
 - low, my-inbox-will-be-lousy-with-ai-products-i-dont-want (digest line 51), quote: digest quotes "janky and underwhelming"; extract quote is "Instead of chasing scale, smart publishers will prioritize deepening relationships with their communities and audiences."; the digest's words are not in the extract
 - low, the-backlash-against-ai-slop-is-just-getting-started (digest line 52), name: digest 'Melanie Green', extract 'Melanie C. Green'
 - low, local-news-funding-goes-local (digest line 63), name: digest 'Dale Anglin', extract 'Dale R. Anglin'
 - low, journalism-exits-the-safe-zone (digest line 65), name: digest 'Tracy Brown', extract 'Tracy L. Brown'
 - low, social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business (digest line 66), name: digest 'Danielle Belton', extract 'Danielle C. Belton'
 
-Digest figures that agree with an extract: 41.
+Digest figures that agree with an extract: 43.
 
 ## Pronouns to confirm
 

@@ -46,7 +46,7 @@ WORDNUM = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seve
            "thousand": 1000, "dozen": 12}
 SCALE = {"k": 1e3, "thousand": 1e3, "m": 1e6, "million": 1e6, "mn": 1e6,
          "b": 1e9, "bn": 1e9, "billion": 1e9}
-NUM_RE = re.compile(r"(\d[\d,]*(?:\.\d+)?)\s*(k|m|mn|b|bn|million|billion|thousand)?\b", re.I)
+NUM_RE = re.compile(r"(?<![A-Za-z])(\d+(?:,\d{3})*(?:\.\d+)?)(?:\s*(k|m|mn|b|bn|million|billion|thousand)\b)?", re.I)
 # Digest org abbreviations that are fine against the page bio.
 ORG_ALIASES = {"nyt": "new york times", "ap": "associated press", "lse": "london school of economics",
                "spiegel": "spiegel", "knight": "knight foundation"}
@@ -74,6 +74,8 @@ def numbers_in(text):
     """Numeric values (floats) in text, with scale words applied. Word numbers included."""
     out = set()
     t = (text or "").replace("\u00a0", " ")
+    # "1941-65" -> "1941-1965"
+    t = re.sub(r"\b(1[89]|20)(\d\d)\s*[-\u2013]\s*(\d\d)\b", lambda m: f"{m.group(1)}{m.group(2)}-{m.group(1)}{m.group(3)}", t)
     for m in NUM_RE.finditer(t):
         raw = m.group(1).replace(",", "")
         try:
@@ -92,8 +94,8 @@ def numbers_in(text):
 def digit_phrases(text):
     """Digit-bearing phrases with their numeric cores."""
     out = []
-    for m in re.finditer(r"\$?\d[\d,]*(?:\.\d+)?(?:\s*(?:%|percent|million|billion|[kKmMbB]n?\b|x\b))?", text or ""):
-        phrase = m.group(0).strip()
+    for m in re.finditer(r"(?<![A-Za-z])\$?\d+(?:,\d{3})*(?:\.\d+)?(?:\s*(?:%|percent|million|billion|[kKmMbB]n?\b|x\b))?", text or ""):
+        phrase = m.group(0).strip().rstrip(",.")
         out.append((phrase, numbers_in(phrase)))
     return out
 
@@ -204,7 +206,13 @@ def check_fidelity(s, rec, ext):
             if fld.endswith(".value"):
                 s.add("fidelity", "high", fld, "style rewrite changed a figure as written on the page",
                       before=before, after=after)
-            elif fld == "headline" or fld == "author.role_as_stated":
+            elif re.search(r"\b(\w+) \1\b", after, re.I) and not re.search(r"\b(\w+) \1\b", before, re.I):
+                s.add("fidelity", "high", fld, "style rewrite broke the sentence (doubled word)",
+                      before=before, after=after)
+            elif fld == "headline":
+                s.add("fidelity", "high", fld, "style rewrite changed the page's headline",
+                      before=before, after=after)
+            elif fld == "author.role_as_stated":
                 s.add("fidelity", "medium", fld, "style rewrite changed page text (headline or bio is the page's, not ours)",
                       before=before, after=after)
             elif fld.endswith(".measures") and re.search(r"\bmostly\b|\bmost\b", before):
@@ -381,12 +389,14 @@ def match_extract(entry, exts):
 
 
 def compare_digest(digest_path, exts, slugs, index):
-    dis, agree, noext = [], [], []
+    dis, agree, noext, unmatched = [], [], [], []
     listed = {fold(p["author"]): p["slug"] for p in index.get("pieces", [])}
     for en in parse_digest(digest_path):
         hits = match_extract(en, exts)
         dnums = [(p, c) for p, c in digit_phrases(en["text"]) if not is_year(p)]
         quotes = re.findall(r'"([^"]+)"', en["text"])
+        if not hits and (dnums or quotes):
+            unmatched.append({"line": en["line"], "digest": en["raw"][2:]})
         if not hits:
             missing = [n for n, _ in en["names"] if fold(n) in listed or not listed]
             if dnums or quotes:
@@ -427,8 +437,11 @@ def compare_digest(digest_path, exts, slugs, index):
                 dis.append(row(en, k, sev, "figure", f"digest figure '{phrase}' is {where}"))
             # sources the digest names in brackets
             for src in re.findall(r"\(([^)]*\d{4}[^)]*|[^)]*(?:study|Gallup|Pew|Reuters|Chartbeat)[^)]*)\)", en["text"]):
+                if not re.search(r"[A-Z][A-Za-z]{2,}|study", src):
+                    continue
+                src_x = src.replace("DNR", "Digital News Report")
                 srcs = " ".join(e.get("source") or "" for e in ext.get("evidence", []))
-                toks = [t for t in re.findall(r"[A-Za-z]{3,}", src) if t.lower() not in ("unnamed", "study")]
+                toks = [t for t in re.findall(r"[A-Za-z]{3,}", src_x) if t.lower() not in ("unnamed", "study")]
                 if "unnamed" in src.lower():
                     if not re.search(r"unnamed", srcs, re.I):
                         dis.append(row(en, k, "medium", "source", f"digest says source '{src}'; extract sources: {srcs}"))
@@ -439,6 +452,8 @@ def compare_digest(digest_path, exts, slugs, index):
                 allt = eq + " " + body_text
                 if fold(q).strip(" .") in fold(eq):
                     continue
+                if len(q.split()) <= 3 and fold(q) in fold(allt):
+                    continue  # a key phrase the digest quotes, present in the extract
                 dis.append(row(en, k, "low", "quote",
                                f"digest quotes \"{q}\"; extract quote is \"{eq}\"" + ("" if fold(q) in fold(allt) else "; the digest's words are not in the extract")))
         if len(hits) > 1 and len(en["names"]) > 1:
@@ -455,6 +470,7 @@ def compare_digest(digest_path, exts, slugs, index):
                 slugs[k].add("digest", d["severity"], f"digest:{d['kind']}", d["message"], digest_line=d["line"])
     for k in slugs:
         slugs[k].ran("digest")
+    noext += [dict(u, note="no extract matched by slug or name") for u in unmatched if u["line"] not in {n["line"] for n in noext}]
     return dis, agree, noext
 
 
@@ -474,6 +490,9 @@ def main():
             for f in sorted(exdir.glob("*.json")) if f.name != "index.json"}
     index = json.loads((exdir / "index.json").read_text()) if (exdir / "index.json").exists() else {}
     recs = {f.stem: json.loads(f.read_text()) for f in sorted(RECORDS.glob("*.json"))}
+    commits = sorted({m.group(1) for r in recs.values()
+                      for m in [re.search(r"@([0-9a-f]+):", r.get("verification", {}).get("extract", ""))] if m})
+    commit = ",".join(commits) or "unknown"
     slugs = {}
     for k, rec in recs.items():
         s = slugs[k] = Slug(k)
@@ -497,7 +516,7 @@ def main():
     report = {
         "generated_by": "tools/factcheck.py",
         "inputs": {"records": str(RECORDS.relative_to(CELL)), "extracts": str(exdir), "digest": a.digest,
-                   "extract_commit": "5f22045d069"},
+                   "extract_commit": commit},
         "summary": {"records": len(recs), "extracts": len(exts), "listed_in_index": len(index.get("pieces", [])),
                     "extracts_without_record": orphans,
                     "issues_by_severity": {k: counts.get(k, 0) for k in SEV_ORDER},
@@ -525,7 +544,7 @@ def markdown(report, slugs, rewrites):
     sm = report["summary"]
     c = sm["issues_by_severity"]
     L = ["# Fact-check: Predictions 2027 records", "",
-         f"Records {sm['records']}, extracts {sm['extracts']} (commit 5f22045d069), listed on the collection page {sm['listed_in_index']}. "
+         f"Records {sm['records']}, extracts {sm['extracts']} (commit {report['inputs']['extract_commit']}), listed on the collection page {sm['listed_in_index']}. "
          "Checked against the lead's extracts and digest only; no page was fetched, so every quote stays 'as extracted' until someone reads the page.", "",
          f"Issues: high {c['high']}, medium {c['medium']}, low {c['low']}, info {c['info']}. "
          f"Records with no issues: {len(sm['slugs_clean'])}.", "",
