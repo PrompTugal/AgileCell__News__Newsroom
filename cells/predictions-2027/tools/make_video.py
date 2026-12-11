@@ -128,6 +128,21 @@ def render_assets(cell, frames, cards):
             pg.set_content("<!doctype html><html><body style='margin:0;background:#fff'>" + svg + "</body></html>")
             pg.wait_for_timeout(200)
             pg.screenshot(path=os.path.join(frames, "chart-" + name + ".png"))
+            if name == "contradictions":
+                # Pages that fit the frame: whole contradiction blocks, split at the separator lines.
+                ys = pg.evaluate("""() => [...document.querySelector('svg').children]
+                    .filter(e => e.tagName === 'line').map(e => e.getBBox().y)""")
+                bounds = sorted(set(round(y) for y in ys)) + [h]
+                pages, top = [], bounds[0]
+                for a, b2 in zip(bounds, bounds[1:]):
+                    if b2 - top > 420 and a > top:
+                        pages.append((top, a)); top = a
+                pages.append((top, bounds[-1]))
+                for old_page in [f for f in os.listdir(frames) if f.startswith("chart-contradictions-p")]:
+                    os.remove(os.path.join(frames, old_page))
+                for k, (y0, y1) in enumerate(pages, 1):
+                    pg.screenshot(path=os.path.join(frames, f"chart-contradictions-p{k}.png"),
+                                  clip={"x": 0, "y": y0, "width": w, "height": y1 - y0})
             pg.close()
         b.close()
 
@@ -297,6 +312,7 @@ def main():
     }
 
     # Segments: (kind, image, duration, [(offset, end_offset, [lines])], label)
+    render_assets(cell, frames, cards)  # first, so the chart pages exist when the segments are listed
     segs = []
     segs.append(("still", "video/frames/title.png", 6.0,
                  [(0, 6, ["Nieman Lab's 2027 predictions, mapped. 103 pieces, one map.",
@@ -317,9 +333,13 @@ def main():
                      [(0, 4, [f"{th['label']}: {th['count']} pieces {THEME_LINES[th['id']]}",
                               f"Shown: {r['author']['name']}, “{r['headline']}”"])],
                      f"Theme {i} of {len(themes)}: {th['label']}"))
-    segs.append(("scroll", "video/frames/chart-contradictions.png", 11.0,
-                 [(0, 5.5, [f"{len(contra)} contradictions: pieces that say the opposite of each other."]),
-                  (5.5, 11, ["Authors as named on Nieman Lab. Here are two of the pairs."])], None))
+    cpages = sorted(f for f in os.listdir(os.path.join(cell, "video/frames")) if f.startswith("chart-contradictions-p"))
+    per = round(11.0 / len(cpages), 2)
+    for k, f in enumerate(cpages):
+        cap = (f"{len(contra)} contradictions: pieces that say the opposite of each other." if k == 0 else
+               "Authors as named on Nieman Lab. Here are two of the pairs." if k == len(cpages) - 1 else
+               f"The contradictions, {k + 1} of {len(cpages)}.")
+        segs.append(("chart", f"video/frames/{f}", per, [(0, per, [cap])], None))
     for cid, sa, ta, sb, tb in PAIRS:
         c = contra[cid]
         if sa not in c["a"]["slugs"] or sb not in c["b"]["slugs"]:
@@ -358,8 +378,6 @@ def main():
     total = t
     if not 60 <= total <= 120:
         raise SystemExit(f"total {total} s is outside 60 to 120 s")
-
-    render_assets(cell, frames, cards)
 
     tmp = tempfile.mkdtemp(prefix="mkvideo-")
     try:
