@@ -1,0 +1,77 @@
+{
+  "id": "sumi-aggarwal",
+  "kind": "author",
+  "title": "Sumi Aggarwal: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/dear-google-can-we-talk/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "dear-google-can-we-talk/piece",
+      "label": "Sumi Aggarwal: prediction for 2027",
+      "kind": "piece",
+      "summary": "An open appeal to Google as the traffic it sends to publishers falls sharply."
+    },
+    {
+      "id": "person:sumi-aggarwal",
+      "label": "Sumi Aggarwal",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "dear-google-can-we-talk/claim",
+      "label": "An open appeal to Google as the traffic it sends to publishers falls sharply",
+      "kind": "claim",
+      "summary": "An open appeal to Google as the traffic it sends to publishers falls sharply."
+    },
+    {
+      "id": "dear-google-can-we-talk/org-google",
+      "label": "Google",
+      "kind": "organisation",
+      "summary": "sending far fewer visitors to publishers"
+    },
+    {
+      "id": "dear-google-can-we-talk/org-chartbeat",
+      "label": "Chartbeat",
+      "kind": "organisation",
+      "summary": "source of the traffic figure"
+    },
+    {
+      "id": "dear-google-can-we-talk/evidence-1",
+      "label": "40% fewer",
+      "kind": "evidence",
+      "summary": "Visitors Google sent to publishers this year. Source: Chartbeat (Q3 2026), as cited by Sumi Aggarwal."
+    }
+  ],
+  "edges": [
+    {
+      "from": "dear-google-can-we-talk/piece",
+      "to": "person:sumi-aggarwal",
+      "rel": "authored-by"
+    },
+    {
+      "from": "dear-google-can-we-talk/piece",
+      "to": "dear-google-can-we-talk/claim",
+      "rel": "states"
+    },
+    {
+      "from": "dear-google-can-we-talk/claim",
+      "to": "dear-google-can-we-talk/org-google",
+      "rel": "cites"
+    },
+    {
+      "from": "dear-google-can-we-talk/claim",
+      "to": "dear-google-can-we-talk/org-chartbeat",
+      "rel": "cites"
+    },
+    {
+      "from": "dear-google-can-we-talk/evidence-1",
+      "to": "dear-google-can-we-talk/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "dear-google-can-we-talk/evidence-1",
+      "to": "dear-google-can-we-talk/org-chartbeat",
+      "rel": "cites"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> a pred:Piece ;
+    rdfs:label "Karina Montoya: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/karina-montoya> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> ;
+    pred:summary "News organisations can steer AI away from big tech capture, pointing to regulatory action such as the CMA's obligations on Google, CADE, an injunction in Norway and Meta pausing its terms."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/> .
+
+<https://promptugal.news/id/pred/person/karina-montoya> a pred:Person ;
+    rdfs:label "Karina Montoya"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-open-markets> ;
+    pred:kind "person" ;
+    pred:summary "Open Markets"@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> a pred:Claim ;
+    rdfs:label "News organisations can steer AI away from big tech capture, pointing to regulatory action…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-cade>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-cma>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-google>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-meta> ;
+    pred:kind "claim" ;
+    pred:summary "News organisations can steer AI away from big tech capture, pointing to regulatory action such as the CMA's obligations on Google, CADE, an injunction in Norway and Meta pausing its terms."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-cade> a pred:Organisation ;
+    rdfs:label "CADE"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/cade> ;
+    pred:kind "organisation" ;
+    pred:summary "named among regulators acting"@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-cma> a pred:Organisation ;
+    rdfs:label "CMA"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/cma> ;
+    pred:kind "organisation" ;
+    pred:summary "placed obligations on Google covering an AI opt-out and click data"@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-google> a pred:Organisation ;
+    rdfs:label "Google"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/google> ;
+    pred:kind "organisation" ;
+    pred:summary "subject of CMA obligations on AI opt-out and click data"@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-meta> a pred:Organisation ;
+    rdfs:label "Meta"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/meta> ;
+    pred:kind "organisation" ;
+    pred:summary "its terms were paused"@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-open-markets> a pred:Organisation ;
+    rdfs:label "Open Markets"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/open-markets> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+

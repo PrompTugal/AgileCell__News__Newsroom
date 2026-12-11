@@ -1,0 +1,38 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://promptugal.news/id/pred/piece/tbc-knobel#evidence-1> a pred:Evidence ;
+    rdfs:label "832"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Adults surveyed in Marin. Source: Marin survey, as cited by Lance Knobel."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-knobel#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-knobel#evidence-2> a pred:Evidence ;
+    rdfs:label "96%"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Of surveyed adults who value local news. Source: Marin survey, as cited by Lance Knobel."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-knobel#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-knobel#evidence-3> a pred:Evidence ;
+    rdfs:label "over half"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Of surveyed adults who find local information hard to find. Source: Marin survey, as cited by Lance Knobel."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-knobel#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-knobel#piece> a pred:Piece ;
+    rdfs:label "Lance Knobel: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/lance-knobel> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-knobel#claim> ;
+    pred:summary "A proximity paradox: people value local news but find local information hard to get."@en .
+
+<https://promptugal.news/id/pred/person/lance-knobel> a pred:Person ;
+    rdfs:label "Lance Knobel"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-knobel#claim> a pred:Claim ;
+    rdfs:label "A proximity paradox: people value local news but find local information hard to get"@en ;
+    pred:kind "claim" ;
+    pred:summary "A proximity paradox: people value local news but find local information hard to get."@en .
+

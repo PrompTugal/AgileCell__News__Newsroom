@@ -1,0 +1,83 @@
+{
+  "id": "aimee-rinehart",
+  "kind": "author",
+  "title": "Aimee Rinehart: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "label": "Aimee Rinehart: prediction for 2027",
+      "kind": "piece",
+      "summary": "Newsrooms will choose open, smaller AI models that do less but run locally and cost less. Quote: \"your information never has to leave the building\""
+    },
+    {
+      "id": "person:aimee-rinehart",
+      "label": "Aimee Rinehart",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "label": "Newsrooms will choose open, smaller AI models that do less but run locally and cost less",
+      "kind": "claim",
+      "summary": "Newsrooms will choose open, smaller AI models that do less but run locally and cost less."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/prod-ollama",
+      "label": "Ollama",
+      "kind": "product",
+      "summary": "local model runner"
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/prod-librechat",
+      "label": "LibreChat",
+      "kind": "product",
+      "summary": "open chat interface"
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/prod-obsidian",
+      "label": "Obsidian",
+      "kind": "product",
+      "summary": "used with MCP"
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/evidence-1",
+      "label": "10x cheaper",
+      "kind": "evidence",
+      "summary": "Cost of a mini model relative to a larger one. Source: not named in the digest, as cited by Aimee Rinehart."
+    }
+  ],
+  "edges": [
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "to": "person:aimee-rinehart",
+      "rel": "authored-by"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "rel": "states"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/prod-ollama",
+      "rel": "cites"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/prod-librechat",
+      "rel": "cites"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/prod-obsidian",
+      "rel": "cites"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/evidence-1",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/claim",
+      "rel": "supports"
+    }
+  ]
+}

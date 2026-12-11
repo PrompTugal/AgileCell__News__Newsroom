@@ -1,0 +1,30 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#piece> a pred:Piece ;
+    rdfs:label "Bernadette Meehan: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/bernadette-meehan> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim> ;
+    pred:summary "Calls for shared standards on attribution, consent and compensation for a people-first internet."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/> .
+
+<https://promptugal.news/id/pred/person/bernadette-meehan> a pred:Person ;
+    rdfs:label "Bernadette Meehan"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#org-wikimedia> ;
+    pred:kind "person" ;
+    pred:summary "Wikimedia"@en .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim> a pred:Claim ;
+    rdfs:label "Calls for shared standards on attribution, consent and compensation for a people-first…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Calls for shared standards on attribution, consent and compensation for a people-first internet."@en .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#org-wikimedia> a pred:Organisation ;
+    rdfs:label "Wikimedia"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/wikimedia> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+

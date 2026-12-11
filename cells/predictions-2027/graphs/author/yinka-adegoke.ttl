@@ -1,0 +1,26 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://promptugal.news/id/pred/piece/tbc-adegoke#piece> a pred:Piece ;
+    rdfs:label "Yinka Adegoke: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/yinka-adegoke> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-adegoke#claim> ;
+    pred:summary "Visual evidence will help rebuild trust."@en .
+
+<https://promptugal.news/id/pred/person/yinka-adegoke> a pred:Person ;
+    rdfs:label "Yinka Adegoke"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-adegoke#org-semafor> ;
+    pred:kind "person" ;
+    pred:summary "Semafor"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-adegoke#claim> a pred:Claim ;
+    rdfs:label "Visual evidence will help rebuild trust"@en ;
+    pred:kind "claim" ;
+    pred:summary "Visual evidence will help rebuild trust."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-adegoke#org-semafor> a pred:Organisation ;
+    rdfs:label "Semafor"@en ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+

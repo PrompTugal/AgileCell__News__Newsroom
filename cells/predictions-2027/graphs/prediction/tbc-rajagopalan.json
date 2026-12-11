@@ -1,0 +1,39 @@
+{
+  "id": "tbc-rajagopalan",
+  "kind": "prediction",
+  "title": "Rajagopalan: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Rajagopalan: prediction for 2027",
+      "kind": "piece",
+      "summary": "Rajagopalan: prediction for 2027"
+    },
+    {
+      "id": "person:rajagopalan",
+      "label": "Rajagopalan",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Rajagopalan: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Rajagopalan: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:rajagopalan",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    }
+  ]
+}

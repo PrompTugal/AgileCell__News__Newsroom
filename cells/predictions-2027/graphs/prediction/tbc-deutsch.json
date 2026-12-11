@@ -1,0 +1,39 @@
+{
+  "id": "tbc-deutsch",
+  "kind": "prediction",
+  "title": "Deutsch: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Deutsch: prediction for 2027",
+      "kind": "piece",
+      "summary": "Deutsch: prediction for 2027"
+    },
+    {
+      "id": "person:deutsch",
+      "label": "Deutsch",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Deutsch: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Deutsch: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:deutsch",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    }
+  ]
+}

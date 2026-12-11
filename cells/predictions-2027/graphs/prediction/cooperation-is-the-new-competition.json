@@ -1,0 +1,61 @@
+{
+  "id": "cooperation-is-the-new-competition",
+  "kind": "prediction",
+  "title": "Alexandra Borchardt: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Alexandra Borchardt: prediction for 2027",
+      "kind": "piece",
+      "summary": "Publishers will cooperate rather than compete, pooling data, because AI agents need journalism that machines can read. Quote: \"connection will likely be the new reach\""
+    },
+    {
+      "id": "person:alexandra-borchardt",
+      "label": "Alexandra Borchardt",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Publishers will cooperate rather than compete, pooling data, because AI agents need…",
+      "kind": "claim",
+      "summary": "Publishers will cooperate rather than compete, pooling data, because AI agents need journalism that machines can read."
+    },
+    {
+      "id": "org-drive",
+      "label": "DRIVE",
+      "kind": "organisation",
+      "summary": "a pool of German regional publishers sharing data"
+    },
+    {
+      "id": "evidence-1",
+      "label": "~30",
+      "kind": "evidence",
+      "summary": "German regional publishers pooling data in DRIVE. Source: not named in the digest, as cited by Alexandra Borchardt."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:alexandra-borchardt",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "org-drive",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    }
+  ]
+}

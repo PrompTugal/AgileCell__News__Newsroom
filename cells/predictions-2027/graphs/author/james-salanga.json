@@ -1,0 +1,50 @@
+{
+  "id": "james-salanga",
+  "kind": "author",
+  "title": "James Salanga: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-salanga/piece",
+      "label": "James Salanga: prediction for 2027",
+      "kind": "piece",
+      "summary": "Newsrooms need an ethical wall and should disclose grants and deal money from AI companies."
+    },
+    {
+      "id": "person:james-salanga",
+      "label": "James Salanga",
+      "kind": "person",
+      "summary": "The Objective"
+    },
+    {
+      "id": "tbc-salanga/claim",
+      "label": "Newsrooms need an ethical wall and should disclose grants and deal money from AI…",
+      "kind": "claim",
+      "summary": "Newsrooms need an ethical wall and should disclose grants and deal money from AI companies."
+    },
+    {
+      "id": "tbc-salanga/org-objective",
+      "label": "The Objective",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-salanga/piece",
+      "to": "person:james-salanga",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-salanga/piece",
+      "to": "tbc-salanga/claim",
+      "rel": "states"
+    },
+    {
+      "from": "person:james-salanga",
+      "to": "tbc-salanga/org-objective",
+      "rel": "affiliated-with"
+    }
+  ]
+}

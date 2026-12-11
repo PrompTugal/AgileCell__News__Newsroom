@@ -1,0 +1,39 @@
+{
+  "id": "karen-rundlet",
+  "kind": "author",
+  "title": "Karen Rundlet: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-rundlet/piece",
+      "label": "Karen Rundlet: prediction for 2027",
+      "kind": "piece",
+      "summary": "Karen Rundlet: prediction for 2027"
+    },
+    {
+      "id": "person:karen-rundlet",
+      "label": "Karen Rundlet",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-rundlet/claim",
+      "label": "Karen Rundlet: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Karen Rundlet: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-rundlet/piece",
+      "to": "person:karen-rundlet",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-rundlet/piece",
+      "to": "tbc-rundlet/claim",
+      "rel": "states"
+    }
+  ]
+}

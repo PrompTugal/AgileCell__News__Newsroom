@@ -1,0 +1,30 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://promptugal.news/id/pred/piece/tbc-salanga#piece> a pred:Piece ;
+    rdfs:label "James Salanga: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/james-salanga> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-salanga#claim> ;
+    pred:summary "Newsrooms need an ethical wall and should disclose grants and deal money from AI companies."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/person/james-salanga> a pred:Person ;
+    rdfs:label "James Salanga"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-salanga#org-objective> ;
+    pred:kind "person" ;
+    pred:summary "The Objective"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-salanga#claim> a pred:Claim ;
+    rdfs:label "Newsrooms need an ethical wall and should disclose grants and deal money from AI…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Newsrooms need an ethical wall and should disclose grants and deal money from AI companies."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-salanga#org-objective> a pred:Organisation ;
+    rdfs:label "The Objective"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/objective> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+

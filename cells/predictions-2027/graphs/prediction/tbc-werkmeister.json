@@ -1,0 +1,39 @@
+{
+  "id": "tbc-werkmeister",
+  "kind": "prediction",
+  "title": "Tristan Werkmeister: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Tristan Werkmeister: prediction for 2027",
+      "kind": "piece",
+      "summary": "Tristan Werkmeister: prediction for 2027"
+    },
+    {
+      "id": "person:tristan-werkmeister",
+      "label": "Tristan Werkmeister",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Tristan Werkmeister: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Tristan Werkmeister: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:tristan-werkmeister",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    }
+  ]
+}

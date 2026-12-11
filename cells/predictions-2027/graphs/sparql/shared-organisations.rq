@@ -1,0 +1,19 @@
+# Organisations named by more than one piece, counted from the prediction graphs.
+# Each organisation node in a prediction graph points (rdfs:seeAlso) at one shared IRI.
+PREFIX pred: <https://promptugal.news/ns/pred#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?organisation (COUNT(DISTINCT ?piece) AS ?pieces) (GROUP_CONCAT(DISTINCT ?title; separator=" | ") AS ?titles)
+WHERE {
+  ?piece a pred:Piece ;
+         rdfs:label ?title ;
+         pred:states ?claim .
+  ?claim a pred:Claim ;
+         pred:cites ?mention .
+  ?mention a pred:Organisation ;
+           rdfs:seeAlso ?org .
+  ?org rdfs:label ?organisation .
+}
+GROUP BY ?org ?organisation
+HAVING (COUNT(DISTINCT ?piece) > 1)
+ORDER BY DESC(?pieces) ?organisation

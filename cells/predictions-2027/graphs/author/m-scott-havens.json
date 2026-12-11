@@ -1,0 +1,77 @@
+{
+  "id": "m-scott-havens",
+  "kind": "author",
+  "title": "M. Scott Havens: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "subscriptions-in-a-world-of-agents/piece",
+      "label": "M. Scott Havens: prediction for 2027",
+      "kind": "piece",
+      "summary": "Agents will act for readers through MCP, and subscriptions will have to work in that world."
+    },
+    {
+      "id": "person:m-scott-havens",
+      "label": "M. Scott Havens",
+      "kind": "person",
+      "summary": "Dow Jones"
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/claim",
+      "label": "Agents will act for readers through MCP, and subscriptions will have to work in that…",
+      "kind": "claim",
+      "summary": "Agents will act for readers through MCP, and subscriptions will have to work in that world."
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/prod-mcp",
+      "label": "MCP",
+      "kind": "product",
+      "summary": "the protocol agents use to act for readers"
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/org-dow-jones",
+      "label": "Dow Jones",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/prediction-1",
+      "label": "By the end of 2027 a major publisher gets a significant channel through agent…",
+      "kind": "prediction",
+      "summary": "By the end of 2027 a major publisher gets a significant channel through agent integrations (checkable, by 2027-12-31)."
+    }
+  ],
+  "edges": [
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "person:m-scott-havens",
+      "rel": "authored-by"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "subscriptions-in-a-world-of-agents/claim",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/claim",
+      "to": "subscriptions-in-a-world-of-agents/prod-mcp",
+      "rel": "cites"
+    },
+    {
+      "from": "person:m-scott-havens",
+      "to": "subscriptions-in-a-world-of-agents/org-dow-jones",
+      "rel": "affiliated-with"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "subscriptions-in-a-world-of-agents/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/claim",
+      "to": "subscriptions-in-a-world-of-agents/prediction-1",
+      "rel": "supports"
+    }
+  ]
+}

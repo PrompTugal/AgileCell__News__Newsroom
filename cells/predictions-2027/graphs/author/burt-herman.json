@@ -1,0 +1,94 @@
+{
+  "id": "burt-herman",
+  "kind": "author",
+  "title": "Burt Herman: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/now-we-will-all-build/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "now-we-will-all-build/piece",
+      "label": "Burt Herman: prediction for 2027",
+      "kind": "piece",
+      "summary": "Journalists will all build their own tools, and builders take on maintenance, security and bots."
+    },
+    {
+      "id": "person:burt-herman",
+      "label": "Burt Herman",
+      "kind": "person",
+      "summary": "Hacks/Hackers"
+    },
+    {
+      "id": "now-we-will-all-build/claim",
+      "label": "Journalists will all build their own tools, and builders take on maintenance, security…",
+      "kind": "claim",
+      "summary": "Journalists will all build their own tools, and builders take on maintenance, security and bots."
+    },
+    {
+      "id": "now-we-will-all-build/org-planet-detroit",
+      "label": "Planet Detroit",
+      "kind": "organisation",
+      "summary": "built a newsletter tool"
+    },
+    {
+      "id": "now-we-will-all-build/org-sf-public-press",
+      "label": "SF Public Press",
+      "kind": "organisation",
+      "summary": "built a budgeting tool"
+    },
+    {
+      "id": "now-we-will-all-build/org-hacks-hackers",
+      "label": "Hacks/Hackers",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    },
+    {
+      "id": "now-we-will-all-build/evidence-1",
+      "label": "4h",
+      "kind": "evidence",
+      "summary": "Time to produce the Planet Detroit newsletter before its tool. Source: not named in the digest, as cited by Burt Herman."
+    },
+    {
+      "id": "now-we-will-all-build/evidence-2",
+      "label": "~30 min",
+      "kind": "evidence",
+      "summary": "Time to produce the Planet Detroit newsletter with its tool. Source: not named in the digest, as cited by Burt Herman."
+    }
+  ],
+  "edges": [
+    {
+      "from": "now-we-will-all-build/piece",
+      "to": "person:burt-herman",
+      "rel": "authored-by"
+    },
+    {
+      "from": "now-we-will-all-build/piece",
+      "to": "now-we-will-all-build/claim",
+      "rel": "states"
+    },
+    {
+      "from": "now-we-will-all-build/claim",
+      "to": "now-we-will-all-build/org-planet-detroit",
+      "rel": "cites"
+    },
+    {
+      "from": "now-we-will-all-build/claim",
+      "to": "now-we-will-all-build/org-sf-public-press",
+      "rel": "cites"
+    },
+    {
+      "from": "person:burt-herman",
+      "to": "now-we-will-all-build/org-hacks-hackers",
+      "rel": "affiliated-with"
+    },
+    {
+      "from": "now-we-will-all-build/evidence-1",
+      "to": "now-we-will-all-build/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "now-we-will-all-build/evidence-2",
+      "to": "now-we-will-all-build/claim",
+      "rel": "supports"
+    }
+  ]
+}

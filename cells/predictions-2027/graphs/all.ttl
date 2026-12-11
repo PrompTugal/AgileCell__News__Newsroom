@@ -1,0 +1,2684 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://promptugal.news/id/pred/piece/tbc-adair#piece> a pred:Piece ;
+    rdfs:label "Adair: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/adair> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-adair#claim> ;
+    pred:summary "Adair: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-adegoke#piece> a pred:Piece ;
+    rdfs:label "Yinka Adegoke: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/yinka-adegoke> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-adegoke#claim> ;
+    pred:summary "Visual evidence will help rebuild trust."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-allison#piece> a pred:Piece ;
+    rdfs:label "Allison: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/allison> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-allison#claim> ;
+    pred:summary "Allison: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-anand#evidence-1> a pred:Evidence ;
+    rdfs:label "33%"@en ;
+    pred:cites <https://promptugal.news/id/pred/piece/tbc-anand#org-gallup> ;
+    pred:kind "evidence" ;
+    pred:summary "Trust in media. Source: Gallup, as cited by Anika Anand."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-anand#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-anand#piece> a pred:Piece ;
+    rdfs:label "Anika Anand: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/anika-anand> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-anand#claim> ;
+    pred:summary "Civic media will become a field of its own."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-anglin#evidence-1> a pred:Evidence ;
+    rdfs:label "$87M"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Funding over three years. Source: not named in the digest, as cited by Dale Anglin."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-anglin#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-anglin#evidence-2> a pred:Evidence ;
+    rdfs:label "$53M"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Funding last year. Source: not named in the digest, as cited by Dale Anglin."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-anglin#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-anglin#piece> a pred:Piece ;
+    rdfs:label "Dale Anglin: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/dale-anglin> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-anglin#claim> ;
+    pred:summary "Dale Anglin: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-angwin#piece> a pred:Piece ;
+    rdfs:label "Julia Angwin: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/julia-angwin> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-angwin#claim> ;
+    pred:summary "Julia Angwin: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-artley#piece> a pred:Piece ;
+    rdfs:label "Meredith Artley: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/meredith-artley> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-artley#claim> ;
+    pred:summary "Meredith Artley: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-beckett#piece> a pred:Piece ;
+    rdfs:label "Charlie Beckett: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/charlie-beckett> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-beckett#claim> ;
+    pred:summary "AI will move into revenue-raising, and newsrooms should build human-centred services that compete with agentic AI. Quote: \"revenue-raising\""@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-belton#piece> a pred:Piece ;
+    rdfs:label "Danielle Belton: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/danielle-belton> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-belton#claim> ;
+    pred:summary "Publishers will jointly build a nonprofit social network that keeps bots out."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-brown#piece> a pred:Piece ;
+    rdfs:label "Tracy Brown: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/tracy-brown> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-brown#claim> ;
+    pred:summary "Tracy Brown: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-chan#piece> a pred:Piece ;
+    rdfs:label "Chan: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/chan> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-chan#claim> ;
+    pred:summary "Chan: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-chittal#piece> a pred:Piece ;
+    rdfs:label "Chittal: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/chittal> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-chittal#claim> ;
+    pred:summary "Chittal: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-darr#piece> a pred:Piece ;
+    rdfs:label "Darr: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/darr> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-darr#claim> ;
+    pred:summary "Darr: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-deutsch#piece> a pred:Piece ;
+    rdfs:label "Deutsch: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/deutsch> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-deutsch#claim> ;
+    pred:summary "Deutsch: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-donohue#piece> a pred:Piece ;
+    rdfs:label "Donohue: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/donohue> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-donohue#claim> ;
+    pred:summary "Donohue: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-dooling#piece> a pred:Piece ;
+    rdfs:label "Annemarie Dooling: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/annemarie-dooling> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-dooling#claim> ;
+    pred:summary "Annemarie Dooling: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-felix#piece> a pred:Piece ;
+    rdfs:label "Felix: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/felix> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-felix#claim> ;
+    pred:summary "Felix: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-gendron#piece> a pred:Piece ;
+    rdfs:label "Gendron: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/gendron> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-gendron#claim> ;
+    pred:summary "Gendron: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-glickhouse#piece> a pred:Piece ;
+    rdfs:label "Rachel Glickhouse: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/rachel-glickhouse> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-glickhouse#claim> ;
+    pred:summary "Rachel Glickhouse: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-green#piece> a pred:Piece ;
+    rdfs:label "Melanie Green: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/melanie-green> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-green#claim> ;
+    pred:summary "Melanie Green: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-headlee#piece> a pred:Piece ;
+    rdfs:label "Headlee: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/headlee> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-headlee#claim> ;
+    pred:summary "Headlee: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-hoffman#piece> a pred:Piece ;
+    rdfs:label "Kerri Hoffman: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/kerri-hoffman> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-hoffman#claim> ;
+    pred:summary "Kerri Hoffman: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-holcomb#piece> a pred:Piece ;
+    rdfs:label "Holcomb: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/holcomb> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-holcomb#claim> ;
+    pred:summary "Holcomb: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-johns#piece> a pred:Piece ;
+    rdfs:label "Johns: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/johns> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-johns#claim> ;
+    pred:summary "Johns: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-johnson#piece> a pred:Piece ;
+    rdfs:label "Johnson: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/johnson> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-johnson#claim> ;
+    pred:summary "Johnson: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-kahn#piece> a pred:Piece ;
+    rdfs:label "Gretel Kahn: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/gretel-kahn> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-kahn#claim> ;
+    pred:summary "Journalists will have to show that they are human."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-kellett#evidence-1> a pred:Evidence ;
+    rdfs:label "15%"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Revenue share Unilever pays. Source: not named in the digest, as cited by Ryan Kellett."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-kellett#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-kellett#piece> a pred:Piece ;
+    rdfs:label "Ryan Kellett: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ryan-kellett> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-kellett#claim> ;
+    pred:summary "Publishers will build armies of creators on revenue shares."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-kelly-nelson#piece> a pred:Piece ;
+    rdfs:label "Liz Kelly Nelson: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/liz-kelly-nelson> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-kelly-nelson#claim> ;
+    pred:summary "Liz Kelly Nelson: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-kings#piece> a pred:Piece ;
+    rdfs:label "Sipho Kings: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/sipho-kings> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-kings#claim> ;
+    pred:summary "Journalism should be worker-led and independent of platforms; the piece criticises Anthropic."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-knobel#evidence-1> a pred:Evidence ;
+    rdfs:label "832"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Adults surveyed in Marin. Source: Marin survey, as cited by Lance Knobel."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-knobel#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-knobel#evidence-2> a pred:Evidence ;
+    rdfs:label "96%"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Of surveyed adults who value local news. Source: Marin survey, as cited by Lance Knobel."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-knobel#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-knobel#evidence-3> a pred:Evidence ;
+    rdfs:label "over half"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Of surveyed adults who find local information hard to find. Source: Marin survey, as cited by Lance Knobel."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-knobel#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-knobel#piece> a pred:Piece ;
+    rdfs:label "Lance Knobel: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/lance-knobel> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-knobel#claim> ;
+    pred:summary "A proximity paradox: people value local news but find local information hard to get."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-kodner#evidence-1> a pred:Evidence ;
+    rdfs:label "$5/month"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Price of an unbundled newsletter. Source: not named in the digest, as cited by Lior Kodner."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-kodner#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-kodner#evidence-2> a pred:Evidence ;
+    rdfs:label "1,200+"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Paying subscribers in two months. Source: not named in the digest, as cited by Lior Kodner."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-kodner#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-kodner#evidence-3> a pred:Evidence ;
+    rdfs:label "3.5M"@en ;
+    pred:kind "evidence" ;
+    pred:summary "People paying NYT for non-news products. Source: not named in the digest, as cited by Lior Kodner."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-kodner#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-kodner#piece> a pred:Piece ;
+    rdfs:label "Lior Kodner: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/lior-kodner> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-kodner#claim> ;
+    pred:summary "Unbundled, paid newsletters can find payers quickly, and people pay for more than news."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-kolawole#piece> a pred:Piece ;
+    rdfs:label "Emi Kolawole: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/emi-kolawole> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-kolawole#claim> ;
+    pred:summary "Journalists will co-found companies building responsible AI."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-krewson#evidence-1> a pred:Evidence ;
+    rdfs:label "up to $20,000"@en ;
+    pred:kind "evidence" ;
+    pred:summary "California tax credit per full-time journalist. Source: not named in the digest, as cited by Chris Krewson."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-krewson#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-krewson#evidence-2> a pred:Evidence ;
+    rdfs:label "40%"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Share lacking media liability insurance. Source: not named in the digest, as cited by Chris Krewson."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-krewson#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-krewson#piece> a pred:Piece ;
+    rdfs:label "Chris Krewson: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/chris-krewson> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-krewson#claim> ;
+    pred:summary "Chris Krewson: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-kung#piece> a pred:Piece ;
+    rdfs:label "Ernest Kung: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ernest-kung> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-kung#claim> ;
+    pred:summary "AI use will split along regional, tribal lines."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-ladd#piece> a pred:Piece ;
+    rdfs:label "Ladd: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ladd> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-ladd#claim> ;
+    pred:summary "Ladd: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-lobdell#piece> a pred:Piece ;
+    rdfs:label "Rachel Lobdell: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/rachel-lobdell> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-lobdell#claim> ;
+    pred:summary "Rachel Lobdell: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-lowe#piece> a pred:Piece ;
+    rdfs:label "Lowe: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/lowe> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-lowe#claim> ;
+    pred:summary "Lowe: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-mader#piece> a pred:Piece ;
+    rdfs:label "Christiaan Mader: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/christiaan-mader> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-mader#claim> ;
+    pred:summary "AI products will disappoint. Quote: \"janky and underwhelming\""@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-mayer#piece> a pred:Piece ;
+    rdfs:label "Joy Mayer: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/joy-mayer> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-mayer#claim> ;
+    pred:summary "Joy Mayer: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-mehta#piece> a pred:Piece ;
+    rdfs:label "Swapneel Mehta: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/swapneel-mehta> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-mehta#claim> ;
+    pred:summary "Newsrooms will use simulation and digital twins of their audiences."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-mintz#piece> a pred:Piece ;
+    rdfs:label "Sam Mintz: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/sam-mintz> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-mintz#claim> ;
+    pred:summary "AI detectors will become a routine part of the work."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-moritz#piece> a pred:Piece ;
+    rdfs:label "Moritz: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/moritz> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-moritz#claim> ;
+    pred:summary "Moritz: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-myers#piece> a pred:Piece ;
+    rdfs:label "Kate Myers: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/kate-myers> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-myers#claim> ;
+    pred:summary "Newsrooms will have in-house doers, possibly fractional or shared between organisations."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-nadler#piece> a pred:Piece ;
+    rdfs:label "Nadler: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/nadler> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-nadler#claim> ;
+    pred:summary "Nadler: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-nash#evidence-1> a pred:Evidence ;
+    rdfs:label "$21M"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Size of an impact fund. Source: not named in the digest, as cited by Amalie Nash."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-nash#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-nash#evidence-2> a pred:Evidence ;
+    rdfs:label "400+"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Organisations on Indiegraf. Source: not named in the digest, as cited by Amalie Nash."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-nash#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-nash#evidence-3> a pred:Evidence ;
+    rdfs:label "$5M"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Programme-related investment in Indiegraf. Source: not named in the digest, as cited by Amalie Nash."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-nash#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-nash#piece> a pred:Piece ;
+    rdfs:label "Amalie Nash: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/amalie-nash> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-nash#claim> ;
+    pred:summary "Local news is becoming investable."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-nuzum#piece> a pred:Piece ;
+    rdfs:label "Nuzum: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/nuzum> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-nuzum#claim> ;
+    pred:summary "Nuzum: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-pressman#piece> a pred:Piece ;
+    rdfs:label "Pressman: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/pressman> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-pressman#claim> ;
+    pred:summary "Pressman: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-rajagopalan#piece> a pred:Piece ;
+    rdfs:label "Rajagopalan: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/rajagopalan> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-rajagopalan#claim> ;
+    pred:summary "Rajagopalan: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-ralston#piece> a pred:Piece ;
+    rdfs:label "Jon Ralston: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/jon-ralston> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-ralston#claim> ;
+    pred:summary "The culture of seeking validation will get worse."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-rispoli#piece> a pred:Piece ;
+    rdfs:label "Mike Rispoli: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/mike-rispoli> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-rispoli#claim> ;
+    pred:summary "Mike Rispoli: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-royal#piece> a pred:Piece ;
+    rdfs:label "Cindy Royal: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/cindy-royal> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-royal#claim> ;
+    pred:summary "Journalism school degrees will shift towards content creation and product management."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-rudd#evidence-1> a pred:Evidence ;
+    rdfs:label "99 of 100"@en ;
+    pred:kind "evidence" ;
+    pred:summary "AI infographics found misleading. Source: an unnamed study, as cited by Annie Rudd."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-rudd#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-rudd#piece> a pred:Piece ;
+    rdfs:label "Annie Rudd: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/annie-rudd> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-rudd#claim> ;
+    pred:summary "AI-made infographics mislead, so hand-drawn graphics will return."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-rundlet#piece> a pred:Piece ;
+    rdfs:label "Karen Rundlet: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/karen-rundlet> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-rundlet#claim> ;
+    pred:summary "Karen Rundlet: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-ryckman#piece> a pred:Piece ;
+    rdfs:label "Larry Ryckman: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/larry-ryckman> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-ryckman#claim> ;
+    pred:summary "Larry Ryckman: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-salanga#piece> a pred:Piece ;
+    rdfs:label "James Salanga: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/james-salanga> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-salanga#claim> ;
+    pred:summary "Newsrooms need an ethical wall and should disclose grants and deal money from AI companies."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-schneider#piece> a pred:Piece ;
+    rdfs:label "Schneider: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/schneider> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-schneider#claim> ;
+    pred:summary "Schneider: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-smith-galer#piece> a pred:Piece ;
+    rdfs:label "Smith Galer: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/smith-galer> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-smith-galer#claim> ;
+    pred:summary "Smith Galer: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-sweeney#piece> a pred:Piece ;
+    rdfs:label "Emily Sweeney: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/emily-sweeney> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-sweeney#claim> ;
+    pred:summary "Emily Sweeney: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-tofel#piece> a pred:Piece ;
+    rdfs:label "Tofel: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/tofel> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-tofel#claim> ;
+    pred:summary "Tofel: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-toff#piece> a pred:Piece ;
+    rdfs:label "Benjamin Toff: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/benjamin-toff> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/sceptics-and-offline> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-toff#claim> ;
+    pred:summary "Benjamin Toff: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-trielli#piece> a pred:Piece ;
+    rdfs:label "Daniel Trielli: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/daniel-trielli> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-trielli#claim> ;
+    pred:summary "Readers will expect to have a conversation with the news."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-truong#piece> a pred:Piece ;
+    rdfs:label "Truong: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/truong> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-truong#claim> ;
+    pred:summary "Truong: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-turner-wick#evidence-1> a pred:Evidence ;
+    rdfs:label "1,000+"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Subscriptions driven by one Globe story. Source: not named in the digest, as cited by Julia Turner / Julia Wick."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-turner-wick#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-turner-wick#piece> a pred:Piece ;
+    rdfs:label "Julia Turner / Julia Wick: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/julia-turner-julia-wick> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-turner-wick#claim> ;
+    pred:summary "For-profit local news can work."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-usher#piece> a pred:Piece ;
+    rdfs:label "Usher: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/usher> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-usher#claim> ;
+    pred:summary "Usher: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-werkmeister#piece> a pred:Piece ;
+    rdfs:label "Tristan Werkmeister: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/tristan-werkmeister> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-werkmeister#claim> ;
+    pred:summary "Tristan Werkmeister: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-white#evidence-1> a pred:Evidence ;
+    rdfs:label "85%"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Share of 270+ paywalls framed as access. Source: not named in the digest, as cited by Madeleine White."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-white#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-white#evidence-2> a pred:Evidence ;
+    rdfs:label "270+"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Paywalls reviewed. Source: not named in the digest, as cited by Madeleine White."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-white#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-white#evidence-3> a pred:Evidence ;
+    rdfs:label "up to 50x"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Lifetime value of Conde Nast members. Source: not named in the digest, as cited by Madeleine White."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-white#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-white#piece> a pred:Piece ;
+    rdfs:label "Madeleine White: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/madeleine-white> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-white#claim> ;
+    pred:summary "Paywalls are framed around access; micropayments and membership offer other routes."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-woods-branch#evidence-1> a pred:Evidence ;
+    rdfs:label "4"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Newsrooms testing the Civic Action Toolbox. Source: not named in the digest, as cited by Ashley Woods Branch."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-woods-branch#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-woods-branch#evidence-2> a pred:Evidence ;
+    rdfs:label "90+"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Newsrooms that asked about the Civic Action Toolbox. Source: not named in the digest, as cited by Ashley Woods Branch."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-woods-branch#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-woods-branch#evidence-3> a pred:Evidence ;
+    rdfs:label "40 x $200/month = $96,000/yr"@en ;
+    pred:example-of <https://promptugal.news/id/pred/piece/tbc-woods-branch#claim> ;
+    pred:kind "evidence" ;
+    pred:summary "Possible annual revenue if 40 newsrooms paid $200 a month. Source: the author. Illustrative, not a measurement."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-woods-branch#piece> a pred:Piece ;
+    rdfs:label "Ashley Woods Branch: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ashley-woods-branch> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-woods-branch#claim> ;
+    pred:summary "A new cottage industry of newsroom-built tools could earn revenue, shown by the Civic Action Toolbox. Quote: \"Claude does a lot of heavy lifting\""@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-workneh#evidence-1> a pred:Evidence ;
+    rdfs:label "42%"@en ;
+    pred:kind "evidence" ;
+    pred:summary "People who avoid news in 2026. Source: Reuters Digital News Report 2026, as cited by Lilly Workneh."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-workneh#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-workneh#evidence-2> a pred:Evidence ;
+    rdfs:label "29%"@en ;
+    pred:kind "evidence" ;
+    pred:summary "People who avoided news in 2017. Source: Reuters Digital News Report, as cited by Lilly Workneh."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-workneh#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-workneh#piece> a pred:Piece ;
+    rdfs:label "Lilly Workneh: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/lilly-workneh> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/business-models> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-workneh#claim> ;
+    pred:summary "News avoidance keeps rising."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-zamora#piece> a pred:Piece ;
+    rdfs:label "Zamora: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/zamora> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/the-rest> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-zamora#claim> ;
+    pred:summary "Zamora: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/piece/tbc-zirulnick#piece> a pred:Piece ;
+    rdfs:label "Ariel Zirulnick: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ariel-zirulnick> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-zirulnick#claim> ;
+    pred:summary "Newsrooms should be the second stop where people go to check what a chatbot told them. Quote: \"second stop\""@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+pred:Recommendation a owl:Class ;
+    rdfs:label "recommendation"@en ;
+    rdfs:comment "Something a piece says newsrooms or others should do, in our paraphrase."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:affiliated-with a owl:ObjectProperty ;
+    rdfs:label "affiliated with"@en ;
+    rdfs:comment "The person works for, or is stated on the page as part of, the organisation. Joins: person to organisation."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso prov:actedOnBehalfOf,
+        schema:affiliation .
+
+pred:answers a owl:ObjectProperty ;
+    rdfs:label "answers"@en ;
+    rdfs:comment "The source is a response to the problem the target describes. Joins: recommendation to claim; recommendation to prediction; claim to claim; piece to piece."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:authored-by a owl:ObjectProperty ;
+    rdfs:label "authored by"@en ;
+    rdfs:comment "The piece was written by the person. Joins: piece to person."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso prov:wasAttributedTo,
+        schema:author .
+
+pred:built-from a owl:DatatypeProperty ;
+    rdfs:label "built from"@en ;
+    rdfs:comment "The verification status of the record a piece node was built from: unverified-digest, read or fact-checked."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:contradicts a owl:ObjectProperty ;
+    rdfs:label "contradicts"@en ;
+    rdfs:comment "The source says the opposite of the target. Between pieces or authors: they disagree. Joins: claim to claim; prediction to prediction; claim to prediction; prediction to claim; evidence to claim; evidence to prediction; piece to piece; person to person."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:depends-on a owl:ObjectProperty ;
+    rdfs:label "depends on"@en ;
+    rdfs:comment "The source only holds if the target holds. Joins: prediction to claim; prediction to prediction; prediction to organisation; prediction to product; recommendation to claim; recommendation to prediction; claim to claim."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso prov:wasInfluencedBy .
+
+pred:example-of a owl:ObjectProperty ;
+    rdfs:label "example of"@en ;
+    rdfs:comment "The source is an instance of the target: an illustrative figure for a claim, or a piece of a theme. Joins: evidence to claim; evidence to prediction; organisation to claim; product to claim; piece to theme."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:extends a owl:ObjectProperty ;
+    rdfs:label "extends"@en ;
+    rdfs:comment "The source builds on the target and goes further. Joins: claim to claim; prediction to prediction; prediction to claim; recommendation to recommendation; piece to piece; person to person."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso schema:isBasedOn .
+
+pred:kind a owl:DatatypeProperty ;
+    rdfs:label "kind"@en ;
+    rdfs:comment "The node kind as written in the graph JSON (claim, evidence, ...)."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:note a owl:DatatypeProperty ;
+    rdfs:label "note"@en ;
+    rdfs:comment "Free text on an edge, such as why two pieces agree or disagree; attached to an rdf:Statement."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:states a owl:ObjectProperty ;
+    rdfs:label "states"@en ;
+    rdfs:comment "The piece makes this claim, prediction or recommendation. Joins: piece to claim; piece to prediction; piece to recommendation."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso prov:wasDerivedFrom .
+
+pred:summary a owl:DatatypeProperty ;
+    rdfs:label "summary"@en ;
+    rdfs:comment "A one or two sentence summary of the node, in our paraphrase."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:supports a owl:ObjectProperty ;
+    rdfs:label "supports"@en ;
+    rdfs:comment "The source gives a reason to believe the target. Between pieces or authors: they agree. Joins: evidence to claim; evidence to prediction; evidence to recommendation; claim to prediction; claim to claim; claim to recommendation; piece to piece; person to person."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+<https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#piece> a pred:Piece ;
+    rdfs:label "Duy Nguyen: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/duy-nguyen> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim> ;
+    pred:summary "AI work in newsrooms is a team effort: the Epstein Files Engine involved hundreds of journalists and fed dozens of stories, and ProPublica has open-sourced tools."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/> .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#evidence-1> a pred:Evidence ;
+    rdfs:label "150+"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Organisations supporting the A2A protocol. Source: not named in the digest, as cited by Scott Klein."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> a pred:Piece ;
+    rdfs:label "Scott Klein: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/scott-klein> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> ;
+    pred:summary "Licensing deals and blocking are not enough; newsrooms should run their own agents that talk to chatbots through open protocols such as A2A and MCP."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/> .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#evidence-1> a pred:Evidence ;
+    rdfs:label "~30"@en ;
+    pred:kind "evidence" ;
+    pred:summary "German regional publishers pooling data in DRIVE. Source: not named in the digest, as cited by Alexandra Borchardt."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#piece> a pred:Piece ;
+    rdfs:label "Alexandra Borchardt: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/alexandra-borchardt> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> ;
+    pred:summary "Publishers will cooperate rather than compete, pooling data, because AI agents need journalism that machines can read. Quote: \"connection will likely be the new reach\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/> .
+
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#evidence-1> a pred:Evidence ;
+    rdfs:label "40% fewer"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-chartbeat> ;
+    pred:kind "evidence" ;
+    pred:summary "Visitors Google sent to publishers this year. Source: Chartbeat (Q3 2026), as cited by Sumi Aggarwal."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> a pred:Piece ;
+    rdfs:label "Stale Grut: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/stale-grut> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim> ;
+    pred:summary "Today's flat-rate AI prices are subsidised; journalism should plan for metered pricing and turn to open-weight local models. Quote: \"as little as a few percent\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/> .
+
+<https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#piece> a pred:Piece ;
+    rdfs:label "Nina Ignaczak: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/nina-ignaczak> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#claim> ;
+    pred:summary "Local news will finish the job by acting as civic pathway providers."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/> .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#piece> a pred:Piece ;
+    rdfs:label "Sonali Verma: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/sonali-verma> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> ;
+    pred:summary "News organisations will come to value what they produce; the problem is focus, not money. Quote: \"News doesn't have a finance problem, it has a focus problem.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/> .
+
+<https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#evidence-1> a pred:Evidence ;
+    rdfs:label "1941-65"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Years the Farm Radio Forum ran. Source: not named in the digest, as cited by Robin Kwong."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#evidence-2> a pred:Evidence ;
+    rdfs:label "~1,600"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Forums in the Farm Radio Forum. Source: not named in the digest, as cited by Robin Kwong."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#piece> a pred:Piece ;
+    rdfs:label "Robin Kwong: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/robin-kwong> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim> ;
+    pred:summary "Newsroom agents should work proactively in community forums to help people discuss the news, drawing on the history of the Farm Radio Forum."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#evidence-1> a pred:Evidence ;
+    rdfs:label "10x cheaper"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Cost of a mini model relative to a larger one. Source: not named in the digest, as cited by Aimee Rinehart."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#piece> a pred:Piece ;
+    rdfs:label "Aimee Rinehart: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/aimee-rinehart> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> ;
+    pred:summary "Newsrooms will choose open, smaller AI models that do less but run locally and cost less. Quote: \"your information never has to leave the building\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/#piece> a pred:Piece ;
+    rdfs:label "Dmitry Shishkin: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/dmitry-shishkin> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/#claim> ;
+    pred:summary "Newsrooms will plan their tools in the way they plan content."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/> .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#evidence-1> a pred:Evidence ;
+    rdfs:label "4h"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Time to produce the Planet Detroit newsletter before its tool. Source: not named in the digest, as cited by Burt Herman."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#evidence-2> a pred:Evidence ;
+    rdfs:label "~30 min"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Time to produce the Planet Detroit newsletter with its tool. Source: not named in the digest, as cited by Burt Herman."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> a pred:Piece ;
+    rdfs:label "Burt Herman: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/burt-herman> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> ;
+    pred:summary "Journalists will all build their own tools, and builders take on maintenance, security and bots."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/now-we-will-all-build/> .
+
+<https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#piece> a pred:Piece ;
+    rdfs:label "Matt Karolian: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/matt-karolian> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#claim> ;
+    pred:summary "The first digital record of an event is scarce and valuable; publishers will become information companies that license knowledge graphs to enterprises."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/> .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#evidence-1> a pred:Evidence ;
+    rdfs:label "8%"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-pew> ;
+    pred:kind "evidence" ;
+    pred:summary "Click-through rate when an AI summary is shown. Source: Pew, as cited by Pete Pachal."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#evidence-2> a pred:Evidence ;
+    rdfs:label "15%"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-pew> ;
+    pred:kind "evidence" ;
+    pred:summary "Click-through rate without an AI summary. Source: Pew, as cited by Pete Pachal."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#evidence-3> a pred:Evidence ;
+    rdfs:label "1 per 200"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-tollbit> ;
+    pred:kind "evidence" ;
+    pred:summary "Bots per human visitors, the earlier figure in the 2025 rise. Source: TollBit, as cited by Pete Pachal."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#evidence-4> a pred:Evidence ;
+    rdfs:label "1 per 31"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-tollbit> ;
+    pred:kind "evidence" ;
+    pred:summary "Bots per human visitors after the rise during 2025. Source: TollBit, as cited by Pete Pachal."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim> .
+
+<https://www.niemanlab.org/2026/12/reality-bites/#piece> a pred:Piece ;
+    rdfs:label "Ole Reissmann: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ole-reissmann> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/reality-bites/#claim> ;
+    pred:summary "Personal agents will push explainers to people, so publishers need to get into the AI layer. Quote: \"AI layer\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/reality-bites/> .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#piece> a pred:Piece ;
+    rdfs:label "Bernadette Meehan: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/bernadette-meehan> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim> ;
+    pred:summary "Calls for shared standards on attribution, consent and compensation for a people-first internet."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/> .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> a pred:Piece ;
+    rdfs:label "M. Scott Havens: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/m-scott-havens> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim>,
+        <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prediction-1> ;
+    pred:summary "Agents will act for readers through MCP, and subscriptions will have to work in that world."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/> .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#piece> a pred:Piece ;
+    rdfs:label "Jaemark Tordecilla: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/jaemark-tordecilla> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/builders-and-open-models> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> ;
+    pred:summary "The builder-journalist is becoming what the creator-journalist was."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/> .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#piece> a pred:Piece ;
+    rdfs:label "Gina Chua: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/gina-chua> ;
+    pred:built-from "unverified-digest" ;
+    pred:example-of <https://promptugal.news/id/pred/theme/agents-as-readers> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim> ;
+    pred:summary "AI will upend the established order in news, with Semafor's bots reading the news budget and agentic newsrooms such as Mizal."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/> .
+
+<https://promptugal.news/id/pred/person/adair> a pred:Person ;
+    rdfs:label "Adair"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/aimee-rinehart> a pred:Person ;
+    rdfs:label "Aimee Rinehart"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/alexandra-borchardt> a pred:Person ;
+    rdfs:label "Alexandra Borchardt"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/allison> a pred:Person ;
+    rdfs:label "Allison"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/amalie-nash> a pred:Person ;
+    rdfs:label "Amalie Nash"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-nash#org-knight> ;
+    pred:kind "person" ;
+    pred:summary "Knight"@en .
+
+<https://promptugal.news/id/pred/person/anika-anand> a pred:Person ;
+    rdfs:label "Anika Anand"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/annemarie-dooling> a pred:Person ;
+    rdfs:label "Annemarie Dooling"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/annie-rudd> a pred:Person ;
+    rdfs:label "Annie Rudd"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/ariel-zirulnick> a pred:Person ;
+    rdfs:label "Ariel Zirulnick"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-zirulnick#org-bell> ;
+    pred:kind "person" ;
+    pred:summary "The Bell"@en .
+
+<https://promptugal.news/id/pred/person/ashley-woods-branch> a pred:Person ;
+    rdfs:label "Ashley Woods Branch"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-woods-branch#org-planet-detroit> ;
+    pred:kind "person" ;
+    pred:summary "Planet Detroit"@en .
+
+<https://promptugal.news/id/pred/person/benjamin-toff> a pred:Person ;
+    rdfs:label "Benjamin Toff"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/bernadette-meehan> a pred:Person ;
+    rdfs:label "Bernadette Meehan"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#org-wikimedia> ;
+    pred:kind "person" ;
+    pred:summary "Wikimedia"@en .
+
+<https://promptugal.news/id/pred/person/burt-herman> a pred:Person ;
+    rdfs:label "Burt Herman"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-hacks-hackers> ;
+    pred:kind "person" ;
+    pred:summary "Hacks/Hackers"@en .
+
+<https://promptugal.news/id/pred/person/chan> a pred:Person ;
+    rdfs:label "Chan"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/charlie-beckett> a pred:Person ;
+    rdfs:label "Charlie Beckett"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-beckett#org-lse-journalismai> ;
+    pred:kind "person" ;
+    pred:summary "LSE JournalismAI"@en .
+
+<https://promptugal.news/id/pred/person/chittal> a pred:Person ;
+    rdfs:label "Chittal"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/chris-krewson> a pred:Person ;
+    rdfs:label "Chris Krewson"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-krewson#org-lion> ;
+    pred:kind "person" ;
+    pred:summary "LION"@en .
+
+<https://promptugal.news/id/pred/person/christiaan-mader> a pred:Person ;
+    rdfs:label "Christiaan Mader"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/cindy-royal> a pred:Person ;
+    rdfs:label "Cindy Royal"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/dale-anglin> a pred:Person ;
+    rdfs:label "Dale Anglin"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-anglin#org-press-forward> ;
+    pred:kind "person" ;
+    pred:summary "Press Forward"@en .
+
+<https://promptugal.news/id/pred/person/daniel-trielli> a pred:Person ;
+    rdfs:label "Daniel Trielli"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/danielle-belton> a pred:Person ;
+    rdfs:label "Danielle Belton"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/darr> a pred:Person ;
+    rdfs:label "Darr"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/deutsch> a pred:Person ;
+    rdfs:label "Deutsch"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/dmitry-shishkin> a pred:Person ;
+    rdfs:label "Dmitry Shishkin"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/donohue> a pred:Person ;
+    rdfs:label "Donohue"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/duy-nguyen> a pred:Person ;
+    rdfs:label "Duy Nguyen"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#org-nyt> ;
+    pred:kind "person" ;
+    pred:summary "NYT"@en .
+
+<https://promptugal.news/id/pred/person/emi-kolawole> a pred:Person ;
+    rdfs:label "Emi Kolawole"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/emily-sweeney> a pred:Person ;
+    rdfs:label "Emily Sweeney"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/ernest-kung> a pred:Person ;
+    rdfs:label "Ernest Kung"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-kung#org-ap> ;
+    pred:kind "person" ;
+    pred:summary "AP"@en .
+
+<https://promptugal.news/id/pred/person/felix> a pred:Person ;
+    rdfs:label "Felix"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/gendron> a pred:Person ;
+    rdfs:label "Gendron"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/gina-chua> a pred:Person ;
+    rdfs:label "Gina Chua"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-tow-knight-semafor> ;
+    pred:kind "person" ;
+    pred:summary "Tow-Knight/Semafor"@en .
+
+<https://promptugal.news/id/pred/person/gretel-kahn> a pred:Person ;
+    rdfs:label "Gretel Kahn"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-kahn#org-reuters-institute> ;
+    pred:kind "person" ;
+    pred:summary "Reuters Institute"@en .
+
+<https://promptugal.news/id/pred/person/headlee> a pred:Person ;
+    rdfs:label "Headlee"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/holcomb> a pred:Person ;
+    rdfs:label "Holcomb"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/jaemark-tordecilla> a pred:Person ;
+    rdfs:label "Jaemark Tordecilla"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/james-salanga> a pred:Person ;
+    rdfs:label "James Salanga"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-salanga#org-objective> ;
+    pred:kind "person" ;
+    pred:summary "The Objective"@en .
+
+<https://promptugal.news/id/pred/person/johns> a pred:Person ;
+    rdfs:label "Johns"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/johnson> a pred:Person ;
+    rdfs:label "Johnson"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/jon-ralston> a pred:Person ;
+    rdfs:label "Jon Ralston"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/joy-mayer> a pred:Person ;
+    rdfs:label "Joy Mayer"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/julia-angwin> a pred:Person ;
+    rdfs:label "Julia Angwin"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/julia-turner-julia-wick> a pred:Person ;
+    rdfs:label "Julia Turner / Julia Wick"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-turner-wick#org-l-a-material> ;
+    pred:kind "person" ;
+    pred:summary "L.A. Material"@en .
+
+<https://promptugal.news/id/pred/person/karen-rundlet> a pred:Person ;
+    rdfs:label "Karen Rundlet"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/karina-montoya> a pred:Person ;
+    rdfs:label "Karina Montoya"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-open-markets> ;
+    pred:kind "person" ;
+    pred:summary "Open Markets"@en .
+
+<https://promptugal.news/id/pred/person/kate-myers> a pred:Person ;
+    rdfs:label "Kate Myers"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/kerri-hoffman> a pred:Person ;
+    rdfs:label "Kerri Hoffman"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/ladd> a pred:Person ;
+    rdfs:label "Ladd"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/lance-knobel> a pred:Person ;
+    rdfs:label "Lance Knobel"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/larry-ryckman> a pred:Person ;
+    rdfs:label "Larry Ryckman"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/lilly-workneh> a pred:Person ;
+    rdfs:label "Lilly Workneh"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/lior-kodner> a pred:Person ;
+    rdfs:label "Lior Kodner"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-kodner#org-haaretz> ;
+    pred:kind "person" ;
+    pred:summary "Haaretz"@en .
+
+<https://promptugal.news/id/pred/person/liz-kelly-nelson> a pred:Person ;
+    rdfs:label "Liz Kelly Nelson"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/lowe> a pred:Person ;
+    rdfs:label "Lowe"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/m-scott-havens> a pred:Person ;
+    rdfs:label "M. Scott Havens"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#org-dow-jones> ;
+    pred:kind "person" ;
+    pred:summary "Dow Jones"@en .
+
+<https://promptugal.news/id/pred/person/madeleine-white> a pred:Person ;
+    rdfs:label "Madeleine White"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/matt-karolian> a pred:Person ;
+    rdfs:label "Matt Karolian"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#org-boston-globe> ;
+    pred:kind "person" ;
+    pred:summary "Boston Globe"@en .
+
+<https://promptugal.news/id/pred/person/melanie-green> a pred:Person ;
+    rdfs:label "Melanie Green"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/meredith-artley> a pred:Person ;
+    rdfs:label "Meredith Artley"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/mike-rispoli> a pred:Person ;
+    rdfs:label "Mike Rispoli"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/moritz> a pred:Person ;
+    rdfs:label "Moritz"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/nadler> a pred:Person ;
+    rdfs:label "Nadler"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/nina-ignaczak> a pred:Person ;
+    rdfs:label "Nina Ignaczak"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#org-planet-detroit> ;
+    pred:kind "person" ;
+    pred:summary "Planet Detroit"@en .
+
+<https://promptugal.news/id/pred/person/nuzum> a pred:Person ;
+    rdfs:label "Nuzum"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/ole-reissmann> a pred:Person ;
+    rdfs:label "Ole Reissmann"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/reality-bites/#org-spiegel> ;
+    pred:kind "person" ;
+    pred:summary "Spiegel"@en .
+
+<https://promptugal.news/id/pred/person/pete-pachal> a pred:Person ;
+    rdfs:label "Pete Pachal"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/pressman> a pred:Person ;
+    rdfs:label "Pressman"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/rachel-glickhouse> a pred:Person ;
+    rdfs:label "Rachel Glickhouse"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/rachel-lobdell> a pred:Person ;
+    rdfs:label "Rachel Lobdell"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/rajagopalan> a pred:Person ;
+    rdfs:label "Rajagopalan"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/robin-kwong> a pred:Person ;
+    rdfs:label "Robin Kwong"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/ryan-kellett> a pred:Person ;
+    rdfs:label "Ryan Kellett"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/sam-mintz> a pred:Person ;
+    rdfs:label "Sam Mintz"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/schneider> a pred:Person ;
+    rdfs:label "Schneider"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/scott-klein> a pred:Person ;
+    rdfs:label "Scott Klein"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-envoy> ;
+    pred:kind "person" ;
+    pred:summary "Envoy"@en .
+
+<https://promptugal.news/id/pred/person/sipho-kings> a pred:Person ;
+    rdfs:label "Sipho Kings"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-kings#org-continent> ;
+    pred:kind "person" ;
+    pred:summary "The Continent"@en .
+
+<https://promptugal.news/id/pred/person/smith-galer> a pred:Person ;
+    rdfs:label "Smith Galer"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/sonali-verma> a pred:Person ;
+    rdfs:label "Sonali Verma"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-inma> ;
+    pred:kind "person" ;
+    pred:summary "INMA"@en .
+
+<https://promptugal.news/id/pred/person/stale-grut> a pred:Person ;
+    rdfs:label "Stale Grut"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#org-fritt-ord> ;
+    pred:kind "person" ;
+    pred:summary "Fritt Ord"@en .
+
+<https://promptugal.news/id/pred/person/sumi-aggarwal> a pred:Person ;
+    rdfs:label "Sumi Aggarwal"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/swapneel-mehta> a pred:Person ;
+    rdfs:label "Swapneel Mehta"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-mehta#org-simppl> ;
+    pred:kind "person" ;
+    pred:summary "SimPPL"@en .
+
+<https://promptugal.news/id/pred/person/tofel> a pred:Person ;
+    rdfs:label "Tofel"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/tracy-brown> a pred:Person ;
+    rdfs:label "Tracy Brown"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/tristan-werkmeister> a pred:Person ;
+    rdfs:label "Tristan Werkmeister"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/truong> a pred:Person ;
+    rdfs:label "Truong"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/usher> a pred:Person ;
+    rdfs:label "Usher"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/yinka-adegoke> a pred:Person ;
+    rdfs:label "Yinka Adegoke"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-adegoke#org-semafor> ;
+    pred:kind "person" ;
+    pred:summary "Semafor"@en .
+
+<https://promptugal.news/id/pred/person/zamora> a pred:Person ;
+    rdfs:label "Zamora"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-adair#claim> a pred:Claim ;
+    rdfs:label "Adair: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Adair: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-adegoke#claim> a pred:Claim ;
+    rdfs:label "Visual evidence will help rebuild trust"@en ;
+    pred:kind "claim" ;
+    pred:summary "Visual evidence will help rebuild trust."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-adegoke#org-semafor> a pred:Organisation ;
+    rdfs:label "Semafor"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/semafor> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-allison#claim> a pred:Claim ;
+    rdfs:label "Allison: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Allison: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-anglin#org-press-forward> a pred:Organisation ;
+    rdfs:label "Press Forward"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/press-forward> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-angwin#claim> a pred:Claim ;
+    rdfs:label "Julia Angwin: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Julia Angwin: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-artley#claim> a pred:Claim ;
+    rdfs:label "Meredith Artley: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Meredith Artley: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-beckett#claim> a pred:Claim ;
+    rdfs:label "AI will move into revenue-raising, and newsrooms should build human-centred services that…"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI will move into revenue-raising, and newsrooms should build human-centred services that compete with agentic AI."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-beckett#org-lse-journalismai> a pred:Organisation ;
+    rdfs:label "LSE JournalismAI"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/lse-journalismai> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-belton#claim> a pred:Claim ;
+    rdfs:label "Publishers will jointly build a nonprofit social network that keeps bots out"@en ;
+    pred:kind "claim" ;
+    pred:summary "Publishers will jointly build a nonprofit social network that keeps bots out."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-brown#claim> a pred:Claim ;
+    rdfs:label "Tracy Brown: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Tracy Brown: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-chan#claim> a pred:Claim ;
+    rdfs:label "Chan: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Chan: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-chittal#claim> a pred:Claim ;
+    rdfs:label "Chittal: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Chittal: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-darr#claim> a pred:Claim ;
+    rdfs:label "Darr: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Darr: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-deutsch#claim> a pred:Claim ;
+    rdfs:label "Deutsch: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Deutsch: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-donohue#claim> a pred:Claim ;
+    rdfs:label "Donohue: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Donohue: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-dooling#claim> a pred:Claim ;
+    rdfs:label "Annemarie Dooling: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Annemarie Dooling: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-felix#claim> a pred:Claim ;
+    rdfs:label "Felix: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Felix: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-gendron#claim> a pred:Claim ;
+    rdfs:label "Gendron: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Gendron: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-glickhouse#claim> a pred:Claim ;
+    rdfs:label "Rachel Glickhouse: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Rachel Glickhouse: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-green#claim> a pred:Claim ;
+    rdfs:label "Melanie Green: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Melanie Green: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-headlee#claim> a pred:Claim ;
+    rdfs:label "Headlee: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Headlee: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-hoffman#claim> a pred:Claim ;
+    rdfs:label "Kerri Hoffman: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Kerri Hoffman: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-holcomb#claim> a pred:Claim ;
+    rdfs:label "Holcomb: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Holcomb: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-johns#claim> a pred:Claim ;
+    rdfs:label "Johns: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Johns: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-johnson#claim> a pred:Claim ;
+    rdfs:label "Johnson: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Johnson: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kahn#claim> a pred:Claim ;
+    rdfs:label "Journalists will have to show that they are human"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalists will have to show that they are human."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kahn#org-reuters-institute> a pred:Organisation ;
+    rdfs:label "Reuters Institute"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/reuters-institute> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kellett#org-unilever> a pred:Organisation ;
+    rdfs:label "Unilever"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/unilever> ;
+    pred:kind "organisation" ;
+    pred:summary "pays creators a 15% share"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kelly-nelson#claim> a pred:Claim ;
+    rdfs:label "Liz Kelly Nelson: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Liz Kelly Nelson: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kings#claim> a pred:Claim ;
+    rdfs:label "Journalism should be worker-led and independent of platforms; the piece criticises…"@en ;
+    pred:cites <https://promptugal.news/id/pred/piece/tbc-kings#org-anthropic> ;
+    pred:kind "claim" ;
+    pred:summary "Journalism should be worker-led and independent of platforms; the piece criticises Anthropic."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kings#org-anthropic> a pred:Organisation ;
+    rdfs:label "Anthropic"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/anthropic> ;
+    pred:kind "organisation" ;
+    pred:summary "criticised in the piece"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kings#org-continent> a pred:Organisation ;
+    rdfs:label "The Continent"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/continent> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kodner#org-haaretz> a pred:Organisation ;
+    rdfs:label "Haaretz"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/haaretz> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kodner#org-nyt> a pred:Organisation ;
+    rdfs:label "NYT"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/nyt> ;
+    pred:kind "organisation" ;
+    pred:summary "3.5M pay for its non-news products"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kolawole#claim> a pred:Claim ;
+    rdfs:label "Journalists will co-found companies building responsible AI"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalists will co-found companies building responsible AI."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-krewson#org-lion> a pred:Organisation ;
+    rdfs:label "LION"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/lion> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kung#claim> a pred:Claim ;
+    rdfs:label "AI use will split along regional, tribal lines"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI use will split along regional, tribal lines."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kung#org-ap> a pred:Organisation ;
+    rdfs:label "AP"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/ap> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-ladd#claim> a pred:Claim ;
+    rdfs:label "Ladd: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Ladd: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-lobdell#claim> a pred:Claim ;
+    rdfs:label "Rachel Lobdell: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Rachel Lobdell: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-lowe#claim> a pred:Claim ;
+    rdfs:label "Lowe: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Lowe: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-mader#claim> a pred:Claim ;
+    rdfs:label "AI products will disappoint"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI products will disappoint."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-mayer#claim> a pred:Claim ;
+    rdfs:label "Joy Mayer: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Joy Mayer: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-mehta#claim> a pred:Claim ;
+    rdfs:label "Newsrooms will use simulation and digital twins of their audiences"@en ;
+    pred:kind "claim" ;
+    pred:summary "Newsrooms will use simulation and digital twins of their audiences."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-mehta#org-simppl> a pred:Organisation ;
+    rdfs:label "SimPPL"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/simppl> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-mintz#claim> a pred:Claim ;
+    rdfs:label "AI detectors will become a routine part of the work"@en ;
+    pred:cites <https://promptugal.news/id/pred/piece/tbc-mintz#prod-pangram> ;
+    pred:kind "claim" ;
+    pred:summary "AI detectors will become a routine part of the work."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-mintz#prod-pangram> a pred:Product ;
+    rdfs:label "Pangram"@en ;
+    pred:kind "product" ;
+    pred:summary "an AI detector named as an example"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-moritz#claim> a pred:Claim ;
+    rdfs:label "Moritz: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Moritz: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-myers#claim> a pred:Claim ;
+    rdfs:label "Newsrooms will have in-house doers, possibly fractional or shared between organisations"@en ;
+    pred:kind "claim" ;
+    pred:summary "Newsrooms will have in-house doers, possibly fractional or shared between organisations."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-nadler#claim> a pred:Claim ;
+    rdfs:label "Nadler: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Nadler: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-nash#org-indiegraf> a pred:Organisation ;
+    rdfs:label "Indiegraf"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/indiegraf> ;
+    pred:kind "organisation" ;
+    pred:summary "400+ organisations; received a $5M PRI"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-nash#org-knight> a pred:Organisation ;
+    rdfs:label "Knight"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/knight> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-nash#org-village-media> a pred:Organisation ;
+    rdfs:label "Village Media"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/village-media> ;
+    pred:kind "organisation" ;
+    pred:summary "named as an example"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-nuzum#claim> a pred:Claim ;
+    rdfs:label "Nuzum: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Nuzum: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-pressman#claim> a pred:Claim ;
+    rdfs:label "Pressman: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Pressman: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-rajagopalan#claim> a pred:Claim ;
+    rdfs:label "Rajagopalan: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Rajagopalan: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-ralston#claim> a pred:Claim ;
+    rdfs:label "The culture of seeking validation will get worse"@en ;
+    pred:kind "claim" ;
+    pred:summary "The culture of seeking validation will get worse."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-rispoli#claim> a pred:Claim ;
+    rdfs:label "Mike Rispoli: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Mike Rispoli: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-royal#claim> a pred:Claim ;
+    rdfs:label "Journalism school degrees will shift towards content creation and product management"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalism school degrees will shift towards content creation and product management."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-rundlet#claim> a pred:Claim ;
+    rdfs:label "Karen Rundlet: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Karen Rundlet: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-ryckman#claim> a pred:Claim ;
+    rdfs:label "Larry Ryckman: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Larry Ryckman: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-salanga#claim> a pred:Claim ;
+    rdfs:label "Newsrooms need an ethical wall and should disclose grants and deal money from AI…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Newsrooms need an ethical wall and should disclose grants and deal money from AI companies."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-salanga#org-objective> a pred:Organisation ;
+    rdfs:label "The Objective"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/objective> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-schneider#claim> a pred:Claim ;
+    rdfs:label "Schneider: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Schneider: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-smith-galer#claim> a pred:Claim ;
+    rdfs:label "Smith Galer: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Smith Galer: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-sweeney#claim> a pred:Claim ;
+    rdfs:label "Emily Sweeney: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Emily Sweeney: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-tofel#claim> a pred:Claim ;
+    rdfs:label "Tofel: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Tofel: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-toff#claim> a pred:Claim ;
+    rdfs:label "Benjamin Toff: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Benjamin Toff: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-trielli#claim> a pred:Claim ;
+    rdfs:label "Readers will expect to have a conversation with the news"@en ;
+    pred:kind "claim" ;
+    pred:summary "Readers will expect to have a conversation with the news."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-truong#claim> a pred:Claim ;
+    rdfs:label "Truong: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Truong: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-turner-wick#org-globe> a pred:Organisation ;
+    rdfs:label "Globe"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/globe> ;
+    pred:kind "organisation" ;
+    pred:summary "one story drove over 1,000 subscriptions"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-turner-wick#org-l-a-material> a pred:Organisation ;
+    rdfs:label "L.A. Material"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/l-a-material> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-usher#claim> a pred:Claim ;
+    rdfs:label "Usher: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Usher: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-werkmeister#claim> a pred:Claim ;
+    rdfs:label "Tristan Werkmeister: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Tristan Werkmeister: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-white#org-conde-nast> a pred:Organisation ;
+    rdfs:label "Conde Nast"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/conde-nast> ;
+    pred:kind "organisation" ;
+    pred:summary "members with higher lifetime value"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-white#org-wapo> a pred:Organisation ;
+    rdfs:label "WaPo"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/wapo> ;
+    pred:kind "organisation" ;
+    pred:summary "trying micropayments"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-woods-branch#org-planet-detroit> a pred:Organisation ;
+    rdfs:label "Planet Detroit"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/planet-detroit> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-woods-branch#prod-civic-action-toolbox> a pred:Product ;
+    rdfs:label "Civic Action Toolbox"@en ;
+    pred:kind "product" ;
+    pred:summary "a tool being tested by newsrooms"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-woods-branch#prod-claude> a pred:Product ;
+    rdfs:label "Claude"@en ;
+    pred:kind "product" ;
+    pred:summary "does a share of the heavy lifting in building it"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-zamora#claim> a pred:Claim ;
+    rdfs:label "Zamora: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Zamora: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-zirulnick#claim> a pred:Claim ;
+    rdfs:label "Newsrooms should be the second stop where people go to check what a chatbot told them"@en ;
+    pred:kind "claim" ;
+    pred:summary "Newsrooms should be the second stop where people go to check what a chatbot told them."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-zirulnick#org-bell> a pred:Organisation ;
+    rdfs:label "The Bell"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/bell> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+pred:Prediction a owl:Class ;
+    rdfs:label "prediction"@en ;
+    rdfs:comment "A forecast a piece makes about 2027 or later, in our paraphrase. The summary says whether it is checkable and by when."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso schema:Claim .
+
+<https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim> a pred:Claim ;
+    rdfs:label "AI work in newsrooms is a team effort: the Epstein Files Engine involved hundreds of…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#org-propublica>,
+        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#prod-epstein-files-engine> ;
+    pred:kind "claim" ;
+    pred:summary "AI work in newsrooms is a team effort: the Epstein Files Engine involved hundreds of journalists and fed dozens of stories, and ProPublica has open-sourced tools."@en .
+
+<https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#org-nyt> a pred:Organisation ;
+    rdfs:label "NYT"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/nyt> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#org-propublica> a pred:Organisation ;
+    rdfs:label "ProPublica"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/propublica> ;
+    pred:kind "organisation" ;
+    pred:summary "open-sourced its tools"@en .
+
+<https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#prod-epstein-files-engine> a pred:Product ;
+    rdfs:label "Epstein Files Engine"@en ;
+    pred:kind "product" ;
+    pred:summary "used by hundreds of journalists for dozens of stories"@en .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-envoy> a pred:Organisation ;
+    rdfs:label "Envoy"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/envoy> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#prod-a2a> a pred:Product ;
+    rdfs:label "A2A"@en ;
+    pred:kind "product" ;
+    pred:summary "agent-to-agent protocol newsroom agents could use"@en .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#prod-mcp> a pred:Product ;
+    rdfs:label "MCP"@en ;
+    pred:kind "product" ;
+    pred:summary "protocol newsroom agents could use to talk to chatbots"@en .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-drive> a pred:Organisation ;
+    rdfs:label "DRIVE"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/drive> ;
+    pred:kind "organisation" ;
+    pred:summary "a pool of German regional publishers sharing data"@en .
+
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-google> a pred:Organisation ;
+    rdfs:label "Google"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/google> ;
+    pred:kind "organisation" ;
+    pred:summary "sending far fewer visitors to publishers"@en .
+
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#piece> a pred:Piece ;
+    rdfs:label "Sumi Aggarwal: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/sumi-aggarwal> ;
+    pred:built-from "unverified-digest" ;
+    pred:cites <https://promptugal.news/id/pred/org/google> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> ;
+    pred:summary "An open appeal to Google as the traffic it sends to publishers falls sharply."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/> .
+
+<https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim> a pred:Claim ;
+    rdfs:label "Today's flat-rate AI prices are subsidised; journalism should plan for metered pricing…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prod-copilot> ;
+    pred:kind "claim" ;
+    pred:summary "Today's flat-rate AI prices are subsidised; journalism should plan for metered pricing and turn to open-weight local models."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#org-fritt-ord> a pred:Organisation ;
+    rdfs:label "Fritt Ord"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/fritt-ord> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prod-copilot> a pred:Product ;
+    rdfs:label "Copilot"@en ;
+    pred:kind "product" ;
+    pred:summary "moving to usage-based billing"@en .
+
+<https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#claim> a pred:Claim ;
+    rdfs:label "Local news will finish the job by acting as civic pathway providers"@en ;
+    pred:kind "claim" ;
+    pred:summary "Local news will finish the job by acting as civic pathway providers."@en .
+
+<https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#org-planet-detroit> a pred:Organisation ;
+    rdfs:label "Planet Detroit"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/planet-detroit> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> a pred:Claim ;
+    rdfs:label "News organisations will come to value what they produce; the problem is focus, not money"@en ;
+    pred:kind "claim" ;
+    pred:summary "News organisations will come to value what they produce; the problem is focus, not money."@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-inma> a pred:Organisation ;
+    rdfs:label "INMA"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/inma> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> a pred:Claim ;
+    rdfs:label "News organisations can steer AI away from big tech capture, pointing to regulatory action…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-cade>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-cma>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-google>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-meta> ;
+    pred:kind "claim" ;
+    pred:summary "News organisations can steer AI away from big tech capture, pointing to regulatory action such as the CMA's obligations on Google, CADE, an injunction in Norway and Meta pausing its terms."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-cade> a pred:Organisation ;
+    rdfs:label "CADE"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/cade> ;
+    pred:kind "organisation" ;
+    pred:summary "named among regulators acting"@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-cma> a pred:Organisation ;
+    rdfs:label "CMA"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/cma> ;
+    pred:kind "organisation" ;
+    pred:summary "placed obligations on Google covering an AI opt-out and click data"@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-google> a pred:Organisation ;
+    rdfs:label "Google"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/google> ;
+    pred:kind "organisation" ;
+    pred:summary "subject of CMA obligations on AI opt-out and click data"@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-meta> a pred:Organisation ;
+    rdfs:label "Meta"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/meta> ;
+    pred:kind "organisation" ;
+    pred:summary "its terms were paused"@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#org-open-markets> a pred:Organisation ;
+    rdfs:label "Open Markets"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/open-markets> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> a pred:Piece ;
+    rdfs:label "Karina Montoya: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/karina-montoya> ;
+    pred:built-from "unverified-digest" ;
+    pred:cites <https://promptugal.news/id/pred/org/google> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> ;
+    pred:summary "News organisations can steer AI away from big tech capture, pointing to regulatory action such as the CMA's obligations on Google, CADE, an injunction in Norway and Meta pausing its terms."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/> .
+
+<https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#org-farm-radio-forum> a pred:Organisation ;
+    rdfs:label "Farm Radio Forum"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/farm-radio-forum> ;
+    pred:kind "organisation" ;
+    pred:summary "historical model for community discussion of the news"@en .
+
+<https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#org-politico> a pred:Organisation ;
+    rdfs:label "Politico"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/politico> ;
+    pred:kind "organisation" ;
+    pred:summary "testing MCP connectors"@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prod-librechat> a pred:Product ;
+    rdfs:label "LibreChat"@en ;
+    pred:kind "product" ;
+    pred:summary "open chat interface"@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prod-obsidian> a pred:Product ;
+    rdfs:label "Obsidian"@en ;
+    pred:kind "product" ;
+    pred:summary "used with MCP"@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prod-ollama> a pred:Product ;
+    rdfs:label "Ollama"@en ;
+    pred:kind "product" ;
+    pred:summary "local model runner"@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/#claim> a pred:Claim ;
+    rdfs:label "Newsrooms will plan their tools in the way they plan content"@en ;
+    pred:kind "claim" ;
+    pred:summary "Newsrooms will plan their tools in the way they plan content."@en .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-hacks-hackers> a pred:Organisation ;
+    rdfs:label "Hacks/Hackers"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/hacks-hackers> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-planet-detroit> a pred:Organisation ;
+    rdfs:label "Planet Detroit"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/planet-detroit> ;
+    pred:kind "organisation" ;
+    pred:summary "built a newsletter tool"@en .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-sf-public-press> a pred:Organisation ;
+    rdfs:label "SF Public Press"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/sf-public-press> ;
+    pred:kind "organisation" ;
+    pred:summary "built a budgeting tool"@en .
+
+<https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#claim> a pred:Claim ;
+    rdfs:label "The first digital record of an event is scarce and valuable; publishers will become…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#org-appliedxl> ;
+    pred:kind "claim" ;
+    pred:summary "The first digital record of an event is scarce and valuable; publishers will become information companies that license knowledge graphs to enterprises."@en .
+
+<https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#org-appliedxl> a pred:Organisation ;
+    rdfs:label "AppliedXL"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/appliedxl> ;
+    pred:kind "organisation" ;
+    pred:summary "cited, with Francesco Marconi, as a model for licensing structured information"@en .
+
+<https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#org-boston-globe> a pred:Organisation ;
+    rdfs:label "Boston Globe"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/boston-globe> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-google> a pred:Organisation ;
+    rdfs:label "Google"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/google> ;
+    pred:kind "organisation" ;
+    pred:summary "named for payments to publishers"@en .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-parallel> a pred:Organisation ;
+    rdfs:label "Parallel"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/parallel> ;
+    pred:kind "organisation" ;
+    pred:summary "named among the bot payment options"@en .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> a pred:Piece ;
+    rdfs:label "Pete Pachal: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/pete-pachal> ;
+    pred:built-from "unverified-digest" ;
+    pred:cites <https://promptugal.news/id/pred/org/google> ;
+    pred:example-of <https://promptugal.news/id/pred/theme/ai-must-pay> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim> ;
+    pred:summary "Publishers will treat AI bots as paying customers, because AI summaries cut click-through and bot traffic is climbing fast relative to human visits. Quote: \"you can't take AI visibility to the bank and cash it\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/> .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#prod-cloudflare-pay-per-use> a pred:Product ;
+    rdfs:label "Cloudflare Pay Per Use"@en ;
+    pred:kind "product" ;
+    pred:summary "named among the ways to charge bots"@en .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#prod-microsoft-marketplace> a pred:Product ;
+    rdfs:label "Microsoft marketplace"@en ;
+    pred:kind "product" ;
+    pred:summary "named among the bot payment options"@en .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#prod-prorata-gist> a pred:Product ;
+    rdfs:label "ProRata/Gist"@en ;
+    pred:kind "product" ;
+    pred:summary "named among the ways publishers can be paid by AI"@en .
+
+<https://www.niemanlab.org/2026/12/reality-bites/#claim> a pred:Claim ;
+    rdfs:label "Personal agents will push explainers to people, so publishers need to get into the AI…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Personal agents will push explainers to people, so publishers need to get into the AI layer."@en .
+
+<https://www.niemanlab.org/2026/12/reality-bites/#org-spiegel> a pred:Organisation ;
+    rdfs:label "Spiegel"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/spiegel> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim> a pred:Claim ;
+    rdfs:label "Calls for shared standards on attribution, consent and compensation for a people-first…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Calls for shared standards on attribution, consent and compensation for a people-first internet."@en .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#org-wikimedia> a pred:Organisation ;
+    rdfs:label "Wikimedia"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/wikimedia> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim> a pred:Claim ;
+    rdfs:label "Agents will act for readers through MCP, and subscriptions will have to work in that…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prod-mcp> ;
+    pred:kind "claim" ;
+    pred:summary "Agents will act for readers through MCP, and subscriptions will have to work in that world."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prediction-1> .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#org-dow-jones> a pred:Organisation ;
+    rdfs:label "Dow Jones"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/dow-jones> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prod-mcp> a pred:Product ;
+    rdfs:label "MCP"@en ;
+    pred:kind "product" ;
+    pred:summary "the protocol agents use to act for readers"@en .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> a pred:Claim ;
+    rdfs:label "The builder-journalist is becoming what the creator-journalist was"@en ;
+    pred:kind "claim" ;
+    pred:summary "The builder-journalist is becoming what the creator-journalist was."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim> a pred:Claim ;
+    rdfs:label "AI will upend the established order in news, with Semafor's bots reading the news budget…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-semafor>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prod-mizal> ;
+    pred:kind "claim" ;
+    pred:summary "AI will upend the established order in news, with Semafor's bots reading the news budget and agentic newsrooms such as Mizal."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-semafor> a pred:Organisation ;
+    rdfs:label "Semafor"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/semafor> ;
+    pred:kind "organisation" ;
+    pred:summary "has bots that read the news budget"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-tow-knight-semafor> a pred:Organisation ;
+    rdfs:label "Tow-Knight/Semafor"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/tow-knight-semafor> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prod-mizal> a pred:Product ;
+    rdfs:label "Mizal"@en ;
+    pred:kind "product" ;
+    pred:summary "Florent Daudens' agentic newsroom"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-anand#claim> a pred:Claim ;
+    rdfs:label "Civic media will become a field of its own"@en ;
+    pred:cites <https://promptugal.news/id/pred/piece/tbc-anand#org-gallup> ;
+    pred:kind "claim" ;
+    pred:summary "Civic media will become a field of its own."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-anand#org-gallup> a pred:Organisation ;
+    rdfs:label "Gallup"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/gallup> ;
+    pred:kind "organisation" ;
+    pred:summary "source of the trust figure"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kellett#claim> a pred:Claim ;
+    rdfs:label "Publishers will build armies of creators on revenue shares"@en ;
+    pred:cites <https://promptugal.news/id/pred/piece/tbc-kellett#org-unilever> ;
+    pred:kind "claim" ;
+    pred:summary "Publishers will build armies of creators on revenue shares."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-rudd#claim> a pred:Claim ;
+    rdfs:label "AI-made infographics mislead, so hand-drawn graphics will return"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI-made infographics mislead, so hand-drawn graphics will return."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-turner-wick#claim> a pred:Claim ;
+    rdfs:label "For-profit local news can work"@en ;
+    pred:cites <https://promptugal.news/id/pred/piece/tbc-turner-wick#org-globe> ;
+    pred:kind "claim" ;
+    pred:summary "For-profit local news can work."@en .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> a pred:Claim ;
+    rdfs:label "Licensing deals and blocking are not enough; newsrooms should run their own agents that…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#prod-a2a>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#prod-mcp> ;
+    pred:kind "claim" ;
+    pred:summary "Licensing deals and blocking are not enough; newsrooms should run their own agents that talk to chatbots through open protocols such as A2A and MCP."@en .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> a pred:Claim ;
+    rdfs:label "Publishers will cooperate rather than compete, pooling data, because AI agents need…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-drive> ;
+    pred:kind "claim" ;
+    pred:summary "Publishers will cooperate rather than compete, pooling data, because AI agents need journalism that machines can read."@en .
+
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> a pred:Claim ;
+    rdfs:label "An open appeal to Google as the traffic it sends to publishers falls sharply"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-chartbeat>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-google> ;
+    pred:kind "claim" ;
+    pred:summary "An open appeal to Google as the traffic it sends to publishers falls sharply."@en .
+
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-chartbeat> a pred:Organisation ;
+    rdfs:label "Chartbeat"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/chartbeat> ;
+    pred:kind "organisation" ;
+    pred:summary "source of the traffic figure"@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> a pred:Claim ;
+    rdfs:label "Newsrooms will choose open, smaller AI models that do less but run locally and cost less"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prod-librechat>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prod-obsidian>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prod-ollama> ;
+    pred:kind "claim" ;
+    pred:summary "Newsrooms will choose open, smaller AI models that do less but run locally and cost less."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prediction-1> a pred:Prediction ;
+    rdfs:label "By the end of 2027 a major publisher gets a significant channel through agent…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "By the end of 2027 a major publisher gets a significant channel through agent integrations (checkable, by 2027-12-31)."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-anglin#claim> a pred:Claim ;
+    rdfs:label "Dale Anglin: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Dale Anglin: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-krewson#claim> a pred:Claim ;
+    rdfs:label "Chris Krewson: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Chris Krewson: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-workneh#claim> a pred:Claim ;
+    rdfs:label "News avoidance keeps rising"@en ;
+    pred:kind "claim" ;
+    pred:summary "News avoidance keeps rising."@en .
+
+pred:cites a owl:ObjectProperty ;
+    rdfs:label "cites"@en ;
+    rdfs:comment "The source names the target organisation or product, or takes a figure from it. Joins: claim to organisation; claim to product; prediction to organisation; prediction to product; recommendation to organisation; recommendation to product; evidence to organisation; evidence to product; piece to organisation; piece to product."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso schema:citation .
+
+<https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim> a pred:Claim ;
+    rdfs:label "Newsroom agents should work proactively in community forums to help people discuss the…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#org-farm-radio-forum>,
+        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#org-politico> ;
+    pred:kind "claim" ;
+    pred:summary "Newsroom agents should work proactively in community forums to help people discuss the news, drawing on the history of the Farm Radio Forum."@en .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> a pred:Claim ;
+    rdfs:label "Journalists will all build their own tools, and builders take on maintenance, security…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-planet-detroit>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-sf-public-press> ;
+    pred:kind "claim" ;
+    pred:summary "Journalists will all build their own tools, and builders take on maintenance, security and bots."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-pew> a pred:Organisation ;
+    rdfs:label "Pew"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/pew> ;
+    pred:kind "organisation" ;
+    pred:summary "source of the click-through comparison"@en .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-tollbit> a pred:Organisation ;
+    rdfs:label "TollBit"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/tollbit> ;
+    pred:kind "organisation" ;
+    pred:summary "source of the bot-to-human ratio; named among the ways to charge bots"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-knobel#claim> a pred:Claim ;
+    rdfs:label "A proximity paradox: people value local news but find local information hard to get"@en ;
+    pred:kind "claim" ;
+    pred:summary "A proximity paradox: people value local news but find local information hard to get."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kodner#claim> a pred:Claim ;
+    rdfs:label "Unbundled, paid newsletters can find payers quickly, and people pay for more than news"@en ;
+    pred:cites <https://promptugal.news/id/pred/piece/tbc-kodner#org-nyt> ;
+    pred:kind "claim" ;
+    pred:summary "Unbundled, paid newsletters can find payers quickly, and people pay for more than news."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-nash#claim> a pred:Claim ;
+    rdfs:label "Local news is becoming investable"@en ;
+    pred:cites <https://promptugal.news/id/pred/piece/tbc-nash#org-indiegraf>,
+        <https://promptugal.news/id/pred/piece/tbc-nash#org-village-media> ;
+    pred:kind "claim" ;
+    pred:summary "Local news is becoming investable."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-white#claim> a pred:Claim ;
+    rdfs:label "Paywalls are framed around access; micropayments and membership offer other routes"@en ;
+    pred:cites <https://promptugal.news/id/pred/piece/tbc-white#org-conde-nast>,
+        <https://promptugal.news/id/pred/piece/tbc-white#org-wapo> ;
+    pred:kind "claim" ;
+    pred:summary "Paywalls are framed around access; micropayments and membership offer other routes."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-woods-branch#claim> a pred:Claim ;
+    rdfs:label "A new cottage industry of newsroom-built tools could earn revenue, shown by the Civic…"@en ;
+    pred:cites <https://promptugal.news/id/pred/piece/tbc-woods-branch#prod-civic-action-toolbox>,
+        <https://promptugal.news/id/pred/piece/tbc-woods-branch#prod-claude> ;
+    pred:kind "claim" ;
+    pred:summary "A new cottage industry of newsroom-built tools could earn revenue, shown by the Civic Action Toolbox."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim> a pred:Claim ;
+    rdfs:label "Publishers will treat AI bots as paying customers, because AI summaries cut click-through…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-google>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-parallel>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-pew>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-tollbit>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#prod-cloudflare-pay-per-use>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#prod-microsoft-marketplace>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#prod-prorata-gist> ;
+    pred:kind "claim" ;
+    pred:summary "Publishers will treat AI bots as paying customers, because AI summaries cut click-through and bot traffic is climbing fast relative to human visits."@en .
+
+pred:Theme a owl:Class ;
+    rdfs:label "theme"@en ;
+    rdfs:comment "One of the cell's seven themes; used in the corpus graph."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso skos:Concept,
+        schema:DefinedTerm .
+
+<https://promptugal.news/id/pred/theme/agents-as-readers> a pred:Theme ;
+    rdfs:label "Agents as readers"@en ;
+    pred:kind "theme" ;
+    pred:summary "Software agents become a reading audience and a distribution channel."@en .
+
+<https://promptugal.news/id/pred/theme/ai-must-pay> a pred:Theme ;
+    rdfs:label "AI must pay"@en ;
+    pred:kind "theme" ;
+    pred:summary "AI companies should pay for, license or stop taking journalism."@en .
+
+<https://promptugal.news/id/pred/org/google> a pred:Organisation ;
+    rdfs:label "Google"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Named in 3 pieces."@en .
+
+<https://promptugal.news/id/pred/theme/provenance-and-proof-of-human> a pred:Theme ;
+    rdfs:label "Provenance and proof of human"@en ;
+    pred:kind "theme" ;
+    pred:summary "Showing where content comes from and that people made it."@en .
+
+<https://promptugal.news/id/pred/theme/sceptics-and-offline> a pred:Theme ;
+    rdfs:label "Sceptics and going offline"@en ;
+    pred:kind "theme" ;
+    pred:summary "Doubts about AI and platforms, and a turn to offline and in-person work."@en .
+
+<https://promptugal.news/id/pred/theme/builders-and-open-models> a pred:Theme ;
+    rdfs:label "Builders and open models"@en ;
+    pred:kind "theme" ;
+    pred:summary "Newsrooms build their own tools, often on open models."@en .
+
+pred:Product a owl:Class ;
+    rdfs:label "product"@en ;
+    rdfs:comment "A product or service named in a piece."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso schema:Product .
+
+<https://promptugal.news/id/pred/theme/business-models> a pred:Theme ;
+    rdfs:label "Business models"@en ;
+    pred:kind "theme" ;
+    pred:summary "How journalism is paid for: subscriptions, philanthropy, partnerships, creators."@en .
+
+<https://promptugal.news/ns/pred> a owl:Ontology ;
+    rdfs:label "Predictions 2027 graph vocabulary"@en ;
+    owl:versionInfo "1.0.0" .
+
+<https://promptugal.news/id/pred/theme/the-rest> a pred:Theme ;
+    rdfs:label "The rest"@en ;
+    pred:kind "theme" ;
+    pred:summary "Pieces outside the six main themes."@en .
+
+pred:Evidence a owl:Class ;
+    rdfs:label "evidence"@en ;
+    rdfs:comment "One number and its source. The label is the value as written; the summary says what it measures and who it comes from."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso prov:Entity .
+
+pred:Organisation a owl:Class ;
+    rdfs:label "organisation"@en ;
+    rdfs:comment "An organisation named in a piece, or the author's organisation as stated on the page."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso prov:Agent,
+        schema:Organization .
+
+pred:Claim a owl:Class ;
+    rdfs:label "claim"@en ;
+    rdfs:comment "An argument a piece makes; in a prediction graph, the thesis in our paraphrase."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso schema:Claim .
+
+pred:Person a owl:Class ;
+    rdfs:label "person"@en ;
+    rdfs:comment "The author of a piece, from the public bio on the page. No other people are modelled."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso prov:Person,
+        schema:Person .
+
+pred:Piece a owl:Class ;
+    rdfs:label "piece"@en ;
+    rdfs:comment "One Nieman Lab Predictions 2027 piece; its IRI is a fragment of the article URL."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso prov:Entity,
+        schema:OpinionNewsArticle .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/org/google> ;
+    rdf:predicate pred:cites ;
+    rdf:subject <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#piece> ;
+    pred:note "sending far fewer visitors to publishers"@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/org/google> ;
+    rdf:predicate pred:cites ;
+    rdf:subject <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
+    pred:note "named for payments to publishers"@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/org/google> ;
+    rdf:predicate pred:cites ;
+    rdf:subject <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> ;
+    pred:note "subject of CMA obligations on AI opt-out and click data"@en .
+

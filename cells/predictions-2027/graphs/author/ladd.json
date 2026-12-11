@@ -1,0 +1,39 @@
+{
+  "id": "ladd",
+  "kind": "author",
+  "title": "Ladd: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-ladd/piece",
+      "label": "Ladd: prediction for 2027",
+      "kind": "piece",
+      "summary": "Ladd: prediction for 2027"
+    },
+    {
+      "id": "person:ladd",
+      "label": "Ladd",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-ladd/claim",
+      "label": "Ladd: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Ladd: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-ladd/piece",
+      "to": "person:ladd",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-ladd/piece",
+      "to": "tbc-ladd/claim",
+      "rel": "states"
+    }
+  ]
+}

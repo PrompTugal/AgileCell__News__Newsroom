@@ -1,0 +1,39 @@
+{
+  "id": "kerri-hoffman",
+  "kind": "author",
+  "title": "Kerri Hoffman: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-hoffman/piece",
+      "label": "Kerri Hoffman: prediction for 2027",
+      "kind": "piece",
+      "summary": "Kerri Hoffman: prediction for 2027"
+    },
+    {
+      "id": "person:kerri-hoffman",
+      "label": "Kerri Hoffman",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-hoffman/claim",
+      "label": "Kerri Hoffman: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Kerri Hoffman: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-hoffman/piece",
+      "to": "person:kerri-hoffman",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-hoffman/piece",
+      "to": "tbc-hoffman/claim",
+      "rel": "states"
+    }
+  ]
+}

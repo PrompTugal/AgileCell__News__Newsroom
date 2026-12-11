@@ -1,0 +1,66 @@
+{
+  "id": "anika-anand",
+  "kind": "author",
+  "title": "Anika Anand: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-anand/piece",
+      "label": "Anika Anand: prediction for 2027",
+      "kind": "piece",
+      "summary": "Civic media will become a field of its own."
+    },
+    {
+      "id": "person:anika-anand",
+      "label": "Anika Anand",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-anand/claim",
+      "label": "Civic media will become a field of its own",
+      "kind": "claim",
+      "summary": "Civic media will become a field of its own."
+    },
+    {
+      "id": "tbc-anand/org-gallup",
+      "label": "Gallup",
+      "kind": "organisation",
+      "summary": "source of the trust figure"
+    },
+    {
+      "id": "tbc-anand/evidence-1",
+      "label": "33%",
+      "kind": "evidence",
+      "summary": "Trust in media. Source: Gallup, as cited by Anika Anand."
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-anand/piece",
+      "to": "person:anika-anand",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-anand/piece",
+      "to": "tbc-anand/claim",
+      "rel": "states"
+    },
+    {
+      "from": "tbc-anand/claim",
+      "to": "tbc-anand/org-gallup",
+      "rel": "cites"
+    },
+    {
+      "from": "tbc-anand/evidence-1",
+      "to": "tbc-anand/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "tbc-anand/evidence-1",
+      "to": "tbc-anand/org-gallup",
+      "rel": "cites"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://promptugal.news/id/pred/piece/tbc-mehta#piece> a pred:Piece ;
+    rdfs:label "Swapneel Mehta: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/swapneel-mehta> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-mehta#claim> ;
+    pred:summary "Newsrooms will use simulation and digital twins of their audiences."@en .
+
+<https://promptugal.news/id/pred/person/swapneel-mehta> a pred:Person ;
+    rdfs:label "Swapneel Mehta"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-mehta#org-simppl> ;
+    pred:kind "person" ;
+    pred:summary "SimPPL"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-mehta#claim> a pred:Claim ;
+    rdfs:label "Newsrooms will use simulation and digital twins of their audiences"@en ;
+    pred:kind "claim" ;
+    pred:summary "Newsrooms will use simulation and digital twins of their audiences."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-mehta#org-simppl> a pred:Organisation ;
+    rdfs:label "SimPPL"@en ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+

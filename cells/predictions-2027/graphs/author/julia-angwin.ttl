@@ -1,0 +1,20 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://promptugal.news/id/pred/piece/tbc-angwin#piece> a pred:Piece ;
+    rdfs:label "Julia Angwin: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/julia-angwin> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-angwin#claim> ;
+    pred:summary "Julia Angwin: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/person/julia-angwin> a pred:Person ;
+    rdfs:label "Julia Angwin"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-angwin#claim> a pred:Claim ;
+    rdfs:label "Julia Angwin: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Julia Angwin: prediction for 2027"@en .
+

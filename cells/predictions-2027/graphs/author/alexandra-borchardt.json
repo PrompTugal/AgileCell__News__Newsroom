@@ -1,0 +1,61 @@
+{
+  "id": "alexandra-borchardt",
+  "kind": "author",
+  "title": "Alexandra Borchardt: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "cooperation-is-the-new-competition/piece",
+      "label": "Alexandra Borchardt: prediction for 2027",
+      "kind": "piece",
+      "summary": "Publishers will cooperate rather than compete, pooling data, because AI agents need journalism that machines can read. Quote: \"connection will likely be the new reach\""
+    },
+    {
+      "id": "person:alexandra-borchardt",
+      "label": "Alexandra Borchardt",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/claim",
+      "label": "Publishers will cooperate rather than compete, pooling data, because AI agents need…",
+      "kind": "claim",
+      "summary": "Publishers will cooperate rather than compete, pooling data, because AI agents need journalism that machines can read."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/org-drive",
+      "label": "DRIVE",
+      "kind": "organisation",
+      "summary": "a pool of German regional publishers sharing data"
+    },
+    {
+      "id": "cooperation-is-the-new-competition/evidence-1",
+      "label": "~30",
+      "kind": "evidence",
+      "summary": "German regional publishers pooling data in DRIVE. Source: not named in the digest, as cited by Alexandra Borchardt."
+    }
+  ],
+  "edges": [
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "person:alexandra-borchardt",
+      "rel": "authored-by"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "cooperation-is-the-new-competition/claim",
+      "rel": "states"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/claim",
+      "to": "cooperation-is-the-new-competition/org-drive",
+      "rel": "cites"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/evidence-1",
+      "to": "cooperation-is-the-new-competition/claim",
+      "rel": "supports"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#piece> a pred:Piece ;
+    rdfs:label "Matt Karolian: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/matt-karolian> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#claim> ;
+    pred:summary "The first digital record of an event is scarce and valuable; publishers will become information companies that license knowledge graphs to enterprises."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/> .
+
+<https://promptugal.news/id/pred/person/matt-karolian> a pred:Person ;
+    rdfs:label "Matt Karolian"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#org-boston-globe> ;
+    pred:kind "person" ;
+    pred:summary "Boston Globe"@en .
+
+<https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#claim> a pred:Claim ;
+    rdfs:label "The first digital record of an event is scarce and valuable; publishers will become…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#org-appliedxl> ;
+    pred:kind "claim" ;
+    pred:summary "The first digital record of an event is scarce and valuable; publishers will become information companies that license knowledge graphs to enterprises."@en .
+
+<https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#org-appliedxl> a pred:Organisation ;
+    rdfs:label "AppliedXL"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/appliedxl> ;
+    pred:kind "organisation" ;
+    pred:summary "cited, with Francesco Marconi, as a model for licensing structured information"@en .
+
+<https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#org-boston-globe> a pred:Organisation ;
+    rdfs:label "Boston Globe"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/boston-globe> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+

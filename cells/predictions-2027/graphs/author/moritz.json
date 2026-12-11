@@ -1,0 +1,39 @@
+{
+  "id": "moritz",
+  "kind": "author",
+  "title": "Moritz: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-moritz/piece",
+      "label": "Moritz: prediction for 2027",
+      "kind": "piece",
+      "summary": "Moritz: prediction for 2027"
+    },
+    {
+      "id": "person:moritz",
+      "label": "Moritz",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-moritz/claim",
+      "label": "Moritz: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Moritz: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-moritz/piece",
+      "to": "person:moritz",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-moritz/piece",
+      "to": "tbc-moritz/claim",
+      "rel": "states"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "stronger-together-with-a-people-first-internet",
+  "kind": "prediction",
+  "title": "Bernadette Meehan: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Bernadette Meehan: prediction for 2027",
+      "kind": "piece",
+      "summary": "Calls for shared standards on attribution, consent and compensation for a people-first internet."
+    },
+    {
+      "id": "person:bernadette-meehan",
+      "label": "Bernadette Meehan",
+      "kind": "person",
+      "summary": "Wikimedia"
+    },
+    {
+      "id": "claim",
+      "label": "Calls for shared standards on attribution, consent and compensation for a people-first…",
+      "kind": "claim",
+      "summary": "Calls for shared standards on attribution, consent and compensation for a people-first internet."
+    },
+    {
+      "id": "org-wikimedia",
+      "label": "Wikimedia",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:bernadette-meehan",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "person:bernadette-meehan",
+      "to": "org-wikimedia",
+      "rel": "affiliated-with"
+    }
+  ]
+}

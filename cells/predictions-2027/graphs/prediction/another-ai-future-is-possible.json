@@ -1,0 +1,83 @@
+{
+  "id": "another-ai-future-is-possible",
+  "kind": "prediction",
+  "title": "Scott Klein: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/another-ai-future-is-possible/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Scott Klein: prediction for 2027",
+      "kind": "piece",
+      "summary": "Licensing deals and blocking are not enough; newsrooms should run their own agents that talk to chatbots through open protocols such as A2A and MCP."
+    },
+    {
+      "id": "person:scott-klein",
+      "label": "Scott Klein",
+      "kind": "person",
+      "summary": "Envoy"
+    },
+    {
+      "id": "claim",
+      "label": "Licensing deals and blocking are not enough; newsrooms should run their own agents that…",
+      "kind": "claim",
+      "summary": "Licensing deals and blocking are not enough; newsrooms should run their own agents that talk to chatbots through open protocols such as A2A and MCP."
+    },
+    {
+      "id": "prod-a2a",
+      "label": "A2A",
+      "kind": "product",
+      "summary": "agent-to-agent protocol newsroom agents could use"
+    },
+    {
+      "id": "prod-mcp",
+      "label": "MCP",
+      "kind": "product",
+      "summary": "protocol newsroom agents could use to talk to chatbots"
+    },
+    {
+      "id": "org-envoy",
+      "label": "Envoy",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    },
+    {
+      "id": "evidence-1",
+      "label": "150+",
+      "kind": "evidence",
+      "summary": "Organisations supporting the A2A protocol. Source: not named in the digest, as cited by Scott Klein."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:scott-klein",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prod-a2a",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "prod-mcp",
+      "rel": "cites"
+    },
+    {
+      "from": "person:scott-klein",
+      "to": "org-envoy",
+      "rel": "affiliated-with"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    }
+  ]
+}

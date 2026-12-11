@@ -1,0 +1,55 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://promptugal.news/id/pred/piece/tbc-white#evidence-1> a pred:Evidence ;
+    rdfs:label "85%"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Share of 270+ paywalls framed as access. Source: not named in the digest, as cited by Madeleine White."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-white#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-white#evidence-2> a pred:Evidence ;
+    rdfs:label "270+"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Paywalls reviewed. Source: not named in the digest, as cited by Madeleine White."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-white#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-white#evidence-3> a pred:Evidence ;
+    rdfs:label "up to 50x"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Lifetime value of Conde Nast members. Source: not named in the digest, as cited by Madeleine White."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-white#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-white#piece> a pred:Piece ;
+    rdfs:label "Madeleine White: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/madeleine-white> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-white#claim> ;
+    pred:summary "Paywalls are framed around access; micropayments and membership offer other routes."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/person/madeleine-white> a pred:Person ;
+    rdfs:label "Madeleine White"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-white#org-conde-nast> a pred:Organisation ;
+    rdfs:label "Conde Nast"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/conde-nast> ;
+    pred:kind "organisation" ;
+    pred:summary "members with higher lifetime value"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-white#org-wapo> a pred:Organisation ;
+    rdfs:label "WaPo"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/wapo> ;
+    pred:kind "organisation" ;
+    pred:summary "trying micropayments"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-white#claim> a pred:Claim ;
+    rdfs:label "Paywalls are framed around access; micropayments and membership offer other routes"@en ;
+    pred:cites <https://promptugal.news/id/pred/piece/tbc-white#org-conde-nast>,
+        <https://promptugal.news/id/pred/piece/tbc-white#org-wapo> ;
+    pred:kind "claim" ;
+    pred:summary "Paywalls are framed around access; micropayments and membership offer other routes."@en .
+

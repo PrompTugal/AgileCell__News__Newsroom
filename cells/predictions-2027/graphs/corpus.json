@@ -1,0 +1,1056 @@
+{
+  "id": "corpus",
+  "kind": "corpus",
+  "title": "Nieman Lab Predictions for Journalism 2027, mapped",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "theme:ai-must-pay",
+      "label": "AI must pay",
+      "kind": "theme",
+      "summary": "AI companies should pay for, license or stop taking journalism."
+    },
+    {
+      "id": "theme:agents-as-readers",
+      "label": "Agents as readers",
+      "kind": "theme",
+      "summary": "Software agents become a reading audience and a distribution channel."
+    },
+    {
+      "id": "theme:builders-and-open-models",
+      "label": "Builders and open models",
+      "kind": "theme",
+      "summary": "Newsrooms build their own tools, often on open models."
+    },
+    {
+      "id": "theme:provenance-and-proof-of-human",
+      "label": "Provenance and proof of human",
+      "kind": "theme",
+      "summary": "Showing where content comes from and that people made it."
+    },
+    {
+      "id": "theme:sceptics-and-offline",
+      "label": "Sceptics and going offline",
+      "kind": "theme",
+      "summary": "Doubts about AI and platforms, and a turn to offline and in-person work."
+    },
+    {
+      "id": "theme:business-models",
+      "label": "Business models",
+      "kind": "theme",
+      "summary": "How journalism is paid for: subscriptions, philanthropy, partnerships, creators."
+    },
+    {
+      "id": "theme:the-rest",
+      "label": "The rest",
+      "kind": "theme",
+      "summary": "Pieces outside the six main themes."
+    },
+    {
+      "id": "ai-isnt-just-a-tool-its-a-team-sport/piece",
+      "label": "Duy Nguyen: prediction for 2027",
+      "kind": "piece",
+      "summary": "AI work in newsrooms is a team effort: the Epstein Files Engine involved hundreds of journalists and fed dozens of stories, and ProPublica has open-sourced tools."
+    },
+    {
+      "id": "another-ai-future-is-possible/piece",
+      "label": "Scott Klein: prediction for 2027",
+      "kind": "piece",
+      "summary": "Licensing deals and blocking are not enough; newsrooms should run their own agents that talk to chatbots through open protocols such as A2A and MCP."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/piece",
+      "label": "Alexandra Borchardt: prediction for 2027",
+      "kind": "piece",
+      "summary": "Publishers will cooperate rather than compete, pooling data, because AI agents need journalism that machines can read. Quote: \"connection will likely be the new reach\""
+    },
+    {
+      "id": "dear-google-can-we-talk/piece",
+      "label": "Sumi Aggarwal: prediction for 2027",
+      "kind": "piece",
+      "summary": "An open appeal to Google as the traffic it sends to publishers falls sharply."
+    },
+    {
+      "id": "journalism-escapes-the-ai-subsidy-trap/piece",
+      "label": "Stale Grut: prediction for 2027",
+      "kind": "piece",
+      "summary": "Today's flat-rate AI prices are subsidised; journalism should plan for metered pricing and turn to open-weight local models. Quote: \"as little as a few percent\""
+    },
+    {
+      "id": "local-news-learns-to-finish-the-job/piece",
+      "label": "Nina Ignaczak: prediction for 2027",
+      "kind": "piece",
+      "summary": "Local news will finish the job by acting as civic pathway providers."
+    },
+    {
+      "id": "news-organizations-will-finally-understand-the-value-of-what-they-produce/piece",
+      "label": "Sonali Verma: prediction for 2027",
+      "kind": "piece",
+      "summary": "News organisations will come to value what they produce; the problem is focus, not money. Quote: \"News doesn't have a finance problem, it has a focus problem.\""
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "label": "Karina Montoya: prediction for 2027",
+      "kind": "piece",
+      "summary": "News organisations can steer AI away from big tech capture, pointing to regulatory action such as the CMA's obligations on Google, CADE, an injunction in Norway and Meta pausing its terms."
+    },
+    {
+      "id": "newsroom-ai-agents-should-help-people-talk-about-the-news/piece",
+      "label": "Robin Kwong: prediction for 2027",
+      "kind": "piece",
+      "summary": "Newsroom agents should work proactively in community forums to help people discuss the news, drawing on the history of the Farm Radio Forum."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "label": "Aimee Rinehart: prediction for 2027",
+      "kind": "piece",
+      "summary": "Newsrooms will choose open, smaller AI models that do less but run locally and cost less. Quote: \"your information never has to leave the building\""
+    },
+    {
+      "id": "newsrooms-will-plan-tools-the-way-they-plan-content/piece",
+      "label": "Dmitry Shishkin: prediction for 2027",
+      "kind": "piece",
+      "summary": "Newsrooms will plan their tools in the way they plan content."
+    },
+    {
+      "id": "now-we-will-all-build/piece",
+      "label": "Burt Herman: prediction for 2027",
+      "kind": "piece",
+      "summary": "Journalists will all build their own tools, and builders take on maintenance, security and bots."
+    },
+    {
+      "id": "own-the-immaculate-bit/piece",
+      "label": "Matt Karolian: prediction for 2027",
+      "kind": "piece",
+      "summary": "The first digital record of an event is scarce and valuable; publishers will become information companies that license knowledge graphs to enterprises."
+    },
+    {
+      "id": "publishers-will-start-seeing-bots-as-customers/piece",
+      "label": "Pete Pachal: prediction for 2027",
+      "kind": "piece",
+      "summary": "Publishers will treat AI bots as paying customers, because AI summaries cut click-through and bot traffic is climbing fast relative to human visits. Quote: \"you can't take AI visibility to the bank and cash it\""
+    },
+    {
+      "id": "reality-bites/piece",
+      "label": "Ole Reissmann: prediction for 2027",
+      "kind": "piece",
+      "summary": "Personal agents will push explainers to people, so publishers need to get into the AI layer. Quote: \"AI layer\""
+    },
+    {
+      "id": "stronger-together-with-a-people-first-internet/piece",
+      "label": "Bernadette Meehan: prediction for 2027",
+      "kind": "piece",
+      "summary": "Calls for shared standards on attribution, consent and compensation for a people-first internet."
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/piece",
+      "label": "M. Scott Havens: prediction for 2027",
+      "kind": "piece",
+      "summary": "Agents will act for readers through MCP, and subscriptions will have to work in that world."
+    },
+    {
+      "id": "tbc-adair/piece",
+      "label": "Adair: prediction for 2027",
+      "kind": "piece",
+      "summary": "Adair: prediction for 2027"
+    },
+    {
+      "id": "tbc-adegoke/piece",
+      "label": "Yinka Adegoke: prediction for 2027",
+      "kind": "piece",
+      "summary": "Visual evidence will help rebuild trust."
+    },
+    {
+      "id": "tbc-allison/piece",
+      "label": "Allison: prediction for 2027",
+      "kind": "piece",
+      "summary": "Allison: prediction for 2027"
+    },
+    {
+      "id": "tbc-anand/piece",
+      "label": "Anika Anand: prediction for 2027",
+      "kind": "piece",
+      "summary": "Civic media will become a field of its own."
+    },
+    {
+      "id": "tbc-anglin/piece",
+      "label": "Dale Anglin: prediction for 2027",
+      "kind": "piece",
+      "summary": "Dale Anglin: prediction for 2027"
+    },
+    {
+      "id": "tbc-angwin/piece",
+      "label": "Julia Angwin: prediction for 2027",
+      "kind": "piece",
+      "summary": "Julia Angwin: prediction for 2027"
+    },
+    {
+      "id": "tbc-artley/piece",
+      "label": "Meredith Artley: prediction for 2027",
+      "kind": "piece",
+      "summary": "Meredith Artley: prediction for 2027"
+    },
+    {
+      "id": "tbc-beckett/piece",
+      "label": "Charlie Beckett: prediction for 2027",
+      "kind": "piece",
+      "summary": "AI will move into revenue-raising, and newsrooms should build human-centred services that compete with agentic AI. Quote: \"revenue-raising\""
+    },
+    {
+      "id": "tbc-belton/piece",
+      "label": "Danielle Belton: prediction for 2027",
+      "kind": "piece",
+      "summary": "Publishers will jointly build a nonprofit social network that keeps bots out."
+    },
+    {
+      "id": "tbc-brown/piece",
+      "label": "Tracy Brown: prediction for 2027",
+      "kind": "piece",
+      "summary": "Tracy Brown: prediction for 2027"
+    },
+    {
+      "id": "tbc-chan/piece",
+      "label": "Chan: prediction for 2027",
+      "kind": "piece",
+      "summary": "Chan: prediction for 2027"
+    },
+    {
+      "id": "tbc-chittal/piece",
+      "label": "Chittal: prediction for 2027",
+      "kind": "piece",
+      "summary": "Chittal: prediction for 2027"
+    },
+    {
+      "id": "tbc-darr/piece",
+      "label": "Darr: prediction for 2027",
+      "kind": "piece",
+      "summary": "Darr: prediction for 2027"
+    },
+    {
+      "id": "tbc-deutsch/piece",
+      "label": "Deutsch: prediction for 2027",
+      "kind": "piece",
+      "summary": "Deutsch: prediction for 2027"
+    },
+    {
+      "id": "tbc-donohue/piece",
+      "label": "Donohue: prediction for 2027",
+      "kind": "piece",
+      "summary": "Donohue: prediction for 2027"
+    },
+    {
+      "id": "tbc-dooling/piece",
+      "label": "Annemarie Dooling: prediction for 2027",
+      "kind": "piece",
+      "summary": "Annemarie Dooling: prediction for 2027"
+    },
+    {
+      "id": "tbc-felix/piece",
+      "label": "Felix: prediction for 2027",
+      "kind": "piece",
+      "summary": "Felix: prediction for 2027"
+    },
+    {
+      "id": "tbc-gendron/piece",
+      "label": "Gendron: prediction for 2027",
+      "kind": "piece",
+      "summary": "Gendron: prediction for 2027"
+    },
+    {
+      "id": "tbc-glickhouse/piece",
+      "label": "Rachel Glickhouse: prediction for 2027",
+      "kind": "piece",
+      "summary": "Rachel Glickhouse: prediction for 2027"
+    },
+    {
+      "id": "tbc-green/piece",
+      "label": "Melanie Green: prediction for 2027",
+      "kind": "piece",
+      "summary": "Melanie Green: prediction for 2027"
+    },
+    {
+      "id": "tbc-headlee/piece",
+      "label": "Headlee: prediction for 2027",
+      "kind": "piece",
+      "summary": "Headlee: prediction for 2027"
+    },
+    {
+      "id": "tbc-hoffman/piece",
+      "label": "Kerri Hoffman: prediction for 2027",
+      "kind": "piece",
+      "summary": "Kerri Hoffman: prediction for 2027"
+    },
+    {
+      "id": "tbc-holcomb/piece",
+      "label": "Holcomb: prediction for 2027",
+      "kind": "piece",
+      "summary": "Holcomb: prediction for 2027"
+    },
+    {
+      "id": "tbc-johns/piece",
+      "label": "Johns: prediction for 2027",
+      "kind": "piece",
+      "summary": "Johns: prediction for 2027"
+    },
+    {
+      "id": "tbc-johnson/piece",
+      "label": "Johnson: prediction for 2027",
+      "kind": "piece",
+      "summary": "Johnson: prediction for 2027"
+    },
+    {
+      "id": "tbc-kahn/piece",
+      "label": "Gretel Kahn: prediction for 2027",
+      "kind": "piece",
+      "summary": "Journalists will have to show that they are human."
+    },
+    {
+      "id": "tbc-kellett/piece",
+      "label": "Ryan Kellett: prediction for 2027",
+      "kind": "piece",
+      "summary": "Publishers will build armies of creators on revenue shares."
+    },
+    {
+      "id": "tbc-kelly-nelson/piece",
+      "label": "Liz Kelly Nelson: prediction for 2027",
+      "kind": "piece",
+      "summary": "Liz Kelly Nelson: prediction for 2027"
+    },
+    {
+      "id": "tbc-kings/piece",
+      "label": "Sipho Kings: prediction for 2027",
+      "kind": "piece",
+      "summary": "Journalism should be worker-led and independent of platforms; the piece criticises Anthropic."
+    },
+    {
+      "id": "tbc-knobel/piece",
+      "label": "Lance Knobel: prediction for 2027",
+      "kind": "piece",
+      "summary": "A proximity paradox: people value local news but find local information hard to get."
+    },
+    {
+      "id": "tbc-kodner/piece",
+      "label": "Lior Kodner: prediction for 2027",
+      "kind": "piece",
+      "summary": "Unbundled, paid newsletters can find payers quickly, and people pay for more than news."
+    },
+    {
+      "id": "tbc-kolawole/piece",
+      "label": "Emi Kolawole: prediction for 2027",
+      "kind": "piece",
+      "summary": "Journalists will co-found companies building responsible AI."
+    },
+    {
+      "id": "tbc-krewson/piece",
+      "label": "Chris Krewson: prediction for 2027",
+      "kind": "piece",
+      "summary": "Chris Krewson: prediction for 2027"
+    },
+    {
+      "id": "tbc-kung/piece",
+      "label": "Ernest Kung: prediction for 2027",
+      "kind": "piece",
+      "summary": "AI use will split along regional, tribal lines."
+    },
+    {
+      "id": "tbc-ladd/piece",
+      "label": "Ladd: prediction for 2027",
+      "kind": "piece",
+      "summary": "Ladd: prediction for 2027"
+    },
+    {
+      "id": "tbc-lobdell/piece",
+      "label": "Rachel Lobdell: prediction for 2027",
+      "kind": "piece",
+      "summary": "Rachel Lobdell: prediction for 2027"
+    },
+    {
+      "id": "tbc-lowe/piece",
+      "label": "Lowe: prediction for 2027",
+      "kind": "piece",
+      "summary": "Lowe: prediction for 2027"
+    },
+    {
+      "id": "tbc-mader/piece",
+      "label": "Christiaan Mader: prediction for 2027",
+      "kind": "piece",
+      "summary": "AI products will disappoint. Quote: \"janky and underwhelming\""
+    },
+    {
+      "id": "tbc-mayer/piece",
+      "label": "Joy Mayer: prediction for 2027",
+      "kind": "piece",
+      "summary": "Joy Mayer: prediction for 2027"
+    },
+    {
+      "id": "tbc-mehta/piece",
+      "label": "Swapneel Mehta: prediction for 2027",
+      "kind": "piece",
+      "summary": "Newsrooms will use simulation and digital twins of their audiences."
+    },
+    {
+      "id": "tbc-mintz/piece",
+      "label": "Sam Mintz: prediction for 2027",
+      "kind": "piece",
+      "summary": "AI detectors will become a routine part of the work."
+    },
+    {
+      "id": "tbc-moritz/piece",
+      "label": "Moritz: prediction for 2027",
+      "kind": "piece",
+      "summary": "Moritz: prediction for 2027"
+    },
+    {
+      "id": "tbc-myers/piece",
+      "label": "Kate Myers: prediction for 2027",
+      "kind": "piece",
+      "summary": "Newsrooms will have in-house doers, possibly fractional or shared between organisations."
+    },
+    {
+      "id": "tbc-nadler/piece",
+      "label": "Nadler: prediction for 2027",
+      "kind": "piece",
+      "summary": "Nadler: prediction for 2027"
+    },
+    {
+      "id": "tbc-nash/piece",
+      "label": "Amalie Nash: prediction for 2027",
+      "kind": "piece",
+      "summary": "Local news is becoming investable."
+    },
+    {
+      "id": "tbc-nuzum/piece",
+      "label": "Nuzum: prediction for 2027",
+      "kind": "piece",
+      "summary": "Nuzum: prediction for 2027"
+    },
+    {
+      "id": "tbc-pressman/piece",
+      "label": "Pressman: prediction for 2027",
+      "kind": "piece",
+      "summary": "Pressman: prediction for 2027"
+    },
+    {
+      "id": "tbc-rajagopalan/piece",
+      "label": "Rajagopalan: prediction for 2027",
+      "kind": "piece",
+      "summary": "Rajagopalan: prediction for 2027"
+    },
+    {
+      "id": "tbc-ralston/piece",
+      "label": "Jon Ralston: prediction for 2027",
+      "kind": "piece",
+      "summary": "The culture of seeking validation will get worse."
+    },
+    {
+      "id": "tbc-rispoli/piece",
+      "label": "Mike Rispoli: prediction for 2027",
+      "kind": "piece",
+      "summary": "Mike Rispoli: prediction for 2027"
+    },
+    {
+      "id": "tbc-royal/piece",
+      "label": "Cindy Royal: prediction for 2027",
+      "kind": "piece",
+      "summary": "Journalism school degrees will shift towards content creation and product management."
+    },
+    {
+      "id": "tbc-rudd/piece",
+      "label": "Annie Rudd: prediction for 2027",
+      "kind": "piece",
+      "summary": "AI-made infographics mislead, so hand-drawn graphics will return."
+    },
+    {
+      "id": "tbc-rundlet/piece",
+      "label": "Karen Rundlet: prediction for 2027",
+      "kind": "piece",
+      "summary": "Karen Rundlet: prediction for 2027"
+    },
+    {
+      "id": "tbc-ryckman/piece",
+      "label": "Larry Ryckman: prediction for 2027",
+      "kind": "piece",
+      "summary": "Larry Ryckman: prediction for 2027"
+    },
+    {
+      "id": "tbc-salanga/piece",
+      "label": "James Salanga: prediction for 2027",
+      "kind": "piece",
+      "summary": "Newsrooms need an ethical wall and should disclose grants and deal money from AI companies."
+    },
+    {
+      "id": "tbc-schneider/piece",
+      "label": "Schneider: prediction for 2027",
+      "kind": "piece",
+      "summary": "Schneider: prediction for 2027"
+    },
+    {
+      "id": "tbc-smith-galer/piece",
+      "label": "Smith Galer: prediction for 2027",
+      "kind": "piece",
+      "summary": "Smith Galer: prediction for 2027"
+    },
+    {
+      "id": "tbc-sweeney/piece",
+      "label": "Emily Sweeney: prediction for 2027",
+      "kind": "piece",
+      "summary": "Emily Sweeney: prediction for 2027"
+    },
+    {
+      "id": "tbc-tofel/piece",
+      "label": "Tofel: prediction for 2027",
+      "kind": "piece",
+      "summary": "Tofel: prediction for 2027"
+    },
+    {
+      "id": "tbc-toff/piece",
+      "label": "Benjamin Toff: prediction for 2027",
+      "kind": "piece",
+      "summary": "Benjamin Toff: prediction for 2027"
+    },
+    {
+      "id": "tbc-trielli/piece",
+      "label": "Daniel Trielli: prediction for 2027",
+      "kind": "piece",
+      "summary": "Readers will expect to have a conversation with the news."
+    },
+    {
+      "id": "tbc-truong/piece",
+      "label": "Truong: prediction for 2027",
+      "kind": "piece",
+      "summary": "Truong: prediction for 2027"
+    },
+    {
+      "id": "tbc-turner-wick/piece",
+      "label": "Julia Turner / Julia Wick: prediction for 2027",
+      "kind": "piece",
+      "summary": "For-profit local news can work."
+    },
+    {
+      "id": "tbc-usher/piece",
+      "label": "Usher: prediction for 2027",
+      "kind": "piece",
+      "summary": "Usher: prediction for 2027"
+    },
+    {
+      "id": "tbc-werkmeister/piece",
+      "label": "Tristan Werkmeister: prediction for 2027",
+      "kind": "piece",
+      "summary": "Tristan Werkmeister: prediction for 2027"
+    },
+    {
+      "id": "tbc-white/piece",
+      "label": "Madeleine White: prediction for 2027",
+      "kind": "piece",
+      "summary": "Paywalls are framed around access; micropayments and membership offer other routes."
+    },
+    {
+      "id": "tbc-woods-branch/piece",
+      "label": "Ashley Woods Branch: prediction for 2027",
+      "kind": "piece",
+      "summary": "A new cottage industry of newsroom-built tools could earn revenue, shown by the Civic Action Toolbox. Quote: \"Claude does a lot of heavy lifting\""
+    },
+    {
+      "id": "tbc-workneh/piece",
+      "label": "Lilly Workneh: prediction for 2027",
+      "kind": "piece",
+      "summary": "News avoidance keeps rising."
+    },
+    {
+      "id": "tbc-zamora/piece",
+      "label": "Zamora: prediction for 2027",
+      "kind": "piece",
+      "summary": "Zamora: prediction for 2027"
+    },
+    {
+      "id": "tbc-zirulnick/piece",
+      "label": "Ariel Zirulnick: prediction for 2027",
+      "kind": "piece",
+      "summary": "Newsrooms should be the second stop where people go to check what a chatbot told them. Quote: \"second stop\""
+    },
+    {
+      "id": "the-builder-journalist-is-the-new-creator-journalist/piece",
+      "label": "Jaemark Tordecilla: prediction for 2027",
+      "kind": "piece",
+      "summary": "The builder-journalist is becoming what the creator-journalist was."
+    },
+    {
+      "id": "the-year-ai-upends-the-natural-order/piece",
+      "label": "Gina Chua: prediction for 2027",
+      "kind": "piece",
+      "summary": "AI will upend the established order in news, with Semafor's bots reading the news budget and agentic newsrooms such as Mizal."
+    },
+    {
+      "id": "org:google",
+      "label": "Google",
+      "kind": "organisation",
+      "summary": "Named in 3 pieces."
+    }
+  ],
+  "edges": [
+    {
+      "from": "ai-isnt-just-a-tool-its-a-team-sport/piece",
+      "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "another-ai-future-is-possible/piece",
+      "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
+      "from": "dear-google-can-we-talk/piece",
+      "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
+      "from": "journalism-escapes-the-ai-subsidy-trap/piece",
+      "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/piece",
+      "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "news-organizations-will-finally-understand-the-value-of-what-they-produce/piece",
+      "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
+      "from": "newsroom-ai-agents-should-help-people-talk-about-the-news/piece",
+      "to": "theme:agents-as-readers",
+      "rel": "example-of"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "newsrooms-will-plan-tools-the-way-they-plan-content/piece",
+      "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "now-we-will-all-build/piece",
+      "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "own-the-immaculate-bit/piece",
+      "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
+      "from": "reality-bites/piece",
+      "to": "theme:agents-as-readers",
+      "rel": "example-of"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/piece",
+      "to": "theme:ai-must-pay",
+      "rel": "example-of"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "theme:agents-as-readers",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-adair/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-adegoke/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-allison/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-anand/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-anglin/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-angwin/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-artley/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-beckett/piece",
+      "to": "theme:agents-as-readers",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-belton/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-brown/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-chan/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-chittal/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-darr/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-deutsch/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-donohue/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-dooling/piece",
+      "to": "theme:sceptics-and-offline",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-felix/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-gendron/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-glickhouse/piece",
+      "to": "theme:sceptics-and-offline",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-green/piece",
+      "to": "theme:sceptics-and-offline",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-headlee/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-hoffman/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-holcomb/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-johns/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-johnson/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-kahn/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-kellett/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-kelly-nelson/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-kings/piece",
+      "to": "theme:sceptics-and-offline",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-knobel/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-kodner/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-kolawole/piece",
+      "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-krewson/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-kung/piece",
+      "to": "theme:sceptics-and-offline",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-ladd/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-lobdell/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-lowe/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-mader/piece",
+      "to": "theme:sceptics-and-offline",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-mayer/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-mehta/piece",
+      "to": "theme:agents-as-readers",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-mintz/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-moritz/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-myers/piece",
+      "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-nadler/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-nash/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-nuzum/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-pressman/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-rajagopalan/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-ralston/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-rispoli/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-royal/piece",
+      "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-rudd/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-rundlet/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-ryckman/piece",
+      "to": "theme:sceptics-and-offline",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-salanga/piece",
+      "to": "theme:sceptics-and-offline",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-schneider/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-smith-galer/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-sweeney/piece",
+      "to": "theme:sceptics-and-offline",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-tofel/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-toff/piece",
+      "to": "theme:sceptics-and-offline",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-trielli/piece",
+      "to": "theme:agents-as-readers",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-truong/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-turner-wick/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-usher/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-werkmeister/piece",
+      "to": "theme:provenance-and-proof-of-human",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-white/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-woods-branch/piece",
+      "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-workneh/piece",
+      "to": "theme:business-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-zamora/piece",
+      "to": "theme:the-rest",
+      "rel": "example-of"
+    },
+    {
+      "from": "tbc-zirulnick/piece",
+      "to": "theme:agents-as-readers",
+      "rel": "example-of"
+    },
+    {
+      "from": "the-builder-journalist-is-the-new-creator-journalist/piece",
+      "to": "theme:builders-and-open-models",
+      "rel": "example-of"
+    },
+    {
+      "from": "the-year-ai-upends-the-natural-order/piece",
+      "to": "theme:agents-as-readers",
+      "rel": "example-of"
+    },
+    {
+      "from": "dear-google-can-we-talk/piece",
+      "to": "org:google",
+      "rel": "cites",
+      "note": "sending far fewer visitors to publishers"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "org:google",
+      "rel": "cites",
+      "note": "subject of CMA obligations on AI opt-out and click data"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "org:google",
+      "rel": "cites",
+      "note": "named for payments to publishers"
+    }
+  ]
+}

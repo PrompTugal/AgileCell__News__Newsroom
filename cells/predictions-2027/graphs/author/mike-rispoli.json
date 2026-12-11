@@ -1,0 +1,39 @@
+{
+  "id": "mike-rispoli",
+  "kind": "author",
+  "title": "Mike Rispoli: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-rispoli/piece",
+      "label": "Mike Rispoli: prediction for 2027",
+      "kind": "piece",
+      "summary": "Mike Rispoli: prediction for 2027"
+    },
+    {
+      "id": "person:mike-rispoli",
+      "label": "Mike Rispoli",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-rispoli/claim",
+      "label": "Mike Rispoli: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Mike Rispoli: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-rispoli/piece",
+      "to": "person:mike-rispoli",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-rispoli/piece",
+      "to": "tbc-rispoli/claim",
+      "rel": "states"
+    }
+  ]
+}

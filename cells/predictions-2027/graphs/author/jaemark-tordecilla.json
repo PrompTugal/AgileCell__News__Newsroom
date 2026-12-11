@@ -1,0 +1,39 @@
+{
+  "id": "jaemark-tordecilla",
+  "kind": "author",
+  "title": "Jaemark Tordecilla: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "the-builder-journalist-is-the-new-creator-journalist/piece",
+      "label": "Jaemark Tordecilla: prediction for 2027",
+      "kind": "piece",
+      "summary": "The builder-journalist is becoming what the creator-journalist was."
+    },
+    {
+      "id": "person:jaemark-tordecilla",
+      "label": "Jaemark Tordecilla",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "the-builder-journalist-is-the-new-creator-journalist/claim",
+      "label": "The builder-journalist is becoming what the creator-journalist was",
+      "kind": "claim",
+      "summary": "The builder-journalist is becoming what the creator-journalist was."
+    }
+  ],
+  "edges": [
+    {
+      "from": "the-builder-journalist-is-the-new-creator-journalist/piece",
+      "to": "person:jaemark-tordecilla",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-builder-journalist-is-the-new-creator-journalist/piece",
+      "to": "the-builder-journalist-is-the-new-creator-journalist/claim",
+      "rel": "states"
+    }
+  ]
+}

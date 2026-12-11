@@ -1,0 +1,105 @@
+{
+  "id": "amalie-nash",
+  "kind": "author",
+  "title": "Amalie Nash: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-nash/piece",
+      "label": "Amalie Nash: prediction for 2027",
+      "kind": "piece",
+      "summary": "Local news is becoming investable."
+    },
+    {
+      "id": "person:amalie-nash",
+      "label": "Amalie Nash",
+      "kind": "person",
+      "summary": "Knight"
+    },
+    {
+      "id": "tbc-nash/claim",
+      "label": "Local news is becoming investable",
+      "kind": "claim",
+      "summary": "Local news is becoming investable."
+    },
+    {
+      "id": "tbc-nash/org-indiegraf",
+      "label": "Indiegraf",
+      "kind": "organisation",
+      "summary": "400+ organisations; received a $5M PRI"
+    },
+    {
+      "id": "tbc-nash/org-village-media",
+      "label": "Village Media",
+      "kind": "organisation",
+      "summary": "named as an example"
+    },
+    {
+      "id": "tbc-nash/org-knight",
+      "label": "Knight",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    },
+    {
+      "id": "tbc-nash/evidence-1",
+      "label": "$21M",
+      "kind": "evidence",
+      "summary": "Size of an impact fund. Source: not named in the digest, as cited by Amalie Nash."
+    },
+    {
+      "id": "tbc-nash/evidence-2",
+      "label": "400+",
+      "kind": "evidence",
+      "summary": "Organisations on Indiegraf. Source: not named in the digest, as cited by Amalie Nash."
+    },
+    {
+      "id": "tbc-nash/evidence-3",
+      "label": "$5M",
+      "kind": "evidence",
+      "summary": "Programme-related investment in Indiegraf. Source: not named in the digest, as cited by Amalie Nash."
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-nash/piece",
+      "to": "person:amalie-nash",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-nash/piece",
+      "to": "tbc-nash/claim",
+      "rel": "states"
+    },
+    {
+      "from": "tbc-nash/claim",
+      "to": "tbc-nash/org-indiegraf",
+      "rel": "cites"
+    },
+    {
+      "from": "tbc-nash/claim",
+      "to": "tbc-nash/org-village-media",
+      "rel": "cites"
+    },
+    {
+      "from": "person:amalie-nash",
+      "to": "tbc-nash/org-knight",
+      "rel": "affiliated-with"
+    },
+    {
+      "from": "tbc-nash/evidence-1",
+      "to": "tbc-nash/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "tbc-nash/evidence-2",
+      "to": "tbc-nash/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "tbc-nash/evidence-3",
+      "to": "tbc-nash/claim",
+      "rel": "supports"
+    }
+  ]
+}

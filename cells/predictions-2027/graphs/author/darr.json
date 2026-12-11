@@ -1,0 +1,39 @@
+{
+  "id": "darr",
+  "kind": "author",
+  "title": "Darr: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-darr/piece",
+      "label": "Darr: prediction for 2027",
+      "kind": "piece",
+      "summary": "Darr: prediction for 2027"
+    },
+    {
+      "id": "person:darr",
+      "label": "Darr",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-darr/claim",
+      "label": "Darr: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Darr: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-darr/piece",
+      "to": "person:darr",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-darr/piece",
+      "to": "tbc-darr/claim",
+      "rel": "states"
+    }
+  ]
+}

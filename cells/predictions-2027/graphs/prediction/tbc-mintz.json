@@ -1,0 +1,50 @@
+{
+  "id": "tbc-mintz",
+  "kind": "prediction",
+  "title": "Sam Mintz: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Sam Mintz: prediction for 2027",
+      "kind": "piece",
+      "summary": "AI detectors will become a routine part of the work."
+    },
+    {
+      "id": "person:sam-mintz",
+      "label": "Sam Mintz",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "AI detectors will become a routine part of the work",
+      "kind": "claim",
+      "summary": "AI detectors will become a routine part of the work."
+    },
+    {
+      "id": "prod-pangram",
+      "label": "Pangram",
+      "kind": "product",
+      "summary": "an AI detector named as an example"
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:sam-mintz",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prod-pangram",
+      "rel": "cites"
+    }
+  ]
+}

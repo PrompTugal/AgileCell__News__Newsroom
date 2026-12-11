@@ -1,0 +1,23 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://promptugal.news/id/pred/piece/tbc-mader#piece> a pred:Piece ;
+    rdfs:label "Christiaan Mader: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/christiaan-mader> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-mader#claim> ;
+    pred:summary "AI products will disappoint. Quote: \"janky and underwhelming\""@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/person/christiaan-mader> a pred:Person ;
+    rdfs:label "Christiaan Mader"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-mader#claim> a pred:Claim ;
+    rdfs:label "AI products will disappoint"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI products will disappoint."@en .
+

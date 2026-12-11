@@ -1,0 +1,61 @@
+{
+  "id": "sipho-kings",
+  "kind": "author",
+  "title": "Sipho Kings: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-kings/piece",
+      "label": "Sipho Kings: prediction for 2027",
+      "kind": "piece",
+      "summary": "Journalism should be worker-led and independent of platforms; the piece criticises Anthropic."
+    },
+    {
+      "id": "person:sipho-kings",
+      "label": "Sipho Kings",
+      "kind": "person",
+      "summary": "The Continent"
+    },
+    {
+      "id": "tbc-kings/claim",
+      "label": "Journalism should be worker-led and independent of platforms; the piece criticises…",
+      "kind": "claim",
+      "summary": "Journalism should be worker-led and independent of platforms; the piece criticises Anthropic."
+    },
+    {
+      "id": "tbc-kings/org-anthropic",
+      "label": "Anthropic",
+      "kind": "organisation",
+      "summary": "criticised in the piece"
+    },
+    {
+      "id": "tbc-kings/org-continent",
+      "label": "The Continent",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-kings/piece",
+      "to": "person:sipho-kings",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-kings/piece",
+      "to": "tbc-kings/claim",
+      "rel": "states"
+    },
+    {
+      "from": "tbc-kings/claim",
+      "to": "tbc-kings/org-anthropic",
+      "rel": "cites"
+    },
+    {
+      "from": "person:sipho-kings",
+      "to": "tbc-kings/org-continent",
+      "rel": "affiliated-with"
+    }
+  ]
+}

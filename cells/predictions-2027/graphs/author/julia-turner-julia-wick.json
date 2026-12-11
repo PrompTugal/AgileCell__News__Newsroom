@@ -1,0 +1,72 @@
+{
+  "id": "julia-turner-julia-wick",
+  "kind": "author",
+  "title": "Julia Turner / Julia Wick: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-turner-wick/piece",
+      "label": "Julia Turner / Julia Wick: prediction for 2027",
+      "kind": "piece",
+      "summary": "For-profit local news can work."
+    },
+    {
+      "id": "person:julia-turner-julia-wick",
+      "label": "Julia Turner / Julia Wick",
+      "kind": "person",
+      "summary": "L.A. Material"
+    },
+    {
+      "id": "tbc-turner-wick/claim",
+      "label": "For-profit local news can work",
+      "kind": "claim",
+      "summary": "For-profit local news can work."
+    },
+    {
+      "id": "tbc-turner-wick/org-globe",
+      "label": "Globe",
+      "kind": "organisation",
+      "summary": "one story drove over 1,000 subscriptions"
+    },
+    {
+      "id": "tbc-turner-wick/org-l-a-material",
+      "label": "L.A. Material",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    },
+    {
+      "id": "tbc-turner-wick/evidence-1",
+      "label": "1,000+",
+      "kind": "evidence",
+      "summary": "Subscriptions driven by one Globe story. Source: not named in the digest, as cited by Julia Turner / Julia Wick."
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-turner-wick/piece",
+      "to": "person:julia-turner-julia-wick",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-turner-wick/piece",
+      "to": "tbc-turner-wick/claim",
+      "rel": "states"
+    },
+    {
+      "from": "tbc-turner-wick/claim",
+      "to": "tbc-turner-wick/org-globe",
+      "rel": "cites"
+    },
+    {
+      "from": "person:julia-turner-julia-wick",
+      "to": "tbc-turner-wick/org-l-a-material",
+      "rel": "affiliated-with"
+    },
+    {
+      "from": "tbc-turner-wick/evidence-1",
+      "to": "tbc-turner-wick/claim",
+      "rel": "supports"
+    }
+  ]
+}

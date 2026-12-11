@@ -1,0 +1,39 @@
+{
+  "id": "jon-ralston",
+  "kind": "author",
+  "title": "Jon Ralston: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-ralston/piece",
+      "label": "Jon Ralston: prediction for 2027",
+      "kind": "piece",
+      "summary": "The culture of seeking validation will get worse."
+    },
+    {
+      "id": "person:jon-ralston",
+      "label": "Jon Ralston",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-ralston/claim",
+      "label": "The culture of seeking validation will get worse",
+      "kind": "claim",
+      "summary": "The culture of seeking validation will get worse."
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-ralston/piece",
+      "to": "person:jon-ralston",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-ralston/piece",
+      "to": "tbc-ralston/claim",
+      "rel": "states"
+    }
+  ]
+}

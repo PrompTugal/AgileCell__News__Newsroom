@@ -1,0 +1,39 @@
+{
+  "id": "usher",
+  "kind": "author",
+  "title": "Usher: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-usher/piece",
+      "label": "Usher: prediction for 2027",
+      "kind": "piece",
+      "summary": "Usher: prediction for 2027"
+    },
+    {
+      "id": "person:usher",
+      "label": "Usher",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-usher/claim",
+      "label": "Usher: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Usher: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-usher/piece",
+      "to": "person:usher",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-usher/piece",
+      "to": "tbc-usher/claim",
+      "rel": "states"
+    }
+  ]
+}

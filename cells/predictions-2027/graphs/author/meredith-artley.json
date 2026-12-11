@@ -1,0 +1,39 @@
+{
+  "id": "meredith-artley",
+  "kind": "author",
+  "title": "Meredith Artley: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-artley/piece",
+      "label": "Meredith Artley: prediction for 2027",
+      "kind": "piece",
+      "summary": "Meredith Artley: prediction for 2027"
+    },
+    {
+      "id": "person:meredith-artley",
+      "label": "Meredith Artley",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-artley/claim",
+      "label": "Meredith Artley: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Meredith Artley: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-artley/piece",
+      "to": "person:meredith-artley",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-artley/piece",
+      "to": "tbc-artley/claim",
+      "rel": "states"
+    }
+  ]
+}

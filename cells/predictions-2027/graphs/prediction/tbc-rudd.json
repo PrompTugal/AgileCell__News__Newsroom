@@ -1,0 +1,50 @@
+{
+  "id": "tbc-rudd",
+  "kind": "prediction",
+  "title": "Annie Rudd: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Annie Rudd: prediction for 2027",
+      "kind": "piece",
+      "summary": "AI-made infographics mislead, so hand-drawn graphics will return."
+    },
+    {
+      "id": "person:annie-rudd",
+      "label": "Annie Rudd",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "AI-made infographics mislead, so hand-drawn graphics will return",
+      "kind": "claim",
+      "summary": "AI-made infographics mislead, so hand-drawn graphics will return."
+    },
+    {
+      "id": "evidence-1",
+      "label": "99 of 100",
+      "kind": "evidence",
+      "summary": "AI infographics found misleading. Source: an unnamed study, as cited by Annie Rudd."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:annie-rudd",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    }
+  ]
+}

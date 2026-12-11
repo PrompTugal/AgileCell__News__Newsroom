@@ -1,0 +1,39 @@
+{
+  "id": "newsrooms-will-plan-tools-the-way-they-plan-content",
+  "kind": "prediction",
+  "title": "Dmitry Shishkin: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Dmitry Shishkin: prediction for 2027",
+      "kind": "piece",
+      "summary": "Newsrooms will plan their tools in the way they plan content."
+    },
+    {
+      "id": "person:dmitry-shishkin",
+      "label": "Dmitry Shishkin",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Newsrooms will plan their tools in the way they plan content",
+      "kind": "claim",
+      "summary": "Newsrooms will plan their tools in the way they plan content."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:dmitry-shishkin",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    }
+  ]
+}

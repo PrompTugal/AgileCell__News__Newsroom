@@ -1,0 +1,61 @@
+{
+  "id": "lilly-workneh",
+  "kind": "author",
+  "title": "Lilly Workneh: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-workneh/piece",
+      "label": "Lilly Workneh: prediction for 2027",
+      "kind": "piece",
+      "summary": "News avoidance keeps rising."
+    },
+    {
+      "id": "person:lilly-workneh",
+      "label": "Lilly Workneh",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-workneh/claim",
+      "label": "News avoidance keeps rising",
+      "kind": "claim",
+      "summary": "News avoidance keeps rising."
+    },
+    {
+      "id": "tbc-workneh/evidence-1",
+      "label": "42%",
+      "kind": "evidence",
+      "summary": "People who avoid news in 2026. Source: Reuters Digital News Report 2026, as cited by Lilly Workneh."
+    },
+    {
+      "id": "tbc-workneh/evidence-2",
+      "label": "29%",
+      "kind": "evidence",
+      "summary": "People who avoided news in 2017. Source: Reuters Digital News Report, as cited by Lilly Workneh."
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-workneh/piece",
+      "to": "person:lilly-workneh",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-workneh/piece",
+      "to": "tbc-workneh/claim",
+      "rel": "states"
+    },
+    {
+      "from": "tbc-workneh/evidence-1",
+      "to": "tbc-workneh/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "tbc-workneh/evidence-2",
+      "to": "tbc-workneh/claim",
+      "rel": "supports"
+    }
+  ]
+}

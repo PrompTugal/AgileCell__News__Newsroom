@@ -1,0 +1,72 @@
+{
+  "id": "ai-isnt-just-a-tool-its-a-team-sport",
+  "kind": "prediction",
+  "title": "Duy Nguyen: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Duy Nguyen: prediction for 2027",
+      "kind": "piece",
+      "summary": "AI work in newsrooms is a team effort: the Epstein Files Engine involved hundreds of journalists and fed dozens of stories, and ProPublica has open-sourced tools."
+    },
+    {
+      "id": "person:duy-nguyen",
+      "label": "Duy Nguyen",
+      "kind": "person",
+      "summary": "NYT"
+    },
+    {
+      "id": "claim",
+      "label": "AI work in newsrooms is a team effort: the Epstein Files Engine involved hundreds of…",
+      "kind": "claim",
+      "summary": "AI work in newsrooms is a team effort: the Epstein Files Engine involved hundreds of journalists and fed dozens of stories, and ProPublica has open-sourced tools."
+    },
+    {
+      "id": "prod-epstein-files-engine",
+      "label": "Epstein Files Engine",
+      "kind": "product",
+      "summary": "used by hundreds of journalists for dozens of stories"
+    },
+    {
+      "id": "org-propublica",
+      "label": "ProPublica",
+      "kind": "organisation",
+      "summary": "open-sourced its tools"
+    },
+    {
+      "id": "org-nyt",
+      "label": "NYT",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:duy-nguyen",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prod-epstein-files-engine",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-propublica",
+      "rel": "cites"
+    },
+    {
+      "from": "person:duy-nguyen",
+      "to": "org-nyt",
+      "rel": "affiliated-with"
+    }
+  ]
+}

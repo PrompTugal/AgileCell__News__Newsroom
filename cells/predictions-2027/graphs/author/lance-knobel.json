@@ -1,0 +1,72 @@
+{
+  "id": "lance-knobel",
+  "kind": "author",
+  "title": "Lance Knobel: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-knobel/piece",
+      "label": "Lance Knobel: prediction for 2027",
+      "kind": "piece",
+      "summary": "A proximity paradox: people value local news but find local information hard to get."
+    },
+    {
+      "id": "person:lance-knobel",
+      "label": "Lance Knobel",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-knobel/claim",
+      "label": "A proximity paradox: people value local news but find local information hard to get",
+      "kind": "claim",
+      "summary": "A proximity paradox: people value local news but find local information hard to get."
+    },
+    {
+      "id": "tbc-knobel/evidence-1",
+      "label": "832",
+      "kind": "evidence",
+      "summary": "Adults surveyed in Marin. Source: Marin survey, as cited by Lance Knobel."
+    },
+    {
+      "id": "tbc-knobel/evidence-2",
+      "label": "96%",
+      "kind": "evidence",
+      "summary": "Of surveyed adults who value local news. Source: Marin survey, as cited by Lance Knobel."
+    },
+    {
+      "id": "tbc-knobel/evidence-3",
+      "label": "over half",
+      "kind": "evidence",
+      "summary": "Of surveyed adults who find local information hard to find. Source: Marin survey, as cited by Lance Knobel."
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-knobel/piece",
+      "to": "person:lance-knobel",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-knobel/piece",
+      "to": "tbc-knobel/claim",
+      "rel": "states"
+    },
+    {
+      "from": "tbc-knobel/evidence-1",
+      "to": "tbc-knobel/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "tbc-knobel/evidence-2",
+      "to": "tbc-knobel/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "tbc-knobel/evidence-3",
+      "to": "tbc-knobel/claim",
+      "rel": "supports"
+    }
+  ]
+}

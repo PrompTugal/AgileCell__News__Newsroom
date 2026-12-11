@@ -1,0 +1,61 @@
+{
+  "id": "tbc-kellett",
+  "kind": "prediction",
+  "title": "Ryan Kellett: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Ryan Kellett: prediction for 2027",
+      "kind": "piece",
+      "summary": "Publishers will build armies of creators on revenue shares."
+    },
+    {
+      "id": "person:ryan-kellett",
+      "label": "Ryan Kellett",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Publishers will build armies of creators on revenue shares",
+      "kind": "claim",
+      "summary": "Publishers will build armies of creators on revenue shares."
+    },
+    {
+      "id": "org-unilever",
+      "label": "Unilever",
+      "kind": "organisation",
+      "summary": "pays creators a 15% share"
+    },
+    {
+      "id": "evidence-1",
+      "label": "15%",
+      "kind": "evidence",
+      "summary": "Revenue share Unilever pays. Source: not named in the digest, as cited by Ryan Kellett."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:ryan-kellett",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "org-unilever",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    }
+  ]
+}

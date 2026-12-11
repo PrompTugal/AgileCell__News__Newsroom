@@ -1,0 +1,61 @@
+{
+  "id": "own-the-immaculate-bit",
+  "kind": "prediction",
+  "title": "Matt Karolian: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/own-the-immaculate-bit/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Matt Karolian: prediction for 2027",
+      "kind": "piece",
+      "summary": "The first digital record of an event is scarce and valuable; publishers will become information companies that license knowledge graphs to enterprises."
+    },
+    {
+      "id": "person:matt-karolian",
+      "label": "Matt Karolian",
+      "kind": "person",
+      "summary": "Boston Globe"
+    },
+    {
+      "id": "claim",
+      "label": "The first digital record of an event is scarce and valuable; publishers will become…",
+      "kind": "claim",
+      "summary": "The first digital record of an event is scarce and valuable; publishers will become information companies that license knowledge graphs to enterprises."
+    },
+    {
+      "id": "org-appliedxl",
+      "label": "AppliedXL",
+      "kind": "organisation",
+      "summary": "cited, with Francesco Marconi, as a model for licensing structured information"
+    },
+    {
+      "id": "org-boston-globe",
+      "label": "Boston Globe",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:matt-karolian",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "org-appliedxl",
+      "rel": "cites"
+    },
+    {
+      "from": "person:matt-karolian",
+      "to": "org-boston-globe",
+      "rel": "affiliated-with"
+    }
+  ]
+}

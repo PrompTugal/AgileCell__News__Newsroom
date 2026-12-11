@@ -1,0 +1,30 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/reality-bites/#piece> a pred:Piece ;
+    rdfs:label "Ole Reissmann: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ole-reissmann> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/reality-bites/#claim> ;
+    pred:summary "Personal agents will push explainers to people, so publishers need to get into the AI layer. Quote: \"AI layer\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/reality-bites/> .
+
+<https://promptugal.news/id/pred/person/ole-reissmann> a pred:Person ;
+    rdfs:label "Ole Reissmann"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/reality-bites/#org-spiegel> ;
+    pred:kind "person" ;
+    pred:summary "Spiegel"@en .
+
+<https://www.niemanlab.org/2026/12/reality-bites/#claim> a pred:Claim ;
+    rdfs:label "Personal agents will push explainers to people, so publishers need to get into the AI…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Personal agents will push explainers to people, so publishers need to get into the AI layer."@en .
+
+<https://www.niemanlab.org/2026/12/reality-bites/#org-spiegel> a pred:Organisation ;
+    rdfs:label "Spiegel"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/spiegel> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+

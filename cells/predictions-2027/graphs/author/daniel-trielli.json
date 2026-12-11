@@ -1,0 +1,39 @@
+{
+  "id": "daniel-trielli",
+  "kind": "author",
+  "title": "Daniel Trielli: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-trielli/piece",
+      "label": "Daniel Trielli: prediction for 2027",
+      "kind": "piece",
+      "summary": "Readers will expect to have a conversation with the news."
+    },
+    {
+      "id": "person:daniel-trielli",
+      "label": "Daniel Trielli",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-trielli/claim",
+      "label": "Readers will expect to have a conversation with the news",
+      "kind": "claim",
+      "summary": "Readers will expect to have a conversation with the news."
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-trielli/piece",
+      "to": "person:daniel-trielli",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-trielli/piece",
+      "to": "tbc-trielli/claim",
+      "rel": "states"
+    }
+  ]
+}

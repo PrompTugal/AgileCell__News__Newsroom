@@ -1,0 +1,39 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#evidence-1> a pred:Evidence ;
+    rdfs:label "40% fewer"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-chartbeat> ;
+    pred:kind "evidence" ;
+    pred:summary "Visitors Google sent to publishers this year. Source: Chartbeat (Q3 2026), as cited by Sumi Aggarwal."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> .
+
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#piece> a pred:Piece ;
+    rdfs:label "Sumi Aggarwal: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/sumi-aggarwal> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> ;
+    pred:summary "An open appeal to Google as the traffic it sends to publishers falls sharply."@en .
+
+<https://promptugal.news/id/pred/person/sumi-aggarwal> a pred:Person ;
+    rdfs:label "Sumi Aggarwal"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-google> a pred:Organisation ;
+    rdfs:label "Google"@en ;
+    pred:kind "organisation" ;
+    pred:summary "sending far fewer visitors to publishers"@en .
+
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> a pred:Claim ;
+    rdfs:label "An open appeal to Google as the traffic it sends to publishers falls sharply"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-chartbeat>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-google> ;
+    pred:kind "claim" ;
+    pred:summary "An open appeal to Google as the traffic it sends to publishers falls sharply."@en .
+
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-chartbeat> a pred:Organisation ;
+    rdfs:label "Chartbeat"@en ;
+    pred:kind "organisation" ;
+    pred:summary "source of the traffic figure"@en .
+

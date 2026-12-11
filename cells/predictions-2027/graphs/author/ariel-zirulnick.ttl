@@ -1,0 +1,26 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://promptugal.news/id/pred/piece/tbc-zirulnick#piece> a pred:Piece ;
+    rdfs:label "Ariel Zirulnick: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ariel-zirulnick> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-zirulnick#claim> ;
+    pred:summary "Newsrooms should be the second stop where people go to check what a chatbot told them. Quote: \"second stop\""@en .
+
+<https://promptugal.news/id/pred/person/ariel-zirulnick> a pred:Person ;
+    rdfs:label "Ariel Zirulnick"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-zirulnick#org-bell> ;
+    pred:kind "person" ;
+    pred:summary "The Bell"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-zirulnick#claim> a pred:Claim ;
+    rdfs:label "Newsrooms should be the second stop where people go to check what a chatbot told them"@en ;
+    pred:kind "claim" ;
+    pred:summary "Newsrooms should be the second stop where people go to check what a chatbot told them."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-zirulnick#org-bell> a pred:Organisation ;
+    rdfs:label "The Bell"@en ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+

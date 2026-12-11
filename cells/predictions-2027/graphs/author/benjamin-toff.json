@@ -1,0 +1,39 @@
+{
+  "id": "benjamin-toff",
+  "kind": "author",
+  "title": "Benjamin Toff: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-toff/piece",
+      "label": "Benjamin Toff: prediction for 2027",
+      "kind": "piece",
+      "summary": "Benjamin Toff: prediction for 2027"
+    },
+    {
+      "id": "person:benjamin-toff",
+      "label": "Benjamin Toff",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-toff/claim",
+      "label": "Benjamin Toff: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Benjamin Toff: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-toff/piece",
+      "to": "person:benjamin-toff",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-toff/piece",
+      "to": "tbc-toff/claim",
+      "rel": "states"
+    }
+  ]
+}

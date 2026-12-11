@@ -1,0 +1,72 @@
+{
+  "id": "the-year-ai-upends-the-natural-order",
+  "kind": "prediction",
+  "title": "Gina Chua: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Gina Chua: prediction for 2027",
+      "kind": "piece",
+      "summary": "AI will upend the established order in news, with Semafor's bots reading the news budget and agentic newsrooms such as Mizal."
+    },
+    {
+      "id": "person:gina-chua",
+      "label": "Gina Chua",
+      "kind": "person",
+      "summary": "Tow-Knight/Semafor"
+    },
+    {
+      "id": "claim",
+      "label": "AI will upend the established order in news, with Semafor's bots reading the news budget…",
+      "kind": "claim",
+      "summary": "AI will upend the established order in news, with Semafor's bots reading the news budget and agentic newsrooms such as Mizal."
+    },
+    {
+      "id": "org-semafor",
+      "label": "Semafor",
+      "kind": "organisation",
+      "summary": "has bots that read the news budget"
+    },
+    {
+      "id": "prod-mizal",
+      "label": "Mizal",
+      "kind": "product",
+      "summary": "Florent Daudens' agentic newsroom"
+    },
+    {
+      "id": "org-tow-knight-semafor",
+      "label": "Tow-Knight/Semafor",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:gina-chua",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "org-semafor",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "prod-mizal",
+      "rel": "cites"
+    },
+    {
+      "from": "person:gina-chua",
+      "to": "org-tow-knight-semafor",
+      "rel": "affiliated-with"
+    }
+  ]
+}

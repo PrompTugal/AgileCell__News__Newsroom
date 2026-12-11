@@ -1,0 +1,12 @@
+# Predictions marked checkable, with author, piece and the record status they were built from.
+PREFIX pred: <https://promptugal.news/ns/pred#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?author ?prediction ?status ?piece
+WHERE {
+  ?piece a pred:Piece ; pred:states ?p ; pred:authored-by ?person ; pred:built-from ?status .
+  ?p a pred:Prediction ; pred:summary ?prediction .
+  ?person rdfs:label ?author .
+  FILTER(CONTAINS(LCASE(STR(?prediction)), "(checkable"))
+}
+ORDER BY ?author

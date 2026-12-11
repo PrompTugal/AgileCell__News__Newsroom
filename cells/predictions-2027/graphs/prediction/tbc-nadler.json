@@ -1,0 +1,39 @@
+{
+  "id": "tbc-nadler",
+  "kind": "prediction",
+  "title": "Nadler: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Nadler: prediction for 2027",
+      "kind": "piece",
+      "summary": "Nadler: prediction for 2027"
+    },
+    {
+      "id": "person:nadler",
+      "label": "Nadler",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Nadler: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Nadler: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:nadler",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "tbc-anglin",
+  "kind": "prediction",
+  "title": "Dale Anglin: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Dale Anglin: prediction for 2027",
+      "kind": "piece",
+      "summary": "Dale Anglin: prediction for 2027"
+    },
+    {
+      "id": "person:dale-anglin",
+      "label": "Dale Anglin",
+      "kind": "person",
+      "summary": "Press Forward"
+    },
+    {
+      "id": "claim",
+      "label": "Dale Anglin: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Dale Anglin: prediction for 2027"
+    },
+    {
+      "id": "org-press-forward",
+      "label": "Press Forward",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    },
+    {
+      "id": "evidence-1",
+      "label": "$87M",
+      "kind": "evidence",
+      "summary": "Funding over three years. Source: not named in the digest, as cited by Dale Anglin."
+    },
+    {
+      "id": "evidence-2",
+      "label": "$53M",
+      "kind": "evidence",
+      "summary": "Funding last year. Source: not named in the digest, as cited by Dale Anglin."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:dale-anglin",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "person:dale-anglin",
+      "to": "org-press-forward",
+      "rel": "affiliated-with"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    }
+  ]
+}

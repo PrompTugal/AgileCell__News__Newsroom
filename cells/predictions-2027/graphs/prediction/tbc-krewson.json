@@ -1,0 +1,72 @@
+{
+  "id": "tbc-krewson",
+  "kind": "prediction",
+  "title": "Chris Krewson: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Chris Krewson: prediction for 2027",
+      "kind": "piece",
+      "summary": "Chris Krewson: prediction for 2027"
+    },
+    {
+      "id": "person:chris-krewson",
+      "label": "Chris Krewson",
+      "kind": "person",
+      "summary": "LION"
+    },
+    {
+      "id": "claim",
+      "label": "Chris Krewson: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Chris Krewson: prediction for 2027"
+    },
+    {
+      "id": "org-lion",
+      "label": "LION",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    },
+    {
+      "id": "evidence-1",
+      "label": "up to $20,000",
+      "kind": "evidence",
+      "summary": "California tax credit per full-time journalist. Source: not named in the digest, as cited by Chris Krewson."
+    },
+    {
+      "id": "evidence-2",
+      "label": "40%",
+      "kind": "evidence",
+      "summary": "Share lacking media liability insurance. Source: not named in the digest, as cited by Chris Krewson."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:chris-krewson",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "person:chris-krewson",
+      "to": "org-lion",
+      "rel": "affiliated-with"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    }
+  ]
+}

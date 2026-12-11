@@ -1,0 +1,32 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#evidence-1> a pred:Evidence ;
+    rdfs:label "~30"@en ;
+    pred:kind "evidence" ;
+    pred:summary "German regional publishers pooling data in DRIVE. Source: not named in the digest, as cited by Alexandra Borchardt."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#piece> a pred:Piece ;
+    rdfs:label "Alexandra Borchardt: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/alexandra-borchardt> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> ;
+    pred:summary "Publishers will cooperate rather than compete, pooling data, because AI agents need journalism that machines can read. Quote: \"connection will likely be the new reach\""@en .
+
+<https://promptugal.news/id/pred/person/alexandra-borchardt> a pred:Person ;
+    rdfs:label "Alexandra Borchardt"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-drive> a pred:Organisation ;
+    rdfs:label "DRIVE"@en ;
+    pred:kind "organisation" ;
+    pred:summary "a pool of German regional publishers sharing data"@en .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> a pred:Claim ;
+    rdfs:label "Publishers will cooperate rather than compete, pooling data, because AI agents need…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-drive> ;
+    pred:kind "claim" ;
+    pred:summary "Publishers will cooperate rather than compete, pooling data, because AI agents need journalism that machines can read."@en .
+

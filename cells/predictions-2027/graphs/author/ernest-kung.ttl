@@ -1,0 +1,26 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://promptugal.news/id/pred/piece/tbc-kung#piece> a pred:Piece ;
+    rdfs:label "Ernest Kung: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ernest-kung> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-kung#claim> ;
+    pred:summary "AI use will split along regional, tribal lines."@en .
+
+<https://promptugal.news/id/pred/person/ernest-kung> a pred:Person ;
+    rdfs:label "Ernest Kung"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-kung#org-ap> ;
+    pred:kind "person" ;
+    pred:summary "AP"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kung#claim> a pred:Claim ;
+    rdfs:label "AI use will split along regional, tribal lines"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI use will split along regional, tribal lines."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kung#org-ap> a pred:Organisation ;
+    rdfs:label "AP"@en ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+

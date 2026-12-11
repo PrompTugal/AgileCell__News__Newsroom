@@ -1,0 +1,44 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#evidence-1> a pred:Evidence ;
+    rdfs:label "1941-65"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Years the Farm Radio Forum ran. Source: not named in the digest, as cited by Robin Kwong."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#evidence-2> a pred:Evidence ;
+    rdfs:label "~1,600"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Forums in the Farm Radio Forum. Source: not named in the digest, as cited by Robin Kwong."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#piece> a pred:Piece ;
+    rdfs:label "Robin Kwong: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/robin-kwong> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim> ;
+    pred:summary "Newsroom agents should work proactively in community forums to help people discuss the news, drawing on the history of the Farm Radio Forum."@en .
+
+<https://promptugal.news/id/pred/person/robin-kwong> a pred:Person ;
+    rdfs:label "Robin Kwong"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#org-farm-radio-forum> a pred:Organisation ;
+    rdfs:label "Farm Radio Forum"@en ;
+    pred:kind "organisation" ;
+    pred:summary "historical model for community discussion of the news"@en .
+
+<https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#org-politico> a pred:Organisation ;
+    rdfs:label "Politico"@en ;
+    pred:kind "organisation" ;
+    pred:summary "testing MCP connectors"@en .
+
+<https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim> a pred:Claim ;
+    rdfs:label "Newsroom agents should work proactively in community forums to help people discuss the…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#org-farm-radio-forum>,
+        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#org-politico> ;
+    pred:kind "claim" ;
+    pred:summary "Newsroom agents should work proactively in community forums to help people discuss the news, drawing on the history of the Farm Radio Forum."@en .
+

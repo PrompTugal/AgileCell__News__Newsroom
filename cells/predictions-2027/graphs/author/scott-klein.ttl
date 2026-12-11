@@ -1,0 +1,44 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#evidence-1> a pred:Evidence ;
+    rdfs:label "150+"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Organisations supporting the A2A protocol. Source: not named in the digest, as cited by Scott Klein."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> a pred:Piece ;
+    rdfs:label "Scott Klein: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/scott-klein> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> ;
+    pred:summary "Licensing deals and blocking are not enough; newsrooms should run their own agents that talk to chatbots through open protocols such as A2A and MCP."@en .
+
+<https://promptugal.news/id/pred/person/scott-klein> a pred:Person ;
+    rdfs:label "Scott Klein"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-envoy> ;
+    pred:kind "person" ;
+    pred:summary "Envoy"@en .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-envoy> a pred:Organisation ;
+    rdfs:label "Envoy"@en ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#prod-a2a> a pred:Product ;
+    rdfs:label "A2A"@en ;
+    pred:kind "product" ;
+    pred:summary "agent-to-agent protocol newsroom agents could use"@en .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#prod-mcp> a pred:Product ;
+    rdfs:label "MCP"@en ;
+    pred:kind "product" ;
+    pred:summary "protocol newsroom agents could use to talk to chatbots"@en .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> a pred:Claim ;
+    rdfs:label "Licensing deals and blocking are not enough; newsrooms should run their own agents that…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#prod-a2a>,
+        <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#prod-mcp> ;
+    pred:kind "claim" ;
+    pred:summary "Licensing deals and blocking are not enough; newsrooms should run their own agents that talk to chatbots through open protocols such as A2A and MCP."@en .
+

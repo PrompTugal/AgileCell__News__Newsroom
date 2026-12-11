@@ -1,0 +1,20 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://promptugal.news/id/pred/piece/tbc-lobdell#piece> a pred:Piece ;
+    rdfs:label "Rachel Lobdell: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/rachel-lobdell> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-lobdell#claim> ;
+    pred:summary "Rachel Lobdell: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/person/rachel-lobdell> a pred:Person ;
+    rdfs:label "Rachel Lobdell"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-lobdell#claim> a pred:Claim ;
+    rdfs:label "Rachel Lobdell: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Rachel Lobdell: prediction for 2027"@en .
+

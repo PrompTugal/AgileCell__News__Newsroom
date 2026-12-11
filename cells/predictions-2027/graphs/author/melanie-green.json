@@ -1,0 +1,39 @@
+{
+  "id": "melanie-green",
+  "kind": "author",
+  "title": "Melanie Green: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-green/piece",
+      "label": "Melanie Green: prediction for 2027",
+      "kind": "piece",
+      "summary": "Melanie Green: prediction for 2027"
+    },
+    {
+      "id": "person:melanie-green",
+      "label": "Melanie Green",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-green/claim",
+      "label": "Melanie Green: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Melanie Green: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-green/piece",
+      "to": "person:melanie-green",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-green/piece",
+      "to": "tbc-green/claim",
+      "rel": "states"
+    }
+  ]
+}

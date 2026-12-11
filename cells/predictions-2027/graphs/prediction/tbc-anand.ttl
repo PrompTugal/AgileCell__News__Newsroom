@@ -1,0 +1,37 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://promptugal.news/id/pred/piece/tbc-anand#evidence-1> a pred:Evidence ;
+    rdfs:label "33%"@en ;
+    pred:cites <https://promptugal.news/id/pred/piece/tbc-anand#org-gallup> ;
+    pred:kind "evidence" ;
+    pred:summary "Trust in media. Source: Gallup, as cited by Anika Anand."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-anand#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-anand#piece> a pred:Piece ;
+    rdfs:label "Anika Anand: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/anika-anand> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-anand#claim> ;
+    pred:summary "Civic media will become a field of its own."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/person/anika-anand> a pred:Person ;
+    rdfs:label "Anika Anand"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-anand#claim> a pred:Claim ;
+    rdfs:label "Civic media will become a field of its own"@en ;
+    pred:cites <https://promptugal.news/id/pred/piece/tbc-anand#org-gallup> ;
+    pred:kind "claim" ;
+    pred:summary "Civic media will become a field of its own."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-anand#org-gallup> a pred:Organisation ;
+    rdfs:label "Gallup"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/gallup> ;
+    pred:kind "organisation" ;
+    pred:summary "source of the trust figure"@en .
+

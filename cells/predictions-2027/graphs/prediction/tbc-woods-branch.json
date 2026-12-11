@@ -1,0 +1,105 @@
+{
+  "id": "tbc-woods-branch",
+  "kind": "prediction",
+  "title": "Ashley Woods Branch: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Ashley Woods Branch: prediction for 2027",
+      "kind": "piece",
+      "summary": "A new cottage industry of newsroom-built tools could earn revenue, shown by the Civic Action Toolbox. Quote: \"Claude does a lot of heavy lifting\""
+    },
+    {
+      "id": "person:ashley-woods-branch",
+      "label": "Ashley Woods Branch",
+      "kind": "person",
+      "summary": "Planet Detroit"
+    },
+    {
+      "id": "claim",
+      "label": "A new cottage industry of newsroom-built tools could earn revenue, shown by the Civic…",
+      "kind": "claim",
+      "summary": "A new cottage industry of newsroom-built tools could earn revenue, shown by the Civic Action Toolbox."
+    },
+    {
+      "id": "prod-civic-action-toolbox",
+      "label": "Civic Action Toolbox",
+      "kind": "product",
+      "summary": "a tool being tested by newsrooms"
+    },
+    {
+      "id": "prod-claude",
+      "label": "Claude",
+      "kind": "product",
+      "summary": "does a share of the heavy lifting in building it"
+    },
+    {
+      "id": "org-planet-detroit",
+      "label": "Planet Detroit",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    },
+    {
+      "id": "evidence-1",
+      "label": "4",
+      "kind": "evidence",
+      "summary": "Newsrooms testing the Civic Action Toolbox. Source: not named in the digest, as cited by Ashley Woods Branch."
+    },
+    {
+      "id": "evidence-2",
+      "label": "90+",
+      "kind": "evidence",
+      "summary": "Newsrooms that asked about the Civic Action Toolbox. Source: not named in the digest, as cited by Ashley Woods Branch."
+    },
+    {
+      "id": "evidence-3",
+      "label": "40 x $200/month = $96,000/yr",
+      "kind": "evidence",
+      "summary": "Possible annual revenue if 40 newsrooms paid $200 a month. Source: the author. Illustrative, not a measurement."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:ashley-woods-branch",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prod-civic-action-toolbox",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "prod-claude",
+      "rel": "cites"
+    },
+    {
+      "from": "person:ashley-woods-branch",
+      "to": "org-planet-detroit",
+      "rel": "affiliated-with"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-3",
+      "to": "claim",
+      "rel": "example-of"
+    }
+  ]
+}

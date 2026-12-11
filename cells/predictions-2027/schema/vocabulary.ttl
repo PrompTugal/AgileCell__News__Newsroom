@@ -1,0 +1,146 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+pred:Claim a owl:Class ;
+    rdfs:label "claim"@en ;
+    rdfs:comment "An argument a piece makes; in a prediction graph, the thesis in our paraphrase."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso schema:Claim .
+
+pred:Evidence a owl:Class ;
+    rdfs:label "evidence"@en ;
+    rdfs:comment "One number and its source. The label is the value as written; the summary says what it measures and who it comes from."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso prov:Entity .
+
+pred:Organisation a owl:Class ;
+    rdfs:label "organisation"@en ;
+    rdfs:comment "An organisation named in a piece, or the author's organisation as stated on the page."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso prov:Agent,
+        schema:Organization .
+
+pred:Person a owl:Class ;
+    rdfs:label "person"@en ;
+    rdfs:comment "The author of a piece, from the public bio on the page. No other people are modelled."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso prov:Person,
+        schema:Person .
+
+pred:Piece a owl:Class ;
+    rdfs:label "piece"@en ;
+    rdfs:comment "One Nieman Lab Predictions 2027 piece; its IRI is a fragment of the article URL."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso prov:Entity,
+        schema:OpinionNewsArticle .
+
+pred:Prediction a owl:Class ;
+    rdfs:label "prediction"@en ;
+    rdfs:comment "A forecast a piece makes about 2027 or later, in our paraphrase. The summary says whether it is checkable and by when."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso schema:Claim .
+
+pred:Product a owl:Class ;
+    rdfs:label "product"@en ;
+    rdfs:comment "A product or service named in a piece."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso schema:Product .
+
+pred:Recommendation a owl:Class ;
+    rdfs:label "recommendation"@en ;
+    rdfs:comment "Something a piece says newsrooms or others should do, in our paraphrase."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:Theme a owl:Class ;
+    rdfs:label "theme"@en ;
+    rdfs:comment "One of the cell's seven themes; used in the corpus graph."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso skos:Concept,
+        schema:DefinedTerm .
+
+pred:affiliated-with a owl:ObjectProperty ;
+    rdfs:label "affiliated with"@en ;
+    rdfs:comment "The person works for, or is stated on the page as part of, the organisation. Joins: person to organisation."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso prov:actedOnBehalfOf,
+        schema:affiliation .
+
+pred:answers a owl:ObjectProperty ;
+    rdfs:label "answers"@en ;
+    rdfs:comment "The source is a response to the problem the target describes. Joins: recommendation to claim; recommendation to prediction; claim to claim; piece to piece."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:authored-by a owl:ObjectProperty ;
+    rdfs:label "authored by"@en ;
+    rdfs:comment "The piece was written by the person. Joins: piece to person."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso prov:wasAttributedTo,
+        schema:author .
+
+pred:built-from a owl:DatatypeProperty ;
+    rdfs:label "built from"@en ;
+    rdfs:comment "The verification status of the record a piece node was built from: unverified-digest, read or fact-checked."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:cites a owl:ObjectProperty ;
+    rdfs:label "cites"@en ;
+    rdfs:comment "The source names the target organisation or product, or takes a figure from it. Joins: claim to organisation; claim to product; prediction to organisation; prediction to product; recommendation to organisation; recommendation to product; evidence to organisation; evidence to product; piece to organisation; piece to product."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso schema:citation .
+
+pred:contradicts a owl:ObjectProperty ;
+    rdfs:label "contradicts"@en ;
+    rdfs:comment "The source says the opposite of the target. Between pieces or authors: they disagree. Joins: claim to claim; prediction to prediction; claim to prediction; prediction to claim; evidence to claim; evidence to prediction; piece to piece; person to person."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:depends-on a owl:ObjectProperty ;
+    rdfs:label "depends on"@en ;
+    rdfs:comment "The source only holds if the target holds. Joins: prediction to claim; prediction to prediction; prediction to organisation; prediction to product; recommendation to claim; recommendation to prediction; claim to claim."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso prov:wasInfluencedBy .
+
+pred:example-of a owl:ObjectProperty ;
+    rdfs:label "example of"@en ;
+    rdfs:comment "The source is an instance of the target: an illustrative figure for a claim, or a piece of a theme. Joins: evidence to claim; evidence to prediction; organisation to claim; product to claim; piece to theme."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:extends a owl:ObjectProperty ;
+    rdfs:label "extends"@en ;
+    rdfs:comment "The source builds on the target and goes further. Joins: claim to claim; prediction to prediction; prediction to claim; recommendation to recommendation; piece to piece; person to person."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso schema:isBasedOn .
+
+pred:kind a owl:DatatypeProperty ;
+    rdfs:label "kind"@en ;
+    rdfs:comment "The node kind as written in the graph JSON (claim, evidence, ...)."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:note a owl:DatatypeProperty ;
+    rdfs:label "note"@en ;
+    rdfs:comment "Free text on an edge, such as why two pieces agree or disagree; attached to an rdf:Statement."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:states a owl:ObjectProperty ;
+    rdfs:label "states"@en ;
+    rdfs:comment "The piece makes this claim, prediction or recommendation. Joins: piece to claim; piece to prediction; piece to recommendation."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> ;
+    rdfs:seeAlso prov:wasDerivedFrom .
+
+pred:summary a owl:DatatypeProperty ;
+    rdfs:label "summary"@en ;
+    rdfs:comment "A one or two sentence summary of the node, in our paraphrase."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+pred:supports a owl:ObjectProperty ;
+    rdfs:label "supports"@en ;
+    rdfs:comment "The source gives a reason to believe the target. Between pieces or authors: they agree. Joins: evidence to claim; evidence to prediction; evidence to recommendation; claim to prediction; claim to claim; claim to recommendation; piece to piece; person to person."@en ;
+    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
+
+<https://promptugal.news/ns/pred> a owl:Ontology ;
+    rdfs:label "Predictions 2027 graph vocabulary"@en ;
+    owl:versionInfo "1.0.0" .
+

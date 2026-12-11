@@ -1,0 +1,39 @@
+{
+  "id": "tbc-myers",
+  "kind": "prediction",
+  "title": "Kate Myers: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Kate Myers: prediction for 2027",
+      "kind": "piece",
+      "summary": "Newsrooms will have in-house doers, possibly fractional or shared between organisations."
+    },
+    {
+      "id": "person:kate-myers",
+      "label": "Kate Myers",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Newsrooms will have in-house doers, possibly fractional or shared between organisations",
+      "kind": "claim",
+      "summary": "Newsrooms will have in-house doers, possibly fractional or shared between organisations."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:kate-myers",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    }
+  ]
+}

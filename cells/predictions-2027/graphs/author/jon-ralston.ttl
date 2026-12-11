@@ -1,0 +1,20 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://promptugal.news/id/pred/piece/tbc-ralston#piece> a pred:Piece ;
+    rdfs:label "Jon Ralston: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/jon-ralston> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-ralston#claim> ;
+    pred:summary "The culture of seeking validation will get worse."@en .
+
+<https://promptugal.news/id/pred/person/jon-ralston> a pred:Person ;
+    rdfs:label "Jon Ralston"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-ralston#claim> a pred:Claim ;
+    rdfs:label "The culture of seeking validation will get worse"@en ;
+    pred:kind "claim" ;
+    pred:summary "The culture of seeking validation will get worse."@en .
+

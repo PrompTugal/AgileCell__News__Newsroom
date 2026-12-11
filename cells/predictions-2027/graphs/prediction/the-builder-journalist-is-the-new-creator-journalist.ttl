@@ -1,0 +1,23 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#piece> a pred:Piece ;
+    rdfs:label "Jaemark Tordecilla: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/jaemark-tordecilla> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> ;
+    pred:summary "The builder-journalist is becoming what the creator-journalist was."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/> .
+
+<https://promptugal.news/id/pred/person/jaemark-tordecilla> a pred:Person ;
+    rdfs:label "Jaemark Tordecilla"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> a pred:Claim ;
+    rdfs:label "The builder-journalist is becoming what the creator-journalist was"@en ;
+    pred:kind "claim" ;
+    pred:summary "The builder-journalist is becoming what the creator-journalist was."@en .
+

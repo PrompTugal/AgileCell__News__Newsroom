@@ -1,0 +1,16 @@
+# Evidence nodes (numbers with a source) per theme, and how many of them are illustrative.
+PREFIX pred: <https://promptugal.news/ns/pred#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?theme (COUNT(DISTINCT ?piece) AS ?pieces) (COUNT(DISTINCT ?ev) AS ?evidence) (COUNT(DISTINCT ?illustrative) AS ?illustrative_figures)
+WHERE {
+  ?t a pred:Theme ; rdfs:label ?theme .
+  OPTIONAL {
+    ?piece pred:example-of ?t ; pred:states ?claim .
+    ?claim a pred:Claim .
+    OPTIONAL { ?ev a pred:Evidence ; pred:supports|pred:example-of ?claim . }
+    OPTIONAL { ?illustrative a pred:Evidence ; pred:example-of ?claim . }
+  }
+}
+GROUP BY ?theme
+ORDER BY DESC(?evidence) ?theme

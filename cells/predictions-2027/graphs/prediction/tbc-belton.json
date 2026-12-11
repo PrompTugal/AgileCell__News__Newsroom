@@ -1,0 +1,39 @@
+{
+  "id": "tbc-belton",
+  "kind": "prediction",
+  "title": "Danielle Belton: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Danielle Belton: prediction for 2027",
+      "kind": "piece",
+      "summary": "Publishers will jointly build a nonprofit social network that keeps bots out."
+    },
+    {
+      "id": "person:danielle-belton",
+      "label": "Danielle Belton",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Publishers will jointly build a nonprofit social network that keeps bots out",
+      "kind": "claim",
+      "summary": "Publishers will jointly build a nonprofit social network that keeps bots out."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:danielle-belton",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    }
+  ]
+}

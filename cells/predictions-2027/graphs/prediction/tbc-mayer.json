@@ -1,0 +1,39 @@
+{
+  "id": "tbc-mayer",
+  "kind": "prediction",
+  "title": "Joy Mayer: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Joy Mayer: prediction for 2027",
+      "kind": "piece",
+      "summary": "Joy Mayer: prediction for 2027"
+    },
+    {
+      "id": "person:joy-mayer",
+      "label": "Joy Mayer",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Joy Mayer: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Joy Mayer: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:joy-mayer",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://promptugal.news/id/pred/piece/tbc-woods-branch#evidence-1> a pred:Evidence ;
+    rdfs:label "4"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Newsrooms testing the Civic Action Toolbox. Source: not named in the digest, as cited by Ashley Woods Branch."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-woods-branch#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-woods-branch#evidence-2> a pred:Evidence ;
+    rdfs:label "90+"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Newsrooms that asked about the Civic Action Toolbox. Source: not named in the digest, as cited by Ashley Woods Branch."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-woods-branch#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-woods-branch#evidence-3> a pred:Evidence ;
+    rdfs:label "40 x $200/month = $96,000/yr"@en ;
+    pred:example-of <https://promptugal.news/id/pred/piece/tbc-woods-branch#claim> ;
+    pred:kind "evidence" ;
+    pred:summary "Possible annual revenue if 40 newsrooms paid $200 a month. Source: the author. Illustrative, not a measurement."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-woods-branch#piece> a pred:Piece ;
+    rdfs:label "Ashley Woods Branch: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ashley-woods-branch> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-woods-branch#claim> ;
+    pred:summary "A new cottage industry of newsroom-built tools could earn revenue, shown by the Civic Action Toolbox. Quote: \"Claude does a lot of heavy lifting\""@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/person/ashley-woods-branch> a pred:Person ;
+    rdfs:label "Ashley Woods Branch"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-woods-branch#org-planet-detroit> ;
+    pred:kind "person" ;
+    pred:summary "Planet Detroit"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-woods-branch#org-planet-detroit> a pred:Organisation ;
+    rdfs:label "Planet Detroit"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/planet-detroit> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-woods-branch#prod-civic-action-toolbox> a pred:Product ;
+    rdfs:label "Civic Action Toolbox"@en ;
+    pred:kind "product" ;
+    pred:summary "a tool being tested by newsrooms"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-woods-branch#prod-claude> a pred:Product ;
+    rdfs:label "Claude"@en ;
+    pred:kind "product" ;
+    pred:summary "does a share of the heavy lifting in building it"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-woods-branch#claim> a pred:Claim ;
+    rdfs:label "A new cottage industry of newsroom-built tools could earn revenue, shown by the Civic…"@en ;
+    pred:cites <https://promptugal.news/id/pred/piece/tbc-woods-branch#prod-civic-action-toolbox>,
+        <https://promptugal.news/id/pred/piece/tbc-woods-branch#prod-claude> ;
+    pred:kind "claim" ;
+    pred:summary "A new cottage industry of newsroom-built tools could earn revenue, shown by the Civic Action Toolbox."@en .
+

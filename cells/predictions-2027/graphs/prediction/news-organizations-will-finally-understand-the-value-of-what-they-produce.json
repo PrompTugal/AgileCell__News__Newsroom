@@ -1,0 +1,50 @@
+{
+  "id": "news-organizations-will-finally-understand-the-value-of-what-they-produce",
+  "kind": "prediction",
+  "title": "Sonali Verma: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Sonali Verma: prediction for 2027",
+      "kind": "piece",
+      "summary": "News organisations will come to value what they produce; the problem is focus, not money. Quote: \"News doesn't have a finance problem, it has a focus problem.\""
+    },
+    {
+      "id": "person:sonali-verma",
+      "label": "Sonali Verma",
+      "kind": "person",
+      "summary": "INMA"
+    },
+    {
+      "id": "claim",
+      "label": "News organisations will come to value what they produce; the problem is focus, not money",
+      "kind": "claim",
+      "summary": "News organisations will come to value what they produce; the problem is focus, not money."
+    },
+    {
+      "id": "org-inma",
+      "label": "INMA",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:sonali-verma",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "person:sonali-verma",
+      "to": "org-inma",
+      "rel": "affiliated-with"
+    }
+  ]
+}

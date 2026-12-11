@@ -1,0 +1,39 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> a pred:Piece ;
+    rdfs:label "M. Scott Havens: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/m-scott-havens> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim>,
+        <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prediction-1> ;
+    pred:summary "Agents will act for readers through MCP, and subscriptions will have to work in that world."@en .
+
+<https://promptugal.news/id/pred/person/m-scott-havens> a pred:Person ;
+    rdfs:label "M. Scott Havens"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#org-dow-jones> ;
+    pred:kind "person" ;
+    pred:summary "Dow Jones"@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim> a pred:Claim ;
+    rdfs:label "Agents will act for readers through MCP, and subscriptions will have to work in that…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prod-mcp> ;
+    pred:kind "claim" ;
+    pred:summary "Agents will act for readers through MCP, and subscriptions will have to work in that world."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prediction-1> .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#org-dow-jones> a pred:Organisation ;
+    rdfs:label "Dow Jones"@en ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prod-mcp> a pred:Product ;
+    rdfs:label "MCP"@en ;
+    pred:kind "product" ;
+    pred:summary "the protocol agents use to act for readers"@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prediction-1> a pred:Prediction ;
+    rdfs:label "By the end of 2027 a major publisher gets a significant channel through agent…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "By the end of 2027 a major publisher gets a significant channel through agent integrations (checkable, by 2027-12-31)."@en .
+

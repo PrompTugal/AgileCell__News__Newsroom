@@ -1,0 +1,62 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://promptugal.news/id/pred/piece/tbc-nash#evidence-1> a pred:Evidence ;
+    rdfs:label "$21M"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Size of an impact fund. Source: not named in the digest, as cited by Amalie Nash."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-nash#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-nash#evidence-2> a pred:Evidence ;
+    rdfs:label "400+"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Organisations on Indiegraf. Source: not named in the digest, as cited by Amalie Nash."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-nash#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-nash#evidence-3> a pred:Evidence ;
+    rdfs:label "$5M"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Programme-related investment in Indiegraf. Source: not named in the digest, as cited by Amalie Nash."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-nash#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-nash#piece> a pred:Piece ;
+    rdfs:label "Amalie Nash: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/amalie-nash> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-nash#claim> ;
+    pred:summary "Local news is becoming investable."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/person/amalie-nash> a pred:Person ;
+    rdfs:label "Amalie Nash"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-nash#org-knight> ;
+    pred:kind "person" ;
+    pred:summary "Knight"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-nash#org-indiegraf> a pred:Organisation ;
+    rdfs:label "Indiegraf"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/indiegraf> ;
+    pred:kind "organisation" ;
+    pred:summary "400+ organisations; received a $5M PRI"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-nash#org-knight> a pred:Organisation ;
+    rdfs:label "Knight"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/knight> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-nash#org-village-media> a pred:Organisation ;
+    rdfs:label "Village Media"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/village-media> ;
+    pred:kind "organisation" ;
+    pred:summary "named as an example"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-nash#claim> a pred:Claim ;
+    rdfs:label "Local news is becoming investable"@en ;
+    pred:cites <https://promptugal.news/id/pred/piece/tbc-nash#org-indiegraf>,
+        <https://promptugal.news/id/pred/piece/tbc-nash#org-village-media> ;
+    pred:kind "claim" ;
+    pred:summary "Local news is becoming investable."@en .
+

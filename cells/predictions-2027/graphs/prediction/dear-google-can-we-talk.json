@@ -1,0 +1,77 @@
+{
+  "id": "dear-google-can-we-talk",
+  "kind": "prediction",
+  "title": "Sumi Aggarwal: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/dear-google-can-we-talk/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Sumi Aggarwal: prediction for 2027",
+      "kind": "piece",
+      "summary": "An open appeal to Google as the traffic it sends to publishers falls sharply."
+    },
+    {
+      "id": "person:sumi-aggarwal",
+      "label": "Sumi Aggarwal",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "An open appeal to Google as the traffic it sends to publishers falls sharply",
+      "kind": "claim",
+      "summary": "An open appeal to Google as the traffic it sends to publishers falls sharply."
+    },
+    {
+      "id": "org-google",
+      "label": "Google",
+      "kind": "organisation",
+      "summary": "sending far fewer visitors to publishers"
+    },
+    {
+      "id": "org-chartbeat",
+      "label": "Chartbeat",
+      "kind": "organisation",
+      "summary": "source of the traffic figure"
+    },
+    {
+      "id": "evidence-1",
+      "label": "40% fewer",
+      "kind": "evidence",
+      "summary": "Visitors Google sent to publishers this year. Source: Chartbeat (Q3 2026), as cited by Sumi Aggarwal."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:sumi-aggarwal",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "org-google",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-chartbeat",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "org-chartbeat",
+      "rel": "cites"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> a pred:Piece ;
+    rdfs:label "Stale Grut: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/stale-grut> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim> ;
+    pred:summary "Today's flat-rate AI prices are subsidised; journalism should plan for metered pricing and turn to open-weight local models. Quote: \"as little as a few percent\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/> .
+
+<https://promptugal.news/id/pred/person/stale-grut> a pred:Person ;
+    rdfs:label "Stale Grut"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#org-fritt-ord> ;
+    pred:kind "person" ;
+    pred:summary "Fritt Ord"@en .
+
+<https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim> a pred:Claim ;
+    rdfs:label "Today's flat-rate AI prices are subsidised; journalism should plan for metered pricing…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prod-copilot> ;
+    pred:kind "claim" ;
+    pred:summary "Today's flat-rate AI prices are subsidised; journalism should plan for metered pricing and turn to open-weight local models."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#org-fritt-ord> a pred:Organisation ;
+    rdfs:label "Fritt Ord"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/fritt-ord> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prod-copilot> a pred:Product ;
+    rdfs:label "Copilot"@en ;
+    pred:kind "product" ;
+    pred:summary "moving to usage-based billing"@en .
+

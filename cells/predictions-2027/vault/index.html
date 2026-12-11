@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nieman Lab's 2027 predictions, mapped</title>
+<style>
+:root{
+  color-scheme:light;
+  --page:#f7f6f3;--surf:#ffffff;--ink:#191919;--ink2:#5e5e5e;--line:#e3e1dc;--line2:#c9c6bf;
+  --accent:#1b64be;--accent-ink:#ffffff;--wash:#eef4fc;
+  --warn-bg:#fff4d6;--warn-line:#e0a800;--warn-ink:#4a3600;
+  --k1:#257de0;--k2:#f47230;--k3:#00b894;--kn:#8a8a8a;
+  --o-data:#0e3d7e;--o-mixed:#2370cd;--o-anecdote:#84b9f3;
+  --edge:#b8b5ae;--edge-x:#ec4647;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --serif:ui-serif,Georgia,"Times New Roman",serif;
+  --measure:700px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    color-scheme:dark;
+    --page:#0f0f0f;--surf:#191919;--ink:#efefef;--ink2:#a3a3a3;--line:#2c2c2c;--line2:#474747;
+    --accent:#6aabf1;--accent-ink:#0b0b0b;--wash:#14243a;
+    --warn-bg:#2b2410;--warn-line:#d28e05;--warn-ink:#f5dc9c;
+    --k1:#338ced;--k2:#e76624;--k3:#00a888;--kn:#8f8f8f;
+    --o-data:#9dc8f7;--o-mixed:#338ced;--o-anecdote:#1757ac;
+    --edge:#555;--edge-x:#eb6263;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55}
+a{color:var(--accent)}
+button{font:inherit;color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header.top{position:sticky;top:0;z-index:5;background:var(--page);border-bottom:1px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:10px 0}
+.brand{font-weight:650;font-size:15px;letter-spacing:.01em;cursor:pointer;background:none;border:0;padding:4px 0;text-align:left}
+.brand small{display:block;font-weight:400;color:var(--ink2);font-size:12px}
+nav.views{display:flex;gap:4px;flex-wrap:wrap}
+nav.views button{background:none;border:1px solid transparent;border-radius:999px;padding:5px 12px;font-size:14px;cursor:pointer;color:var(--ink2)}
+nav.views button:hover{border-color:var(--line2);color:var(--ink)}
+nav.views button[aria-current="page"]{background:var(--ink);color:var(--page)}
+.search{position:relative;flex:1 1 220px;max-width:340px;margin-left:auto}
+.search input{width:100%;padding:8px 12px;border:1px solid var(--line2);border-radius:8px;background:var(--surf);color:var(--ink);font:inherit;font-size:15px}
+.search input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.results{position:absolute;left:0;right:0;top:calc(100% + 4px);background:var(--surf);border:1px solid var(--line2);border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);max-height:60vh;overflow:auto;display:none;z-index:9}
+.results.open{display:block}
+.results button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:8px 12px;cursor:pointer;font-size:14px}
+.results button:hover,.results button:focus{background:var(--wash);outline:none}
+.results .k{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink2);margin-right:6px}
+.results .none{padding:10px 12px;color:var(--ink2);font-size:14px}
+main{padding:24px 0 40px;min-height:60vh}
+h1,h2,h3{line-height:1.2;margin:0 0 .5em}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(26px,5vw,40px);letter-spacing:-.01em}
+h2{font-size:20px;margin-top:1.6em}
+h3{font-size:16px}
+.lede{font-family:var(--serif);font-size:clamp(17px,2.4vw,20px);max-width:var(--measure);color:var(--ink)}
+.muted{color:var(--ink2)}
+.crumbs{font-size:13px;color:var(--ink2);margin-bottom:10px}
+.crumbs button{background:none;border:0;padding:0;color:var(--accent);cursor:pointer;font-size:13px;text-decoration:underline}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:20px 0}
+.stat{background:var(--surf);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.stat b{display:block;font-size:26px;font-weight:650;line-height:1.1}
+.stat span{font-size:13px;color:var(--ink2)}
+.themes{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.theme h3{display:flex;justify-content:space-between;gap:8px;margin:0 0 6px}
+.theme h3 button{background:none;border:0;padding:0;font-weight:650;font-size:16px;cursor:pointer;text-align:left}
+.theme h3 button:hover{color:var(--accent)}
+.meter{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin:4px 0 10px}
+.meter i{display:block;height:100%;background:var(--k1);border-radius:0 3px 3px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.chip{border:1px solid var(--line2);background:var(--surf);border-radius:999px;padding:3px 10px;font-size:13px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--page);border-color:var(--ink)}
+ul.plain{list-style:none;margin:0;padding:0}
+.plist li{border-top:1px solid var(--line);padding:10px 0}
+.plist li:first-child{border-top:0}
+.linkish{background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-align:left;font-weight:600;font-size:15px}
+.linkish:hover{color:var(--accent);text-decoration:underline}
+.by{font-size:13px;color:var(--ink2)}
+.tag{display:inline-block;font-size:11px;letter-spacing:.04em;text-transform:uppercase;border:1px solid var(--line2);border-radius:4px;padding:1px 6px;margin-left:6px;color:var(--ink2);vertical-align:2px}
+.tag.warn{border-color:var(--warn-line);color:var(--warn-ink);background:var(--warn-bg)}
+.banner{display:flex;gap:10px;align-items:flex-start;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);border-radius:8px;padding:10px 14px;margin:0 0 16px;font-size:15px;max-width:var(--measure)}
+.banner svg{flex:none;margin-top:2px}
+.original{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;padding:10px 16px;border-radius:8px;margin:6px 0 4px}
+.original:hover{filter:brightness(1.08)}
+.original small{font-weight:400;opacity:.85}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start}
+@media (max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+.thesis{font-family:var(--serif);font-size:19px;max-width:var(--measure)}
+blockquote{margin:16px 0;padding:4px 0 4px 16px;border-left:3px solid var(--k2);font-family:var(--serif);font-size:20px;font-style:italic;max-width:var(--measure)}
+blockquote cite{display:block;font-style:normal;font-family:var(--sans);font-size:13px;color:var(--ink2);margin-top:4px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-top:1px solid var(--line)}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2);font-weight:600;border-top:0}
+td.v{font-weight:650;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+figure{margin:16px 0}
+figure img{max-width:100%;height:auto;border-radius:8px;border:1px solid var(--line);display:block}
+figcaption{font-size:13px;color:var(--ink2);margin-top:6px}
+.graph{background:var(--surf);border:1px solid var(--line);border-radius:10px;padding:8px;position:relative}
+.graph svg{display:block;width:100%;height:auto}
+.graph .lab{font-size:12px;fill:var(--ink);paint-order:stroke;stroke:var(--surf);stroke-width:3px;stroke-linejoin:round}
+.graph .e{stroke:var(--edge);stroke-width:1.5;fill:none}
+.graph .e.x{stroke:var(--edge-x);stroke-dasharray:5 4;stroke-width:2}
+.graph .n{stroke:var(--surf);stroke-width:2;cursor:pointer}
+.graph .n.k1{fill:var(--k1)}.graph .n.k2{fill:var(--k2)}.graph .n.k3{fill:var(--k3)}.graph .n.kn{fill:var(--kn)}
+.graph .hit{fill:transparent;cursor:pointer}
+.graph g.node:hover .n,.graph g.node.sel .n{stroke:var(--ink)}
+.graph g.dim{opacity:.25}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--ink2);margin:6px 4px 2px}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.nodeinfo{font-size:14px;margin:8px 4px 4px;min-height:1.5em}
+.nodeinfo b{font-weight:650}
+details{margin:10px 0}
+summary{cursor:pointer;font-size:14px;color:var(--ink2)}
+.side h3{margin-top:1.2em}
+.side ul{padding-left:18px;margin:6px 0;font-size:14px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:28px;border-top:1px solid var(--line);padding-top:14px;font-size:14px}
+.pager button{max-width:48%}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:start}
+.vs .mid{font-size:13px;color:var(--ink2);padding-top:24px}
+.side-a{border-top:3px solid var(--k1);padding-top:8px}
+.side-b{border-top:3px solid var(--k2);padding-top:8px}
+@media (max-width:640px){.vs{grid-template-columns:1fr}.vs .mid{padding:0}}
+.pos{font-weight:600;font-size:15px;margin-bottom:6px}
+.strength{display:inline-flex;align-items:center;gap:6px;font-size:13px}
+.strength i{width:10px;height:10px;border-radius:2px;display:inline-block}
+.sw-data{background:var(--o-data)}.sw-mixed{background:var(--o-mixed)}.sw-anecdote{background:var(--o-anecdote)}
+.stack{display:flex;height:14px;gap:2px;min-width:0}
+.stack i{display:block;height:100%}
+.stack i:last-child{border-radius:0 4px 4px 0}
+.placeholder{background:var(--surf);border:1px dashed var(--line2);border-radius:10px;padding:20px;color:var(--ink2);max-width:var(--measure)}
+.chart{margin:16px 0;overflow-x:auto}
+.chart svg{max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+footer{border-top:1px solid var(--line);padding:20px 0 36px;font-size:13px;color:var(--ink2)}
+footer p{max-width:var(--measure);margin:0 0 6px}
+.lock{display:inline-flex;gap:6px;align-items:center}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:560px){
+  .search{max-width:none;flex-basis:100%}
+  h2{font-size:18px}
+  .thesis,blockquote{font-size:17px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <button class="brand" id="home" type="button">Nieman Lab's 2027 predictions, mapped<small>A beta service by PrompTugal</small></button>
+    <nav class="views" aria-label="Views">
+      <button type="button" data-view="overview">Overview</button>
+      <button type="button" data-view="pieces">Predictions</button>
+      <button type="button" data-view="authors">Authors</button>
+      <button type="button" data-view="debate">Contradictions and evidence</button>
+    </nav>
+    <div class="search" role="search">
+      <label class="sr" for="q">Search authors, themes and pieces</label>
+      <input id="q" type="search" placeholder="Search authors, themes, organisations" autocomplete="off">
+      <div class="results" id="results" role="listbox"></div>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="main" tabindex="-1"><p class="muted">Loading the map.</p></main>
+<footer class="wrap">
+  <p>Summary by PrompTugal from Nieman Lab's Predictions for Journalism 2027. Nieman Lab's text is theirs; every piece links to the original. Built by an agile cell of AI agents; a beta service.</p>
+  <p class="lock"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>This page lives in an encrypted sgit vault; anyone with its public read key can open it and the raw data beside it.</p>
+  <p id="built"></p>
+</footer>
+<script>
+const FALLBACK = /*__DATA__*/{};
+
+const THEMES = [
+  ["ai-must-pay","AI must pay","Who pays when machines read the news: licensing, metering and bots as customers."],
+  ["agents-as-readers","Agents as readers","Agents and chatbots become a channel that reads, asks and buys for people."],
+  ["builders-and-open-models","Builders and open models","Journalists who build their own tools, often on smaller or local models."],
+  ["provenance-and-proof-of-human","Provenance and proof of human","Showing the work: provenance, detection and proving a person made it."],
+  ["sceptics-and-offline","Sceptics and going offline","Doubts about AI, the backlash to slop and a turn to events, print and rooms."],
+  ["business-models","Business models","How news gets paid for: subscriptions, philanthropy, public money and creators."],
+  ["the-rest","The rest","Politics, culture and craft that sit outside the main threads."]
+];
+const THEME_LABEL = Object.fromEntries(THEMES.map(t => [t[0], t[1]]));
+const STRENGTHS = [["data","Rests on data"],["mixed","Data and anecdote"],["anecdote","Rests on anecdote"]];
+const UNVERIFIED = "Seeded from a first-pass digest; not yet checked against the page.";
+/* Node kinds: three colours (validated all-pairs) plus grey; shape is the second channel. */
+const KIND = {
+  prediction:{c:"k1",shape:"circle",label:"Prediction"},
+  claim:{c:"k1",shape:"square",label:"Claim"},
+  recommendation:{c:"k1",shape:"triangle",label:"Recommendation"},
+  evidence:{c:"k2",shape:"diamond",label:"Evidence"},
+  organisation:{c:"k3",shape:"square",label:"Organisation"},
+  product:{c:"k3",shape:"triangle",label:"Product"},
+  person:{c:"kn",shape:"circle",label:"Author"},
+  theme:{c:"kn",shape:"square",label:"Theme"}
+};
+const KIND_X = {person:0.1,theme:0.15,prediction:0.4,claim:0.5,recommendation:0.45,evidence:0.75,organisation:0.85,product:0.85};
+
+const S = {view:"overview", slug:null, author:null, theme:null, data:null, graphs:{}, live:false};
+
+/* ---------- data ---------- */
+function sgReady(){ return !!(window.sg && window.sg.vfs && typeof window.sg.vfs.readText === "function"); }
+async function readJSON(path){
+  if (!sgReady()) return null;
+  try { const t = await window.sg.vfs.readText(path); return t ? JSON.parse(t) : null; } catch(e){ return null; }
+}
+function slugify(s){ return String(s||"").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,""); }
+function first(o, ...ks){ for (const k of ks){ if (o && o[k] != null && o[k] !== "" && !(Array.isArray(o[k]) && !o[k].length)) return o[k]; } return null; }
+function normStrength(v){
+  if (typeof v === "number") return v >= 2 ? "data" : v >= 1 ? "mixed" : "anecdote";
+  v = String(v||"").toLowerCase();
+  if (/^(data|strong|high|evidence)/.test(v)) return "data";
+  if (/^(mix|some|medium|moderate|partial)/.test(v)) return "mixed";
+  if (/^(anec|weak|low|opinion|none|assert)/.test(v)) return "anecdote";
+  return null;
+}
+function normEvidence(d){
+  if (!d) return {};
+  let rows = Array.isArray(d) ? d : first(d,"records","pieces","items","evidence");
+  if (!rows && typeof d === "object") rows = Object.entries(d).filter(([k]) => !["source","built_at","note","notes","scale"].includes(k)).map(([k,v]) => (v && typeof v === "object") ? Object.assign({slug:k}, v) : {slug:k, strength:v});
+  const out = {};
+  (rows||[]).forEach(r => { if (!r || !r.slug) return; const s = normStrength(first(r,"strength","evidence","level","rating","score","grade")); if (s) out[r.slug] = {s, note:first(r,"note","why","basis","summary")||""}; });
+  return out;
+}
+function sideSlugs(side){
+  const items = Array.isArray(side) ? side : (first(side,"slugs","pieces","records","authors","who") || []);
+  return items.map(i => typeof i === "string" ? i : (i && (i.slug || i.id))).filter(Boolean);
+}
+function normContradictions(d){
+  if (!d) return [];
+  const rows = Array.isArray(d) ? d : (first(d,"contradictions","items","pairs") || []);
+  const pos = s => (s && !Array.isArray(s) && first(s,"position","claim","label","says","summary")) || "";
+  return rows.map((c,i) => {
+    if (!c || typeof c !== "object") return null;
+    let a = first(c,"a","side_a","for","left"), b = first(c,"b","side_b","against","right");
+    if ((!a || !b) && Array.isArray(c.sides) && c.sides.length >= 2){ a = c.sides[0]; b = c.sides[1]; }
+    if (!a || !b) return null;
+    return {id:c.id||("c"+i), title:first(c,"title","label","topic","name")||("Contradiction "+(i+1)), why:first(c,"why","explanation","summary","note")||"",
+      a:{position:pos(a), slugs:sideSlugs(a)}, b:{position:pos(b), slugs:sideSlugs(b)}};
+  }).filter(Boolean);
+}
+function normThemes(d){
+  const rows = d ? (Array.isArray(d) ? d : (first(d,"themes","items") || [])) : [];
+  const out = {};
+  rows.forEach(t => { if (t && (t.id || t.slug)) out[t.id || t.slug] = {label:first(t,"label","title","name"), summary:first(t,"summary","description","note")}; });
+  return out;
+}
+function prepare(raw){
+  raw = raw || {};
+  const corpus = raw.corpus || {};
+  const records = (corpus.records || []).filter(r => r && r.slug).slice().sort((a,b) => String(a.author&&a.author.name).localeCompare(String(b.author&&b.author.name)));
+  records.forEach(r => { r.author = r.author || {name:"Unknown"}; if (!r.author.id) r.author.id = slugify(r.author.name); r.themes = r.themes || []; r.numbers = r.numbers || []; r.entities = r.entities || []; });
+  const bySlug = Object.fromEntries(records.map(r => [r.slug, r]));
+  const authors = {};
+  records.forEach(r => { const a = authors[r.author.id] || (authors[r.author.id] = {id:r.author.id, name:r.author.name, role:r.author.role, organisation:r.author.organisation, slugs:[]}); a.slugs.push(r.slug); if (!a.role && r.author.role) a.role = r.author.role; if (!a.organisation && r.author.organisation) a.organisation = r.author.organisation; });
+  const an = raw.analysis || {};
+  const orgs = {};
+  records.forEach(r => new Set(r.entities.filter(e => e.kind === "organisation").map(e => (e.name||"").trim()).filter(Boolean)).forEach(n => { const k = n.toLowerCase(); (orgs[k] = orgs[k] || {name:n, slugs:[]}).slugs.push(r.slug); }));
+  return {corpus, records, bySlug, authors, orgs,
+    graphs: raw.graphs || {prediction:{}, author:{}, corpus:null},
+    evidence: normEvidence(an.evidence), contradictions: normContradictions(an.contradictions), themeNotes: normThemes(an.themes),
+    infographics: raw.infographics || null, charts: raw.charts || {}, built_at: raw.built_at || corpus.built_at || ""};
+}
+async function upgradeFromVault(){
+  for (let i = 0; i < 30 && !sgReady(); i++) await new Promise(r => setTimeout(r, 100));
+  if (!sgReady()) return;
+  const corpus = await readJSON("data/corpus.json");
+  if (!corpus || !Array.isArray(corpus.records)) return;
+  const raw = Object.assign({}, FALLBACK, {corpus});
+  raw.analysis = Object.assign({}, FALLBACK.analysis || {});
+  for (const [k, paths] of [["evidence",["analysis/evidence.json","analysis/evidence_strength.json","analysis/evidence-strength.json"]],["contradictions",["analysis/contradictions.json"]],["themes",["analysis/themes.json"]]]){
+    for (const p of paths){ const d = await readJSON(p); if (d){ raw.analysis[k] = d; break; } }
+  }
+  const corpusGraph = await readJSON("data/graphs/corpus.json");
+  raw.graphs = Object.assign({prediction:{}, author:{}}, FALLBACK.graphs || {}, corpusGraph ? {corpus:corpusGraph} : {});
+  S.data = prepare(raw); S.live = true; S.graphs = {};
+  render(false);
+}
+async function getGraph(kind, id){
+  const key = kind + "/" + id;
+  if (S.graphs[key] !== undefined) return S.graphs[key];
+  let g = (S.data.graphs[kind] || {})[id] || null;
+  const live = await readJSON("data/graphs/" + kind + "/" + id + ".json");
+  if (live && Array.isArray(live.nodes)) g = live;
+  S.graphs[key] = g;
+  return g;
+}
+
+/* ---------- helpers ---------- */
+function h(tag, attrs, ...kids){
+  const e = document.createElement(tag);
+  if (attrs) for (const [k,v] of Object.entries(attrs)){
+    if (v == null || v === false) continue;
+    if (k === "class") e.className = v; else if (k === "text") e.textContent = v;
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else e.setAttribute(k, v === true ? "" : v);
+  }
+  kids.flat().forEach(c => { if (c == null || c === false) return; e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); });
+  return e;
+}
+const svgNS = "http://www.w3.org/2000/svg";
+function s(tag, attrs){ const e = document.createElementNS(svgNS, tag); for (const [k,v] of Object.entries(attrs||{})) e.setAttribute(k, v); return e; }
+function go(view, arg){
+  S.view = view;
+  if (view === "prediction") S.slug = arg;
+  if (view === "author") S.author = arg;
+  if (view === "pieces") S.theme = arg || null;
+  closeResults();
+  render(true);
+}
+function pieceLink(r, opts){
+  return h("button", {class:"linkish", type:"button", onclick:() => go("prediction", r.slug)}, (opts && opts.byAuthor) ? r.author.name : (r.headline || r.slug));
+}
+function authorLink(id, name){ return h("button", {class:"linkish", type:"button", onclick:() => go("author", id)}, name); }
+function warnTag(r){ return r.verification && r.verification.status === "unverified-digest" ? h("span", {class:"tag warn", title:UNVERIFIED}, "digest only") : null; }
+function banner(){
+  return h("div", {class:"banner", role:"note"},
+    (() => { const i = s("svg",{width:"16",height:"16",viewBox:"0 0 16 16","aria-hidden":"true"}); i.appendChild(s("path",{d:"M8 1.5 15 14H1z",fill:"none",stroke:"currentColor","stroke-width":"1.5","stroke-linejoin":"round"})); i.appendChild(s("path",{d:"M8 6v4M8 11.6v.1",stroke:"currentColor","stroke-width":"1.6","stroke-linecap":"round"})); return i; })(),
+    h("span", null, UNVERIFIED));
+}
+function byline(r){
+  const a = r.author, bits = [a.role, a.organisation].filter(Boolean).join(", ");
+  return h("div", {class:"by"}, a.name + (bits ? " · " + bits : ""));
+}
+function piecesList(list){
+  return h("ul", {class:"plain plist"}, list.map(r => h("li", null, pieceLink(r), warnTag(r), byline(r))));
+}
+
+/* ---------- graph drawing ---------- */
+function layoutGraph(nodes, edges, W, H){
+  const n = nodes.length, idx = new Map(nodes.map((d,i) => [d.id, i]));
+  const E = edges.map((e, ei) => [idx.get(e.from), idx.get(e.to), ei]).filter(([a,b]) => a != null && b != null && a !== b);
+  const area = W * H, k = Math.sqrt(area / Math.max(n,1)) * 0.75;
+  const golden = Math.PI * (3 - Math.sqrt(5));
+  const P = nodes.map((d,i) => {
+    const r = Math.sqrt((i + 0.5) / n) * Math.min(W,H) * 0.42, a = i * golden;
+    const ax = KIND_X[d.kind] != null ? KIND_X[d.kind] * W : W/2;
+    return {x: (ax + W/2) / 2 + r * Math.cos(a) * 0.6, y: H/2 + r * Math.sin(a), ax};
+  });
+  let t = Math.min(W,H) / 8;
+  const iters = n > 120 ? 160 : 260;
+  for (let it = 0; it < iters; it++){
+    const D = P.map(() => ({x:0, y:0}));
+    for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++){
+      let dx = P[i].x - P[j].x, dy = P[i].y - P[j].y; let d2 = dx*dx + dy*dy;
+      if (d2 < 0.01){ dx = 0.1 * ((i * 7 + j) % 5 - 2) || 0.1; dy = 0.1; d2 = dx*dx + dy*dy; }
+      const f = k * k / d2; D[i].x += dx * f; D[i].y += dy * f; D[j].x -= dx * f; D[j].y -= dy * f;
+    }
+    for (const [a,b] of E){
+      const dx = P[a].x - P[b].x, dy = P[a].y - P[b].y, d = Math.sqrt(dx*dx + dy*dy) || 0.01, f = d / k;
+      D[a].x -= dx * f; D[a].y -= dy * f; D[b].x += dx * f; D[b].y += dy * f;
+    }
+    for (let i = 0; i < n; i++){
+      D[i].x += (P[i].ax - P[i].x) * 0.06 * k / 10; D[i].y += (H/2 - P[i].y) * 0.02 * k / 10;
+      const d = Math.sqrt(D[i].x*D[i].x + D[i].y*D[i].y) || 1;
+      P[i].x += D[i].x / d * Math.min(d, t); P[i].y += D[i].y / d * Math.min(d, t);
+    }
+    t *= 0.985;
+  }
+  return {P, E};
+}
+function shapeEl(kind, x, y, r){
+  const k = KIND[kind] || {c:"kn", shape:"circle"}, cls = "n " + k.c;
+  if (k.shape === "square") return s("rect", {class:cls, x:x-r, y:y-r, width:2*r, height:2*r, rx:2});
+  if (k.shape === "diamond") return s("path", {class:cls, d:`M${x},${y-r*1.25}L${x+r*1.25},${y}L${x},${y+r*1.25}L${x-r*1.25},${y}Z`});
+  if (k.shape === "triangle") return s("path", {class:cls, d:`M${x},${y-r*1.2}L${x+r*1.15},${y+r*0.85}L${x-r*1.15},${y+r*0.85}Z`});
+  return s("circle", {class:cls, cx:x, cy:y, r});
+}
+function legendFor(kinds){
+  const L = h("div", {class:"legend", "aria-label":"Legend"});
+  kinds.forEach(kd => {
+    const sv = s("svg", {width:"14", height:"14", viewBox:"0 0 14 14", "aria-hidden":"true"});
+    sv.appendChild(shapeEl(kd, 7, 7, 5));
+    L.appendChild(h("span", null, sv, (KIND[kd] || {label:kd}).label || kd));
+  });
+  return L;
+}
+function clip(t, n){ t = String(t || ""); return t.length > n ? t.slice(0, n - 1).trimEnd() + "…" : t; }
+function drawGraph(host, g, opts){
+  host.innerHTML = "";
+  if (!g || !Array.isArray(g.nodes) || !g.nodes.length){ host.appendChild(h("p", {class:"muted"}, "The graph for this page is still being built.")); return; }
+  let nodes = g.nodes.slice(), edges = (g.edges || []).slice();
+  const cap = (opts && opts.cap) || 140;
+  if (nodes.length > cap){
+    const deg = {}; edges.forEach(e => { deg[e.from] = (deg[e.from]||0) + 1; deg[e.to] = (deg[e.to]||0) + 1; });
+    nodes = nodes.slice().sort((a,b) => (deg[b.id]||0) - (deg[a.id]||0)).slice(0, cap);
+    const keep = new Set(nodes.map(n => n.id)); edges = edges.filter(e => keep.has(e.from) && keep.has(e.to));
+  }
+  const box = h("div", {class:"graph"});
+  host.appendChild(box);
+  const cw = Math.max(320, Math.min(1000, (host.clientWidth || 700) - 18));
+  const W = cw, H = Math.round(Math.max(300, Math.min(820, 70 * Math.sqrt(nodes.length) * (cw < 500 ? 1.6 : 1.1))));
+  const {P, E} = layoutGraph(nodes, edges, W, H);
+  // fit to the box, leaving room for labels
+  const pad = 16, labW = cw < 500 ? 90 : 150;
+  let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+  P.forEach(p => { minX = Math.min(minX, p.x); maxX = Math.max(maxX, p.x); minY = Math.min(minY, p.y); maxY = Math.max(maxY, p.y); });
+  const sx = (W - 2*pad - labW) / Math.max(maxX - minX, 1), sy = (H - 2*pad - 20) / Math.max(maxY - minY, 1);
+  P.forEach(p => { p.x = pad + labW/2 + (p.x - minX) * sx; p.y = pad + 10 + (p.y - minY) * sy; });
+  const svg = s("svg", {viewBox:`0 0 ${W} ${H}`, role:"img", "aria-label":(g.title || "Graph") + ": " + nodes.length + " nodes, " + E.length + " links"});
+  const gE = s("g"), gN = s("g");
+  svg.appendChild(gE); svg.appendChild(gN);
+  const edgeEls = [];
+  E.forEach(([a,b,ei]) => {
+    const e = edges[ei] || {};
+    const ln = s("line", {class:"e" + (e.rel === "contradicts" ? " x" : ""), x1:P[a].x, y1:P[a].y, x2:P[b].x, y2:P[b].y});
+    const tt = s("title"); tt.textContent = (nodes[a].label || "") + " " + (e.rel || "") + " " + (nodes[b].label || "") + (e.note ? ": " + e.note : ""); ln.appendChild(tt);
+    gE.appendChild(ln); edgeEls.push([a, b, ln]);
+  });
+  const info = h("div", {class:"nodeinfo", "aria-live":"polite"}, h("span", {class:"muted"}, "Hover or tap a node to read it. Dashed red lines are contradictions."));
+  const nodeEls = [];
+  nodes.forEach((d, i) => {
+    const gg = s("g", {class:"node", tabindex:"0"});
+    const r = d.kind === "prediction" || d.kind === "person" ? 7 : 5.5;
+    gg.appendChild(s("circle", {class:"hit", cx:P[i].x, cy:P[i].y, r:14}));
+    gg.appendChild(shapeEl(d.kind, P[i].x, P[i].y, r));
+    const right = P[i].x < W * 0.62;
+    const lab = s("text", {class:"lab", x:P[i].x + (right ? 10 : -10), y:P[i].y + 4, "text-anchor": right ? "start" : "end"});
+    lab.textContent = clip(d.label || d.id, cw < 500 ? 16 : 26);
+    gg.appendChild(lab);
+    const tt = s("title"); tt.textContent = (KIND[d.kind] ? KIND[d.kind].label : d.kind) + ": " + (d.label || d.id) + (d.summary ? ". " + d.summary : ""); gg.appendChild(tt);
+    const show = () => {
+      nodeEls.forEach(x => x.classList.remove("sel")); gg.classList.add("sel");
+      const nb = new Set([i]); edgeEls.forEach(([a,b]) => { if (a === i) nb.add(b); if (b === i) nb.add(a); });
+      nodeEls.forEach((x, j) => x.classList.toggle("dim", !nb.has(j)));
+      info.innerHTML = "";
+      info.appendChild(h("b", null, (KIND[d.kind] ? KIND[d.kind].label : d.kind) + ": "));
+      info.appendChild(document.createTextNode(d.label || d.id));
+      if (d.summary) info.appendChild(h("span", {class:"muted"}, ". " + d.summary));
+      const target = opts && opts.onNode && opts.onNode(d);
+      if (target) info.appendChild(h("span", null, " ", h("button", {class:"linkish", type:"button", onclick:target.go}, target.label)));
+    };
+    gg.addEventListener("mouseenter", show); gg.addEventListener("focus", show); gg.addEventListener("click", show);
+    gN.appendChild(gg); nodeEls.push(gg);
+  });
+  svg.addEventListener("mouseleave", () => nodeEls.forEach(x => x.classList.remove("dim")));
+  box.appendChild(svg);
+  const kinds = [...new Set(nodes.map(n => n.kind))].filter(k => KIND[k]).sort((a,b) => Object.keys(KIND).indexOf(a) - Object.keys(KIND).indexOf(b));
+  box.appendChild(legendFor(kinds));
+  box.appendChild(info);
+  // table view of the same graph
+  const tbl = h("table", null, h("thead", null, h("tr", null, h("th", null, "From"), h("th", null, "Link"), h("th", null, "To"))),
+    h("tbody", null, edges.map(e => { const A = nodes.find(n => n.id === e.from), B = nodes.find(n => n.id === e.to); return h("tr", null, h("td", null, A ? A.label : e.from), h("td", null, e.rel || ""), h("td", null, B ? B.label : e.to)); })));
+  host.appendChild(h("details", null, h("summary", null, "The graph as a table (" + edges.length + " links)"), h("div", {class:"tablewrap"}, tbl)));
+}
+
+/* ---------- views ---------- */
+function themeCounts(){
+  const c = Object.fromEntries(THEMES.map(t => [t[0], 0]));
+  S.data.records.forEach(r => r.themes.forEach(t => { if (t in c) c[t]++; }));
+  return c;
+}
+function viewOverview(m){
+  const D = S.data, n = D.records.length;
+  const unver = D.records.filter(r => r.verification && r.verification.status === "unverified-digest").length;
+  const nums = D.records.reduce((a, r) => a + r.numbers.length, 0);
+  m.appendChild(h("h1", null, "Nieman Lab's 2027 predictions, mapped"));
+  m.appendChild(h("p", {class:"lede"}, "Every year Nieman Lab asks people in journalism what the next year holds. This is a map of the 2027 collection: what each piece argues, the figures it rests on, who agrees and who says the opposite. Each summary is ours; each piece links to the original."));
+  m.appendChild(h("div", {class:"stats"},
+    [[n, "pieces mapped"], [Object.keys(D.authors).length, "authors"], [nums, "figures with sources"], [Object.values(D.orgs).filter(o => o.slugs.length >= 2).length, "organisations named twice or more"], [D.contradictions.length, "contradictions"]]
+      .map(([v, l]) => h("div", {class:"stat"}, h("b", null, String(v)), h("span", null, l)))));
+  if (unver) m.appendChild(h("p", {class:"muted"}, unver + " of " + n + " pieces are still seeded from a first-pass digest and marked as such; the rest have been read against the page."));
+  m.appendChild(h("h2", null, "The themes"));
+  const c = themeCounts(), max = Math.max(1, ...Object.values(c));
+  m.appendChild(h("div", {class:"themes"}, THEMES.map(([id, label, blurb]) => {
+    const list = D.records.filter(r => r.themes.includes(id));
+    const note = D.themeNotes[id] || {};
+    const meter = h("div", {class:"meter", role:"img", "aria-label":c[id] + " pieces"}, h("i", {style:"width:" + (100 * c[id] / max) + "%"}));
+    return h("section", {class:"card theme"},
+      h("h3", null, h("button", {type:"button", onclick:() => go("pieces", id)}, note.label || label), h("span", {class:"muted"}, String(c[id]))),
+      meter, h("p", {class:"muted", style:"margin:0 0 8px;font-size:14px"}, note.summary || blurb),
+      h("ul", {class:"plain", style:"font-size:14px"}, list.slice(0, 4).map(r => h("li", null, pieceLink(r, {byAuthor:true}), h("span", {class:"muted"}, " · " + clip(r.headline, 60))))),
+      list.length > 4 ? h("button", {class:"linkish", type:"button", style:"font-size:13px;color:var(--accent);margin-top:6px", onclick:() => go("pieces", id)}, "All " + list.length + " pieces") : null);
+  })));
+  const orgs = Object.values(D.orgs).filter(o => o.slugs.length >= 2).sort((a,b) => b.slugs.length - a.slugs.length || a.name.localeCompare(b.name));
+  if (orgs.length){
+    m.appendChild(h("h2", null, "Organisations named by two or more pieces"));
+    m.appendChild(h("div", {class:"chips"}, orgs.slice(0, 30).map(o => h("button", {class:"chip", type:"button", onclick:() => { const q = document.getElementById("q"); q.value = o.name; q.focus(); search(); }}, o.name + " · " + o.slugs.length))));
+  }
+  if (D.graphs.corpus){
+    m.appendChild(h("h2", null, "The corpus graph"));
+    m.appendChild(h("p", {class:"muted", style:"max-width:var(--measure)"}, "Themes, shared organisations and the links between pieces. Tap a piece to open it."));
+    const host = h("div"); m.appendChild(host);
+    requestAnimationFrame(() => drawGraph(host, D.graphs.corpus, {cap:140, onNode:d => D.bySlug[d.id] ? {label:"Open the piece", go:() => go("prediction", d.id)} : null}));
+  }
+}
+function viewPieces(m){
+  const D = S.data;
+  m.appendChild(h("h1", null, S.theme ? THEME_LABEL[S.theme] : "All predictions"));
+  m.appendChild(h("div", {class:"chips", role:"group", "aria-label":"Filter by theme"},
+    h("button", {class:"chip", type:"button", "aria-pressed":String(!S.theme), onclick:() => go("pieces", null)}, "All"),
+    THEMES.map(([id, label]) => h("button", {class:"chip", type:"button", "aria-pressed":String(S.theme === id), onclick:() => go("pieces", id)}, label))));
+  const list = S.theme ? D.records.filter(r => r.themes.includes(S.theme)) : D.records;
+  m.appendChild(h("p", {class:"muted"}, list.length + " pieces, by author."));
+  m.appendChild(piecesList(list));
+}
+function viewAuthors(m){
+  const A = Object.values(S.data.authors).sort((a,b) => a.name.localeCompare(b.name));
+  m.appendChild(h("h1", null, "Authors"));
+  m.appendChild(h("p", {class:"muted"}, A.length + " authors, as named on the page, with the role and organisation the page gives."));
+  m.appendChild(h("ul", {class:"plain plist"}, A.map(a => h("li", null, authorLink(a.id, a.name),
+    h("div", {class:"by"}, [a.role, a.organisation].filter(Boolean).join(", ") || " "),
+    h("div", {class:"by"}, a.slugs.map(sl => S.data.bySlug[sl].headline).join("; "))))));
+}
+function contraFor(slug){ return S.data.contradictions.filter(c => c.a.slugs.includes(slug) || c.b.slugs.includes(slug)); }
+function viewPrediction(m){
+  const D = S.data, r = D.bySlug[S.slug];
+  if (!r){ m.appendChild(h("p", null, "That piece is not in the map.")); return; }
+  m.appendChild(h("div", {class:"crumbs"}, h("button", {type:"button", onclick:() => go("pieces", null)}, "Predictions"), " / ", h("button", {type:"button", onclick:() => go("author", r.author.id)}, r.author.name)));
+  if (r.verification && r.verification.status === "unverified-digest") m.appendChild(banner());
+  m.appendChild(h("h1", null, r.headline || r.slug));
+  m.appendChild(byline(r));
+  m.appendChild(h("a", {class:"original", href:r.url, rel:"noopener"}, "Read the original on Nieman Lab", h("small", null, "→")));
+  const cols = h("div", {class:"cols"}), left = h("div"), side = h("aside", {class:"side"});
+  cols.appendChild(left); cols.appendChild(side); m.appendChild(cols);
+  left.appendChild(h("h2", null, "The argument, in our words"));
+  left.appendChild(h("p", {class:"thesis"}, r.thesis || "Summary to come."));
+  if (r.quote) left.appendChild(h("blockquote", null, "“" + r.quote + "”", h("cite", null, r.author.name + ", in Nieman Lab")));
+  if (r.numbers.length){
+    left.appendChild(h("h2", null, "The figures and their sources"));
+    left.appendChild(h("div", {class:"tablewrap"}, h("table", null,
+      h("thead", null, h("tr", null, h("th", null, "Figure"), h("th", null, "What it measures"), h("th", null, "Source"))),
+      h("tbody", null, r.numbers.map(x => h("tr", null, h("td", {class:"v"}, x.value), h("td", null, x.measures, x.illustrative ? h("span", {class:"tag"}, "illustrative") : null),
+        h("td", null, (x.source === "the author" || !x.source) ? "The author's own figure" : x.source + (x.as_cited_by && !/as cited by/i.test(x.source) ? ", as cited by " + x.as_cited_by : ""))))))));
+  } else left.appendChild(h("p", {class:"muted"}, "This piece cites no figures."));
+  const fig = h("figure", {hidden:true});
+  const img = h("img", {alt:"Infographic summarising " + (r.headline || r.slug), loading:"lazy"});
+  fig.appendChild(img); fig.appendChild(h("figcaption", null, "Our infographic, drawn from our summary and the piece's own figures."));
+  left.appendChild(fig);
+  loadImage(img, "visuals/infographics/" + r.slug + ".png", fig);
+  left.appendChild(h("h2", null, "The graph"));
+  const gh = h("div"); left.appendChild(gh);
+  getGraph("prediction", r.slug).then(g => drawGraph(gh, g, {cap:80}));
+  // side column
+  if (r.themes.length){ side.appendChild(h("h3", null, "Themes")); side.appendChild(h("div", {class:"chips"}, r.themes.map(t => h("button", {class:"chip", type:"button", onclick:() => go("pieces", t)}, THEME_LABEL[t] || t)))); }
+  const ev = D.evidence[r.slug];
+  if (ev){ side.appendChild(h("h3", null, "Evidence strength")); side.appendChild(h("div", {class:"strength"}, h("i", {class:"sw-" + ev.s}), STRENGTHS.find(x => x[0] === ev.s)[1])); if (ev.note) side.appendChild(h("p", {class:"muted", style:"font-size:14px"}, ev.note)); }
+  if (r.entities.length){ side.appendChild(h("h3", null, "Named in the piece")); side.appendChild(h("ul", null, r.entities.map(e => h("li", null, h("b", null, e.name), " ", h("span", {class:"muted"}, e.said || ""))))); }
+  if ((r.recommendations || []).length){ side.appendChild(h("h3", null, "What it recommends")); side.appendChild(h("ul", null, r.recommendations.map(x => h("li", null, x)))); }
+  if ((r.predictions || []).length){ side.appendChild(h("h3", null, "What it predicts")); side.appendChild(h("ul", null, r.predictions.map(p => h("li", null, p.text, p.checkable ? h("span", {class:"tag"}, "checkable") : null)))); }
+  const cs = contraFor(r.slug);
+  if (cs.length){ side.appendChild(h("h3", null, "Who says the opposite")); side.appendChild(h("ul", null, cs.map(c => { const other = c.a.slugs.includes(r.slug) ? c.b : c.a; return h("li", null, c.title + ": ", ...other.slugs.filter(sl => D.bySlug[sl]).map((sl, i) => h("span", null, i ? ", " : "", pieceLink(D.bySlug[sl], {byAuthor:true})))); }))); }
+  // pager
+  const i = D.records.indexOf(r), prev = D.records[i - 1], next = D.records[i + 1];
+  m.appendChild(h("div", {class:"pager"}, prev ? h("button", {class:"linkish", type:"button", onclick:() => go("prediction", prev.slug)}, "← " + prev.author.name) : h("span"), next ? h("button", {class:"linkish", type:"button", onclick:() => go("prediction", next.slug)}, next.author.name + " →") : h("span")));
+}
+function viewAuthor(m){
+  const D = S.data, a = D.authors[S.author];
+  if (!a){ m.appendChild(h("p", null, "That author is not in the map.")); return; }
+  const list = a.slugs.map(sl => D.bySlug[sl]);
+  m.appendChild(h("div", {class:"crumbs"}, h("button", {type:"button", onclick:() => go("authors")}, "Authors")));
+  m.appendChild(h("h1", null, a.name));
+  m.appendChild(h("p", {class:"muted"}, [a.role, a.organisation].filter(Boolean).join(", ") || "Role not stated on the page."));
+  if (list.some(r => r.verification && r.verification.status === "unverified-digest")) m.appendChild(banner());
+  m.appendChild(h("h2", null, list.length > 1 ? "Their pieces" : "Their piece"));
+  list.forEach(r => {
+    m.appendChild(h("div", {class:"card", style:"margin-bottom:12px;max-width:var(--measure)"},
+      h("h3", null, pieceLink(r)), h("p", {style:"margin:0 0 8px"}, r.thesis || ""),
+      h("a", {href:r.url, rel:"noopener", style:"font-size:14px"}, "The original on Nieman Lab")));
+  });
+  const cs = list.flatMap(r => contraFor(r.slug).map(c => [r, c]));
+  if (cs.length){
+    m.appendChild(h("h2", null, "Agreement and disagreement"));
+    m.appendChild(h("ul", null, cs.map(([r, c]) => { const mine = c.a.slugs.includes(r.slug) ? c.a : c.b, other = mine === c.a ? c.b : c.a;
+      return h("li", null, h("b", null, c.title), ". Sides with “" + (mine.position || "one side") + "” against ", ...other.slugs.filter(sl => D.bySlug[sl]).map((sl, i) => h("span", null, i ? ", " : "", pieceLink(D.bySlug[sl], {byAuthor:true})))); })));
+  }
+  m.appendChild(h("h2", null, "The author graph"));
+  const gh = h("div", {style:"max-width:900px"}); m.appendChild(gh);
+  getGraph("author", a.id).then(g => drawGraph(gh, g, {cap:80}));
+}
+function viewDebate(m){
+  const D = S.data;
+  m.appendChild(h("h1", null, "Contradictions and evidence"));
+  m.appendChild(h("p", {class:"lede"}, "Where the pieces disagree, and what each case rests on: data, anecdote or both."));
+  m.appendChild(h("h2", null, "Who says the opposite of whom"));
+  if (!D.contradictions.length) m.appendChild(h("div", {class:"placeholder"}, "The analysis is coming. The cell's analyst is still pairing the pieces that disagree; this page fills in when it lands."));
+  D.contradictions.forEach(c => {
+    const side = (x, cls) => h("div", {class:cls}, h("div", {class:"pos"}, x.position || ""), h("ul", {class:"plain", style:"font-size:14px"}, x.slugs.filter(sl => D.bySlug[sl]).map(sl => h("li", null, pieceLink(D.bySlug[sl], {byAuthor:true}), h("span", {class:"muted"}, " · " + clip(D.bySlug[sl].headline, 50))))));
+    m.appendChild(h("section", {class:"card", style:"margin-bottom:12px"}, h("h3", null, c.title), c.why ? h("p", {class:"muted", style:"margin-top:0;font-size:14px"}, c.why) : null,
+      h("div", {class:"vs"}, side(c.a, "side-a"), h("div", {class:"mid"}, "against"), side(c.b, "side-b"))));
+  });
+  m.appendChild(h("h2", null, "Evidence strength by theme"));
+  const ev = D.evidence;
+  if (!Object.keys(ev).length){ m.appendChild(h("div", {class:"placeholder"}, "The analysis is coming. Each piece will be rated by whether it rests on data, anecdote or both.")); }
+  else {
+    m.appendChild(h("div", {class:"legend", style:"font-size:13px"}, STRENGTHS.map(([k, l]) => h("span", null, h("i", {class:"sw-" + k, style:"width:10px;height:10px;border-radius:2px;display:inline-block"}), l))));
+    const rows = THEMES.map(([id, label]) => { const c = {data:0, mixed:0, anecdote:0}; D.records.forEach(r => { if (r.themes.includes(id) && ev[r.slug]) c[ev[r.slug].s]++; }); return [label, c]; });
+    const max = Math.max(1, ...rows.map(([, c]) => c.data + c.mixed + c.anecdote));
+    m.appendChild(h("div", {class:"tablewrap"}, h("table", null,
+      h("thead", null, h("tr", null, h("th", null, "Theme"), h("th", {style:"width:45%"}, "Pieces"), ...STRENGTHS.map(([, l]) => h("th", null, l.replace("Rests on ", ""))))),
+      h("tbody", null, rows.map(([label, c]) => h("tr", null, h("td", null, label),
+        h("td", null, h("div", {class:"stack", style:"width:" + (100 * (c.data + c.mixed + c.anecdote) / max) + "%"}, STRENGTHS.filter(([k]) => c[k]).map(([k, l]) => h("i", {class:"sw-" + k, style:"flex:" + c[k], title:label + ", " + l.toLowerCase() + ": " + c[k]})))),
+        ...STRENGTHS.map(([k]) => h("td", {class:"v"}, String(c[k])))))))));
+    STRENGTHS.forEach(([k, l]) => {
+      const list = D.records.filter(r => ev[r.slug] && ev[r.slug].s === k);
+      if (list.length) m.appendChild(h("details", null, h("summary", null, l + ": " + list.length + " pieces"), piecesList(list)));
+    });
+  }
+  const charts = Object.entries(D.charts || {});
+  if (charts.length){
+    m.appendChild(h("h2", null, "Corpus charts"));
+    charts.forEach(([name, svg]) => { const d = h("div", {class:"chart"}); d.innerHTML = svg; m.appendChild(d); });
+  }
+}
+
+/* ---------- search ---------- */
+function closeResults(){ const R = document.getElementById("results"); R.classList.remove("open"); R.innerHTML = ""; }
+function search(){
+  const q = document.getElementById("q").value.trim().toLowerCase(), R = document.getElementById("results");
+  R.innerHTML = "";
+  if (q.length < 2 || !S.data){ R.classList.remove("open"); return; }
+  const D = S.data, out = [];
+  THEMES.forEach(([id, label]) => { if (label.toLowerCase().includes(q) || id.includes(q)) out.push(["Theme", label, () => go("pieces", id)]); });
+  Object.values(D.authors).forEach(a => { if ([a.name, a.role, a.organisation].join(" ").toLowerCase().includes(q)) out.push(["Author", a.name + (a.organisation ? ", " + a.organisation : ""), () => go("author", a.id)]); });
+  Object.values(D.orgs).forEach(o => { if (o.name.toLowerCase().includes(q)) o.slugs.forEach(sl => out.push(["Names " + o.name, D.bySlug[sl].author.name + ": " + clip(D.bySlug[sl].headline, 60), () => go("prediction", sl)])); });
+  D.records.forEach(r => { if ([r.headline, r.thesis, (r.tags||[]).join(" ")].join(" ").toLowerCase().includes(q)) out.push(["Piece", clip(r.headline, 70) + " (" + r.author.name + ")", () => go("prediction", r.slug)]); });
+  const seen = new Set();
+  const uniq = out.filter(([k, l]) => { const key = k + l; if (seen.has(key)) return false; seen.add(key); return true; }).slice(0, 30);
+  if (!uniq.length) R.appendChild(h("div", {class:"none"}, "Nothing matches “" + q + "”."));
+  uniq.forEach(([k, l, fn]) => R.appendChild(h("button", {type:"button", role:"option", onclick:fn}, h("span", {class:"k"}, k), l)));
+  R.classList.add("open");
+}
+
+/* ---------- images ---------- */
+async function loadImage(img, path, fig){
+  if (S.data.infographics && !S.data.infographics.includes(path.split("/").pop().replace(/\.png$/, ""))) return;
+  img.onload = () => { fig.hidden = false; };
+  img.onerror = () => { fig.hidden = true; };
+  if (sgReady() && typeof window.sg.vfs.read === "function"){
+    try {
+      let b = await window.sg.vfs.read(path);
+      if (b && !(b instanceof Blob)) b = new Blob([b instanceof ArrayBuffer || ArrayBuffer.isView(b) ? b : new Uint8Array(b)], {type:"image/png"});
+      if (b){ img.src = URL.createObjectURL(b); return; }
+    } catch(e){}
+  }
+  img.src = path;
+}
+
+/* ---------- render ---------- */
+function render(scrollTop){
+  const m = document.getElementById("main");
+  m.innerHTML = "";
+  document.querySelectorAll("nav.views button").forEach(b => {
+    const v = b.dataset.view;
+    const on = v === S.view || (v === "pieces" && S.view === "prediction") || (v === "authors" && S.view === "author");
+    if (on) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
+  });
+  if (!S.data || !S.data.records.length){
+    m.appendChild(h("h1", null, "Nieman Lab's 2027 predictions, mapped"));
+    m.appendChild(h("div", {class:"placeholder"}, "The corpus is still being built. Come back soon."));
+  } else ({overview:viewOverview, pieces:viewPieces, authors:viewAuthors, prediction:viewPrediction, author:viewAuthor, debate:viewDebate}[S.view] || viewOverview)(m);
+  const b = document.getElementById("built");
+  b.textContent = S.data && S.data.built_at ? "Data built " + String(S.data.built_at).replace("T", " ").replace(/:\d\d(\.\d+)?Z$/, " UTC") + "." : "";
+  if (scrollTop){ window.scrollTo(0, 0); m.focus({preventScroll:true}); }
+}
+
+function boot(){
+  document.getElementById("home").addEventListener("click", () => go("overview"));
+  document.querySelectorAll("nav.views button").forEach(b => b.addEventListener("click", () => go(b.dataset.view)));
+  const q = document.getElementById("q");
+  q.addEventListener("input", search);
+  q.addEventListener("keydown", e => { if (e.key === "Escape"){ q.value = ""; closeResults(); } if (e.key === "Enter"){ const f = document.querySelector("#results button"); if (f) f.click(); } });
+  document.addEventListener("click", e => { if (!e.target.closest(".search")) closeResults(); });
+  let rt; let lastW = window.innerWidth;
+  window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { if (Math.abs(window.innerWidth - lastW) > 40){ lastW = window.innerWidth; render(false); } }, 250); });
+  S.data = prepare(FALLBACK);
+  render(false);
+  try { window.parent && window.parent.postMessage({type:"sg-app-ready"}, "*"); } catch(e){}
+  upgradeFromVault().catch(e => console.warn("[app] vault read failed", e));
+}
+try { boot(); } catch(err){
+  console.error("[app] build failed", err);
+  document.getElementById("main").textContent = "Could not load the map.";
+  try { window.parent && window.parent.postMessage({type:"sg-app-ready"}, "*"); } catch(e){}
+}
+</script>
+</body>
+</html>

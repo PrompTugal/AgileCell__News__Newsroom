@@ -1,0 +1,50 @@
+{
+  "id": "tbc-adegoke",
+  "kind": "prediction",
+  "title": "Yinka Adegoke: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Yinka Adegoke: prediction for 2027",
+      "kind": "piece",
+      "summary": "Visual evidence will help rebuild trust."
+    },
+    {
+      "id": "person:yinka-adegoke",
+      "label": "Yinka Adegoke",
+      "kind": "person",
+      "summary": "Semafor"
+    },
+    {
+      "id": "claim",
+      "label": "Visual evidence will help rebuild trust",
+      "kind": "claim",
+      "summary": "Visual evidence will help rebuild trust."
+    },
+    {
+      "id": "org-semafor",
+      "label": "Semafor",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:yinka-adegoke",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "person:yinka-adegoke",
+      "to": "org-semafor",
+      "rel": "affiliated-with"
+    }
+  ]
+}

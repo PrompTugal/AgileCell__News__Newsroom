@@ -1,0 +1,39 @@
+{
+  "id": "tbc-zamora",
+  "kind": "prediction",
+  "title": "Zamora: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Zamora: prediction for 2027",
+      "kind": "piece",
+      "summary": "Zamora: prediction for 2027"
+    },
+    {
+      "id": "person:zamora",
+      "label": "Zamora",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Zamora: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Zamora: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:zamora",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    }
+  ]
+}

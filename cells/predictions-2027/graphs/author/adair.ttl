@@ -1,0 +1,20 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://promptugal.news/id/pred/piece/tbc-adair#piece> a pred:Piece ;
+    rdfs:label "Adair: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/adair> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-adair#claim> ;
+    pred:summary "Adair: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/person/adair> a pred:Person ;
+    rdfs:label "Adair"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-adair#claim> a pred:Claim ;
+    rdfs:label "Adair: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Adair: prediction for 2027"@en .
+

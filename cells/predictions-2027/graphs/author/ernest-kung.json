@@ -1,0 +1,50 @@
+{
+  "id": "ernest-kung",
+  "kind": "author",
+  "title": "Ernest Kung: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-kung/piece",
+      "label": "Ernest Kung: prediction for 2027",
+      "kind": "piece",
+      "summary": "AI use will split along regional, tribal lines."
+    },
+    {
+      "id": "person:ernest-kung",
+      "label": "Ernest Kung",
+      "kind": "person",
+      "summary": "AP"
+    },
+    {
+      "id": "tbc-kung/claim",
+      "label": "AI use will split along regional, tribal lines",
+      "kind": "claim",
+      "summary": "AI use will split along regional, tribal lines."
+    },
+    {
+      "id": "tbc-kung/org-ap",
+      "label": "AP",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-kung/piece",
+      "to": "person:ernest-kung",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-kung/piece",
+      "to": "tbc-kung/claim",
+      "rel": "states"
+    },
+    {
+      "from": "person:ernest-kung",
+      "to": "tbc-kung/org-ap",
+      "rel": "affiliated-with"
+    }
+  ]
+}

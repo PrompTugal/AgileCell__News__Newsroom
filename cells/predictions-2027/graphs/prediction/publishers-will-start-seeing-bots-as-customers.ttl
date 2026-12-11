@@ -1,0 +1,97 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#evidence-1> a pred:Evidence ;
+    rdfs:label "8%"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-pew> ;
+    pred:kind "evidence" ;
+    pred:summary "Click-through rate when an AI summary is shown. Source: Pew, as cited by Pete Pachal."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#evidence-2> a pred:Evidence ;
+    rdfs:label "15%"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-pew> ;
+    pred:kind "evidence" ;
+    pred:summary "Click-through rate without an AI summary. Source: Pew, as cited by Pete Pachal."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#evidence-3> a pred:Evidence ;
+    rdfs:label "1 per 200"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-tollbit> ;
+    pred:kind "evidence" ;
+    pred:summary "Bots per human visitors, the earlier figure in the 2025 rise. Source: TollBit, as cited by Pete Pachal."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#evidence-4> a pred:Evidence ;
+    rdfs:label "1 per 31"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-tollbit> ;
+    pred:kind "evidence" ;
+    pred:summary "Bots per human visitors after the rise during 2025. Source: TollBit, as cited by Pete Pachal."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> a pred:Piece ;
+    rdfs:label "Pete Pachal: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/pete-pachal> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim> ;
+    pred:summary "Publishers will treat AI bots as paying customers, because AI summaries cut click-through and bot traffic is climbing fast relative to human visits. Quote: \"you can't take AI visibility to the bank and cash it\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/> .
+
+<https://promptugal.news/id/pred/person/pete-pachal> a pred:Person ;
+    rdfs:label "Pete Pachal"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-google> a pred:Organisation ;
+    rdfs:label "Google"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/google> ;
+    pred:kind "organisation" ;
+    pred:summary "named for payments to publishers"@en .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-parallel> a pred:Organisation ;
+    rdfs:label "Parallel"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/parallel> ;
+    pred:kind "organisation" ;
+    pred:summary "named among the bot payment options"@en .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#prod-cloudflare-pay-per-use> a pred:Product ;
+    rdfs:label "Cloudflare Pay Per Use"@en ;
+    pred:kind "product" ;
+    pred:summary "named among the ways to charge bots"@en .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#prod-microsoft-marketplace> a pred:Product ;
+    rdfs:label "Microsoft marketplace"@en ;
+    pred:kind "product" ;
+    pred:summary "named among the bot payment options"@en .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#prod-prorata-gist> a pred:Product ;
+    rdfs:label "ProRata/Gist"@en ;
+    pred:kind "product" ;
+    pred:summary "named among the ways publishers can be paid by AI"@en .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-pew> a pred:Organisation ;
+    rdfs:label "Pew"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/pew> ;
+    pred:kind "organisation" ;
+    pred:summary "source of the click-through comparison"@en .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-tollbit> a pred:Organisation ;
+    rdfs:label "TollBit"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/tollbit> ;
+    pred:kind "organisation" ;
+    pred:summary "source of the bot-to-human ratio; named among the ways to charge bots"@en .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim> a pred:Claim ;
+    rdfs:label "Publishers will treat AI bots as paying customers, because AI summaries cut click-through…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-google>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-parallel>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-pew>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-tollbit>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#prod-cloudflare-pay-per-use>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#prod-microsoft-marketplace>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#prod-prorata-gist> ;
+    pred:kind "claim" ;
+    pred:summary "Publishers will treat AI bots as paying customers, because AI summaries cut click-through and bot traffic is climbing fast relative to human visits."@en .
+

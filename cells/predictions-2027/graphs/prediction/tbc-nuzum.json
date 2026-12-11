@@ -1,0 +1,39 @@
+{
+  "id": "tbc-nuzum",
+  "kind": "prediction",
+  "title": "Nuzum: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Nuzum: prediction for 2027",
+      "kind": "piece",
+      "summary": "Nuzum: prediction for 2027"
+    },
+    {
+      "id": "person:nuzum",
+      "label": "Nuzum",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Nuzum: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Nuzum: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:nuzum",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    }
+  ]
+}

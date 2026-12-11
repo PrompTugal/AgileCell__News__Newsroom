@@ -1,0 +1,77 @@
+{
+  "id": "subscriptions-in-a-world-of-agents",
+  "kind": "prediction",
+  "title": "M. Scott Havens: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "M. Scott Havens: prediction for 2027",
+      "kind": "piece",
+      "summary": "Agents will act for readers through MCP, and subscriptions will have to work in that world."
+    },
+    {
+      "id": "person:m-scott-havens",
+      "label": "M. Scott Havens",
+      "kind": "person",
+      "summary": "Dow Jones"
+    },
+    {
+      "id": "claim",
+      "label": "Agents will act for readers through MCP, and subscriptions will have to work in that…",
+      "kind": "claim",
+      "summary": "Agents will act for readers through MCP, and subscriptions will have to work in that world."
+    },
+    {
+      "id": "prod-mcp",
+      "label": "MCP",
+      "kind": "product",
+      "summary": "the protocol agents use to act for readers"
+    },
+    {
+      "id": "org-dow-jones",
+      "label": "Dow Jones",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    },
+    {
+      "id": "prediction-1",
+      "label": "By the end of 2027 a major publisher gets a significant channel through agent…",
+      "kind": "prediction",
+      "summary": "By the end of 2027 a major publisher gets a significant channel through agent integrations (checkable, by 2027-12-31)."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:m-scott-havens",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prod-mcp",
+      "rel": "cites"
+    },
+    {
+      "from": "person:m-scott-havens",
+      "to": "org-dow-jones",
+      "rel": "affiliated-with"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    }
+  ]
+}

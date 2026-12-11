@@ -1,0 +1,39 @@
+{
+  "id": "liz-kelly-nelson",
+  "kind": "author",
+  "title": "Liz Kelly Nelson: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-kelly-nelson/piece",
+      "label": "Liz Kelly Nelson: prediction for 2027",
+      "kind": "piece",
+      "summary": "Liz Kelly Nelson: prediction for 2027"
+    },
+    {
+      "id": "person:liz-kelly-nelson",
+      "label": "Liz Kelly Nelson",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-kelly-nelson/claim",
+      "label": "Liz Kelly Nelson: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Liz Kelly Nelson: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-kelly-nelson/piece",
+      "to": "person:liz-kelly-nelson",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-kelly-nelson/piece",
+      "to": "tbc-kelly-nelson/claim",
+      "rel": "states"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/#piece> a pred:Piece ;
+    rdfs:label "Dmitry Shishkin: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/dmitry-shishkin> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/#claim> ;
+    pred:summary "Newsrooms will plan their tools in the way they plan content."@en .
+
+<https://promptugal.news/id/pred/person/dmitry-shishkin> a pred:Person ;
+    rdfs:label "Dmitry Shishkin"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/#claim> a pred:Claim ;
+    rdfs:label "Newsrooms will plan their tools in the way they plan content"@en ;
+    pred:kind "claim" ;
+    pred:summary "Newsrooms will plan their tools in the way they plan content."@en .
+

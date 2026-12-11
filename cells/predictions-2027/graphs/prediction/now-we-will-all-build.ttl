@@ -1,0 +1,56 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#evidence-1> a pred:Evidence ;
+    rdfs:label "4h"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Time to produce the Planet Detroit newsletter before its tool. Source: not named in the digest, as cited by Burt Herman."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#evidence-2> a pred:Evidence ;
+    rdfs:label "~30 min"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Time to produce the Planet Detroit newsletter with its tool. Source: not named in the digest, as cited by Burt Herman."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> a pred:Piece ;
+    rdfs:label "Burt Herman: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/burt-herman> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> ;
+    pred:summary "Journalists will all build their own tools, and builders take on maintenance, security and bots."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/now-we-will-all-build/> .
+
+<https://promptugal.news/id/pred/person/burt-herman> a pred:Person ;
+    rdfs:label "Burt Herman"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-hacks-hackers> ;
+    pred:kind "person" ;
+    pred:summary "Hacks/Hackers"@en .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-hacks-hackers> a pred:Organisation ;
+    rdfs:label "Hacks/Hackers"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/hacks-hackers> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-planet-detroit> a pred:Organisation ;
+    rdfs:label "Planet Detroit"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/planet-detroit> ;
+    pred:kind "organisation" ;
+    pred:summary "built a newsletter tool"@en .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-sf-public-press> a pred:Organisation ;
+    rdfs:label "SF Public Press"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/sf-public-press> ;
+    pred:kind "organisation" ;
+    pred:summary "built a budgeting tool"@en .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> a pred:Claim ;
+    rdfs:label "Journalists will all build their own tools, and builders take on maintenance, security…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-planet-detroit>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#org-sf-public-press> ;
+    pred:kind "claim" ;
+    pred:summary "Journalists will all build their own tools, and builders take on maintenance, security and bots."@en .
+

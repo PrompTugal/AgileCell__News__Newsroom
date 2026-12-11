@@ -1,0 +1,94 @@
+{
+  "id": "madeleine-white",
+  "kind": "author",
+  "title": "Madeleine White: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-white/piece",
+      "label": "Madeleine White: prediction for 2027",
+      "kind": "piece",
+      "summary": "Paywalls are framed around access; micropayments and membership offer other routes."
+    },
+    {
+      "id": "person:madeleine-white",
+      "label": "Madeleine White",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-white/claim",
+      "label": "Paywalls are framed around access; micropayments and membership offer other routes",
+      "kind": "claim",
+      "summary": "Paywalls are framed around access; micropayments and membership offer other routes."
+    },
+    {
+      "id": "tbc-white/org-wapo",
+      "label": "WaPo",
+      "kind": "organisation",
+      "summary": "trying micropayments"
+    },
+    {
+      "id": "tbc-white/org-conde-nast",
+      "label": "Conde Nast",
+      "kind": "organisation",
+      "summary": "members with higher lifetime value"
+    },
+    {
+      "id": "tbc-white/evidence-1",
+      "label": "85%",
+      "kind": "evidence",
+      "summary": "Share of 270+ paywalls framed as access. Source: not named in the digest, as cited by Madeleine White."
+    },
+    {
+      "id": "tbc-white/evidence-2",
+      "label": "270+",
+      "kind": "evidence",
+      "summary": "Paywalls reviewed. Source: not named in the digest, as cited by Madeleine White."
+    },
+    {
+      "id": "tbc-white/evidence-3",
+      "label": "up to 50x",
+      "kind": "evidence",
+      "summary": "Lifetime value of Conde Nast members. Source: not named in the digest, as cited by Madeleine White."
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-white/piece",
+      "to": "person:madeleine-white",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-white/piece",
+      "to": "tbc-white/claim",
+      "rel": "states"
+    },
+    {
+      "from": "tbc-white/claim",
+      "to": "tbc-white/org-wapo",
+      "rel": "cites"
+    },
+    {
+      "from": "tbc-white/claim",
+      "to": "tbc-white/org-conde-nast",
+      "rel": "cites"
+    },
+    {
+      "from": "tbc-white/evidence-1",
+      "to": "tbc-white/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "tbc-white/evidence-2",
+      "to": "tbc-white/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "tbc-white/evidence-3",
+      "to": "tbc-white/claim",
+      "rel": "supports"
+    }
+  ]
+}

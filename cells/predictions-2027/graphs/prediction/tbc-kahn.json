@@ -1,0 +1,50 @@
+{
+  "id": "tbc-kahn",
+  "kind": "prediction",
+  "title": "Gretel Kahn: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Gretel Kahn: prediction for 2027",
+      "kind": "piece",
+      "summary": "Journalists will have to show that they are human."
+    },
+    {
+      "id": "person:gretel-kahn",
+      "label": "Gretel Kahn",
+      "kind": "person",
+      "summary": "Reuters Institute"
+    },
+    {
+      "id": "claim",
+      "label": "Journalists will have to show that they are human",
+      "kind": "claim",
+      "summary": "Journalists will have to show that they are human."
+    },
+    {
+      "id": "org-reuters-institute",
+      "label": "Reuters Institute",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:gretel-kahn",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "person:gretel-kahn",
+      "to": "org-reuters-institute",
+      "rel": "affiliated-with"
+    }
+  ]
+}

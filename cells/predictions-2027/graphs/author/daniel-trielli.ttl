@@ -1,0 +1,20 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://promptugal.news/id/pred/piece/tbc-trielli#piece> a pred:Piece ;
+    rdfs:label "Daniel Trielli: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/daniel-trielli> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-trielli#claim> ;
+    pred:summary "Readers will expect to have a conversation with the news."@en .
+
+<https://promptugal.news/id/pred/person/daniel-trielli> a pred:Person ;
+    rdfs:label "Daniel Trielli"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-trielli#claim> a pred:Claim ;
+    rdfs:label "Readers will expect to have a conversation with the news"@en ;
+    pred:kind "claim" ;
+    pred:summary "Readers will expect to have a conversation with the news."@en .
+

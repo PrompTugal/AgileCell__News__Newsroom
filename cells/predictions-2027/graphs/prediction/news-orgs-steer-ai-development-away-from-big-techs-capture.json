@@ -1,0 +1,94 @@
+{
+  "id": "news-orgs-steer-ai-development-away-from-big-techs-capture",
+  "kind": "prediction",
+  "title": "Karina Montoya: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Karina Montoya: prediction for 2027",
+      "kind": "piece",
+      "summary": "News organisations can steer AI away from big tech capture, pointing to regulatory action such as the CMA's obligations on Google, CADE, an injunction in Norway and Meta pausing its terms."
+    },
+    {
+      "id": "person:karina-montoya",
+      "label": "Karina Montoya",
+      "kind": "person",
+      "summary": "Open Markets"
+    },
+    {
+      "id": "claim",
+      "label": "News organisations can steer AI away from big tech capture, pointing to regulatory action…",
+      "kind": "claim",
+      "summary": "News organisations can steer AI away from big tech capture, pointing to regulatory action such as the CMA's obligations on Google, CADE, an injunction in Norway and Meta pausing its terms."
+    },
+    {
+      "id": "org-cma",
+      "label": "CMA",
+      "kind": "organisation",
+      "summary": "placed obligations on Google covering an AI opt-out and click data"
+    },
+    {
+      "id": "org-google",
+      "label": "Google",
+      "kind": "organisation",
+      "summary": "subject of CMA obligations on AI opt-out and click data"
+    },
+    {
+      "id": "org-cade",
+      "label": "CADE",
+      "kind": "organisation",
+      "summary": "named among regulators acting"
+    },
+    {
+      "id": "org-meta",
+      "label": "Meta",
+      "kind": "organisation",
+      "summary": "its terms were paused"
+    },
+    {
+      "id": "org-open-markets",
+      "label": "Open Markets",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:karina-montoya",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "org-cma",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-google",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-cade",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-meta",
+      "rel": "cites"
+    },
+    {
+      "from": "person:karina-montoya",
+      "to": "org-open-markets",
+      "rel": "affiliated-with"
+    }
+  ]
+}

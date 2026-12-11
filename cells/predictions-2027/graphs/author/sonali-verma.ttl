@@ -1,0 +1,26 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#piece> a pred:Piece ;
+    rdfs:label "Sonali Verma: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/sonali-verma> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> ;
+    pred:summary "News organisations will come to value what they produce; the problem is focus, not money. Quote: \"News doesn't have a finance problem, it has a focus problem.\""@en .
+
+<https://promptugal.news/id/pred/person/sonali-verma> a pred:Person ;
+    rdfs:label "Sonali Verma"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-inma> ;
+    pred:kind "person" ;
+    pred:summary "INMA"@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> a pred:Claim ;
+    rdfs:label "News organisations will come to value what they produce; the problem is focus, not money"@en ;
+    pred:kind "claim" ;
+    pred:summary "News organisations will come to value what they produce; the problem is focus, not money."@en .
+
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-inma> a pred:Organisation ;
+    rdfs:label "INMA"@en ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+

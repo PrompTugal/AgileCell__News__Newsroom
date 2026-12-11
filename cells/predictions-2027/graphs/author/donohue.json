@@ -1,0 +1,39 @@
+{
+  "id": "donohue",
+  "kind": "author",
+  "title": "Donohue: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-donohue/piece",
+      "label": "Donohue: prediction for 2027",
+      "kind": "piece",
+      "summary": "Donohue: prediction for 2027"
+    },
+    {
+      "id": "person:donohue",
+      "label": "Donohue",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-donohue/claim",
+      "label": "Donohue: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Donohue: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-donohue/piece",
+      "to": "person:donohue",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-donohue/piece",
+      "to": "tbc-donohue/claim",
+      "rel": "states"
+    }
+  ]
+}

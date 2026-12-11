@@ -1,0 +1,50 @@
+{
+  "id": "reality-bites",
+  "kind": "prediction",
+  "title": "Ole Reissmann: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/reality-bites/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Ole Reissmann: prediction for 2027",
+      "kind": "piece",
+      "summary": "Personal agents will push explainers to people, so publishers need to get into the AI layer. Quote: \"AI layer\""
+    },
+    {
+      "id": "person:ole-reissmann",
+      "label": "Ole Reissmann",
+      "kind": "person",
+      "summary": "Spiegel"
+    },
+    {
+      "id": "claim",
+      "label": "Personal agents will push explainers to people, so publishers need to get into the AI…",
+      "kind": "claim",
+      "summary": "Personal agents will push explainers to people, so publishers need to get into the AI layer."
+    },
+    {
+      "id": "org-spiegel",
+      "label": "Spiegel",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:ole-reissmann",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "person:ole-reissmann",
+      "to": "org-spiegel",
+      "rel": "affiliated-with"
+    }
+  ]
+}

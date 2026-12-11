@@ -1,0 +1,39 @@
+{
+  "id": "tbc-royal",
+  "kind": "prediction",
+  "title": "Cindy Royal: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Cindy Royal: prediction for 2027",
+      "kind": "piece",
+      "summary": "Journalism school degrees will shift towards content creation and product management."
+    },
+    {
+      "id": "person:cindy-royal",
+      "label": "Cindy Royal",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Journalism school degrees will shift towards content creation and product management",
+      "kind": "claim",
+      "summary": "Journalism school degrees will shift towards content creation and product management."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:cindy-royal",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    }
+  ]
+}

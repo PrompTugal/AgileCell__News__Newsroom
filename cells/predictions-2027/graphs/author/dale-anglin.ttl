@@ -1,0 +1,38 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://promptugal.news/id/pred/piece/tbc-anglin#evidence-1> a pred:Evidence ;
+    rdfs:label "$87M"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Funding over three years. Source: not named in the digest, as cited by Dale Anglin."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-anglin#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-anglin#evidence-2> a pred:Evidence ;
+    rdfs:label "$53M"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Funding last year. Source: not named in the digest, as cited by Dale Anglin."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-anglin#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-anglin#piece> a pred:Piece ;
+    rdfs:label "Dale Anglin: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/dale-anglin> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-anglin#claim> ;
+    pred:summary "Dale Anglin: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/person/dale-anglin> a pred:Person ;
+    rdfs:label "Dale Anglin"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-anglin#org-press-forward> ;
+    pred:kind "person" ;
+    pred:summary "Press Forward"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-anglin#org-press-forward> a pred:Organisation ;
+    rdfs:label "Press Forward"@en ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-anglin#claim> a pred:Claim ;
+    rdfs:label "Dale Anglin: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Dale Anglin: prediction for 2027"@en .
+

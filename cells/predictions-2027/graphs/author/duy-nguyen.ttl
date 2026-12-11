@@ -1,0 +1,38 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#piece> a pred:Piece ;
+    rdfs:label "Duy Nguyen: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/duy-nguyen> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim> ;
+    pred:summary "AI work in newsrooms is a team effort: the Epstein Files Engine involved hundreds of journalists and fed dozens of stories, and ProPublica has open-sourced tools."@en .
+
+<https://promptugal.news/id/pred/person/duy-nguyen> a pred:Person ;
+    rdfs:label "Duy Nguyen"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#org-nyt> ;
+    pred:kind "person" ;
+    pred:summary "NYT"@en .
+
+<https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim> a pred:Claim ;
+    rdfs:label "AI work in newsrooms is a team effort: the Epstein Files Engine involved hundreds of…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#org-propublica>,
+        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#prod-epstein-files-engine> ;
+    pred:kind "claim" ;
+    pred:summary "AI work in newsrooms is a team effort: the Epstein Files Engine involved hundreds of journalists and fed dozens of stories, and ProPublica has open-sourced tools."@en .
+
+<https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#org-nyt> a pred:Organisation ;
+    rdfs:label "NYT"@en ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#org-propublica> a pred:Organisation ;
+    rdfs:label "ProPublica"@en ;
+    pred:kind "organisation" ;
+    pred:summary "open-sourced its tools"@en .
+
+<https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#prod-epstein-files-engine> a pred:Product ;
+    rdfs:label "Epstein Files Engine"@en ;
+    pred:kind "product" ;
+    pred:summary "used by hundreds of journalists for dozens of stories"@en .
+

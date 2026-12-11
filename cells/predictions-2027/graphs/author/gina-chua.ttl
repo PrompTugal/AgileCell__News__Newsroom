@@ -1,0 +1,38 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#piece> a pred:Piece ;
+    rdfs:label "Gina Chua: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/gina-chua> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim> ;
+    pred:summary "AI will upend the established order in news, with Semafor's bots reading the news budget and agentic newsrooms such as Mizal."@en .
+
+<https://promptugal.news/id/pred/person/gina-chua> a pred:Person ;
+    rdfs:label "Gina Chua"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-tow-knight-semafor> ;
+    pred:kind "person" ;
+    pred:summary "Tow-Knight/Semafor"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim> a pred:Claim ;
+    rdfs:label "AI will upend the established order in news, with Semafor's bots reading the news budget…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-semafor>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prod-mizal> ;
+    pred:kind "claim" ;
+    pred:summary "AI will upend the established order in news, with Semafor's bots reading the news budget and agentic newsrooms such as Mizal."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-semafor> a pred:Organisation ;
+    rdfs:label "Semafor"@en ;
+    pred:kind "organisation" ;
+    pred:summary "has bots that read the news budget"@en .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-tow-knight-semafor> a pred:Organisation ;
+    rdfs:label "Tow-Knight/Semafor"@en ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prod-mizal> a pred:Product ;
+    rdfs:label "Mizal"@en ;
+    pred:kind "product" ;
+    pred:summary "Florent Daudens' agentic newsroom"@en .
+

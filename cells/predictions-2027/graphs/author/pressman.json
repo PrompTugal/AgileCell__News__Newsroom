@@ -1,0 +1,39 @@
+{
+  "id": "pressman",
+  "kind": "author",
+  "title": "Pressman: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-pressman/piece",
+      "label": "Pressman: prediction for 2027",
+      "kind": "piece",
+      "summary": "Pressman: prediction for 2027"
+    },
+    {
+      "id": "person:pressman",
+      "label": "Pressman",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-pressman/claim",
+      "label": "Pressman: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Pressman: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-pressman/piece",
+      "to": "person:pressman",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-pressman/piece",
+      "to": "tbc-pressman/claim",
+      "rel": "states"
+    }
+  ]
+}

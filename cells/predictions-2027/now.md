@@ -1,15 +1,19 @@
 # Now
 
-Updated 2026-12-11, 19:35 UTC.
+Updated 2026-12-11, about 19:45 UTC.
 
 ## Done
-- Cell home created: `cell.json`, `README.md`, `now.md`.
-- Brief, digest and graph conventions read.
+- Cell home: `cell.json`, `README.md`, `now.md`.
+- Record schema (`schema/record.schema.json`), validator and corpus builder.
+- 89 records seeded from the lead's digest, all marked `unverified-digest` (70 with placeholder slugs).
+- Phase 2 groundwork: vocabulary (JSON, RDFS), graph schema, builders for 89 prediction graphs, 89 author
+  graphs and the corpus graph, Turtle export (`graphs/all.ttl`, 2,268 triples) and four SPARQL queries that run.
 
 ## Next
-- Phase 2 groundwork: the vocabulary (JSON schema, RDFS) and the build tools for graphs, RDF and SPARQL.
-- Phase 1 as soon as the article pages can be read.
+- Rebuild every record from the lead's per-page extracts (due about 20:00 UTC), then fact-check, then rebuild
+  graphs. That closes phases 1 and 2.
+- Phase 3, the analysis, including `analysis/relations.json` for between-piece edges.
+- Vault skeleton (designer, in progress).
 
 ## Blocked
-- Phase 1: niemanlab.org cannot be read from this session. Plain HTTP gets a Cloudflare challenge (403), and
-  the fetch tool is refused by the session's permission policy. Raised with the lead.
+- niemanlab.org cannot be read from this session; the lead is supplying extracts instead.

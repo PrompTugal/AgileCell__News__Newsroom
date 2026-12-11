@@ -1,0 +1,50 @@
+{
+  "id": "ariel-zirulnick",
+  "kind": "author",
+  "title": "Ariel Zirulnick: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-zirulnick/piece",
+      "label": "Ariel Zirulnick: prediction for 2027",
+      "kind": "piece",
+      "summary": "Newsrooms should be the second stop where people go to check what a chatbot told them. Quote: \"second stop\""
+    },
+    {
+      "id": "person:ariel-zirulnick",
+      "label": "Ariel Zirulnick",
+      "kind": "person",
+      "summary": "The Bell"
+    },
+    {
+      "id": "tbc-zirulnick/claim",
+      "label": "Newsrooms should be the second stop where people go to check what a chatbot told them",
+      "kind": "claim",
+      "summary": "Newsrooms should be the second stop where people go to check what a chatbot told them."
+    },
+    {
+      "id": "tbc-zirulnick/org-bell",
+      "label": "The Bell",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-zirulnick/piece",
+      "to": "person:ariel-zirulnick",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-zirulnick/piece",
+      "to": "tbc-zirulnick/claim",
+      "rel": "states"
+    },
+    {
+      "from": "person:ariel-zirulnick",
+      "to": "tbc-zirulnick/org-bell",
+      "rel": "affiliated-with"
+    }
+  ]
+}

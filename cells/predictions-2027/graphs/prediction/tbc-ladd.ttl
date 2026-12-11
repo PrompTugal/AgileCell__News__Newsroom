@@ -1,0 +1,23 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://promptugal.news/id/pred/piece/tbc-ladd#piece> a pred:Piece ;
+    rdfs:label "Ladd: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ladd> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-ladd#claim> ;
+    pred:summary "Ladd: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/person/ladd> a pred:Person ;
+    rdfs:label "Ladd"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-ladd#claim> a pred:Claim ;
+    rdfs:label "Ladd: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Ladd: prediction for 2027"@en .
+

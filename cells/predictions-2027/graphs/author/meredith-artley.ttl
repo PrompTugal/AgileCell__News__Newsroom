@@ -1,0 +1,20 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://promptugal.news/id/pred/piece/tbc-artley#piece> a pred:Piece ;
+    rdfs:label "Meredith Artley: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/meredith-artley> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-artley#claim> ;
+    pred:summary "Meredith Artley: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/person/meredith-artley> a pred:Person ;
+    rdfs:label "Meredith Artley"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-artley#claim> a pred:Claim ;
+    rdfs:label "Meredith Artley: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Meredith Artley: prediction for 2027"@en .
+

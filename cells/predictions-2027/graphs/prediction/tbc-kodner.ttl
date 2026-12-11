@@ -1,0 +1,55 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://promptugal.news/id/pred/piece/tbc-kodner#evidence-1> a pred:Evidence ;
+    rdfs:label "$5/month"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Price of an unbundled newsletter. Source: not named in the digest, as cited by Lior Kodner."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-kodner#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-kodner#evidence-2> a pred:Evidence ;
+    rdfs:label "1,200+"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Paying subscribers in two months. Source: not named in the digest, as cited by Lior Kodner."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-kodner#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-kodner#evidence-3> a pred:Evidence ;
+    rdfs:label "3.5M"@en ;
+    pred:kind "evidence" ;
+    pred:summary "People paying NYT for non-news products. Source: not named in the digest, as cited by Lior Kodner."@en ;
+    pred:supports <https://promptugal.news/id/pred/piece/tbc-kodner#claim> .
+
+<https://promptugal.news/id/pred/piece/tbc-kodner#piece> a pred:Piece ;
+    rdfs:label "Lior Kodner: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/lior-kodner> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-kodner#claim> ;
+    pred:summary "Unbundled, paid newsletters can find payers quickly, and people pay for more than news."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/person/lior-kodner> a pred:Person ;
+    rdfs:label "Lior Kodner"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-kodner#org-haaretz> ;
+    pred:kind "person" ;
+    pred:summary "Haaretz"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kodner#org-haaretz> a pred:Organisation ;
+    rdfs:label "Haaretz"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/haaretz> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kodner#org-nyt> a pred:Organisation ;
+    rdfs:label "NYT"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/nyt> ;
+    pred:kind "organisation" ;
+    pred:summary "3.5M pay for its non-news products"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kodner#claim> a pred:Claim ;
+    rdfs:label "Unbundled, paid newsletters can find payers quickly, and people pay for more than news"@en ;
+    pred:cites <https://promptugal.news/id/pred/piece/tbc-kodner#org-nyt> ;
+    pred:kind "claim" ;
+    pred:summary "Unbundled, paid newsletters can find payers quickly, and people pay for more than news."@en .
+

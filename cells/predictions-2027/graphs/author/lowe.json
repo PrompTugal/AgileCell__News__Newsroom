@@ -1,0 +1,39 @@
+{
+  "id": "lowe",
+  "kind": "author",
+  "title": "Lowe: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-lowe/piece",
+      "label": "Lowe: prediction for 2027",
+      "kind": "piece",
+      "summary": "Lowe: prediction for 2027"
+    },
+    {
+      "id": "person:lowe",
+      "label": "Lowe",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-lowe/claim",
+      "label": "Lowe: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Lowe: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-lowe/piece",
+      "to": "person:lowe",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-lowe/piece",
+      "to": "tbc-lowe/claim",
+      "rel": "states"
+    }
+  ]
+}

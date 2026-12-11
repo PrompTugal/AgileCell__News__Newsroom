@@ -1,0 +1,39 @@
+{
+  "id": "larry-ryckman",
+  "kind": "author",
+  "title": "Larry Ryckman: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-ryckman/piece",
+      "label": "Larry Ryckman: prediction for 2027",
+      "kind": "piece",
+      "summary": "Larry Ryckman: prediction for 2027"
+    },
+    {
+      "id": "person:larry-ryckman",
+      "label": "Larry Ryckman",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-ryckman/claim",
+      "label": "Larry Ryckman: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Larry Ryckman: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-ryckman/piece",
+      "to": "person:larry-ryckman",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-ryckman/piece",
+      "to": "tbc-ryckman/claim",
+      "rel": "states"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://promptugal.news/id/pred/piece/tbc-rispoli#piece> a pred:Piece ;
+    rdfs:label "Mike Rispoli: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/mike-rispoli> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-rispoli#claim> ;
+    pred:summary "Mike Rispoli: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/person/mike-rispoli> a pred:Person ;
+    rdfs:label "Mike Rispoli"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-rispoli#claim> a pred:Claim ;
+    rdfs:label "Mike Rispoli: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Mike Rispoli: prediction for 2027"@en .
+

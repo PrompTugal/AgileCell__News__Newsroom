@@ -1,0 +1,37 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://promptugal.news/id/pred/piece/tbc-kings#piece> a pred:Piece ;
+    rdfs:label "Sipho Kings: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/sipho-kings> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-kings#claim> ;
+    pred:summary "Journalism should be worker-led and independent of platforms; the piece criticises Anthropic."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/person/sipho-kings> a pred:Person ;
+    rdfs:label "Sipho Kings"@en ;
+    pred:affiliated-with <https://promptugal.news/id/pred/piece/tbc-kings#org-continent> ;
+    pred:kind "person" ;
+    pred:summary "The Continent"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kings#claim> a pred:Claim ;
+    rdfs:label "Journalism should be worker-led and independent of platforms; the piece criticises…"@en ;
+    pred:cites <https://promptugal.news/id/pred/piece/tbc-kings#org-anthropic> ;
+    pred:kind "claim" ;
+    pred:summary "Journalism should be worker-led and independent of platforms; the piece criticises Anthropic."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kings#org-anthropic> a pred:Organisation ;
+    rdfs:label "Anthropic"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/anthropic> ;
+    pred:kind "organisation" ;
+    pred:summary "criticised in the piece"@en .
+
+<https://promptugal.news/id/pred/piece/tbc-kings#org-continent> a pred:Organisation ;
+    rdfs:label "The Continent"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/continent> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+

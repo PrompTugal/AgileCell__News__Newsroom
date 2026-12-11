@@ -1,0 +1,39 @@
+{
+  "id": "chan",
+  "kind": "author",
+  "title": "Chan: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-chan/piece",
+      "label": "Chan: prediction for 2027",
+      "kind": "piece",
+      "summary": "Chan: prediction for 2027"
+    },
+    {
+      "id": "person:chan",
+      "label": "Chan",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-chan/claim",
+      "label": "Chan: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Chan: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-chan/piece",
+      "to": "person:chan",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-chan/piece",
+      "to": "tbc-chan/claim",
+      "rel": "states"
+    }
+  ]
+}

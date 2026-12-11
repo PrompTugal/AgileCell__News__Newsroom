@@ -1,0 +1,39 @@
+{
+  "id": "johnson",
+  "kind": "author",
+  "title": "Johnson: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-johnson/piece",
+      "label": "Johnson: prediction for 2027",
+      "kind": "piece",
+      "summary": "Johnson: prediction for 2027"
+    },
+    {
+      "id": "person:johnson",
+      "label": "Johnson",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-johnson/claim",
+      "label": "Johnson: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Johnson: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-johnson/piece",
+      "to": "person:johnson",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-johnson/piece",
+      "to": "tbc-johnson/claim",
+      "rel": "states"
+    }
+  ]
+}

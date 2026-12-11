@@ -1,0 +1,39 @@
+{
+  "id": "annemarie-dooling",
+  "kind": "author",
+  "title": "Annemarie Dooling: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-dooling/piece",
+      "label": "Annemarie Dooling: prediction for 2027",
+      "kind": "piece",
+      "summary": "Annemarie Dooling: prediction for 2027"
+    },
+    {
+      "id": "person:annemarie-dooling",
+      "label": "Annemarie Dooling",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-dooling/claim",
+      "label": "Annemarie Dooling: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Annemarie Dooling: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-dooling/piece",
+      "to": "person:annemarie-dooling",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-dooling/piece",
+      "to": "tbc-dooling/claim",
+      "rel": "states"
+    }
+  ]
+}

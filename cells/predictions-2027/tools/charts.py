@@ -152,12 +152,13 @@ def bar_path(x, y, w, h, r=4):
 def svg_doc(w, h, title, caption, body):
     assert len(caption) <= 120, caption
     uid = "pc-" + "".join(ch for ch in title.lower() if ch.isalnum())[:16]
-    return ('<svg xmlns="http://www.w3.org/2000/svg" class="pc" viewBox="0 0 %d %d" width="%d" height="%d" '
-            'role="img" aria-labelledby="{u}-t {u}-d"><title id="{u}-t">%s</title><desc id="{u}-d">%s</desc>'.replace("{u}", uid)
-            '<style>%s</style><rect class="bg" width="%d" height="%d" rx="8"/>'
-            '<text class="t" x="24" y="34" font-size="17" font-weight="600">%s</text>'
-            '<text class="t2" x="24" y="56" font-size="13">%s</text>%s</svg>\n'
-            % (w, h, w, h, escape(title), escape(caption), STYLE, w, h, escape(title), escape(caption), body))
+    head = ('<svg xmlns="http://www.w3.org/2000/svg" class="pc" viewBox="0 0 %d %d" width="%d" height="%d" '
+            'role="img" aria-labelledby="{u}-t {u}-d"><title id="{u}-t">%s</title><desc id="{u}-d">%s</desc>'
+            % (w, h, w, h, escape(title), escape(caption))).replace("{u}", uid)
+    return head + ('<style>%s</style><rect class="bg" width="%d" height="%d" rx="8"/>'
+                   '<text class="t" x="24" y="34" font-size="17" font-weight="600">%s</text>'
+                   '<text class="t2" x="24" y="56" font-size="13">%s</text>%s</svg>\n'
+                   % (STYLE, w, h, escape(title), escape(caption), body))
 
 
 def hbar_chart(rows, title, caption, label_w=230):

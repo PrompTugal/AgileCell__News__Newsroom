@@ -1,0 +1,39 @@
+{
+  "id": "emi-kolawole",
+  "kind": "author",
+  "title": "Emi Kolawole: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-kolawole/piece",
+      "label": "Emi Kolawole: prediction for 2027",
+      "kind": "piece",
+      "summary": "Journalists will co-found companies building responsible AI."
+    },
+    {
+      "id": "person:emi-kolawole",
+      "label": "Emi Kolawole",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-kolawole/claim",
+      "label": "Journalists will co-found companies building responsible AI",
+      "kind": "claim",
+      "summary": "Journalists will co-found companies building responsible AI."
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-kolawole/piece",
+      "to": "person:emi-kolawole",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-kolawole/piece",
+      "to": "tbc-kolawole/claim",
+      "rel": "states"
+    }
+  ]
+}

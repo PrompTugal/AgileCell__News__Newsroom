@@ -1,0 +1,61 @@
+{
+  "id": "matt-karolian",
+  "kind": "author",
+  "title": "Matt Karolian: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/own-the-immaculate-bit/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "own-the-immaculate-bit/piece",
+      "label": "Matt Karolian: prediction for 2027",
+      "kind": "piece",
+      "summary": "The first digital record of an event is scarce and valuable; publishers will become information companies that license knowledge graphs to enterprises."
+    },
+    {
+      "id": "person:matt-karolian",
+      "label": "Matt Karolian",
+      "kind": "person",
+      "summary": "Boston Globe"
+    },
+    {
+      "id": "own-the-immaculate-bit/claim",
+      "label": "The first digital record of an event is scarce and valuable; publishers will become…",
+      "kind": "claim",
+      "summary": "The first digital record of an event is scarce and valuable; publishers will become information companies that license knowledge graphs to enterprises."
+    },
+    {
+      "id": "own-the-immaculate-bit/org-appliedxl",
+      "label": "AppliedXL",
+      "kind": "organisation",
+      "summary": "cited, with Francesco Marconi, as a model for licensing structured information"
+    },
+    {
+      "id": "own-the-immaculate-bit/org-boston-globe",
+      "label": "Boston Globe",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    }
+  ],
+  "edges": [
+    {
+      "from": "own-the-immaculate-bit/piece",
+      "to": "person:matt-karolian",
+      "rel": "authored-by"
+    },
+    {
+      "from": "own-the-immaculate-bit/piece",
+      "to": "own-the-immaculate-bit/claim",
+      "rel": "states"
+    },
+    {
+      "from": "own-the-immaculate-bit/claim",
+      "to": "own-the-immaculate-bit/org-appliedxl",
+      "rel": "cites"
+    },
+    {
+      "from": "person:matt-karolian",
+      "to": "own-the-immaculate-bit/org-boston-globe",
+      "rel": "affiliated-with"
+    }
+  ]
+}

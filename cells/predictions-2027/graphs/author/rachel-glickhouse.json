@@ -1,0 +1,39 @@
+{
+  "id": "rachel-glickhouse",
+  "kind": "author",
+  "title": "Rachel Glickhouse: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-glickhouse/piece",
+      "label": "Rachel Glickhouse: prediction for 2027",
+      "kind": "piece",
+      "summary": "Rachel Glickhouse: prediction for 2027"
+    },
+    {
+      "id": "person:rachel-glickhouse",
+      "label": "Rachel Glickhouse",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-glickhouse/claim",
+      "label": "Rachel Glickhouse: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Rachel Glickhouse: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-glickhouse/piece",
+      "to": "person:rachel-glickhouse",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-glickhouse/piece",
+      "to": "tbc-glickhouse/claim",
+      "rel": "states"
+    }
+  ]
+}

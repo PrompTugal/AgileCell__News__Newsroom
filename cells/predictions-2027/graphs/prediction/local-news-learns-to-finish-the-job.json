@@ -1,0 +1,50 @@
+{
+  "id": "local-news-learns-to-finish-the-job",
+  "kind": "prediction",
+  "title": "Nina Ignaczak: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Nina Ignaczak: prediction for 2027",
+      "kind": "piece",
+      "summary": "Local news will finish the job by acting as civic pathway providers."
+    },
+    {
+      "id": "person:nina-ignaczak",
+      "label": "Nina Ignaczak",
+      "kind": "person",
+      "summary": "Planet Detroit"
+    },
+    {
+      "id": "claim",
+      "label": "Local news will finish the job by acting as civic pathway providers",
+      "kind": "claim",
+      "summary": "Local news will finish the job by acting as civic pathway providers."
+    },
+    {
+      "id": "org-planet-detroit",
+      "label": "Planet Detroit",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:nina-ignaczak",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "person:nina-ignaczak",
+      "to": "org-planet-detroit",
+      "rel": "affiliated-with"
+    }
+  ]
+}

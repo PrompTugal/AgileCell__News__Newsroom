@@ -1,0 +1,39 @@
+{
+  "id": "truong",
+  "kind": "author",
+  "title": "Truong: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-truong/piece",
+      "label": "Truong: prediction for 2027",
+      "kind": "piece",
+      "summary": "Truong: prediction for 2027"
+    },
+    {
+      "id": "person:truong",
+      "label": "Truong",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-truong/claim",
+      "label": "Truong: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Truong: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-truong/piece",
+      "to": "person:truong",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-truong/piece",
+      "to": "tbc-truong/claim",
+      "rel": "states"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://promptugal.news/id/pred/piece/tbc-mayer#piece> a pred:Piece ;
+    rdfs:label "Joy Mayer: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/joy-mayer> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-mayer#claim> ;
+    pred:summary "Joy Mayer: prediction for 2027"@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/person/joy-mayer> a pred:Person ;
+    rdfs:label "Joy Mayer"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-mayer#claim> a pred:Claim ;
+    rdfs:label "Joy Mayer: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Joy Mayer: prediction for 2027"@en .
+

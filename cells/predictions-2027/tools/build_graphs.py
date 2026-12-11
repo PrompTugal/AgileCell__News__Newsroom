@@ -184,7 +184,8 @@ def build_prediction(rec):
             bits.append("Checkable")
         if p.get("by"):
             bits.append(f"by {p['by']}")
-        summary = p["text"] + (f" ({', '.join(bits)}.)" if bits else "")
+        text = p["text"].rstrip()
+        summary = f"{text.rstrip('.')} ({', '.join(bits).lower()})." if bits else text
         nid = g.node(f"prediction-{i}", short(p["text"]), "prediction", summary)
         g.edge("piece", "states", nid)
         g.edge("claim", "supports", nid)
@@ -195,7 +196,7 @@ def build_prediction(rec):
         cited = f", as cited by {num['as_cited_by']}" if num.get("as_cited_by") else ""
         flag = " Illustrative, not a measurement." if num.get("illustrative") else ""
         nid = g.node(f"evidence-{i}", num["value"], "evidence",
-                     f"{num['measures']}. Source: {src}{cited}.{flag}")
+                     f"{num['measures'][:1].upper()}{num['measures'][1:].rstrip('.')}. Source: {src}{cited}.{flag}")
         g.edge(nid, "example-of" if num.get("illustrative") else "supports", "claim")
         src_slug = f"-{slugify(src)}-"
         for key, (eid, _) in ent_ids.items():
@@ -238,7 +239,6 @@ def build_author(aid, recs, pred_graphs, relations, by_slug):
             continue
         for s in (a, b):
             if s not in mine:
-                other = by_slug[s]
                 piece = next(n for n in pred_graphs[s]["nodes"] if n["kind"] == "piece")
                 g.add_node(prefixed(s, piece))
                 person = next(n for n in pred_graphs[s]["nodes"] if n["kind"] == "person")
@@ -350,6 +350,10 @@ def main(argv=None):
     vocab = load_json(SCHEMA / "vocabulary.json")
     graph_schema = load_json(SCHEMA / "graph.schema.json")
     try:
+        props = graph_schema["properties"]
+        if (set(props["nodes"]["items"]["properties"]["kind"]["enum"]) != set(vocab["node_kinds"])
+                or set(props["edges"]["items"]["properties"]["rel"]["enum"]) != set(vocab["edge_types"])):
+            raise BuildError("graph.schema.json and vocabulary.json disagree on node kinds or relations")
         records = load_records(args.records, load_json(SCHEMA / "record.schema.json"))
         if not records:
             print(f"no records in {args.records}; nothing built")

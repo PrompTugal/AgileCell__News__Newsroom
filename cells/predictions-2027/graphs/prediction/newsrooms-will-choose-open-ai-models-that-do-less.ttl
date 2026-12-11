@@ -1,0 +1,47 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#evidence-1> a pred:Evidence ;
+    rdfs:label "10x cheaper"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Cost of a mini model relative to a larger one. Source: not named in the digest, as cited by Aimee Rinehart."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#piece> a pred:Piece ;
+    rdfs:label "Aimee Rinehart: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/aimee-rinehart> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> ;
+    pred:summary "Newsrooms will choose open, smaller AI models that do less but run locally and cost less. Quote: \"your information never has to leave the building\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/> .
+
+<https://promptugal.news/id/pred/person/aimee-rinehart> a pred:Person ;
+    rdfs:label "Aimee Rinehart"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prod-librechat> a pred:Product ;
+    rdfs:label "LibreChat"@en ;
+    pred:kind "product" ;
+    pred:summary "open chat interface"@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prod-obsidian> a pred:Product ;
+    rdfs:label "Obsidian"@en ;
+    pred:kind "product" ;
+    pred:summary "used with MCP"@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prod-ollama> a pred:Product ;
+    rdfs:label "Ollama"@en ;
+    pred:kind "product" ;
+    pred:summary "local model runner"@en .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> a pred:Claim ;
+    rdfs:label "Newsrooms will choose open, smaller AI models that do less but run locally and cost less"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prod-librechat>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prod-obsidian>,
+        <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prod-ollama> ;
+    pred:kind "claim" ;
+    pred:summary "Newsrooms will choose open, smaller AI models that do less but run locally and cost less."@en .
+

@@ -1,0 +1,83 @@
+{
+  "id": "robin-kwong",
+  "kind": "author",
+  "title": "Robin Kwong: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "newsroom-ai-agents-should-help-people-talk-about-the-news/piece",
+      "label": "Robin Kwong: prediction for 2027",
+      "kind": "piece",
+      "summary": "Newsroom agents should work proactively in community forums to help people discuss the news, drawing on the history of the Farm Radio Forum."
+    },
+    {
+      "id": "person:robin-kwong",
+      "label": "Robin Kwong",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "newsroom-ai-agents-should-help-people-talk-about-the-news/claim",
+      "label": "Newsroom agents should work proactively in community forums to help people discuss the…",
+      "kind": "claim",
+      "summary": "Newsroom agents should work proactively in community forums to help people discuss the news, drawing on the history of the Farm Radio Forum."
+    },
+    {
+      "id": "newsroom-ai-agents-should-help-people-talk-about-the-news/org-farm-radio-forum",
+      "label": "Farm Radio Forum",
+      "kind": "organisation",
+      "summary": "historical model for community discussion of the news"
+    },
+    {
+      "id": "newsroom-ai-agents-should-help-people-talk-about-the-news/org-politico",
+      "label": "Politico",
+      "kind": "organisation",
+      "summary": "testing MCP connectors"
+    },
+    {
+      "id": "newsroom-ai-agents-should-help-people-talk-about-the-news/evidence-1",
+      "label": "1941-65",
+      "kind": "evidence",
+      "summary": "Years the Farm Radio Forum ran. Source: not named in the digest, as cited by Robin Kwong."
+    },
+    {
+      "id": "newsroom-ai-agents-should-help-people-talk-about-the-news/evidence-2",
+      "label": "~1,600",
+      "kind": "evidence",
+      "summary": "Forums in the Farm Radio Forum. Source: not named in the digest, as cited by Robin Kwong."
+    }
+  ],
+  "edges": [
+    {
+      "from": "newsroom-ai-agents-should-help-people-talk-about-the-news/piece",
+      "to": "person:robin-kwong",
+      "rel": "authored-by"
+    },
+    {
+      "from": "newsroom-ai-agents-should-help-people-talk-about-the-news/piece",
+      "to": "newsroom-ai-agents-should-help-people-talk-about-the-news/claim",
+      "rel": "states"
+    },
+    {
+      "from": "newsroom-ai-agents-should-help-people-talk-about-the-news/claim",
+      "to": "newsroom-ai-agents-should-help-people-talk-about-the-news/org-farm-radio-forum",
+      "rel": "cites"
+    },
+    {
+      "from": "newsroom-ai-agents-should-help-people-talk-about-the-news/claim",
+      "to": "newsroom-ai-agents-should-help-people-talk-about-the-news/org-politico",
+      "rel": "cites"
+    },
+    {
+      "from": "newsroom-ai-agents-should-help-people-talk-about-the-news/evidence-1",
+      "to": "newsroom-ai-agents-should-help-people-talk-about-the-news/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "newsroom-ai-agents-should-help-people-talk-about-the-news/evidence-2",
+      "to": "newsroom-ai-agents-should-help-people-talk-about-the-news/claim",
+      "rel": "supports"
+    }
+  ]
+}

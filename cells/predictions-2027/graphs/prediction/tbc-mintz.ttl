@@ -1,0 +1,29 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://promptugal.news/id/pred/piece/tbc-mintz#piece> a pred:Piece ;
+    rdfs:label "Sam Mintz: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/sam-mintz> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-mintz#claim> ;
+    pred:summary "AI detectors will become a routine part of the work."@en ;
+    schema:url <https://www.niemanlab.org/collection/predictions-2027/> .
+
+<https://promptugal.news/id/pred/person/sam-mintz> a pred:Person ;
+    rdfs:label "Sam Mintz"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-mintz#claim> a pred:Claim ;
+    rdfs:label "AI detectors will become a routine part of the work"@en ;
+    pred:cites <https://promptugal.news/id/pred/piece/tbc-mintz#prod-pangram> ;
+    pred:kind "claim" ;
+    pred:summary "AI detectors will become a routine part of the work."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-mintz#prod-pangram> a pred:Product ;
+    rdfs:label "Pangram"@en ;
+    pred:kind "product" ;
+    pred:summary "an AI detector named as an example"@en .
+

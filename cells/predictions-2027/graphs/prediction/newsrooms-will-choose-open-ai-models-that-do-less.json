@@ -1,0 +1,83 @@
+{
+  "id": "newsrooms-will-choose-open-ai-models-that-do-less",
+  "kind": "prediction",
+  "title": "Aimee Rinehart: prediction for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Aimee Rinehart: prediction for 2027",
+      "kind": "piece",
+      "summary": "Newsrooms will choose open, smaller AI models that do less but run locally and cost less. Quote: \"your information never has to leave the building\""
+    },
+    {
+      "id": "person:aimee-rinehart",
+      "label": "Aimee Rinehart",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Newsrooms will choose open, smaller AI models that do less but run locally and cost less",
+      "kind": "claim",
+      "summary": "Newsrooms will choose open, smaller AI models that do less but run locally and cost less."
+    },
+    {
+      "id": "prod-ollama",
+      "label": "Ollama",
+      "kind": "product",
+      "summary": "local model runner"
+    },
+    {
+      "id": "prod-librechat",
+      "label": "LibreChat",
+      "kind": "product",
+      "summary": "open chat interface"
+    },
+    {
+      "id": "prod-obsidian",
+      "label": "Obsidian",
+      "kind": "product",
+      "summary": "used with MCP"
+    },
+    {
+      "id": "evidence-1",
+      "label": "10x cheaper",
+      "kind": "evidence",
+      "summary": "Cost of a mini model relative to a larger one. Source: not named in the digest, as cited by Aimee Rinehart."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:aimee-rinehart",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prod-ollama",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "prod-librechat",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "prod-obsidian",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "charlie-beckett",
+  "kind": "author",
+  "title": "Charlie Beckett: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-beckett/piece",
+      "label": "Charlie Beckett: prediction for 2027",
+      "kind": "piece",
+      "summary": "AI will move into revenue-raising, and newsrooms should build human-centred services that compete with agentic AI. Quote: \"revenue-raising\""
+    },
+    {
+      "id": "person:charlie-beckett",
+      "label": "Charlie Beckett",
+      "kind": "person",
+      "summary": "LSE JournalismAI"
+    },
+    {
+      "id": "tbc-beckett/claim",
+      "label": "AI will move into revenue-raising, and newsrooms should build human-centred services that…",
+      "kind": "claim",
+      "summary": "AI will move into revenue-raising, and newsrooms should build human-centred services that compete with agentic AI."
+    },
+    {
+      "id": "tbc-beckett/org-lse-journalismai",
+      "label": "LSE JournalismAI",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-beckett/piece",
+      "to": "person:charlie-beckett",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-beckett/piece",
+      "to": "tbc-beckett/claim",
+      "rel": "states"
+    },
+    {
+      "from": "person:charlie-beckett",
+      "to": "tbc-beckett/org-lse-journalismai",
+      "rel": "affiliated-with"
+    }
+  ]
+}

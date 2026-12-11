@@ -1,0 +1,30 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#piece> a pred:Piece ;
+    rdfs:label "Nina Ignaczak: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/nina-ignaczak> ;
+    pred:built-from "unverified-digest" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#claim> ;
+    pred:summary "Local news will finish the job by acting as civic pathway providers."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/> .
+
+<https://promptugal.news/id/pred/person/nina-ignaczak> a pred:Person ;
+    rdfs:label "Nina Ignaczak"@en ;
+    pred:affiliated-with <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#org-planet-detroit> ;
+    pred:kind "person" ;
+    pred:summary "Planet Detroit"@en .
+
+<https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#claim> a pred:Claim ;
+    rdfs:label "Local news will finish the job by acting as civic pathway providers"@en ;
+    pred:kind "claim" ;
+    pred:summary "Local news will finish the job by acting as civic pathway providers."@en .
+
+<https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#org-planet-detroit> a pred:Organisation ;
+    rdfs:label "Planet Detroit"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/planet-detroit> ;
+    pred:kind "organisation" ;
+    pred:summary "The author's organisation, as stated on the page."@en .
+

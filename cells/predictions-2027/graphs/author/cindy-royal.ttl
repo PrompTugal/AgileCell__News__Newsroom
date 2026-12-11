@@ -1,0 +1,20 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://promptugal.news/id/pred/piece/tbc-royal#piece> a pred:Piece ;
+    rdfs:label "Cindy Royal: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/cindy-royal> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-royal#claim> ;
+    pred:summary "Journalism school degrees will shift towards content creation and product management."@en .
+
+<https://promptugal.news/id/pred/person/cindy-royal> a pred:Person ;
+    rdfs:label "Cindy Royal"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-royal#claim> a pred:Claim ;
+    rdfs:label "Journalism school degrees will shift towards content creation and product management"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalism school degrees will shift towards content creation and product management."@en .
+

@@ -1,0 +1,20 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://promptugal.news/id/pred/piece/tbc-chittal#piece> a pred:Piece ;
+    rdfs:label "Chittal: prediction for 2027"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/chittal> ;
+    pred:kind "piece" ;
+    pred:states <https://promptugal.news/id/pred/piece/tbc-chittal#claim> ;
+    pred:summary "Chittal: prediction for 2027"@en .
+
+<https://promptugal.news/id/pred/person/chittal> a pred:Person ;
+    rdfs:label "Chittal"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/piece/tbc-chittal#claim> a pred:Claim ;
+    rdfs:label "Chittal: prediction for 2027"@en ;
+    pred:kind "claim" ;
+    pred:summary "Thesis not yet recorded; headline: Chittal: prediction for 2027"@en .
+

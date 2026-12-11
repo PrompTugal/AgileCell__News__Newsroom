@@ -1,0 +1,94 @@
+{
+  "id": "karina-montoya",
+  "kind": "author",
+  "title": "Karina Montoya: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "label": "Karina Montoya: prediction for 2027",
+      "kind": "piece",
+      "summary": "News organisations can steer AI away from big tech capture, pointing to regulatory action such as the CMA's obligations on Google, CADE, an injunction in Norway and Meta pausing its terms."
+    },
+    {
+      "id": "person:karina-montoya",
+      "label": "Karina Montoya",
+      "kind": "person",
+      "summary": "Open Markets"
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "label": "News organisations can steer AI away from big tech capture, pointing to regulatory action…",
+      "kind": "claim",
+      "summary": "News organisations can steer AI away from big tech capture, pointing to regulatory action such as the CMA's obligations on Google, CADE, an injunction in Norway and Meta pausing its terms."
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-cma",
+      "label": "CMA",
+      "kind": "organisation",
+      "summary": "placed obligations on Google covering an AI opt-out and click data"
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-google",
+      "label": "Google",
+      "kind": "organisation",
+      "summary": "subject of CMA obligations on AI opt-out and click data"
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-cade",
+      "label": "CADE",
+      "kind": "organisation",
+      "summary": "named among regulators acting"
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-meta",
+      "label": "Meta",
+      "kind": "organisation",
+      "summary": "its terms were paused"
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-open-markets",
+      "label": "Open Markets",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    }
+  ],
+  "edges": [
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "person:karina-montoya",
+      "rel": "authored-by"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "rel": "states"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-cma",
+      "rel": "cites"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-google",
+      "rel": "cites"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-cade",
+      "rel": "cites"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/claim",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-meta",
+      "rel": "cites"
+    },
+    {
+      "from": "person:karina-montoya",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/org-open-markets",
+      "rel": "affiliated-with"
+    }
+  ]
+}

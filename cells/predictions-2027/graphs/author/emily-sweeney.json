@@ -1,0 +1,39 @@
+{
+  "id": "emily-sweeney",
+  "kind": "author",
+  "title": "Emily Sweeney: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-sweeney/piece",
+      "label": "Emily Sweeney: prediction for 2027",
+      "kind": "piece",
+      "summary": "Emily Sweeney: prediction for 2027"
+    },
+    {
+      "id": "person:emily-sweeney",
+      "label": "Emily Sweeney",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-sweeney/claim",
+      "label": "Emily Sweeney: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Emily Sweeney: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-sweeney/piece",
+      "to": "person:emily-sweeney",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-sweeney/piece",
+      "to": "tbc-sweeney/claim",
+      "rel": "states"
+    }
+  ]
+}

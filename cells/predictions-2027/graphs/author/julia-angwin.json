@@ -1,0 +1,39 @@
+{
+  "id": "julia-angwin",
+  "kind": "author",
+  "title": "Julia Angwin: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-angwin/piece",
+      "label": "Julia Angwin: prediction for 2027",
+      "kind": "piece",
+      "summary": "Julia Angwin: prediction for 2027"
+    },
+    {
+      "id": "person:julia-angwin",
+      "label": "Julia Angwin",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-angwin/claim",
+      "label": "Julia Angwin: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Julia Angwin: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-angwin/piece",
+      "to": "person:julia-angwin",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-angwin/piece",
+      "to": "tbc-angwin/claim",
+      "rel": "states"
+    }
+  ]
+}

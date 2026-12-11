@@ -1,0 +1,39 @@
+{
+  "id": "christiaan-mader",
+  "kind": "author",
+  "title": "Christiaan Mader: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-mader/piece",
+      "label": "Christiaan Mader: prediction for 2027",
+      "kind": "piece",
+      "summary": "AI products will disappoint. Quote: \"janky and underwhelming\""
+    },
+    {
+      "id": "person:christiaan-mader",
+      "label": "Christiaan Mader",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-mader/claim",
+      "label": "AI products will disappoint",
+      "kind": "claim",
+      "summary": "AI products will disappoint."
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-mader/piece",
+      "to": "person:christiaan-mader",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-mader/piece",
+      "to": "tbc-mader/claim",
+      "rel": "states"
+    }
+  ]
+}

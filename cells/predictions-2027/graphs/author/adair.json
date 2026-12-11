@@ -1,0 +1,39 @@
+{
+  "id": "adair",
+  "kind": "author",
+  "title": "Adair: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-adair/piece",
+      "label": "Adair: prediction for 2027",
+      "kind": "piece",
+      "summary": "Adair: prediction for 2027"
+    },
+    {
+      "id": "person:adair",
+      "label": "Adair",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "tbc-adair/claim",
+      "label": "Adair: prediction for 2027",
+      "kind": "claim",
+      "summary": "Thesis not yet recorded; headline: Adair: prediction for 2027"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-adair/piece",
+      "to": "person:adair",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-adair/piece",
+      "to": "tbc-adair/claim",
+      "rel": "states"
+    }
+  ]
+}

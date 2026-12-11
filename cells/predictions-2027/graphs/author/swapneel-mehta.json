@@ -1,0 +1,50 @@
+{
+  "id": "swapneel-mehta",
+  "kind": "author",
+  "title": "Swapneel Mehta: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/collection/predictions-2027/",
+  "built_from": "unverified-digest",
+  "nodes": [
+    {
+      "id": "tbc-mehta/piece",
+      "label": "Swapneel Mehta: prediction for 2027",
+      "kind": "piece",
+      "summary": "Newsrooms will use simulation and digital twins of their audiences."
+    },
+    {
+      "id": "person:swapneel-mehta",
+      "label": "Swapneel Mehta",
+      "kind": "person",
+      "summary": "SimPPL"
+    },
+    {
+      "id": "tbc-mehta/claim",
+      "label": "Newsrooms will use simulation and digital twins of their audiences",
+      "kind": "claim",
+      "summary": "Newsrooms will use simulation and digital twins of their audiences."
+    },
+    {
+      "id": "tbc-mehta/org-simppl",
+      "label": "SimPPL",
+      "kind": "organisation",
+      "summary": "The author's organisation, as stated on the page."
+    }
+  ],
+  "edges": [
+    {
+      "from": "tbc-mehta/piece",
+      "to": "person:swapneel-mehta",
+      "rel": "authored-by"
+    },
+    {
+      "from": "tbc-mehta/piece",
+      "to": "tbc-mehta/claim",
+      "rel": "states"
+    },
+    {
+      "from": "person:swapneel-mehta",
+      "to": "tbc-mehta/org-simppl",
+      "rel": "affiliated-with"
+    }
+  ]
+}
