@@ -564,10 +564,15 @@
         "usd": 0.039137
       }
     ],
-    "video_calls": [],
+    "video_calls": [
+      {
+        "tool": "ffmpeg",
+        "usd": 0
+      }
+    ],
     "totals": {
       "image_calls": 107,
-      "video_calls": 0,
+      "video_calls": 1,
       "usd_estimate": 4.250992
     }
   },

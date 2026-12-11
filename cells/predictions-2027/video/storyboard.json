@@ -1,0 +1,154 @@
+{
+  "video": "video/explainer.mp4",
+  "duration_s": 102.0,
+  "size": "1920x1080",
+  "fps": 30,
+  "audio": "silent AAC track; no voice, no music",
+  "captions": "video/explainer.srt (burned in)",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "kind": "still",
+      "image": "video/frames/title.png",
+      "label": null,
+      "caption": "Nieman Lab's 2027 predictions, mapped. 103 pieces, one map. A summary by PrompTugal; a beta service."
+    },
+    {
+      "start": 6.0,
+      "end": 14.0,
+      "kind": "still",
+      "image": "video/frames/collection.png",
+      "label": null,
+      "caption": "The collection: 103 predictions for journalism in 2027, by 103 authors. Our records hold 174 figures with their sources and name 372 organisations."
+    },
+    {
+      "start": 14.0,
+      "end": 21.0,
+      "kind": "chart",
+      "image": "video/frames/chart-themes.png",
+      "label": null,
+      "caption": "We sorted the pieces into seven themes. A piece can sit in one or two themes, so the counts add up to more than 103."
+    },
+    {
+      "start": 21.0,
+      "end": 25.0,
+      "kind": "info",
+      "image": "visuals/infographics/dear-google-can-we-talk.png",
+      "label": "Theme 1 of 7: AI must pay",
+      "caption": "AI must pay: 8 pieces ask for payment, leverage or a way out of dependence on Google and AI firms. Shown: Sumi Aggarwal, “Dear Google: Can we talk?”"
+    },
+    {
+      "start": 25.0,
+      "end": 29.0,
+      "kind": "info",
+      "image": "visuals/infographics/subscriptions-in-a-world-of-agents.png",
+      "label": "Theme 2 of 7: Agents as readers",
+      "caption": "Agents as readers: 11 pieces ask how journalism serves an audience that arrives through an AI layer. Shown: M. Scott Havens, “Subscriptions in a world of agents”"
+    },
+    {
+      "start": 29.0,
+      "end": 33.0,
+      "kind": "info",
+      "image": "visuals/infographics/newsrooms-will-choose-open-ai-models-that-do-less.png",
+      "label": "Theme 3 of 7: Builders and open models",
+      "caption": "Builders and open models: 15 pieces see journalists building their own tools and running open models. Shown: Aimee Rinehart, “Newsrooms will choose open AI models that do less”"
+    },
+    {
+      "start": 33.0,
+      "end": 37.0,
+      "kind": "info",
+      "image": "visuals/infographics/journalists-will-have-to-prove-theyre-human.png",
+      "label": "Theme 4 of 7: Provenance, trust and proof of human",
+      "caption": "Provenance, trust and proof of human: 22 pieces ask how journalism shows where information comes from. Shown: Gretel Kahn, “Journalists will have to prove they're human”"
+    },
+    {
+      "start": 37.0,
+      "end": 41.0,
+      "kind": "info",
+      "image": "visuals/infographics/journalism-escapes-the-ai-subsidy-trap.png",
+      "label": "Theme 5 of 7: Sceptics and going offline",
+      "caption": "Sceptics and going offline: 15 pieces doubt generative AI as the fix, and look to print and in-person community. Shown: Ståle Grut, “Journalism escapes the AI subsidy trap”"
+    },
+    {
+      "start": 41.0,
+      "end": 45.0,
+      "kind": "info",
+      "image": "visuals/infographics/local-news-funding-goes-local.png",
+      "label": "Theme 6 of 7: Business models",
+      "caption": "Business models: 36 pieces ask who pays for journalism in 2027. Shown: Dale R. Anglin, “Local news funding goes…local”"
+    },
+    {
+      "start": 45.0,
+      "end": 49.0,
+      "kind": "info",
+      "image": "visuals/infographics/the-future-of-news-is-funnier.png",
+      "label": "Theme 7 of 7: The rest",
+      "caption": "The rest: 20 pieces are about coverage, formats, talent, politics and craft. Shown: TyLisa C. Johnson, “The future of news is funnier”"
+    },
+    {
+      "start": 49.0,
+      "end": 60.0,
+      "kind": "scroll",
+      "image": "video/frames/chart-contradictions.png",
+      "label": null,
+      "caption": "9 contradictions: pieces that say the opposite of each other. Authors as named on Nieman Lab. Here are two of the pairs."
+    },
+    {
+      "start": 60.0,
+      "end": 64.0,
+      "kind": "info",
+      "image": "visuals/infographics/publishers-build-a-creator-army-to-defend-their-subs-business.png",
+      "label": "Contradiction: Meet audiences where they are, or bring them home",
+      "caption": "Go where audiences are: Ryan Kellett wants publishers to build networks of trusted creators."
+    },
+    {
+      "start": 64.0,
+      "end": 68.0,
+      "kind": "info",
+      "image": "visuals/infographics/we-cant-keep-trying-to-reach-audiences-where-they-are.png",
+      "label": "Contradiction: Meet audiences where they are, or bring them home",
+      "caption": "Or bring them home: Simon Allison argues journalism should build its own trusted destinations."
+    },
+    {
+      "start": 68.0,
+      "end": 72.0,
+      "kind": "info",
+      "image": "visuals/infographics/were-going-to-tackle-the-proximity-paradox.png",
+      "label": "Contradiction: Nonprofit or for-profit local news",
+      "caption": "Nonprofit or for-profit? Lance Knobel sees nonprofit local news winning in the majority of places."
+    },
+    {
+      "start": 72.0,
+      "end": 76.0,
+      "kind": "info",
+      "image": "visuals/infographics/well-see-a-for-profit-boom-in-local-news.png",
+      "label": "Contradiction: Nonprofit or for-profit local news",
+      "caption": "Julia Turner expects more local outlets to try for-profit and hybrid models in 2027."
+    },
+    {
+      "start": 76.0,
+      "end": 85.0,
+      "kind": "chart",
+      "image": "video/frames/chart-evidence.png",
+      "label": null,
+      "caption": "How the pieces back their case: 7 rest on data, 41 mix named sources with argument, 23 rest on anecdote and 32 on opinion. The chart counts anecdote and opinion together."
+    },
+    {
+      "start": 85.0,
+      "end": 94.0,
+      "kind": "still",
+      "image": "video/frames/gap.png",
+      "label": null,
+      "caption": "The gap we see: no piece proposes that sources own their data and license it themselves. The closest pieces keep ownership with publishers, newsrooms or coalitions of institutions."
+    },
+    {
+      "start": 94.0,
+      "end": 102.0,
+      "kind": "still",
+      "image": "video/frames/end.png",
+      "label": null,
+      "caption": "Summary by PrompTugal. Every summary links to the original at niemanlab.org. Every piece links to its original in the vault. Read the map in the vault. The collection: niemanlab.org/collection/predictions-2027. Nieman Lab's text is theirs."
+    }
+  ]
+}

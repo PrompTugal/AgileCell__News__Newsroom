@@ -20,7 +20,7 @@ THEME_LABELS = {
     "ai-must-pay": "AI must pay",
     "agents-as-readers": "Agents as readers",
     "builders-and-open-models": "Builders and open models",
-    "provenance-and-proof-of-human": "Provenance and proof of human",
+    "provenance-and-proof-of-human": "Provenance, trust and proof of human",
     "sceptics-and-offline": "Sceptics and going offline",
     "business-models": "Business models",
     "the-rest": "The rest",

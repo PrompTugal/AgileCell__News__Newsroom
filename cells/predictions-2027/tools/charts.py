@@ -22,25 +22,25 @@ THEMES = [
     ("ai-must-pay", "AI must pay"),
     ("agents-as-readers", "Agents as readers"),
     ("builders-and-open-models", "Builders and open models"),
-    ("provenance-and-proof-of-human", "Provenance and proof of human"),
+    ("provenance-and-proof-of-human", "Provenance, trust and proof of human"),
     ("sceptics-and-offline", "Sceptics and going offline"),
     ("business-models", "Business models"),
     ("the-rest", "The rest"),
 ]
 THEME_LABEL = dict(THEMES)
-STRENGTHS = [("data", "Rests on data"), ("mixed", "Data and anecdote"), ("anecdote", "Rests on anecdote")]
+STRENGTHS = [("data", "Rests on data"), ("mixed", "Data and anecdote"), ("anecdote", "Rests on anecdote"), ("opinion", "Argument, no evidence")]
 
 FONT = 'system-ui, -apple-system, "Segoe UI", sans-serif'
 # Light and dark roles. Ordinal ramp: data darkest in light mode, lightest in dark mode.
 STYLE = """
 .pc{--ink:#191919;--ink2:#666666;--grid:#e7e7e7;--base:#c2c2c2;--surf:#ffffff;--s1:#257de0;--s2:#f47230;
---o-data:#0e3d7e;--o-mixed:#2370cd;--o-anecdote:#84b9f3;font-family:%s}
+--o-data:#0e3d7e;--o-mixed:#2370cd;--o-anecdote:#84b9f3;--o-opinion:#c9ced6;font-family:%s}
 @media (prefers-color-scheme: dark){.pc{--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--base:#474747;--surf:#191919;
---s1:#338ced;--s2:#e76624;--o-data:#9dc8f7;--o-mixed:#338ced;--o-anecdote:#1757ac}}
+--s1:#338ced;--s2:#e76624;--o-data:#9dc8f7;--o-mixed:#338ced;--o-anecdote:#1757ac;--o-opinion:#5b6472}}
 .pc .bg{fill:var(--surf)}.pc .t{fill:var(--ink)}.pc .t2{fill:var(--ink2)}.pc .grid{stroke:var(--grid)}
 .pc .base{stroke:var(--base)}.pc .bar{fill:var(--s1)}.pc .sa{fill:var(--s1)}.pc .sb{fill:var(--s2)}
 .pc .la{stroke:var(--s1)}.pc .lb{stroke:var(--s2)}.pc .o-data{fill:var(--o-data)}.pc .o-mixed{fill:var(--o-mixed)}
-.pc .o-anecdote{fill:var(--o-anecdote)}.pc .gap{stroke:var(--surf)}
+.pc .o-anecdote{fill:var(--o-anecdote)}.pc .o-opinion{fill:var(--o-opinion)}.pc .gap{stroke:var(--surf)}
 """ % FONT.replace('"', "&quot;")
 
 
@@ -67,7 +67,9 @@ def norm_strength(v):
         return "data"
     if v.startswith(("mix", "some", "medium", "moderate", "partial")):
         return "mixed"
-    if v.startswith(("anec", "weak", "low", "opinion", "none", "assert")):
+    if v.startswith(("opinion", "none", "assert")):
+        return "opinion"
+    if v.startswith(("anec", "weak", "low")):
         return "anecdote"
     return None
 
