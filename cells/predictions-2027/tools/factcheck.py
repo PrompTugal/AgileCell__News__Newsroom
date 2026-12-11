@@ -214,7 +214,7 @@ def check_fidelity(s, rec, ext):
         page_wording = fld in ("headline", "author.role_as_stated") or ".value" in fld or ".measures" in fld \
             or fld.endswith(".source") or fld.endswith(".name")
         surname = name.split()[-1]
-        if page_wording and (IMP.raw(before) == after or IMP.neutral(IMP.raw(before), surname) == after):
+        if page_wording and (IMP.raw(before) == after or IMP.neutral(IMP.raw(before), surname) == after or IMP.BIO_TRIM.get(IMP.raw(before)) == after):
             continue
         if not page_wording and IMP.neutral(IMP.clean(before, figs), surname) == after:
             if before != after:

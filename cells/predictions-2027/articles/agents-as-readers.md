@@ -28,7 +28,7 @@ date: 2026-12-11
 
 ## Who controls the agent
 
-[Scott Klein](https://www.niemanlab.org/2026/12/another-ai-future-is-possible/) sets two futures side by side: chatbots answering local questions from scraped data, or personal assistants handing off to newsroom agents that return context, feedback and money. The protocols exist, but Klein expects the newsroom-friendly future not to arrive by 2027 without a push from newsrooms and policymakers. That puts Klein against Havens on timing, and against [Robin Kwong](https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/), who expects newsrooms to deploy proactive agents into their own community channels in 2027. Kwong's agents moderate, recall earlier discussions and suggest leads, and should support the people who already convene conversation, as Canada's Farm Radio Forum did from 1941 to 1965, per The Canadian Encyclopedia (as cited by Robin Kwong).
+[Scott Klein](https://www.niemanlab.org/2026/12/another-ai-future-is-possible/) sets two futures side by side: chatbots answering local questions from scraped data, or personal assistants handing off to newsroom agents that return context, feedback and money. The protocols exist, but Klein expects the newsroom-friendly future not to arrive by 2027, and perhaps never without a push from newsrooms and policymakers. That puts Klein against Havens on timing, and against [Robin Kwong](https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/), who expects newsrooms to deploy proactive agents into their own community channels in 2027. Kwong's agents moderate, recall earlier discussions and suggest leads, and should support the people who already convene conversation, as Canada's Farm Radio Forum did from 1941 to 1965, per The Canadian Encyclopedia (as cited by Robin Kwong).
 
 [Pete Pachal](https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/) treats the bot itself as the customer to charge, and [Bernadette Meehan](https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/) asks that the agentic internet serve the human one; both are covered in [AI must pay](ai-must-pay.md).
 
@@ -40,7 +40,7 @@ date: 2026-12-11
 
 ## Where they disagree
 
-- **When.** Havens and Kwong say 2027; Klein says not without a push.
+- **When.** Havens and Kwong say 2027; Klein says not by 2027, and perhaps never without a push.
 - **Inside or outside the layer.** Reißmann says get in; pieces in [Sceptics and going offline](sceptics-and-offline.md) say go around it.
 - **Serve or provoke.** Trielli against Matthew Pressman, in [The contradictions](the-contradictions.md).
 

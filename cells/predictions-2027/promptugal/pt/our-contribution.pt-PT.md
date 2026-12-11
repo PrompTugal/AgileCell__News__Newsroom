@@ -34,7 +34,7 @@ Os agentes não o dirigem sozinhos; redigem, e uma pessoa envia. Dinis Cruz é o
 
 ## O que estamos a tentar fazer
 
-O jornalismo é um negócio, e o jornalismo local é a parte em perigo. Cerca de 300 títulos locais fecharam no Reino Unido desde 2005; 171 dos 308 municípios de Portugal são desertos de notícias, semidesertos ou estão em risco; cerca de uma pessoa em cada dez, em cada um dos países, paga por notícias online ([paid by the read](https://newsroom.sgit.ai/articles/paid-by-the-read.html)). Queremos um site por localidade, cada um uma lente sobre um grafo partilhado que uma pessoa pode ler e um agente pode consultar, com uma camada de verificação que diga quem verificou cada notícia.
+O jornalismo é um negócio, e o jornalismo local é a parte em perigo. Cerca de 300 títulos locais fecharam no Reino Unido desde 2005; 171 dos 308 municípios de Portugal são desertos de notícias, semidesertos ou estão em risco; 10% no Reino Unido e 8% em Portugal pagam por notícias online ([paid by the read](https://newsroom.sgit.ai/articles/paid-by-the-read.html)). Queremos um site por localidade, cada um uma lente sobre um grafo partilhado que uma pessoa pode ler e um agente pode consultar, com uma camada de verificação que diga quem verificou cada notícia.
 
 ## O nosso contributo para as previsões
 

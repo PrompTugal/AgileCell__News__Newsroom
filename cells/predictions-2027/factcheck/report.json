@@ -14,7 +14,7 @@
     "issues_by_severity": {
       "high": 0,
       "medium": 27,
-      "low": 63,
+      "low": 61,
       "info": 119
     },
     "issues_by_check": {
@@ -31,7 +31,7 @@
       },
       "people": {
         "info": 103,
-        "low": 35,
+        "low": 33,
         "medium": 8
       },
       "style": {
@@ -2632,13 +2632,6 @@
       "issues": [
         {
           "check": "people",
-          "severity": "low",
-          "field": "author.role_as_stated",
-          "message": "location: 'based in'",
-          "text": "independent media advisor based in London"
-        },
-        {
-          "check": "people",
           "severity": "info",
           "field": "author.role",
           "message": "role and organisation are null; split from role_as_stated when checked on the page"
@@ -3417,13 +3410,6 @@
         "style"
       ],
       "issues": [
-        {
-          "check": "people",
-          "severity": "low",
-          "field": "author.role_as_stated",
-          "message": "location: 'based in'",
-          "text": "a journalist, technologist, and media advisor based in Manila"
-        },
         {
           "check": "people",
           "severity": "info",

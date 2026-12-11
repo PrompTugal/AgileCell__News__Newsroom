@@ -45,7 +45,7 @@ Why: one side treats AI use as given and asks how to do it well; the other quest
 
 ## 5. Agents in 2027, or not yet
 
-[Robin Kwong](https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/) expects newsroom agents in community channels in 2027; Havens expects a major publisher to build an agent channel by the end of 2027. Klein expects the newsroom-friendly agent future not to arrive by 2027 without a push from newsrooms and policymakers.
+[Robin Kwong](https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/) expects newsroom agents in community channels in 2027; Havens expects a major publisher to build an agent channel by the end of 2027. Klein expects the newsroom-friendly agent future not to arrive by 2027, and perhaps never without a push from newsrooms and policymakers.
 
 ## 6. Show the person, or show the process
 

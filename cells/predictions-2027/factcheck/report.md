@@ -2,14 +2,14 @@
 
 Records 103, extracts 103 (commit 28892c9f32f), listed on the collection page 103. Checked against the lead's extracts and digest only; no page was fetched, so every quote stays 'as extracted' until someone reads the page.
 
-Issues: high 0, medium 27, low 63, info 119. Records with no issues: 0.
+Issues: high 0, medium 27, low 61, info 119. Records with no issues: 0.
 
 | Check | high | medium | low | info |
 |---|---|---|---|---|
 | digest | 0 | 1 | 13 | 0 |
 | fidelity | 0 | 0 | 0 | 16 |
 | numbers | 0 | 14 | 13 | 0 |
-| people | 0 | 8 | 35 | 103 |
+| people | 0 | 8 | 33 | 103 |
 | style | 0 | 4 | 2 | 0 |
 
 ## High and medium issues

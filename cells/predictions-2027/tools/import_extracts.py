@@ -28,6 +28,11 @@ THEME_ASSIGNMENTS = json.load(open(_themes)).get("assignments", {}) if _themes.e
 
 STYLE = json.load(open(HERE / "corpus" / "style-overrides.json"))
 
+BIO_TRIM = {  # the brief: name, role and organisation only; places of residence dropped
+    "a journalist, technologist, and media advisor based in Manila": "a journalist, technologist, and media advisor",
+    "independent media advisor based in London": "independent media advisor",
+}
+
 def raw(s):
     """Page wording we keep as is (headlines, names, figures and their definitions): dashes only."""
     if s is None:
@@ -114,7 +119,7 @@ def convert(d, commit):
     return {
         "slug": d["slug"], "url": d["url"],
         "author": {"name": name, "id": slugify(name), "role": None, "organisation": None,
-                   "role_as_stated": raw(d.get("author_role"))},
+                   "role_as_stated": BIO_TRIM.get(raw(d.get("author_role")), raw(d.get("author_role")))},
         "headline": raw(d.get("headline")), "thesis": c(d.get("thesis")),
         "claims": [c(x) for x in d.get("claims", [])],
         "numbers": nums,

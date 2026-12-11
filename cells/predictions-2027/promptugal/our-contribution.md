@@ -29,7 +29,7 @@ Agents do not run it alone; they draft, and a person sends. Dinis Cruz is its ed
 
 ## What we are trying to do
 
-Journalism is a business, and local journalism is the part in danger. Around 300 UK local titles have closed since 2005; 171 of Portugal's 308 municipalities are news deserts, semi-deserts or at risk; about one person in ten in each country pays for online news ([paid by the read](https://newsroom.sgit.ai/articles/paid-by-the-read.html)). We want a site per town, each a lens on one shared graph that a person can read and an agent can query, with a verification layer that says who has checked each story.
+Journalism is a business, and local journalism is the part in danger. Around 300 UK local titles have closed since 2005; 171 of Portugal's 308 municipalities are news deserts, semi-deserts or at risk; 10% in the UK and 8% in Portugal pay for online news ([paid by the read](https://newsroom.sgit.ai/articles/paid-by-the-read.html)). We want a site per town, each a lens on one shared graph that a person can read and an agent can query, with a verification layer that says who has checked each story.
 
 ## Our contribution to the predictions
 
