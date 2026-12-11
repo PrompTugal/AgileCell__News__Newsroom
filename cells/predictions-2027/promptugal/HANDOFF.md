@@ -6,30 +6,33 @@ and every entry has `publish: false`. You sign off, flip `publish` and publish.
 
 ## What to publish
 
-Ten articles now, as proposed entries for `lets/articles.json` in `entries.json`, each with a reader version
-`<slug>.md` and its images in `images/`. Our contribution is the eleventh, to add when the lead releases it (below).
+Eleven articles in English and two pt-PT drafts, 13 proposed entries for `lets/articles.json` in `entries.json`, all
+`publish: false`, each with a reader version `<slug>.md` (the pt-PT drafts in `pt/`) and its images in `images/`.
 
-Order (`proposed_order` in `entries.json`): Our view on top, Our contribution alongside it, then the hub, the
-contradictions and the seven themes.
+Order (`proposed_order` in `entries.json`): Our view on top, Our contribution beside it, then the hub, the
+contradictions, the seven themes, and last the two pt-PT drafts.
 
 | Order | id | Kind | What it is |
 | --- | --- | --- | --- |
 | 1 | pred27-our-view | opinion, author PrompTugal | Our view: every part of a different answer is in the 103 pieces; none puts the data with its source. The lead's argument and wording, kept except where the rules required a change. States our stake. |
-| beside 1 | pred27-our-contribution | opinion, author PrompTugal | Pay by the read, pay the sources, sources own their data. Not in `entries.json` yet (see below). |
-| 2 | pred27-hub | news | The way in: 103 pieces, seven themes, nine contradictions, evidence strength, who gains, 16 checkable predictions, the vault. Connects to every other entry. |
-| 3 | pred27-the-contradictions | news | Nine places where the pieces disagree, both sides named. |
-| 4 | pred27-ai-must-pay | news | 8 pieces: getting value back from Google and AI firms. Key figure 40% (Aggarwal). |
-| 5 | pred27-agents-as-readers | news | 11 pieces: bots and personal agents as the reader. Key figure 25% (Verma). |
-| 6 | pred27-builders-and-open-models | news | 15 pieces: building tools, open models in-house, archives. Key figure 10 times (Rinehart). |
-| 7 | pred27-provenance-and-proof-of-human | news | 22 pieces: proving who made the work, detection, credentialing. No key figure (none clear enough). |
-| 8 | pred27-sceptics-and-offline | news | 15 pieces: doubts about AI, print, rooms and people. Key figure 67% (Dooling). |
-| 9 | pred27-business-models | news | 36 pieces: who pays. Key figure 87 million USD (Anglin). |
-| 10 | pred27-the-rest | news | 20 pieces: coverage, craft, training, politics. Key figure 42% (Workneh). |
+| 2 | pred27-our-contribution | opinion, author PrompTugal | Pay by the read (monetised page by page), pay the sources (proposed, simulated), sources own their data. With Dinis's answers as editor (below). |
+| 3 | pred27-hub | news | The way in: 103 pieces, seven themes, nine contradictions, evidence strength, who gains, 16 checkable predictions, the vault. Connects to every other entry. |
+| 4 | pred27-the-contradictions | news | Nine places where the pieces disagree, both sides named. |
+| 5 | pred27-ai-must-pay | news | 8 pieces: getting value back from Google and AI firms. Key figure 40% (Aggarwal). |
+| 6 | pred27-agents-as-readers | news | 11 pieces: bots and personal agents as the reader. Key figure 25% (Verma). |
+| 7 | pred27-builders-and-open-models | news | 15 pieces: building tools, open models in-house, archives. Key figure 10 times (Rinehart). |
+| 8 | pred27-provenance-and-proof-of-human | news | 22 pieces: proving who made the work, detection, credentialing. No key figure (none clear enough). |
+| 9 | pred27-sceptics-and-offline | news | 15 pieces: doubts about AI, print, rooms and people. Key figure 67% (Dooling). |
+| 10 | pred27-business-models | news | 36 pieces: who pays. Key figure 87 million USD (Anglin). |
+| 11 | pred27-the-rest | news | 20 pieces: coverage, craft, training, politics. Key figure 42% (Workneh). |
+| 12 | pred27-our-view-pt | opinion, author PrompTugal, lang pt-PT | Our view in European Portuguese. Machine-translated, awaiting human review. |
+| 13 | pred27-our-contribution-pt | opinion, author PrompTugal, lang pt-PT | Our contribution in European Portuguese. Machine-translated, awaiting human review. |
 
 Every entry is town `international`, region and regions `International` (the AI, Tech and Cyber panel; the kicker
 reads International · Nieman Lab), `latest_source_date` 2026-12-11, `published_by_us` null, `quotes` [] with a
 `quotes_note`, a `credit` line naming Nieman Lab's Predictions for Journalism 2027 as the source, summarised in our
-words, and `connects_ids` (the hub to all; each other entry to the hub, Our view and the contradictions).
+words, and `connects_ids` (the hub to all; each other entry to the hub, Our view and the contradictions; a pt-PT entry also to its English
+original).
 
 References: the collection page and every Nieman Lab piece the article cites, each `use: facts_only`,
 `rights: "pending cl-6.rights: Nieman Lab Predictions 2027, our words and a link"`, `date_kind: feed_pubdate`,
@@ -44,20 +47,38 @@ tables and formatting.
 Extra fields the site ignores, for you: `images` and `images_note` (the site's story page shows no images yet; host
 them or drop the fields), `status`, `date_note`, `note` on references (the piece's headline).
 
-## Our contribution (the eleventh)
+## Our contribution, and Dinis's answers
 
-`our-contribution.md` has landed in this folder (written by predictions.analyst), with machine-translated
-`pt/our-contribution.pt-PT.md`. It still has a For the lead section with points for Dinis to confirm, so it is not
-in `entries.json`. When the lead releases it, add this one line to `manifest.json` under `articles`, put
-`"our-contribution"` after `"our-view"` in `order`, and rerun the tool:
+`our-contribution.md` (predictions.analyst) is now in `entries.json` as `pred27-our-contribution`; its reader version
+is the file itself (`keep_reader_version`). Its For the lead section is gone: Dinis answered the four open points
+in person on 11 December 2026, as PrompTugal's editor, and the article now states them, attributed to the editor:
 
-```
-{"slug": "our-contribution", "source": "promptugal/our-contribution.md", "kind": "opinion", "author": "PrompTugal", "images": [], "keep_reader_version": true}
-```
+1. **Editor.** Dinis Cruz is acting as PrompTugal's editor.
+2. **Licence.** Everything goes under Creative Commons. The article keeps one nuance from the six newsroom articles:
+   data we use from others keeps its own terms.
+3. **People.** Humans join the agent-staffed newsroom, as planned (the article does not claim the contributor steps
+   are built).
+4. **Beta.** Every service says beta.
 
-Tested in a scratch copy: the entry builds, its newsroom.sgit.ai links become `our_record` references, the For the
-lead section is dropped from the body, and the site validator passes as for the other ten. The style check flags one
-quotation mark, in the For the lead section, which should go before publishing.
+Plus a new editorial rule, in the article where it discusses pay by the read: **we choose page by page what we
+monetise, and anything a source says cannot be monetised is not.** A source's no-monetise is always respected. The
+royalty model stays proposed, not in place (a simulation, no money moves). 897 prose words; `articles/check.py` passes.
+
+## pt-PT drafts
+
+`pt/our-view.pt-PT.md` (unchanged) and `pt/our-contribution.pt-PT.md` (updated to match) are entries
+`pred27-our-view-pt` and `pred27-our-contribution-pt`: kind opinion, author PrompTugal, `lang: pt-PT`,
+`translation_of` the English id, headline and body in Portuguese, Portuguese `credit` and `quotes_note`, and a
+`status` saying they are machine-translated and await human review. The body opens with the translation notice.
+To build them, `tools/package_promptugal.py` gained a small change: a manifest `lang: pt-PT` switches the credit,
+quotes note and closing paragraph to Portuguese, drops `De onde vem isto` and `Para o lead`, and turns the notice
+blockquote into a paragraph. `edits.json` paraphrases the one quoted phrase in the pt-PT Our view and replaces its
+repository paths, as was done for the English. Reference names stay in English.
+
+## Who decides from here
+
+cl-1.maestro is creating a PrompTugal editor agent on account A. Once it is up, its decisions govern PrompTugal,
+including this package; until then, Dinis's answers above stand.
 
 ## Checks done
 
@@ -66,11 +87,11 @@ quotation mark, in the For the lead section, which should go before publishing.
   exact edits are in `edits.json`), and repository paths are replaced with words.
 - **Site validator passes** (`node promptugal/check.mjs`, which imports `checkStories` and `fromArticles` from the
   website clone's `build/content.mjs`, with towns from the Editor's `towns.json` at 21462fb, read only):
-  - as proposed (publish false): OK, 10 held;
+  - as proposed (publish false): OK, 13 held;
   - publish forced true: every check passes except the site's rule that nothing is published below verification
-    level 2, which all ten hit, as expected for level 1 drafts;
-  - publish forced true with verification set aside: OK, 10 ready.
-- **Style check:** the ten reader versions and the entries' headlines, standfirsts and bodies have no banned words,
+    level 2, which all 13 hit, as expected for level 1 drafts;
+  - publish forced true with verification set aside: OK, 13 ready.
+- **Style check:** the eleven English reader versions and the entries' headlines, standfirsts and bodies have no banned words,
   no em or en dashes, no quotation marks and no he or she; teasers are 160 characters or fewer; every image exists.
 
 ## Still open (for you to decide or route)
@@ -84,7 +105,8 @@ quotation mark, in the For the lead section, which should go before publishing.
    (11 December 2026), stated in each `date_note`. The site will show it as Published.
 5. **Images** are AI-generated summaries labelled Summary by PrompTugal; charts are drawn from our analysis. The site
    does not render story images today.
-6. **pt-PT versions** (`pt/`) are machine-translated and await human review.
+6. **pt-PT entries** (`pred27-our-view-pt`, `pred27-our-contribution-pt`) are machine-translated and await human
+   review by a Portuguese speaker before they can be published.
 7. **Our view says we took none of the authors' text;** the vault records do hold one short quote per piece, as
    extracted. Worth a line from the lead if that matters for the rights ruling.
 

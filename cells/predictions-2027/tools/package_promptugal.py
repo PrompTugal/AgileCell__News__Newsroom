@@ -283,7 +283,7 @@ def main():
             k["source_ref"] = index[piece]
             e["key_figure"] = k
         others = [ids[s] for s in manifest["order"] if s != slug and s in ids]
-        e["connects_ids"] = others if slug == "hub" else [ids[s] for s in ("hub", "our-view", "the-contradictions", art.get("translation_of")) if s and s != slug and s in ids]
+        e["connects_ids"] = others if slug == "hub" else list(dict.fromkeys(ids[s] for s in ("hub", "our-view", "the-contradictions", art.get("translation_of")) if s and s != slug and s in ids))
         e["connects"] = "Part of PrompTugal.news's map of Nieman Lab's Predictions for Journalism 2027."
         e["images"] = [f"images/{im['file']}" for im in images]
         e["images_note"] = IMAGE_NOTE if any("infographic" in i for i in images) else "Charts drawn by PrompTugal from our own analysis."
