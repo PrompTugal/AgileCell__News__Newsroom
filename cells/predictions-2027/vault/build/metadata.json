@@ -19,7 +19,7 @@
     "sgit-ai": "0.27.0"
   },
   "models": {
-    "agents": "Claude Opus 5.5 (claude-opus-5-5): the cell session and its sub-agents (ontologist, librarian, fact-checker, analyst, designer, video), as the session reports its own model; no other text model was called.",
+    "agents": "Claude: the cell session and its sub-agents (ontologist, librarian, fact-checker, analyst, designer, video), as the session reports its own model; no other text model was called.",
     "images": "google/gemini-nano-banana-3 through OpenRouter, for the 103 infographics (107 calls, about 4.25 USD; every call in cell.json spend and visuals/infographics/calls.jsonl).",
     "video": "none: ffmpeg and Playwright only, no voice, no AI video model."
   },
