@@ -1,0 +1,33 @@
+{
+  "cell": "cl-1.newsroom.predictions-2027@dinis",
+  "feature": "F-PRED-2027",
+  "lead": "journalist@newsroom.sgit.ai (newsroom.writer)",
+  "lead_session": "session_01Cgtti2EfE4ZFMxiERZYXXV",
+  "cell_session": "session_018yvwtMa8Zmf9HnZuxYNty1",
+  "brief": "https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/dev/admin/notes/2026-12-11__predictions-2027/brief.md",
+  "brief_commit": "307876b011a",
+  "started": "2026-12-11T19:20:00Z",
+  "source": "https://www.niemanlab.org/collection/predictions-2027/",
+  "roles": ["predictions.ontologist", "predictions.librarian", "predictions.fact-checker", "predictions.analyst", "predictions.designer", "predictions.video"],
+  "vault": {
+    "remote": "https://dev.send.sgraph.ai",
+    "vault_id": null,
+    "read_key": null,
+    "note": "Read key only. No write key is recorded anywhere."
+  },
+  "spend": {
+    "cap_usd": 40,
+    "image_calls": [],
+    "video_calls": [],
+    "totals": {"image_calls": 0, "video_calls": 0, "usd_estimate": 0}
+  },
+  "phases": {
+    "1_corpus": "blocked",
+    "2_graphs": "in progress",
+    "3_analysis": "todo",
+    "4_visuals": "todo",
+    "5_vault": "todo",
+    "6_articles": "todo",
+    "7_video": "todo"
+  }
+}
