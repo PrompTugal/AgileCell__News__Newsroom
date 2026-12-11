@@ -1,4 +1,5 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#evidence-1> a pred:Evidence ;
@@ -14,27 +15,6 @@
     pred:kind "evidence" ;
     pred:summary "Repetitions of a six-word line in the poem that was the misflagged case. Source: Pangram, via an X post, as cited by Sam Mintz."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim> .
-
-<https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#piece> a pred:Piece ;
-    rdfs:label "AI detectors become must-have software for anyone working in journalism"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/sam-mintz> ;
-    pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim>,
-        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-1>,
-        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-2>,
-        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-3>,
-        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-4>,
-        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-5>,
-        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-3>,
-        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#recommendation-1> ;
-    pred:summary "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. He acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions. Quote: \"Pangram is controversial, and far from perfect.\""@en .
-
-<https://promptugal.news/id/pred/person/sam-mintz> a pred:Person ;
-    rdfs:label "Sam Mintz"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-1> a pred:Claim ;
     rdfs:label "Good AI writing now exists and is hard to spot by eye"@en ;
@@ -77,6 +57,19 @@
     pred:kind "recommendation" ;
     pred:summary "Use detectors to prompt questions rather than issue verdicts (implied)."@en .
 
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#piece> a pred:Piece ;
+    rdfs:label "Small newsrooms will redefine what AI literacy means for them"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/pamposh-raina> ;
+    pred:extends <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#piece> ;
+    pred:kind "piece" ;
+    pred:summary "Raina argues that cheap, realistic synthetic media makes AI literacy essential, and small newsrooms and fact-checkers without verification teams must define it for themselves. Detection tools are often short-lived and trained on Global North data, so newsrooms should test multiple tools, collaborate with researchers, and help close gaps in underserved languages. Quote: \"This becomes particularly challenging in a breaking news scenario.\""@en .
+
+<https://promptugal.news/id/pred/person/pamposh-raina> a pred:Person ;
+    rdfs:label "Pamposh Raina"@en ;
+    pred:extends <https://promptugal.news/id/pred/person/sam-mintz> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
 <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-1> a pred:Prediction ;
     rdfs:label "Checking for AI will become a routine part of running a newsroom"@en ;
     pred:kind "prediction" ;
@@ -92,10 +85,44 @@
     pred:kind "prediction" ;
     pred:summary "Arguments about AI detection will increase."@en .
 
+<https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> a pred:Piece ;
+    rdfs:label "Journalists will have to prove they're human"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/gretel-kahn> ;
+    pred:kind "piece" ;
+    pred:summary "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story. Quote: \"Audiences will want to know that there is an actual person behind the words.\""@en .
+
+<https://promptugal.news/id/pred/person/gretel-kahn> a pred:Person ;
+    rdfs:label "Gretel Kahn"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
 <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#org-pangram> a pred:Organisation ;
     rdfs:label "Pangram"@en ;
     pred:kind "organisation" ;
     pred:summary "AI-writing detector the author uses and rates ahead of the alternatives, despite controversy."@en .
+
+<https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#piece> a pred:Piece ;
+    rdfs:label "AI detectors become must-have software for anyone working in journalism"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/sam-mintz> ;
+    pred:extends <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-1>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-2>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-3>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-4>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-5>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#recommendation-1> ;
+    pred:summary "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. He acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions. Quote: \"Pangram is controversial, and far from perfect.\""@en .
+
+<https://promptugal.news/id/pred/person/sam-mintz> a pred:Person ;
+    rdfs:label "Sam Mintz"@en ;
+    pred:extends <https://promptugal.news/id/pred/person/gretel-kahn> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim> a pred:Claim ;
     rdfs:label "Mintz, who uses AI for research, transcription and editing, argues that AI-writing…"@en ;
@@ -106,4 +133,28 @@
     pred:supports <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-1>,
         <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-2>,
         <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-3> .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#piece> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#piece> ;
+    pred:note "Raina agrees detection tools matter but warns they are short-lived and trained on Global North data, so newsrooms should test several."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/gretel-kahn> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://promptugal.news/id/pred/person/sam-mintz> ;
+    pred:note "Mintz adds detection software to Kahn's interest in tools that authenticate human authorship."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/sam-mintz> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://promptugal.news/id/pred/person/pamposh-raina> ;
+    pred:note "Raina agrees detection tools matter but warns they are short-lived and trained on Global North data, so newsrooms should test several."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#piece> ;
+    pred:note "Mintz adds detection software to Kahn's interest in tools that authenticate human authorship."@en .
 

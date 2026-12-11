@@ -148,6 +148,54 @@
       "label": "Use creators, including loyal subscribers as affiliates, to support retention before…",
       "kind": "recommendation",
       "summary": "Use creators, including loyal subscribers as affiliates, to support retention before acquisition."
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "label": "We can't keep trying to reach audiences where they are",
+      "kind": "piece",
+      "summary": "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come. Quote: \"And if we build it, the audience will come.\""
+    },
+    {
+      "id": "person:simon-allison",
+      "label": "Simon Allison",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "media-companies-move-past-storytelling-to-the-next-level-closeness/piece",
+      "label": "Media companies move past \"storytelling\" to the next level: closeness",
+      "kind": "piece",
+      "summary": "Gendron argues that while brands and newsrooms have embraced storytelling, stories are no longer scarce; closeness through direct, ongoing conversation with audiences is. Creator roles and comment sections have not delivered it, but community infrastructure such as Substack Chat has, and media firms that treat audiences as peers will prove more resilient. Quote: \"While storytelling isn't scarce, closeness is.\""
+    },
+    {
+      "id": "person:nico-gendron",
+      "label": "Nico Gendron",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "creator-collaborations-will-price-out-most-of-news-media/piece",
+      "label": "Creator collaborations will price out most of news media",
+      "kind": "piece",
+      "summary": "Smith Galer argues that newsrooms which held back from working with creators missed the moment when top talent was affordable, as leading creators have since professionalised and scaled. In 2027 the majority of newsrooms will only afford small deals with smaller creators, while deeper partnerships like co-owned IP will be out of reach, and even smaller creators may decline if they can earn similar sums independently. Quote: \"Those working at the top of their game have professionalized and scaled.\""
+    },
+    {
+      "id": "person:sophia-smith-galer",
+      "label": "Sophia Smith Galer",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "subscriptions-stop-being-about-access/piece",
+      "label": "Subscriptions stop being about access",
+      "kind": "piece",
+      "summary": "White argues that news subscriptions have been sold nearly entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. She expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers. Quote: \"Subscription is one-way and built for volume, while membership is two-way\""
+    },
+    {
+      "id": "person:madeleine-white",
+      "label": "Madeleine White",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -320,6 +368,74 @@
       "from": "publishers-build-a-creator-army-to-defend-their-subs-business/recommendation-4",
       "to": "publishers-build-a-creator-army-to-defend-their-subs-business/claim",
       "rel": "answers"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "person:simon-allison",
+      "rel": "authored-by"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "rel": "contradicts",
+      "note": "Kellett would reach audiences through networks of everyday creators on their platforms; Allison argues journalism should stop chasing audiences on third-party platforms."
+    },
+    {
+      "from": "person:ryan-kellett",
+      "to": "person:simon-allison",
+      "rel": "contradicts",
+      "note": "Kellett would reach audiences through networks of everyday creators on their platforms; Allison argues journalism should stop chasing audiences on third-party platforms."
+    },
+    {
+      "from": "media-companies-move-past-storytelling-to-the-next-level-closeness/piece",
+      "to": "person:nico-gendron",
+      "rel": "authored-by"
+    },
+    {
+      "from": "media-companies-move-past-storytelling-to-the-next-level-closeness/piece",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "rel": "contradicts",
+      "note": "Kellett expects publishers to build creator networks; Gendron says creator roles have not delivered closeness and points to community infrastructure instead."
+    },
+    {
+      "from": "person:nico-gendron",
+      "to": "person:ryan-kellett",
+      "rel": "contradicts",
+      "note": "Kellett expects publishers to build creator networks; Gendron says creator roles have not delivered closeness and points to community infrastructure instead."
+    },
+    {
+      "from": "creator-collaborations-will-price-out-most-of-news-media/piece",
+      "to": "person:sophia-smith-galer",
+      "rel": "authored-by"
+    },
+    {
+      "from": "creator-collaborations-will-price-out-most-of-news-media/piece",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "rel": "extends",
+      "note": "Smith Galer expects top creators to be priced out of reach, leaving the smaller creators Kellett already recommends."
+    },
+    {
+      "from": "person:sophia-smith-galer",
+      "to": "person:ryan-kellett",
+      "rel": "extends",
+      "note": "Smith Galer expects top creators to be priced out of reach, leaving the smaller creators Kellett already recommends."
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/piece",
+      "to": "person:madeleine-white",
+      "rel": "authored-by"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/piece",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "rel": "supports",
+      "note": "Both put subscriber retention and the value of the relationship ahead of access and acquisition."
+    },
+    {
+      "from": "person:madeleine-white",
+      "to": "person:ryan-kellett",
+      "rel": "supports",
+      "note": "Both put subscriber retention and the value of the relationship ahead of access and acquisition."
     }
   ]
 }

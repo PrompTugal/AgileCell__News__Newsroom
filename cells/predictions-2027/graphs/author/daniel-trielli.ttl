@@ -1,25 +1,27 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> a pred:Piece ;
-    rdfs:label "We'll adapt to an audience that is unlearning how to read"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/daniel-trielli> ;
+<https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#piece> a pred:Piece ;
+    rdfs:label "Newsrooms bridge the gap between “good enough” and an answer users can trust"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ariel-zirulnick> ;
+    pred:extends <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
     pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#claim>,
-        <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#claim-1>,
-        <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#claim-2>,
-        <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#claim-3>,
-        <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#claim-4>,
-        <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#recommendation-2> ;
-    pred:summary "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but he cautions against simply satisfying readers, since journalism should provoke and help people ask better questions. Quote: \"Rather than provide simple answers, we might prefer to help our readers ask better questions.\""@en .
+    pred:summary "People increasingly start with LLMs or social feeds, getting answers that are good enough for straightforward questions but unreliable for high-stakes local decisions. Zirulnick predicts some local newsrooms in 2027 will stop acting as the first stop for information and become the trusted second stop, where people verify what they have heard. Quote: \"Notice where they didn’t go: to a journalist.\""@en .
 
-<https://promptugal.news/id/pred/person/daniel-trielli> a pred:Person ;
-    rdfs:label "Daniel Trielli"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+<https://www.niemanlab.org/2026/12/reality-bites/#piece> a pred:Piece ;
+    rdfs:label "Reality bites"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ole-reimann> ;
+    pred:kind "piece" ;
+    pred:summary "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly. Quote: \"AI has become pretty good at some of the things journalists do.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> .
+
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#piece> a pred:Piece ;
+    rdfs:label "The year we learn to stop worrying and love audience capture"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/matthew-pressman> ;
+    pred:contradicts <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
+    pred:kind "piece" ;
+    pred:summary "Journalists have long feared that pandering to audiences undermines independent news judgment, a worry now labelled audience capture. Pressman argues the concern is old, that subscription fatigue and niche media make audience responsiveness unavoidable, and that knowing and serving the audience should be seen as adaptation rather than capitulation. Quote: \"Knowing what your audience wants and trying to give it to them isn't a bad thing.\""@en .
 
 <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#claim-1> a pred:Claim ;
     rdfs:label "Fears that new media threaten reading are long-standing, from TV to vertical video"@en ;
@@ -62,6 +64,30 @@
     pred:kind "recommendation" ;
     pred:summary "Help readers ask better questions rather than only supplying straightforward answers."@en .
 
+<https://promptugal.news/id/pred/person/ariel-zirulnick> a pred:Person ;
+    rdfs:label "Ariel Zirulnick"@en ;
+    pred:extends <https://promptugal.news/id/pred/person/daniel-trielli> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/matthew-pressman> a pred:Person ;
+    rdfs:label "Matthew Pressman"@en ;
+    pred:contradicts <https://promptugal.news/id/pred/person/daniel-trielli> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/ole-reimann> a pred:Person ;
+    rdfs:label "Ole Reißmann"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/daniel-trielli> .
+
+<https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> a pred:Piece ;
+    rdfs:label "Artisanal, organic, all-natural news"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/benjamin-toff> ;
+    pred:kind "piece" ;
+    pred:summary "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. He acknowledges this is expensive and unproven as a business. Quote: \"It is not enough to merely meet audiences where they are.\""@en .
+
 <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#prediction-1> a pred:Prediction ;
     rdfs:label "News organisations' AI summaries, chatbots and platform partnerships will grow in 2027…"@en ;
     pred:kind "prediction" ;
@@ -72,6 +98,11 @@
     pred:kind "prediction" ;
     pred:summary "A market will exist for AI-free 'artisanal' news."@en .
 
+<https://promptugal.news/id/pred/person/benjamin-toff> a pred:Person ;
+    rdfs:label "Benjamin Toff"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
 <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#claim> a pred:Claim ;
     rdfs:label "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#org-university-of-maryland-philip-merrill-college-of-journalism> ;
@@ -79,4 +110,74 @@
     pred:summary "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but he cautions against simply satisfying readers, since journalism should provoke and help people ask better questions."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#prediction-1>,
         <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#prediction-2> .
+
+<https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> a pred:Piece ;
+    rdfs:label "We'll adapt to an audience that is unlearning how to read"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/daniel-trielli> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#claim>,
+        <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#claim-1>,
+        <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#claim-2>,
+        <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#claim-3>,
+        <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#claim-4>,
+        <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#recommendation-2> ;
+    pred:summary "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but he cautions against simply satisfying readers, since journalism should provoke and help people ask better questions. Quote: \"Rather than provide simple answers, we might prefer to help our readers ask better questions.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> .
+
+<https://promptugal.news/id/pred/person/daniel-trielli> a pred:Person ;
+    rdfs:label "Daniel Trielli"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/benjamin-toff> .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/benjamin-toff> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/daniel-trielli> ;
+    pred:note "Trielli expects a market for AI-free artisanal news, the differentiation Toff describes."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
+    pred:note "Trielli expects a market for AI-free artisanal news, the differentiation Toff describes."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/reality-bites/#piece> ;
+    pred:note "Both describe readers who now meet information through AI agents and chat rather than news sites."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#piece> ;
+    pred:note "Zirulnick turns an audience that starts with chatbots into a role: the local newsroom as the trusted second stop for verification."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/daniel-trielli> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://promptugal.news/id/pred/person/ariel-zirulnick> ;
+    pred:note "Zirulnick turns an audience that starts with chatbots into a role: the local newsroom as the trusted second stop for verification."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/daniel-trielli> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://promptugal.news/id/pred/person/matthew-pressman> ;
+    pred:note "Pressman treats serving what audiences want as necessary adaptation; Trielli warns against simply satisfying readers and wants journalism to provoke."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#piece> ;
+    pred:note "Pressman treats serving what audiences want as necessary adaptation; Trielli warns against simply satisfying readers and wants journalism to provoke."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/daniel-trielli> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/ole-reimann> ;
+    pred:note "Both describe readers who now meet information through AI agents and chat rather than news sites."@en .
 

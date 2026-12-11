@@ -72,7 +72,10 @@ def check(record, name, validator):
     checked += [(f"$.predictions[{i}].text", (p or {}).get("text")) for i, p in enumerate(record.get("predictions") or [])]
     for path, s in checked:
         if isinstance(s, str):
+            figs = [n.get("value", "") for n in record.get("numbers") or [] if isinstance(n, dict)]
             for m in BANNED_RE.finditer(s):
+                if any(m.group(0) in f and f in s for f in figs):
+                    continue  # the word is part of a figure as the page writes it
                 errors.append(f"banned word '{m.group(0)}' in {path}")
     return errors, warnings
 

@@ -130,6 +130,18 @@
       "label": "Treat rumours as breaking news moments in their own right",
       "kind": "recommendation",
       "summary": "Treat rumours as breaking news moments in their own right."
+    },
+    {
+      "id": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
+      "label": "We'll adapt to an audience that is unlearning how to read",
+      "kind": "piece",
+      "summary": "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but he cautions against simply satisfying readers, since journalism should provoke and help people ask better questions. Quote: \"Rather than provide simple answers, we might prefer to help our readers ask better questions.\""
+    },
+    {
+      "id": "person:daniel-trielli",
+      "label": "Daniel Trielli",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -292,6 +304,23 @@
       "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/recommendation-4",
       "to": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/claim",
       "rel": "answers"
+    },
+    {
+      "from": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
+      "to": "person:daniel-trielli",
+      "rel": "authored-by"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "to": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
+      "rel": "extends",
+      "note": "Zirulnick turns an audience that starts with chatbots into a role: the local newsroom as the trusted second stop for verification."
+    },
+    {
+      "from": "person:ariel-zirulnick",
+      "to": "person:daniel-trielli",
+      "rel": "extends",
+      "note": "Zirulnick turns an audience that starts with chatbots into a role: the local newsroom as the trusted second stop for verification."
     }
   ]
 }

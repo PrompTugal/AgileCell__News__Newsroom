@@ -100,6 +100,30 @@
       "label": "Treat holding officials to account as a core mission",
       "kind": "recommendation",
       "summary": "Treat holding officials to account as a core mission."
+    },
+    {
+      "id": "a-critical-year-for-keeping-the-opposition-honest/piece",
+      "label": "A critical year for keeping the opposition honest",
+      "kind": "piece",
+      "summary": "Tofel argues Trump's dominance of US politics is beginning to end and rising forces, notably Democrats, now need scrutiny too. With genuinely open nomination contests in both parties for 2028, 2027 is a critical year for political journalism, which should apply proportionate, sceptical but not cynical scrutiny to the opposition while not easing off corruption coverage. Quote: \"Corruption has been concentrated recently in one party, and even more in one extended family.\""
+    },
+    {
+      "id": "person:richard-tofel",
+      "label": "Richard Tofel",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "a-watergate-moment-for-sports-journalism/piece",
+      "label": "A Watergate moment for sports journalism",
+      "kind": "piece",
+      "summary": "Moritz argues that Pablo Torre's podcast investigation into the LA Clippers, which led the NBA to suspend owner Steve Ballmer and fine the team, could do for sports journalism what Watergate did for earlier generations. What will inspire students is not the video podcast format but that the reporting held a billionaire accountable, and there is ample new ground for investigative sports work. Quote: \"A billionaire was held accountable.\""
+    },
+    {
+      "id": "person:brian-moritz",
+      "label": "Brian Moritz",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -227,6 +251,40 @@
       "from": "corruption-reporting-roars-back-into-style/recommendation-2",
       "to": "corruption-reporting-roars-back-into-style/claim",
       "rel": "answers"
+    },
+    {
+      "from": "a-critical-year-for-keeping-the-opposition-honest/piece",
+      "to": "person:richard-tofel",
+      "rel": "authored-by"
+    },
+    {
+      "from": "corruption-reporting-roars-back-into-style/piece",
+      "to": "a-critical-year-for-keeping-the-opposition-honest/piece",
+      "rel": "supports",
+      "note": "Both expect accountability and corruption coverage to matter in 2027, across parties."
+    },
+    {
+      "from": "person:andrew-donohue",
+      "to": "person:richard-tofel",
+      "rel": "supports",
+      "note": "Both expect accountability and corruption coverage to matter in 2027, across parties."
+    },
+    {
+      "from": "a-watergate-moment-for-sports-journalism/piece",
+      "to": "person:brian-moritz",
+      "rel": "authored-by"
+    },
+    {
+      "from": "a-watergate-moment-for-sports-journalism/piece",
+      "to": "corruption-reporting-roars-back-into-style/piece",
+      "rel": "supports",
+      "note": "Both see accountability reporting on the powerful drawing audiences and a new generation."
+    },
+    {
+      "from": "person:brian-moritz",
+      "to": "person:andrew-donohue",
+      "rel": "supports",
+      "note": "Both see accountability reporting on the powerful drawing audiences and a new generation."
     }
   ]
 }

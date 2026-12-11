@@ -96,12 +96,6 @@
       "summary": "Audience attention to news will keep falling."
     },
     {
-      "id": "artisanal-organic-all-natural-news/evidence-1",
-      "label": "no figure given",
-      "kind": "evidence",
-      "summary": "Declining attention to news among Americans. Source: Pew Research Center, as cited by Benjamin Toff."
-    },
-    {
       "id": "artisanal-organic-all-natural-news/recommendation-1",
       "label": "Make the human labour behind reporting visible",
       "kind": "recommendation",
@@ -124,6 +118,78 @@
       "label": "Differentiate authentic journalism from synthetic competitors",
       "kind": "recommendation",
       "summary": "Differentiate authentic journalism from synthetic competitors."
+    },
+    {
+      "id": "creator-journalism-will-become-just-journalism/piece",
+      "label": "Creator journalism will become just journalism",
+      "kind": "piece",
+      "summary": "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. She hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks. Quote: \"Let's stop pretending creators are a different species of communicators.\""
+    },
+    {
+      "id": "person:joy-mayer",
+      "label": "Joy Mayer",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/piece",
+      "label": "Subscriptions in a world of agents",
+      "kind": "piece",
+      "summary": "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""
+    },
+    {
+      "id": "person:m-scott-havens",
+      "label": "M. Scott Havens",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "label": "We can't keep trying to reach audiences where they are",
+      "kind": "piece",
+      "summary": "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come. Quote: \"And if we build it, the audience will come.\""
+    },
+    {
+      "id": "person:simon-allison",
+      "label": "Simon Allison",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "ai-will-make-the-best-journalists-even-more-essential/piece",
+      "label": "AI will make the best journalists even more essential",
+      "kind": "piece",
+      "summary": "Drawing on her dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public. Quote: \"LLMs are a means to an end.\""
+    },
+    {
+      "id": "person:phoebe-connelly",
+      "label": "Phoebe Connelly",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "label": "The news industry will stop worrying and learn to love AI slop",
+      "kind": "piece",
+      "summary": "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's feed, Toven-Lindsey argues publishers should stop fighting entertainment for attention in social feeds. As feeds fill with low-quality AI content, real journalism will stand out by contrast, and audiences will enjoy both while knowing which is which. Quote: \"I didn't hate them.\""
+    },
+    {
+      "id": "person:ethan-toven-lindsey",
+      "label": "Ethan Toven-Lindsey",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
+      "label": "We'll adapt to an audience that is unlearning how to read",
+      "kind": "piece",
+      "summary": "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but he cautions against simply satisfying readers, since journalism should provoke and help people ask better questions. Quote: \"Rather than provide simple answers, we might prefer to help our readers ask better questions.\""
+    },
+    {
+      "id": "person:daniel-trielli",
+      "label": "Daniel Trielli",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -243,16 +309,6 @@
       "rel": "supports"
     },
     {
-      "from": "artisanal-organic-all-natural-news/evidence-1",
-      "to": "artisanal-organic-all-natural-news/claim",
-      "rel": "supports"
-    },
-    {
-      "from": "artisanal-organic-all-natural-news/evidence-1",
-      "to": "artisanal-organic-all-natural-news/org-pew-research-center",
-      "rel": "cites"
-    },
-    {
       "from": "artisanal-organic-all-natural-news/piece",
       "to": "artisanal-organic-all-natural-news/recommendation-1",
       "rel": "states"
@@ -291,6 +347,108 @@
       "from": "artisanal-organic-all-natural-news/recommendation-4",
       "to": "artisanal-organic-all-natural-news/claim",
       "rel": "answers"
+    },
+    {
+      "from": "creator-journalism-will-become-just-journalism/piece",
+      "to": "person:joy-mayer",
+      "rel": "authored-by"
+    },
+    {
+      "from": "creator-journalism-will-become-just-journalism/piece",
+      "to": "artisanal-organic-all-natural-news/piece",
+      "rel": "contradicts",
+      "note": "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces."
+    },
+    {
+      "from": "person:joy-mayer",
+      "to": "person:benjamin-toff",
+      "rel": "contradicts",
+      "note": "Mayer recommends journalism that meets people where they are; Toff says meeting audiences where they are is not enough and audiences should be moved to owned spaces."
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "person:m-scott-havens",
+      "rel": "authored-by"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "artisanal-organic-all-natural-news/piece",
+      "rel": "contradicts",
+      "note": "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products."
+    },
+    {
+      "from": "person:m-scott-havens",
+      "to": "person:benjamin-toff",
+      "rel": "contradicts",
+      "note": "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products."
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "person:simon-allison",
+      "rel": "authored-by"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "rel": "supports",
+      "note": "Both argue against relying on reach in other people's spaces and for moving audiences to journalism's own trusted destination."
+    },
+    {
+      "from": "person:benjamin-toff",
+      "to": "person:simon-allison",
+      "rel": "supports",
+      "note": "Both argue against relying on reach in other people's spaces and for moving audiences to journalism's own trusted destination."
+    },
+    {
+      "from": "ai-will-make-the-best-journalists-even-more-essential/piece",
+      "to": "person:phoebe-connelly",
+      "rel": "authored-by"
+    },
+    {
+      "from": "ai-will-make-the-best-journalists-even-more-essential/piece",
+      "to": "artisanal-organic-all-natural-news/piece",
+      "rel": "contradicts",
+      "note": "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting."
+    },
+    {
+      "from": "person:phoebe-connelly",
+      "to": "person:benjamin-toff",
+      "rel": "contradicts",
+      "note": "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting."
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "to": "person:ethan-toven-lindsey",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "to": "artisanal-organic-all-natural-news/piece",
+      "rel": "supports",
+      "note": "Both expect feeds to fill with AI content and real journalism to define itself by contrast."
+    },
+    {
+      "from": "person:ethan-toven-lindsey",
+      "to": "person:benjamin-toff",
+      "rel": "supports",
+      "note": "Both expect feeds to fill with AI content and real journalism to define itself by contrast."
+    },
+    {
+      "from": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
+      "to": "person:daniel-trielli",
+      "rel": "authored-by"
+    },
+    {
+      "from": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
+      "to": "artisanal-organic-all-natural-news/piece",
+      "rel": "supports",
+      "note": "Trielli expects a market for AI-free artisanal news, the differentiation Toff describes."
+    },
+    {
+      "from": "person:daniel-trielli",
+      "to": "person:benjamin-toff",
+      "rel": "supports",
+      "note": "Trielli expects a market for AI-free artisanal news, the differentiation Toff describes."
     }
   ]
 }

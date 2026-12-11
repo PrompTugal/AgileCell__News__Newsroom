@@ -112,6 +112,18 @@
       "label": "Implied: pursue mergers, shared services and partnerships across public media and beyond",
       "kind": "recommendation",
       "summary": "Implied: pursue mergers, shared services and partnerships across public media and beyond."
+    },
+    {
+      "id": "independence-needs-a-new-definition/piece",
+      "label": "Independence needs a new definition",
+      "kind": "piece",
+      "summary": "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""
+    },
+    {
+      "id": "person:kerri-hoffman",
+      "label": "Kerri Hoffman",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -234,6 +246,23 @@
       "from": "local-public-media-organizations-come-together/recommendation-1",
       "to": "local-public-media-organizations-come-together/claim",
       "rel": "answers"
+    },
+    {
+      "from": "independence-needs-a-new-definition/piece",
+      "to": "person:kerri-hoffman",
+      "rel": "authored-by"
+    },
+    {
+      "from": "local-public-media-organizations-come-together/piece",
+      "to": "independence-needs-a-new-definition/piece",
+      "rel": "supports",
+      "note": "Both expect public media to answer the funding loss with mergers and shared services."
+    },
+    {
+      "from": "person:erik-langner",
+      "to": "person:kerri-hoffman",
+      "rel": "supports",
+      "note": "Both expect public media to answer the funding loss with mergers and shared services."
     }
   ]
 }

@@ -100,6 +100,42 @@
       "label": "Build direct, human-to-human relationships with audiences as platform traffic falls",
       "kind": "recommendation",
       "summary": "Build direct, human-to-human relationships with audiences as platform traffic falls."
+    },
+    {
+      "id": "transparency-goes-mainstream/piece",
+      "label": "Transparency goes mainstream",
+      "kind": "piece",
+      "summary": "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. She sees creator standards moving from neutrality towards transparency about bias. Quote: \"Creators have an audience that decides, post by post, whether to keep believing them.\""
+    },
+    {
+      "id": "person:rachel-lobdell",
+      "label": "Rachel Lobdell",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "label": "Amid the AI slop, newsrooms will embrace the weird and authentically local",
+      "kind": "piece",
+      "summary": "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on her own path to becoming the Globe's first social video journalist after a viral video, she predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards. Quote: \"It also lets viewers know that you’re human.\""
+    },
+    {
+      "id": "person:emily-sweeney",
+      "label": "Emily Sweeney",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "ai-detectors-become-must-have-software-for-anyone-working-in-journalism/piece",
+      "label": "AI detectors become must-have software for anyone working in journalism",
+      "kind": "piece",
+      "summary": "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. He acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions. Quote: \"Pangram is controversial, and far from perfect.\""
+    },
+    {
+      "id": "person:sam-mintz",
+      "label": "Sam Mintz",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -232,6 +268,57 @@
       "from": "journalists-will-have-to-prove-theyre-human/recommendation-3",
       "to": "journalists-will-have-to-prove-theyre-human/claim",
       "rel": "answers"
+    },
+    {
+      "from": "transparency-goes-mainstream/piece",
+      "to": "person:rachel-lobdell",
+      "rel": "authored-by"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
+      "to": "transparency-goes-mainstream/piece",
+      "rel": "contradicts",
+      "note": "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller."
+    },
+    {
+      "from": "person:gretel-kahn",
+      "to": "person:rachel-lobdell",
+      "rel": "contradicts",
+      "note": "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller."
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "to": "person:emily-sweeney",
+      "rel": "authored-by"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "to": "journalists-will-have-to-prove-theyre-human/piece",
+      "rel": "supports",
+      "note": "Both expect newsrooms to let journalists show who they are as AI content spreads."
+    },
+    {
+      "from": "person:emily-sweeney",
+      "to": "person:gretel-kahn",
+      "rel": "supports",
+      "note": "Both expect newsrooms to let journalists show who they are as AI content spreads."
+    },
+    {
+      "from": "ai-detectors-become-must-have-software-for-anyone-working-in-journalism/piece",
+      "to": "person:sam-mintz",
+      "rel": "authored-by"
+    },
+    {
+      "from": "ai-detectors-become-must-have-software-for-anyone-working-in-journalism/piece",
+      "to": "journalists-will-have-to-prove-theyre-human/piece",
+      "rel": "extends",
+      "note": "Mintz adds detection software to Kahn's interest in tools that authenticate human authorship."
+    },
+    {
+      "from": "person:sam-mintz",
+      "to": "person:gretel-kahn",
+      "rel": "extends",
+      "note": "Mintz adds detection software to Kahn's interest in tools that authenticate human authorship."
     }
   ]
 }

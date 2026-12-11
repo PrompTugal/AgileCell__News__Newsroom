@@ -4,9 +4,9 @@
 
 <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#evidence-1> a pred:Evidence ;
     rdfs:label "$96,000"@en ;
+    pred:example-of <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim> ;
     pred:kind "evidence" ;
-    pred:summary "Hypothetical annual revenue if 40 newsrooms paid $200 a month for a tool. Source: author, unsourced."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim> .
+    pred:summary "Hypothetical annual revenue if 40 newsrooms paid $200 a month for a tool. Source: author, unsourced. Illustrative, not a measurement."@en .
 
 <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#evidence-2> a pred:Evidence ;
     rdfs:label "four other publications"@en ;

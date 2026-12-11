@@ -130,6 +130,18 @@
       "label": "Have newsrooms report output metrics like volume of original local content and government…",
       "kind": "recommendation",
       "summary": "Have newsrooms report output metrics like volume of original local content and government coverage."
+    },
+    {
+      "id": "local-news-funding-goes-local/piece",
+      "label": "Local news funding goes…local",
+      "kind": "piece",
+      "summary": "Anglin argues that support for local news is broadening from national foundations to local donors, with Press Forward chapters across 50 regions and states pooling money for newsrooms. She predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity. Quote: \"Your newsroom's next funder could be your neighbor.\""
+    },
+    {
+      "id": "person:dale-r-anglin",
+      "label": "Dale R. Anglin",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -297,6 +309,23 @@
       "from": "local-news-funding-builds-learning-in/recommendation-6",
       "to": "local-news-funding-builds-learning-in/claim",
       "rel": "answers"
+    },
+    {
+      "from": "local-news-funding-goes-local/piece",
+      "to": "person:dale-r-anglin",
+      "rel": "authored-by"
+    },
+    {
+      "from": "local-news-funding-builds-learning-in/piece",
+      "to": "local-news-funding-goes-local/piece",
+      "rel": "extends",
+      "note": "Darr asks that the local funding Anglin expects be paired with research design that measures civic return."
+    },
+    {
+      "from": "person:joshua-p-darr",
+      "to": "person:dale-r-anglin",
+      "rel": "extends",
+      "note": "Darr asks that the local funding Anglin expects be paired with research design that measures civic return."
     }
   ]
 }

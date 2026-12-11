@@ -17,15 +17,7 @@
     "Attention to news continues to decline.",
     "Human-centred reporting is expensive and it is unclear audiences will pay, especially as LLMs reuse information freely."
   ],
-  "numbers": [
-    {
-      "value": "no figure given",
-      "measures": "declining attention to news among Americans",
-      "source": "Pew Research Center",
-      "source_url": "https://www.pewresearch.org/short-reads/2025/12/03/americans-are-following-the-news-less-closely-than-they-used-to/",
-      "as_cited_by": "Benjamin Toff"
-    }
-  ],
+  "numbers": [],
   "entities": [
     {
       "name": "McClatchy",
@@ -87,6 +79,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/artisanal-organic-all-natural-news.json",
-    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: no figure given."
   }
 }

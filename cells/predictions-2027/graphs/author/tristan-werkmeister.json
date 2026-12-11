@@ -90,12 +90,6 @@
       "summary": "Journalism schools will add individual creator coaching within traditional degrees."
     },
     {
-      "id": "the-next-j-school-class-already-has-millions-of-followers/evidence-1",
-      "label": "no figure given",
-      "kind": "evidence",
-      "summary": "Audiences rating creators as less trustworthy than established outlets. Source: Reuters Institute Digital News Report 2026, as cited by Tristan Werkmeister."
-    },
-    {
       "id": "the-next-j-school-class-already-has-millions-of-followers/recommendation-1",
       "label": "Put audience strategy at the centre of journalism education for all students",
       "kind": "recommendation",
@@ -112,6 +106,30 @@
       "label": "Write these topics into formal syllabi",
       "kind": "recommendation",
       "summary": "Write these topics into formal syllabi."
+    },
+    {
+      "id": "creator-journalism-will-become-just-journalism/piece",
+      "label": "Creator journalism will become just journalism",
+      "kind": "piece",
+      "summary": "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. She hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks. Quote: \"Let's stop pretending creators are a different species of communicators.\""
+    },
+    {
+      "id": "person:joy-mayer",
+      "label": "Joy Mayer",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "label": "Journalism and mass communication degrees morph into content creation and product management programs",
+      "kind": "piece",
+      "summary": "Royal predicts that media-related degrees will shift towards content creation and product management, though slowly. Content creation is a natural fit already reflected in new courses, while product management is harder, requiring coding, AI and product strategy skills. She argues for one integrated, flexible curriculum rather than new degrees for every technological shift. Quote: \"We need to craft programs that are current, flexible and adaptable.\""
+    },
+    {
+      "id": "person:cindy-royal",
+      "label": "Cindy Royal",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -216,16 +234,6 @@
       "rel": "supports"
     },
     {
-      "from": "the-next-j-school-class-already-has-millions-of-followers/evidence-1",
-      "to": "the-next-j-school-class-already-has-millions-of-followers/claim",
-      "rel": "supports"
-    },
-    {
-      "from": "the-next-j-school-class-already-has-millions-of-followers/evidence-1",
-      "to": "the-next-j-school-class-already-has-millions-of-followers/org-reuters-institute",
-      "rel": "cites"
-    },
-    {
       "from": "the-next-j-school-class-already-has-millions-of-followers/piece",
       "to": "the-next-j-school-class-already-has-millions-of-followers/recommendation-1",
       "rel": "states"
@@ -254,6 +262,40 @@
       "from": "the-next-j-school-class-already-has-millions-of-followers/recommendation-3",
       "to": "the-next-j-school-class-already-has-millions-of-followers/claim",
       "rel": "answers"
+    },
+    {
+      "from": "creator-journalism-will-become-just-journalism/piece",
+      "to": "person:joy-mayer",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-next-j-school-class-already-has-millions-of-followers/piece",
+      "to": "creator-journalism-will-become-just-journalism/piece",
+      "rel": "supports",
+      "note": "Werkmeister says the line between content and journalism depends on the post, not credentials, in line with Mayer."
+    },
+    {
+      "from": "person:tristan-werkmeister",
+      "to": "person:joy-mayer",
+      "rel": "supports",
+      "note": "Werkmeister says the line between content and journalism depends on the post, not credentials, in line with Mayer."
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "to": "person:cindy-royal",
+      "rel": "authored-by"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "to": "the-next-j-school-class-already-has-millions-of-followers/piece",
+      "rel": "supports",
+      "note": "Both expect journalism degrees to build in content creation and creator skills."
+    },
+    {
+      "from": "person:cindy-royal",
+      "to": "person:tristan-werkmeister",
+      "rel": "supports",
+      "note": "Both expect journalism degrees to build in content creation and creator skills."
     }
   ]
 }

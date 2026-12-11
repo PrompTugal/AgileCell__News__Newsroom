@@ -1,4 +1,5 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#evidence-1> a pred:Evidence ;
@@ -18,32 +19,6 @@
     pred:kind "evidence" ;
     pred:summary "How far open-weight models lag frontier models. Source: Financial Times, as cited by Ståle Grut."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim> .
-
-<https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> a pred:Piece ;
-    rdfs:label "Journalism escapes the AI subsidy trap"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/stale-grut> ;
-    pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim>,
-        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim-1>,
-        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim-2>,
-        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim-3>,
-        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim-4>,
-        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim-5>,
-        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim-6>,
-        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prediction-3>,
-        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prediction-4>,
-        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#recommendation-2>,
-        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#recommendation-3>,
-        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#recommendation-4> ;
-    pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. He predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration. Quote: \"Running open models on hardware inside the newsroom is key to journalistic independence.\""@en .
-
-<https://promptugal.news/id/pred/person/stale-grut> a pred:Person ;
-    rdfs:label "Ståle Grut"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim-1> a pred:Claim ;
     rdfs:label "Flat-rate AI subscriptions charge heavy users a small fraction of list-price costs, which…"@en ;
@@ -140,6 +115,71 @@
     pred:kind "recommendation" ;
     pred:summary "Collaborate on and share open-source tools across the industry."@en .
 
+<https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#piece> a pred:Piece ;
+    rdfs:label "Newsrooms' bad romance with prediction markets"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/nik-usher> ;
+    pred:kind "piece" ;
+    pred:summary "Usher argues that news organisations' 2026 partnerships with prediction markets such as Kalshi and Polymarket repeat a familiar pattern of courting tech firms for reach and revenue, then being discarded once those firms have gained legitimacy. The deals lend credibility to companies with questionable ties and practices while giving newsrooms modest income, and they risk eroding public trust further. Quote: \"People lie with money all the time, and news organizations should stop being duped.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece> a pred:Piece ;
+    rdfs:label "Newsrooms stop accepting generative AI as the solution to the industry's problems"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/james-salanga> ;
+    pred:kind "piece" ;
+    pred:summary "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. He predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix. Quote: \"Publishers should be experimenting as much as possible.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> .
+
+<https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#piece> a pred:Piece ;
+    rdfs:label "Newsrooms will choose open AI models that do less"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/aimee-rinehart> ;
+    pred:kind "piece" ;
+    pred:summary "Rinehart predicts that by 2027 even small newsrooms will test open-source models, some running them locally, driven chiefly by cost pressure from finance departments. Narrower, customised models stabilise output and spending, keep data in-house and avoid vendor lock-in, and newsrooms are already favouring tools with fewer, approved functions. Quote: \"If you’re running a model locally, your information never has to leave the building.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> a pred:Piece ;
+    rdfs:label "Now we will all build"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/burt-herman> ;
+    pred:contradicts <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
+    pred:kind "piece" ;
+    pred:summary "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight. Quote: \"Coding agents are generally good at helping people think of potential edge cases\""@en .
+
+<https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#piece> a pred:Piece ;
+    rdfs:label "Own the immaculate bit"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/matt-karolian> ;
+    pred:kind "piece" ;
+    pred:summary "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. He predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs. Quote: \"Nobody else makes immaculate bits at our scale.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> .
+
+<https://promptugal.news/id/pred/person/aimee-rinehart> a pred:Person ;
+    rdfs:label "Aimee Rinehart"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/stale-grut> .
+
+<https://promptugal.news/id/pred/person/burt-herman> a pred:Person ;
+    rdfs:label "Burt Herman"@en ;
+    pred:contradicts <https://promptugal.news/id/pred/person/stale-grut> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/james-salanga> a pred:Person ;
+    rdfs:label "James Salanga"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/stale-grut> .
+
+<https://promptugal.news/id/pred/person/matt-karolian> a pred:Person ;
+    rdfs:label "Matt Karolian"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/stale-grut> .
+
+<https://promptugal.news/id/pred/person/nik-usher> a pred:Person ;
+    rdfs:label "Nik Usher"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/stale-grut> .
+
 <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prediction-1> a pred:Prediction ;
     rdfs:label "Newsrooms will recognise they need a credible plan to move off subsidised AI rates and…"@en ;
     pred:kind "prediction" ;
@@ -160,6 +200,32 @@
     pred:kind "prediction" ;
     pred:summary "A shared AI-methods baseline will emerge and revive open-source tool collaboration."@en .
 
+<https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> a pred:Piece ;
+    rdfs:label "Journalism escapes the AI subsidy trap"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/stale-grut> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim>,
+        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim-1>,
+        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim-2>,
+        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim-3>,
+        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim-4>,
+        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim-5>,
+        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim-6>,
+        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prediction-4>,
+        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#recommendation-4> ;
+    pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. He predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration. Quote: \"Running open models on hardware inside the newsroom is key to journalistic independence.\""@en .
+
+<https://promptugal.news/id/pred/person/stale-grut> a pred:Person ;
+    rdfs:label "Ståle Grut"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
 <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#claim> a pred:Claim ;
     rdfs:label "Grut argues that newsrooms' AI use is currently subsidised by AI companies through…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#org-ada-lovelace-institute>,
@@ -175,4 +241,64 @@
         <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prediction-2>,
         <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prediction-3>,
         <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#prediction-4> .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/stale-grut> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/nik-usher> ;
+    pred:note "Usher's account of tech partners discarding newsrooms once they gain legitimacy matches Grut's warning that subsidised terms vanish, as platform reach did."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#piece> ;
+    pred:note "Both expect newsrooms to test or run open models locally to control cost, keep data in-house and avoid lock-in."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#piece> ;
+    pred:note "Both argue publishers should control their own core assets rather than repeat platform-era dependence."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
+    pred:note "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/stale-grut> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/james-salanga> ;
+    pred:note "Both question newsroom dependence on AI companies' grants, credits and deals and ask for transparency or independence."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/stale-grut> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/aimee-rinehart> ;
+    pred:note "Both expect newsrooms to test or run open models locally to control cost, keep data in-house and avoid lock-in."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#piece> ;
+    pred:note "Usher's account of tech partners discarding newsrooms once they gain legitimacy matches Grut's warning that subsidised terms vanish, as platform reach did."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/stale-grut> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/matt-karolian> ;
+    pred:note "Both argue publishers should control their own core assets rather than repeat platform-era dependence."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/stale-grut> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://promptugal.news/id/pred/person/burt-herman> ;
+    pred:note "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece> ;
+    pred:note "Both question newsroom dependence on AI companies' grants, credits and deals and ask for transparency or independence."@en .
 

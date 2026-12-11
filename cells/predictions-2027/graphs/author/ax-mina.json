@@ -126,12 +126,6 @@
       "summary": "Competition over user intention, shaped by generative AI tools, will become a significant pressure on publishers."
     },
     {
-      "id": "we-move-past-the-attention-economy/evidence-1",
-      "label": "no figure given",
-      "kind": "evidence",
-      "summary": "Search referrals declining while internal pageviews and private social referrals grow (qualitative finding). Source: Chartbeat (Renaldo Smith), as cited by AX Mina."
-    },
-    {
       "id": "we-move-past-the-attention-economy/recommendation-1",
       "label": "Learn audiences' changing needs through conversations, surveys and outreach",
       "kind": "recommendation",
@@ -154,6 +148,30 @@
       "label": "Design products around people's information needs",
       "kind": "recommendation",
       "summary": "Design products around people's information needs."
+    },
+    {
+      "id": "the-year-ai-upends-the-natural-order/piece",
+      "label": "The year AI upends the natural order",
+      "kind": "piece",
+      "summary": "Chua argues that while attention has focused on the rapid release cycle of AI capabilities, AI has already been quietly overturning established structures, and 2027 is when this becomes visible. Cheap AI changes who gets hacked, moves misinformation upstream into AI systems, makes preliminary investigation of anyone nearly free and shifts audiences from attention to intent. Transformative uses will arrive far faster than with past technologies, so newsrooms need broader imagination. Quote: \"2027 will be the year when the rules change.\""
+    },
+    {
+      "id": "person:gina-chua",
+      "label": "Gina Chua",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "media-companies-move-past-storytelling-to-the-next-level-closeness/piece",
+      "label": "Media companies move past \"storytelling\" to the next level: closeness",
+      "kind": "piece",
+      "summary": "Gendron argues that while brands and newsrooms have embraced storytelling, stories are no longer scarce; closeness through direct, ongoing conversation with audiences is. Creator roles and comment sections have not delivered it, but community infrastructure such as Substack Chat has, and media firms that treat audiences as peers will prove more resilient. Quote: \"While storytelling isn't scarce, closeness is.\""
+    },
+    {
+      "id": "person:nico-gendron",
+      "label": "Nico Gendron",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -288,16 +306,6 @@
       "rel": "supports"
     },
     {
-      "from": "we-move-past-the-attention-economy/evidence-1",
-      "to": "we-move-past-the-attention-economy/claim",
-      "rel": "supports"
-    },
-    {
-      "from": "we-move-past-the-attention-economy/evidence-1",
-      "to": "we-move-past-the-attention-economy/org-chartbeat",
-      "rel": "cites"
-    },
-    {
       "from": "we-move-past-the-attention-economy/piece",
       "to": "we-move-past-the-attention-economy/recommendation-1",
       "rel": "states"
@@ -336,6 +344,40 @@
       "from": "we-move-past-the-attention-economy/recommendation-4",
       "to": "we-move-past-the-attention-economy/claim",
       "rel": "answers"
+    },
+    {
+      "from": "the-year-ai-upends-the-natural-order/piece",
+      "to": "person:gina-chua",
+      "rel": "authored-by"
+    },
+    {
+      "from": "we-move-past-the-attention-economy/piece",
+      "to": "the-year-ai-upends-the-natural-order/piece",
+      "rel": "supports",
+      "note": "Both describe a shift from competing for attention to competing over user intent shaped by AI tools."
+    },
+    {
+      "from": "person:ax-mina",
+      "to": "person:gina-chua",
+      "rel": "supports",
+      "note": "Both describe a shift from competing for attention to competing over user intent shaped by AI tools."
+    },
+    {
+      "from": "media-companies-move-past-storytelling-to-the-next-level-closeness/piece",
+      "to": "person:nico-gendron",
+      "rel": "authored-by"
+    },
+    {
+      "from": "we-move-past-the-attention-economy/piece",
+      "to": "media-companies-move-past-storytelling-to-the-next-level-closeness/piece",
+      "rel": "supports",
+      "note": "Both expect durable audience relationships to matter more than attention or reach."
+    },
+    {
+      "from": "person:ax-mina",
+      "to": "person:nico-gendron",
+      "rel": "supports",
+      "note": "Both expect durable audience relationships to matter more than attention or reach."
     }
   ]
 }

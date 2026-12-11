@@ -96,12 +96,6 @@
       "summary": "Audience attention to news will keep falling."
     },
     {
-      "id": "evidence-1",
-      "label": "no figure given",
-      "kind": "evidence",
-      "summary": "Declining attention to news among Americans. Source: Pew Research Center, as cited by Benjamin Toff."
-    },
-    {
       "id": "recommendation-1",
       "label": "Make the human labour behind reporting visible",
       "kind": "recommendation",
@@ -241,16 +235,6 @@
       "from": "claim",
       "to": "prediction-4",
       "rel": "supports"
-    },
-    {
-      "from": "evidence-1",
-      "to": "claim",
-      "rel": "supports"
-    },
-    {
-      "from": "evidence-1",
-      "to": "org-pew-research-center",
-      "rel": "cites"
     },
     {
       "from": "piece",

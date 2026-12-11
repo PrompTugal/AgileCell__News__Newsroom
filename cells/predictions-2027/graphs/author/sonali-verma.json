@@ -172,6 +172,18 @@
       "label": "Treat underlying knowledge and unpublished material as core value, including making it…",
       "kind": "recommendation",
       "summary": "Treat underlying knowledge and unpublished material as core value, including making it accessible to readers' own AI agents."
+    },
+    {
+      "id": "own-the-immaculate-bit/piece",
+      "label": "Own the immaculate bit",
+      "kind": "piece",
+      "summary": "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. He predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs. Quote: \"Nobody else makes immaculate bits at our scale.\""
+    },
+    {
+      "id": "person:matt-karolian",
+      "label": "Matt Karolian",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -379,6 +391,23 @@
       "from": "news-organizations-will-finally-understand-the-value-of-what-they-produce/recommendation-5",
       "to": "news-organizations-will-finally-understand-the-value-of-what-they-produce/claim",
       "rel": "answers"
+    },
+    {
+      "from": "own-the-immaculate-bit/piece",
+      "to": "person:matt-karolian",
+      "rel": "authored-by"
+    },
+    {
+      "from": "news-organizations-will-finally-understand-the-value-of-what-they-produce/piece",
+      "to": "own-the-immaculate-bit/piece",
+      "rel": "supports",
+      "note": "Both treat the underlying knowledge behind published articles as core value news organisations should recognise and use."
+    },
+    {
+      "from": "person:sonali-verma",
+      "to": "person:matt-karolian",
+      "rel": "supports",
+      "note": "Both treat the underlying knowledge behind published articles as core value news organisations should recognise and use."
     }
   ]
 }

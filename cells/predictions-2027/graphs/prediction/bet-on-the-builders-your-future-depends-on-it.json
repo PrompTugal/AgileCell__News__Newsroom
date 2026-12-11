@@ -90,12 +90,6 @@
       "summary": "Newsrooms will need to move away from herding towards bolder ideas."
     },
     {
-      "id": "evidence-1",
-      "label": "no figure given",
-      "kind": "evidence",
-      "summary": "Reasons people do not use chatbots. Source: Pew Research Center, as cited by Ryan Restivo."
-    },
-    {
       "id": "recommendation-1",
       "label": "Leaders should support staff with distinctive ideas and give them room to build",
       "kind": "recommendation",
@@ -214,16 +208,6 @@
       "from": "claim",
       "to": "prediction-2",
       "rel": "supports"
-    },
-    {
-      "from": "evidence-1",
-      "to": "claim",
-      "rel": "supports"
-    },
-    {
-      "from": "evidence-1",
-      "to": "org-pew-research-center",
-      "rel": "cites"
     },
     {
       "from": "piece",

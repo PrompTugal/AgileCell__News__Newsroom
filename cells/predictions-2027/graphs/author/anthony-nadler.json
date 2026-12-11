@@ -121,9 +121,33 @@
     },
     {
       "id": "partisan-media-will-compete-to-narrate-american-discontent/evidence-2",
-      "label": "nearly in half",
+      "label": "almost in half",
       "kind": "evidence",
       "summary": "Reduction in rural voters' rightward skew between 2024 and 2026. Source: The Guardian, as cited by Anthony Nadler."
+    },
+    {
+      "id": "establishment-media-will-court-the-right/piece",
+      "label": "Establishment media will court the right",
+      "kind": "piece",
+      "summary": "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, he wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed. Quote: \"Much distrust of media is downstream of partisanship\""
+    },
+    {
+      "id": "person:jesse-holcomb",
+      "label": "Jesse Holcomb",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "validation-culture-gets-worse/piece",
+      "label": "Validation culture gets worse",
+      "kind": "piece",
+      "summary": "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. He predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans. Quote: \"Anyone with an IP address these days can claim to be a journalist.\""
+    },
+    {
+      "id": "person:jon-ralston",
+      "label": "Jon Ralston",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -276,6 +300,40 @@
       "from": "partisan-media-will-compete-to-narrate-american-discontent/evidence-2",
       "to": "partisan-media-will-compete-to-narrate-american-discontent/org-guardian",
       "rel": "cites"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/piece",
+      "to": "person:jesse-holcomb",
+      "rel": "authored-by"
+    },
+    {
+      "from": "partisan-media-will-compete-to-narrate-american-discontent/piece",
+      "to": "establishment-media-will-court-the-right/piece",
+      "rel": "supports",
+      "note": "Both treat partisanship and forces outside newsrooms as the drivers of low trust."
+    },
+    {
+      "from": "person:anthony-nadler",
+      "to": "person:jesse-holcomb",
+      "rel": "supports",
+      "note": "Both treat partisanship and forces outside newsrooms as the drivers of low trust."
+    },
+    {
+      "from": "validation-culture-gets-worse/piece",
+      "to": "person:jon-ralston",
+      "rel": "authored-by"
+    },
+    {
+      "from": "validation-culture-gets-worse/piece",
+      "to": "partisan-media-will-compete-to-narrate-american-discontent/piece",
+      "rel": "supports",
+      "note": "Both expect partisan voices and confirmation-seeking audiences to shape the information space in 2027."
+    },
+    {
+      "from": "person:jon-ralston",
+      "to": "person:anthony-nadler",
+      "rel": "supports",
+      "note": "Both expect partisan voices and confirmation-seeking audiences to shape the information space in 2027."
     }
   ]
 }

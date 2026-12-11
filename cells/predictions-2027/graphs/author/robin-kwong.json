@@ -142,6 +142,18 @@
       "label": "Design agents to help people, not replace them",
       "kind": "recommendation",
       "summary": "Design agents to help people, not replace them."
+    },
+    {
+      "id": "another-ai-future-is-possible/piece",
+      "label": "Another AI future is possible",
+      "kind": "piece",
+      "summary": "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it. Quote: \"The real crisis is the power asymmetry with AI companies.\""
+    },
+    {
+      "id": "person:scott-klein",
+      "label": "Scott Klein",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -329,6 +341,23 @@
       "from": "newsroom-ai-agents-should-help-people-talk-about-the-news/recommendation-6",
       "to": "newsroom-ai-agents-should-help-people-talk-about-the-news/claim",
       "rel": "answers"
+    },
+    {
+      "from": "another-ai-future-is-possible/piece",
+      "to": "person:scott-klein",
+      "rel": "authored-by"
+    },
+    {
+      "from": "newsroom-ai-agents-should-help-people-talk-about-the-news/piece",
+      "to": "another-ai-future-is-possible/piece",
+      "rel": "contradicts",
+      "note": "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push."
+    },
+    {
+      "from": "person:robin-kwong",
+      "to": "person:scott-klein",
+      "rel": "contradicts",
+      "note": "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push."
     }
   ]
 }

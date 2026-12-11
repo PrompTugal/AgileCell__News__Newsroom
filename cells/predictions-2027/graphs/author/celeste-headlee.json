@@ -118,6 +118,30 @@
       "label": "Build small, hyper-local teams whose journalists use social media naturally (implied)",
       "kind": "recommendation",
       "summary": "Build small, hyper-local teams whose journalists use social media naturally (implied)."
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "label": "We can't keep trying to reach audiences where they are",
+      "kind": "piece",
+      "summary": "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come. Quote: \"And if we build it, the audience will come.\""
+    },
+    {
+      "id": "person:simon-allison",
+      "label": "Simon Allison",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "establishment-media-will-court-the-right/piece",
+      "label": "Establishment media will court the right",
+      "kind": "piece",
+      "summary": "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, he wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed. Quote: \"Much distrust of media is downstream of partisanship\""
+    },
+    {
+      "id": "person:jesse-holcomb",
+      "label": "Jesse Holcomb",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -265,6 +289,40 @@
       "from": "mistrust-of-national-outlets-will-grow/recommendation-1",
       "to": "mistrust-of-national-outlets-will-grow/claim",
       "rel": "answers"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "person:simon-allison",
+      "rel": "authored-by"
+    },
+    {
+      "from": "mistrust-of-national-outlets-will-grow/piece",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "rel": "contradicts",
+      "note": "Headlee expects local outlets that post natively on social platforms to be well placed; Allison argues against building strategy around third-party platforms."
+    },
+    {
+      "from": "person:celeste-headlee",
+      "to": "person:simon-allison",
+      "rel": "contradicts",
+      "note": "Headlee expects local outlets that post natively on social platforms to be well placed; Allison argues against building strategy around third-party platforms."
+    },
+    {
+      "from": "establishment-media-will-court-the-right/piece",
+      "to": "person:jesse-holcomb",
+      "rel": "authored-by"
+    },
+    {
+      "from": "mistrust-of-national-outlets-will-grow/piece",
+      "to": "establishment-media-will-court-the-right/piece",
+      "rel": "extends",
+      "note": "Headlee adds a widening gap between trusted local outlets and distrusted national ones to Holcomb's account of trust."
+    },
+    {
+      "from": "person:celeste-headlee",
+      "to": "person:jesse-holcomb",
+      "rel": "extends",
+      "note": "Headlee adds a widening gap between trusted local outlets and distrusted national ones to Holcomb's account of trust."
     }
   ]
 }

@@ -25,9 +25,9 @@
     },
     {
       "id": "public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/claim-1",
-      "label": "The majority of INN members have worked with public media, even though few are public…",
+      "label": "A majority of INN members have worked with public media, even though few are public media…",
       "kind": "claim",
-      "summary": "The majority of INN members have worked with public media, even though few are public media outlets themselves."
+      "summary": "A majority of INN members have worked with public media, even though few are public media outlets themselves."
     },
     {
       "id": "public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/claim-2",
@@ -166,6 +166,18 @@
       "label": "Partner as equals rather than as junior collaborators",
       "kind": "recommendation",
       "summary": "Partner as equals rather than as junior collaborators."
+    },
+    {
+      "id": "independence-needs-a-new-definition/piece",
+      "label": "Independence needs a new definition",
+      "kind": "piece",
+      "summary": "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""
+    },
+    {
+      "id": "person:kerri-hoffman",
+      "label": "Kerri Hoffman",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -358,6 +370,23 @@
       "from": "public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/recommendation-4",
       "to": "public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/claim",
       "rel": "answers"
+    },
+    {
+      "from": "independence-needs-a-new-definition/piece",
+      "to": "person:kerri-hoffman",
+      "rel": "authored-by"
+    },
+    {
+      "from": "public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/piece",
+      "to": "independence-needs-a-new-definition/piece",
+      "rel": "supports",
+      "note": "Both expect mergers, shared services, joint fundraising and partnership across nonprofit and public media."
+    },
+    {
+      "from": "person:karen-rundlet",
+      "to": "person:kerri-hoffman",
+      "rel": "supports",
+      "note": "Both expect mergers, shared services, joint fundraising and partnership across nonprofit and public media."
     }
   ]
 }

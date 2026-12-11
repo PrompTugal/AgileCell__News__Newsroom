@@ -148,6 +148,30 @@
       "label": "Use print, zines, wheatpastes and volunteering to move information back into communities",
       "kind": "recommendation",
       "summary": "Use print, zines, wheatpastes and volunteering to move information back into communities."
+    },
+    {
+      "id": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
+      "label": "Newsrooms will go offline to AI-proof their audience strategy",
+      "kind": "piece",
+      "summary": "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. She surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix. Quote: \"Sometimes, all it takes is an experiment.\""
+    },
+    {
+      "id": "person:rachel-glickhouse",
+      "label": "Rachel Glickhouse",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/piece",
+      "label": "Journalism remains bad at self-promotion",
+      "kind": "piece",
+      "summary": "Pierre-Pierre argues journalism has never made a convincing case for its own value, having assumed it was self-evident while advertising paid the bills. With advertising gone to platforms and philanthropy unreliable, local outlets must drop clinical distance and treat communities as partners who understand and support the work. Quote: \"That luxury no longer exists.\""
+    },
+    {
+      "id": "person:garry-pierre-pierre",
+      "label": "Garry Pierre-Pierre",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -320,6 +344,40 @@
       "from": "audience-development-starts-to-get-interesting/recommendation-4",
       "to": "audience-development-starts-to-get-interesting/claim",
       "rel": "answers"
+    },
+    {
+      "from": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
+      "to": "person:rachel-glickhouse",
+      "rel": "authored-by"
+    },
+    {
+      "from": "audience-development-starts-to-get-interesting/piece",
+      "to": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
+      "rel": "extends",
+      "note": "Dooling adds print, zines, wheatpastes and volunteering to Glickhouse's list of ways to reach people off the web."
+    },
+    {
+      "from": "person:annemarie-dooling",
+      "to": "person:rachel-glickhouse",
+      "rel": "extends",
+      "note": "Dooling adds print, zines, wheatpastes and volunteering to Glickhouse's list of ways to reach people off the web."
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/piece",
+      "to": "person:garry-pierre-pierre",
+      "rel": "authored-by"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/piece",
+      "to": "audience-development-starts-to-get-interesting/piece",
+      "rel": "supports",
+      "note": "Both ask newsrooms to treat communities as partners rather than metrics or sources."
+    },
+    {
+      "from": "person:garry-pierre-pierre",
+      "to": "person:annemarie-dooling",
+      "rel": "supports",
+      "note": "Both ask newsrooms to treat communities as partners rather than metrics or sources."
     }
   ]
 }

@@ -2,41 +2,24 @@
 
 Records 103, extracts 103 (commit 28892c9f32f), listed on the collection page 103. Checked against the lead's extracts and digest only; no page was fetched, so every quote stays 'as extracted' until someone reads the page.
 
-Issues: high 7, medium 41, low 150, info 103. Records with no issues: 0.
+Issues: high 0, medium 27, low 136, info 119. Records with no issues: 0.
 
 | Check | high | medium | low | info |
 |---|---|---|---|---|
-| digest | 1 | 0 | 13 | 0 |
-| fidelity | 6 | 8 | 0 | 0 |
-| numbers | 0 | 22 | 27 | 0 |
+| digest | 0 | 1 | 13 | 0 |
+| fidelity | 0 | 0 | 0 | 16 |
+| numbers | 0 | 14 | 13 | 0 |
 | people | 0 | 8 | 35 | 103 |
-| style | 0 | 3 | 75 | 0 |
+| style | 0 | 4 | 75 | 0 |
 
 ## High and medium issues
 
 **a-critical-year-for-keeping-the-opposition-honest**
-- high, numbers[0].value: style rewrite changed a figure as written on the page ('almost nine of the last 12 years' -> 'nearly nine of the last 12 years')
-
-**ai-will-make-the-best-journalists-even-more-essential**
-- high, predictions[0]: style rewrite broke the sentence (doubled word) ('The most forward-looking newsrooms will use AI across every part of the job next year.' -> 'The the majority of forward-looking newsrooms will use AI across every part of the job next year.')
-
-**another-year-of-pretending-newsrooms-never-promised-to-diversify**
-- medium, numbers[1].measures: banned word 'largest'
-
-**behold-a-new-cottage-industry-of-journalism-entrepreneurs**
-- medium, numbers[0]: figure '$96,000' is hypothetical but illustrative is not set
-
-**civic-media-becomes-a-field-of-its-own**
-- high, numbers[3].value: style rewrite changed a figure as written on the page ('about one-third active; six in ten mostly watch or have checked out' -> 'about one-third active; six in ten largely watch or have checked out')
+- medium, claims[0]: banned word 'almost'
 
 **cooperation-is-the-new-competition**
-- medium, thesis: generic 'most' -> 'the majority of' rewrite; check meaning and grammar ('Borchardt argues that political, technological and capability pressures are making it unworkable for most media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish.' -> 'Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish.')
 - medium, numbers[2]: figure '25-year low' cites 'Reporters Without Borders' with no link from the page; confirm the page names it
 - medium, author.role_as_stated: bio is 21 words; keep name, role, organisation
-
-**creator-collaborations-will-price-out-most-of-news-media**
-- high, headline: style rewrite broke the sentence (doubled word) ('Creator collaborations will price out most of news media' -> 'Creator collaborations will price out the majority of of news media')
-- medium, thesis: generic 'most' -> 'the majority of' rewrite; check meaning and grammar ('Smith Galer argues that newsrooms which held back from working with creators missed the moment when top talent was affordable, as leading creators have since professionalised and scaled. In 2027 most newsrooms will only afford small deals with smaller creators, while deeper partnerships like co-owned IP will be out of reach, and even smaller creators may decline if they can earn similar sums independently.' -> 'Smith Galer argues that newsrooms which held back from working with creators missed the moment when top talent was affordable, as leading creators have since professionalised and scaled. In 2027 the majority of newsrooms will only afford small deals with smaller creators, while deeper partnerships like co-owned IP will be out of reach, and even smaller creators may decline if they can earn similar sums independently.')
 
 **creators-will-write-their-own-rules**
 - medium, author.role_as_stated: bio is 21 words; keep name, role, organisation
@@ -44,48 +27,19 @@ Issues: high 7, medium 41, low 150, info 103. Records with no issues: 0.
 **dear-google-can-we-talk**
 - medium, claims[0]: '20' has no evidence entry in numbers
 
-**journalism-exits-the-safe-zone**
-- high, numbers[0].value: style rewrite changed a figure as written on the page ('almost six decades' -> 'nearly six decades')
-
 **local-news-funding-builds-learning-in**
 - medium, author.role_as_stated: bio is 23 words; keep name, role, organisation
 
 **local-will-really-mean-local**
-- medium, claims[0]: generic 'most' -> 'the majority of' rewrite; check meaning and grammar ('Outlets claiming statewide reach often focus on capital-city crime and legislative coverage disconnected from most residents.' -> 'Outlets claiming statewide reach often focus on capital-city crime and legislative coverage disconnected from the majority of residents.')
 - medium, thesis: '24' has no evidence entry in numbers
-
-**make-another-bet-on-visual-journalism**
-- medium, numbers[0]: figure 'for the first time' cites 'Reuters Institute Digital News Report 2026' with no link from the page; confirm the page names it
-
-**mistrust-of-national-outlets-will-grow**
-- medium, claims[4]: '51' has no evidence entry in numbers
-
-**my-inbox-will-be-lousy-with-ai-products-i-dont-want**
-- medium, thesis: generic 'most' -> 'the majority of' rewrite; check meaning and grammar ('Mader argues that most AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do.' -> 'Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do.')
-
-**news-orgs-steer-ai-development-away-from-big-techs-capture**
-- medium, numbers[0]: figure '40 (in linked article address)' cites 'TechPolicy.press' with no link from the page; confirm the page names it
-- medium, numbers[0]: figure '40 (in linked article address)' is not stated in the piece (only in a link address); drop or re-check
 
 **newsroom-ai-agents-should-help-people-talk-about-the-news**
 - medium, author.role_as_stated: bio is 25 words; keep name, role, organisation
-
-**newsrooms-bad-romance-with-prediction-markets**
-- medium, claims[5]: generic 'most' -> 'the majority of' rewrite; check meaning and grammar ('Treating market odds as public opinion is a logical error because most people do not trade.' -> 'Treating market odds as public opinion is a logical error because the majority of people do not trade.')
-
-**partisan-media-will-compete-to-narrate-american-discontent**
-- high, numbers[1].value: style rewrite changed a figure as written on the page ('almost in half' -> 'nearly in half')
-
-**publishers-unbundle-their-newsletters**
-- medium, predictions[1]: generic 'most' -> 'the majority of' rewrite; check meaning and grammar ('Some newsletter buyers will upgrade to full subscriptions but most will stay with the partial product.' -> 'Some newsletter buyers will upgrade to full subscriptions but the majority of will stay with the partial product.')
 
 **publishers-will-start-seeing-bots-as-customers**
 - medium, numbers[0]: figure '8% vs 15%' cites 'Pew study' with no link from the page; confirm the page names it
 - medium, numbers[1]: figure 'one AI bot visit per 31 human visits' cites 'TollBit' with no link from the page; confirm the page names it
 - medium, numbers[2]: figure 'one in 200' cites 'TollBit' with no link from the page; confirm the page names it
-
-**something-wild-needs-to-happen**
-- medium, claims[5]: '19' has no evidence entry in numbers
 
 **subscriptions-stop-being-about-access**
 - medium, numbers[0]: figure 'more than 270' cites 'Audiencers review' with no link from the page; confirm the page names it
@@ -94,9 +48,6 @@ Issues: high 7, medium 41, low 150, info 103. Records with no issues: 0.
 **the-future-of-data-visualization-is-hand-drawn**
 - medium, numbers[0]: figure '99 out of 100' cites 'unnamed recent peer-reviewed study' with no link from the page; confirm the page names it
 - medium, author.role_as_stated: bio is 22 words; keep name, role, organisation
-
-**the-next-j-school-class-already-has-millions-of-followers**
-- medium, numbers[0]: figure 'no figure given' cites 'Reuters Institute Digital News Report 2026' with no link from the page; confirm the page names it
 
 **the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it**
 - medium, author.role_as_stated: bio is 23 words; keep name, role, organisation
@@ -107,11 +58,7 @@ Issues: high 7, medium 41, low 150, info 103. Records with no issues: 0.
 **the-year-we-learn-to-stop-worrying-and-love-audience-capture**
 - medium, author.role_as_stated: bio is 24 words; keep name, role, organisation
 
-**we-move-past-the-attention-economy**
-- medium, numbers[0]: figure 'no figure given' cites 'Chartbeat (Renaldo Smith)' with no link from the page; confirm the page names it
-
 **were-going-to-tackle-the-proximity-paradox**
-- medium, predictions[0]: generic 'most' -> 'the majority of' rewrite; check meaning and grammar ('The nonprofit model will win out for local news in most places, partly because outlets keep their work free (general belief, not dated).' -> 'The nonprofit model will win out for local news in the majority of places, partly because outlets keep their work free (general belief, not dated).')
 - medium, numbers[0]: figure '832' cites 'Cityside and Civic Information Needs Census survey' with no link from the page; confirm the page names it
 - medium, numbers[1]: figure '96%' cites 'Cityside and Civic Information Needs Census survey' with no link from the page; confirm the page names it
 - medium, numbers[2]: figure 'about one-fifth' cites 'Cityside and Civic Information Needs Census survey' with no link from the page; confirm the page names it
@@ -121,13 +68,13 @@ Issues: high 7, medium 41, low 150, info 103. Records with no issues: 0.
 - medium, numbers[5].measures: banned word 'largest'
 
 **without-investment-the-spanish-language-gap-will-widen**
-- medium, numbers[1].measures: style rewrite changed a survey category or measure; check meaning ('recent Latino immigrants who mostly get news in Spanish' -> 'recent Latino immigrants who largely get news in Spanish')
+- medium, numbers[1].measures: banned word 'mostly'
 
 ## Digest against extracts
 
 Figures, sources and quotes in the lead's digest that do not match the extract. Each is a lead to re-check on the page.
 
-- high, newsroom-ai-agents-should-help-people-talk-about-the-news (digest line 21), figure: digest figure '65' is not in the extract at all
+- medium, the-year-that-local-news-becomes-an-investable-asset (digest line 62), source: digest ties '400' to Indiegraf ('Indiegraf 400+ orgs, $5M PRI'); extract source: 'over 400' <- author, unsourced
 - low, publishers-will-start-seeing-bots-as-customers (digest line 9), quote: digest quotes "you can't take AI visibility to the bank and cash it"; extract quote is "AI isn’t a threat. It’s simply how people consume information today."; the digest's words are not in the extract
 - low, news-organizations-will-finally-understand-the-value-of-what-they-produce (digest line 16), quote: digest quotes "News doesn't have a finance problem, it has a focus problem."; extract quote is "2027 will bring more examples like this and help us build sustainable news businesses."; the digest's words are not in the extract
 - low, reality-bites (digest line 20), name: digest spells 'Ole Reissmann', extract 'Ole Reißmann' (diacritics)
@@ -224,12 +171,6 @@ Digest figures that agree with an extract: 43.
 
 Applied by tools/import_extracts.py from corpus/style-overrides.json. Skim for changed meaning.
 
-- a-critical-year-for-keeping-the-opposition-honest, claims[0]:  
-  before: Trump has dominated politics for almost nine of the last 12 years and that era is starting to close.  
-  after: Trump has dominated politics for nearly nine of the last 12 years and that era is starting to close.
-- a-critical-year-for-keeping-the-opposition-honest, numbers[0].value:  
-  before: almost nine of the last 12 years  
-  after: nearly nine of the last 12 years
 - ai-detectors-become-must-have-software-for-anyone-working-in-journalism, claims[1]:  
   before: Pangram is the best available detector, though controversial and imperfect.  
   after: Pangram leads the available detectors, though controversial and imperfect.
@@ -241,7 +182,7 @@ Applied by tools/import_extracts.py from corpus/style-overrides.json. Skim for c
   after: The Times built AI search tools for the DOJ's Epstein release, and its main tool was a chatbot rather than a search engine.
 - ai-will-make-the-best-journalists-even-more-essential, predictions[0]:  
   before: The most forward-looking newsrooms will use AI across every part of the job next year.  
-  after: The the majority of forward-looking newsrooms will use AI across every part of the job next year.
+  after: Forward-looking newsrooms will use AI across every part of the job next year.
 - ai-will-make-the-best-journalists-even-more-essential, predictions[1]:  
   before: The best journalists will concentrate on information that is not publicly accessible.  
   after: Top journalists will concentrate on information that is not publicly accessible.
@@ -257,15 +198,9 @@ Applied by tools/import_extracts.py from corpus/style-overrides.json. Skim for c
 - bet-on-the-builders-your-future-depends-on-it, claims[3]:  
   before: Many organisational structures are too rigid, and herding turns best practices into mere shared practices.  
   after: Many organisational structures are too rigid, and herding turns good practice into mere shared practices.
-- civic-media-becomes-a-field-of-its-own, numbers[3].value:  
-  before: about one-third active; six in ten mostly watch or have checked out  
-  after: about one-third active; six in ten largely watch or have checked out
 - cooperation-is-the-new-competition, thesis:  
   before: Borchardt argues that political, technological and capability pressures are making it unworkable for most media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish.  
   after: Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish.
-- creator-collaborations-will-price-out-most-of-news-media, headline:  
-  before: Creator collaborations will price out most of news media  
-  after: Creator collaborations will price out the majority of of news media
 - creator-collaborations-will-price-out-most-of-news-media, thesis:  
   before: Smith Galer argues that newsrooms which held back from working with creators missed the moment when top talent was affordable, as leading creators have since professionalised and scaled. In 2027 most newsrooms will only afford small deals with smaller creators, while deeper partnerships like co-owned IP will be out of reach, and even smaller creators may decline if they can earn similar sums independently.  
   after: Smith Galer argues that newsrooms which held back from working with creators missed the moment when top talent was affordable, as leading creators have since professionalised and scaled. In 2027 the majority of newsrooms will only afford small deals with smaller creators, while deeper partnerships like co-owned IP will be out of reach, and even smaller creators may decline if they can earn similar sums independently.
@@ -281,9 +216,6 @@ Applied by tools/import_extracts.py from corpus/style-overrides.json. Skim for c
 - journalism-exits-the-safe-zone, predictions[1]:  
   before: Most news organisations will pursue collective action and collaboration in the coming year.  
   after: The majority of news organisations will pursue collective action and collaboration in the coming year.
-- journalism-exits-the-safe-zone, numbers[0].value:  
-  before: almost six decades  
-  after: nearly six decades
 - journalism-will-confront-its-crisis-of-imagination, claims[2]:  
   before: Negative effect on mood is the most common reason for avoiding news, and many avoiders feel they can do nothing with it.  
   after: Negative effect on mood is the leading reason for avoiding news, and many avoiders feel they can do nothing with it.
@@ -329,12 +261,9 @@ Applied by tools/import_extracts.py from corpus/style-overrides.json. Skim for c
 - newsrooms-will-choose-open-ai-models-that-do-less, claims[1]:  
   before: Using oversized models for simple tasks wastes money; smaller models can be far cheaper.  
   after: Using oversized models for straightforward tasks wastes money; smaller models can be far cheaper.
-- partisan-media-will-compete-to-narrate-american-discontent, numbers[1].value:  
-  before: almost in half  
-  after: nearly in half
 - public-media-and-nonprofit-news-outlets-will-increase-their-partnerships, claims[0]:  
   before: Most INN members have worked with public media, even though few are public media outlets themselves.  
-  after: The majority of INN members have worked with public media, even though few are public media outlets themselves.
+  after: A majority of INN members have worked with public media, even though few are public media outlets themselves.
 - publishers-unbundle-their-newsletters, claims[2]:  
   before: Email is the best way to find and talk to audience segments.  
   after: Email is a strong way to find and talk to audience segments.
@@ -343,7 +272,7 @@ Applied by tools/import_extracts.py from corpus/style-overrides.json. Skim for c
   after: Unbundle your top writers or coverage areas.
 - publishers-unbundle-their-newsletters, predictions[1]:  
   before: Some newsletter buyers will upgrade to full subscriptions but most will stay with the partial product.  
-  after: Some newsletter buyers will upgrade to full subscriptions but the majority of will stay with the partial product.
+  after: Some newsletter buyers will upgrade to full subscriptions but the majority will stay with the partial product.
 - reality-bites, predictions[2]:  
   before: These outputs will not need to be perfect, only more useful than visiting a news site.  
   after: These outputs will not need to be flawless, only more useful than visiting a news site.
@@ -392,9 +321,6 @@ Applied by tools/import_extracts.py from corpus/style-overrides.json. Skim for c
 - were-going-to-tackle-the-proximity-paradox, predictions[0]:  
   before: The nonprofit model will win out for local news in most places, partly because outlets keep their work free (general belief, not dated).  
   after: The nonprofit model will win out for local news in the majority of places, partly because outlets keep their work free (general belief, not dated).
-- without-investment-the-spanish-language-gap-will-widen, numbers[1].measures:  
-  before: recent Latino immigrants who mostly get news in Spanish  
-  after: recent Latino immigrants who largely get news in Spanish
 - young-reporters-will-find-their-sources-outside-the-journalism-bubble, claims[3]:  
   before: Journalism conferences mostly connect journalists with each other, whereas issue conferences put reporters in rooms with sources.  
   after: Journalism conferences largely connect journalists with each other, whereas issue conferences put reporters in rooms with sources.

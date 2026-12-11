@@ -1,4 +1,5 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#evidence-1> a pred:Evidence ;
@@ -13,32 +14,6 @@
     pred:kind "evidence" ;
     pred:summary "Years Farm Radio Forum operated. Source: The Canadian Encyclopedia, as cited by Robin Kwong."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim> .
-
-<https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#piece> a pred:Piece ;
-    rdfs:label "Newsroom AI agents should help people talk about the news"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/robin-kwong> ;
-    pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim>,
-        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim-1>,
-        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim-2>,
-        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim-3>,
-        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim-4>,
-        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim-5>,
-        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#prediction-3>,
-        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#recommendation-2>,
-        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#recommendation-3>,
-        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#recommendation-4>,
-        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#recommendation-5>,
-        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#recommendation-6> ;
-    pred:summary "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. He predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre. Quote: \"We create products for news to be consumed, rather than socialized and passed on.\""@en .
-
-<https://promptugal.news/id/pred/person/robin-kwong> a pred:Person ;
-    rdfs:label "Robin Kwong"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim-1> a pred:Claim ;
     rdfs:label "News is traditionally discussed socially, but products are designed for individual…"@en ;
@@ -85,6 +60,28 @@
     pred:kind "organisation" ;
     pred:summary "Where users commonly ask Grok whether posts are true."@en .
 
+<https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#piece> a pred:Piece ;
+    rdfs:label "Newsroom AI agents should help people talk about the news"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/robin-kwong> ;
+    pred:contradicts <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim>,
+        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim-1>,
+        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim-2>,
+        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim-3>,
+        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim-4>,
+        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim-5>,
+        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#recommendation-4>,
+        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#recommendation-5>,
+        <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#recommendation-6> ;
+    pred:summary "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. He predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre. Quote: \"We create products for news to be consumed, rather than socialized and passed on.\""@en .
+
 <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Write interaction standards for agent behaviour alongside editorial standards"@en ;
     pred:answers <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim> ;
@@ -121,6 +118,18 @@
     pred:kind "recommendation" ;
     pred:summary "Design agents to help people, not replace them."@en .
 
+<https://promptugal.news/id/pred/person/robin-kwong> a pred:Person ;
+    rdfs:label "Robin Kwong"@en ;
+    pred:contradicts <https://promptugal.news/id/pred/person/scott-klein> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> a pred:Piece ;
+    rdfs:label "Another AI future is possible"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/scott-klein> ;
+    pred:kind "piece" ;
+    pred:summary "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it. Quote: \"The real crisis is the power asymmetry with AI companies.\""@en .
+
 <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#org-farm-radio-forum> a pred:Organisation ;
     rdfs:label "Farm Radio Forum"@en ;
     pred:kind "organisation" ;
@@ -141,6 +150,11 @@
     pred:kind "prediction" ;
     pred:summary "Big-tech and startup personal agents will join group chats for sense-making."@en .
 
+<https://promptugal.news/id/pred/person/scott-klein> a pred:Person ;
+    rdfs:label "Scott Klein"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
 <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#claim> a pred:Claim ;
     rdfs:label "Kwong argues that news has always been socialised in groups, yet news products are built…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#org-contemporary-narratives-lab>,
@@ -152,4 +166,16 @@
     pred:supports <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#prediction-1>,
         <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#prediction-2>,
         <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#prediction-3> .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/scott-klein> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://promptugal.news/id/pred/person/robin-kwong> ;
+    pred:note "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#piece> ;
+    pred:note "Kwong expects newsrooms to deploy AI agents in their community channels in 2027; Klein expects the agent-based local news future not to arrive by 2027 without a push."@en .
 

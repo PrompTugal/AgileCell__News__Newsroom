@@ -190,6 +190,30 @@
       "label": "Adopt structured news approaches for AI assistants",
       "kind": "recommendation",
       "summary": "Adopt structured news approaches for AI assistants."
+    },
+    {
+      "id": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "label": "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it",
+      "kind": "piece",
+      "summary": "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI. Quote: \"The real battle is not to keep the AI tech out of newsrooms.\""
+    },
+    {
+      "id": "person:charlie-beckett",
+      "label": "Charlie Beckett",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "independence-needs-a-new-definition/piece",
+      "label": "Independence needs a new definition",
+      "kind": "piece",
+      "summary": "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""
+    },
+    {
+      "id": "person:kerri-hoffman",
+      "label": "Kerri Hoffman",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -407,6 +431,40 @@
       "from": "ai-isnt-just-a-tool-its-a-team-sport/recommendation-5",
       "to": "ai-isnt-just-a-tool-its-a-team-sport/claim",
       "rel": "answers"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "to": "person:charlie-beckett",
+      "rel": "authored-by"
+    },
+    {
+      "from": "ai-isnt-just-a-tool-its-a-team-sport/piece",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "rel": "supports",
+      "note": "Nguyen's case for shared AI experimentation spaces agrees with Beckett's call to use AI to strengthen human reporting."
+    },
+    {
+      "from": "person:duy-nguyen",
+      "to": "person:charlie-beckett",
+      "rel": "supports",
+      "note": "Nguyen's case for shared AI experimentation spaces agrees with Beckett's call to use AI to strengthen human reporting."
+    },
+    {
+      "from": "independence-needs-a-new-definition/piece",
+      "to": "person:kerri-hoffman",
+      "rel": "authored-by"
+    },
+    {
+      "from": "ai-isnt-just-a-tool-its-a-team-sport/piece",
+      "to": "independence-needs-a-new-definition/piece",
+      "rel": "supports",
+      "note": "Both call for radical collaboration in 2027."
+    },
+    {
+      "from": "person:duy-nguyen",
+      "to": "person:kerri-hoffman",
+      "rel": "supports",
+      "note": "Both call for radical collaboration in 2027."
     }
   ]
 }

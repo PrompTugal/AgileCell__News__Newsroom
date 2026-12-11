@@ -1,4 +1,5 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#evidence-1> a pred:Evidence ;
@@ -21,28 +22,12 @@
     pred:summary "Bot-to-human visit ratio at start of 2025. Source: TollBit, as cited by Pete Pachal."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim> .
 
-<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> a pred:Piece ;
-    rdfs:label "Publishers will start seeing bots as customers"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/pete-pachal> ;
+<https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> a pred:Piece ;
+    rdfs:label "Another AI future is possible"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/scott-klein> ;
+    pred:extends <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
     pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim>,
-        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim-1>,
-        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim-2>,
-        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim-3>,
-        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim-4>,
-        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim-5>,
-        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim-6>,
-        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#recommendation-2>,
-        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#recommendation-3> ;
-    pred:summary "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms. Quote: \"AI isn’t a threat. It’s simply how people consume information today.\""@en .
-
-<https://promptugal.news/id/pred/person/pete-pachal> a pred:Person ;
-    rdfs:label "Pete Pachal"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it. Quote: \"The real crisis is the power asymmetry with AI companies.\""@en .
 
 <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim-1> a pred:Claim ;
     rdfs:label "Bots read and summarise content while skipping ads and often paywalls, so people stop…"@en ;
@@ -128,6 +113,25 @@
     pred:kind "recommendation" ;
     pred:summary "Block bots now where needed while negotiating with them as payment systems mature."@en .
 
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#piece> a pred:Piece ;
+    rdfs:label "Stronger together with a people-first internet"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/bernadette-meehan> ;
+    pred:contradicts <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
+    pred:kind "piece" ;
+    pred:summary "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. She predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one. Quote: \"The promise of artificial intelligence should be to make human-produced knowledge more valuable, not less.\""@en .
+
+<https://promptugal.news/id/pred/person/bernadette-meehan> a pred:Person ;
+    rdfs:label "Bernadette Meehan"@en ;
+    pred:contradicts <https://promptugal.news/id/pred/person/pete-pachal> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/scott-klein> a pred:Person ;
+    rdfs:label "Scott Klein"@en ;
+    pred:extends <https://promptugal.news/id/pred/person/pete-pachal> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
 <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#prediction-1> a pred:Prediction ;
     rdfs:label "In 2027 publishers will start treating AI bots as customers rather than threats"@en ;
     pred:kind "prediction" ;
@@ -138,10 +142,59 @@
     pred:kind "prediction" ;
     pred:summary "AI companies will increasingly pay for strong content and brands."@en .
 
+<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> a pred:Piece ;
+    rdfs:label "Social media is in the media business, so why isn't the media in the social media business?"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/danielle-c-belton> ;
+    pred:kind "piece" ;
+    pred:summary "News organisations surrendered distribution to platforms that later turned against them, while AI search answers now drain traffic. Belton argues publishers should stop waiting for platforms or government and jointly build a link-friendly, news-centred social network run by an independent nonprofit, giving the industry back control over how audiences find its work. Quote: \"No one is coming to save us.\""@en .
+
+<https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> a pred:Piece ;
+    rdfs:label "Subscriptions in a world of agents"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/m-scott-havens> ;
+    pred:kind "piece" ;
+    pred:summary "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""@en .
+
+<https://promptugal.news/id/pred/person/danielle-c-belton> a pred:Person ;
+    rdfs:label "Danielle C. Belton"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/m-scott-havens> a pred:Person ;
+    rdfs:label "M. Scott Havens"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
 <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#org-tollbit> a pred:Organisation ;
     rdfs:label "TollBit"@en ;
     pred:kind "organisation" ;
     pred:summary "Source of bot traffic data; building a system to charge bots."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> a pred:Piece ;
+    rdfs:label "Publishers will start seeing bots as customers"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/pete-pachal> ;
+    pred:contradicts <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim-1>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim-2>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim-3>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim-4>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim-5>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim-6>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#recommendation-3> ;
+    pred:summary "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms. Quote: \"AI isn’t a threat. It’s simply how people consume information today.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> .
+
+<https://promptugal.news/id/pred/person/pete-pachal> a pred:Person ;
+    rdfs:label "Pete Pachal"@en ;
+    pred:contradicts <https://promptugal.news/id/pred/person/danielle-c-belton> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/m-scott-havens> .
 
 <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim> a pred:Claim ;
     rdfs:label "Pachal argues that AI has become how people consume information, with bots reading and…"@en ;
@@ -156,4 +209,52 @@
     pred:summary "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#prediction-1>,
         <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#prediction-2> .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/pete-pachal> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://promptugal.news/id/pred/person/scott-klein> ;
+    pred:note "Klein agrees AI firms should pay but asks for more than licensing fees: connections that return context, feedback and money to newsroom agents."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/danielle-c-belton> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://promptugal.news/id/pred/person/pete-pachal> ;
+    pred:note "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/pete-pachal> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://promptugal.news/id/pred/person/bernadette-meehan> ;
+    pred:note "Pachal recommends blocking bots where needed while negotiating; Meehan argues defensive paywalls and blocking shrink the open web."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#piece> ;
+    pred:note "Pachal recommends blocking bots where needed while negotiating; Meehan argues defensive paywalls and blocking shrink the open web."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
+    pred:note "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/m-scott-havens> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/pete-pachal> ;
+    pred:note "Both expect agents and bots to become a channel publishers serve and charge, not only a threat."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
+    pred:note "Klein agrees AI firms should pay but asks for more than licensing fees: connections that return context, feedback and money to newsroom agents."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
+    pred:note "Both expect agents and bots to become a channel publishers serve and charge, not only a threat."@en .
 

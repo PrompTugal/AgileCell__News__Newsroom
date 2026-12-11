@@ -38,20 +38,6 @@
       "source": "CNBC",
       "source_url": "https://www.cnbc.com/2024/01/22/metas-retreat-from-news-accelerated-in-2023-leaving-media-scrambling.html",
       "as_cited_by": "Danielle C. Belton"
-    },
-    {
-      "value": "plateau (no figure)",
-      "measures": "newsletter growth",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a",
-      "as_cited_by": "Danielle C. Belton"
-    },
-    {
-      "value": "decline (no figure)",
-      "measures": "search referrals to news sites amid AI search",
-      "source": "Axios",
-      "source_url": "https://www.axios.com/media-trends-membership/2026/09/19/ai-search-traffic-referrals-news-sites",
-      "as_cited_by": "Danielle C. Belton"
     }
   ],
   "entities": [
@@ -117,6 +103,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business.json",
-    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: plateau (no figure); decline (no figure)."
   }
 }

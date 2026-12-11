@@ -2,13 +2,6 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 
-<https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#evidence-1> a pred:Evidence ;
-    rdfs:label "no figure given"@en ;
-    pred:cites <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#org-chartbeat> ;
-    pred:kind "evidence" ;
-    pred:summary "Search referrals declining while internal pageviews and private social referrals grow (qualitative finding). Source: Chartbeat (Renaldo Smith), as cited by AX Mina."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#claim> .
-
 <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#piece> a pred:Piece ;
     rdfs:label "We move past the attention economy"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ax-mina> ;
@@ -76,6 +69,12 @@
     pred:kind "organisation" ;
     pred:summary "Brands optimising for community metrics such as event attendance"@en .
 
+<https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#org-chartbeat> a pred:Organisation ;
+    rdfs:label "Chartbeat"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/chartbeat> ;
+    pred:kind "organisation" ;
+    pred:summary "Data showing falling search traffic and growth in internal and private social referrals"@en .
+
 <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#org-colorado-sun-and-montana-free-press> a pred:Organisation ;
     rdfs:label "The Colorado Sun and Montana Free Press"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/colorado-sun-and-montana-free-press> ;
@@ -141,12 +140,6 @@
     pred:answers <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#claim> ;
     pred:kind "recommendation" ;
     pred:summary "Design products around people's information needs."@en .
-
-<https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#org-chartbeat> a pred:Organisation ;
-    rdfs:label "Chartbeat"@en ;
-    rdfs:seeAlso <https://promptugal.news/id/pred/org/chartbeat> ;
-    pred:kind "organisation" ;
-    pred:summary "Data showing falling search traffic and growth in internal and private social referrals"@en .
 
 <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#prediction-1> a pred:Prediction ;
     rdfs:label "In 2027 more news organisations will try to convert attention into durable audience…"@en ;

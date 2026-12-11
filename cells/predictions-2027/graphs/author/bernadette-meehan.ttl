@@ -1,28 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-
-<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#piece> a pred:Piece ;
-    rdfs:label "Stronger together with a people-first internet"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/bernadette-meehan> ;
-    pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim>,
-        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-1>,
-        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-2>,
-        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-3>,
-        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-4>,
-        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-5>,
-        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-2>,
-        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-3>,
-        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-4> ;
-    pred:summary "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. She predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one. Quote: \"The promise of artificial intelligence should be to make human-produced knowledge more valuable, not less.\""@en .
-
-<https://promptugal.news/id/pred/person/bernadette-meehan> a pred:Person ;
-    rdfs:label "Bernadette Meehan"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-1> a pred:Claim ;
     rdfs:label "Content is scraped without permission or credit and chatbots do not send users back to…"@en ;
@@ -88,6 +66,38 @@
     pred:kind "recommendation" ;
     pred:summary "Press AI developers to invest in open knowledge."@en .
 
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> a pred:Piece ;
+    rdfs:label "News orgs steer AI development away from Big Tech's capture"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/karina-montoya> ;
+    pred:kind "piece" ;
+    pred:summary "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and she urges the industry not to be divided by Big Tech's familiar tactics. Quote: \"Its recipe is to sow discord and exploit rivalries.\""@en .
+
+<https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> a pred:Piece ;
+    rdfs:label "Publishers will start seeing bots as customers"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/pete-pachal> ;
+    pred:kind "piece" ;
+    pred:summary "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms. Quote: \"AI isn’t a threat. It’s simply how people consume information today.\""@en .
+
+<https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#piece> a pred:Piece ;
+    rdfs:label "Stronger together with a people-first internet"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/bernadette-meehan> ;
+    pred:contradicts <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-1>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-2>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-3>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-4>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-5>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-4> ;
+    pred:summary "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. She predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one. Quote: \"The promise of artificial intelligence should be to make human-produced knowledge more valuable, not less.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> .
+
 <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#prediction-1> a pred:Prediction ;
     rdfs:label "In 2027 those who believe in a people-first internet will act collectively"@en ;
     pred:kind "prediction" ;
@@ -98,6 +108,23 @@
     pred:kind "prediction" ;
     pred:summary "More people will recognise that the agentic internet should serve the human internet."@en .
 
+<https://promptugal.news/id/pred/person/bernadette-meehan> a pred:Person ;
+    rdfs:label "Bernadette Meehan"@en ;
+    pred:contradicts <https://promptugal.news/id/pred/person/pete-pachal> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/karina-montoya> .
+
+<https://promptugal.news/id/pred/person/karina-montoya> a pred:Person ;
+    rdfs:label "Karina Montoya"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/pete-pachal> a pred:Person ;
+    rdfs:label "Pete Pachal"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
 <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim> a pred:Claim ;
     rdfs:label "Meehan argues that AI condenses the open web into single answers, shifting value to AI…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#org-wikimedia-foundation>,
@@ -106,4 +133,28 @@
     pred:summary "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. She predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#prediction-1>,
         <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#prediction-2> .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#piece> ;
+    pred:note "Both call for knowledge producers to act collectively on AI policy, attribution and compensation."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/pete-pachal> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://promptugal.news/id/pred/person/bernadette-meehan> ;
+    pred:note "Pachal recommends blocking bots where needed while negotiating; Meehan argues defensive paywalls and blocking shrink the open web."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/karina-montoya> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/bernadette-meehan> ;
+    pred:note "Both call for knowledge producers to act collectively on AI policy, attribution and compensation."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#piece> ;
+    pred:note "Pachal recommends blocking bots where needed while negotiating; Meehan argues defensive paywalls and blocking shrink the open web."@en .
 

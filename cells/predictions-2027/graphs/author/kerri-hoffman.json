@@ -124,6 +124,66 @@
       "label": "Research the costs of independence, funder bias, governance barriers and the link between…",
       "kind": "recommendation",
       "summary": "Research the costs of independence, funder bias, governance barriers and the link between trust and independence."
+    },
+    {
+      "id": "public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/piece",
+      "label": "Public media and nonprofit news outlets will increase their partnerships",
+      "kind": "piece",
+      "summary": "Nonprofit newsrooms and public media already collaborate heavily on editorial work, sharing a strong mission alignment. Rundlet predicts that 2027 will bring a broader definition of public media and deeper strategic partnerships beyond editorial, including mergers, joint fundraising and policy coalitions, with legacy public media treating nonprofits as equals. Quote: \"2027 is the year we’ll see a more expansive definition of who counts as public media.\""
+    },
+    {
+      "id": "person:karen-rundlet",
+      "label": "Karen Rundlet",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "local-public-media-organizations-come-together/piece",
+      "label": "Local public media organizations come together",
+      "kind": "piece",
+      "summary": "Langner says US public media faces a choice between fragmentation and collaboration after federal funding was rescinded and the Corporation for Public Broadcasting closed. He is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which he believes will make the system more resilient. Quote: \"Based on what I’ve seen over the last year, I’m feeling optimistic.\""
+    },
+    {
+      "id": "person:erik-langner",
+      "label": "Erik Langner",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
+      "label": "Let’s stop waiting for good journalism to save journalism",
+      "kind": "piece",
+      "summary": "Bui argues that quality reporting alone will not keep small and solo newsrooms alive; what they lack is operational infrastructure such as payroll, bookkeeping, fundraising, succession planning and staff benefits. She calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants. Quote: \"Good journalism isn’t going to save journalism.\""
+    },
+    {
+      "id": "person:p-kim-bui",
+      "label": "P. Kim Bui",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/piece",
+      "label": "Cooperation is the new competition",
+      "kind": "piece",
+      "summary": "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish. Quote: \"In the AI age, connection will likely be the new reach.\""
+    },
+    {
+      "id": "person:alexandra-borchardt",
+      "label": "Alexandra Borchardt",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "ai-isnt-just-a-tool-its-a-team-sport/piece",
+      "label": "AI isn't just a tool. It's a team sport.",
+      "kind": "piece",
+      "summary": "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice. Citing peers worldwide, he calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms. Quote: \"AI can be a canvas for radical collaboration.\""
+    },
+    {
+      "id": "person:duy-nguyen",
+      "label": "Duy Nguyen",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -266,6 +326,91 @@
       "from": "independence-needs-a-new-definition/recommendation-3",
       "to": "independence-needs-a-new-definition/claim",
       "rel": "answers"
+    },
+    {
+      "from": "public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/piece",
+      "to": "person:karen-rundlet",
+      "rel": "authored-by"
+    },
+    {
+      "from": "public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/piece",
+      "to": "independence-needs-a-new-definition/piece",
+      "rel": "supports",
+      "note": "Both expect mergers, shared services, joint fundraising and partnership across nonprofit and public media."
+    },
+    {
+      "from": "person:karen-rundlet",
+      "to": "person:kerri-hoffman",
+      "rel": "supports",
+      "note": "Both expect mergers, shared services, joint fundraising and partnership across nonprofit and public media."
+    },
+    {
+      "from": "local-public-media-organizations-come-together/piece",
+      "to": "person:erik-langner",
+      "rel": "authored-by"
+    },
+    {
+      "from": "local-public-media-organizations-come-together/piece",
+      "to": "independence-needs-a-new-definition/piece",
+      "rel": "supports",
+      "note": "Both expect public media to answer the funding loss with mergers and shared services."
+    },
+    {
+      "from": "person:erik-langner",
+      "to": "person:kerri-hoffman",
+      "rel": "supports",
+      "note": "Both expect public media to answer the funding loss with mergers and shared services."
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
+      "to": "person:p-kim-bui",
+      "rel": "authored-by"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
+      "to": "independence-needs-a-new-definition/piece",
+      "rel": "supports",
+      "note": "Both ask for shared back-office infrastructure instead of many small outlets carrying the same weaknesses."
+    },
+    {
+      "from": "person:p-kim-bui",
+      "to": "person:kerri-hoffman",
+      "rel": "supports",
+      "note": "Both ask for shared back-office infrastructure instead of many small outlets carrying the same weaknesses."
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "person:alexandra-borchardt",
+      "rel": "authored-by"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "independence-needs-a-new-definition/piece",
+      "rel": "supports",
+      "note": "Both expect collaboration among former competitors to replace going it alone."
+    },
+    {
+      "from": "person:alexandra-borchardt",
+      "to": "person:kerri-hoffman",
+      "rel": "supports",
+      "note": "Both expect collaboration among former competitors to replace going it alone."
+    },
+    {
+      "from": "ai-isnt-just-a-tool-its-a-team-sport/piece",
+      "to": "person:duy-nguyen",
+      "rel": "authored-by"
+    },
+    {
+      "from": "ai-isnt-just-a-tool-its-a-team-sport/piece",
+      "to": "independence-needs-a-new-definition/piece",
+      "rel": "supports",
+      "note": "Both call for radical collaboration in 2027."
+    },
+    {
+      "from": "person:duy-nguyen",
+      "to": "person:kerri-hoffman",
+      "rel": "supports",
+      "note": "Both call for radical collaboration in 2027."
     }
   ]
 }

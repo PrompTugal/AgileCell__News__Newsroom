@@ -19,13 +19,6 @@
   ],
   "numbers": [
     {
-      "value": "record number",
-      "measures": "people caught in detention and deportation operations in the past fiscal year",
-      "source": "DHS",
-      "source_url": "https://www.dhs.gov/news/2026/11/12/ice-breaks-records-fiscal-year-2026-most-arrests-and-deportations-agencys-history",
-      "as_cited_by": "Kavitha Rajagopalan"
-    },
-    {
       "value": "100-mile",
       "measures": "border enforcement zone",
       "source": "Southern Border Communities Coalition (linked)",
@@ -105,6 +98,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/when-the-border-is-everywhere-border-journalism-needs-particular-care.json",
-    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: record number."
   }
 }

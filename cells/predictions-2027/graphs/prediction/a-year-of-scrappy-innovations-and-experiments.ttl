@@ -8,19 +8,6 @@
     pred:summary "Time since the July 2025 federal funding rescission. Source: author, unsourced."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim> .
 
-<https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#evidence-2> a pred:Evidence ;
-    rdfs:label "record-setting audiences"@en ;
-    pred:kind "evidence" ;
-    pred:summary "Readership of HPR voter guides. Source: author, unsourced (HPR's own metrics)."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim> .
-
-<https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#evidence-3> a pred:Evidence ;
-    rdfs:label "risen"@en ;
-    pred:cites <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#org-pew-research-center> ;
-    pred:kind "evidence" ;
-    pred:summary "Americans' trust in information from news organisations over the past year. Source: Pew Research Center, as cited by Meredith Artley."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim> .
-
 <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#piece> a pred:Piece ;
     rdfs:label "A year of scrappy innovations and experiments"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/meredith-artley> ;
@@ -110,6 +97,12 @@
     pred:kind "organisation" ;
     pred:summary "used AI tools to search the Epstein files"@en .
 
+<https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#org-pew-research-center> a pred:Organisation ;
+    rdfs:label "Pew Research Center"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/pew-research-center> ;
+    pred:kind "organisation" ;
+    pred:summary "source for rising trust in news"@en .
+
 <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Use tools, including AI, in service of the mission while drawing clear ethical lines"@en ;
     pred:answers <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim> ;
@@ -121,12 +114,6 @@
     pred:answers <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim> ;
     pred:kind "recommendation" ;
     pred:summary "Build direct audience relationships, for example through democracy-supporting service journalism like voter guides."@en .
-
-<https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#org-pew-research-center> a pred:Organisation ;
-    rdfs:label "Pew Research Center"@en ;
-    rdfs:seeAlso <https://promptugal.news/id/pred/org/pew-research-center> ;
-    pred:kind "organisation" ;
-    pred:summary "source for rising trust in news"@en .
 
 <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#prediction-1> a pred:Prediction ;
     rdfs:label "2027 will bring a wave of scrappy innovations and experiments across journalism"@en ;

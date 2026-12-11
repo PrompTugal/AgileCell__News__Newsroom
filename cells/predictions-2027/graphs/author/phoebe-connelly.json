@@ -61,9 +61,9 @@
     },
     {
       "id": "ai-will-make-the-best-journalists-even-more-essential/prediction-1",
-      "label": "The the majority of forward-looking newsrooms will use AI across every part of the job…",
+      "label": "Forward-looking newsrooms will use AI across every part of the job next year",
       "kind": "prediction",
-      "summary": "The the majority of forward-looking newsrooms will use AI across every part of the job next year."
+      "summary": "Forward-looking newsrooms will use AI across every part of the job next year."
     },
     {
       "id": "ai-will-make-the-best-journalists-even-more-essential/prediction-2",
@@ -94,6 +94,30 @@
       "label": "Use knowledge of AI's capabilities to define what human reporting adds",
       "kind": "recommendation",
       "summary": "Use knowledge of AI's capabilities to define what human reporting adds."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/piece",
+      "label": "Artisanal, organic, all-natural news",
+      "kind": "piece",
+      "summary": "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. He acknowledges this is expensive and unproven as a business. Quote: \"It is not enough to merely meet audiences where they are.\""
+    },
+    {
+      "id": "person:benjamin-toff",
+      "label": "Benjamin Toff",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "label": "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it",
+      "kind": "piece",
+      "summary": "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI. Quote: \"The real battle is not to keep the AI tech out of newsrooms.\""
+    },
+    {
+      "id": "person:charlie-beckett",
+      "label": "Charlie Beckett",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -221,6 +245,40 @@
       "from": "ai-will-make-the-best-journalists-even-more-essential/recommendation-4",
       "to": "ai-will-make-the-best-journalists-even-more-essential/claim",
       "rel": "answers"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "person:benjamin-toff",
+      "rel": "authored-by"
+    },
+    {
+      "from": "ai-will-make-the-best-journalists-even-more-essential/piece",
+      "to": "artisanal-organic-all-natural-news/piece",
+      "rel": "contradicts",
+      "note": "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting."
+    },
+    {
+      "from": "person:phoebe-connelly",
+      "to": "person:benjamin-toff",
+      "rel": "contradicts",
+      "note": "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting."
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "to": "person:charlie-beckett",
+      "rel": "authored-by"
+    },
+    {
+      "from": "ai-will-make-the-best-journalists-even-more-essential/piece",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "rel": "supports",
+      "note": "Both expect AI to be used throughout reporting in 2027 and say the question is how it supports human journalism."
+    },
+    {
+      "from": "person:phoebe-connelly",
+      "to": "person:charlie-beckett",
+      "rel": "supports",
+      "note": "Both expect AI to be used throughout reporting in 2027 and say the question is how it supports human journalism."
     }
   ]
 }

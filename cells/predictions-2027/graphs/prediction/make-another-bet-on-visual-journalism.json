@@ -79,12 +79,6 @@
     },
     {
       "id": "evidence-1",
-      "label": "for the first time",
-      "kind": "evidence",
-      "summary": "Social and video networks overtaking publishers' sites and apps as online news routes. Source: Reuters Institute Digital News Report 2026, as cited by Yinka Adegoke."
-    },
-    {
-      "id": "evidence-2",
       "label": "three in four people",
       "kind": "evidence",
       "summary": "People consuming online news videos weekly. Source: author, unsourced."
@@ -196,16 +190,6 @@
     },
     {
       "from": "evidence-1",
-      "to": "claim",
-      "rel": "supports"
-    },
-    {
-      "from": "evidence-1",
-      "to": "org-reuters-institute",
-      "rel": "cites"
-    },
-    {
-      "from": "evidence-2",
       "to": "claim",
       "rel": "supports"
     },

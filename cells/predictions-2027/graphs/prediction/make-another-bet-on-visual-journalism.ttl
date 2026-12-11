@@ -3,13 +3,6 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#evidence-1> a pred:Evidence ;
-    rdfs:label "for the first time"@en ;
-    pred:cites <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#org-reuters-institute> ;
-    pred:kind "evidence" ;
-    pred:summary "Social and video networks overtaking publishers' sites and apps as online news routes. Source: Reuters Institute Digital News Report 2026, as cited by Yinka Adegoke."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim> .
-
-<https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#evidence-2> a pred:Evidence ;
     rdfs:label "three in four people"@en ;
     pred:kind "evidence" ;
     pred:summary "People consuming online news videos weekly. Source: author, unsourced."@en ;
@@ -74,6 +67,12 @@
     pred:kind "organisation" ;
     pred:summary "Its trAPPed graphic-novel investigation won the 2026 Pulitzer for Illustrated Reporting."@en .
 
+<https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#org-reuters-institute> a pred:Organisation ;
+    rdfs:label "Reuters Institute"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/reuters-institute> ;
+    pred:kind "organisation" ;
+    pred:summary "Source of findings on online news routes."@en .
+
 <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#org-semafor> a pred:Organisation ;
     rdfs:label "Semafor"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/semafor> ;
@@ -97,12 +96,6 @@
     pred:answers <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim> ;
     pred:kind "recommendation" ;
     pred:summary "Make journalism more visual and accessible without reducing rigour."@en .
-
-<https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#org-reuters-institute> a pred:Organisation ;
-    rdfs:label "Reuters Institute"@en ;
-    rdfs:seeAlso <https://promptugal.news/id/pred/org/reuters-institute> ;
-    pred:kind "organisation" ;
-    pred:summary "Source of findings on online news routes."@en .
 
 <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#prediction-1> a pred:Prediction ;
     rdfs:label "In 2027 visuals will become more central to reporting rather than decoration"@en ;

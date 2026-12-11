@@ -112,6 +112,30 @@
       "label": "Implied: read, buy and support print publications still operating",
       "kind": "recommendation",
       "summary": "Implied: read, buy and support print publications still operating."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "label": "Humans will wrest editorial power from platforms",
+      "kind": "piece",
+      "summary": "Kings argues that new extractive technologies have historically concentrated wealth and power and provoked uprisings, and that the AI boom is such a moment. Media owners repeating the social media playbook with AI firms will produce algorithm-pleasing products that audiences neither trust nor pay for. Against this, a worker-led wave of largely nonprofit, storytelling-driven experiments is moving editorial power back to direct human relationships. Quote: \"This is a worker-led revolution, accountable to communities across the world.\""
+    },
+    {
+      "id": "person:sipho-kings",
+      "label": "Sipho Kings",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "label": "The backlash against AI slop is just getting started",
+      "kind": "piece",
+      "summary": "Green makes two predictions: public backlash against low-quality AI content will persist even as the technology improves, creating demand for authentic, community-building local journalism; and journalism, higher education and funders will form new partnerships supporting local reporting and young people. Both rest on people's enduring need for human connection and meaning. Quote: \"Even amid the tidal wave of AI-generated content, people still value the human element.\""
+    },
+    {
+      "id": "person:melanie-c-green",
+      "label": "Melanie C. Green",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -249,6 +273,40 @@
       "from": "nostalgic-consumption-of-magazines/recommendation-1",
       "to": "nostalgic-consumption-of-magazines/claim",
       "rel": "answers"
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "to": "person:sipho-kings",
+      "rel": "authored-by"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/piece",
+      "to": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "rel": "supports",
+      "note": "Both see print and physical formats gaining value as online content becomes formulaic or AI-generated."
+    },
+    {
+      "from": "person:joanne-mcneil",
+      "to": "person:sipho-kings",
+      "rel": "supports",
+      "note": "Both see print and physical formats gaining value as online content becomes formulaic or AI-generated."
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "to": "person:melanie-c-green",
+      "rel": "authored-by"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/piece",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "rel": "supports",
+      "note": "McNeil's expected turn to print as online content declines fits Green's lasting backlash against AI slop."
+    },
+    {
+      "from": "person:joanne-mcneil",
+      "to": "person:melanie-c-green",
+      "rel": "supports",
+      "note": "McNeil's expected turn to print as online content declines fits Green's lasting backlash against AI slop."
     }
   ]
 }

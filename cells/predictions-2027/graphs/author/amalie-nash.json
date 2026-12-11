@@ -166,6 +166,30 @@
       "label": "Reinvest returns into more news organisations and support transitions to local ownership",
       "kind": "recommendation",
       "summary": "Reinvest returns into more news organisations and support transitions to local ownership."
+    },
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/piece",
+      "label": "We'll see a for-profit boom in local news",
+      "kind": "piece",
+      "summary": "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, she rejects the resignation she heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants. Quote: \"Local news remains in crisis, as it has been now for decades.\""
+    },
+    {
+      "id": "person:julia-turner",
+      "label": "Julia Turner",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "label": "News orgs find new ways to get more doers",
+      "kind": "piece",
+      "summary": "Good ideas in news organisations stall because stretched staff lack capacity to test them. Myers predicts that in 2027 newsrooms will bring in embedded, hands-on doers, fractional, temporary or shared across organisations, who build systems and test products before permanent commitment, supported by new forms of catalytic capital. Quote: \"Coaching imparts a method; consultants advise on a project.\""
+    },
+    {
+      "id": "person:kate-myers",
+      "label": "Kate Myers",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -373,6 +397,40 @@
       "from": "the-year-that-local-news-becomes-an-investable-asset/recommendation-3",
       "to": "the-year-that-local-news-becomes-an-investable-asset/claim",
       "rel": "answers"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/piece",
+      "to": "person:julia-turner",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-year-that-local-news-becomes-an-investable-asset/piece",
+      "to": "well-see-a-for-profit-boom-in-local-news/piece",
+      "rel": "supports",
+      "note": "Both describe funders moving from grants to investment in local news."
+    },
+    {
+      "from": "person:amalie-nash",
+      "to": "person:julia-turner",
+      "rel": "supports",
+      "note": "Both describe funders moving from grants to investment in local news."
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "to": "person:kate-myers",
+      "rel": "authored-by"
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "to": "the-year-that-local-news-becomes-an-investable-asset/piece",
+      "rel": "extends",
+      "note": "Myers adds embedded, shared staff to the catalytic capital Nash describes."
+    },
+    {
+      "from": "person:kate-myers",
+      "to": "person:amalie-nash",
+      "rel": "extends",
+      "note": "Myers adds embedded, shared staff to the catalytic capital Nash describes."
     }
   ]
 }

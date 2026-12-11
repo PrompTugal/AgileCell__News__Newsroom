@@ -3,36 +3,30 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#evidence-1> a pred:Evidence ;
-    rdfs:label "record number"@en ;
-    pred:kind "evidence" ;
-    pred:summary "People caught in detention and deportation operations in the past fiscal year. Source: DHS, as cited by Kavitha Rajagopalan."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> .
-
-<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#evidence-2> a pred:Evidence ;
     rdfs:label "100-mile"@en ;
     pred:kind "evidence" ;
     pred:summary "Border enforcement zone. Source: Southern Border Communities Coalition (linked), as cited by Kavitha Rajagopalan."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> .
 
-<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#evidence-3> a pred:Evidence ;
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#evidence-2> a pred:Evidence ;
     rdfs:label "nearly 2,000 miles"@en ;
     pred:kind "evidence" ;
     pred:summary "Length of the border region. Source: author, unsourced."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> .
 
-<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#evidence-4> a pred:Evidence ;
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#evidence-3> a pred:Evidence ;
     rdfs:label "about 30 years"@en ;
     pred:kind "evidence" ;
     pred:summary "Period of intensifying military and law enforcement presence at the border. Source: author, unsourced."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> .
 
-<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#evidence-5> a pred:Evidence ;
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#evidence-4> a pred:Evidence ;
     rdfs:label "more than 180"@en ;
     pred:kind "evidence" ;
     pred:summary "Journalists killed on the southern side of the border. Source: author, unsourced."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> .
 
-<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#evidence-6> a pred:Evidence ;
+<https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#evidence-5> a pred:Evidence ;
     rdfs:label "an estimated 50"@en ;
     pred:kind "evidence" ;
     pred:summary "Journalists disappeared. Source: author, unsourced."@en ;

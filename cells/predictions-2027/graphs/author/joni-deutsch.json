@@ -130,6 +130,30 @@
       "label": "Focus on authentic perspective and compelling storytelling",
       "kind": "recommendation",
       "summary": "Focus on authentic perspective and compelling storytelling."
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "label": "We can't keep trying to reach audiences where they are",
+      "kind": "piece",
+      "summary": "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come. Quote: \"And if we build it, the audience will come.\""
+    },
+    {
+      "id": "person:simon-allison",
+      "label": "Simon Allison",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
+      "label": "Media companies will realize podcasting's purpose is still to get people to listen",
+      "kind": "piece",
+      "summary": "As podcasting has shifted towards video, the industry has split between video advocates and audio purists. Nuzum argues both miss the point: the purpose is to get people to listen, which he frames as an attentive state of mind rather than a medium, and video is useful only when it deepens that connection. Quote: \"Listening isn’t an audio experience; listening is a state of mind.\""
+    },
+    {
+      "id": "person:eric-nuzum",
+      "label": "Eric Nuzum",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -292,6 +316,40 @@
       "from": "the-podcast-industry-stops-arguing-with-the-future/recommendation-4",
       "to": "the-podcast-industry-stops-arguing-with-the-future/claim",
       "rel": "answers"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "person:simon-allison",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-podcast-industry-stops-arguing-with-the-future/piece",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "rel": "contradicts",
+      "note": "Deutsch advises optimising for discovery on YouTube, chatbots and video; Allison argues that orienting to platforms has bent journalism to opaque algorithms."
+    },
+    {
+      "from": "person:joni-deutsch",
+      "to": "person:simon-allison",
+      "rel": "contradicts",
+      "note": "Deutsch advises optimising for discovery on YouTube, chatbots and video; Allison argues that orienting to platforms has bent journalism to opaque algorithms."
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
+      "to": "person:eric-nuzum",
+      "rel": "authored-by"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
+      "to": "the-podcast-industry-stops-arguing-with-the-future/piece",
+      "rel": "contradicts",
+      "note": "Deutsch expects podcasters who embrace video to succeed; Nuzum argues the goal is listening and video helps only when it deepens that."
+    },
+    {
+      "from": "person:eric-nuzum",
+      "to": "person:joni-deutsch",
+      "rel": "contradicts",
+      "note": "Deutsch expects podcasters who embrace video to succeed; Nuzum argues the goal is listening and video helps only when it deepens that."
     }
   ]
 }

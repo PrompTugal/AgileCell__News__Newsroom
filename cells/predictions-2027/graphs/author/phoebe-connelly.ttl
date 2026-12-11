@@ -1,28 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-
-<https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#piece> a pred:Piece ;
-    rdfs:label "AI will make the best journalists even more essential"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/phoebe-connelly> ;
-    pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim>,
-        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-1>,
-        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-2>,
-        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-3>,
-        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-4>,
-        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-5>,
-        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-2>,
-        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-3>,
-        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-4> ;
-    pred:summary "Drawing on her dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public. Quote: \"LLMs are a means to an end.\""@en .
-
-<https://promptugal.news/id/pred/person/phoebe-connelly> a pred:Person ;
-    rdfs:label "Phoebe Connelly"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-1> a pred:Claim ;
     rdfs:label "OSINT journalists say tools are learned by applying them to real reporting problems, not…"@en ;
@@ -83,15 +61,64 @@
     pred:kind "recommendation" ;
     pred:summary "Use knowledge of AI's capabilities to define what human reporting adds."@en .
 
+<https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#piece> a pred:Piece ;
+    rdfs:label "AI will make the best journalists even more essential"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/phoebe-connelly> ;
+    pred:contradicts <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-1>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-2>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-3>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-4>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-5>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-4> ;
+    pred:summary "Drawing on her dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public. Quote: \"LLMs are a means to an end.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> .
+
 <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#prediction-1> a pred:Prediction ;
-    rdfs:label "The the majority of forward-looking newsrooms will use AI across every part of the job…"@en ;
+    rdfs:label "Forward-looking newsrooms will use AI across every part of the job next year"@en ;
     pred:kind "prediction" ;
-    pred:summary "The the majority of forward-looking newsrooms will use AI across every part of the job next year."@en .
+    pred:summary "Forward-looking newsrooms will use AI across every part of the job next year."@en .
 
 <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#prediction-2> a pred:Prediction ;
     rdfs:label "Top journalists will concentrate on information that is not publicly accessible"@en ;
     pred:kind "prediction" ;
     pred:summary "Top journalists will concentrate on information that is not publicly accessible."@en .
+
+<https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> a pred:Piece ;
+    rdfs:label "Artisanal, organic, all-natural news"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/benjamin-toff> ;
+    pred:kind "piece" ;
+    pred:summary "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. He acknowledges this is expensive and unproven as a business. Quote: \"It is not enough to merely meet audiences where they are.\""@en .
+
+<https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> a pred:Piece ;
+    rdfs:label "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/charlie-beckett> ;
+    pred:kind "piece" ;
+    pred:summary "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI. Quote: \"The real battle is not to keep the AI tech out of newsrooms.\""@en .
+
+<https://promptugal.news/id/pred/person/benjamin-toff> a pred:Person ;
+    rdfs:label "Benjamin Toff"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/charlie-beckett> a pred:Person ;
+    rdfs:label "Charlie Beckett"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/phoebe-connelly> a pred:Person ;
+    rdfs:label "Phoebe Connelly"@en ;
+    pred:contradicts <https://promptugal.news/id/pred/person/benjamin-toff> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/charlie-beckett> .
 
 <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim> a pred:Claim ;
     rdfs:label "Drawing on her dissertation research with OSINT investigative journalists, Connelly…"@en ;
@@ -100,4 +127,28 @@
     pred:summary "Drawing on her dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#prediction-1>,
         <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#prediction-2> .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/charlie-beckett> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/phoebe-connelly> ;
+    pred:note "Both expect AI to be used throughout reporting in 2027 and say the question is how it supports human journalism."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/benjamin-toff> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://promptugal.news/id/pred/person/phoebe-connelly> ;
+    pred:note "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#piece> ;
+    pred:note "Connelly expects forward-looking newsrooms to use AI across every part of the job; Toff expects some outlets to reject fighting AI with AI and emphasise visibly human reporting."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#piece> ;
+    pred:note "Both expect AI to be used throughout reporting in 2027 and say the question is how it supports human journalism."@en .
 

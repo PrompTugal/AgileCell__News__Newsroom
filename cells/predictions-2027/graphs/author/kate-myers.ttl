@@ -1,29 +1,13 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#piece> a pred:Piece ;
-    rdfs:label "News orgs find new ways to get more doers"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/kate-myers> ;
+<https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#piece> a pred:Piece ;
+    rdfs:label "Let’s stop waiting for good journalism to save journalism"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/p-kim-bui> ;
     pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#claim>,
-        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#claim-1>,
-        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#claim-2>,
-        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#claim-3>,
-        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#claim-4>,
-        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#claim-5>,
-        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#recommendation-2>,
-        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#recommendation-3>,
-        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#recommendation-4>,
-        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#recommendation-5> ;
-    pred:summary "Good ideas in news organisations stall because stretched staff lack capacity to test them. Myers predicts that in 2027 newsrooms will bring in embedded, hands-on doers, fractional, temporary or shared across organisations, who build systems and test products before permanent commitment, supported by new forms of catalytic capital. Quote: \"Coaching imparts a method; consultants advise on a project.\""@en .
-
-<https://promptugal.news/id/pred/person/kate-myers> a pred:Person ;
-    rdfs:label "Kate Myers"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Bui argues that quality reporting alone will not keep small and solo newsrooms alive; what they lack is operational infrastructure such as payroll, bookkeeping, fundraising, succession planning and staff benefits. She calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants. Quote: \"Good journalism isn’t going to save journalism.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#piece> .
 
 <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#claim-1> a pred:Claim ;
     rdfs:label "Innovative leaders are overloaded, leading to burnout and stalled ideas"@en ;
@@ -90,6 +74,12 @@
     pred:kind "recommendation" ;
     pred:summary "Borrow shared-services and fractional staffing models from other industries."@en .
 
+<https://promptugal.news/id/pred/person/p-kim-bui> a pred:Person ;
+    rdfs:label "P. Kim Bui"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/kate-myers> .
+
 <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#prediction-1> a pred:Prediction ;
     rdfs:label "News organisations will increasingly use embedded fractional, temporary or shared staff…"@en ;
     pred:kind "prediction" ;
@@ -100,6 +90,43 @@
     pred:kind "prediction" ;
     pred:summary "New funding tools such as loans, impact investment and other catalytic capital may open up."@en .
 
+<https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#piece> a pred:Piece ;
+    rdfs:label "The year that local news becomes an investable asset"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/amalie-nash> ;
+    pred:kind "piece" ;
+    pred:summary "Local news is widely seen as a poor investment after decades of decline, leaving outlets with few ways to raise growth capital. Nash argues that impact investment tools beyond grants, such as Knight's forgivable loan to Indiegraf, its stake in Village Media and the Local News Impact Investment Fund, are beginning to reframe local news as worth investing in, with returns recycled into more newsrooms. Quote: \"Philanthropy alone can’t address the local news crisis.\""@en .
+
+<https://promptugal.news/id/pred/person/amalie-nash> a pred:Person ;
+    rdfs:label "Amalie Nash"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#piece> a pred:Piece ;
+    rdfs:label "News orgs find new ways to get more doers"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/kate-myers> ;
+    pred:extends <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#piece> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#claim>,
+        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#claim-1>,
+        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#claim-2>,
+        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#claim-3>,
+        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#claim-4>,
+        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#claim-5>,
+        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#recommendation-4>,
+        <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#recommendation-5> ;
+    pred:summary "Good ideas in news organisations stall because stretched staff lack capacity to test them. Myers predicts that in 2027 newsrooms will bring in embedded, hands-on doers, fractional, temporary or shared across organisations, who build systems and test products before permanent commitment, supported by new forms of catalytic capital. Quote: \"Coaching imparts a method; consultants advise on a project.\""@en .
+
+<https://promptugal.news/id/pred/person/kate-myers> a pred:Person ;
+    rdfs:label "Kate Myers"@en ;
+    pred:extends <https://promptugal.news/id/pred/person/amalie-nash> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
 <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#claim> a pred:Claim ;
     rdfs:label "Good ideas in news organisations stall because stretched staff lack capacity to test them"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#org-purple-pen-labs> ;
@@ -107,4 +134,28 @@
     pred:summary "Good ideas in news organisations stall because stretched staff lack capacity to test them. Myers predicts that in 2027 newsrooms will bring in embedded, hands-on doers, fractional, temporary or shared across organisations, who build systems and test products before permanent commitment, supported by new forms of catalytic capital."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#prediction-1>,
         <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#prediction-2> .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#piece> ;
+    pred:note "Both propose fractional or shared operational staff for stretched newsrooms."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/kate-myers> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/p-kim-bui> ;
+    pred:note "Both propose fractional or shared operational staff for stretched newsrooms."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/amalie-nash> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://promptugal.news/id/pred/person/kate-myers> ;
+    pred:note "Myers adds embedded, shared staff to the catalytic capital Nash describes."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#piece> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#piece> ;
+    pred:note "Myers adds embedded, shared staff to the catalytic capital Nash describes."@en .
 

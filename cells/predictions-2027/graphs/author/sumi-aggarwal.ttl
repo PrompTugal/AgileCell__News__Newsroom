@@ -1,4 +1,5 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#evidence-1> a pred:Evidence ;
@@ -7,26 +8,6 @@
     pred:kind "evidence" ;
     pred:summary "Publisher traffic from Google this year versus the previous year. Source: Chartbeat Q3 2026 report, as cited by Sumi Aggarwal."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> .
-
-<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#piece> a pred:Piece ;
-    rdfs:label "Dear Google: Can we talk?"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/sumi-aggarwal> ;
-    pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim>,
-        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-1>,
-        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-2>,
-        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-3>,
-        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-4>,
-        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-2>,
-        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-3> ;
-    pred:summary "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms bending to Google's search rules, Google has prioritised AI Overviews that keep users on its own pages and cut publisher traffic sharply. Having seen Facebook do the same, publishers should stop waiting for platforms and invest in loyal, direct audiences in 2027. Quote: \"It's not us, Google. It's you.\""@en .
-
-<https://promptugal.news/id/pred/person/sumi-aggarwal> a pred:Person ;
-    rdfs:label "Sumi Aggarwal"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-1> a pred:Claim ;
     rdfs:label "For over 20 years newsrooms wrote SEO-driven content and adapted to Google's changing…"@en ;
@@ -62,6 +43,22 @@
     pred:kind "organisation" ;
     pred:summary "Criticised for prioritising AI Overviews and cutting publisher traffic."@en .
 
+<https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#piece> a pred:Piece ;
+    rdfs:label "Dear Google: Can we talk?"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/sumi-aggarwal> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-1>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-2>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-3>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-4>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-3> ;
+    pred:summary "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms bending to Google's search rules, Google has prioritised AI Overviews that keep users on its own pages and cut publisher traffic sharply. Having seen Facebook do the same, publishers should stop waiting for platforms and invest in loyal, direct audiences in 2027. Quote: \"It's not us, Google. It's you.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> .
+
 <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Focus on direct visitors, newsletter subscribers and event attendees"@en ;
     pred:answers <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> ;
@@ -80,6 +77,12 @@
     pred:kind "recommendation" ;
     pred:summary "Ask loyal readers what they need rather than relying on platforms."@en .
 
+<https://promptugal.news/id/pred/person/sumi-aggarwal> a pred:Person ;
+    rdfs:label "Sumi Aggarwal"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/simon-allison> .
+
 <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-chartbeat> a pred:Organisation ;
     rdfs:label "Chartbeat"@en ;
     pred:kind "organisation" ;
@@ -90,6 +93,17 @@
     pred:kind "prediction" ;
     pred:summary "In 2027 newsrooms will shift investment from platforms to audiences who value them."@en .
 
+<https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> a pred:Piece ;
+    rdfs:label "We can't keep trying to reach audiences where they are"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/simon-allison> ;
+    pred:kind "piece" ;
+    pred:summary "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come. Quote: \"And if we build it, the audience will come.\""@en .
+
+<https://promptugal.news/id/pred/person/simon-allison> a pred:Person ;
+    rdfs:label "Simon Allison"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
 <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> a pred:Claim ;
     rdfs:label "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-chartbeat>,
@@ -98,4 +112,16 @@
     pred:kind "claim" ;
     pred:summary "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms bending to Google's search rules, Google has prioritised AI Overviews that keep users on its own pages and cut publisher traffic sharply. Having seen Facebook do the same, publishers should stop waiting for platforms and invest in loyal, direct audiences in 2027."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#prediction-1> .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/simon-allison> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/sumi-aggarwal> ;
+    pred:note "Aggarwal's call to shift investment from Google to loyal, direct audiences matches Allison's case against chasing platforms."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#piece> ;
+    pred:note "Aggarwal's call to shift investment from Google to loyal, direct audiences matches Allison's case against chasing platforms."@en .
 

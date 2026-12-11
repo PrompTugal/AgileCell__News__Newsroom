@@ -124,6 +124,18 @@
       "label": "seven",
       "kind": "evidence",
       "summary": "Number of Anthropic cofounders, one with a journalism background. Source: Anthropic leadership page, as cited by Emi Kolawole."
+    },
+    {
+      "id": "now-we-will-all-build/piece",
+      "label": "Now we will all build",
+      "kind": "piece",
+      "summary": "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight. Quote: \"Coding agents are generally good at helping people think of potential edge cases\""
+    },
+    {
+      "id": "person:burt-herman",
+      "label": "Burt Herman",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -261,6 +273,23 @@
       "from": "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/evidence-3",
       "to": "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/org-anthropic",
       "rel": "cites"
+    },
+    {
+      "from": "now-we-will-all-build/piece",
+      "to": "person:burt-herman",
+      "rel": "authored-by"
+    },
+    {
+      "from": "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/piece",
+      "to": "now-we-will-all-build/piece",
+      "rel": "extends",
+      "note": "Kolawole extends journalists as builders to founding AI companies with responsible AI engineers."
+    },
+    {
+      "from": "person:emi-kolawole",
+      "to": "person:burt-herman",
+      "rel": "extends",
+      "note": "Kolawole extends journalists as builders to founding AI companies with responsible AI engineers."
     }
   ]
 }

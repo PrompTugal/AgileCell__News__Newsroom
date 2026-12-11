@@ -94,6 +94,42 @@
       "label": "Alternatively, identify what AI does poorly and become very good at that",
       "kind": "recommendation",
       "summary": "Alternatively, identify what AI does poorly and become very good at that."
+    },
+    {
+      "id": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
+      "label": "Newsrooms will go offline to AI-proof their audience strategy",
+      "kind": "piece",
+      "summary": "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. She surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix. Quote: \"Sometimes, all it takes is an experiment.\""
+    },
+    {
+      "id": "person:rachel-glickhouse",
+      "label": "Rachel Glickhouse",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "my-inbox-will-be-lousy-with-ai-products-i-dont-want/piece",
+      "label": "My inbox will be lousy with AI products I don’t want",
+      "kind": "piece",
+      "summary": "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do. Quote: \"Instead of chasing scale, smart publishers will prioritize deepening relationships with their communities and audiences.\""
+    },
+    {
+      "id": "person:christiaan-mader",
+      "label": "Christiaan Mader",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
+      "label": "We'll adapt to an audience that is unlearning how to read",
+      "kind": "piece",
+      "summary": "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but he cautions against simply satisfying readers, since journalism should provoke and help people ask better questions. Quote: \"Rather than provide simple answers, we might prefer to help our readers ask better questions.\""
+    },
+    {
+      "id": "person:daniel-trielli",
+      "label": "Daniel Trielli",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -216,6 +252,57 @@
       "from": "reality-bites/recommendation-3",
       "to": "reality-bites/claim",
       "rel": "answers"
+    },
+    {
+      "from": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
+      "to": "person:rachel-glickhouse",
+      "rel": "authored-by"
+    },
+    {
+      "from": "reality-bites/piece",
+      "to": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
+      "rel": "contradicts",
+      "note": "Reißmann urges publishers to get into the AI layer where users now are; Glickhouse expects newsrooms to reach audiences by bypassing the web altogether."
+    },
+    {
+      "from": "person:ole-reimann",
+      "to": "person:rachel-glickhouse",
+      "rel": "contradicts",
+      "note": "Reißmann urges publishers to get into the AI layer where users now are; Glickhouse expects newsrooms to reach audiences by bypassing the web altogether."
+    },
+    {
+      "from": "my-inbox-will-be-lousy-with-ai-products-i-dont-want/piece",
+      "to": "person:christiaan-mader",
+      "rel": "authored-by"
+    },
+    {
+      "from": "reality-bites/piece",
+      "to": "my-inbox-will-be-lousy-with-ai-products-i-dont-want/piece",
+      "rel": "contradicts",
+      "note": "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work."
+    },
+    {
+      "from": "person:ole-reimann",
+      "to": "person:christiaan-mader",
+      "rel": "contradicts",
+      "note": "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work."
+    },
+    {
+      "from": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
+      "to": "person:daniel-trielli",
+      "rel": "authored-by"
+    },
+    {
+      "from": "reality-bites/piece",
+      "to": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
+      "rel": "supports",
+      "note": "Both describe readers who now meet information through AI agents and chat rather than news sites."
+    },
+    {
+      "from": "person:ole-reimann",
+      "to": "person:daniel-trielli",
+      "rel": "supports",
+      "note": "Both describe readers who now meet information through AI agents and chat rather than news sites."
     }
   ]
 }

@@ -130,6 +130,18 @@
       "label": "Use audience data and community needs to shape coverage priorities",
       "kind": "recommendation",
       "summary": "Use audience data and community needs to shape coverage priorities."
+    },
+    {
+      "id": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "label": "Let journalism play. We’re allowed to enjoy this.",
+      "kind": "piece",
+      "summary": "After years of survival mode driven by attacks on immigrants, Félix argues journalism should rediscover play: prototyping, failing quickly and enjoying storytelling. Play needs explicit time, budget and permission from leaders, and should extend to collaboration, curiosity and rest rather than being measured only by output. Quote: \"Play can make failing hurt a little less.\""
+    },
+    {
+      "id": "person:maritza-l-felix",
+      "label": "Maritza L. Félix",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -287,6 +299,23 @@
       "from": "something-wild-needs-to-happen/recommendation-3",
       "to": "something-wild-needs-to-happen/claim",
       "rel": "answers"
+    },
+    {
+      "from": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "to": "person:maritza-l-felix",
+      "rel": "authored-by"
+    },
+    {
+      "from": "something-wild-needs-to-happen/piece",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "rel": "supports",
+      "note": "Both ask for time and risk-tolerant money for experiments."
+    },
+    {
+      "from": "person:julia-b-chan",
+      "to": "person:maritza-l-felix",
+      "rel": "supports",
+      "note": "Both ask for time and risk-tolerant money for experiments."
     }
   ]
 }

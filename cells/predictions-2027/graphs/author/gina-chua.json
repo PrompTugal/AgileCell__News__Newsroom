@@ -118,6 +118,30 @@
       "label": "Imagine what the landscape could become, not what newsrooms would prefer (implied)",
       "kind": "recommendation",
       "summary": "Imagine what the landscape could become, not what newsrooms would prefer (implied)."
+    },
+    {
+      "id": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "label": "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it",
+      "kind": "piece",
+      "summary": "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI. Quote: \"The real battle is not to keep the AI tech out of newsrooms.\""
+    },
+    {
+      "id": "person:charlie-beckett",
+      "label": "Charlie Beckett",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "we-move-past-the-attention-economy/piece",
+      "label": "We move past the attention economy",
+      "kind": "piece",
+      "summary": "Mina argues that the attention economy is saturated and audiences' capacity for news is strained, so journalism should invest in demand-side work: finding out what people actually need and building lasting relationships around it. Drawing on the idea of an 'intention economy', she warns that generative AI firms will compete to shape what users ask next, and says local outlets, embedded in their communities, are well placed to respond. Quote: \"Searls’s intention economy is a vision and not a current reality.\""
+    },
+    {
+      "id": "person:ax-mina",
+      "label": "AX Mina",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -265,6 +289,40 @@
       "from": "the-year-ai-upends-the-natural-order/recommendation-2",
       "to": "the-year-ai-upends-the-natural-order/claim",
       "rel": "answers"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "to": "person:charlie-beckett",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-year-ai-upends-the-natural-order/piece",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "rel": "supports",
+      "note": "Both expect AI to reshape news structures in 2027 and urge newsrooms to explore new uses rather than resist."
+    },
+    {
+      "from": "person:gina-chua",
+      "to": "person:charlie-beckett",
+      "rel": "supports",
+      "note": "Both expect AI to reshape news structures in 2027 and urge newsrooms to explore new uses rather than resist."
+    },
+    {
+      "from": "we-move-past-the-attention-economy/piece",
+      "to": "person:ax-mina",
+      "rel": "authored-by"
+    },
+    {
+      "from": "we-move-past-the-attention-economy/piece",
+      "to": "the-year-ai-upends-the-natural-order/piece",
+      "rel": "supports",
+      "note": "Both describe a shift from competing for attention to competing over user intent shaped by AI tools."
+    },
+    {
+      "from": "person:ax-mina",
+      "to": "person:gina-chua",
+      "rel": "supports",
+      "note": "Both describe a shift from competing for attention to competing over user intent shaped by AI tools."
     }
   ]
 }

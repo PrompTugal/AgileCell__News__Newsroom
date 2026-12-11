@@ -25,53 +25,79 @@ def slugify(s):
 
 STYLE = json.load(open(HERE / "corpus" / "style-overrides.json"))
 
-def clean(s):
+def raw(s):
+    """Page wording we keep as is (headlines, names, figures and their definitions): dashes only."""
     if s is None:
         return None
-    s = s.replace(chr(0x2014), ", ").replace(chr(0x2013), "-").strip()
+    return s.replace(chr(0x2014), ", ").replace(chr(0x2013), "-").strip()
+
+def clean(s, protect=()):
+    """Our paraphrase: house-style rewrites, except inside protected figure phrases."""
+    s = raw(s)
+    if s is None:
+        return None
+    keep = {}
+    for i, ph in enumerate(sorted({p for p in protect if p and p in s}, key=len, reverse=True)):
+        tok = f"@@FIG{i}@@"
+        keep[tok] = ph
+        s = s.replace(ph, tok)
     for old, new in STYLE["phrases"]:
         s = s.replace(old, new)
     for pat, new in STYLE["words"]:
         s = re.sub(pat, new, s)
+    for tok, ph in keep.items():
+        s = s.replace(tok, ph)
     return s
+
+NOT_A_FIGURE = re.compile(r"in linked article|no figure|not stated|^\W*$", re.I)
+IS_FIGURE = re.compile(r"\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|half|third|quarter|fifth|seventh"
+                       r"|dozens?|hundreds?|thousands?|millions?|billions?|doubled|tripled|percent|months?|year)\b", re.I)
+ILLUSTRATIVE = re.compile(r"illustrative|hypothetical|for example|if \d|would earn|could earn", re.I)
 
 def convert(d, commit):
     name = d["author"]
-    nums = []
+    nums, dropped = [], []
     for e in d.get("evidence", []):
-        src = clean(e.get("source")) or "author, unsourced"
-        n = {"value": clean(e["figure"]), "measures": clean(e["measures"]), "source": src,
+        fig = raw(e.get("figure")) or ""
+        if NOT_A_FIGURE.search(fig) or not IS_FIGURE.search(fig):
+            dropped.append(fig)
+            continue
+        src = raw(e.get("source")) or "author, unsourced"
+        n = {"value": fig, "measures": raw(e["measures"]), "source": src,
              "source_url": e.get("source_url")}
         if "unsourced" not in src and not src.lower().startswith("author"):
             n["as_cited_by"] = name
-        if "illustrative" in (e.get("measures") or "").lower():
+        if ILLUSTRATIVE.search((e.get("measures") or "") + " " + fig):
             n["illustrative"] = True
         nums.append(n)
+    figs = [n["value"] for n in nums]
+    c = lambda t: clean(t, figs)
     themes = sorted({TAG_THEMES[t] for t in d.get("tags", []) if t in TAG_THEMES}) or ["the-rest"]
     preds = []
     for p in d.get("predictions", []):
         checkable = "(checkable)" in p
-        preds.append({"text": clean(p.replace("(checkable)", "").strip()), "checkable": checkable})
+        preds.append({"text": c(p.replace("(checkable)", "").strip()), "checkable": checkable})
     q = (d.get("quote") or "").strip() or None
     if q and len(q.split()) > 20:
         q = None
     return {
         "slug": d["slug"], "url": d["url"],
         "author": {"name": name, "id": slugify(name), "role": None, "organisation": None,
-                   "role_as_stated": clean(d.get("author_role"))},
-        "headline": clean(d.get("headline")), "thesis": clean(d.get("thesis")),
-        "claims": [clean(c) for c in d.get("claims", [])],
+                   "role_as_stated": raw(d.get("author_role"))},
+        "headline": raw(d.get("headline")), "thesis": c(d.get("thesis")),
+        "claims": [c(x) for x in d.get("claims", [])],
         "numbers": nums,
-        "entities": [{"name": clean(o["name"]), "kind": "organisation", "said": clean(o.get("role_in_piece") or "Named in the piece.")}
+        "entities": [{"name": raw(o["name"]), "kind": "organisation", "said": c(o.get("role_in_piece") or "Named in the piece.")}
                      for o in d.get("organisations", [])],
         "quote": q, "quote_status": "as-extracted" if q else None,
-        "recommendations": [clean(r) for r in d.get("recommendations", [])],
+        "recommendations": [c(r) for r in d.get("recommendations", [])],
         "predictions": preds,
         "tags": d.get("tags", []), "themes": themes,
         "evidence_strength": d.get("evidence_strength"),
         "verification": {"status": "extracted", "read_at": d.get("fetched"), "checked_at": None,
                          "extract": f"SGit-AI/SGit-AI__Website__Newsroom@{commit}:admin/notes/2026-12-11__predictions-2027/extracts/{d['slug']}.json",
-                         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."},
+                         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+                                  + (f" Dropped non-figures: {'; '.join(dropped)}." if dropped else "")},
     }
 
 def main():

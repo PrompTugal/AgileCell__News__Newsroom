@@ -118,6 +118,18 @@
       "label": "Do not accept the damage to norms as permanent",
       "kind": "recommendation",
       "summary": "Do not accept the damage to norms as permanent."
+    },
+    {
+      "id": "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/piece",
+      "label": "Newsrooms stop accepting generative AI as the solution to the industry's problems",
+      "kind": "piece",
+      "summary": "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. He predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix. Quote: \"Publishers should be experimenting as much as possible.\""
+    },
+    {
+      "id": "person:james-salanga",
+      "label": "James Salanga",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -275,6 +287,23 @@
       "from": "shattered-is-a-choice/recommendation-4",
       "to": "shattered-is-a-choice/claim",
       "rel": "answers"
+    },
+    {
+      "from": "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/piece",
+      "to": "person:james-salanga",
+      "rel": "authored-by"
+    },
+    {
+      "from": "shattered-is-a-choice/piece",
+      "to": "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/piece",
+      "rel": "supports",
+      "note": "Sleight's expectation of an AI overinvestment reckoning sits with Salanga's doubt that generative AI is the industry's fix."
+    },
+    {
+      "from": "person:david-sleight",
+      "to": "person:james-salanga",
+      "rel": "supports",
+      "note": "Sleight's expectation of an AI overinvestment reckoning sits with Salanga's doubt that generative AI is the industry's fix."
     }
   ]
 }

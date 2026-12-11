@@ -154,6 +154,30 @@
       "label": "Invest in audience development across newsletters, social and websites as seriously as in…",
       "kind": "recommendation",
       "summary": "Invest in audience development across newsletters, social and websites as seriously as in reporting."
+    },
+    {
+      "id": "well-see-a-for-profit-boom-in-local-news/piece",
+      "label": "We'll see a for-profit boom in local news",
+      "kind": "piece",
+      "summary": "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, she rejects the resignation she heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants. Quote: \"Local news remains in crisis, as it has been now for decades.\""
+    },
+    {
+      "id": "person:julia-turner",
+      "label": "Julia Turner",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "local-will-really-mean-local/piece",
+      "label": "\"Local\" will really mean local",
+      "kind": "piece",
+      "summary": "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide outlets often cover only the capital and serve political or advertising interests rather than residents. Truly local coverage must start with listening to communities about the problems they want solved, and she expects demand for genuinely local news to grow in 2027. Quote: \"We have to shut up and listen.\""
+    },
+    {
+      "id": "person:donna-ladd",
+      "label": "Donna Ladd",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -326,6 +350,40 @@
       "from": "were-going-to-tackle-the-proximity-paradox/recommendation-4",
       "to": "were-going-to-tackle-the-proximity-paradox/claim",
       "rel": "answers"
+    },
+    {
+      "from": "well-see-a-for-profit-boom-in-local-news/piece",
+      "to": "person:julia-turner",
+      "rel": "authored-by"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/piece",
+      "to": "well-see-a-for-profit-boom-in-local-news/piece",
+      "rel": "contradicts",
+      "note": "Knobel expects the nonprofit model to win for local news in the majority of places; Turner expects a for-profit and hybrid boom."
+    },
+    {
+      "from": "person:lance-knobel",
+      "to": "person:julia-turner",
+      "rel": "contradicts",
+      "note": "Knobel expects the nonprofit model to win for local news in the majority of places; Turner expects a for-profit and hybrid boom."
+    },
+    {
+      "from": "local-will-really-mean-local/piece",
+      "to": "person:donna-ladd",
+      "rel": "authored-by"
+    },
+    {
+      "from": "local-will-really-mean-local/piece",
+      "to": "were-going-to-tackle-the-proximity-paradox/piece",
+      "rel": "supports",
+      "note": "Both argue local newsrooms must be selective and prove closeness to the communities they serve."
+    },
+    {
+      "from": "person:donna-ladd",
+      "to": "person:lance-knobel",
+      "rel": "supports",
+      "note": "Both argue local newsrooms must be selective and prove closeness to the communities they serve."
     }
   ]
 }

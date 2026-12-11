@@ -126,12 +126,6 @@
       "summary": "Competition over user intention, shaped by generative AI tools, will become a significant pressure on publishers."
     },
     {
-      "id": "evidence-1",
-      "label": "no figure given",
-      "kind": "evidence",
-      "summary": "Search referrals declining while internal pageviews and private social referrals grow (qualitative finding). Source: Chartbeat (Renaldo Smith), as cited by AX Mina."
-    },
-    {
       "id": "recommendation-1",
       "label": "Learn audiences' changing needs through conversations, surveys and outreach",
       "kind": "recommendation",
@@ -286,16 +280,6 @@
       "from": "claim",
       "to": "prediction-2",
       "rel": "supports"
-    },
-    {
-      "from": "evidence-1",
-      "to": "claim",
-      "rel": "supports"
-    },
-    {
-      "from": "evidence-1",
-      "to": "org-chartbeat",
-      "rel": "cites"
     },
     {
       "from": "piece",

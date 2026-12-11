@@ -142,6 +142,18 @@
       "label": "Do not present market odds as a measure of public opinion",
       "kind": "recommendation",
       "summary": "Do not present market odds as a measure of public opinion."
+    },
+    {
+      "id": "journalism-escapes-the-ai-subsidy-trap/piece",
+      "label": "Journalism escapes the AI subsidy trap",
+      "kind": "piece",
+      "summary": "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. He predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration. Quote: \"Running open models on hardware inside the newsroom is key to journalistic independence.\""
+    },
+    {
+      "id": "person:stale-grut",
+      "label": "Ståle Grut",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -314,6 +326,23 @@
       "from": "newsrooms-bad-romance-with-prediction-markets/recommendation-3",
       "to": "newsrooms-bad-romance-with-prediction-markets/claim",
       "rel": "answers"
+    },
+    {
+      "from": "journalism-escapes-the-ai-subsidy-trap/piece",
+      "to": "person:stale-grut",
+      "rel": "authored-by"
+    },
+    {
+      "from": "newsrooms-bad-romance-with-prediction-markets/piece",
+      "to": "journalism-escapes-the-ai-subsidy-trap/piece",
+      "rel": "supports",
+      "note": "Usher's account of tech partners discarding newsrooms once they gain legitimacy matches Grut's warning that subsidised terms vanish, as platform reach did."
+    },
+    {
+      "from": "person:nik-usher",
+      "to": "person:stale-grut",
+      "rel": "supports",
+      "note": "Usher's account of tech partners discarding newsrooms once they gain legitimacy matches Grut's warning that subsidised terms vanish, as platform reach did."
     }
   ]
 }

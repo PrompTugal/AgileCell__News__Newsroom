@@ -106,6 +106,30 @@
       "label": "Press for financial transparency from creators, platforms and brands",
       "kind": "recommendation",
       "summary": "Press for financial transparency from creators, platforms and brands."
+    },
+    {
+      "id": "creators-will-write-their-own-rules/piece",
+      "label": "Creators will write their own rules",
+      "kind": "piece",
+      "summary": "Platforms have long decided what content is amplified, but news creators now want to define their own standards of quality. Angwin describes creator-led efforts, including a working group of evidence-informed creators, a proposed Creator Constitution and funding disclosure experiments, aimed at distinguishing them from a wave of undisclosed paid influencer scandals. Quote: \"Today, creators are looking to own their own ethics and the narratives around them.\""
+    },
+    {
+      "id": "person:julia-angwin",
+      "label": "Julia Angwin",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
+      "label": "Everyone will try to credential news creators in 2027. Nobody should.",
+      "kind": "piece",
+      "summary": "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. She argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges. Quote: \"Bias is allowed, but hiding it is not.\""
+    },
+    {
+      "id": "person:liz-kelly-nelson",
+      "label": "Liz Kelly Nelson",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -233,6 +257,40 @@
       "from": "influencers-are-not-one-thing/recommendation-2",
       "to": "influencers-are-not-one-thing/claim",
       "rel": "answers"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/piece",
+      "to": "person:julia-angwin",
+      "rel": "authored-by"
+    },
+    {
+      "from": "influencers-are-not-one-thing/piece",
+      "to": "creators-will-write-their-own-rules/piece",
+      "rel": "supports",
+      "note": "Christin's call for financial transparency from creators, platforms and brands supports the funding disclosure Angwin describes."
+    },
+    {
+      "from": "person:angele-christin",
+      "to": "person:julia-angwin",
+      "rel": "supports",
+      "note": "Christin's call for financial transparency from creators, platforms and brands supports the funding disclosure Angwin describes."
+    },
+    {
+      "from": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
+      "to": "person:liz-kelly-nelson",
+      "rel": "authored-by"
+    },
+    {
+      "from": "influencers-are-not-one-thing/piece",
+      "to": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
+      "rel": "supports",
+      "note": "Christin's finding that revenue model shapes content supports Nelson's money filter."
+    },
+    {
+      "from": "person:angele-christin",
+      "to": "person:liz-kelly-nelson",
+      "rel": "supports",
+      "note": "Christin's finding that revenue model shapes content supports Nelson's money filter."
     }
   ]
 }

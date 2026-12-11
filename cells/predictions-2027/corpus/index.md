@@ -1,6 +1,6 @@
 # Predictions for Journalism 2027: corpus index
 
-Source: <https://www.niemanlab.org/collection/predictions-2027/>. Built 2026-12-11T19:47:49Z. 103 records.
+Source: <https://www.niemanlab.org/collection/predictions-2027/>. Built 2026-12-11T19:53:02Z. 103 records.
 
 Records are built from the lead's per-page extracts (fetched 11 December 2026), one per piece. Theses, claims and recommendations are paraphrase. Quotes are as extracted (near-verbatim, 20 words or fewer) and are used only with a link to the original. Figures the page does not link carry the label `author, unsourced`. Status `fact-checked` means the quote and figures were checked again.
 
@@ -95,7 +95,7 @@ Status counts: extracted: 103.
 | Gabe Schneider | not stated | Business models | [Another year of pretending newsrooms never promised to diversify](https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/) | extracted |
 | Dmitry Shishkin | not stated | Builders and open models | [Newsrooms will plan tools the way they plan content](https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/) | extracted |
 | David Sleight | not stated | Sceptics and going offline | [Shattered is a choice](https://www.niemanlab.org/2026/12/shattered-is-a-choice/) | extracted |
-| Sophia Smith Galer | not stated | Business models | [Creator collaborations will price out the majority of of news media](https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/) | extracted |
+| Sophia Smith Galer | not stated | Business models | [Creator collaborations will price out most of news media](https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/) | extracted |
 | Emily Sweeney | not stated | Provenance and proof of human, Sceptics and going offline | [Amid the AI slop, newsrooms will embrace the weird and authentically local](https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/) | extracted |
 | Richard Tofel | not stated | The rest | [A critical year for keeping the opposition honest](https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/) | extracted |
 | Benjamin Toff | not stated | Business models, Provenance and proof of human, Sceptics and going offline | [Artisanal, organic, all-natural news](https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/) | extracted |

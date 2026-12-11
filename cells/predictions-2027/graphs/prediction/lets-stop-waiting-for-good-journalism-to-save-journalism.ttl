@@ -2,12 +2,6 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 
-<https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#evidence-1> a pred:Evidence ;
-    rdfs:label "not stated in text"@en ;
-    pred:kind "evidence" ;
-    pred:summary "Decline in press freedom. Source: Reporters Without Borders 2026 World Press Freedom Index, as cited by P. Kim Bui."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#claim> .
-
 <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#piece> a pred:Piece ;
     rdfs:label "Let’s stop waiting for good journalism to save journalism"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/p-kim-bui> ;

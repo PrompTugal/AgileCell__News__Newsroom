@@ -93,7 +93,7 @@
       "id": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/evidence-1",
       "label": "$96,000",
       "kind": "evidence",
-      "summary": "Hypothetical annual revenue if 40 newsrooms paid $200 a month for a tool. Source: author, unsourced."
+      "summary": "Hypothetical annual revenue if 40 newsrooms paid $200 a month for a tool. Source: author, unsourced. Illustrative, not a measurement."
     },
     {
       "id": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/evidence-2",
@@ -124,6 +124,42 @@
       "label": "Use AI coding assistants to build products without large technical teams",
       "kind": "recommendation",
       "summary": "Use AI coding assistants to build products without large technical teams."
+    },
+    {
+      "id": "now-we-will-all-build/piece",
+      "label": "Now we will all build",
+      "kind": "piece",
+      "summary": "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight. Quote: \"Coding agents are generally good at helping people think of potential edge cases\""
+    },
+    {
+      "id": "person:burt-herman",
+      "label": "Burt Herman",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "local-news-learns-to-finish-the-job/piece",
+      "label": "Local news learns to finish the job",
+      "kind": "piece",
+      "summary": "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on her planning background and Tom Rosenstiel's argument that journalism should help people improve communities, she predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox. Quote: \"Journalism has a last-mile problem.\""
+    },
+    {
+      "id": "person:nina-ignaczak",
+      "label": "Nina Ignaczak",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "newsrooms-will-plan-tools-the-way-they-plan-content/piece",
+      "label": "Newsrooms will plan tools the way they plan content",
+      "kind": "piece",
+      "summary": "Shishkin predicts newsrooms will add services and tools as a third pillar alongside commodity and original reporting, building on the trust they have earned in each topic. Tools should be planned on a regular calendar like content, after user-needs strategy, taxonomy and data are sorted, with audience participation making them hard to copy. Quote: \"Creativity multiplied by helpfulness equals media’s indispensability.\""
+    },
+    {
+      "id": "person:dmitry-shishkin",
+      "label": "Dmitry Shishkin",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -225,7 +261,7 @@
     {
       "from": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/evidence-1",
       "to": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/claim",
-      "rel": "supports"
+      "rel": "example-of"
     },
     {
       "from": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/evidence-2",
@@ -266,6 +302,57 @@
       "from": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/recommendation-3",
       "to": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/claim",
       "rel": "answers"
+    },
+    {
+      "from": "now-we-will-all-build/piece",
+      "to": "person:burt-herman",
+      "rel": "authored-by"
+    },
+    {
+      "from": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
+      "to": "now-we-will-all-build/piece",
+      "rel": "extends",
+      "note": "Branch adds a business model to Herman's builders: licensing tools to peer newsrooms."
+    },
+    {
+      "from": "person:ashley-woods-branch",
+      "to": "person:burt-herman",
+      "rel": "extends",
+      "note": "Branch adds a business model to Herman's builders: licensing tools to peer newsrooms."
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/piece",
+      "to": "person:nina-ignaczak",
+      "rel": "authored-by"
+    },
+    {
+      "from": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
+      "to": "local-news-learns-to-finish-the-job/piece",
+      "rel": "extends",
+      "note": "Branch describes licensing the Civic Action Toolbox that Ignaczak built to other newsrooms."
+    },
+    {
+      "from": "person:ashley-woods-branch",
+      "to": "person:nina-ignaczak",
+      "rel": "extends",
+      "note": "Branch describes licensing the Civic Action Toolbox that Ignaczak built to other newsrooms."
+    },
+    {
+      "from": "newsrooms-will-plan-tools-the-way-they-plan-content/piece",
+      "to": "person:dmitry-shishkin",
+      "rel": "authored-by"
+    },
+    {
+      "from": "newsrooms-will-plan-tools-the-way-they-plan-content/piece",
+      "to": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
+      "rel": "supports",
+      "note": "Both treat tools and services as products newsrooms should plan and offer regularly."
+    },
+    {
+      "from": "person:dmitry-shishkin",
+      "to": "person:ashley-woods-branch",
+      "rel": "supports",
+      "note": "Both treat tools and services as products newsrooms should plan and offer regularly."
     }
   ]
 }

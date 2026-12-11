@@ -106,6 +106,30 @@
       "label": "Use AI selectively for investigative and support tasks",
       "kind": "recommendation",
       "summary": "Use AI selectively for investigative and support tasks."
+    },
+    {
+      "id": "reality-bites/piece",
+      "label": "Reality bites",
+      "kind": "piece",
+      "summary": "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly. Quote: \"AI has become pretty good at some of the things journalists do.\""
+    },
+    {
+      "id": "person:ole-reimann",
+      "label": "Ole Reißmann",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "to-survive-ai-newsrooms-build-community-offline/piece",
+      "label": "To survive AI, newsrooms build community offline",
+      "kind": "piece",
+      "summary": "As AI summaries erode search traffic, newsrooms must focus on what AI cannot do: explaining why and how things happen, taking readers to the scene and meeting people face to face. Ryckman predicts The Colorado Sun and other newsrooms will be far more visible in person in 2027, building real community where readers help set the agenda. Quote: \"That's not something AI can take away from us.\""
+    },
+    {
+      "id": "person:larry-ryckman",
+      "label": "Larry Ryckman",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -238,6 +262,40 @@
       "from": "my-inbox-will-be-lousy-with-ai-products-i-dont-want/recommendation-3",
       "to": "my-inbox-will-be-lousy-with-ai-products-i-dont-want/claim",
       "rel": "answers"
+    },
+    {
+      "from": "reality-bites/piece",
+      "to": "person:ole-reimann",
+      "rel": "authored-by"
+    },
+    {
+      "from": "reality-bites/piece",
+      "to": "my-inbox-will-be-lousy-with-ai-products-i-dont-want/piece",
+      "rel": "contradicts",
+      "note": "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work."
+    },
+    {
+      "from": "person:ole-reimann",
+      "to": "person:christiaan-mader",
+      "rel": "contradicts",
+      "note": "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work."
+    },
+    {
+      "from": "to-survive-ai-newsrooms-build-community-offline/piece",
+      "to": "person:larry-ryckman",
+      "rel": "authored-by"
+    },
+    {
+      "from": "to-survive-ai-newsrooms-build-community-offline/piece",
+      "to": "my-inbox-will-be-lousy-with-ai-products-i-dont-want/piece",
+      "rel": "supports",
+      "note": "Both prefer deeper in-person community relationships over output and scale as the answer to AI."
+    },
+    {
+      "from": "person:larry-ryckman",
+      "to": "person:christiaan-mader",
+      "rel": "supports",
+      "note": "Both prefer deeper in-person community relationships over output and scale as the answer to AI."
     }
   ]
 }

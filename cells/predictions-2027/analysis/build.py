@@ -1,0 +1,298 @@
+#!/usr/bin/env python3
+"""Build the phase 3 analysis files from the corpus and the analyst's hand judgement.
+
+Reads:
+  corpus/corpus.json                    the records (mechanical source of truth)
+  analysis/judgement/themes.json        theme labels, summaries and per-piece assignments
+  analysis/judgement/relations.json     between-piece edges (supports, contradicts, extends)
+  analysis/judgement/contradictions.json  the contradictions, side by side
+  analysis/judgement/evidence.json      corrections to a record's evidence_strength, with notes
+  analysis/judgement/stakes.json        where the author's stated organisation gains
+  analysis/judgement/checkable.json     how to check each checkable prediction
+
+Writes, in analysis/:
+  themes.json, relations.json, contradictions.json, evidence.json, stakes.json,
+  checkable.json, checkable.md, and the counts block in README.md.
+
+Counts are mechanical; judgement stays in the judgement files. When new records arrive, run
+this again: pieces with no judgement yet fall back to the record's own values and are listed
+as pending in the output and on stderr. Edges or sides that name a slug not in the corpus are
+dropped with a warning.
+
+  python3 analysis/build.py [--cell DIR] [--strict]
+"""
+import argparse
+import json
+import re
+import sys
+from collections import Counter, OrderedDict
+from pathlib import Path
+
+CELL = Path(__file__).resolve().parent.parent
+THEME_IDS = ["ai-must-pay", "agents-as-readers", "builders-and-open-models",
+             "provenance-and-proof-of-human", "sceptics-and-offline", "business-models", "the-rest"]
+STRENGTHS = ["data", "mixed", "anecdote", "opinion"]
+RELS = {"supports", "contradicts", "extends"}
+BANNED = re.compile(r"\b(perfect|perfectly|best|most|largest|unusually|simple|almost|mostly)\b", re.I)
+UNSOURCED = ("author", "unnamed", "not stated")
+
+warnings = []
+
+
+def warn(msg):
+    warnings.append(msg)
+    print("warning:", msg, file=sys.stderr)
+
+
+def load(path, default=None):
+    if not path.exists():
+        return default
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def write_json(path, obj):
+    path.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def named_sources(rec):
+    return sorted({n["source"] for n in rec.get("numbers") or []
+                   if n.get("source") and not n["source"].lower().startswith(UNSOURCED)})
+
+
+def clean(text):
+    return re.sub(r"\s+\.$", ".", (text or "").strip())
+
+
+def build_themes(records, judge):
+    labels = {t["id"]: t for t in judge.get("themes", [])}
+    assign = judge.get("assignments", {})
+    final, pending, changed = OrderedDict(), [], []
+    for r in records:
+        s = r["slug"]
+        if s in assign:
+            ids = assign[s]
+        else:
+            ids = [t for t in r.get("themes") or [] if t in THEME_IDS][:2] or ["the-rest"]
+            pending.append(s)
+        bad = [t for t in ids if t not in THEME_IDS]
+        if bad or not 1 <= len(ids) <= 2:
+            raise SystemExit(f"themes: {s} has invalid assignment {ids}")
+        final[s] = ids
+        if sorted(ids) != sorted(r.get("themes") or []):
+            changed.append({"slug": s, "import": r.get("themes") or [], "now": ids})
+    for s in assign:
+        if s not in final:
+            warn(f"themes: assignment for {s}, which is not in the corpus; ignored")
+    if pending:
+        warn(f"themes: {len(pending)} piece(s) without a theme judgement, using the record's themes: {pending}")
+    themes = []
+    for tid in THEME_IDS:
+        t = labels.get(tid, {"label": tid, "summary": ""})
+        slugs = [s for s, ids in final.items() if tid in ids]
+        themes.append({"id": tid, "label": t["label"], "summary": t["summary"], "slugs": slugs, "count": len(slugs)})
+    return {"note": "Membership re-judged from content; a piece sits in one or two themes, so counts sum to more than the pieces.",
+            "pieces": len(records), "themes": themes, "assignments": final,
+            "changed_from_import": changed, "pending_judgement": pending}, final
+
+
+def build_relations(rels, by_slug):
+    kept = []
+    for i, r in enumerate(rels):
+        if r.get("rel") not in RELS:
+            raise SystemExit(f"relations[{i}]: bad rel {r.get('rel')}")
+        missing = [x for x in (r.get("from_slug"), r.get("to_slug")) if x not in by_slug]
+        if missing:
+            warn(f"relations[{i}]: {missing} not in the corpus; skipped")
+            continue
+        if r["from_slug"] == r["to_slug"]:
+            raise SystemExit(f"relations[{i}]: a piece cannot relate to itself")
+        kept.append({k: r[k] for k in ("from_slug", "to_slug", "rel", "why")})
+    pairs = Counter(tuple(sorted((r["from_slug"], r["to_slug"]))) for r in kept)
+    for p, n in pairs.items():
+        if n > 1:
+            warn(f"relations: {n} edges between {p}")
+    return kept
+
+
+def build_contradictions(judge, by_slug):
+    out = []
+    for c in judge.get("contradictions", []):
+        c = json.loads(json.dumps(c))
+        for side in ("a", "b"):
+            keep = [s for s in c[side]["slugs"] if s in by_slug]
+            for s in set(c[side]["slugs"]) - set(keep):
+                warn(f"contradictions/{c['id']}/{side}: {s} not in the corpus; dropped")
+            c[side]["slugs"] = keep
+            c[side]["authors"] = [by_slug[s]["author"]["name"] for s in keep]
+        out.append(c)
+    return {"contradictions": out}
+
+
+def build_evidence(records, judge, themes_of):
+    over = judge.get("overrides", {})
+    rows, flags = [], []
+    for r in records:
+        s, recorded = r["slug"], r.get("evidence_strength")
+        src = named_sources(r)
+        nums = len(r.get("numbers") or [])
+        if s in over:
+            strength, note = over[s]["strength"], over[s]["note"]
+        else:
+            strength = recorded
+            note = (f"As recorded: {nums} figure(s), {len(src)} with a named source"
+                    + (f" ({'; '.join(src)})." if src else "."))
+            if recorded in ("opinion", "anecdote") and src:
+                flags.append(s)
+        if strength not in STRENGTHS:
+            raise SystemExit(f"evidence: {s} has strength {strength}")
+        rows.append({"slug": s, "author": r["author"]["name"], "strength": strength,
+                     "recorded": recorded, "corrected": strength != recorded, "note": note})
+    if flags:
+        warn(f"evidence: rated opinion/anecdote but cite a named source, no judgement yet: {flags}")
+    by_theme = OrderedDict((t, OrderedDict((k, 0) for k in STRENGTHS)) for t in THEME_IDS)
+    for row in rows:
+        for t in themes_of[row["slug"]]:
+            by_theme[t][row["strength"]] += 1
+    summary = {"pieces": len(rows),
+               "by_strength": OrderedDict((k, sum(1 for x in rows if x["strength"] == k)) for k in STRENGTHS),
+               "corrected": sum(1 for x in rows if x["corrected"]),
+               "by_theme": by_theme,
+               "to_review": flags}
+    return {"note": "Scale: data (rests on named figures), mixed (some named sources plus argument or own experience), "
+                    "anecdote (examples and own experience), opinion (argument). A piece citing a named study or report is at least mixed.",
+            "records": rows, "summary": summary}
+
+
+def build_stakes(records, judge):
+    st = judge.get("stakes", {})
+    rows, pending = [], []
+    for r in records:
+        gain = st.get(r["slug"])
+        if gain is None:
+            pending.append(r["slug"])
+            gain = "pending judgement"
+        rows.append({"slug": r["slug"], "author": r["author"]["name"],
+                     "role_as_stated": r["author"].get("role_as_stated"), "gain": gain})
+    if pending:
+        warn(f"stakes: {len(pending)} piece(s) without a judgement: {pending}")
+    return {"note": judge.get("note", ""), "stakes": rows,
+            "summary": {"pieces": len(rows), "none_evident": sum(1 for x in rows if x["gain"] == "none evident"),
+                        "pending": pending}}
+
+
+def build_checkable(records, judge):
+    how = judge.get("how", {})
+    items = []
+    for r in records:
+        for i, p in enumerate(r.get("predictions") or []):
+            if not p.get("checkable"):
+                continue
+            key = f"{r['slug']}#{i}"
+            items.append({"slug": r["slug"], "author": r["author"]["name"], "prediction": clean(p["text"]),
+                          "how_to_check": how.get(key, "pending: method not yet written"),
+                          "link": r["url"], "score_in": "December 2027", "result": None})
+            if key not in how:
+                warn(f"checkable: no method for {key}")
+    for key in how:
+        s, _, i = key.partition("#")
+        if not any(x["slug"] == s for x in items):
+            warn(f"checkable: method for {key}, which is not a checkable prediction in the corpus")
+    return {"note": "Every prediction the records flag as checkable, to score in December 2027.", "count": len(items), "items": items}
+
+
+def checkable_md(chk):
+    lines = ["# Checkable predictions, to score in December 2027", "",
+             f"{chk['count']} predictions the records flag as checkable. Generated by `analysis/build.py` from "
+             "`corpus/corpus.json` and `analysis/judgement/checkable.json`; do not edit by hand.", "",
+             "| # | Author | Prediction | How to check | Result |", "| --- | --- | --- | --- | --- |"]
+    for n, it in enumerate(chk["items"], 1):
+        cell = lambda x: x.replace("|", "\\|")
+        lines.append(f"| {n} | [{it['author']}]({it['link']}) | {cell(it['prediction'])} | {cell(it['how_to_check'])} | |")
+    return "\n".join(lines) + "\n"
+
+
+def counts_block(records, themes, rels, contra, ev, stakes, chk):
+    rc = Counter(r["rel"] for r in rels)
+    lines = ["<!-- counts:start (generated by analysis/build.py) -->",
+             f"- Pieces in the corpus: {len(records)}.",
+             "- Themes (a piece may sit in two): " + ", ".join(f"{t['label']} {t['count']}" for t in themes["themes"]) + ".",
+             f"- Theme assignments changed from the import: {len(themes['changed_from_import'])}.",
+             f"- Relations: {len(rels)} ({rc['contradicts']} contradicts, {rc['supports']} supports, {rc['extends']} extends).",
+             f"- Contradictions: {len(contra['contradictions'])}.",
+             "- Evidence: " + ", ".join(f"{k} {v}" for k, v in ev["summary"]["by_strength"].items())
+             + f"; {ev['summary']['corrected']} corrected from the record.",
+             f"- Stakes: {stakes['summary']['none_evident']} none evident; {len(stakes['summary']['pending'])} pending.",
+             f"- Checkable predictions: {chk['count']}.",
+             "<!-- counts:end -->"]
+    return "\n".join(lines)
+
+
+def style_check(cell):
+    texts = []
+    for name in ("themes.json", "relations.json", "contradictions.json", "evidence.json", "stakes.json", "checkable.json"):
+        d = load(cell / "analysis" / "judgement" / name)
+        if d is None:
+            continue
+        def walk(x, key=None):
+            if isinstance(x, dict):
+                for k, v in x.items():
+                    walk(v, k)
+            elif isinstance(x, list):
+                for v in x:
+                    walk(v, key)
+            elif isinstance(x, str) and key not in ("from_slug", "to_slug", "id", "slugs") and not re.fullmatch(r"[a-z0-9-]+", x):
+                texts.append((name, x))
+        walk(d)
+    for name in ("gaps.md", "README.md"):
+        p = cell / "analysis" / name
+        if p.exists():
+            body = re.sub(r"https?://\S+|`[^`]*`|\([a-z0-9/#.-]+\)", "", p.read_text(encoding="utf-8"))
+            texts.append((name, body))
+    for name, t in texts:
+        if "—" in t:
+            warn(f"style: em dash in {name}: {t[:80]}")
+        for m in BANNED.finditer(t):
+            warn(f"style: '{m.group(0)}' in {name}: ...{t[max(0, m.start() - 40):m.end() + 40]}...")
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--cell", type=Path, default=CELL)
+    ap.add_argument("--strict", action="store_true", help="exit non-zero on any warning")
+    a = ap.parse_args()
+    cell, an = a.cell, a.cell / "analysis"
+    j = lambda n: load(an / "judgement" / n, {})
+    records = load(cell / "corpus" / "corpus.json")["records"]
+    by_slug = {r["slug"]: r for r in records}
+
+    themes, themes_of = build_themes(records, j("themes.json"))
+    rels = build_relations(load(an / "judgement" / "relations.json", []), by_slug)
+    contra = build_contradictions(j("contradictions.json"), by_slug)
+    ev = build_evidence(records, j("evidence.json"), themes_of)
+    stakes = build_stakes(records, j("stakes.json"))
+    chk = build_checkable(records, j("checkable.json"))
+
+    write_json(an / "themes.json", themes)
+    write_json(an / "relations.json", rels)
+    write_json(an / "contradictions.json", contra)
+    write_json(an / "evidence.json", ev)
+    write_json(an / "stakes.json", stakes)
+    write_json(an / "checkable.json", chk)
+    (an / "checkable.md").write_text(checkable_md(chk), encoding="utf-8")
+
+    readme = an / "README.md"
+    block = counts_block(records, themes, rels, contra, ev, stakes, chk)
+    if readme.exists():
+        body = readme.read_text(encoding="utf-8")
+        new = re.sub(r"<!-- counts:start.*?<!-- counts:end -->", block, body, flags=re.S)
+        if new == body and block not in body:
+            warn("README.md has no counts markers; counts not written")
+        readme.write_text(new, encoding="utf-8")
+    style_check(cell)
+    print(block)
+    if a.strict and warnings:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

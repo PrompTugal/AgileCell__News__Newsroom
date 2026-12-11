@@ -124,6 +124,18 @@
       "label": "Invest in fundraising capacity, including staff and board-led introductions and asks",
       "kind": "recommendation",
       "summary": "Invest in fundraising capacity, including staff and board-led introductions and asks."
+    },
+    {
+      "id": "local-news-funding-builds-learning-in/piece",
+      "label": "Local news funding builds learning in",
+      "kind": "piece",
+      "summary": "Darr argues that local news produces wide civic benefits, from crowdfunding success to lower loneliness and fairer mortgage lending, that clicks and pageviews cannot capture. As funders and policymakers increasingly treat local news as civic infrastructure, they will want evidence of civic return. He urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms. Quote: \"Randomization, when feasible, is the gold standard.\""
+    },
+    {
+      "id": "person:joshua-p-darr",
+      "label": "Joshua P. Darr",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -286,6 +298,23 @@
       "from": "local-news-funding-goes-local/recommendation-3",
       "to": "local-news-funding-goes-local/claim",
       "rel": "answers"
+    },
+    {
+      "from": "local-news-funding-builds-learning-in/piece",
+      "to": "person:joshua-p-darr",
+      "rel": "authored-by"
+    },
+    {
+      "from": "local-news-funding-builds-learning-in/piece",
+      "to": "local-news-funding-goes-local/piece",
+      "rel": "extends",
+      "note": "Darr asks that the local funding Anglin expects be paired with research design that measures civic return."
+    },
+    {
+      "from": "person:joshua-p-darr",
+      "to": "person:dale-r-anglin",
+      "rel": "extends",
+      "note": "Darr asks that the local funding Anglin expects be paired with research design that measures civic return."
     }
   ]
 }

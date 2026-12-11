@@ -7,7 +7,7 @@
   "nodes": [
     {
       "id": "creator-collaborations-will-price-out-most-of-news-media/piece",
-      "label": "Creator collaborations will price out the majority of of news media",
+      "label": "Creator collaborations will price out most of news media",
       "kind": "piece",
       "summary": "Smith Galer argues that newsrooms which held back from working with creators missed the moment when top talent was affordable, as leading creators have since professionalised and scaled. In 2027 the majority of newsrooms will only afford small deals with smaller creators, while deeper partnerships like co-owned IP will be out of reach, and even smaller creators may decline if they can earn similar sums independently. Quote: \"Those working at the top of their game have professionalized and scaled.\""
     },
@@ -94,6 +94,18 @@
       "label": "Consider offering creators new kinds of services (implied)",
       "kind": "recommendation",
       "summary": "Consider offering creators new kinds of services (implied)."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "label": "Publishers build a creator army to defend their subs business",
+      "kind": "piece",
+      "summary": "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition. Quote: \"The reality is that the days of free attention are waning\""
+    },
+    {
+      "id": "person:ryan-kellett",
+      "label": "Ryan Kellett",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -221,6 +233,23 @@
       "from": "creator-collaborations-will-price-out-most-of-news-media/recommendation-3",
       "to": "creator-collaborations-will-price-out-most-of-news-media/claim",
       "rel": "answers"
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "to": "person:ryan-kellett",
+      "rel": "authored-by"
+    },
+    {
+      "from": "creator-collaborations-will-price-out-most-of-news-media/piece",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "rel": "extends",
+      "note": "Smith Galer expects top creators to be priced out of reach, leaving the smaller creators Kellett already recommends."
+    },
+    {
+      "from": "person:sophia-smith-galer",
+      "to": "person:ryan-kellett",
+      "rel": "extends",
+      "note": "Smith Galer expects top creators to be priced out of reach, leaving the smaller creators Kellett already recommends."
     }
   ]
 }

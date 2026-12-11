@@ -1,26 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-
-<https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#piece> a pred:Piece ;
-    rdfs:label "The news industry will stop worrying and learn to love AI slop"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/ethan-toven-lindsey> ;
-    pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#claim>,
-        <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#claim-1>,
-        <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#claim-2>,
-        <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#claim-3>,
-        <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#claim-4>,
-        <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#prediction-3>,
-        <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#recommendation-2> ;
-    pred:summary "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's feed, Toven-Lindsey argues publishers should stop fighting entertainment for attention in social feeds. As feeds fill with low-quality AI content, real journalism will stand out by contrast, and audiences will enjoy both while knowing which is which. Quote: \"I didn't hate them.\""@en .
-
-<https://promptugal.news/id/pred/person/ethan-toven-lindsey> a pred:Person ;
-    rdfs:label "Ethan Toven-Lindsey"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#claim-1> a pred:Claim ;
     rdfs:label "AI-generated 'slop' can be genuinely entertaining, and its volume will keep growing"@en ;
@@ -73,6 +53,36 @@
     pred:kind "recommendation" ;
     pred:summary "Position journalism as the trustworthy contrast to the flood of synthetic content."@en .
 
+<https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> a pred:Piece ;
+    rdfs:label "Artisanal, organic, all-natural news"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/benjamin-toff> ;
+    pred:kind "piece" ;
+    pred:summary "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. He acknowledges this is expensive and unproven as a business. Quote: \"It is not enough to merely meet audiences where they are.\""@en .
+
+<https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#piece> a pred:Piece ;
+    rdfs:label "The future of news is funnier"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/tylisa-c-johnson> ;
+    pred:kind "piece" ;
+    pred:summary "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must rethink delivery, and predicts that in 2027 more will use humour deliberately to build readership and loyalty. Drawing on satire's long history and Poynter's own meme experience, she says humour attracts people who would scroll past news and can speak truth to power. Quote: \"Humor offers audiences and journalists catharsis, and also connection.\""@en .
+
+<https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#piece> a pred:Piece ;
+    rdfs:label "The news industry will stop worrying and learn to love AI slop"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ethan-toven-lindsey> ;
+    pred:contradicts <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#piece> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#claim>,
+        <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#claim-1>,
+        <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#claim-2>,
+        <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#claim-3>,
+        <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#claim-4>,
+        <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#recommendation-2> ;
+    pred:summary "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's feed, Toven-Lindsey argues publishers should stop fighting entertainment for attention in social feeds. As feeds fill with low-quality AI content, real journalism will stand out by contrast, and audiences will enjoy both while knowing which is which. Quote: \"I didn't hate them.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> .
+
 <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#prediction-1> a pred:Prediction ;
     rdfs:label "In 2027 publishers will accept AI slop in feeds and define themselves against it"@en ;
     pred:kind "prediction" ;
@@ -88,6 +98,23 @@
     pred:kind "prediction" ;
     pred:summary "Local news sites will be where people turn for fast, accurate answers on local matters."@en .
 
+<https://promptugal.news/id/pred/person/benjamin-toff> a pred:Person ;
+    rdfs:label "Benjamin Toff"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/ethan-toven-lindsey> a pred:Person ;
+    rdfs:label "Ethan Toven-Lindsey"@en ;
+    pred:contradicts <https://promptugal.news/id/pred/person/tylisa-c-johnson> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/benjamin-toff> .
+
+<https://promptugal.news/id/pred/person/tylisa-c-johnson> a pred:Person ;
+    rdfs:label "TyLisa C. Johnson"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
 <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#claim> a pred:Claim ;
     rdfs:label "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#org-kqed>,
@@ -98,4 +125,28 @@
     pred:supports <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#prediction-1>,
         <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#prediction-2>,
         <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#prediction-3> .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#piece> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#piece> ;
+    pred:note "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#piece> ;
+    pred:note "Both expect feeds to fill with AI content and real journalism to define itself by contrast."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/tylisa-c-johnson> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://promptugal.news/id/pred/person/ethan-toven-lindsey> ;
+    pred:note "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/benjamin-toff> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/ethan-toven-lindsey> ;
+    pred:note "Both expect feeds to fill with AI content and real journalism to define itself by contrast."@en .
 

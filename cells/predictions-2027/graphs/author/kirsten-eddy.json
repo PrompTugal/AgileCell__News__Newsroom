@@ -112,6 +112,18 @@
       "label": "Account for time constraints, perceived relevance, access and personal responsibilities",
       "kind": "recommendation",
       "summary": "Account for time constraints, perceived relevance, access and personal responsibilities."
+    },
+    {
+      "id": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/piece",
+      "label": "The year we learn to stop worrying and love audience capture",
+      "kind": "piece",
+      "summary": "Journalists have long feared that pandering to audiences undermines independent news judgment, a worry now labelled audience capture. Pressman argues the concern is old, that subscription fatigue and niche media make audience responsiveness unavoidable, and that knowing and serving the audience should be seen as adaptation rather than capitulation. Quote: \"Knowing what your audience wants and trying to give it to them isn't a bad thing.\""
+    },
+    {
+      "id": "person:matthew-pressman",
+      "label": "Matthew Pressman",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -254,6 +266,23 @@
       "from": "journalisms-class-divides-will-become-harder-to-ignore/recommendation-3",
       "to": "journalisms-class-divides-will-become-harder-to-ignore/claim",
       "rel": "answers"
+    },
+    {
+      "from": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/piece",
+      "to": "person:matthew-pressman",
+      "rel": "authored-by"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/piece",
+      "to": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/piece",
+      "rel": "extends",
+      "note": "Eddy notes that the audiences who pay skew affluent and educated, which complicates Pressman's case for serving the audience."
+    },
+    {
+      "from": "person:kirsten-eddy",
+      "to": "person:matthew-pressman",
+      "rel": "extends",
+      "note": "Eddy notes that the audiences who pay skew affluent and educated, which complicates Pressman's case for serving the audience."
     }
   ]
 }

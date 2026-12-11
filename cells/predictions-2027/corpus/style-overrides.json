@@ -1,5 +1,5 @@
 {
-  "note": "House-style rewrites applied to our paraphrase on import (the brief bans superlatives and a few words). Exact phrase first, then the generic rules. Meaning is kept.",
+  "note": "House-style rewrites of our paraphrase only (theses, claims, predictions, recommendations, what each piece says about an organisation). Headlines, names, figures and figure definitions keep the page's wording. Exact phrases first, then word rules; a phrase that is a figure is never rewritten.",
   "phrases": [
     [
       "Most-used US platform",
@@ -92,6 +92,70 @@
     [
       "Unbundle your best writers",
       "Unbundle your top writers"
+    ],
+    [
+      "price out most of",
+      "price out the bulk of"
+    ],
+    [
+      "The most forward-looking newsrooms",
+      "Forward-looking newsrooms"
+    ],
+    [
+      "but most will stay",
+      "but the majority will stay"
+    ],
+    [
+      "for most media organisations",
+      "for the majority of media organisations"
+    ],
+    [
+      "In 2027 most newsrooms",
+      "In 2027 the majority of newsrooms"
+    ],
+    [
+      "Most news organisations",
+      "The majority of news organisations"
+    ],
+    [
+      "from most residents",
+      "from the majority of residents"
+    ],
+    [
+      "that most AI products",
+      "that the majority of AI products"
+    ],
+    [
+      "Most vendor pitches",
+      "The majority of vendor pitches"
+    ],
+    [
+      "because most people",
+      "because the majority of people"
+    ],
+    [
+      "Most newsrooms will",
+      "The majority of newsrooms will"
+    ],
+    [
+      "Most INN members",
+      "A majority of INN members"
+    ],
+    [
+      "Most paywalls",
+      "The majority of paywalls"
+    ],
+    [
+      "Most mainstream",
+      "The majority of mainstream"
+    ],
+    [
+      "Most surveyed residents",
+      "The majority of surveyed residents"
+    ],
+    [
+      "in most places",
+      "in the majority of places"
     ]
   ],
   "words": [
@@ -118,18 +182,6 @@
     [
       "\\bperfect\\b",
       "flawless"
-    ],
-    [
-      "^Most ",
-      "The majority of "
-    ],
-    [
-      "(?<=[.;:] )Most ",
-      "The majority of "
-    ],
-    [
-      "\\bmost (?=[A-Za-z])",
-      "the majority of "
     ]
   ]
 }

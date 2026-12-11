@@ -93,7 +93,7 @@
       "id": "evidence-1",
       "label": "$96,000",
       "kind": "evidence",
-      "summary": "Hypothetical annual revenue if 40 newsrooms paid $200 a month for a tool. Source: author, unsourced."
+      "summary": "Hypothetical annual revenue if 40 newsrooms paid $200 a month for a tool. Source: author, unsourced. Illustrative, not a measurement."
     },
     {
       "id": "evidence-2",
@@ -225,7 +225,7 @@
     {
       "from": "evidence-1",
       "to": "claim",
-      "rel": "supports"
+      "rel": "example-of"
     },
     {
       "from": "evidence-2",

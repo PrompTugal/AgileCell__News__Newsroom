@@ -1,11 +1,12 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#evidence-1> a pred:Evidence ;
     rdfs:label "$96,000"@en ;
+    pred:example-of <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim> ;
     pred:kind "evidence" ;
-    pred:summary "Hypothetical annual revenue if 40 newsrooms paid $200 a month for a tool. Source: author, unsourced."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim> .
+    pred:summary "Hypothetical annual revenue if 40 newsrooms paid $200 a month for a tool. Source: author, unsourced. Illustrative, not a measurement."@en .
 
 <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#evidence-2> a pred:Evidence ;
     rdfs:label "four other publications"@en ;
@@ -18,27 +19,6 @@
     pred:kind "evidence" ;
     pred:summary "Outlets that asked to join the Toolbox. Source: author, unsourced."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim> .
-
-<https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#piece> a pred:Piece ;
-    rdfs:label "Behold, a new cottage industry of journalism entrepreneurs"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/ashley-woods-branch> ;
-    pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim>,
-        <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim-1>,
-        <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim-2>,
-        <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim-3>,
-        <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim-4>,
-        <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim-5>,
-        <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#recommendation-2>,
-        <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#recommendation-3> ;
-    pred:summary "Branch argues that newsrooms always had the expertise and ideas to build problem-solving products for their communities but lacked the money. AI has cut the cost of building, so small newsrooms can now create and license specialised tools to peers, turning journalists into small product developers by 2027. Quote: \"It was never our imagination that was the problem. It was the bottom line.\""@en .
-
-<https://promptugal.news/id/pred/person/ashley-woods-branch> a pred:Person ;
-    rdfs:label "Ashley Woods Branch"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim-1> a pred:Claim ;
     rdfs:label "Newsroom institutional knowledge is more valuable than ever despite cuts"@en ;
@@ -113,10 +93,70 @@
     pred:kind "recommendation" ;
     pred:summary "Use AI coding assistants to build products without large technical teams."@en .
 
+<https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/#piece> a pred:Piece ;
+    rdfs:label "Newsrooms will plan tools the way they plan content"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/dmitry-shishkin> ;
+    pred:kind "piece" ;
+    pred:summary "Shishkin predicts newsrooms will add services and tools as a third pillar alongside commodity and original reporting, building on the trust they have earned in each topic. Tools should be planned on a regular calendar like content, after user-needs strategy, taxonomy and data are sorted, with audience participation making them hard to copy. Quote: \"Creativity multiplied by helpfulness equals media’s indispensability.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#piece> .
+
+<https://promptugal.news/id/pred/person/dmitry-shishkin> a pred:Person ;
+    rdfs:label "Dmitry Shishkin"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/ashley-woods-branch> .
+
 <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#prediction-1> a pred:Prediction ;
     rdfs:label "By 2027 newsrooms will increasingly act as small, specialised product developers serving…"@en ;
     pred:kind "prediction" ;
     pred:summary "By 2027 newsrooms will increasingly act as small, specialised product developers serving their communities."@en .
+
+<https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#piece> a pred:Piece ;
+    rdfs:label "Local news learns to finish the job"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/nina-ignaczak> ;
+    pred:kind "piece" ;
+    pred:summary "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on her planning background and Tom Rosenstiel's argument that journalism should help people improve communities, she predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox. Quote: \"Journalism has a last-mile problem.\""@en .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> a pred:Piece ;
+    rdfs:label "Now we will all build"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/burt-herman> ;
+    pred:kind "piece" ;
+    pred:summary "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight. Quote: \"Coding agents are generally good at helping people think of potential edge cases\""@en .
+
+<https://promptugal.news/id/pred/person/burt-herman> a pred:Person ;
+    rdfs:label "Burt Herman"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/nina-ignaczak> a pred:Person ;
+    rdfs:label "Nina Ignaczak"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#piece> a pred:Piece ;
+    rdfs:label "Behold, a new cottage industry of journalism entrepreneurs"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ashley-woods-branch> ;
+    pred:extends <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#piece>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim>,
+        <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim-1>,
+        <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim-2>,
+        <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim-3>,
+        <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim-4>,
+        <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim-5>,
+        <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#recommendation-3> ;
+    pred:summary "Branch argues that newsrooms always had the expertise and ideas to build problem-solving products for their communities but lacked the money. AI has cut the cost of building, so small newsrooms can now create and license specialised tools to peers, turning journalists into small product developers by 2027. Quote: \"It was never our imagination that was the problem. It was the bottom line.\""@en .
+
+<https://promptugal.news/id/pred/person/ashley-woods-branch> a pred:Person ;
+    rdfs:label "Ashley Woods Branch"@en ;
+    pred:extends <https://promptugal.news/id/pred/person/burt-herman>,
+        <https://promptugal.news/id/pred/person/nina-ignaczak> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim> a pred:Claim ;
     rdfs:label "Branch argues that newsrooms always had the expertise and ideas to build problem-solving…"@en ;
@@ -128,4 +168,40 @@
     pred:kind "claim" ;
     pred:summary "Branch argues that newsrooms always had the expertise and ideas to build problem-solving products for their communities but lacked the money. AI has cut the cost of building, so small newsrooms can now create and license specialised tools to peers, turning journalists into small product developers by 2027."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#prediction-1> .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/nina-ignaczak> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://promptugal.news/id/pred/person/ashley-woods-branch> ;
+    pred:note "Branch describes licensing the Civic Action Toolbox that Ignaczak built to other newsrooms."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/ashley-woods-branch> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/dmitry-shishkin> ;
+    pred:note "Both treat tools and services as products newsrooms should plan and offer regularly."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/burt-herman> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://promptugal.news/id/pred/person/ashley-woods-branch> ;
+    pred:note "Branch adds a business model to Herman's builders: licensing tools to peer newsrooms."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/#piece> ;
+    pred:note "Both treat tools and services as products newsrooms should plan and offer regularly."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#piece> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#piece> ;
+    pred:note "Branch describes licensing the Civic Action Toolbox that Ignaczak built to other newsrooms."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#piece> ;
+    pred:note "Branch adds a business model to Herman's builders: licensing tools to peer newsrooms."@en .
 

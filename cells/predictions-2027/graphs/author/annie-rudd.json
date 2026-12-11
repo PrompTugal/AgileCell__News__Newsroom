@@ -94,6 +94,30 @@
       "label": "Treat data as social and interpretive rather than presenting it as neutral",
       "kind": "recommendation",
       "summary": "Treat data as social and interpretive rather than presenting it as neutral."
+    },
+    {
+      "id": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "label": "The backlash against AI slop is just getting started",
+      "kind": "piece",
+      "summary": "Green makes two predictions: public backlash against low-quality AI content will persist even as the technology improves, creating demand for authentic, community-building local journalism; and journalism, higher education and funders will form new partnerships supporting local reporting and young people. Both rest on people's enduring need for human connection and meaning. Quote: \"Even amid the tidal wave of AI-generated content, people still value the human element.\""
+    },
+    {
+      "id": "person:melanie-c-green",
+      "label": "Melanie C. Green",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "make-another-bet-on-visual-journalism/piece",
+      "label": "Make another bet on visual journalism",
+      "kind": "piece",
+      "summary": "Adegoke argues that visual journalism has grown more slowly than expected, but audiences are now there and AI-made cheap content makes credibility and memorability more valuable. Visuals built on original reporting and proprietary data should be central to reporting, helping explain what text cannot and rebuild trust by showing how journalists know what they report. Quote: \"Visual journalism is not just about making journalism easier to consume.\""
+    },
+    {
+      "id": "person:yinka-adegoke",
+      "label": "Yinka Adegoke",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -206,6 +230,40 @@
       "from": "the-future-of-data-visualization-is-hand-drawn/recommendation-2",
       "to": "the-future-of-data-visualization-is-hand-drawn/claim",
       "rel": "answers"
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "to": "person:melanie-c-green",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/piece",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "rel": "supports",
+      "note": "Rudd expects audiences tired of misleading AI visuals to value human-made data visualisation, in line with Green's backlash against slop."
+    },
+    {
+      "from": "person:annie-rudd",
+      "to": "person:melanie-c-green",
+      "rel": "supports",
+      "note": "Rudd expects audiences tired of misleading AI visuals to value human-made data visualisation, in line with Green's backlash against slop."
+    },
+    {
+      "from": "make-another-bet-on-visual-journalism/piece",
+      "to": "person:yinka-adegoke",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/piece",
+      "to": "make-another-bet-on-visual-journalism/piece",
+      "rel": "extends",
+      "note": "Rudd narrows Adegoke's case for visual journalism to human-made, socially oriented data visualisation."
+    },
+    {
+      "from": "person:annie-rudd",
+      "to": "person:yinka-adegoke",
+      "rel": "extends",
+      "note": "Rudd narrows Adegoke's case for visual journalism to human-made, socially oriented data visualisation."
     }
   ]
 }

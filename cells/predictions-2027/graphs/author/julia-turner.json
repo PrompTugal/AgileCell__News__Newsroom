@@ -112,6 +112,30 @@
       "label": "Experiment with business structures, including for-profit ones",
       "kind": "recommendation",
       "summary": "Experiment with business structures, including for-profit ones."
+    },
+    {
+      "id": "were-going-to-tackle-the-proximity-paradox/piece",
+      "label": "We're going to tackle the proximity paradox",
+      "kind": "piece",
+      "summary": "A Cityside survey in Marin County found people overwhelmingly value local news yet find it harder to get information the closer to home it is, a pattern called the proximity paradox. Knobel argues local newsrooms, which will never return to past staffing levels, must be ruthlessly selective, exploit their physical closeness to communities and invest as much in audience development as in reporting. Quote: \"The closer to home, the tougher it is to find news and information.\""
+    },
+    {
+      "id": "person:lance-knobel",
+      "label": "Lance Knobel",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "the-year-that-local-news-becomes-an-investable-asset/piece",
+      "label": "The year that local news becomes an investable asset",
+      "kind": "piece",
+      "summary": "Local news is widely seen as a poor investment after decades of decline, leaving outlets with few ways to raise growth capital. Nash argues that impact investment tools beyond grants, such as Knight's forgivable loan to Indiegraf, its stake in Village Media and the Local News Impact Investment Fund, are beginning to reframe local news as worth investing in, with returns recycled into more newsrooms. Quote: \"Philanthropy alone can’t address the local news crisis.\""
+    },
+    {
+      "id": "person:amalie-nash",
+      "label": "Amalie Nash",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -244,6 +268,40 @@
       "from": "well-see-a-for-profit-boom-in-local-news/recommendation-3",
       "to": "well-see-a-for-profit-boom-in-local-news/claim",
       "rel": "answers"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/piece",
+      "to": "person:lance-knobel",
+      "rel": "authored-by"
+    },
+    {
+      "from": "were-going-to-tackle-the-proximity-paradox/piece",
+      "to": "well-see-a-for-profit-boom-in-local-news/piece",
+      "rel": "contradicts",
+      "note": "Knobel expects the nonprofit model to win for local news in the majority of places; Turner expects a for-profit and hybrid boom."
+    },
+    {
+      "from": "person:lance-knobel",
+      "to": "person:julia-turner",
+      "rel": "contradicts",
+      "note": "Knobel expects the nonprofit model to win for local news in the majority of places; Turner expects a for-profit and hybrid boom."
+    },
+    {
+      "from": "the-year-that-local-news-becomes-an-investable-asset/piece",
+      "to": "person:amalie-nash",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-year-that-local-news-becomes-an-investable-asset/piece",
+      "to": "well-see-a-for-profit-boom-in-local-news/piece",
+      "rel": "supports",
+      "note": "Both describe funders moving from grants to investment in local news."
+    },
+    {
+      "from": "person:amalie-nash",
+      "to": "person:julia-turner",
+      "rel": "supports",
+      "note": "Both describe funders moving from grants to investment in local news."
     }
   ]
 }

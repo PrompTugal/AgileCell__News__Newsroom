@@ -118,6 +118,18 @@
       "label": "Convening organisers should create press and early-career fellow tracks",
       "kind": "recommendation",
       "summary": "Convening organisers should create press and early-career fellow tracks."
+    },
+    {
+      "id": "journalism-will-rebuild-the-apprenticeship-ladder/piece",
+      "label": "Journalism will rebuild the apprenticeship ladder",
+      "kind": "piece",
+      "summary": "Lowe argues that AI now completes routine tasks like archive and records searches in moments, freeing time but removing the learning those tasks once carried, such as patience, verification and news judgement. With fewer editors and coaches and rising expectations of young journalists, she predicts 2027's debate will move from whether trainees use AI to how mentorship and experience are preserved, and calls for a new apprenticeship pathway rather than a rebuilt old one. Quote: \"We don’t need to recreate the old ladder.\""
+    },
+    {
+      "id": "person:mira-lowe",
+      "label": "Mira Lowe",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -265,6 +277,23 @@
       "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/recommendation-3",
       "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/claim",
       "rel": "answers"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/piece",
+      "to": "person:mira-lowe",
+      "rel": "authored-by"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/piece",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "rel": "supports",
+      "note": "Both see AI and cuts removing the entry-level work that trained young reporters and ask for a new apprenticeship path."
+    },
+    {
+      "from": "person:mira-lowe",
+      "to": "person:mallory-johns",
+      "rel": "supports",
+      "note": "Both see AI and cuts removing the entry-level work that trained young reporters and ask for a new apprenticeship path."
     }
   ]
 }

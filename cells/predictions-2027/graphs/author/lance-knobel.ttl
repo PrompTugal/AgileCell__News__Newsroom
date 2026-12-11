@@ -1,4 +1,5 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#evidence-1> a pred:Evidence ;
@@ -43,27 +44,12 @@
     pred:summary "Reporters at the Oakland Tribune when sold in 1992. Source: author, unsourced."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim> .
 
-<https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> a pred:Piece ;
-    rdfs:label "We're going to tackle the proximity paradox"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/lance-knobel> ;
+<https://www.niemanlab.org/2026/12/local-will-really-mean-local/#piece> a pred:Piece ;
+    rdfs:label "\"Local\" will really mean local"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/donna-ladd> ;
     pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim>,
-        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim-1>,
-        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim-2>,
-        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim-3>,
-        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim-4>,
-        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim-5>,
-        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#recommendation-2>,
-        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#recommendation-3>,
-        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#recommendation-4> ;
-    pred:summary "A Cityside survey in Marin County found people overwhelmingly value local news yet find it harder to get information the closer to home it is, a pattern called the proximity paradox. Knobel argues local newsrooms, which will never return to past staffing levels, must be ruthlessly selective, exploit their physical closeness to communities and invest as much in audience development as in reporting. Quote: \"The closer to home, the tougher it is to find news and information.\""@en .
-
-<https://promptugal.news/id/pred/person/lance-knobel> a pred:Person ;
-    rdfs:label "Lance Knobel"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide outlets often cover only the capital and serve political or advertising interests rather than residents. Truly local coverage must start with listening to communities about the problems they want solved, and she expects demand for genuinely local news to grow in 2027. Quote: \"We have to shut up and listen.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> .
 
 <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim-1> a pred:Claim ;
     rdfs:label "The majority of surveyed residents value staying informed locally, rebutting the idea…"@en ;
@@ -144,10 +130,51 @@
     pred:kind "recommendation" ;
     pred:summary "Invest in audience development across newsletters, social and websites as seriously as in reporting."@en .
 
+<https://promptugal.news/id/pred/person/donna-ladd> a pred:Person ;
+    rdfs:label "Donna Ladd"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/lance-knobel> .
+
+<https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> a pred:Piece ;
+    rdfs:label "We'll see a for-profit boom in local news"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/julia-turner> ;
+    pred:kind "piece" ;
+    pred:summary "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, she rejects the resignation she heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants. Quote: \"Local news remains in crisis, as it has been now for decades.\""@en .
+
 <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#prediction-1> a pred:Prediction ;
     rdfs:label "The nonprofit model will win out for local news in the majority of places, partly because…"@en ;
     pred:kind "prediction" ;
     pred:summary "The nonprofit model will win out for local news in the majority of places, partly because outlets keep their work free (general belief, not dated)."@en .
+
+<https://promptugal.news/id/pred/person/julia-turner> a pred:Person ;
+    rdfs:label "Julia Turner"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> a pred:Piece ;
+    rdfs:label "We're going to tackle the proximity paradox"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/lance-knobel> ;
+    pred:contradicts <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim>,
+        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim-1>,
+        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim-2>,
+        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim-3>,
+        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim-4>,
+        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim-5>,
+        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#recommendation-4> ;
+    pred:summary "A Cityside survey in Marin County found people overwhelmingly value local news yet find it harder to get information the closer to home it is, a pattern called the proximity paradox. Knobel argues local newsrooms, which will never return to past staffing levels, must be ruthlessly selective, exploit their physical closeness to communities and invest as much in audience development as in reporting. Quote: \"The closer to home, the tougher it is to find news and information.\""@en .
+
+<https://promptugal.news/id/pred/person/lance-knobel> a pred:Person ;
+    rdfs:label "Lance Knobel"@en ;
+    pred:contradicts <https://promptugal.news/id/pred/person/julia-turner> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim> a pred:Claim ;
     rdfs:label "A Cityside survey in Marin County found people overwhelmingly value local news yet find…"@en ;
@@ -159,4 +186,28 @@
     pred:kind "claim" ;
     pred:summary "A Cityside survey in Marin County found people overwhelmingly value local news yet find it harder to get information the closer to home it is, a pattern called the proximity paradox. Knobel argues local newsrooms, which will never return to past staffing levels, must be ruthlessly selective, exploit their physical closeness to communities and invest as much in audience development as in reporting."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#prediction-1> .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/julia-turner> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://promptugal.news/id/pred/person/lance-knobel> ;
+    pred:note "Knobel expects the nonprofit model to win for local news in the majority of places; Turner expects a for-profit and hybrid boom."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#piece> ;
+    pred:note "Both argue local newsrooms must be selective and prove closeness to the communities they serve."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> ;
+    pred:note "Knobel expects the nonprofit model to win for local news in the majority of places; Turner expects a for-profit and hybrid boom."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/lance-knobel> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/donna-ladd> ;
+    pred:note "Both argue local newsrooms must be selective and prove closeness to the communities they serve."@en .
 

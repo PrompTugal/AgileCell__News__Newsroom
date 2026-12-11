@@ -2,13 +2,6 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 
-<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#evidence-1> a pred:Evidence ;
-    rdfs:label "no figure given"@en ;
-    pred:cites <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#org-reuters-institute> ;
-    pred:kind "evidence" ;
-    pred:summary "Audiences rating creators as less trustworthy than established outlets. Source: Reuters Institute Digital News Report 2026, as cited by Tristan Werkmeister."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim> .
-
 <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#piece> a pred:Piece ;
     rdfs:label "The next j-school class already has millions of followers"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/tristan-werkmeister> ;
@@ -81,6 +74,12 @@
     pred:kind "organisation" ;
     pred:summary "Author's employer."@en .
 
+<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#org-reuters-institute> a pred:Organisation ;
+    rdfs:label "Reuters Institute"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/reuters-institute> ;
+    pred:kind "organisation" ;
+    pred:summary "Its 2026 Digital News Report is cited on creator trust."@en .
+
 <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Put audience strategy at the centre of journalism education for all students"@en ;
     pred:answers <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim> ;
@@ -98,12 +97,6 @@
     pred:answers <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim> ;
     pred:kind "recommendation" ;
     pred:summary "Write these topics into formal syllabi."@en .
-
-<https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#org-reuters-institute> a pred:Organisation ;
-    rdfs:label "Reuters Institute"@en ;
-    rdfs:seeAlso <https://promptugal.news/id/pred/org/reuters-institute> ;
-    pred:kind "organisation" ;
-    pred:summary "Its 2026 Digital News Report is cited on creator trust."@en .
 
 <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#prediction-1> a pred:Prediction ;
     rdfs:label "Journalism school cohorts in 2027 will have a combined following far larger than previous…"@en ;

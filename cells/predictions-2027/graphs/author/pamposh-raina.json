@@ -154,6 +154,18 @@
       "label": "Contribute consented real-world speech in underserved languages to close the voice data…",
       "kind": "recommendation",
       "summary": "Contribute consented real-world speech in underserved languages to close the voice data gap."
+    },
+    {
+      "id": "ai-detectors-become-must-have-software-for-anyone-working-in-journalism/piece",
+      "label": "AI detectors become must-have software for anyone working in journalism",
+      "kind": "piece",
+      "summary": "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. He acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions. Quote: \"Pangram is controversial, and far from perfect.\""
+    },
+    {
+      "id": "person:sam-mintz",
+      "label": "Sam Mintz",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -361,6 +373,23 @@
       "from": "small-newsrooms-will-redefine-what-ai-literacy-means-for-them/recommendation-6",
       "to": "small-newsrooms-will-redefine-what-ai-literacy-means-for-them/claim",
       "rel": "answers"
+    },
+    {
+      "from": "ai-detectors-become-must-have-software-for-anyone-working-in-journalism/piece",
+      "to": "person:sam-mintz",
+      "rel": "authored-by"
+    },
+    {
+      "from": "small-newsrooms-will-redefine-what-ai-literacy-means-for-them/piece",
+      "to": "ai-detectors-become-must-have-software-for-anyone-working-in-journalism/piece",
+      "rel": "extends",
+      "note": "Raina agrees detection tools matter but warns they are short-lived and trained on Global North data, so newsrooms should test several."
+    },
+    {
+      "from": "person:pamposh-raina",
+      "to": "person:sam-mintz",
+      "rel": "extends",
+      "note": "Raina agrees detection tools matter but warns they are short-lived and trained on Global North data, so newsrooms should test several."
     }
   ]
 }

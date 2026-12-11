@@ -115,7 +115,7 @@
     },
     {
       "id": "civic-media-becomes-a-field-of-its-own/evidence-4",
-      "label": "about one-third active; six in ten largely watch or have checked out",
+      "label": "about one-third active; six in ten mostly watch or have checked out",
       "kind": "evidence",
       "summary": "Americans' civic participation. Source: Pew Research Center, as cited by Anika Anand."
     },
@@ -136,6 +136,30 @@
       "label": "Aim to rebuild civic life rather than simply preserve local news",
       "kind": "recommendation",
       "summary": "Aim to rebuild civic life rather than simply preserve local news."
+    },
+    {
+      "id": "the-year-of-public-medias-revival/piece",
+      "label": "The year of public media's revival",
+      "kind": "piece",
+      "summary": "After the closure of the Corporation for Public Broadcasting, Rispoli argues the moment calls not for restoration but for reinventing public media for a post-broadcast era. He predicts 2027 will begin a revival built on an alliance between public media and a growing civic media field, linking state funding campaigns to federal action. Quote: \"In 2027, this possibility will begin turning into reality.\""
+    },
+    {
+      "id": "person:mike-rispoli",
+      "label": "Mike Rispoli",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "local-news-learns-to-finish-the-job/piece",
+      "label": "Local news learns to finish the job",
+      "kind": "piece",
+      "summary": "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on her planning background and Tom Rosenstiel's argument that journalism should help people improve communities, she predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox. Quote: \"Journalism has a last-mile problem.\""
+    },
+    {
+      "id": "person:nina-ignaczak",
+      "label": "Nina Ignaczak",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -293,6 +317,40 @@
       "from": "civic-media-becomes-a-field-of-its-own/recommendation-2",
       "to": "civic-media-becomes-a-field-of-its-own/claim",
       "rel": "answers"
+    },
+    {
+      "from": "the-year-of-public-medias-revival/piece",
+      "to": "person:mike-rispoli",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-year-of-public-medias-revival/piece",
+      "to": "civic-media-becomes-a-field-of-its-own/piece",
+      "rel": "extends",
+      "note": "Rispoli ties Anand's new civic media field to an alliance with public media in post-CPB policy."
+    },
+    {
+      "from": "person:mike-rispoli",
+      "to": "person:anika-anand",
+      "rel": "extends",
+      "note": "Rispoli ties Anand's new civic media field to an alliance with public media in post-CPB policy."
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/piece",
+      "to": "person:nina-ignaczak",
+      "rel": "authored-by"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/piece",
+      "to": "civic-media-becomes-a-field-of-its-own/piece",
+      "rel": "extends",
+      "note": "Ignaczak's civic pathway newsroom is a working instance of the participation Anand's civic media field aims at."
+    },
+    {
+      "from": "person:nina-ignaczak",
+      "to": "person:anika-anand",
+      "rel": "extends",
+      "note": "Ignaczak's civic pathway newsroom is a working instance of the participation Anand's civic media field aims at."
     }
   ]
 }

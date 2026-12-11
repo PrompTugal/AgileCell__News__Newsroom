@@ -1,4 +1,5 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#evidence-1> a pred:Evidence ;
@@ -13,27 +14,26 @@
     pred:summary "Planet Detroit staff size. Source: author, unsourced."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> .
 
-<https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> a pred:Piece ;
-    rdfs:label "Now we will all build"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/burt-herman> ;
+<https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#piece> a pred:Piece ;
+    rdfs:label "Behold, a new cottage industry of journalism entrepreneurs"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ashley-woods-branch> ;
+    pred:extends <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
     pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim>,
-        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-1>,
-        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-2>,
-        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-3>,
-        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-4>,
-        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-5>,
-        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#recommendation-2>,
-        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#recommendation-3> ;
-    pred:summary "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight. Quote: \"Coding agents are generally good at helping people think of potential edge cases\""@en .
+    pred:summary "Branch argues that newsrooms always had the expertise and ideas to build problem-solving products for their communities but lacked the money. AI has cut the cost of building, so small newsrooms can now create and license specialised tools to peers, turning journalists into small product developers by 2027. Quote: \"It was never our imagination that was the problem. It was the bottom line.\""@en .
 
-<https://promptugal.news/id/pred/person/burt-herman> a pred:Person ;
-    rdfs:label "Burt Herman"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#piece> a pred:Piece ;
+    rdfs:label "Bet on the builders. Your future depends on it."@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ryan-restivo> ;
+    pred:kind "piece" ;
+    pred:summary "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. He criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things. Quote: \"Innovation in journalism comes from understanding the jobs people face and optimizing for that.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> .
+
+<https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#piece> a pred:Piece ;
+    rdfs:label "Journalists team up with responsible AI talent to co-author AI's next chapter"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/emi-kolawole> ;
+    pred:extends <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
+    pred:kind "piece" ;
+    pred:summary "Kolawole predicts that by December 2027 former journalists will partner with laid-off responsible AI engineers to found a new wave of user-centred AI companies focused on safety, usefulness, user control and sustainable profit. Both newsrooms and tech firms are shedding trust experts, and pairing journalists' content trust skills with engineers' product trust skills creates value, though funding will be hard. Quote: \"An unaffordable luxury in one segment of an industry spells opportunity in another.\""@en .
 
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-1> a pred:Claim ;
     rdfs:label "Planet Detroit's founder built AI-assisted tools that cut newsletter work and added civic…"@en ;
@@ -108,6 +108,43 @@
     pred:kind "recommendation" ;
     pred:summary "Reuse infrastructure across projects; large organisations should bring tech closer to problems."@en .
 
+<https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#piece> a pred:Piece ;
+    rdfs:label "The builder-journalist is the new creator-journalist"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/jaemark-tordecilla> ;
+    pred:extends <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
+    pred:kind "piece" ;
+    pred:summary "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators. Quote: \"We’ve always had builders inside the newsroom.\""@en .
+
+<https://promptugal.news/id/pred/person/ashley-woods-branch> a pred:Person ;
+    rdfs:label "Ashley Woods Branch"@en ;
+    pred:extends <https://promptugal.news/id/pred/person/burt-herman> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/emi-kolawole> a pred:Person ;
+    rdfs:label "Emi Kolawole"@en ;
+    pred:extends <https://promptugal.news/id/pred/person/burt-herman> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/jaemark-tordecilla> a pred:Person ;
+    rdfs:label "Jaemark Tordecilla"@en ;
+    pred:extends <https://promptugal.news/id/pred/person/burt-herman> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/ryan-restivo> a pred:Person ;
+    rdfs:label "Ryan Restivo"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/burt-herman> .
+
+<https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> a pred:Piece ;
+    rdfs:label "Journalism escapes the AI subsidy trap"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/stale-grut> ;
+    pred:kind "piece" ;
+    pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. He predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration. Quote: \"Running open models on hardware inside the newsroom is key to journalistic independence.\""@en .
+
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#prediction-1> a pred:Prediction ;
     rdfs:label "Staff at small outlets will drive news innovation starting in 2027"@en ;
     pred:kind "prediction" ;
@@ -117,6 +154,35 @@
     rdfs:label "Everyone in journalism will be building their own tools"@en ;
     pred:kind "prediction" ;
     pred:summary "Everyone in journalism will be building their own tools."@en .
+
+<https://promptugal.news/id/pred/person/stale-grut> a pred:Person ;
+    rdfs:label "Ståle Grut"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> a pred:Piece ;
+    rdfs:label "Now we will all build"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/burt-herman> ;
+    pred:contradicts <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-1>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-2>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-3>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-4>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-5>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/now-we-will-all-build/#recommendation-3> ;
+    pred:summary "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight. Quote: \"Coding agents are generally good at helping people think of potential edge cases\""@en .
+
+<https://promptugal.news/id/pred/person/burt-herman> a pred:Person ;
+    rdfs:label "Burt Herman"@en ;
+    pred:contradicts <https://promptugal.news/id/pred/person/stale-grut> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> a pred:Claim ;
     rdfs:label "Herman argues that AI-assisted coding is turning journalists without technical…"@en ;
@@ -129,4 +195,64 @@
     pred:summary "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/now-we-will-all-build/#prediction-1>,
         <https://www.niemanlab.org/2026/12/now-we-will-all-build/#prediction-2> .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#piece> ;
+    pred:note "Kolawole extends journalists as builders to founding AI companies with responsible AI engineers."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/burt-herman> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/ryan-restivo> ;
+    pred:note "Both argue individuals given room to build will drive news innovation."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/burt-herman> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://promptugal.news/id/pred/person/ashley-woods-branch> ;
+    pred:note "Branch adds a business model to Herman's builders: licensing tools to peer newsrooms."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#piece> ;
+    pred:note "Tordecilla extends Herman's builders to independent builder-journalists outside newsrooms."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
+    pred:note "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/burt-herman> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://promptugal.news/id/pred/person/jaemark-tordecilla> ;
+    pred:note "Tordecilla extends Herman's builders to independent builder-journalists outside newsrooms."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/burt-herman> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://promptugal.news/id/pred/person/emi-kolawole> ;
+    pred:note "Kolawole extends journalists as builders to founding AI companies with responsible AI engineers."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#piece> ;
+    pred:note "Both argue individuals given room to build will drive news innovation."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/stale-grut> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://promptugal.news/id/pred/person/burt-herman> ;
+    pred:note "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#piece> ;
+    pred:note "Branch adds a business model to Herman's builders: licensing tools to peer newsrooms."@en .
 

@@ -84,12 +84,6 @@
       "summary": "Hopes for growth in shared infrastructure such as editor corps and fractional operations and finance support, rather than continued failure of small ventures."
     },
     {
-      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/evidence-1",
-      "label": "not stated in text",
-      "kind": "evidence",
-      "summary": "Decline in press freedom. Source: Reporters Without Borders 2026 World Press Freedom Index, as cited by P. Kim Bui."
-    },
-    {
       "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/recommendation-1",
       "label": "Funders should pay for durable operational infrastructure, beyond general operating…",
       "kind": "recommendation",
@@ -118,6 +112,30 @@
       "label": "Do not treat training pipelines or single-topic reporting projects as a substitute for…",
       "kind": "recommendation",
       "summary": "Do not treat training pipelines or single-topic reporting projects as a substitute for infrastructure."
+    },
+    {
+      "id": "independence-needs-a-new-definition/piece",
+      "label": "Independence needs a new definition",
+      "kind": "piece",
+      "summary": "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""
+    },
+    {
+      "id": "person:kerri-hoffman",
+      "label": "Kerri Hoffman",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "label": "News orgs find new ways to get more doers",
+      "kind": "piece",
+      "summary": "Good ideas in news organisations stall because stretched staff lack capacity to test them. Myers predicts that in 2027 newsrooms will bring in embedded, hands-on doers, fractional, temporary or shared across organisations, who build systems and test products before permanent commitment, supported by new forms of catalytic capital. Quote: \"Coaching imparts a method; consultants advise on a project.\""
+    },
+    {
+      "id": "person:kate-myers",
+      "label": "Kate Myers",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -207,11 +225,6 @@
       "rel": "supports"
     },
     {
-      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/evidence-1",
-      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
-      "rel": "supports"
-    },
-    {
       "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
       "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/recommendation-1",
       "rel": "states"
@@ -260,6 +273,40 @@
       "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/recommendation-5",
       "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
       "rel": "answers"
+    },
+    {
+      "from": "independence-needs-a-new-definition/piece",
+      "to": "person:kerri-hoffman",
+      "rel": "authored-by"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
+      "to": "independence-needs-a-new-definition/piece",
+      "rel": "supports",
+      "note": "Both ask for shared back-office infrastructure instead of many small outlets carrying the same weaknesses."
+    },
+    {
+      "from": "person:p-kim-bui",
+      "to": "person:kerri-hoffman",
+      "rel": "supports",
+      "note": "Both ask for shared back-office infrastructure instead of many small outlets carrying the same weaknesses."
+    },
+    {
+      "from": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "to": "person:kate-myers",
+      "rel": "authored-by"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
+      "to": "news-orgs-find-new-ways-to-get-more-doers/piece",
+      "rel": "supports",
+      "note": "Both propose fractional or shared operational staff for stretched newsrooms."
+    },
+    {
+      "from": "person:p-kim-bui",
+      "to": "person:kate-myers",
+      "rel": "supports",
+      "note": "Both propose fractional or shared operational staff for stretched newsrooms."
     }
   ]
 }

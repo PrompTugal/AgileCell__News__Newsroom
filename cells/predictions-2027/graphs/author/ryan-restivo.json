@@ -90,12 +90,6 @@
       "summary": "Newsrooms will need to move away from herding towards bolder ideas."
     },
     {
-      "id": "bet-on-the-builders-your-future-depends-on-it/evidence-1",
-      "label": "no figure given",
-      "kind": "evidence",
-      "summary": "Reasons people do not use chatbots. Source: Pew Research Center, as cited by Ryan Restivo."
-    },
-    {
       "id": "bet-on-the-builders-your-future-depends-on-it/recommendation-1",
       "label": "Leaders should support staff with distinctive ideas and give them room to build",
       "kind": "recommendation",
@@ -112,6 +106,30 @@
       "label": "Let teams work beyond their formal scope",
       "kind": "recommendation",
       "summary": "Let teams work beyond their formal scope."
+    },
+    {
+      "id": "now-we-will-all-build/piece",
+      "label": "Now we will all build",
+      "kind": "piece",
+      "summary": "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight. Quote: \"Coding agents are generally good at helping people think of potential edge cases\""
+    },
+    {
+      "id": "person:burt-herman",
+      "label": "Burt Herman",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "the-builder-journalist-is-the-new-creator-journalist/piece",
+      "label": "The builder-journalist is the new creator-journalist",
+      "kind": "piece",
+      "summary": "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators. Quote: \"We’ve always had builders inside the newsroom.\""
+    },
+    {
+      "id": "person:jaemark-tordecilla",
+      "label": "Jaemark Tordecilla",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -216,16 +234,6 @@
       "rel": "supports"
     },
     {
-      "from": "bet-on-the-builders-your-future-depends-on-it/evidence-1",
-      "to": "bet-on-the-builders-your-future-depends-on-it/claim",
-      "rel": "supports"
-    },
-    {
-      "from": "bet-on-the-builders-your-future-depends-on-it/evidence-1",
-      "to": "bet-on-the-builders-your-future-depends-on-it/org-pew-research-center",
-      "rel": "cites"
-    },
-    {
       "from": "bet-on-the-builders-your-future-depends-on-it/piece",
       "to": "bet-on-the-builders-your-future-depends-on-it/recommendation-1",
       "rel": "states"
@@ -254,6 +262,40 @@
       "from": "bet-on-the-builders-your-future-depends-on-it/recommendation-3",
       "to": "bet-on-the-builders-your-future-depends-on-it/claim",
       "rel": "answers"
+    },
+    {
+      "from": "now-we-will-all-build/piece",
+      "to": "person:burt-herman",
+      "rel": "authored-by"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "to": "now-we-will-all-build/piece",
+      "rel": "supports",
+      "note": "Both argue individuals given room to build will drive news innovation."
+    },
+    {
+      "from": "person:ryan-restivo",
+      "to": "person:burt-herman",
+      "rel": "supports",
+      "note": "Both argue individuals given room to build will drive news innovation."
+    },
+    {
+      "from": "the-builder-journalist-is-the-new-creator-journalist/piece",
+      "to": "person:jaemark-tordecilla",
+      "rel": "authored-by"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "to": "the-builder-journalist-is-the-new-creator-journalist/piece",
+      "rel": "supports",
+      "note": "Both ask organisations to back individual builders rather than hold them inside rigid structures."
+    },
+    {
+      "from": "person:ryan-restivo",
+      "to": "person:jaemark-tordecilla",
+      "rel": "supports",
+      "note": "Both ask organisations to back individual builders rather than hold them inside rigid structures."
     }
   ]
 }

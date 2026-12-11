@@ -94,6 +94,30 @@
       "label": "Where appropriate, disclose personal views clearly rather than hiding them",
       "kind": "recommendation",
       "summary": "Where appropriate, disclose personal views clearly rather than hiding them."
+    },
+    {
+      "id": "journalists-will-have-to-prove-theyre-human/piece",
+      "label": "Journalists will have to prove they're human",
+      "kind": "piece",
+      "summary": "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story. Quote: \"Audiences will want to know that there is an actual person behind the words.\""
+    },
+    {
+      "id": "person:gretel-kahn",
+      "label": "Gretel Kahn",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/piece",
+      "label": "The Covid-cautious lesbian bar story shows where local news is headed",
+      "kind": "piece",
+      "summary": "Wick holds up a Boston Globe feature about a western Massachusetts bar's pandemic masking dispute as proof that delightful, specific local storytelling can pay off commercially. She predicts more local outlets in 2027 will pair accountability reporting with vivid storytelling and humour. Quote: \"Still, it can sometimes feel like all vegetables and no dessert.\""
+    },
+    {
+      "id": "person:julia-wick",
+      "label": "Julia Wick",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -216,6 +240,40 @@
       "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/recommendation-3",
       "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/claim",
       "rel": "answers"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
+      "to": "person:gretel-kahn",
+      "rel": "authored-by"
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "to": "journalists-will-have-to-prove-theyre-human/piece",
+      "rel": "supports",
+      "note": "Both expect newsrooms to let journalists show who they are as AI content spreads."
+    },
+    {
+      "from": "person:emily-sweeney",
+      "to": "person:gretel-kahn",
+      "rel": "supports",
+      "note": "Both expect newsrooms to let journalists show who they are as AI content spreads."
+    },
+    {
+      "from": "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/piece",
+      "to": "person:julia-wick",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/piece",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "rel": "supports",
+      "note": "Both see specific, local, character-driven work as an advantage in 2027."
+    },
+    {
+      "from": "person:julia-wick",
+      "to": "person:emily-sweeney",
+      "rel": "supports",
+      "note": "Both see specific, local, character-driven work as an advantage in 2027."
     }
   ]
 }

@@ -23,19 +23,6 @@
       "measures": "time since the July 2025 federal funding rescission",
       "source": "author, unsourced",
       "source_url": null
-    },
-    {
-      "value": "record-setting audiences",
-      "measures": "readership of HPR voter guides",
-      "source": "author, unsourced (HPR's own metrics)",
-      "source_url": null
-    },
-    {
-      "value": "risen",
-      "measures": "Americans' trust in information from news organisations over the past year",
-      "source": "Pew Research Center",
-      "source_url": "https://www.pewresearch.org/short-reads/2026/11/02/americans-trust-in-information-from-news-organizations-has-risen-in-the-past-year/",
-      "as_cited_by": "Meredith Artley"
     }
   ],
   "entities": [
@@ -108,6 +95,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/a-year-of-scrappy-innovations-and-experiments.json",
-    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: record-setting audiences; risen."
   }
 }

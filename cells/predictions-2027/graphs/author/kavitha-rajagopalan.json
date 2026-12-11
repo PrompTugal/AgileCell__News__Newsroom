@@ -85,36 +85,30 @@
     },
     {
       "id": "when-the-border-is-everywhere-border-journalism-needs-particular-care/evidence-1",
-      "label": "record number",
-      "kind": "evidence",
-      "summary": "People caught in detention and deportation operations in the past fiscal year. Source: DHS, as cited by Kavitha Rajagopalan."
-    },
-    {
-      "id": "when-the-border-is-everywhere-border-journalism-needs-particular-care/evidence-2",
       "label": "100-mile",
       "kind": "evidence",
       "summary": "Border enforcement zone. Source: Southern Border Communities Coalition (linked), as cited by Kavitha Rajagopalan."
     },
     {
-      "id": "when-the-border-is-everywhere-border-journalism-needs-particular-care/evidence-3",
+      "id": "when-the-border-is-everywhere-border-journalism-needs-particular-care/evidence-2",
       "label": "nearly 2,000 miles",
       "kind": "evidence",
       "summary": "Length of the border region. Source: author, unsourced."
     },
     {
-      "id": "when-the-border-is-everywhere-border-journalism-needs-particular-care/evidence-4",
+      "id": "when-the-border-is-everywhere-border-journalism-needs-particular-care/evidence-3",
       "label": "about 30 years",
       "kind": "evidence",
       "summary": "Period of intensifying military and law enforcement presence at the border. Source: author, unsourced."
     },
     {
-      "id": "when-the-border-is-everywhere-border-journalism-needs-particular-care/evidence-5",
+      "id": "when-the-border-is-everywhere-border-journalism-needs-particular-care/evidence-4",
       "label": "more than 180",
       "kind": "evidence",
       "summary": "Journalists killed on the southern side of the border. Source: author, unsourced."
     },
     {
-      "id": "when-the-border-is-everywhere-border-journalism-needs-particular-care/evidence-6",
+      "id": "when-the-border-is-everywhere-border-journalism-needs-particular-care/evidence-5",
       "label": "an estimated 50",
       "kind": "evidence",
       "summary": "Journalists disappeared. Source: author, unsourced."
@@ -130,6 +124,18 @@
       "label": "Invest in immigrant border journalists and their outlets",
       "kind": "recommendation",
       "summary": "Invest in immigrant border journalists and their outlets."
+    },
+    {
+      "id": "without-investment-the-spanish-language-gap-will-widen/piece",
+      "label": "Without investment, the Spanish-language gap will widen",
+      "kind": "piece",
+      "summary": "There is clear unmet demand for Spanish-language news and podcasts, yet legacy publishers are cutting Spanish-language staff and leaning on AI translation. Zamora predicts the supply gap will widen in 2027 without more investment, and argues Spanish-first journalism must start from community questions, not translation, backed by multiyear funding and partnerships. Quote: \"As Spanish-first outlets know best, translation alone isn't an audience strategy.\""
+    },
+    {
+      "id": "person:amanda-zamora",
+      "label": "Amanda Zamora",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -254,11 +260,6 @@
       "rel": "supports"
     },
     {
-      "from": "when-the-border-is-everywhere-border-journalism-needs-particular-care/evidence-6",
-      "to": "when-the-border-is-everywhere-border-journalism-needs-particular-care/claim",
-      "rel": "supports"
-    },
-    {
       "from": "when-the-border-is-everywhere-border-journalism-needs-particular-care/piece",
       "to": "when-the-border-is-everywhere-border-journalism-needs-particular-care/recommendation-1",
       "rel": "states"
@@ -277,6 +278,23 @@
       "from": "when-the-border-is-everywhere-border-journalism-needs-particular-care/recommendation-2",
       "to": "when-the-border-is-everywhere-border-journalism-needs-particular-care/claim",
       "rel": "answers"
+    },
+    {
+      "from": "without-investment-the-spanish-language-gap-will-widen/piece",
+      "to": "person:amanda-zamora",
+      "rel": "authored-by"
+    },
+    {
+      "from": "without-investment-the-spanish-language-gap-will-widen/piece",
+      "to": "when-the-border-is-everywhere-border-journalism-needs-particular-care/piece",
+      "rel": "supports",
+      "note": "Both ask for investment in in-language and immigrant-serving journalism."
+    },
+    {
+      "from": "person:amanda-zamora",
+      "to": "person:kavitha-rajagopalan",
+      "rel": "supports",
+      "note": "Both ask for investment in in-language and immigrant-serving journalism."
     }
   ]
 }

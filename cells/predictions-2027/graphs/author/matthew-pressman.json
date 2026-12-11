@@ -102,12 +102,6 @@
       "summary": "Date of the Orlando Sentinel reporter's exchange with Sam Zell. Source: YouTube video, as cited by Matthew Pressman."
     },
     {
-      "id": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/evidence-3",
-      "label": "no figure",
-      "kind": "evidence",
-      "summary": "Subscription fatigue among news consumers. Source: Editor & Publisher (on a Pew study), as cited by Matthew Pressman."
-    },
-    {
       "id": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/recommendation-1",
       "label": "Understand what audiences actually need and build a distinctive voice around the outlet's…",
       "kind": "recommendation",
@@ -118,6 +112,30 @@
       "label": "Treat responsiveness to audiences as necessary adaptation, not a loss of independence",
       "kind": "recommendation",
       "summary": "Treat responsiveness to audiences as necessary adaptation, not a loss of independence."
+    },
+    {
+      "id": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
+      "label": "We'll adapt to an audience that is unlearning how to read",
+      "kind": "piece",
+      "summary": "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but he cautions against simply satisfying readers, since journalism should provoke and help people ask better questions. Quote: \"Rather than provide simple answers, we might prefer to help our readers ask better questions.\""
+    },
+    {
+      "id": "person:daniel-trielli",
+      "label": "Daniel Trielli",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "journalisms-class-divides-will-become-harder-to-ignore/piece",
+      "label": "Journalism’s class divides will become harder to ignore",
+      "kind": "piece",
+      "summary": "Eddy argues that income and education shape who uses news, which sources they use and how, and that newsrooms face tension between serving the affluent audiences who pay and reaching the wider public. The divide is not simply engaged rich versus disengaged poor; local news use complicates that, and different groups have different needs and resources. Quote: \"The challenge is not to simply persuade more people to follow the news.\""
+    },
+    {
+      "id": "person:kirsten-eddy",
+      "label": "Kirsten Eddy",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -227,16 +245,6 @@
       "rel": "supports"
     },
     {
-      "from": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/evidence-3",
-      "to": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/claim",
-      "rel": "supports"
-    },
-    {
-      "from": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/evidence-3",
-      "to": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/org-editor-publisher",
-      "rel": "cites"
-    },
-    {
       "from": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/piece",
       "to": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/recommendation-1",
       "rel": "states"
@@ -255,6 +263,40 @@
       "from": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/recommendation-2",
       "to": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/claim",
       "rel": "answers"
+    },
+    {
+      "from": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
+      "to": "person:daniel-trielli",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/piece",
+      "to": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
+      "rel": "contradicts",
+      "note": "Pressman treats serving what audiences want as necessary adaptation; Trielli warns against simply satisfying readers and wants journalism to provoke."
+    },
+    {
+      "from": "person:matthew-pressman",
+      "to": "person:daniel-trielli",
+      "rel": "contradicts",
+      "note": "Pressman treats serving what audiences want as necessary adaptation; Trielli warns against simply satisfying readers and wants journalism to provoke."
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/piece",
+      "to": "person:kirsten-eddy",
+      "rel": "authored-by"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/piece",
+      "to": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/piece",
+      "rel": "extends",
+      "note": "Eddy notes that the audiences who pay skew affluent and educated, which complicates Pressman's case for serving the audience."
+    },
+    {
+      "from": "person:kirsten-eddy",
+      "to": "person:matthew-pressman",
+      "rel": "extends",
+      "note": "Eddy notes that the audiences who pay skew affluent and educated, which complicates Pressman's case for serving the audience."
     }
   ]
 }

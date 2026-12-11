@@ -112,6 +112,30 @@
       "label": "Present participation pathways neutrally",
       "kind": "recommendation",
       "summary": "Present participation pathways neutrally."
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/piece",
+      "label": "Civic media becomes a field of its own",
+      "kind": "piece",
+      "summary": "The collapse of local news is one symptom of Americans disconnecting from one another and from shared civic institutions. Anand predicts 2027 will be the year civic media is recognised as a distinct field, combining journalism, democracy work and community development to rebuild civic life, much as public health and accounting emerged from adjacent fields. Quote: \"New fields are created all the time out of necessity.\""
+    },
+    {
+      "id": "person:anika-anand",
+      "label": "Anika Anand",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
+      "label": "Behold, a new cottage industry of journalism entrepreneurs",
+      "kind": "piece",
+      "summary": "Branch argues that newsrooms always had the expertise and ideas to build problem-solving products for their communities but lacked the money. AI has cut the cost of building, so small newsrooms can now create and license specialised tools to peers, turning journalists into small product developers by 2027. Quote: \"It was never our imagination that was the problem. It was the bottom line.\""
+    },
+    {
+      "id": "person:ashley-woods-branch",
+      "label": "Ashley Woods Branch",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -259,6 +283,40 @@
       "from": "local-news-learns-to-finish-the-job/recommendation-5",
       "to": "local-news-learns-to-finish-the-job/claim",
       "rel": "answers"
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/piece",
+      "to": "person:anika-anand",
+      "rel": "authored-by"
+    },
+    {
+      "from": "local-news-learns-to-finish-the-job/piece",
+      "to": "civic-media-becomes-a-field-of-its-own/piece",
+      "rel": "extends",
+      "note": "Ignaczak's civic pathway newsroom is a working instance of the participation Anand's civic media field aims at."
+    },
+    {
+      "from": "person:nina-ignaczak",
+      "to": "person:anika-anand",
+      "rel": "extends",
+      "note": "Ignaczak's civic pathway newsroom is a working instance of the participation Anand's civic media field aims at."
+    },
+    {
+      "from": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
+      "to": "person:ashley-woods-branch",
+      "rel": "authored-by"
+    },
+    {
+      "from": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
+      "to": "local-news-learns-to-finish-the-job/piece",
+      "rel": "extends",
+      "note": "Branch describes licensing the Civic Action Toolbox that Ignaczak built to other newsrooms."
+    },
+    {
+      "from": "person:ashley-woods-branch",
+      "to": "person:nina-ignaczak",
+      "rel": "extends",
+      "note": "Branch describes licensing the Civic Action Toolbox that Ignaczak built to other newsrooms."
     }
   ]
 }

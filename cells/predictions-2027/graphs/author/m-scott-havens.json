@@ -118,6 +118,54 @@
       "label": "Rethink how content, products and subscriptions work when agents are the users",
       "kind": "recommendation",
       "summary": "Rethink how content, products and subscriptions work when agents are the users."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/piece",
+      "label": "Artisanal, organic, all-natural news",
+      "kind": "piece",
+      "summary": "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. He acknowledges this is expensive and unproven as a business. Quote: \"It is not enough to merely meet audiences where they are.\""
+    },
+    {
+      "id": "person:benjamin-toff",
+      "label": "Benjamin Toff",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "label": "Humans will wrest editorial power from platforms",
+      "kind": "piece",
+      "summary": "Kings argues that new extractive technologies have historically concentrated wealth and power and provoked uprisings, and that the AI boom is such a moment. Media owners repeating the social media playbook with AI firms will produce algorithm-pleasing products that audiences neither trust nor pay for. Against this, a worker-led wave of largely nonprofit, storytelling-driven experiments is moving editorial power back to direct human relationships. Quote: \"This is a worker-led revolution, accountable to communities across the world.\""
+    },
+    {
+      "id": "person:sipho-kings",
+      "label": "Sipho Kings",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "publishers-will-start-seeing-bots-as-customers/piece",
+      "label": "Publishers will start seeing bots as customers",
+      "kind": "piece",
+      "summary": "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms. Quote: \"AI isn’t a threat. It’s simply how people consume information today.\""
+    },
+    {
+      "id": "person:pete-pachal",
+      "label": "Pete Pachal",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "another-ai-future-is-possible/piece",
+      "label": "Another AI future is possible",
+      "kind": "piece",
+      "summary": "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it. Quote: \"The real crisis is the power asymmetry with AI companies.\""
+    },
+    {
+      "id": "person:scott-klein",
+      "label": "Scott Klein",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -270,6 +318,74 @@
       "from": "subscriptions-in-a-world-of-agents/recommendation-5",
       "to": "subscriptions-in-a-world-of-agents/claim",
       "rel": "answers"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "person:benjamin-toff",
+      "rel": "authored-by"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "artisanal-organic-all-natural-news/piece",
+      "rel": "contradicts",
+      "note": "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products."
+    },
+    {
+      "from": "person:m-scott-havens",
+      "to": "person:benjamin-toff",
+      "rel": "contradicts",
+      "note": "Havens advises making products available where customers spend their time, including agent environments; Toff would use social channels only as showcases that lead to owned products."
+    },
+    {
+      "from": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "to": "person:sipho-kings",
+      "rel": "authored-by"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "humans-will-wrest-editorial-power-from-platforms/piece",
+      "rel": "contradicts",
+      "note": "Havens advises openness to AI and agent partnerships that bring readers; Kings argues that repeating the social media playbook with AI firms yields products audiences neither trust nor pay for."
+    },
+    {
+      "from": "person:m-scott-havens",
+      "to": "person:sipho-kings",
+      "rel": "contradicts",
+      "note": "Havens advises openness to AI and agent partnerships that bring readers; Kings argues that repeating the social media playbook with AI firms yields products audiences neither trust nor pay for."
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "person:pete-pachal",
+      "rel": "authored-by"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "subscriptions-in-a-world-of-agents/piece",
+      "rel": "supports",
+      "note": "Both expect agents and bots to become a channel publishers serve and charge, not only a threat."
+    },
+    {
+      "from": "person:pete-pachal",
+      "to": "person:m-scott-havens",
+      "rel": "supports",
+      "note": "Both expect agents and bots to become a channel publishers serve and charge, not only a threat."
+    },
+    {
+      "from": "another-ai-future-is-possible/piece",
+      "to": "person:scott-klein",
+      "rel": "authored-by"
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "another-ai-future-is-possible/piece",
+      "rel": "contradicts",
+      "note": "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action."
+    },
+    {
+      "from": "person:m-scott-havens",
+      "to": "person:scott-klein",
+      "rel": "contradicts",
+      "note": "Havens expects at least one major publisher to build a significant agent distribution channel by end 2027; Klein expects platform control to be the default without action."
     }
   ]
 }

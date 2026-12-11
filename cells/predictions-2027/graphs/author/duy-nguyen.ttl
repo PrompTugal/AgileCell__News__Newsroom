@@ -1,4 +1,5 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#evidence-1> a pred:Evidence ;
@@ -37,30 +38,6 @@
     pred:kind "evidence" ;
     pred:summary "Public meeting observations summarised by City Bureau from its Documenters network. Source: City Bureau, as cited by Duy Nguyen."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim> .
-
-<https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#piece> a pred:Piece ;
-    rdfs:label "AI isn't just a tool. It's a team sport."@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/duy-nguyen> ;
-    pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim>,
-        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim-1>,
-        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim-2>,
-        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim-3>,
-        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim-4>,
-        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim-5>,
-        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#recommendation-2>,
-        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#recommendation-3>,
-        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#recommendation-4>,
-        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#recommendation-5> ;
-    pred:summary "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice. Citing peers worldwide, he calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms. Quote: \"AI can be a canvas for radical collaboration.\""@en .
-
-<https://promptugal.news/id/pred/person/duy-nguyen> a pred:Person ;
-    rdfs:label "Duy Nguyen"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim-1> a pred:Claim ;
     rdfs:label "The Times built AI search tools for the DOJ's Epstein release, and its main tool was a…"@en ;
@@ -172,6 +149,27 @@
     pred:kind "organisation" ;
     pred:summary "builds resident briefings from Documenters observations"@en .
 
+<https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#piece> a pred:Piece ;
+    rdfs:label "AI isn't just a tool. It's a team sport."@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/duy-nguyen> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim>,
+        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim-1>,
+        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim-2>,
+        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim-3>,
+        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim-4>,
+        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim-5>,
+        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#recommendation-4>,
+        <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#recommendation-5> ;
+    pred:summary "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice. Citing peers worldwide, he calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms. Quote: \"AI can be a canvas for radical collaboration.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece>,
+        <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> .
+
 <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#prediction-1> a pred:Prediction ;
     rdfs:label "AI will become a place where teamwork happens and communities form"@en ;
     pred:kind "prediction" ;
@@ -181,6 +179,35 @@
     rdfs:label "Journalism will need radical collaborations in 2027 and to rethink how it supplies its…"@en ;
     pred:kind "prediction" ;
     pred:summary "Journalism will need radical collaborations in 2027 and to rethink how it supplies its products to AI."@en .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> a pred:Piece ;
+    rdfs:label "Independence needs a new definition"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/kerri-hoffman> ;
+    pred:kind "piece" ;
+    pred:summary "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""@en .
+
+<https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> a pred:Piece ;
+    rdfs:label "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/charlie-beckett> ;
+    pred:kind "piece" ;
+    pred:summary "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI. Quote: \"The real battle is not to keep the AI tech out of newsrooms.\""@en .
+
+<https://promptugal.news/id/pred/person/charlie-beckett> a pred:Person ;
+    rdfs:label "Charlie Beckett"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/duy-nguyen> a pred:Person ;
+    rdfs:label "Duy Nguyen"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/charlie-beckett>,
+        <https://promptugal.news/id/pred/person/kerri-hoffman> .
+
+<https://promptugal.news/id/pred/person/kerri-hoffman> a pred:Person ;
+    rdfs:label "Kerri Hoffman"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim> a pred:Claim ;
     rdfs:label "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's…"@en ;
@@ -198,4 +225,28 @@
     pred:summary "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice. Citing peers worldwide, he calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#prediction-1>,
         <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#prediction-2> .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/charlie-beckett> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/duy-nguyen> ;
+    pred:note "Nguyen's case for shared AI experimentation spaces agrees with Beckett's call to use AI to strengthen human reporting."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/kerri-hoffman> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/duy-nguyen> ;
+    pred:note "Both call for radical collaboration in 2027."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#piece> ;
+    pred:note "Nguyen's case for shared AI experimentation spaces agrees with Beckett's call to use AI to strengthen human reporting."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#piece> ;
+    pred:note "Both call for radical collaboration in 2027."@en .
 

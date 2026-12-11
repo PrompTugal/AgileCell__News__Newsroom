@@ -166,6 +166,42 @@
       "label": "Develop human-to-human skills alongside machine-readable content",
       "kind": "recommendation",
       "summary": "Develop human-to-human skills alongside machine-readable content."
+    },
+    {
+      "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "label": "News orgs steer AI development away from Big Tech's capture",
+      "kind": "piece",
+      "summary": "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and she urges the industry not to be divided by Big Tech's familiar tactics. Quote: \"Its recipe is to sow discord and exploit rivalries.\""
+    },
+    {
+      "id": "person:karina-montoya",
+      "label": "Karina Montoya",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "independence-needs-a-new-definition/piece",
+      "label": "Independence needs a new definition",
+      "kind": "piece",
+      "summary": "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""
+    },
+    {
+      "id": "person:kerri-hoffman",
+      "label": "Kerri Hoffman",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "journalism-exits-the-safe-zone/piece",
+      "label": "Journalism exits the safe zone",
+      "kind": "piece",
+      "summary": "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. She calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027. Quote: \"It means no longer staying in the safe zone.\""
+    },
+    {
+      "id": "person:tracy-l-brown",
+      "label": "Tracy L. Brown",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -368,6 +404,57 @@
       "from": "cooperation-is-the-new-competition/recommendation-4",
       "to": "cooperation-is-the-new-competition/claim",
       "rel": "answers"
+    },
+    {
+      "from": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "to": "person:karina-montoya",
+      "rel": "authored-by"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
+      "rel": "supports",
+      "note": "Both expect collective action on AI policy to be the industry's lever with big AI firms."
+    },
+    {
+      "from": "person:alexandra-borchardt",
+      "to": "person:karina-montoya",
+      "rel": "supports",
+      "note": "Both expect collective action on AI policy to be the industry's lever with big AI firms."
+    },
+    {
+      "from": "independence-needs-a-new-definition/piece",
+      "to": "person:kerri-hoffman",
+      "rel": "authored-by"
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "independence-needs-a-new-definition/piece",
+      "rel": "supports",
+      "note": "Both expect collaboration among former competitors to replace going it alone."
+    },
+    {
+      "from": "person:alexandra-borchardt",
+      "to": "person:kerri-hoffman",
+      "rel": "supports",
+      "note": "Both expect collaboration among former competitors to replace going it alone."
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "person:tracy-l-brown",
+      "rel": "authored-by"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "cooperation-is-the-new-competition/piece",
+      "rel": "supports",
+      "note": "Both expect the majority of outlets to turn to collective action and collaboration in 2027."
+    },
+    {
+      "from": "person:tracy-l-brown",
+      "to": "person:alexandra-borchardt",
+      "rel": "supports",
+      "note": "Both expect the majority of outlets to turn to collective action and collaboration in 2027."
     }
   ]
 }

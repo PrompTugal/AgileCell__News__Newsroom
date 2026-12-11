@@ -114,12 +114,6 @@
       "summary": "Regulatory processes such as the CMA's review of the Google remedy and Brazil's CADE reforms will remain key battlegrounds  (checkable)."
     },
     {
-      "id": "evidence-1",
-      "label": "40 (in linked article address)",
-      "kind": "evidence",
-      "summary": "Reported cut in clicks from Google AI Overviews, referenced only via a link. Source: TechPolicy.press, as cited by Karina Montoya."
-    },
-    {
       "id": "recommendation-1",
       "label": "Advocate collectively and at scale that a good AI future requires sustainable journalism",
       "kind": "recommendation",
@@ -268,11 +262,6 @@
     {
       "from": "claim",
       "to": "prediction-2",
-      "rel": "supports"
-    },
-    {
-      "from": "evidence-1",
-      "to": "claim",
       "rel": "supports"
     },
     {

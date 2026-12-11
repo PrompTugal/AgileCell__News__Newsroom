@@ -103,12 +103,6 @@
     },
     {
       "id": "the-future-of-news-is-funnier/evidence-2",
-      "label": "no figure",
-      "kind": "evidence",
-      "summary": "Younger adults' likelihood of remembering and sharing news delivered with humour. Source: Annenberg School for Communication, University of Pennsylvania, as cited by TyLisa C. Johnson."
-    },
-    {
-      "id": "the-future-of-news-is-funnier/evidence-3",
       "label": "August 2024",
       "kind": "evidence",
       "summary": "The Onion's return to print. Source: The New York Times, as cited by TyLisa C. Johnson."
@@ -130,6 +124,30 @@
       "label": "Experiment, with humour as a strategy worth betting on",
       "kind": "recommendation",
       "summary": "Experiment, with humour as a strategy worth betting on."
+    },
+    {
+      "id": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "label": "The news industry will stop worrying and learn to love AI slop",
+      "kind": "piece",
+      "summary": "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's feed, Toven-Lindsey argues publishers should stop fighting entertainment for attention in social feeds. As feeds fill with low-quality AI content, real journalism will stand out by contrast, and audiences will enjoy both while knowing which is which. Quote: \"I didn't hate them.\""
+    },
+    {
+      "id": "person:ethan-toven-lindsey",
+      "label": "Ethan Toven-Lindsey",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/piece",
+      "label": "The Covid-cautious lesbian bar story shows where local news is headed",
+      "kind": "piece",
+      "summary": "Wick holds up a Boston Globe feature about a western Massachusetts bar's pandemic masking dispute as proof that delightful, specific local storytelling can pay off commercially. She predicts more local outlets in 2027 will pair accountability reporting with vivid storytelling and humour. Quote: \"Still, it can sometimes feel like all vegetables and no dessert.\""
+    },
+    {
+      "id": "person:julia-wick",
+      "label": "Julia Wick",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -249,11 +267,6 @@
       "rel": "supports"
     },
     {
-      "from": "the-future-of-news-is-funnier/evidence-3",
-      "to": "the-future-of-news-is-funnier/claim",
-      "rel": "supports"
-    },
-    {
       "from": "the-future-of-news-is-funnier/piece",
       "to": "the-future-of-news-is-funnier/recommendation-1",
       "rel": "states"
@@ -282,6 +295,40 @@
       "from": "the-future-of-news-is-funnier/recommendation-3",
       "to": "the-future-of-news-is-funnier/claim",
       "rel": "answers"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "to": "person:ethan-toven-lindsey",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "to": "the-future-of-news-is-funnier/piece",
+      "rel": "contradicts",
+      "note": "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news."
+    },
+    {
+      "from": "person:ethan-toven-lindsey",
+      "to": "person:tylisa-c-johnson",
+      "rel": "contradicts",
+      "note": "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news."
+    },
+    {
+      "from": "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/piece",
+      "to": "person:julia-wick",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/piece",
+      "to": "the-future-of-news-is-funnier/piece",
+      "rel": "supports",
+      "note": "Both expect more outlets to use humour, with Wick pairing it with accountability reporting."
+    },
+    {
+      "from": "person:julia-wick",
+      "to": "person:tylisa-c-johnson",
+      "rel": "supports",
+      "note": "Both expect more outlets to use humour, with Wick pairing it with accountability reporting."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "source": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_at": "2026-12-11T19:47:49Z",
+  "built_at": "2026-12-11T19:53:02Z",
   "count": 103,
   "status_counts": {
     "extracted": 103
@@ -112,13 +112,6 @@
       ],
       "numbers": [
         {
-          "value": "for the first time",
-          "measures": "social and video networks overtaking publishers' sites and apps as online news routes",
-          "source": "Reuters Institute Digital News Report 2026",
-          "source_url": null,
-          "as_cited_by": "Yinka Adegoke"
-        },
-        {
           "value": "three in four people",
           "measures": "people consuming online news videos weekly",
           "source": "author, unsourced",
@@ -170,7 +163,7 @@
         "read_at": "2026-12-11",
         "checked_at": null,
         "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/make-another-bet-on-visual-journalism.json",
-        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: for the first time."
       }
     },
     {
@@ -361,7 +354,7 @@
           "as_cited_by": "Anika Anand"
         },
         {
-          "value": "about one-third active; six in ten largely watch or have checked out",
+          "value": "about one-third active; six in ten mostly watch or have checked out",
           "measures": "Americans' civic participation",
           "source": "Pew Research Center",
           "source_url": "https://www.pewresearch.org/journalism/2026/07/16/how-americans-are-engaged-with-news-politics-religion-and-civic-life/",
@@ -670,19 +663,6 @@
           "measures": "time since the July 2025 federal funding rescission",
           "source": "author, unsourced",
           "source_url": null
-        },
-        {
-          "value": "record-setting audiences",
-          "measures": "readership of HPR voter guides",
-          "source": "author, unsourced (HPR's own metrics)",
-          "source_url": null
-        },
-        {
-          "value": "risen",
-          "measures": "Americans' trust in information from news organisations over the past year",
-          "source": "Pew Research Center",
-          "source_url": "https://www.pewresearch.org/short-reads/2026/11/02/americans-trust-in-information-from-news-organizations-has-risen-in-the-past-year/",
-          "as_cited_by": "Meredith Artley"
         }
       ],
       "entities": [
@@ -755,7 +735,7 @@
         "read_at": "2026-12-11",
         "checked_at": null,
         "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/a-year-of-scrappy-innovations-and-experiments.json",
-        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: record-setting audiences; risen."
       }
     },
     {
@@ -858,20 +838,6 @@
           "source": "CNBC",
           "source_url": "https://www.cnbc.com/2024/01/22/metas-retreat-from-news-accelerated-in-2023-leaving-media-scrambling.html",
           "as_cited_by": "Danielle C. Belton"
-        },
-        {
-          "value": "plateau (no figure)",
-          "measures": "newsletter growth",
-          "source": "WSJ",
-          "source_url": "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a",
-          "as_cited_by": "Danielle C. Belton"
-        },
-        {
-          "value": "decline (no figure)",
-          "measures": "search referrals to news sites amid AI search",
-          "source": "Axios",
-          "source_url": "https://www.axios.com/media-trends-membership/2026/09/19/ai-search-traffic-referrals-news-sites",
-          "as_cited_by": "Danielle C. Belton"
         }
       ],
       "entities": [
@@ -937,7 +903,7 @@
         "read_at": "2026-12-11",
         "checked_at": null,
         "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business.json",
-        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: plateau (no figure); decline (no figure)."
       }
     },
     {
@@ -1091,7 +1057,7 @@
       ],
       "numbers": [
         {
-          "value": "nearly six decades",
+          "value": "almost six decades",
           "measures": "length of federal funding commitment to public media before it ended in 2025",
           "source": "author, unsourced",
           "source_url": null
@@ -1169,15 +1135,7 @@
         "Philanthropy largely funds scale, revenue experiments, training and journalism itself, not the operational backbone.",
         "Project-based grants can leave newsrooms weaker once the money stops."
       ],
-      "numbers": [
-        {
-          "value": "not stated in text",
-          "measures": "Decline in press freedom",
-          "source": "Reporters Without Borders 2026 World Press Freedom Index",
-          "source_url": "https://rsf.org/en/2026-rsf-index-press-freedom-25-year-low",
-          "as_cited_by": "P. Kim Bui"
-        }
-      ],
+      "numbers": [],
       "entities": [
         {
           "name": "Reporters Without Borders (RSF)",
@@ -1235,7 +1193,7 @@
         "read_at": "2026-12-11",
         "checked_at": null,
         "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/lets-stop-waiting-for-good-journalism-to-save-journalism.json",
-        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: not stated in text."
       }
     },
     {
@@ -1606,7 +1564,7 @@
       ],
       "predictions": [
         {
-          "text": "The the majority of forward-looking newsrooms will use AI across every part of the job next year.",
+          "text": "Forward-looking newsrooms will use AI across every part of the job next year.",
           "checkable": false
         },
         {
@@ -3220,13 +3178,6 @@
           "source_url": null
         },
         {
-          "value": "no figure",
-          "measures": "younger adults' likelihood of remembering and sharing news delivered with humour",
-          "source": "Annenberg School for Communication, University of Pennsylvania",
-          "source_url": "https://www.asc.upenn.edu/news-events/news/delivering-news-humor-makes-young-adults-more-likely-remember-and-share",
-          "as_cited_by": "TyLisa C. Johnson"
-        },
-        {
           "value": "August 2024",
           "measures": "The Onion's return to print",
           "source": "The New York Times",
@@ -3292,7 +3243,7 @@
         "read_at": "2026-12-11",
         "checked_at": null,
         "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-future-of-news-is-funnier.json",
-        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: no figure."
       }
     },
     {
@@ -4123,7 +4074,7 @@
           "checkable": false
         },
         {
-          "text": "Some newsletter buyers will upgrade to full subscriptions but the majority of will stay with the partial product.",
+          "text": "Some newsletter buyers will upgrade to full subscriptions but the majority will stay with the partial product.",
           "checkable": false
         },
         {
@@ -5346,15 +5297,7 @@
         "Audience needs should inform editorial judgement without turning journalism into straightforward crowd-pleasing.",
         "Metrics should favour signs of commitment such as recurring revenue and repeat engagement, while top-of-funnel reach still has a place."
       ],
-      "numbers": [
-        {
-          "value": "no figure given",
-          "measures": "Search referrals declining while internal pageviews and private social referrals grow (qualitative finding)",
-          "source": "Chartbeat (Renaldo Smith)",
-          "source_url": null,
-          "as_cited_by": "AX Mina"
-        }
-      ],
+      "numbers": [],
       "entities": [
         {
           "name": "American Journalism Project",
@@ -5442,7 +5385,7 @@
         "read_at": "2026-12-11",
         "checked_at": null,
         "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/we-move-past-the-attention-economy.json",
-        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: no figure given."
       }
     },
     {
@@ -5548,15 +5491,7 @@
         "Brazil's CADE reopened its Google probe to include AI Overviews, and a bill to strengthen it awaits a vote.",
         "Big Tech defeats fair-compensation rules by sowing discord and exploiting rivalries among publishers."
       ],
-      "numbers": [
-        {
-          "value": "40 (in linked article address)",
-          "measures": "reported cut in clicks from Google AI Overviews, referenced only via a link",
-          "source": "TechPolicy.press",
-          "source_url": null,
-          "as_cited_by": "Karina Montoya"
-        }
-      ],
+      "numbers": [],
       "entities": [
         {
           "name": "Google",
@@ -5629,7 +5564,7 @@
         "read_at": "2026-12-11",
         "checked_at": null,
         "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/news-orgs-steer-ai-development-away-from-big-techs-capture.json",
-        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: 40 (in linked article address)."
       }
     },
     {
@@ -5836,7 +5771,7 @@
           "as_cited_by": "Anthony Nadler"
         },
         {
-          "value": "nearly in half",
+          "value": "almost in half",
           "measures": "reduction in rural voters' rightward skew between 2024 and 2026",
           "source": "The Guardian",
           "source_url": "https://www.theguardian.com/commentisfree/2026/nov/06/rural-voters-democrats-midterms",
@@ -6506,13 +6441,6 @@
           "source": "YouTube video",
           "source_url": "https://www.youtube.com/watch?v=LDy7vn7-LX4",
           "as_cited_by": "Matthew Pressman"
-        },
-        {
-          "value": "no figure",
-          "measures": "subscription fatigue among news consumers",
-          "source": "Editor & Publisher (on a Pew study)",
-          "source_url": "https://www.editorandpublisher.com/stories/pew-study-examines-why-americans-hesitate-to-pay-for-news,261264",
-          "as_cited_by": "Matthew Pressman"
         }
       ],
       "entities": [
@@ -6568,7 +6496,7 @@
         "read_at": "2026-12-11",
         "checked_at": null,
         "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-year-we-learn-to-stop-worrying-and-love-audience-capture.json",
-        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: no figure."
       }
     },
     {
@@ -6706,13 +6634,6 @@
       ],
       "numbers": [
         {
-          "value": "record number",
-          "measures": "people caught in detention and deportation operations in the past fiscal year",
-          "source": "DHS",
-          "source_url": "https://www.dhs.gov/news/2026/11/12/ice-breaks-records-fiscal-year-2026-most-arrests-and-deportations-agencys-history",
-          "as_cited_by": "Kavitha Rajagopalan"
-        },
-        {
           "value": "100-mile",
           "measures": "border enforcement zone",
           "source": "Southern Border Communities Coalition (linked)",
@@ -6792,7 +6713,7 @@
         "read_at": "2026-12-11",
         "checked_at": null,
         "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/when-the-border-is-everywhere-border-journalism-needs-particular-care.json",
-        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: record number."
       }
     },
     {
@@ -6950,15 +6871,7 @@
         "Many organisational structures are too rigid, and herding turns good practice into mere shared practices.",
         "Independent projects such as fellowships can transform the people who pursue them."
       ],
-      "numbers": [
-        {
-          "value": "no figure given",
-          "measures": "Reasons people do not use chatbots",
-          "source": "Pew Research Center",
-          "source_url": "https://www.pewresearch.org/internet/2026/06/17/why-dont-people-use-chatbots/",
-          "as_cited_by": "Ryan Restivo"
-        }
-      ],
+      "numbers": [],
       "entities": [
         {
           "name": "Reynolds Journalism Institute (RJI)",
@@ -7011,7 +6924,7 @@
         "read_at": "2026-12-11",
         "checked_at": null,
         "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/bet-on-the-builders-your-future-depends-on-it.json",
-        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: no figure given."
       }
     },
     {
@@ -7399,7 +7312,7 @@
       "headline": "Public media and nonprofit news outlets will increase their partnerships",
       "thesis": "Nonprofit newsrooms and public media already collaborate heavily on editorial work, sharing a strong mission alignment. Rundlet predicts that 2027 will bring a broader definition of public media and deeper strategic partnerships beyond editorial, including mergers, joint fundraising and policy coalitions, with legacy public media treating nonprofits as equals.",
       "claims": [
-        "The majority of INN members have worked with public media, even though few are public media outlets themselves.",
+        "A majority of INN members have worked with public media, even though few are public media outlets themselves.",
         "Digital-first nonprofits and public stations share a strong mission alignment.",
         "Editorial collaborations between nonprofits and public media are already common.",
         "Sustaining public interest news requires partnerships beyond editorial, such as mergers and operational combinations.",
@@ -7697,20 +7610,6 @@
           "measures": "employees laid off when NBC cut NBC BLK, NBC Latino, NBC Asian America and NBC Out",
           "source": "author, unsourced",
           "source_url": null
-        },
-        {
-          "value": "paused",
-          "measures": "status of the industry's largest diversity survey, due to low participation",
-          "source": "Nieman Lab",
-          "source_url": "https://www.niemanlab.org/2022/04/crushing-resistance-yet-again-newsrooms-arent-showing-up-to-the-industrys-largest-diversity-survey/",
-          "as_cited_by": "Gabe Schneider"
-        },
-        {
-          "value": "significant backsliding",
-          "measures": "retreat from corporate media diversity commitments",
-          "source": "Free Press",
-          "source_url": "https://www.freepress.net/sites/default/files/2026-01/complicit_corporate_media_capitulation_trump_attacks_dei.pdf",
-          "as_cited_by": "Gabe Schneider"
         }
       ],
       "entities": [
@@ -7776,7 +7675,7 @@
         "read_at": "2026-12-11",
         "checked_at": null,
         "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/another-year-of-pretending-newsrooms-never-promised-to-diversify.json",
-        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: paused; significant backsliding."
       }
     },
     {
@@ -7937,7 +7836,7 @@
         "organisation": null,
         "role_as_stated": "Sophia Smith Galer is a creator, journalist, and founder of social media consultancy Viralect."
       },
-      "headline": "Creator collaborations will price out the majority of of news media",
+      "headline": "Creator collaborations will price out most of news media",
       "thesis": "Smith Galer argues that newsrooms which held back from working with creators missed the moment when top talent was affordable, as leading creators have since professionalised and scaled. In 2027 the majority of newsrooms will only afford small deals with smaller creators, while deeper partnerships like co-owned IP will be out of reach, and even smaller creators may decline if they can earn similar sums independently.",
       "claims": [
         "Top creators have professionalised and scaled, raising their price.",
@@ -8080,7 +7979,7 @@
       "headline": "A critical year for keeping the opposition honest",
       "thesis": "Tofel argues Trump's dominance of US politics is beginning to end and rising forces, notably Democrats, now need scrutiny too. With genuinely open nomination contests in both parties for 2028, 2027 is a critical year for political journalism, which should apply proportionate, sceptical but not cynical scrutiny to the opposition while not easing off corruption coverage.",
       "claims": [
-        "Trump has dominated politics for nearly nine of the last 12 years and that era is starting to close.",
+        "Trump has dominated politics for almost nine of the last 12 years and that era is starting to close.",
         "Corruption has recently been concentrated in one party and one family but will not stay confined there.",
         "Voters are intolerant of inflation, so big spending plans without tax rises should be covered as political risks.",
         "The National Popular Vote Compact is a risky shortcut deserving sceptical coverage.",
@@ -8088,7 +7987,7 @@
       ],
       "numbers": [
         {
-          "value": "nearly nine of the last 12 years",
+          "value": "almost nine of the last 12 years",
           "measures": "period of Trump's dominance of US politics",
           "source": "author, unsourced",
           "source_url": null
@@ -8169,15 +8068,7 @@
         "Attention to news continues to decline.",
         "Human-centred reporting is expensive and it is unclear audiences will pay, especially as LLMs reuse information freely."
       ],
-      "numbers": [
-        {
-          "value": "no figure given",
-          "measures": "declining attention to news among Americans",
-          "source": "Pew Research Center",
-          "source_url": "https://www.pewresearch.org/short-reads/2025/12/03/americans-are-following-the-news-less-closely-than-they-used-to/",
-          "as_cited_by": "Benjamin Toff"
-        }
-      ],
+      "numbers": [],
       "entities": [
         {
           "name": "McClatchy",
@@ -8239,7 +8130,7 @@
         "read_at": "2026-12-11",
         "checked_at": null,
         "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/artisanal-organic-all-natural-news.json",
-        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: no figure given."
       }
     },
     {
@@ -8916,15 +8807,7 @@
         "Journalism standards can help creators close a trust gap with audiences.",
         "Whether a post is journalism depends on the post, not on licences or employment."
       ],
-      "numbers": [
-        {
-          "value": "no figure given",
-          "measures": "audiences rating creators as less trustworthy than established outlets",
-          "source": "Reuters Institute Digital News Report 2026",
-          "source_url": null,
-          "as_cited_by": "Tristan Werkmeister"
-        }
-      ],
+      "numbers": [],
       "entities": [
         {
           "name": "Arizona State and Syracuse",
@@ -8979,7 +8862,7 @@
         "read_at": "2026-12-11",
         "checked_at": null,
         "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-next-j-school-class-already-has-millions-of-followers.json",
-        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: no figure given."
       }
     },
     {
@@ -9190,7 +9073,8 @@
           "value": "$96,000",
           "measures": "hypothetical annual revenue if 40 newsrooms paid $200 a month for a tool",
           "source": "author, unsourced",
-          "source_url": null
+          "source_url": null,
+          "illustrative": true
         },
         {
           "value": "four other publications",
@@ -9404,7 +9288,7 @@
         },
         {
           "value": "56%",
-          "measures": "recent Latino immigrants who largely get news in Spanish",
+          "measures": "recent Latino immigrants who mostly get news in Spanish",
           "source": "Pew Research Center",
           "source_url": "https://www.pewresearch.org/journalism/2024/03/19/english-and-spanish-language-news-consumption-among-hispanics/",
           "as_cited_by": "Amanda Zamora"

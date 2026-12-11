@@ -118,6 +118,30 @@
       "label": "Start these conversations now",
       "kind": "recommendation",
       "summary": "Start these conversations now."
+    },
+    {
+      "id": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "label": "Newsrooms will choose open AI models that do less",
+      "kind": "piece",
+      "summary": "Rinehart predicts that by 2027 even small newsrooms will test open-source models, some running them locally, driven chiefly by cost pressure from finance departments. Narrower, customised models stabilise output and spending, keep data in-house and avoid vendor lock-in, and newsrooms are already favouring tools with fewer, approved functions. Quote: \"If you’re running a model locally, your information never has to leave the building.\""
+    },
+    {
+      "id": "person:aimee-rinehart",
+      "label": "Aimee Rinehart",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "own-the-immaculate-bit/piece",
+      "label": "Own the immaculate bit",
+      "kind": "piece",
+      "summary": "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. He predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs. Quote: \"Nobody else makes immaculate bits at our scale.\""
+    },
+    {
+      "id": "person:matt-karolian",
+      "label": "Matt Karolian",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -265,6 +289,40 @@
       "from": "our-journalism-should-outlive-us/recommendation-5",
       "to": "our-journalism-should-outlive-us/claim",
       "rel": "answers"
+    },
+    {
+      "from": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "to": "person:aimee-rinehart",
+      "rel": "authored-by"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/piece",
+      "to": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
+      "rel": "supports",
+      "note": "Both ask newsrooms to keep their material portable and outside any single vendor's platform."
+    },
+    {
+      "from": "person:dana-lacey",
+      "to": "person:aimee-rinehart",
+      "rel": "supports",
+      "note": "Both ask newsrooms to keep their material portable and outside any single vendor's platform."
+    },
+    {
+      "from": "own-the-immaculate-bit/piece",
+      "to": "person:matt-karolian",
+      "rel": "authored-by"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/piece",
+      "to": "own-the-immaculate-bit/piece",
+      "rel": "extends",
+      "note": "Lacey adds preservation and archive ownership to Karolian's case that publishers should control their own record of facts."
+    },
+    {
+      "from": "person:dana-lacey",
+      "to": "person:matt-karolian",
+      "rel": "extends",
+      "note": "Lacey adds preservation and archive ownership to Karolian's case that publishers should control their own record of facts."
     }
   ]
 }

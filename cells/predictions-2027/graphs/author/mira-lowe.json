@@ -82,6 +82,18 @@
       "label": "Design a new apprenticeship pathway rather than recreating the old one",
       "kind": "recommendation",
       "summary": "Design a new apprenticeship pathway rather than recreating the old one."
+    },
+    {
+      "id": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "label": "Young reporters will find their sources outside the journalism bubble",
+      "kind": "piece",
+      "summary": "As AI absorbs entry-level tasks and newsrooms cut internships, travel and conferences, the apprenticeship path for young reporters is collapsing. Johns predicts early-career journalists will instead learn sourcing at issue-specific gatherings, community meetings and legislatures, and argues funders and outlets should deliberately pay for this, since trusted human source networks cannot be automated. Quote: \"The real-life sourcing network is the part of our jobs that can't be automated.\""
+    },
+    {
+      "id": "person:mallory-johns",
+      "label": "Mallory Johns",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -189,6 +201,23 @@
       "from": "journalism-will-rebuild-the-apprenticeship-ladder/recommendation-3",
       "to": "journalism-will-rebuild-the-apprenticeship-ladder/claim",
       "rel": "answers"
+    },
+    {
+      "from": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "to": "person:mallory-johns",
+      "rel": "authored-by"
+    },
+    {
+      "from": "journalism-will-rebuild-the-apprenticeship-ladder/piece",
+      "to": "young-reporters-will-find-their-sources-outside-the-journalism-bubble/piece",
+      "rel": "supports",
+      "note": "Both see AI and cuts removing the entry-level work that trained young reporters and ask for a new apprenticeship path."
+    },
+    {
+      "from": "person:mira-lowe",
+      "to": "person:mallory-johns",
+      "rel": "supports",
+      "note": "Both see AI and cuts removing the entry-level work that trained young reporters and ask for a new apprenticeship path."
     }
   ]
 }

@@ -1,4 +1,5 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#evidence-1> a pred:Evidence ;
@@ -25,28 +26,6 @@
     pred:kind "evidence" ;
     pred:summary "Steve Ballmer's estimated wealth. Source: author, unsourced."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim> .
-
-<https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#piece> a pred:Piece ;
-    rdfs:label "A Watergate moment for sports journalism"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/brian-moritz> ;
-    pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim>,
-        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim-1>,
-        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim-2>,
-        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim-3>,
-        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim-4>,
-        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim-5>,
-        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#recommendation-2>,
-        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#recommendation-3> ;
-    pred:summary "Moritz argues that Pablo Torre's podcast investigation into the LA Clippers, which led the NBA to suspend owner Steve Ballmer and fine the team, could do for sports journalism what Watergate did for earlier generations. What will inspire students is not the video podcast format but that the reporting held a billionaire accountable, and there is ample new ground for investigative sports work. Quote: \"A billionaire was held accountable.\""@en .
-
-<https://promptugal.news/id/pred/person/brian-moritz> a pred:Person ;
-    rdfs:label "Brian Moritz"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim-1> a pred:Claim ;
     rdfs:label "Torre's reporting across 14 podcast episodes prompted the NBA investigation and won a…"@en ;
@@ -103,6 +82,24 @@
     pred:kind "organisation" ;
     pred:summary "Author's employer."@en .
 
+<https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#piece> a pred:Piece ;
+    rdfs:label "A Watergate moment for sports journalism"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/brian-moritz> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim>,
+        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim-1>,
+        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim-2>,
+        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim-3>,
+        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim-4>,
+        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim-5>,
+        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#recommendation-3> ;
+    pred:summary "Moritz argues that Pablo Torre's podcast investigation into the LA Clippers, which led the NBA to suspend owner Steve Ballmer and fine the team, could do for sports journalism what Watergate did for earlier generations. What will inspire students is not the video podcast format but that the reporting held a billionaire accountable, and there is ample new ground for investigative sports work. Quote: \"A billionaire was held accountable.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#piece> .
+
 <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Investigate sports gambling, including match-fixing, prop-bet manipulation and sportsbook…"@en ;
     pred:answers <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim> ;
@@ -121,6 +118,12 @@
     pred:kind "recommendation" ;
     pred:summary "Pair new formats with traditional investigative methods, and emphasise accountability outcomes."@en .
 
+<https://promptugal.news/id/pred/person/brian-moritz> a pred:Person ;
+    rdfs:label "Brian Moritz"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/andrew-donohue> .
+
 <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#org-pablo-torre-finds-out> a pred:Organisation ;
     rdfs:label "Pablo Torre Finds Out"@en ;
     pred:kind "organisation" ;
@@ -136,6 +139,17 @@
     pred:kind "prediction" ;
     pred:summary "Its influence on sports journalism will be long-lasting."@en .
 
+<https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#piece> a pred:Piece ;
+    rdfs:label "Corruption reporting roars back into style"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/andrew-donohue> ;
+    pred:kind "piece" ;
+    pred:summary "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting his own earlier predictions about democracy-focused coverage missed, he expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers. Quote: \"The public cares deeply about corruption.\""@en .
+
+<https://promptugal.news/id/pred/person/andrew-donohue> a pred:Person ;
+    rdfs:label "Andrew Donohue"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
 <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim> a pred:Claim ;
     rdfs:label "Moritz argues that Pablo Torre's podcast investigation into the LA Clippers, which led…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#org-draftkings-and-fanduel>,
@@ -148,4 +162,16 @@
     pred:summary "Moritz argues that Pablo Torre's podcast investigation into the LA Clippers, which led the NBA to suspend owner Steve Ballmer and fine the team, could do for sports journalism what Watergate did for earlier generations. What will inspire students is not the video podcast format but that the reporting held a billionaire accountable, and there is ample new ground for investigative sports work."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#prediction-1>,
         <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#prediction-2> .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#piece> ;
+    pred:note "Both see accountability reporting on the powerful drawing audiences and a new generation."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/andrew-donohue> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/brian-moritz> ;
+    pred:note "Both see accountability reporting on the powerful drawing audiences and a new generation."@en .
 

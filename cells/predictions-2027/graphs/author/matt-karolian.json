@@ -100,6 +100,42 @@
       "label": "Control access to structured facts rather than repeating past mistakes with platforms",
       "kind": "recommendation",
       "summary": "Control access to structured facts rather than repeating past mistakes with platforms."
+    },
+    {
+      "id": "news-organizations-will-finally-understand-the-value-of-what-they-produce/piece",
+      "label": "News organizations will finally understand the value of what they produce",
+      "kind": "piece",
+      "summary": "Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. She predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide. Quote: \"2027 will bring more examples like this and help us build sustainable news businesses.\""
+    },
+    {
+      "id": "person:sonali-verma",
+      "label": "Sonali Verma",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "journalism-escapes-the-ai-subsidy-trap/piece",
+      "label": "Journalism escapes the AI subsidy trap",
+      "kind": "piece",
+      "summary": "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. He predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration. Quote: \"Running open models on hardware inside the newsroom is key to journalistic independence.\""
+    },
+    {
+      "id": "person:stale-grut",
+      "label": "Ståle Grut",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "our-journalism-should-outlive-us/piece",
+      "label": "Our journalism should outlive us",
+      "kind": "piece",
+      "summary": "Having seen much of her own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. She urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content. Quote: \"We should start having these conversations now.\""
+    },
+    {
+      "id": "person:dana-lacey",
+      "label": "Dana Lacey",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -232,6 +268,57 @@
       "from": "own-the-immaculate-bit/recommendation-4",
       "to": "own-the-immaculate-bit/claim",
       "rel": "answers"
+    },
+    {
+      "from": "news-organizations-will-finally-understand-the-value-of-what-they-produce/piece",
+      "to": "person:sonali-verma",
+      "rel": "authored-by"
+    },
+    {
+      "from": "news-organizations-will-finally-understand-the-value-of-what-they-produce/piece",
+      "to": "own-the-immaculate-bit/piece",
+      "rel": "supports",
+      "note": "Both treat the underlying knowledge behind published articles as core value news organisations should recognise and use."
+    },
+    {
+      "from": "person:sonali-verma",
+      "to": "person:matt-karolian",
+      "rel": "supports",
+      "note": "Both treat the underlying knowledge behind published articles as core value news organisations should recognise and use."
+    },
+    {
+      "from": "journalism-escapes-the-ai-subsidy-trap/piece",
+      "to": "person:stale-grut",
+      "rel": "authored-by"
+    },
+    {
+      "from": "own-the-immaculate-bit/piece",
+      "to": "journalism-escapes-the-ai-subsidy-trap/piece",
+      "rel": "supports",
+      "note": "Both argue publishers should control their own core assets rather than repeat platform-era dependence."
+    },
+    {
+      "from": "person:matt-karolian",
+      "to": "person:stale-grut",
+      "rel": "supports",
+      "note": "Both argue publishers should control their own core assets rather than repeat platform-era dependence."
+    },
+    {
+      "from": "our-journalism-should-outlive-us/piece",
+      "to": "person:dana-lacey",
+      "rel": "authored-by"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/piece",
+      "to": "own-the-immaculate-bit/piece",
+      "rel": "extends",
+      "note": "Lacey adds preservation and archive ownership to Karolian's case that publishers should control their own record of facts."
+    },
+    {
+      "from": "person:dana-lacey",
+      "to": "person:matt-karolian",
+      "rel": "extends",
+      "note": "Lacey adds preservation and archive ownership to Karolian's case that publishers should control their own record of facts."
     }
   ]
 }

@@ -114,18 +114,6 @@
       "summary": "Year Meta's retreat from news accelerated. Source: CNBC, as cited by Danielle C. Belton."
     },
     {
-      "id": "evidence-4",
-      "label": "plateau (no figure)",
-      "kind": "evidence",
-      "summary": "Newsletter growth. Source: WSJ, as cited by Danielle C. Belton."
-    },
-    {
-      "id": "evidence-5",
-      "label": "decline (no figure)",
-      "kind": "evidence",
-      "summary": "Search referrals to news sites amid AI search. Source: Axios, as cited by Danielle C. Belton."
-    },
-    {
       "id": "recommendation-1",
       "label": "Publishers should jointly build a news-focused, link-friendly social network resistant to…",
       "kind": "recommendation",
@@ -263,16 +251,6 @@
     },
     {
       "from": "evidence-3",
-      "to": "claim",
-      "rel": "supports"
-    },
-    {
-      "from": "evidence-4",
-      "to": "claim",
-      "rel": "supports"
-    },
-    {
-      "from": "evidence-5",
       "to": "claim",
       "rel": "supports"
     },

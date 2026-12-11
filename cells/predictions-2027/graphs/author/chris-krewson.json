@@ -112,6 +112,18 @@
       "label": "Use proof of coverage to pursue financing such as Social Finance's local news fund",
       "kind": "recommendation",
       "summary": "Use proof of coverage to pursue financing such as Social Finance's local news fund."
+    },
+    {
+      "id": "california-continues-to-be-a-bright-spot-for-local-news/piece",
+      "label": "California continues to be a bright spot for local news",
+      "kind": "piece",
+      "summary": "Amid contraction and AI disruption, California stands out because state investment funds journalism for diverse communities and pays for reporters on local issues. Truong argues that pairing such funding with business training, like the Fire Up programme, helps outlets experiment and grow, and that other states should copy California's budget priorities. Quote: \"But one beacon for local news shines bright: California.\""
+    },
+    {
+      "id": "person:doris-truong",
+      "label": "Doris Truong",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -244,6 +256,23 @@
       "from": "a-california-policy-byproduct-toughens-up-independent-publishers/recommendation-2",
       "to": "a-california-policy-byproduct-toughens-up-independent-publishers/claim",
       "rel": "answers"
+    },
+    {
+      "from": "california-continues-to-be-a-bright-spot-for-local-news/piece",
+      "to": "person:doris-truong",
+      "rel": "authored-by"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/piece",
+      "to": "california-continues-to-be-a-bright-spot-for-local-news/piece",
+      "rel": "extends",
+      "note": "Krewson adds a side effect of California's journalist tax credit, media liability insurance, to Truong's case for California's model."
+    },
+    {
+      "from": "person:chris-krewson",
+      "to": "person:doris-truong",
+      "rel": "extends",
+      "note": "Krewson adds a side effect of California's journalist tax credit, media liability insurance, to Truong's case for California's model."
     }
   ]
 }

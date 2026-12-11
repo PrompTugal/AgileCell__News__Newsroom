@@ -142,6 +142,18 @@
       "label": "Pair new formats with traditional investigative methods, and emphasise accountability…",
       "kind": "recommendation",
       "summary": "Pair new formats with traditional investigative methods, and emphasise accountability outcomes."
+    },
+    {
+      "id": "corruption-reporting-roars-back-into-style/piece",
+      "label": "Corruption reporting roars back into style",
+      "kind": "piece",
+      "summary": "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting his own earlier predictions about democracy-focused coverage missed, he expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers. Quote: \"The public cares deeply about corruption.\""
+    },
+    {
+      "id": "person:andrew-donohue",
+      "label": "Andrew Donohue",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -309,6 +321,23 @@
       "from": "a-watergate-moment-for-sports-journalism/recommendation-3",
       "to": "a-watergate-moment-for-sports-journalism/claim",
       "rel": "answers"
+    },
+    {
+      "from": "corruption-reporting-roars-back-into-style/piece",
+      "to": "person:andrew-donohue",
+      "rel": "authored-by"
+    },
+    {
+      "from": "a-watergate-moment-for-sports-journalism/piece",
+      "to": "corruption-reporting-roars-back-into-style/piece",
+      "rel": "supports",
+      "note": "Both see accountability reporting on the powerful drawing audiences and a new generation."
+    },
+    {
+      "from": "person:brian-moritz",
+      "to": "person:andrew-donohue",
+      "rel": "supports",
+      "note": "Both see accountability reporting on the powerful drawing audiences and a new generation."
     }
   ]
 }

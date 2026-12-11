@@ -148,6 +148,54 @@
       "label": "Block bots now where needed while negotiating with them as payment systems mature",
       "kind": "recommendation",
       "summary": "Block bots now where needed while negotiating with them as payment systems mature."
+    },
+    {
+      "id": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/piece",
+      "label": "Social media is in the media business, so why isn't the media in the social media business?",
+      "kind": "piece",
+      "summary": "News organisations surrendered distribution to platforms that later turned against them, while AI search answers now drain traffic. Belton argues publishers should stop waiting for platforms or government and jointly build a link-friendly, news-centred social network run by an independent nonprofit, giving the industry back control over how audiences find its work. Quote: \"No one is coming to save us.\""
+    },
+    {
+      "id": "person:danielle-c-belton",
+      "label": "Danielle C. Belton",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "stronger-together-with-a-people-first-internet/piece",
+      "label": "Stronger together with a people-first internet",
+      "kind": "piece",
+      "summary": "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. She predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one. Quote: \"The promise of artificial intelligence should be to make human-produced knowledge more valuable, not less.\""
+    },
+    {
+      "id": "person:bernadette-meehan",
+      "label": "Bernadette Meehan",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "another-ai-future-is-possible/piece",
+      "label": "Another AI future is possible",
+      "kind": "piece",
+      "summary": "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it. Quote: \"The real crisis is the power asymmetry with AI companies.\""
+    },
+    {
+      "id": "person:scott-klein",
+      "label": "Scott Klein",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "subscriptions-in-a-world-of-agents/piece",
+      "label": "Subscriptions in a world of agents",
+      "kind": "piece",
+      "summary": "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""
+    },
+    {
+      "id": "person:m-scott-havens",
+      "label": "M. Scott Havens",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -330,6 +378,74 @@
       "from": "publishers-will-start-seeing-bots-as-customers/recommendation-3",
       "to": "publishers-will-start-seeing-bots-as-customers/claim",
       "rel": "answers"
+    },
+    {
+      "from": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/piece",
+      "to": "person:danielle-c-belton",
+      "rel": "authored-by"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/piece",
+      "rel": "contradicts",
+      "note": "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them."
+    },
+    {
+      "from": "person:pete-pachal",
+      "to": "person:danielle-c-belton",
+      "rel": "contradicts",
+      "note": "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them."
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/piece",
+      "to": "person:bernadette-meehan",
+      "rel": "authored-by"
+    },
+    {
+      "from": "stronger-together-with-a-people-first-internet/piece",
+      "to": "publishers-will-start-seeing-bots-as-customers/piece",
+      "rel": "contradicts",
+      "note": "Pachal recommends blocking bots where needed while negotiating; Meehan argues defensive paywalls and blocking shrink the open web."
+    },
+    {
+      "from": "person:bernadette-meehan",
+      "to": "person:pete-pachal",
+      "rel": "contradicts",
+      "note": "Pachal recommends blocking bots where needed while negotiating; Meehan argues defensive paywalls and blocking shrink the open web."
+    },
+    {
+      "from": "another-ai-future-is-possible/piece",
+      "to": "person:scott-klein",
+      "rel": "authored-by"
+    },
+    {
+      "from": "another-ai-future-is-possible/piece",
+      "to": "publishers-will-start-seeing-bots-as-customers/piece",
+      "rel": "extends",
+      "note": "Klein agrees AI firms should pay but asks for more than licensing fees: connections that return context, feedback and money to newsroom agents."
+    },
+    {
+      "from": "person:scott-klein",
+      "to": "person:pete-pachal",
+      "rel": "extends",
+      "note": "Klein agrees AI firms should pay but asks for more than licensing fees: connections that return context, feedback and money to newsroom agents."
+    },
+    {
+      "from": "subscriptions-in-a-world-of-agents/piece",
+      "to": "person:m-scott-havens",
+      "rel": "authored-by"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "subscriptions-in-a-world-of-agents/piece",
+      "rel": "supports",
+      "note": "Both expect agents and bots to become a channel publishers serve and charge, not only a threat."
+    },
+    {
+      "from": "person:pete-pachal",
+      "to": "person:m-scott-havens",
+      "rel": "supports",
+      "note": "Both expect agents and bots to become a channel publishers serve and charge, not only a threat."
     }
   ]
 }

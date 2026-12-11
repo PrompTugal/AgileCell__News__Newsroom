@@ -94,6 +94,30 @@
       "label": "Position journalism as the trustworthy contrast to the flood of synthetic content",
       "kind": "recommendation",
       "summary": "Position journalism as the trustworthy contrast to the flood of synthetic content."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/piece",
+      "label": "Artisanal, organic, all-natural news",
+      "kind": "piece",
+      "summary": "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. He acknowledges this is expensive and unproven as a business. Quote: \"It is not enough to merely meet audiences where they are.\""
+    },
+    {
+      "id": "person:benjamin-toff",
+      "label": "Benjamin Toff",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "the-future-of-news-is-funnier/piece",
+      "label": "The future of news is funnier",
+      "kind": "piece",
+      "summary": "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must rethink delivery, and predicts that in 2027 more will use humour deliberately to build readership and loyalty. Drawing on satire's long history and Poynter's own meme experience, she says humour attracts people who would scroll past news and can speak truth to power. Quote: \"Humor offers audiences and journalists catharsis, and also connection.\""
+    },
+    {
+      "id": "person:tylisa-c-johnson",
+      "label": "TyLisa C. Johnson",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -211,6 +235,40 @@
       "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/recommendation-2",
       "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim",
       "rel": "answers"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "person:benjamin-toff",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "to": "artisanal-organic-all-natural-news/piece",
+      "rel": "supports",
+      "note": "Both expect feeds to fill with AI content and real journalism to define itself by contrast."
+    },
+    {
+      "from": "person:ethan-toven-lindsey",
+      "to": "person:benjamin-toff",
+      "rel": "supports",
+      "note": "Both expect feeds to fill with AI content and real journalism to define itself by contrast."
+    },
+    {
+      "from": "the-future-of-news-is-funnier/piece",
+      "to": "person:tylisa-c-johnson",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "to": "the-future-of-news-is-funnier/piece",
+      "rel": "contradicts",
+      "note": "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news."
+    },
+    {
+      "from": "person:ethan-toven-lindsey",
+      "to": "person:tylisa-c-johnson",
+      "rel": "contradicts",
+      "note": "Toven-Lindsey advises publishers to stop competing for attention in social feeds; Johnson advises memes and humour to reach people who scroll past news."
     }
   ]
 }

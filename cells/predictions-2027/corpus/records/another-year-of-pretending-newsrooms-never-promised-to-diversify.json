@@ -23,20 +23,6 @@
       "measures": "employees laid off when NBC cut NBC BLK, NBC Latino, NBC Asian America and NBC Out",
       "source": "author, unsourced",
       "source_url": null
-    },
-    {
-      "value": "paused",
-      "measures": "status of the industry's largest diversity survey, due to low participation",
-      "source": "Nieman Lab",
-      "source_url": "https://www.niemanlab.org/2022/04/crushing-resistance-yet-again-newsrooms-arent-showing-up-to-the-industrys-largest-diversity-survey/",
-      "as_cited_by": "Gabe Schneider"
-    },
-    {
-      "value": "significant backsliding",
-      "measures": "retreat from corporate media diversity commitments",
-      "source": "Free Press",
-      "source_url": "https://www.freepress.net/sites/default/files/2026-01/complicit_corporate_media_capitulation_trump_attacks_dei.pdf",
-      "as_cited_by": "Gabe Schneider"
     }
   ],
   "entities": [
@@ -102,6 +88,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/another-year-of-pretending-newsrooms-never-promised-to-diversify.json",
-    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: paused; significant backsliding."
   }
 }

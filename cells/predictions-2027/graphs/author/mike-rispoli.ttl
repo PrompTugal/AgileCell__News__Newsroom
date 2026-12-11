@@ -1,4 +1,5 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#evidence-1> a pred:Evidence ;
@@ -13,29 +14,12 @@
     pred:summary "CPB's lifespan before closure. Source: author, unsourced."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim> .
 
-<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#piece> a pred:Piece ;
-    rdfs:label "The year of public media's revival"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/mike-rispoli> ;
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#piece> a pred:Piece ;
+    rdfs:label "California continues to be a bright spot for local news"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/doris-truong> ;
     pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim>,
-        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-1>,
-        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-2>,
-        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-3>,
-        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-4>,
-        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-5>,
-        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-3>,
-        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-2>,
-        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-3>,
-        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-4> ;
-    pred:summary "After the closure of the Corporation for Public Broadcasting, Rispoli argues the moment calls not for restoration but for reinventing public media for a post-broadcast era. He predicts 2027 will begin a revival built on an alliance between public media and a growing civic media field, linking state funding campaigns to federal action. Quote: \"In 2027, this possibility will begin turning into reality.\""@en .
-
-<https://promptugal.news/id/pred/person/mike-rispoli> a pred:Person ;
-    rdfs:label "Mike Rispoli"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Amid contraction and AI disruption, California stands out because state investment funds journalism for diverse communities and pays for reporters on local issues. Truong argues that pairing such funding with business training, like the Fire Up programme, helps outlets experiment and grow, and that other states should copy California's budget priorities. Quote: \"But one beacon for local news shines bright: California.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#piece> .
 
 <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-1> a pred:Claim ;
     rdfs:label "The closure of CPB is a severe loss and stations serving as community lifelines need…"@en ;
@@ -126,6 +110,18 @@
     pred:kind "recommendation" ;
     pred:summary "Identify shared interests and connect state initiatives to federal action."@en .
 
+<https://promptugal.news/id/pred/person/doris-truong> a pred:Person ;
+    rdfs:label "Doris Truong"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/mike-rispoli> .
+
+<https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#piece> a pred:Piece ;
+    rdfs:label "Civic media becomes a field of its own"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/anika-anand> ;
+    pred:kind "piece" ;
+    pred:summary "The collapse of local news is one symptom of Americans disconnecting from one another and from shared civic institutions. Anand predicts 2027 will be the year civic media is recognised as a distinct field, combining journalism, democracy work and community development to rebuild civic life, much as public health and accounting emerged from adjacent fields. Quote: \"New fields are created all the time out of necessity.\""@en .
+
 <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-1> a pred:Prediction ;
     rdfs:label "2027 will mark the start of a public media revival"@en ;
     pred:kind "prediction" ;
@@ -141,6 +137,37 @@
     pred:kind "prediction" ;
     pred:summary "Public and civic media will form alliances towards a federally supported, locally rooted system."@en .
 
+<https://promptugal.news/id/pred/person/anika-anand> a pred:Person ;
+    rdfs:label "Anika Anand"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#piece> a pred:Piece ;
+    rdfs:label "The year of public media's revival"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/mike-rispoli> ;
+    pred:extends <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#piece> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-1>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-2>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-3>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-4>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-5>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-4> ;
+    pred:summary "After the closure of the Corporation for Public Broadcasting, Rispoli argues the moment calls not for restoration but for reinventing public media for a post-broadcast era. He predicts 2027 will begin a revival built on an alliance between public media and a growing civic media field, linking state funding campaigns to federal action. Quote: \"In 2027, this possibility will begin turning into reality.\""@en .
+
+<https://promptugal.news/id/pred/person/mike-rispoli> a pred:Person ;
+    rdfs:label "Mike Rispoli"@en ;
+    pred:extends <https://promptugal.news/id/pred/person/anika-anand> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
 <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim> a pred:Claim ;
     rdfs:label "After the closure of the Corporation for Public Broadcasting, Rispoli argues the moment…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#org-civic-media-2-0>,
@@ -155,4 +182,28 @@
     pred:supports <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-1>,
         <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-2>,
         <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#prediction-3> .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/anika-anand> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://promptugal.news/id/pred/person/mike-rispoli> ;
+    pred:note "Rispoli ties Anand's new civic media field to an alliance with public media in post-CPB policy."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#piece> ;
+    pred:note "Both look to state funding for local and public media as a model for wider policy."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/mike-rispoli> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/doris-truong> ;
+    pred:note "Both look to state funding for local and public media as a model for wider policy."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#piece> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#piece> ;
+    pred:note "Rispoli ties Anand's new civic media field to an alliance with public media in post-CPB policy."@en .
 

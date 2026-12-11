@@ -160,6 +160,54 @@
       "label": "Partner with local organisations and other newsrooms",
       "kind": "recommendation",
       "summary": "Partner with local organisations and other newsrooms."
+    },
+    {
+      "id": "reality-bites/piece",
+      "label": "Reality bites",
+      "kind": "piece",
+      "summary": "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly. Quote: \"AI has become pretty good at some of the things journalists do.\""
+    },
+    {
+      "id": "person:ole-reimann",
+      "label": "Ole Reißmann",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "to-survive-ai-newsrooms-build-community-offline/piece",
+      "label": "To survive AI, newsrooms build community offline",
+      "kind": "piece",
+      "summary": "As AI summaries erode search traffic, newsrooms must focus on what AI cannot do: explaining why and how things happen, taking readers to the scene and meeting people face to face. Ryckman predicts The Colorado Sun and other newsrooms will be far more visible in person in 2027, building real community where readers help set the agenda. Quote: \"That's not something AI can take away from us.\""
+    },
+    {
+      "id": "person:larry-ryckman",
+      "label": "Larry Ryckman",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "audience-development-starts-to-get-interesting/piece",
+      "label": "Audience development starts to get interesting",
+      "kind": "piece",
+      "summary": "Audience work has become dominated by tracking data, click metrics and platform referrals, while news creators now redistribute journalism in ways newsrooms cannot measure or monetise. Dooling argues that young people are not rejecting information but rejecting algorithmic news, and that audience teams should judge success by real-world community impact rather than analytics. Quote: \"Creators read newspapers, websites, and newsletters and distill complicated topics for fringe communities.\""
+    },
+    {
+      "id": "person:annemarie-dooling",
+      "label": "Annemarie Dooling",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "news-orgs-will-think-about-how-to-not-get-bricked/piece",
+      "label": "News orgs will think about how to not get Bricked",
+      "kind": "piece",
+      "summary": "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. She argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives. Quote: \"Every minute that people spend consuming our journalism must feel worthwhile.\""
+    },
+    {
+      "id": "person:nisha-chittal",
+      "label": "Nisha Chittal",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -347,6 +395,74 @@
       "from": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/recommendation-6",
       "to": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/claim",
       "rel": "answers"
+    },
+    {
+      "from": "reality-bites/piece",
+      "to": "person:ole-reimann",
+      "rel": "authored-by"
+    },
+    {
+      "from": "reality-bites/piece",
+      "to": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
+      "rel": "contradicts",
+      "note": "Reißmann urges publishers to get into the AI layer where users now are; Glickhouse expects newsrooms to reach audiences by bypassing the web altogether."
+    },
+    {
+      "from": "person:ole-reimann",
+      "to": "person:rachel-glickhouse",
+      "rel": "contradicts",
+      "note": "Reißmann urges publishers to get into the AI layer where users now are; Glickhouse expects newsrooms to reach audiences by bypassing the web altogether."
+    },
+    {
+      "from": "to-survive-ai-newsrooms-build-community-offline/piece",
+      "to": "person:larry-ryckman",
+      "rel": "authored-by"
+    },
+    {
+      "from": "to-survive-ai-newsrooms-build-community-offline/piece",
+      "to": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
+      "rel": "supports",
+      "note": "Both expect newsrooms to answer AI summaries and lost search traffic with in-person, offline community work."
+    },
+    {
+      "from": "person:larry-ryckman",
+      "to": "person:rachel-glickhouse",
+      "rel": "supports",
+      "note": "Both expect newsrooms to answer AI summaries and lost search traffic with in-person, offline community work."
+    },
+    {
+      "from": "audience-development-starts-to-get-interesting/piece",
+      "to": "person:annemarie-dooling",
+      "rel": "authored-by"
+    },
+    {
+      "from": "audience-development-starts-to-get-interesting/piece",
+      "to": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
+      "rel": "extends",
+      "note": "Dooling adds print, zines, wheatpastes and volunteering to Glickhouse's list of ways to reach people off the web."
+    },
+    {
+      "from": "person:annemarie-dooling",
+      "to": "person:rachel-glickhouse",
+      "rel": "extends",
+      "note": "Dooling adds print, zines, wheatpastes and volunteering to Glickhouse's list of ways to reach people off the web."
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/piece",
+      "to": "person:nisha-chittal",
+      "rel": "authored-by"
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/piece",
+      "to": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
+      "rel": "supports",
+      "note": "Chittal's screen-time backlash gives a further reason for Glickhouse's move to reach audiences away from screens."
+    },
+    {
+      "from": "person:nisha-chittal",
+      "to": "person:rachel-glickhouse",
+      "rel": "supports",
+      "note": "Chittal's screen-time backlash gives a further reason for Glickhouse's move to reach audiences away from screens."
     }
   ]
 }

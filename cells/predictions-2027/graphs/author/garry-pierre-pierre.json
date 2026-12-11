@@ -130,6 +130,18 @@
       "label": "Experiment with models such as pay-what-you-can advertising",
       "kind": "recommendation",
       "summary": "Experiment with models such as pay-what-you-can advertising."
+    },
+    {
+      "id": "audience-development-starts-to-get-interesting/piece",
+      "label": "Audience development starts to get interesting",
+      "kind": "piece",
+      "summary": "Audience work has become dominated by tracking data, click metrics and platform referrals, while news creators now redistribute journalism in ways newsrooms cannot measure or monetise. Dooling argues that young people are not rejecting information but rejecting algorithmic news, and that audience teams should judge success by real-world community impact rather than analytics. Quote: \"Creators read newspapers, websites, and newsletters and distill complicated topics for fringe communities.\""
+    },
+    {
+      "id": "person:annemarie-dooling",
+      "label": "Annemarie Dooling",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -292,6 +304,23 @@
       "from": "journalism-remains-bad-at-self-promotion/recommendation-4",
       "to": "journalism-remains-bad-at-self-promotion/claim",
       "rel": "answers"
+    },
+    {
+      "from": "audience-development-starts-to-get-interesting/piece",
+      "to": "person:annemarie-dooling",
+      "rel": "authored-by"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/piece",
+      "to": "audience-development-starts-to-get-interesting/piece",
+      "rel": "supports",
+      "note": "Both ask newsrooms to treat communities as partners rather than metrics or sources."
+    },
+    {
+      "from": "person:garry-pierre-pierre",
+      "to": "person:annemarie-dooling",
+      "rel": "supports",
+      "note": "Both ask newsrooms to treat communities as partners rather than metrics or sources."
     }
   ]
 }

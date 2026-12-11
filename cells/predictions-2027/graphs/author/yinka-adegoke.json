@@ -79,12 +79,6 @@
     },
     {
       "id": "make-another-bet-on-visual-journalism/evidence-1",
-      "label": "for the first time",
-      "kind": "evidence",
-      "summary": "Social and video networks overtaking publishers' sites and apps as online news routes. Source: Reuters Institute Digital News Report 2026, as cited by Yinka Adegoke."
-    },
-    {
-      "id": "make-another-bet-on-visual-journalism/evidence-2",
       "label": "three in four people",
       "kind": "evidence",
       "summary": "People consuming online news videos weekly. Source: author, unsourced."
@@ -106,6 +100,18 @@
       "label": "Make journalism more visual and accessible without reducing rigour",
       "kind": "recommendation",
       "summary": "Make journalism more visual and accessible without reducing rigour."
+    },
+    {
+      "id": "the-future-of-data-visualization-is-hand-drawn/piece",
+      "label": "The future of data visualization is hand-drawn",
+      "kind": "piece",
+      "summary": "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially oriented form, as audiences tire of misleading AI visuals and distrust claims of objectivity. Pointing to Mona Chalabi's appointment as New York City's first public artist-in-residence and to W.E.B. Du Bois's hand-drawn data portraits, she frames this as a return to earlier practice. Quote: \"Most infographics we encounter today feel a bit like the place where humanness and truth go to die.\""
+    },
+    {
+      "id": "person:annie-rudd",
+      "label": "Annie Rudd",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -200,16 +206,6 @@
       "rel": "supports"
     },
     {
-      "from": "make-another-bet-on-visual-journalism/evidence-1",
-      "to": "make-another-bet-on-visual-journalism/org-reuters-institute",
-      "rel": "cites"
-    },
-    {
-      "from": "make-another-bet-on-visual-journalism/evidence-2",
-      "to": "make-another-bet-on-visual-journalism/claim",
-      "rel": "supports"
-    },
-    {
       "from": "make-another-bet-on-visual-journalism/piece",
       "to": "make-another-bet-on-visual-journalism/recommendation-1",
       "rel": "states"
@@ -238,6 +234,23 @@
       "from": "make-another-bet-on-visual-journalism/recommendation-3",
       "to": "make-another-bet-on-visual-journalism/claim",
       "rel": "answers"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/piece",
+      "to": "person:annie-rudd",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-future-of-data-visualization-is-hand-drawn/piece",
+      "to": "make-another-bet-on-visual-journalism/piece",
+      "rel": "extends",
+      "note": "Rudd narrows Adegoke's case for visual journalism to human-made, socially oriented data visualisation."
+    },
+    {
+      "from": "person:annie-rudd",
+      "to": "person:yinka-adegoke",
+      "rel": "extends",
+      "note": "Rudd narrows Adegoke's case for visual journalism to human-made, socially oriented data visualisation."
     }
   ]
 }

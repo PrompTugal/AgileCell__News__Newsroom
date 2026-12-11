@@ -1,4 +1,5 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#evidence-1> a pred:Evidence ;
@@ -8,26 +9,12 @@
     pred:summary "Period of heightened official graft predicted by David Simon in 2009. Source: David Simon's congressional testimony via C-SPAN, as cited by Andrew Donohue."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim> .
 
-<https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#piece> a pred:Piece ;
-    rdfs:label "Corruption reporting roars back into style"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/andrew-donohue> ;
+<https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#piece> a pred:Piece ;
+    rdfs:label "A Watergate moment for sports journalism"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/brian-moritz> ;
     pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim>,
-        <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim-1>,
-        <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim-2>,
-        <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim-3>,
-        <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim-4>,
-        <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim-5>,
-        <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#recommendation-2> ;
-    pred:summary "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting his own earlier predictions about democracy-focused coverage missed, he expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers. Quote: \"The public cares deeply about corruption.\""@en .
-
-<https://promptugal.news/id/pred/person/andrew-donohue> a pred:Person ;
-    rdfs:label "Andrew Donohue"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Moritz argues that Pablo Torre's podcast investigation into the LA Clippers, which led the NBA to suspend owner Steve Ballmer and fine the team, could do for sports journalism what Watergate did for earlier generations. What will inspire students is not the video podcast format but that the reporting held a billionaire accountable, and there is ample new ground for investigative sports work. Quote: \"A billionaire was held accountable.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#piece> .
 
 <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim-1> a pred:Claim ;
     rdfs:label "David Simon's 2009 congressional prediction of rising official graft has been borne out…"@en ;
@@ -81,6 +68,18 @@
     pred:kind "recommendation" ;
     pred:summary "Treat holding officials to account as a core mission."@en .
 
+<https://promptugal.news/id/pred/person/brian-moritz> a pred:Person ;
+    rdfs:label "Brian Moritz"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/andrew-donohue> .
+
+<https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#piece> a pred:Piece ;
+    rdfs:label "A critical year for keeping the opposition honest"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/richard-tofel> ;
+    pred:kind "piece" ;
+    pred:summary "Tofel argues Trump's dominance of US politics is beginning to end and rising forces, notably Democrats, now need scrutiny too. With genuinely open nomination contests in both parties for 2028, 2027 is a critical year for political journalism, which should apply proportionate, sceptical but not cynical scrutiny to the opposition while not easing off corruption coverage. Quote: \"Corruption has been concentrated recently in one party, and even more in one extended family.\""@en .
+
 <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#org-c-span> a pred:Organisation ;
     rdfs:label "C-SPAN"@en ;
     pred:kind "organisation" ;
@@ -96,6 +95,34 @@
     pred:kind "prediction" ;
     pred:summary "Local beat reporters and newsroom leaders will embrace exposing corruption as journalism rebuilds."@en .
 
+<https://promptugal.news/id/pred/person/richard-tofel> a pred:Person ;
+    rdfs:label "Richard Tofel"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#piece> a pred:Piece ;
+    rdfs:label "Corruption reporting roars back into style"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/andrew-donohue> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim>,
+        <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim-1>,
+        <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim-2>,
+        <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim-3>,
+        <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim-4>,
+        <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim-5>,
+        <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#recommendation-2> ;
+    pred:summary "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting his own earlier predictions about democracy-focused coverage missed, he expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers. Quote: \"The public cares deeply about corruption.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#piece> .
+
+<https://promptugal.news/id/pred/person/andrew-donohue> a pred:Person ;
+    rdfs:label "Andrew Donohue"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/richard-tofel> .
+
 <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim> a pred:Claim ;
     rdfs:label "Donohue argues that David Simon's 2009 warning of an era of official graft proved…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#org-c-span>,
@@ -105,4 +132,28 @@
     pred:summary "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting his own earlier predictions about democracy-focused coverage missed, he expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#prediction-1>,
         <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#prediction-2> .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#piece> ;
+    pred:note "Both see accountability reporting on the powerful drawing audiences and a new generation."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/andrew-donohue> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/brian-moritz> ;
+    pred:note "Both see accountability reporting on the powerful drawing audiences and a new generation."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#piece> ;
+    pred:note "Both expect accountability and corruption coverage to matter in 2027, across parties."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/richard-tofel> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/andrew-donohue> ;
+    pred:note "Both expect accountability and corruption coverage to matter in 2027, across parties."@en .
 

@@ -111,7 +111,7 @@
       "id": "without-investment-the-spanish-language-gap-will-widen/evidence-2",
       "label": "56%",
       "kind": "evidence",
-      "summary": "Recent Latino immigrants who largely get news in Spanish. Source: Pew Research Center, as cited by Amanda Zamora."
+      "summary": "Recent Latino immigrants who mostly get news in Spanish. Source: Pew Research Center, as cited by Amanda Zamora."
     },
     {
       "id": "without-investment-the-spanish-language-gap-will-widen/evidence-3",
@@ -148,6 +148,18 @@
       "label": "Fund individuals serving Spanish-speaking audiences, whether in newsrooms, independent…",
       "kind": "recommendation",
       "summary": "Fund individuals serving Spanish-speaking audiences, whether in newsrooms, independent channels or freelance."
+    },
+    {
+      "id": "when-the-border-is-everywhere-border-journalism-needs-particular-care/piece",
+      "label": "When the border is everywhere, border journalism needs particular care",
+      "kind": "piece",
+      "summary": "Immigration enforcement has spread well beyond the border zone, putting immigrant, exiled and in-language journalists under surveillance and threat nationwide. Rajagopalan argues that border journalists, long overlooked by a national crisis narrative, have built resilient hyperlocal and cross-border networks, and the wider news ecosystem should learn from and invest in them. Quote: \"The country as a whole has zoomed out from the border itself.\""
+    },
+    {
+      "id": "person:kavitha-rajagopalan",
+      "label": "Kavitha Rajagopalan",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -310,6 +322,23 @@
       "from": "without-investment-the-spanish-language-gap-will-widen/recommendation-3",
       "to": "without-investment-the-spanish-language-gap-will-widen/claim",
       "rel": "answers"
+    },
+    {
+      "from": "when-the-border-is-everywhere-border-journalism-needs-particular-care/piece",
+      "to": "person:kavitha-rajagopalan",
+      "rel": "authored-by"
+    },
+    {
+      "from": "without-investment-the-spanish-language-gap-will-widen/piece",
+      "to": "when-the-border-is-everywhere-border-journalism-needs-particular-care/piece",
+      "rel": "supports",
+      "note": "Both ask for investment in in-language and immigrant-serving journalism."
+    },
+    {
+      "from": "person:amanda-zamora",
+      "to": "person:kavitha-rajagopalan",
+      "rel": "supports",
+      "note": "Both ask for investment in in-language and immigrant-serving journalism."
     }
   ]
 }

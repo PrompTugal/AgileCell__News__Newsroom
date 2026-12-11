@@ -1,4 +1,5 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#evidence-1> a pred:Evidence ;
@@ -7,26 +8,19 @@
     pred:summary "Median staff size of INN network newsrooms. Source: INN Index 2026, as cited by Kerri Hoffman."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim> .
 
-<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> a pred:Piece ;
-    rdfs:label "Independence needs a new definition"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/kerri-hoffman> ;
+<https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#piece> a pred:Piece ;
+    rdfs:label "AI isn't just a tool. It's a team sport."@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/duy-nguyen> ;
     pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim>,
-        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-1>,
-        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-2>,
-        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-3>,
-        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-4>,
-        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-5>,
-        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#recommendation-2>,
-        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#recommendation-3> ;
-    pred:summary "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""@en .
+    pred:summary "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice. Citing peers worldwide, he calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms. Quote: \"AI can be a canvas for radical collaboration.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> .
 
-<https://promptugal.news/id/pred/person/kerri-hoffman> a pred:Person ;
-    rdfs:label "Kerri Hoffman"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#piece> a pred:Piece ;
+    rdfs:label "Cooperation is the new competition"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/alexandra-borchardt> ;
+    pred:kind "piece" ;
+    pred:summary "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish. Quote: \"In the AI age, connection will likely be the new reach.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> .
 
 <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-1> a pred:Claim ;
     rdfs:label "Independence means freedom, not doing everything alone"@en ;
@@ -111,6 +105,57 @@
     pred:kind "recommendation" ;
     pred:summary "Research the costs of independence, funder bias, governance barriers and the link between trust and independence."@en .
 
+<https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#piece> a pred:Piece ;
+    rdfs:label "Let’s stop waiting for good journalism to save journalism"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/p-kim-bui> ;
+    pred:kind "piece" ;
+    pred:summary "Bui argues that quality reporting alone will not keep small and solo newsrooms alive; what they lack is operational infrastructure such as payroll, bookkeeping, fundraising, succession planning and staff benefits. She calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants. Quote: \"Good journalism isn’t going to save journalism.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> .
+
+<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#piece> a pred:Piece ;
+    rdfs:label "Local public media organizations come together"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/erik-langner> ;
+    pred:kind "piece" ;
+    pred:summary "Langner says US public media faces a choice between fragmentation and collaboration after federal funding was rescinded and the Corporation for Public Broadcasting closed. He is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which he believes will make the system more resilient. Quote: \"Based on what I’ve seen over the last year, I’m feeling optimistic.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> .
+
+<https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#piece> a pred:Piece ;
+    rdfs:label "Public media and nonprofit news outlets will increase their partnerships"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/karen-rundlet> ;
+    pred:kind "piece" ;
+    pred:summary "Nonprofit newsrooms and public media already collaborate heavily on editorial work, sharing a strong mission alignment. Rundlet predicts that 2027 will bring a broader definition of public media and deeper strategic partnerships beyond editorial, including mergers, joint fundraising and policy coalitions, with legacy public media treating nonprofits as equals. Quote: \"2027 is the year we’ll see a more expansive definition of who counts as public media.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> .
+
+<https://promptugal.news/id/pred/person/alexandra-borchardt> a pred:Person ;
+    rdfs:label "Alexandra Borchardt"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/kerri-hoffman> .
+
+<https://promptugal.news/id/pred/person/duy-nguyen> a pred:Person ;
+    rdfs:label "Duy Nguyen"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/kerri-hoffman> .
+
+<https://promptugal.news/id/pred/person/erik-langner> a pred:Person ;
+    rdfs:label "Erik Langner"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/kerri-hoffman> .
+
+<https://promptugal.news/id/pred/person/karen-rundlet> a pred:Person ;
+    rdfs:label "Karen Rundlet"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/kerri-hoffman> .
+
+<https://promptugal.news/id/pred/person/p-kim-bui> a pred:Person ;
+    rdfs:label "P. Kim Bui"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/kerri-hoffman> .
+
 <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#prediction-1> a pred:Prediction ;
     rdfs:label "2027 will begin a new phase of radical collaborative experiments questioning governance…"@en ;
     pred:kind "prediction" ;
@@ -128,4 +173,85 @@
     pred:kind "claim" ;
     pred:summary "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#prediction-1> .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> a pred:Piece ;
+    rdfs:label "Independence needs a new definition"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/kerri-hoffman> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-1>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-2>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-3>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-4>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-5>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#recommendation-3> ;
+    pred:summary "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""@en .
+
+<https://promptugal.news/id/pred/person/kerri-hoffman> a pred:Person ;
+    rdfs:label "Kerri Hoffman"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/kerri-hoffman> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/karen-rundlet> ;
+    pred:note "Both expect mergers, shared services, joint fundraising and partnership across nonprofit and public media."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#piece> ;
+    pred:note "Both expect collaboration among former competitors to replace going it alone."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/kerri-hoffman> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/alexandra-borchardt> ;
+    pred:note "Both expect collaboration among former competitors to replace going it alone."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/kerri-hoffman> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/duy-nguyen> ;
+    pred:note "Both call for radical collaboration in 2027."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/kerri-hoffman> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/erik-langner> ;
+    pred:note "Both expect public media to answer the funding loss with mergers and shared services."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/#piece> ;
+    pred:note "Both ask for shared back-office infrastructure instead of many small outlets carrying the same weaknesses."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#piece> ;
+    pred:note "Both expect mergers, shared services, joint fundraising and partnership across nonprofit and public media."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#piece> ;
+    pred:note "Both call for radical collaboration in 2027."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/kerri-hoffman> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/p-kim-bui> ;
+    pred:note "Both ask for shared back-office infrastructure instead of many small outlets carrying the same weaknesses."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#piece> ;
+    pred:note "Both expect public media to answer the funding loss with mergers and shared services."@en .
 

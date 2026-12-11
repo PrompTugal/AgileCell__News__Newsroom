@@ -1,28 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-
-<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#piece> a pred:Piece ;
-    rdfs:label "The year AI upends the natural order"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/gina-chua> ;
-    pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim>,
-        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-1>,
-        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-2>,
-        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-3>,
-        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-4>,
-        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-5>,
-        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-6>,
-        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-3>,
-        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#recommendation-2> ;
-    pred:summary "Chua argues that while attention has focused on the rapid release cycle of AI capabilities, AI has already been quietly overturning established structures, and 2027 is when this becomes visible. Cheap AI changes who gets hacked, moves misinformation upstream into AI systems, makes preliminary investigation of anyone nearly free and shifts audiences from attention to intent. Transformative uses will arrive far faster than with past technologies, so newsrooms need broader imagination. Quote: \"2027 will be the year when the rules change.\""@en .
-
-<https://promptugal.news/id/pred/person/gina-chua> a pred:Person ;
-    rdfs:label "Gina Chua"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-1> a pred:Claim ;
     rdfs:label "Cheap AI-driven hacking makes previously low-value targets worth attacking, as with…"@en ;
@@ -97,6 +75,25 @@
     pred:kind "recommendation" ;
     pred:summary "Imagine what the landscape could become, not what newsrooms would prefer (implied)."@en .
 
+<https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#piece> a pred:Piece ;
+    rdfs:label "We move past the attention economy"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ax-mina> ;
+    pred:kind "piece" ;
+    pred:summary "Mina argues that the attention economy is saturated and audiences' capacity for news is strained, so journalism should invest in demand-side work: finding out what people actually need and building lasting relationships around it. Drawing on the idea of an 'intention economy', she warns that generative AI firms will compete to shape what users ask next, and says local outlets, embedded in their communities, are well placed to respond. Quote: \"Searls’s intention economy is a vision and not a current reality.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#piece> .
+
+<https://promptugal.news/id/pred/person/ax-mina> a pred:Person ;
+    rdfs:label "AX Mina"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/gina-chua> .
+
+<https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> a pred:Piece ;
+    rdfs:label "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/charlie-beckett> ;
+    pred:kind "piece" ;
+    pred:summary "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI. Quote: \"The real battle is not to keep the AI tech out of newsrooms.\""@en .
+
 <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-1> a pred:Prediction ;
     rdfs:label "2027 will be the year the rules visibly change as AI's disruption of existing order…"@en ;
     pred:kind "prediction" ;
@@ -112,6 +109,36 @@
     pred:kind "prediction" ;
     pred:summary "Change will not be linear."@en .
 
+<https://promptugal.news/id/pred/person/charlie-beckett> a pred:Person ;
+    rdfs:label "Charlie Beckett"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#piece> a pred:Piece ;
+    rdfs:label "The year AI upends the natural order"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/gina-chua> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-1>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-2>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-3>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-4>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-5>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-6>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#recommendation-2> ;
+    pred:summary "Chua argues that while attention has focused on the rapid release cycle of AI capabilities, AI has already been quietly overturning established structures, and 2027 is when this becomes visible. Cheap AI changes who gets hacked, moves misinformation upstream into AI systems, makes preliminary investigation of anyone nearly free and shifts audiences from attention to intent. Transformative uses will arrive far faster than with past technologies, so newsrooms need broader imagination. Quote: \"2027 will be the year when the rules change.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> .
+
+<https://promptugal.news/id/pred/person/gina-chua> a pred:Person ;
+    rdfs:label "Gina Chua"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/charlie-beckett> .
+
 <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim> a pred:Claim ;
     rdfs:label "Chua argues that while attention has focused on the rapid release cycle of AI…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#org-cnbc-and-the-guardian>,
@@ -124,4 +151,28 @@
     pred:supports <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-1>,
         <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-2>,
         <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-3> .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#piece> ;
+    pred:note "Both expect AI to reshape news structures in 2027 and urge newsrooms to explore new uses rather than resist."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#piece> ;
+    pred:note "Both describe a shift from competing for attention to competing over user intent shaped by AI tools."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/charlie-beckett> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/gina-chua> ;
+    pred:note "Both expect AI to reshape news structures in 2027 and urge newsrooms to explore new uses rather than resist."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/gina-chua> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/ax-mina> ;
+    pred:note "Both describe a shift from competing for attention to competing over user intent shaped by AI tools."@en .
 

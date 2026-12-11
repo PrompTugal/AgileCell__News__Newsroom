@@ -1,4 +1,5 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#evidence-1> a pred:Evidence ;
@@ -20,30 +21,6 @@
     pred:kind "evidence" ;
     pred:summary "Nation Media Group budget split across high-impact stories, enterprise, daily news and format experiments. Source: INMA, as cited by Sonali Verma."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> .
-
-<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#piece> a pred:Piece ;
-    rdfs:label "News organizations will finally understand the value of what they produce"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/sonali-verma> ;
-    pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim>,
-        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-1>,
-        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-2>,
-        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-3>,
-        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-4>,
-        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-5>,
-        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-2>,
-        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-3>,
-        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-4>,
-        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-5> ;
-    pred:summary "Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. She predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide. Quote: \"2027 will bring more examples like this and help us build sustainable news businesses.\""@en .
-
-<https://promptugal.news/id/pred/person/sonali-verma> a pred:Person ;
-    rdfs:label "Sonali Verma"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-1> a pred:Claim ;
     rdfs:label "Newsrooms produce what they think is a good idea rather than what users need, and often…"@en ;
@@ -120,6 +97,26 @@
     pred:kind "organisation" ;
     pred:summary "invites readers into editorial meetings"@en .
 
+<https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#piece> a pred:Piece ;
+    rdfs:label "News organizations will finally understand the value of what they produce"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/sonali-verma> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-1>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-2>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-3>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-4>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-5>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-4>,
+        <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-5> ;
+    pred:summary "Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. She predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide. Quote: \"2027 will bring more examples like this and help us build sustainable news businesses.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#piece> .
+
 <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Define what is distinctive and stop producing everything else"@en ;
     pred:answers <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> ;
@@ -150,6 +147,12 @@
     pred:kind "recommendation" ;
     pred:summary "Treat underlying knowledge and unpublished material as core value, including making it accessible to readers' own AI agents."@en .
 
+<https://promptugal.news/id/pred/person/sonali-verma> a pred:Person ;
+    rdfs:label "Sonali Verma"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/matt-karolian> .
+
 <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#prediction-1> a pred:Prediction ;
     rdfs:label "News organisations will come to understand the value of their work by focusing on…"@en ;
     pred:kind "prediction" ;
@@ -159,6 +162,17 @@
     rdfs:label "More examples of focused, needs-driven newsrooms will emerge in 2027 and support…"@en ;
     pred:kind "prediction" ;
     pred:summary "More examples of focused, needs-driven newsrooms will emerge in 2027 and support sustainable businesses."@en .
+
+<https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#piece> a pred:Piece ;
+    rdfs:label "Own the immaculate bit"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/matt-karolian> ;
+    pred:kind "piece" ;
+    pred:summary "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. He predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs. Quote: \"Nobody else makes immaculate bits at our scale.\""@en .
+
+<https://promptugal.news/id/pred/person/matt-karolian> a pred:Person ;
+    rdfs:label "Matt Karolian"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#org-inma> a pred:Organisation ;
     rdfs:label "INMA"@en ;
@@ -181,4 +195,16 @@
     pred:summary "Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. She predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#prediction-1>,
         <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#prediction-2> .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#piece> ;
+    pred:note "Both treat the underlying knowledge behind published articles as core value news organisations should recognise and use."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/matt-karolian> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/sonali-verma> ;
+    pred:note "Both treat the underlying knowledge behind published articles as core value news organisations should recognise and use."@en .
 

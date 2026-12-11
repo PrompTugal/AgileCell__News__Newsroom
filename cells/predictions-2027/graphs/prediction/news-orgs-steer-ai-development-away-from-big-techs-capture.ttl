@@ -2,12 +2,6 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 
-<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#evidence-1> a pred:Evidence ;
-    rdfs:label "40 (in linked article address)"@en ;
-    pred:kind "evidence" ;
-    pred:summary "Reported cut in clicks from Google AI Overviews, referenced only via a link. Source: TechPolicy.press, as cited by Karina Montoya."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> .
-
 <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> a pred:Piece ;
     rdfs:label "News orgs steer AI development away from Big Tech's capture"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/karina-montoya> ;

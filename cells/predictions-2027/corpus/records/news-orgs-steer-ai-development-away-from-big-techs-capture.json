@@ -18,15 +18,7 @@
     "Brazil's CADE reopened its Google probe to include AI Overviews, and a bill to strengthen it awaits a vote.",
     "Big Tech defeats fair-compensation rules by sowing discord and exploiting rivalries among publishers."
   ],
-  "numbers": [
-    {
-      "value": "40 (in linked article address)",
-      "measures": "reported cut in clicks from Google AI Overviews, referenced only via a link",
-      "source": "TechPolicy.press",
-      "source_url": null,
-      "as_cited_by": "Karina Montoya"
-    }
-  ],
+  "numbers": [],
   "entities": [
     {
       "name": "Google",
@@ -99,6 +91,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/news-orgs-steer-ai-development-away-from-big-techs-capture.json",
-    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: 40 (in linked article address)."
   }
 }

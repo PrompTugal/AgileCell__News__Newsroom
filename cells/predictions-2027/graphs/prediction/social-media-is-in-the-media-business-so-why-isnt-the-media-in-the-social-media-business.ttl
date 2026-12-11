@@ -20,18 +20,6 @@
     pred:summary "Year Meta's retreat from news accelerated. Source: CNBC, as cited by Danielle C. Belton."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> .
 
-<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#evidence-4> a pred:Evidence ;
-    rdfs:label "plateau (no figure)"@en ;
-    pred:kind "evidence" ;
-    pred:summary "Newsletter growth. Source: WSJ, as cited by Danielle C. Belton."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> .
-
-<https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#evidence-5> a pred:Evidence ;
-    rdfs:label "decline (no figure)"@en ;
-    pred:kind "evidence" ;
-    pred:summary "Search referrals to news sites amid AI search. Source: Axios, as cited by Danielle C. Belton."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> .
-
 <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> a pred:Piece ;
     rdfs:label "Social media is in the media business, so why isn't the media in the social media business?"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/danielle-c-belton> ;

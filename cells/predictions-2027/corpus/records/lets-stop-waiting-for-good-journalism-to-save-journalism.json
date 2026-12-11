@@ -16,15 +16,7 @@
     "Philanthropy largely funds scale, revenue experiments, training and journalism itself, not the operational backbone.",
     "Project-based grants can leave newsrooms weaker once the money stops."
   ],
-  "numbers": [
-    {
-      "value": "not stated in text",
-      "measures": "Decline in press freedom",
-      "source": "Reporters Without Borders 2026 World Press Freedom Index",
-      "source_url": "https://rsf.org/en/2026-rsf-index-press-freedom-25-year-low",
-      "as_cited_by": "P. Kim Bui"
-    }
-  ],
+  "numbers": [],
   "entities": [
     {
       "name": "Reporters Without Borders (RSF)",
@@ -82,6 +74,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/lets-stop-waiting-for-good-journalism-to-save-journalism.json",
-    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: not stated in text."
   }
 }

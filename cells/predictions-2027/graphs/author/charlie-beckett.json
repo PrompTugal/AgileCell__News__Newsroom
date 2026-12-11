@@ -76,6 +76,66 @@
       "label": "Build human-centred services able to compete with agentic AI",
       "kind": "recommendation",
       "summary": "Build human-centred services able to compete with agentic AI."
+    },
+    {
+      "id": "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/piece",
+      "label": "Newsrooms stop accepting generative AI as the solution to the industry's problems",
+      "kind": "piece",
+      "summary": "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. He predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix. Quote: \"Publishers should be experimenting as much as possible.\""
+    },
+    {
+      "id": "person:james-salanga",
+      "label": "James Salanga",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "label": "The backlash against AI slop is just getting started",
+      "kind": "piece",
+      "summary": "Green makes two predictions: public backlash against low-quality AI content will persist even as the technology improves, creating demand for authentic, community-building local journalism; and journalism, higher education and funders will form new partnerships supporting local reporting and young people. Both rest on people's enduring need for human connection and meaning. Quote: \"Even amid the tidal wave of AI-generated content, people still value the human element.\""
+    },
+    {
+      "id": "person:melanie-c-green",
+      "label": "Melanie C. Green",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "ai-will-make-the-best-journalists-even-more-essential/piece",
+      "label": "AI will make the best journalists even more essential",
+      "kind": "piece",
+      "summary": "Drawing on her dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public. Quote: \"LLMs are a means to an end.\""
+    },
+    {
+      "id": "person:phoebe-connelly",
+      "label": "Phoebe Connelly",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "the-year-ai-upends-the-natural-order/piece",
+      "label": "The year AI upends the natural order",
+      "kind": "piece",
+      "summary": "Chua argues that while attention has focused on the rapid release cycle of AI capabilities, AI has already been quietly overturning established structures, and 2027 is when this becomes visible. Cheap AI changes who gets hacked, moves misinformation upstream into AI systems, makes preliminary investigation of anyone nearly free and shifts audiences from attention to intent. Transformative uses will arrive far faster than with past technologies, so newsrooms need broader imagination. Quote: \"2027 will be the year when the rules change.\""
+    },
+    {
+      "id": "person:gina-chua",
+      "label": "Gina Chua",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "ai-isnt-just-a-tool-its-a-team-sport/piece",
+      "label": "AI isn't just a tool. It's a team sport.",
+      "kind": "piece",
+      "summary": "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice. Citing peers worldwide, he calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms. Quote: \"AI can be a canvas for radical collaboration.\""
+    },
+    {
+      "id": "person:duy-nguyen",
+      "label": "Duy Nguyen",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -173,6 +233,91 @@
       "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/recommendation-2",
       "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/claim",
       "rel": "answers"
+    },
+    {
+      "from": "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/piece",
+      "to": "person:james-salanga",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "to": "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/piece",
+      "rel": "contradicts",
+      "note": "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution."
+    },
+    {
+      "from": "person:charlie-beckett",
+      "to": "person:james-salanga",
+      "rel": "contradicts",
+      "note": "Beckett expects AI to be embedded across newsrooms and treats rejection as the wrong debate; Salanga expects newsrooms to stop treating generative AI as the solution."
+    },
+    {
+      "from": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "to": "person:melanie-c-green",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "to": "the-backlash-against-ai-slop-is-just-getting-started/piece",
+      "rel": "contradicts",
+      "note": "Beckett sees AI ubiquity as the frame for 2027; Green expects a lasting public backlash against AI content and demand for human, community journalism."
+    },
+    {
+      "from": "person:charlie-beckett",
+      "to": "person:melanie-c-green",
+      "rel": "contradicts",
+      "note": "Beckett sees AI ubiquity as the frame for 2027; Green expects a lasting public backlash against AI content and demand for human, community journalism."
+    },
+    {
+      "from": "ai-will-make-the-best-journalists-even-more-essential/piece",
+      "to": "person:phoebe-connelly",
+      "rel": "authored-by"
+    },
+    {
+      "from": "ai-will-make-the-best-journalists-even-more-essential/piece",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "rel": "supports",
+      "note": "Both expect AI to be used throughout reporting in 2027 and say the question is how it supports human journalism."
+    },
+    {
+      "from": "person:phoebe-connelly",
+      "to": "person:charlie-beckett",
+      "rel": "supports",
+      "note": "Both expect AI to be used throughout reporting in 2027 and say the question is how it supports human journalism."
+    },
+    {
+      "from": "the-year-ai-upends-the-natural-order/piece",
+      "to": "person:gina-chua",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-year-ai-upends-the-natural-order/piece",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "rel": "supports",
+      "note": "Both expect AI to reshape news structures in 2027 and urge newsrooms to explore new uses rather than resist."
+    },
+    {
+      "from": "person:gina-chua",
+      "to": "person:charlie-beckett",
+      "rel": "supports",
+      "note": "Both expect AI to reshape news structures in 2027 and urge newsrooms to explore new uses rather than resist."
+    },
+    {
+      "from": "ai-isnt-just-a-tool-its-a-team-sport/piece",
+      "to": "person:duy-nguyen",
+      "rel": "authored-by"
+    },
+    {
+      "from": "ai-isnt-just-a-tool-its-a-team-sport/piece",
+      "to": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/piece",
+      "rel": "supports",
+      "note": "Nguyen's case for shared AI experimentation spaces agrees with Beckett's call to use AI to strengthen human reporting."
+    },
+    {
+      "from": "person:duy-nguyen",
+      "to": "person:charlie-beckett",
+      "rel": "supports",
+      "note": "Nguyen's case for shared AI experimentation spaces agrees with Beckett's call to use AI to strengthen human reporting."
     }
   ]
 }

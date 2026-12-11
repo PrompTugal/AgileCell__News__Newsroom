@@ -108,18 +108,6 @@
       "summary": "Employees laid off when NBC cut NBC BLK, NBC Latino, NBC Asian America and NBC Out. Source: author, unsourced."
     },
     {
-      "id": "evidence-2",
-      "label": "paused",
-      "kind": "evidence",
-      "summary": "Status of the industry's largest diversity survey, due to low participation. Source: Nieman Lab, as cited by Gabe Schneider."
-    },
-    {
-      "id": "evidence-3",
-      "label": "significant backsliding",
-      "kind": "evidence",
-      "summary": "Retreat from corporate media diversity commitments. Source: Free Press, as cited by Gabe Schneider."
-    },
-    {
       "id": "recommendation-1",
       "label": "Bring leaders with leverage in newsrooms, philanthropy and support organisations to the…",
       "kind": "recommendation",
@@ -242,21 +230,6 @@
       "from": "evidence-1",
       "to": "claim",
       "rel": "supports"
-    },
-    {
-      "from": "evidence-2",
-      "to": "claim",
-      "rel": "supports"
-    },
-    {
-      "from": "evidence-3",
-      "to": "claim",
-      "rel": "supports"
-    },
-    {
-      "from": "evidence-3",
-      "to": "org-free-press",
-      "rel": "cites"
     },
     {
       "from": "piece",

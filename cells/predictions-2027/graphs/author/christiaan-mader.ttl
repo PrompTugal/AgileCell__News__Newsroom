@@ -1,27 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-
-<https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#piece> a pred:Piece ;
-    rdfs:label "My inbox will be lousy with AI products I don’t want"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/christiaan-mader> ;
-    pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#claim>,
-        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#claim-1>,
-        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#claim-2>,
-        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#claim-3>,
-        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#claim-4>,
-        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#claim-5>,
-        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#recommendation-2>,
-        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#recommendation-3> ;
-    pred:summary "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do. Quote: \"Instead of chasing scale, smart publishers will prioritize deepening relationships with their communities and audiences.\""@en .
-
-<https://promptugal.news/id/pred/person/christiaan-mader> a pred:Person ;
-    rdfs:label "Christiaan Mader"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#claim-1> a pred:Claim ;
     rdfs:label "Many journalism AI products feel clumsy and could be replaced by general-purpose agents"@en ;
@@ -91,6 +70,32 @@
     pred:kind "recommendation" ;
     pred:summary "Use AI selectively for investigative and support tasks."@en .
 
+<https://www.niemanlab.org/2026/12/reality-bites/#piece> a pred:Piece ;
+    rdfs:label "Reality bites"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ole-reimann> ;
+    pred:contradicts <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#piece> ;
+    pred:kind "piece" ;
+    pred:summary "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly. Quote: \"AI has become pretty good at some of the things journalists do.\""@en .
+
+<https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/#piece> a pred:Piece ;
+    rdfs:label "To survive AI, newsrooms build community offline"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/larry-ryckman> ;
+    pred:kind "piece" ;
+    pred:summary "As AI summaries erode search traffic, newsrooms must focus on what AI cannot do: explaining why and how things happen, taking readers to the scene and meeting people face to face. Ryckman predicts The Colorado Sun and other newsrooms will be far more visible in person in 2027, building real community where readers help set the agenda. Quote: \"That's not something AI can take away from us.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#piece> .
+
+<https://promptugal.news/id/pred/person/larry-ryckman> a pred:Person ;
+    rdfs:label "Larry Ryckman"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/christiaan-mader> .
+
+<https://promptugal.news/id/pred/person/ole-reimann> a pred:Person ;
+    rdfs:label "Ole Reißmann"@en ;
+    pred:contradicts <https://promptugal.news/id/pred/person/christiaan-mader> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
 <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#prediction-1> a pred:Prediction ;
     rdfs:label "His inbox will fill with AI product pitches he does not want"@en ;
     pred:kind "prediction" ;
@@ -100,6 +105,28 @@
     rdfs:label "Smart publishers will prioritise deeper community relationships over scale"@en ;
     pred:kind "prediction" ;
     pred:summary "Smart publishers will prioritise deeper community relationships over scale."@en .
+
+<https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#piece> a pred:Piece ;
+    rdfs:label "My inbox will be lousy with AI products I don’t want"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/christiaan-mader> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#claim>,
+        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#claim-1>,
+        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#claim-2>,
+        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#claim-3>,
+        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#claim-4>,
+        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#claim-5>,
+        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#recommendation-3> ;
+    pred:summary "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do. Quote: \"Instead of chasing scale, smart publishers will prioritize deepening relationships with their communities and audiences.\""@en .
+
+<https://promptugal.news/id/pred/person/christiaan-mader> a pred:Person ;
+    rdfs:label "Christiaan Mader"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#claim> a pred:Claim ;
     rdfs:label "Mader argues that the majority of AI products pitched to newsrooms aim to boost output…"@en ;
@@ -111,4 +138,28 @@
     pred:summary "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#prediction-1>,
         <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#prediction-2> .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#piece> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://www.niemanlab.org/2026/12/reality-bites/#piece> ;
+    pred:note "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/christiaan-mader> ;
+    rdf:predicate pred:contradicts ;
+    rdf:subject <https://promptugal.news/id/pred/person/ole-reimann> ;
+    pred:note "Reißmann warns newsrooms underestimate what current models can do at core tasks; Mader expects pitched AI products to solve problems that matter less and prefers in-person community work."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/christiaan-mader> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/larry-ryckman> ;
+    pred:note "Both prefer deeper in-person community relationships over output and scale as the answer to AI."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/#piece> ;
+    pred:note "Both prefer deeper in-person community relationships over output and scale as the answer to AI."@en .
 

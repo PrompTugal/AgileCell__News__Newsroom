@@ -1,4 +1,5 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#evidence-1> a pred:Evidence ;
@@ -26,25 +27,6 @@
     pred:kind "evidence" ;
     pred:summary "Local news financing fund. Source: Social Finance, as cited by Chris Krewson."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim> .
-
-<https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#piece> a pred:Piece ;
-    rdfs:label "A California policy byproduct toughens up independent publishers"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/chris-krewson> ;
-    pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim>,
-        <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim-1>,
-        <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim-2>,
-        <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim-3>,
-        <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim-4>,
-        <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#recommendation-2> ;
-    pred:summary "Krewson argues that California's new journalist tax credit, which requires recipients to carry media liability insurance, will have a welcome side effect: pushing independent publishers to insure themselves against lawsuits that could otherwise destroy them. He welcomes the financial boost but is more excited about the reduction in legal risk, and notes insurance may also unlock local news financing. Quote: \"Yes, the tax credits will be a welcome bolstering of bottom lines.\""@en .
-
-<https://promptugal.news/id/pred/person/chris-krewson> a pred:Person ;
-    rdfs:label "Chris Krewson"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim-1> a pred:Claim ;
     rdfs:label "Many independent publishers lack media liability insurance and could be wiped out by a…"@en ;
@@ -80,6 +62,21 @@
     pred:kind "organisation" ;
     pred:summary "Enacted the journalist tax credit, signed by Governor Newsom, requiring liability insurance."@en .
 
+<https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#piece> a pred:Piece ;
+    rdfs:label "A California policy byproduct toughens up independent publishers"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/chris-krewson> ;
+    pred:extends <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#piece> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim>,
+        <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim-1>,
+        <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim-2>,
+        <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim-3>,
+        <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim-4>,
+        <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#recommendation-2> ;
+    pred:summary "Krewson argues that California's new journalist tax credit, which requires recipients to carry media liability insurance, will have a welcome side effect: pushing independent publishers to insure themselves against lawsuits that could otherwise destroy them. He welcomes the financial boost but is more excited about the reduction in legal risk, and notes insurance may also unlock local news financing. Quote: \"Yes, the tax credits will be a welcome bolstering of bottom lines.\""@en .
+
 <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Carry media liability insurance"@en ;
     pred:answers <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim> ;
@@ -91,6 +88,12 @@
     pred:answers <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim> ;
     pred:kind "recommendation" ;
     pred:summary "Use proof of coverage to pursue financing such as Social Finance's local news fund."@en .
+
+<https://promptugal.news/id/pred/person/chris-krewson> a pred:Person ;
+    rdfs:label "Chris Krewson"@en ;
+    pred:extends <https://promptugal.news/id/pred/person/doris-truong> ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#org-lion-publishers> a pred:Organisation ;
     rdfs:label "LION Publishers"@en ;
@@ -107,6 +110,17 @@
     pred:kind "prediction" ;
     pred:summary "California's tax credit will make media liability insurance more common among independent publishers  (checkable)."@en .
 
+<https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#piece> a pred:Piece ;
+    rdfs:label "California continues to be a bright spot for local news"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/doris-truong> ;
+    pred:kind "piece" ;
+    pred:summary "Amid contraction and AI disruption, California stands out because state investment funds journalism for diverse communities and pays for reporters on local issues. Truong argues that pairing such funding with business training, like the Fire Up programme, helps outlets experiment and grow, and that other states should copy California's budget priorities. Quote: \"But one beacon for local news shines bright: California.\""@en .
+
+<https://promptugal.news/id/pred/person/doris-truong> a pred:Person ;
+    rdfs:label "Doris Truong"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
 <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim> a pred:Claim ;
     rdfs:label "Krewson argues that California's new journalist tax credit, which requires recipients to…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#org-calmatters>,
@@ -116,4 +130,16 @@
     pred:kind "claim" ;
     pred:summary "Krewson argues that California's new journalist tax credit, which requires recipients to carry media liability insurance, will have a welcome side effect: pushing independent publishers to insure themselves against lawsuits that could otherwise destroy them. He welcomes the financial boost but is more excited about the reduction in legal risk, and notes insurance may also unlock local news financing."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#prediction-1> .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/doris-truong> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://promptugal.news/id/pred/person/chris-krewson> ;
+    pred:note "Krewson adds a side effect of California's journalist tax credit, media liability insurance, to Truong's case for California's model."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#piece> ;
+    rdf:predicate pred:extends ;
+    rdf:subject <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#piece> ;
+    pred:note "Krewson adds a side effect of California's journalist tax credit, media liability insurance, to Truong's case for California's model."@en .
 

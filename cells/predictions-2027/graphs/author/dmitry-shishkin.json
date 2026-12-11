@@ -106,6 +106,18 @@
       "label": "Work out how to measure their success",
       "kind": "recommendation",
       "summary": "Work out how to measure their success."
+    },
+    {
+      "id": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
+      "label": "Behold, a new cottage industry of journalism entrepreneurs",
+      "kind": "piece",
+      "summary": "Branch argues that newsrooms always had the expertise and ideas to build problem-solving products for their communities but lacked the money. AI has cut the cost of building, so small newsrooms can now create and license specialised tools to peers, turning journalists into small product developers by 2027. Quote: \"It was never our imagination that was the problem. It was the bottom line.\""
+    },
+    {
+      "id": "person:ashley-woods-branch",
+      "label": "Ashley Woods Branch",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -253,6 +265,23 @@
       "from": "newsrooms-will-plan-tools-the-way-they-plan-content/recommendation-5",
       "to": "newsrooms-will-plan-tools-the-way-they-plan-content/claim",
       "rel": "answers"
+    },
+    {
+      "from": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
+      "to": "person:ashley-woods-branch",
+      "rel": "authored-by"
+    },
+    {
+      "from": "newsrooms-will-plan-tools-the-way-they-plan-content/piece",
+      "to": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
+      "rel": "supports",
+      "note": "Both treat tools and services as products newsrooms should plan and offer regularly."
+    },
+    {
+      "from": "person:dmitry-shishkin",
+      "to": "person:ashley-woods-branch",
+      "rel": "supports",
+      "note": "Both treat tools and services as products newsrooms should plan and offer regularly."
     }
   ]
 }

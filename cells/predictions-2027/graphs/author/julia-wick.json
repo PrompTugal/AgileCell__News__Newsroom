@@ -82,6 +82,30 @@
       "label": "Portray specific communities in detail",
       "kind": "recommendation",
       "summary": "Portray specific communities in detail."
+    },
+    {
+      "id": "the-future-of-news-is-funnier/piece",
+      "label": "The future of news is funnier",
+      "kind": "piece",
+      "summary": "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must rethink delivery, and predicts that in 2027 more will use humour deliberately to build readership and loyalty. Drawing on satire's long history and Poynter's own meme experience, she says humour attracts people who would scroll past news and can speak truth to power. Quote: \"Humor offers audiences and journalists catharsis, and also connection.\""
+    },
+    {
+      "id": "person:tylisa-c-johnson",
+      "label": "TyLisa C. Johnson",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "label": "Amid the AI slop, newsrooms will embrace the weird and authentically local",
+      "kind": "piece",
+      "summary": "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on her own path to becoming the Globe's first social video journalist after a viral video, she predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards. Quote: \"It also lets viewers know that you’re human.\""
+    },
+    {
+      "id": "person:emily-sweeney",
+      "label": "Emily Sweeney",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -179,6 +203,40 @@
       "from": "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/recommendation-2",
       "to": "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/claim",
       "rel": "answers"
+    },
+    {
+      "from": "the-future-of-news-is-funnier/piece",
+      "to": "person:tylisa-c-johnson",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/piece",
+      "to": "the-future-of-news-is-funnier/piece",
+      "rel": "supports",
+      "note": "Both expect more outlets to use humour, with Wick pairing it with accountability reporting."
+    },
+    {
+      "from": "person:julia-wick",
+      "to": "person:tylisa-c-johnson",
+      "rel": "supports",
+      "note": "Both expect more outlets to use humour, with Wick pairing it with accountability reporting."
+    },
+    {
+      "from": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "to": "person:emily-sweeney",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/piece",
+      "to": "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/piece",
+      "rel": "supports",
+      "note": "Both see specific, local, character-driven work as an advantage in 2027."
+    },
+    {
+      "from": "person:julia-wick",
+      "to": "person:emily-sweeney",
+      "rel": "supports",
+      "note": "Both see specific, local, character-driven work as an advantage in 2027."
     }
   ]
 }

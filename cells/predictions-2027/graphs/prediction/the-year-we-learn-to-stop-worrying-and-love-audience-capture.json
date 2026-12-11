@@ -102,12 +102,6 @@
       "summary": "Date of the Orlando Sentinel reporter's exchange with Sam Zell. Source: YouTube video, as cited by Matthew Pressman."
     },
     {
-      "id": "evidence-3",
-      "label": "no figure",
-      "kind": "evidence",
-      "summary": "Subscription fatigue among news consumers. Source: Editor & Publisher (on a Pew study), as cited by Matthew Pressman."
-    },
-    {
       "id": "recommendation-1",
       "label": "Understand what audiences actually need and build a distinctive voice around the outlet's…",
       "kind": "recommendation",
@@ -225,16 +219,6 @@
       "from": "evidence-2",
       "to": "claim",
       "rel": "supports"
-    },
-    {
-      "from": "evidence-3",
-      "to": "claim",
-      "rel": "supports"
-    },
-    {
-      "from": "evidence-3",
-      "to": "org-editor-publisher",
-      "rel": "cites"
     },
     {
       "from": "piece",

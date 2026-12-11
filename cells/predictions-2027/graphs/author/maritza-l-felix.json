@@ -106,6 +106,30 @@
       "label": "Respect rest and do not measure play solely by output",
       "kind": "recommendation",
       "summary": "Respect rest and do not measure play solely by output."
+    },
+    {
+      "id": "something-wild-needs-to-happen/piece",
+      "label": "Something wild needs to happen",
+      "kind": "piece",
+      "summary": "Chan argues that journalism's slow, tradition-bound habits mean new ideas go unfunded while AI races ahead, so newsrooms default to cost cutting rather than learning what audiences need. She calls on wealthy tech figures to pool multiyear, risk-tolerant funding for audience-led experiments, pointing to outlets that grew by serving community needs. Quote: \"Journalism has never had that kind of risk capital (or tolerance).\""
+    },
+    {
+      "id": "person:julia-b-chan",
+      "label": "Julia B. Chan",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "a-year-of-scrappy-innovations-and-experiments/piece",
+      "label": "A year of scrappy innovations and experiments",
+      "kind": "piece",
+      "summary": "Public media stations without federal funding, along with commercial media, face instability from consolidation, AI-generated content and deteriorating platforms. Artley argues this turbulence is also a catalyst, predicting 2027 will be full of scrappy experiments, and that strong demand for trusted human-made local journalism gives cause for hope. Quote: \"But this instability is also a terrific catalyst for change.\""
+    },
+    {
+      "id": "person:meredith-artley",
+      "label": "Meredith Artley",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -248,6 +272,40 @@
       "from": "let-journalism-play-were-allowed-to-enjoy-this/recommendation-6",
       "to": "let-journalism-play-were-allowed-to-enjoy-this/claim",
       "rel": "answers"
+    },
+    {
+      "from": "something-wild-needs-to-happen/piece",
+      "to": "person:julia-b-chan",
+      "rel": "authored-by"
+    },
+    {
+      "from": "something-wild-needs-to-happen/piece",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "rel": "supports",
+      "note": "Both ask for time and risk-tolerant money for experiments."
+    },
+    {
+      "from": "person:julia-b-chan",
+      "to": "person:maritza-l-felix",
+      "rel": "supports",
+      "note": "Both ask for time and risk-tolerant money for experiments."
+    },
+    {
+      "from": "a-year-of-scrappy-innovations-and-experiments/piece",
+      "to": "person:meredith-artley",
+      "rel": "authored-by"
+    },
+    {
+      "from": "a-year-of-scrappy-innovations-and-experiments/piece",
+      "to": "let-journalism-play-were-allowed-to-enjoy-this/piece",
+      "rel": "supports",
+      "note": "Both expect 2027 to bring experiments and prototypes across journalism."
+    },
+    {
+      "from": "person:meredith-artley",
+      "to": "person:maritza-l-felix",
+      "rel": "supports",
+      "note": "Both expect 2027 to bring experiments and prototypes across journalism."
     }
   ]
 }

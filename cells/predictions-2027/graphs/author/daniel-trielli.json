@@ -76,6 +76,54 @@
       "label": "Help readers ask better questions rather than only supplying straightforward answers",
       "kind": "recommendation",
       "summary": "Help readers ask better questions rather than only supplying straightforward answers."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/piece",
+      "label": "Artisanal, organic, all-natural news",
+      "kind": "piece",
+      "summary": "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. He acknowledges this is expensive and unproven as a business. Quote: \"It is not enough to merely meet audiences where they are.\""
+    },
+    {
+      "id": "person:benjamin-toff",
+      "label": "Benjamin Toff",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "reality-bites/piece",
+      "label": "Reality bites",
+      "kind": "piece",
+      "summary": "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly. Quote: \"AI has become pretty good at some of the things journalists do.\""
+    },
+    {
+      "id": "person:ole-reimann",
+      "label": "Ole Reißmann",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "label": "Newsrooms bridge the gap between “good enough” and an answer users can trust",
+      "kind": "piece",
+      "summary": "People increasingly start with LLMs or social feeds, getting answers that are good enough for straightforward questions but unreliable for high-stakes local decisions. Zirulnick predicts some local newsrooms in 2027 will stop acting as the first stop for information and become the trusted second stop, where people verify what they have heard. Quote: \"Notice where they didn’t go: to a journalist.\""
+    },
+    {
+      "id": "person:ariel-zirulnick",
+      "label": "Ariel Zirulnick",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/piece",
+      "label": "The year we learn to stop worrying and love audience capture",
+      "kind": "piece",
+      "summary": "Journalists have long feared that pandering to audiences undermines independent news judgment, a worry now labelled audience capture. Pressman argues the concern is old, that subscription fatigue and niche media make audience responsiveness unavoidable, and that knowing and serving the audience should be seen as adaptation rather than capitulation. Quote: \"Knowing what your audience wants and trying to give it to them isn't a bad thing.\""
+    },
+    {
+      "id": "person:matthew-pressman",
+      "label": "Matthew Pressman",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -173,6 +221,74 @@
       "from": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/recommendation-2",
       "to": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/claim",
       "rel": "answers"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "person:benjamin-toff",
+      "rel": "authored-by"
+    },
+    {
+      "from": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
+      "to": "artisanal-organic-all-natural-news/piece",
+      "rel": "supports",
+      "note": "Trielli expects a market for AI-free artisanal news, the differentiation Toff describes."
+    },
+    {
+      "from": "person:daniel-trielli",
+      "to": "person:benjamin-toff",
+      "rel": "supports",
+      "note": "Trielli expects a market for AI-free artisanal news, the differentiation Toff describes."
+    },
+    {
+      "from": "reality-bites/piece",
+      "to": "person:ole-reimann",
+      "rel": "authored-by"
+    },
+    {
+      "from": "reality-bites/piece",
+      "to": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
+      "rel": "supports",
+      "note": "Both describe readers who now meet information through AI agents and chat rather than news sites."
+    },
+    {
+      "from": "person:ole-reimann",
+      "to": "person:daniel-trielli",
+      "rel": "supports",
+      "note": "Both describe readers who now meet information through AI agents and chat rather than news sites."
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "to": "person:ariel-zirulnick",
+      "rel": "authored-by"
+    },
+    {
+      "from": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/piece",
+      "to": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
+      "rel": "extends",
+      "note": "Zirulnick turns an audience that starts with chatbots into a role: the local newsroom as the trusted second stop for verification."
+    },
+    {
+      "from": "person:ariel-zirulnick",
+      "to": "person:daniel-trielli",
+      "rel": "extends",
+      "note": "Zirulnick turns an audience that starts with chatbots into a role: the local newsroom as the trusted second stop for verification."
+    },
+    {
+      "from": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/piece",
+      "to": "person:matthew-pressman",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-year-we-learn-to-stop-worrying-and-love-audience-capture/piece",
+      "to": "well-adapt-to-an-audience-that-is-unlearning-how-to-read/piece",
+      "rel": "contradicts",
+      "note": "Pressman treats serving what audiences want as necessary adaptation; Trielli warns against simply satisfying readers and wants journalism to provoke."
+    },
+    {
+      "from": "person:matthew-pressman",
+      "to": "person:daniel-trielli",
+      "rel": "contradicts",
+      "note": "Pressman treats serving what audiences want as necessary adaptation; Trielli warns against simply satisfying readers and wants journalism to provoke."
     }
   ]
 }

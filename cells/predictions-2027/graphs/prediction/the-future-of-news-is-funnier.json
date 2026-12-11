@@ -103,12 +103,6 @@
     },
     {
       "id": "evidence-2",
-      "label": "no figure",
-      "kind": "evidence",
-      "summary": "Younger adults' likelihood of remembering and sharing news delivered with humour. Source: Annenberg School for Communication, University of Pennsylvania, as cited by TyLisa C. Johnson."
-    },
-    {
-      "id": "evidence-3",
       "label": "August 2024",
       "kind": "evidence",
       "summary": "The Onion's return to print. Source: The New York Times, as cited by TyLisa C. Johnson."
@@ -245,11 +239,6 @@
     },
     {
       "from": "evidence-2",
-      "to": "claim",
-      "rel": "supports"
-    },
-    {
-      "from": "evidence-3",
       "to": "claim",
       "rel": "supports"
     },

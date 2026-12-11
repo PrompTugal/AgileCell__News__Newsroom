@@ -114,18 +114,6 @@
       "summary": "Year Meta's retreat from news accelerated. Source: CNBC, as cited by Danielle C. Belton."
     },
     {
-      "id": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/evidence-4",
-      "label": "plateau (no figure)",
-      "kind": "evidence",
-      "summary": "Newsletter growth. Source: WSJ, as cited by Danielle C. Belton."
-    },
-    {
-      "id": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/evidence-5",
-      "label": "decline (no figure)",
-      "kind": "evidence",
-      "summary": "Search referrals to news sites amid AI search. Source: Axios, as cited by Danielle C. Belton."
-    },
-    {
       "id": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/recommendation-1",
       "label": "Publishers should jointly build a news-focused, link-friendly social network resistant to…",
       "kind": "recommendation",
@@ -148,6 +136,30 @@
       "label": "Compete with platforms rather than petition them, and act while leverage remains",
       "kind": "recommendation",
       "summary": "Compete with platforms rather than petition them, and act while leverage remains."
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "label": "We can't keep trying to reach audiences where they are",
+      "kind": "piece",
+      "summary": "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come. Quote: \"And if we build it, the audience will come.\""
+    },
+    {
+      "id": "person:simon-allison",
+      "label": "Simon Allison",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "publishers-will-start-seeing-bots-as-customers/piece",
+      "label": "Publishers will start seeing bots as customers",
+      "kind": "piece",
+      "summary": "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms. Quote: \"AI isn’t a threat. It’s simply how people consume information today.\""
+    },
+    {
+      "id": "person:pete-pachal",
+      "label": "Pete Pachal",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -267,16 +279,6 @@
       "rel": "supports"
     },
     {
-      "from": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/evidence-4",
-      "to": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/claim",
-      "rel": "supports"
-    },
-    {
-      "from": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/evidence-5",
-      "to": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/claim",
-      "rel": "supports"
-    },
-    {
       "from": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/piece",
       "to": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/recommendation-1",
       "rel": "states"
@@ -315,6 +317,40 @@
       "from": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/recommendation-4",
       "to": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/claim",
       "rel": "answers"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "person:simon-allison",
+      "rel": "authored-by"
+    },
+    {
+      "from": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/piece",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "rel": "extends",
+      "note": "Belton turns the case for journalism's own destination into a concrete proposal: a publisher-built, nonprofit news social network."
+    },
+    {
+      "from": "person:danielle-c-belton",
+      "to": "person:simon-allison",
+      "rel": "extends",
+      "note": "Belton turns the case for journalism's own destination into a concrete proposal: a publisher-built, nonprofit news social network."
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "person:pete-pachal",
+      "rel": "authored-by"
+    },
+    {
+      "from": "publishers-will-start-seeing-bots-as-customers/piece",
+      "to": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/piece",
+      "rel": "contradicts",
+      "note": "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them."
+    },
+    {
+      "from": "person:pete-pachal",
+      "to": "person:danielle-c-belton",
+      "rel": "contradicts",
+      "note": "Pachal expects publishers to treat AI bots as paying customers; Belton argues publishers should compete with platforms by building their own network rather than petition them."
     }
   ]
 }

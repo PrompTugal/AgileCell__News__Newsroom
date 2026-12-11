@@ -2,13 +2,6 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 
-<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#evidence-1> a pred:Evidence ;
-    rdfs:label "no figure given"@en ;
-    pred:cites <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#org-pew-research-center> ;
-    pred:kind "evidence" ;
-    pred:summary "Reasons people do not use chatbots. Source: Pew Research Center, as cited by Ryan Restivo."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim> .
-
 <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#piece> a pred:Piece ;
     rdfs:label "Bet on the builders. Your future depends on it."@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ryan-restivo> ;
@@ -69,6 +62,12 @@
     pred:kind "organisation" ;
     pred:summary "Example of someone reinventing baseball"@en .
 
+<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#org-pew-research-center> a pred:Organisation ;
+    rdfs:label "Pew Research Center"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/pew-research-center> ;
+    pred:kind "organisation" ;
+    pred:summary "Poll on why people do not use chatbots"@en .
+
 <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#org-reynolds-journalism-institute-rji> a pred:Organisation ;
     rdfs:label "Reynolds Journalism Institute (RJI)"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/reynolds-journalism-institute-rji> ;
@@ -98,12 +97,6 @@
     pred:answers <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim> ;
     pred:kind "recommendation" ;
     pred:summary "Let teams work beyond their formal scope."@en .
-
-<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#org-pew-research-center> a pred:Organisation ;
-    rdfs:label "Pew Research Center"@en ;
-    rdfs:seeAlso <https://promptugal.news/id/pred/org/pew-research-center> ;
-    pred:kind "organisation" ;
-    pred:summary "Poll on why people do not use chatbots"@en .
 
 <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#prediction-1> a pred:Prediction ;
     rdfs:label "The individuals newsrooms back will help the industry embrace innovation"@en ;

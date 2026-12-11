@@ -124,6 +124,66 @@
       "label": "Reuse infrastructure across projects; large organisations should bring tech closer to…",
       "kind": "recommendation",
       "summary": "Reuse infrastructure across projects; large organisations should bring tech closer to problems."
+    },
+    {
+      "id": "journalism-escapes-the-ai-subsidy-trap/piece",
+      "label": "Journalism escapes the AI subsidy trap",
+      "kind": "piece",
+      "summary": "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. He predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration. Quote: \"Running open models on hardware inside the newsroom is key to journalistic independence.\""
+    },
+    {
+      "id": "person:stale-grut",
+      "label": "Ståle Grut",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "the-builder-journalist-is-the-new-creator-journalist/piece",
+      "label": "The builder-journalist is the new creator-journalist",
+      "kind": "piece",
+      "summary": "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators. Quote: \"We’ve always had builders inside the newsroom.\""
+    },
+    {
+      "id": "person:jaemark-tordecilla",
+      "label": "Jaemark Tordecilla",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
+      "label": "Behold, a new cottage industry of journalism entrepreneurs",
+      "kind": "piece",
+      "summary": "Branch argues that newsrooms always had the expertise and ideas to build problem-solving products for their communities but lacked the money. AI has cut the cost of building, so small newsrooms can now create and license specialised tools to peers, turning journalists into small product developers by 2027. Quote: \"It was never our imagination that was the problem. It was the bottom line.\""
+    },
+    {
+      "id": "person:ashley-woods-branch",
+      "label": "Ashley Woods Branch",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/piece",
+      "label": "Journalists team up with responsible AI talent to co-author AI's next chapter",
+      "kind": "piece",
+      "summary": "Kolawole predicts that by December 2027 former journalists will partner with laid-off responsible AI engineers to found a new wave of user-centred AI companies focused on safety, usefulness, user control and sustainable profit. Both newsrooms and tech firms are shedding trust experts, and pairing journalists' content trust skills with engineers' product trust skills creates value, though funding will be hard. Quote: \"An unaffordable luxury in one segment of an industry spells opportunity in another.\""
+    },
+    {
+      "id": "person:emi-kolawole",
+      "label": "Emi Kolawole",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "label": "Bet on the builders. Your future depends on it.",
+      "kind": "piece",
+      "summary": "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. He criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things. Quote: \"Innovation in journalism comes from understanding the jobs people face and optimizing for that.\""
+    },
+    {
+      "id": "person:ryan-restivo",
+      "label": "Ryan Restivo",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -271,6 +331,91 @@
       "from": "now-we-will-all-build/recommendation-3",
       "to": "now-we-will-all-build/claim",
       "rel": "answers"
+    },
+    {
+      "from": "journalism-escapes-the-ai-subsidy-trap/piece",
+      "to": "person:stale-grut",
+      "rel": "authored-by"
+    },
+    {
+      "from": "now-we-will-all-build/piece",
+      "to": "journalism-escapes-the-ai-subsidy-trap/piece",
+      "rel": "contradicts",
+      "note": "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."
+    },
+    {
+      "from": "person:burt-herman",
+      "to": "person:stale-grut",
+      "rel": "contradicts",
+      "note": "Herman expects cheap AI coding tools to drive innovation in small newsrooms; Grut argues that today's cheap AI is a subsidy on the AI companies' terms that may end."
+    },
+    {
+      "from": "the-builder-journalist-is-the-new-creator-journalist/piece",
+      "to": "person:jaemark-tordecilla",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-builder-journalist-is-the-new-creator-journalist/piece",
+      "to": "now-we-will-all-build/piece",
+      "rel": "extends",
+      "note": "Tordecilla extends Herman's builders to independent builder-journalists outside newsrooms."
+    },
+    {
+      "from": "person:jaemark-tordecilla",
+      "to": "person:burt-herman",
+      "rel": "extends",
+      "note": "Tordecilla extends Herman's builders to independent builder-journalists outside newsrooms."
+    },
+    {
+      "from": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
+      "to": "person:ashley-woods-branch",
+      "rel": "authored-by"
+    },
+    {
+      "from": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
+      "to": "now-we-will-all-build/piece",
+      "rel": "extends",
+      "note": "Branch adds a business model to Herman's builders: licensing tools to peer newsrooms."
+    },
+    {
+      "from": "person:ashley-woods-branch",
+      "to": "person:burt-herman",
+      "rel": "extends",
+      "note": "Branch adds a business model to Herman's builders: licensing tools to peer newsrooms."
+    },
+    {
+      "from": "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/piece",
+      "to": "person:emi-kolawole",
+      "rel": "authored-by"
+    },
+    {
+      "from": "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/piece",
+      "to": "now-we-will-all-build/piece",
+      "rel": "extends",
+      "note": "Kolawole extends journalists as builders to founding AI companies with responsible AI engineers."
+    },
+    {
+      "from": "person:emi-kolawole",
+      "to": "person:burt-herman",
+      "rel": "extends",
+      "note": "Kolawole extends journalists as builders to founding AI companies with responsible AI engineers."
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "to": "person:ryan-restivo",
+      "rel": "authored-by"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "to": "now-we-will-all-build/piece",
+      "rel": "supports",
+      "note": "Both argue individuals given room to build will drive news innovation."
+    },
+    {
+      "from": "person:ryan-restivo",
+      "to": "person:burt-herman",
+      "rel": "supports",
+      "note": "Both argue individuals given room to build will drive news innovation."
     }
   ]
 }

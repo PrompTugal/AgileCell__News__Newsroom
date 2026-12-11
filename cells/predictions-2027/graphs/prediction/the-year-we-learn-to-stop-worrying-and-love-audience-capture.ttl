@@ -14,13 +14,6 @@
     pred:summary "Date of the Orlando Sentinel reporter's exchange with Sam Zell. Source: YouTube video, as cited by Matthew Pressman."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim> .
 
-<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#evidence-3> a pred:Evidence ;
-    rdfs:label "no figure"@en ;
-    pred:cites <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#org-editor-publisher> ;
-    pred:kind "evidence" ;
-    pred:summary "Subscription fatigue among news consumers. Source: Editor & Publisher (on a Pew study), as cited by Matthew Pressman."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim> .
-
 <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#piece> a pred:Piece ;
     rdfs:label "The year we learn to stop worrying and love audience capture"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/matthew-pressman> ;
@@ -79,6 +72,12 @@
     pred:kind "organisation" ;
     pred:summary "linked feature on influencer-style news"@en .
 
+<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#org-editor-publisher> a pred:Organisation ;
+    rdfs:label "Editor & Publisher"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/editor-publisher> ;
+    pred:kind "organisation" ;
+    pred:summary "cited on subscription fatigue"@en .
+
 <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#org-new-york-times> a pred:Organisation ;
     rdfs:label "The New York Times"@en ;
     rdfs:seeAlso <https://promptugal.news/id/pred/org/new-york-times> ;
@@ -108,12 +107,6 @@
     pred:answers <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim> ;
     pred:kind "recommendation" ;
     pred:summary "Treat responsiveness to audiences as necessary adaptation, not a loss of independence."@en .
-
-<https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#org-editor-publisher> a pred:Organisation ;
-    rdfs:label "Editor & Publisher"@en ;
-    rdfs:seeAlso <https://promptugal.news/id/pred/org/editor-publisher> ;
-    pred:kind "organisation" ;
-    pred:summary "cited on subscription fatigue"@en .
 
 <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#prediction-1> a pred:Prediction ;
     rdfs:label "Audience-responsive journalism will become more accepted in 2027 (implied by the headline…"@en ;

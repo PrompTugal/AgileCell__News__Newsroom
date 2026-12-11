@@ -7,19 +7,6 @@
     pred:summary "Employees laid off when NBC cut NBC BLK, NBC Latino, NBC Asian America and NBC Out. Source: author, unsourced."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#claim> .
 
-<https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#evidence-2> a pred:Evidence ;
-    rdfs:label "paused"@en ;
-    pred:kind "evidence" ;
-    pred:summary "Status of the industry's largest diversity survey, due to low participation. Source: Nieman Lab, as cited by Gabe Schneider."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#claim> .
-
-<https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#evidence-3> a pred:Evidence ;
-    rdfs:label "significant backsliding"@en ;
-    pred:cites <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#org-free-press> ;
-    pred:kind "evidence" ;
-    pred:summary "Retreat from corporate media diversity commitments. Source: Free Press, as cited by Gabe Schneider."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#claim> .
-
 <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#piece> a pred:Piece ;
     rdfs:label "Another year of pretending newsrooms never promised to diversify"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/gabe-schneider> ;
@@ -80,6 +67,11 @@
     pred:kind "organisation" ;
     pred:summary "source for reporting on grant cuts to movement journalism outlets such as Prism and Scalawag"@en .
 
+<https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#org-free-press> a pred:Organisation ;
+    rdfs:label "Free Press"@en ;
+    pred:kind "organisation" ;
+    pred:summary "research documenting backsliding on diversity"@en .
+
 <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#org-minnpost> a pred:Organisation ;
     rdfs:label "MinnPost"@en ;
     pred:kind "organisation" ;
@@ -111,11 +103,6 @@
     pred:answers <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#claim> ;
     pred:kind "recommendation" ;
     pred:summary "Keep applying pressure so the companies with wide reach represent everyone."@en .
-
-<https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#org-free-press> a pred:Organisation ;
-    rdfs:label "Free Press"@en ;
-    pred:kind "organisation" ;
-    pred:summary "research documenting backsliding on diversity"@en .
 
 <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#prediction-1> a pred:Prediction ;
     rdfs:label "Newsroom leaders focused on shrinking revenue and new mediums will behave as though they…"@en ;

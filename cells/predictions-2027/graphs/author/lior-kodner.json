@@ -97,9 +97,9 @@
     },
     {
       "id": "publishers-unbundle-their-newsletters/prediction-2",
-      "label": "Some newsletter buyers will upgrade to full subscriptions but the majority of will stay…",
+      "label": "Some newsletter buyers will upgrade to full subscriptions but the majority will stay with…",
       "kind": "prediction",
-      "summary": "Some newsletter buyers will upgrade to full subscriptions but the majority of will stay with the partial product."
+      "summary": "Some newsletter buyers will upgrade to full subscriptions but the majority will stay with the partial product."
     },
     {
       "id": "publishers-unbundle-their-newsletters/prediction-3",
@@ -178,6 +178,30 @@
       "label": "Treat paid newsletters as a low-cost revenue addition",
       "kind": "recommendation",
       "summary": "Treat paid newsletters as a low-cost revenue addition."
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "label": "We can't keep trying to reach audiences where they are",
+      "kind": "piece",
+      "summary": "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come. Quote: \"And if we build it, the audience will come.\""
+    },
+    {
+      "id": "person:simon-allison",
+      "label": "Simon Allison",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "subscriptions-stop-being-about-access/piece",
+      "label": "Subscriptions stop being about access",
+      "kind": "piece",
+      "summary": "White argues that news subscriptions have been sold nearly entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. She expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers. Quote: \"Subscription is one-way and built for volume, while membership is two-way\""
+    },
+    {
+      "id": "person:madeleine-white",
+      "label": "Madeleine White",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -395,6 +419,40 @@
       "from": "publishers-unbundle-their-newsletters/recommendation-5",
       "to": "publishers-unbundle-their-newsletters/claim",
       "rel": "answers"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "person:simon-allison",
+      "rel": "authored-by"
+    },
+    {
+      "from": "publishers-unbundle-their-newsletters/piece",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "rel": "supports",
+      "note": "Kodner advises charging for newsletters in-house rather than ceding control to platforms, in line with Allison's case for owned destinations."
+    },
+    {
+      "from": "person:lior-kodner",
+      "to": "person:simon-allison",
+      "rel": "supports",
+      "note": "Kodner advises charging for newsletters in-house rather than ceding control to platforms, in line with Allison's case for owned destinations."
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/piece",
+      "to": "person:madeleine-white",
+      "rel": "authored-by"
+    },
+    {
+      "from": "publishers-unbundle-their-newsletters/piece",
+      "to": "subscriptions-stop-being-about-access/piece",
+      "rel": "supports",
+      "note": "Both expect publishers to sell products beside the core subscription, such as paid newsletters and tiers."
+    },
+    {
+      "from": "person:lior-kodner",
+      "to": "person:madeleine-white",
+      "rel": "supports",
+      "note": "Both expect publishers to sell products beside the core subscription, such as paid newsletters and tiers."
     }
   ]
 }

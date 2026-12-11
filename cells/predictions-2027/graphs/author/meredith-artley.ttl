@@ -1,4 +1,5 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#evidence-1> a pred:Evidence ;
@@ -6,40 +7,6 @@
     pred:kind "evidence" ;
     pred:summary "Time since the July 2025 federal funding rescission. Source: author, unsourced."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim> .
-
-<https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#evidence-2> a pred:Evidence ;
-    rdfs:label "record-setting audiences"@en ;
-    pred:kind "evidence" ;
-    pred:summary "Readership of HPR voter guides. Source: author, unsourced (HPR's own metrics)."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim> .
-
-<https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#evidence-3> a pred:Evidence ;
-    rdfs:label "risen"@en ;
-    pred:cites <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#org-pew-research-center> ;
-    pred:kind "evidence" ;
-    pred:summary "Americans' trust in information from news organisations over the past year. Source: Pew Research Center, as cited by Meredith Artley."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim> .
-
-<https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#piece> a pred:Piece ;
-    rdfs:label "A year of scrappy innovations and experiments"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/meredith-artley> ;
-    pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim>,
-        <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim-1>,
-        <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim-2>,
-        <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim-3>,
-        <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim-4>,
-        <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim-5>,
-        <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#recommendation-2> ;
-    pred:summary "Public media stations without federal funding, along with commercial media, face instability from consolidation, AI-generated content and deteriorating platforms. Artley argues this turbulence is also a catalyst, predicting 2027 will be full of scrappy experiments, and that strong demand for trusted human-made local journalism gives cause for hope. Quote: \"But this instability is also a terrific catalyst for change.\""@en .
-
-<https://promptugal.news/id/pred/person/meredith-artley> a pred:Person ;
-    rdfs:label "Meredith Artley"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim-1> a pred:Claim ;
     rdfs:label "Community support for Hawaiʻi Public Radio surged after the 2025 rescission but has since…"@en ;
@@ -101,6 +68,11 @@
     pred:kind "organisation" ;
     pred:summary "used AI tools to search the Epstein files"@en .
 
+<https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#org-pew-research-center> a pred:Organisation ;
+    rdfs:label "Pew Research Center"@en ;
+    pred:kind "organisation" ;
+    pred:summary "source for rising trust in news"@en .
+
 <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Use tools, including AI, in service of the mission while drawing clear ethical lines"@en ;
     pred:answers <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim> ;
@@ -113,10 +85,23 @@
     pred:kind "recommendation" ;
     pred:summary "Build direct audience relationships, for example through democracy-supporting service journalism like voter guides."@en .
 
-<https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#org-pew-research-center> a pred:Organisation ;
-    rdfs:label "Pew Research Center"@en ;
-    pred:kind "organisation" ;
-    pred:summary "source for rising trust in news"@en .
+<https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#piece> a pred:Piece ;
+    rdfs:label "A year of scrappy innovations and experiments"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/meredith-artley> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim>,
+        <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim-1>,
+        <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim-2>,
+        <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim-3>,
+        <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim-4>,
+        <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim-5>,
+        <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#recommendation-2> ;
+    pred:summary "Public media stations without federal funding, along with commercial media, face instability from consolidation, AI-generated content and deteriorating platforms. Artley argues this turbulence is also a catalyst, predicting 2027 will be full of scrappy experiments, and that strong demand for trusted human-made local journalism gives cause for hope. Quote: \"But this instability is also a terrific catalyst for change.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#piece>,
+        <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> .
 
 <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#prediction-1> a pred:Prediction ;
     rdfs:label "2027 will bring a wave of scrappy innovations and experiments across journalism"@en ;
@@ -127,6 +112,35 @@
     rdfs:label "Demand for trusted, human-made local journalism will remain strong"@en ;
     pred:kind "prediction" ;
     pred:summary "Demand for trusted, human-made local journalism will remain strong."@en .
+
+<https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#piece> a pred:Piece ;
+    rdfs:label "Let journalism play. We’re allowed to enjoy this."@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/maritza-l-felix> ;
+    pred:kind "piece" ;
+    pred:summary "After years of survival mode driven by attacks on immigrants, Félix argues journalism should rediscover play: prototyping, failing quickly and enjoying storytelling. Play needs explicit time, budget and permission from leaders, and should extend to collaboration, curiosity and rest rather than being measured only by output. Quote: \"Play can make failing hurt a little less.\""@en .
+
+<https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> a pred:Piece ;
+    rdfs:label "The backlash against AI slop is just getting started"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/melanie-c-green> ;
+    pred:kind "piece" ;
+    pred:summary "Green makes two predictions: public backlash against low-quality AI content will persist even as the technology improves, creating demand for authentic, community-building local journalism; and journalism, higher education and funders will form new partnerships supporting local reporting and young people. Both rest on people's enduring need for human connection and meaning. Quote: \"Even amid the tidal wave of AI-generated content, people still value the human element.\""@en .
+
+<https://promptugal.news/id/pred/person/maritza-l-felix> a pred:Person ;
+    rdfs:label "Maritza L. Félix"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/melanie-c-green> a pred:Person ;
+    rdfs:label "Melanie C. Green"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/meredith-artley> a pred:Person ;
+    rdfs:label "Meredith Artley"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/maritza-l-felix>,
+        <https://promptugal.news/id/pred/person/melanie-c-green> .
 
 <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim> a pred:Claim ;
     rdfs:label "Public media stations without federal funding, along with commercial media, face…"@en ;
@@ -141,4 +155,28 @@
     pred:summary "Public media stations without federal funding, along with commercial media, face instability from consolidation, AI-generated content and deteriorating platforms. Artley argues this turbulence is also a catalyst, predicting 2027 will be full of scrappy experiments, and that strong demand for trusted human-made local journalism gives cause for hope."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#prediction-1>,
         <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#prediction-2> .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#piece> ;
+    pred:note "Both expect 2027 to bring experiments and prototypes across journalism."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/melanie-c-green> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/meredith-artley> ;
+    pred:note "Both expect strong demand for trusted, human-made local journalism as AI content spreads."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/maritza-l-felix> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/meredith-artley> ;
+    pred:note "Both expect 2027 to bring experiments and prototypes across journalism."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#piece> ;
+    pred:note "Both expect strong demand for trusted, human-made local journalism as AI content spreads."@en .
 

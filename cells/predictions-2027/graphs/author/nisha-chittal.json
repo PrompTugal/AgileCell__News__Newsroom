@@ -76,6 +76,18 @@
       "label": "Ensure work meets a real audience need and leaves people better informed",
       "kind": "recommendation",
       "summary": "Ensure work meets a real audience need and leaves people better informed."
+    },
+    {
+      "id": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
+      "label": "Newsrooms will go offline to AI-proof their audience strategy",
+      "kind": "piece",
+      "summary": "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. She surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix. Quote: \"Sometimes, all it takes is an experiment.\""
+    },
+    {
+      "id": "person:rachel-glickhouse",
+      "label": "Rachel Glickhouse",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -163,6 +175,23 @@
       "from": "news-orgs-will-think-about-how-to-not-get-bricked/recommendation-2",
       "to": "news-orgs-will-think-about-how-to-not-get-bricked/claim",
       "rel": "answers"
+    },
+    {
+      "from": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
+      "to": "person:rachel-glickhouse",
+      "rel": "authored-by"
+    },
+    {
+      "from": "news-orgs-will-think-about-how-to-not-get-bricked/piece",
+      "to": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
+      "rel": "supports",
+      "note": "Chittal's screen-time backlash gives a further reason for Glickhouse's move to reach audiences away from screens."
+    },
+    {
+      "from": "person:nisha-chittal",
+      "to": "person:rachel-glickhouse",
+      "rel": "supports",
+      "note": "Chittal's screen-time backlash gives a further reason for Glickhouse's move to reach audiences away from screens."
     }
   ]
 }

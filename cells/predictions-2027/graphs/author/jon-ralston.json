@@ -94,6 +94,18 @@
       "label": "Confront poseurs and charlatans harming the industry",
       "kind": "recommendation",
       "summary": "Confront poseurs and charlatans harming the industry."
+    },
+    {
+      "id": "partisan-media-will-compete-to-narrate-american-discontent/piece",
+      "label": "Partisan media will compete to narrate American discontent",
+      "kind": "piece",
+      "summary": "Nadler argues that after the 2026 midterms American discontent is widespread but politically unformed, and voters are dealigning rather than simply polarising. As traditional political homes such as local news, unions and churches erode, online political voices fill the gap, and partisan media on both sides will fight to give that discontent meaning. Progressives have momentum, but the Right's media power is underestimated. Quote: \"Trust in institutions will remain low and cynicism high.\""
+    },
+    {
+      "id": "person:anthony-nadler",
+      "label": "Anthony Nadler",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -221,6 +233,23 @@
       "from": "validation-culture-gets-worse/recommendation-4",
       "to": "validation-culture-gets-worse/claim",
       "rel": "answers"
+    },
+    {
+      "from": "partisan-media-will-compete-to-narrate-american-discontent/piece",
+      "to": "person:anthony-nadler",
+      "rel": "authored-by"
+    },
+    {
+      "from": "validation-culture-gets-worse/piece",
+      "to": "partisan-media-will-compete-to-narrate-american-discontent/piece",
+      "rel": "supports",
+      "note": "Both expect partisan voices and confirmation-seeking audiences to shape the information space in 2027."
+    },
+    {
+      "from": "person:jon-ralston",
+      "to": "person:anthony-nadler",
+      "rel": "supports",
+      "note": "Both expect partisan voices and confirmation-seeking audiences to shape the information space in 2027."
     }
   ]
 }

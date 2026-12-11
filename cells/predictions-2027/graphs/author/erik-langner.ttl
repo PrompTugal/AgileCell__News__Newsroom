@@ -1,4 +1,5 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#evidence-1> a pred:Evidence ;
@@ -12,25 +13,6 @@
     pred:kind "evidence" ;
     pred:summary "Age of the decentralised public media system. Source: author, unsourced."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim> .
-
-<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#piece> a pred:Piece ;
-    rdfs:label "Local public media organizations come together"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/erik-langner> ;
-    pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim>,
-        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-1>,
-        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-2>,
-        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-3>,
-        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-4>,
-        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#recommendation-1> ;
-    pred:summary "Langner says US public media faces a choice between fragmentation and collaboration after federal funding was rescinded and the Corporation for Public Broadcasting closed. He is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which he believes will make the system more resilient. Quote: \"Based on what I’ve seen over the last year, I’m feeling optimistic.\""@en .
-
-<https://promptugal.news/id/pred/person/erik-langner> a pred:Person ;
-    rdfs:label "Erik Langner"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-1> a pred:Claim ;
     rdfs:label "Public media is at a fork between stations protecting their own interests and system-wide…"@en ;
@@ -86,11 +68,38 @@
     pred:kind "organisation" ;
     pred:summary "Partnership between a digital nonprofit and a public radio station"@en .
 
+<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#piece> a pred:Piece ;
+    rdfs:label "Local public media organizations come together"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/erik-langner> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-1>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-2>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-3>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-4>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#recommendation-1> ;
+    pred:summary "Langner says US public media faces a choice between fragmentation and collaboration after federal funding was rescinded and the Corporation for Public Broadcasting closed. He is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which he believes will make the system more resilient. Quote: \"Based on what I’ve seen over the last year, I’m feeling optimistic.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> .
+
 <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Implied: pursue mergers, shared services and partnerships across public media and beyond"@en ;
     pred:answers <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim> ;
     pred:kind "recommendation" ;
     pred:summary "Implied: pursue mergers, shared services and partnerships across public media and beyond."@en .
+
+<https://promptugal.news/id/pred/person/erik-langner> a pred:Person ;
+    rdfs:label "Erik Langner"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/kerri-hoffman> .
+
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> a pred:Piece ;
+    rdfs:label "Independence needs a new definition"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/kerri-hoffman> ;
+    pred:kind "piece" ;
+    pred:summary "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""@en .
 
 <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#prediction-1> a pred:Prediction ;
     rdfs:label "In 2027 public media entities will mobilise collectively to secure local service for…"@en ;
@@ -101,6 +110,11 @@
     rdfs:label "The funding crisis will not be wasted if the collaborative path is taken"@en ;
     pred:kind "prediction" ;
     pred:summary "The funding crisis will not be wasted if the collaborative path is taken."@en .
+
+<https://promptugal.news/id/pred/person/kerri-hoffman> a pred:Person ;
+    rdfs:label "Kerri Hoffman"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim> a pred:Claim ;
     rdfs:label "Langner says US public media faces a choice between fragmentation and collaboration after…"@en ;
@@ -114,4 +128,16 @@
     pred:summary "Langner says US public media faces a choice between fragmentation and collaboration after federal funding was rescinded and the Corporation for Public Broadcasting closed. He is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which he believes will make the system more resilient."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#prediction-1>,
         <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#prediction-2> .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/kerri-hoffman> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/erik-langner> ;
+    pred:note "Both expect public media to answer the funding loss with mergers and shared services."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#piece> ;
+    pred:note "Both expect public media to answer the funding loss with mergers and shared services."@en .
 

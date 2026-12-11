@@ -136,6 +136,42 @@
       "label": "Test ways to communicate credibility to audiences (implied)",
       "kind": "recommendation",
       "summary": "Test ways to communicate credibility to audiences (implied)."
+    },
+    {
+      "id": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
+      "label": "Everyone will try to credential news creators in 2027. Nobody should.",
+      "kind": "piece",
+      "summary": "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. She argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges. Quote: \"Bias is allowed, but hiding it is not.\""
+    },
+    {
+      "id": "person:liz-kelly-nelson",
+      "label": "Liz Kelly Nelson",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "influencers-are-not-one-thing/piece",
+      "label": "Influencers are not one thing",
+      "kind": "piece",
+      "summary": "Christin argues that 'influencer' lumps together very different careers, and that a creator's revenue model shapes what they publish. From seven years of research she identifies hucksters (sponsorship), entertainers (platform ad shares) and gurus (direct audience payments), each with distinct content incentives that AI is amplifying. Quote: \"In 2027, we need to change how we talk about social media influencers.\""
+    },
+    {
+      "id": "person:angele-christin",
+      "label": "Angèle Christin",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "transparency-goes-mainstream/piece",
+      "label": "Transparency goes mainstream",
+      "kind": "piece",
+      "summary": "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. She sees creator standards moving from neutrality towards transparency about bias. Quote: \"Creators have an audience that decides, post by post, whether to keep believing them.\""
+    },
+    {
+      "id": "person:rachel-lobdell",
+      "label": "Rachel Lobdell",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -293,6 +329,57 @@
       "from": "creators-will-write-their-own-rules/recommendation-3",
       "to": "creators-will-write-their-own-rules/claim",
       "rel": "answers"
+    },
+    {
+      "from": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
+      "to": "person:liz-kelly-nelson",
+      "rel": "authored-by"
+    },
+    {
+      "from": "creators-will-write-their-own-rules/piece",
+      "to": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
+      "rel": "extends",
+      "note": "Angwin describes creators writing their own standards and disclosing funding, which fits Nelson's money and sourcing filters while defining a standard Nelson would keep as a guidepost, not a badge."
+    },
+    {
+      "from": "person:julia-angwin",
+      "to": "person:liz-kelly-nelson",
+      "rel": "extends",
+      "note": "Angwin describes creators writing their own standards and disclosing funding, which fits Nelson's money and sourcing filters while defining a standard Nelson would keep as a guidepost, not a badge."
+    },
+    {
+      "from": "influencers-are-not-one-thing/piece",
+      "to": "person:angele-christin",
+      "rel": "authored-by"
+    },
+    {
+      "from": "influencers-are-not-one-thing/piece",
+      "to": "creators-will-write-their-own-rules/piece",
+      "rel": "supports",
+      "note": "Christin's call for financial transparency from creators, platforms and brands supports the funding disclosure Angwin describes."
+    },
+    {
+      "from": "person:angele-christin",
+      "to": "person:julia-angwin",
+      "rel": "supports",
+      "note": "Christin's call for financial transparency from creators, platforms and brands supports the funding disclosure Angwin describes."
+    },
+    {
+      "from": "transparency-goes-mainstream/piece",
+      "to": "person:rachel-lobdell",
+      "rel": "authored-by"
+    },
+    {
+      "from": "transparency-goes-mainstream/piece",
+      "to": "creators-will-write-their-own-rules/piece",
+      "rel": "supports",
+      "note": "Both describe creators setting voluntary standards of disclosure and credibility."
+    },
+    {
+      "from": "person:rachel-lobdell",
+      "to": "person:julia-angwin",
+      "rel": "supports",
+      "note": "Both describe creators setting voluntary standards of disclosure and credibility."
     }
   ]
 }

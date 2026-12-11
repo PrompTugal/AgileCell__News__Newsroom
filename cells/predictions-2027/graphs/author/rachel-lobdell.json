@@ -88,6 +88,54 @@
       "label": "State the basis of knowledge, whether expertise or lived experience",
       "kind": "recommendation",
       "summary": "State the basis of knowledge, whether expertise or lived experience."
+    },
+    {
+      "id": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
+      "label": "Everyone will try to credential news creators in 2027. Nobody should.",
+      "kind": "piece",
+      "summary": "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. She argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges. Quote: \"Bias is allowed, but hiding it is not.\""
+    },
+    {
+      "id": "person:liz-kelly-nelson",
+      "label": "Liz Kelly Nelson",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "creators-will-write-their-own-rules/piece",
+      "label": "Creators will write their own rules",
+      "kind": "piece",
+      "summary": "Platforms have long decided what content is amplified, but news creators now want to define their own standards of quality. Angwin describes creator-led efforts, including a working group of evidence-informed creators, a proposed Creator Constitution and funding disclosure experiments, aimed at distinguishing them from a wave of undisclosed paid influencer scandals. Quote: \"Today, creators are looking to own their own ethics and the narratives around them.\""
+    },
+    {
+      "id": "person:julia-angwin",
+      "label": "Julia Angwin",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "journalists-will-have-to-prove-theyre-human/piece",
+      "label": "Journalists will have to prove they're human",
+      "kind": "piece",
+      "summary": "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story. Quote: \"Audiences will want to know that there is an actual person behind the words.\""
+    },
+    {
+      "id": "person:gretel-kahn",
+      "label": "Gretel Kahn",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "establishment-media-will-court-the-right/piece",
+      "label": "Establishment media will court the right",
+      "kind": "piece",
+      "summary": "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, he wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed. Quote: \"Much distrust of media is downstream of partisanship\""
+    },
+    {
+      "id": "person:jesse-holcomb",
+      "label": "Jesse Holcomb",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -200,6 +248,74 @@
       "from": "transparency-goes-mainstream/recommendation-3",
       "to": "transparency-goes-mainstream/claim",
       "rel": "answers"
+    },
+    {
+      "from": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
+      "to": "person:liz-kelly-nelson",
+      "rel": "authored-by"
+    },
+    {
+      "from": "transparency-goes-mainstream/piece",
+      "to": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
+      "rel": "supports",
+      "note": "Lobdell's transparency about bias and sourcing matches Nelson's filters on worldview and sourcing."
+    },
+    {
+      "from": "person:rachel-lobdell",
+      "to": "person:liz-kelly-nelson",
+      "rel": "supports",
+      "note": "Lobdell's transparency about bias and sourcing matches Nelson's filters on worldview and sourcing."
+    },
+    {
+      "from": "creators-will-write-their-own-rules/piece",
+      "to": "person:julia-angwin",
+      "rel": "authored-by"
+    },
+    {
+      "from": "transparency-goes-mainstream/piece",
+      "to": "creators-will-write-their-own-rules/piece",
+      "rel": "supports",
+      "note": "Both describe creators setting voluntary standards of disclosure and credibility."
+    },
+    {
+      "from": "person:rachel-lobdell",
+      "to": "person:julia-angwin",
+      "rel": "supports",
+      "note": "Both describe creators setting voluntary standards of disclosure and credibility."
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
+      "to": "person:gretel-kahn",
+      "rel": "authored-by"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
+      "to": "transparency-goes-mainstream/piece",
+      "rel": "contradicts",
+      "note": "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller."
+    },
+    {
+      "from": "person:gretel-kahn",
+      "to": "person:rachel-lobdell",
+      "rel": "contradicts",
+      "note": "Kahn expects journalists to show individual voice and personality to prove they are human; Lobdell argues trust comes from showing process rather than centring the storyteller."
+    },
+    {
+      "from": "establishment-media-will-court-the-right/piece",
+      "to": "person:jesse-holcomb",
+      "rel": "authored-by"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/piece",
+      "to": "transparency-goes-mainstream/piece",
+      "rel": "contradicts",
+      "note": "Holcomb finds newsroom trust-building practices have not clearly reversed mistrust; Lobdell expects transparency about process and bias to earn trust."
+    },
+    {
+      "from": "person:jesse-holcomb",
+      "to": "person:rachel-lobdell",
+      "rel": "contradicts",
+      "note": "Holcomb finds newsroom trust-building practices have not clearly reversed mistrust; Lobdell expects transparency about process and bias to earn trust."
     }
   ]
 }

@@ -100,6 +100,30 @@
       "label": "Develop ethical AI uses and keep AI policies updated",
       "kind": "recommendation",
       "summary": "Develop ethical AI uses and keep AI policies updated."
+    },
+    {
+      "id": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
+      "label": "Newsrooms will go offline to AI-proof their audience strategy",
+      "kind": "piece",
+      "summary": "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. She surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix. Quote: \"Sometimes, all it takes is an experiment.\""
+    },
+    {
+      "id": "person:rachel-glickhouse",
+      "label": "Rachel Glickhouse",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "my-inbox-will-be-lousy-with-ai-products-i-dont-want/piece",
+      "label": "My inbox will be lousy with AI products I don’t want",
+      "kind": "piece",
+      "summary": "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something he doubts AI can do. Quote: \"Instead of chasing scale, smart publishers will prioritize deepening relationships with their communities and audiences.\""
+    },
+    {
+      "id": "person:christiaan-mader",
+      "label": "Christiaan Mader",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -237,6 +261,40 @@
       "from": "to-survive-ai-newsrooms-build-community-offline/recommendation-5",
       "to": "to-survive-ai-newsrooms-build-community-offline/claim",
       "rel": "answers"
+    },
+    {
+      "from": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
+      "to": "person:rachel-glickhouse",
+      "rel": "authored-by"
+    },
+    {
+      "from": "to-survive-ai-newsrooms-build-community-offline/piece",
+      "to": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/piece",
+      "rel": "supports",
+      "note": "Both expect newsrooms to answer AI summaries and lost search traffic with in-person, offline community work."
+    },
+    {
+      "from": "person:larry-ryckman",
+      "to": "person:rachel-glickhouse",
+      "rel": "supports",
+      "note": "Both expect newsrooms to answer AI summaries and lost search traffic with in-person, offline community work."
+    },
+    {
+      "from": "my-inbox-will-be-lousy-with-ai-products-i-dont-want/piece",
+      "to": "person:christiaan-mader",
+      "rel": "authored-by"
+    },
+    {
+      "from": "to-survive-ai-newsrooms-build-community-offline/piece",
+      "to": "my-inbox-will-be-lousy-with-ai-products-i-dont-want/piece",
+      "rel": "supports",
+      "note": "Both prefer deeper in-person community relationships over output and scale as the answer to AI."
+    },
+    {
+      "from": "person:larry-ryckman",
+      "to": "person:christiaan-mader",
+      "rel": "supports",
+      "note": "Both prefer deeper in-person community relationships over output and scale as the answer to AI."
     }
   ]
 }

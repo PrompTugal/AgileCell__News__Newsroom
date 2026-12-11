@@ -24,6 +24,9 @@ import re
 import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import import_extracts as IMP  # the importer's own rules, so the check matches what it does
 
 CELL = Path(__file__).resolve().parent.parent
 NOTES = Path("/home/user/newsroom-src/admin/notes/2026-12-11__predictions-2027")
@@ -94,7 +97,8 @@ def numbers_in(text):
 def digit_phrases(text):
     """Digit-bearing phrases with their numeric cores."""
     out = []
-    for m in re.finditer(r"(?<![A-Za-z])\$?\d+(?:,\d{3})*(?:\.\d+)?(?:\s*(?:%|percent|million|billion|[kKmMbB]n?\b|x\b))?", text or ""):
+    text = re.sub(r"\b(1[89]|20)(\d\d)\s*[-\u2013]\s*(\d\d)\b", lambda m: f"{m.group(1)}{m.group(2)}-{m.group(1)}{m.group(3)}", text or "")
+    for m in re.finditer(r"(?<![A-Za-z])\$?\d+(?:,\d{3})*(?:\.\d+)?(?![\d.]|st\b|nd\b|rd\b|th\b)(?:\s*(?:%|percent|million|billion|[kKmMbB]n?\b|x\b))?", text):
         phrase = m.group(0).strip().rstrip(",.")
         out.append((phrase, numbers_in(phrase)))
     return out
@@ -180,8 +184,14 @@ def check_fidelity(s, rec, ext):
         if len(ext.get(want, [])) != len(rec.get(rec_len) or []):
             s.add("fidelity", "high", rec_len, f"count differs: extract {len(ext.get(want, []))}, record {len(rec.get(rec_len) or [])}")
     # numbers
-    evid = ext.get("evidence", [])
+    evid_all = ext.get("evidence", [])
+    evid = [e for e in evid_all if not IMP.NOT_A_FIGURE.search(IMP.raw(e.get("figure")) or "")
+            and IMP.IS_FIGURE.search(IMP.raw(e.get("figure")) or "")]
+    for e in evid_all:
+        if e not in evid:
+            s.add("fidelity", "info", "numbers", f"not a figure, dropped on import and noted: {e.get('figure')}")
     nums = rec.get("numbers") or []
+    figs = [n.get("value") for n in nums]
     if len(evid) != len(nums):
         s.add("fidelity", "high", "numbers", f"extract has {len(evid)} figures, record {len(nums)}")
     for i, (e, n) in enumerate(zip(evid, nums)):
@@ -201,13 +211,24 @@ def check_fidelity(s, rec, ext):
             continue
         if before == after:
             continue
+        page_wording = fld in ("headline", "author.role_as_stated") or ".value" in fld or ".measures" in fld \
+            or fld.endswith(".source") or fld.endswith(".name")
+        if page_wording and IMP.raw(before) == after:
+            continue
+        if not page_wording and IMP.clean(before, figs) == after:
+            if before != after:
+                s.rewrites.append({"field": fld, "before": before, "after": after})
+            if re.search(r"\b(\w+) \1\b", after, re.I) and not re.search(r"\b(\w+) \1\b", before, re.I):
+                s.add("fidelity", "high", fld, "style rewrite broke the sentence", before=before, after=after)
+            continue
         if clean(before) == after:
             s.rewrites.append({"field": fld, "before": before, "after": after})
             if fld.endswith(".value"):
                 s.add("fidelity", "high", fld, "style rewrite changed a figure as written on the page",
                       before=before, after=after)
-            elif re.search(r"\b(\w+) \1\b", after, re.I) and not re.search(r"\b(\w+) \1\b", before, re.I):
-                s.add("fidelity", "high", fld, "style rewrite broke the sentence (doubled word)",
+            elif (re.search(r"\b(\w+) \1\b", after, re.I) and not re.search(r"\b(\w+) \1\b", before, re.I)) \
+                    or re.search(r"the majority of (will|are|is|do|does|have|has|can|to|say|said)\b", after):
+                s.add("fidelity", "high", fld, "style rewrite broke the sentence",
                       before=before, after=after)
             elif fld == "headline":
                 s.add("fidelity", "high", fld, "style rewrite changed the page's headline",
@@ -388,7 +409,18 @@ def match_extract(entry, exts):
     return hits
 
 
+SOURCE_VOCAB = set()
+
+
 def compare_digest(digest_path, exts, slugs, index):
+    stop = {"The", "Report", "Institute", "Research", "Center", "Digital", "News", "Times", "New", "York", "Press",
+            "Journalism", "Foundation", "Local", "Public", "Media", "Index", "Fund", "Impact", "Article", "Study",
+            "Network", "Investment", "German", "Civic", "Action", "Census", "Needs", "Release", "Linked", "Chicago", "Forward", "Libraries", "Online"}
+    for e in exts.values():
+        for ev in e.get("evidence", []):
+            for t in re.findall(r"\b[A-Z][A-Za-z]{2,}\b", ev.get("source") or ""):
+                if t not in stop:
+                    SOURCE_VOCAB.add(t)
     dis, agree, noext, unmatched = [], [], [], []
     listed = {fold(p["author"]): p["slug"] for p in index.get("pieces", [])}
     for en in parse_digest(digest_path):
@@ -426,9 +458,19 @@ def compare_digest(digest_path, exts, slugs, index):
             body_text = " ".join([ext.get("thesis") or ""] + ext.get("claims", []) + ext.get("predictions", []) + ext.get("recommendations", []))
             enums = numbers_in(evid_text)
             bnums = numbers_in(body_text)
+            segs = re.split(r";|->", en["text"])
             for phrase, cores in dnums:
                 if cores & enums:
-                    agree.append({"slug": k, "digest": phrase})
+                    held = [e for e in ext.get("evidence", []) if cores & numbers_in(f"{e['figure']} {e['measures']}")]
+                    seg = next((g for g in segs if re.search(r"(?<![\d,.])" + re.escape(phrase) + r"(?![\d,])", g)), en["text"])
+                    agree.append({"slug": k, "digest": phrase, "digest_context": seg.strip(),
+                                  "extract": [f"{e['figure']} | {e['measures']} | {e.get('source')}" for e in held]})
+                    named = {t for t in SOURCE_VOCAB if re.search(r"\b" + re.escape(t) + r"\b", seg)}
+                    for t in named:
+                        if not any(t.lower() in (e.get("source") or "").lower() for e in held):
+                            dis.append(row(en, k, "medium", "source",
+                                           f"digest ties '{phrase}' to {t} ('{seg.strip()}'); extract source: "
+                                           + "; ".join(f"'{e['figure']}' <- {e.get('source')}" for e in held)))
                     continue
                 if len(hits) > 1:
                     continue  # attributed to a group; checked against whichever extract holds it below

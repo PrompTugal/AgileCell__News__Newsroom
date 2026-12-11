@@ -148,6 +148,30 @@
       "label": "Identify shared interests and connect state initiatives to federal action",
       "kind": "recommendation",
       "summary": "Identify shared interests and connect state initiatives to federal action."
+    },
+    {
+      "id": "california-continues-to-be-a-bright-spot-for-local-news/piece",
+      "label": "California continues to be a bright spot for local news",
+      "kind": "piece",
+      "summary": "Amid contraction and AI disruption, California stands out because state investment funds journalism for diverse communities and pays for reporters on local issues. Truong argues that pairing such funding with business training, like the Fire Up programme, helps outlets experiment and grow, and that other states should copy California's budget priorities. Quote: \"But one beacon for local news shines bright: California.\""
+    },
+    {
+      "id": "person:doris-truong",
+      "label": "Doris Truong",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "civic-media-becomes-a-field-of-its-own/piece",
+      "label": "Civic media becomes a field of its own",
+      "kind": "piece",
+      "summary": "The collapse of local news is one symptom of Americans disconnecting from one another and from shared civic institutions. Anand predicts 2027 will be the year civic media is recognised as a distinct field, combining journalism, democracy work and community development to rebuild civic life, much as public health and accounting emerged from adjacent fields. Quote: \"New fields are created all the time out of necessity.\""
+    },
+    {
+      "id": "person:anika-anand",
+      "label": "Anika Anand",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -325,6 +349,40 @@
       "from": "the-year-of-public-medias-revival/recommendation-4",
       "to": "the-year-of-public-medias-revival/claim",
       "rel": "answers"
+    },
+    {
+      "from": "california-continues-to-be-a-bright-spot-for-local-news/piece",
+      "to": "person:doris-truong",
+      "rel": "authored-by"
+    },
+    {
+      "from": "california-continues-to-be-a-bright-spot-for-local-news/piece",
+      "to": "the-year-of-public-medias-revival/piece",
+      "rel": "supports",
+      "note": "Both look to state funding for local and public media as a model for wider policy."
+    },
+    {
+      "from": "person:doris-truong",
+      "to": "person:mike-rispoli",
+      "rel": "supports",
+      "note": "Both look to state funding for local and public media as a model for wider policy."
+    },
+    {
+      "from": "civic-media-becomes-a-field-of-its-own/piece",
+      "to": "person:anika-anand",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-year-of-public-medias-revival/piece",
+      "to": "civic-media-becomes-a-field-of-its-own/piece",
+      "rel": "extends",
+      "note": "Rispoli ties Anand's new civic media field to an alliance with public media in post-CPB policy."
+    },
+    {
+      "from": "person:mike-rispoli",
+      "to": "person:anika-anand",
+      "rel": "extends",
+      "note": "Rispoli ties Anand's new civic media field to an alliance with public media in post-CPB policy."
     }
   ]
 }

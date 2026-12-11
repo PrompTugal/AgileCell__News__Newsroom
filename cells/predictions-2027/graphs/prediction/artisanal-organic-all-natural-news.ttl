@@ -2,13 +2,6 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 
-<https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#evidence-1> a pred:Evidence ;
-    rdfs:label "no figure given"@en ;
-    pred:cites <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#org-pew-research-center> ;
-    pred:kind "evidence" ;
-    pred:summary "Declining attention to news among Americans. Source: Pew Research Center, as cited by Benjamin Toff."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#claim> .
-
 <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> a pred:Piece ;
     rdfs:label "Artisanal, organic, all-natural news"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/benjamin-toff> ;
@@ -78,6 +71,12 @@
     pred:kind "organisation" ;
     pred:summary "Author's affiliations."@en .
 
+<https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#org-pew-research-center> a pred:Organisation ;
+    rdfs:label "Pew Research Center"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/pew-research-center> ;
+    pred:kind "organisation" ;
+    pred:summary "Source for declining news attention."@en .
+
 <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Make the human labour behind reporting visible"@en ;
     pred:answers <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#claim> ;
@@ -101,12 +100,6 @@
     pred:answers <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#claim> ;
     pred:kind "recommendation" ;
     pred:summary "Differentiate authentic journalism from synthetic competitors."@en .
-
-<https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#org-pew-research-center> a pred:Organisation ;
-    rdfs:label "Pew Research Center"@en ;
-    rdfs:seeAlso <https://promptugal.news/id/pred/org/pew-research-center> ;
-    pred:kind "organisation" ;
-    pred:summary "Source for declining news attention."@en .
 
 <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#prediction-1> a pred:Prediction ;
     rdfs:label "Digital spaces will keep declining into AI-generated content"@en ;

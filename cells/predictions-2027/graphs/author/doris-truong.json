@@ -130,6 +130,30 @@
       "label": "Use quick experiments to test assumptions about revenue and audience",
       "kind": "recommendation",
       "summary": "Use quick experiments to test assumptions about revenue and audience."
+    },
+    {
+      "id": "the-year-of-public-medias-revival/piece",
+      "label": "The year of public media's revival",
+      "kind": "piece",
+      "summary": "After the closure of the Corporation for Public Broadcasting, Rispoli argues the moment calls not for restoration but for reinventing public media for a post-broadcast era. He predicts 2027 will begin a revival built on an alliance between public media and a growing civic media field, linking state funding campaigns to federal action. Quote: \"In 2027, this possibility will begin turning into reality.\""
+    },
+    {
+      "id": "person:mike-rispoli",
+      "label": "Mike Rispoli",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "a-california-policy-byproduct-toughens-up-independent-publishers/piece",
+      "label": "A California policy byproduct toughens up independent publishers",
+      "kind": "piece",
+      "summary": "Krewson argues that California's new journalist tax credit, which requires recipients to carry media liability insurance, will have a welcome side effect: pushing independent publishers to insure themselves against lawsuits that could otherwise destroy them. He welcomes the financial boost but is more excited about the reduction in legal risk, and notes insurance may also unlock local news financing. Quote: \"Yes, the tax credits will be a welcome bolstering of bottom lines.\""
+    },
+    {
+      "id": "person:chris-krewson",
+      "label": "Chris Krewson",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -282,6 +306,40 @@
       "from": "california-continues-to-be-a-bright-spot-for-local-news/recommendation-3",
       "to": "california-continues-to-be-a-bright-spot-for-local-news/claim",
       "rel": "answers"
+    },
+    {
+      "from": "the-year-of-public-medias-revival/piece",
+      "to": "person:mike-rispoli",
+      "rel": "authored-by"
+    },
+    {
+      "from": "california-continues-to-be-a-bright-spot-for-local-news/piece",
+      "to": "the-year-of-public-medias-revival/piece",
+      "rel": "supports",
+      "note": "Both look to state funding for local and public media as a model for wider policy."
+    },
+    {
+      "from": "person:doris-truong",
+      "to": "person:mike-rispoli",
+      "rel": "supports",
+      "note": "Both look to state funding for local and public media as a model for wider policy."
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/piece",
+      "to": "person:chris-krewson",
+      "rel": "authored-by"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/piece",
+      "to": "california-continues-to-be-a-bright-spot-for-local-news/piece",
+      "rel": "extends",
+      "note": "Krewson adds a side effect of California's journalist tax credit, media liability insurance, to Truong's case for California's model."
+    },
+    {
+      "from": "person:chris-krewson",
+      "to": "person:doris-truong",
+      "rel": "extends",
+      "note": "Krewson adds a side effect of California's journalist tax credit, media liability insurance, to Truong's case for California's model."
     }
   ]
 }

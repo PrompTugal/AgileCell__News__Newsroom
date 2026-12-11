@@ -114,18 +114,6 @@
       "summary": "Time since the July 2025 federal funding rescission. Source: author, unsourced."
     },
     {
-      "id": "evidence-2",
-      "label": "record-setting audiences",
-      "kind": "evidence",
-      "summary": "Readership of HPR voter guides. Source: author, unsourced (HPR's own metrics)."
-    },
-    {
-      "id": "evidence-3",
-      "label": "risen",
-      "kind": "evidence",
-      "summary": "Americans' trust in information from news organisations over the past year. Source: Pew Research Center, as cited by Meredith Artley."
-    },
-    {
       "id": "recommendation-1",
       "label": "Use tools, including AI, in service of the mission while drawing clear ethical lines",
       "kind": "recommendation",
@@ -258,21 +246,6 @@
       "from": "evidence-1",
       "to": "claim",
       "rel": "supports"
-    },
-    {
-      "from": "evidence-2",
-      "to": "claim",
-      "rel": "supports"
-    },
-    {
-      "from": "evidence-3",
-      "to": "claim",
-      "rel": "supports"
-    },
-    {
-      "from": "evidence-3",
-      "to": "org-pew-research-center",
-      "rel": "cites"
     },
     {
       "from": "piece",

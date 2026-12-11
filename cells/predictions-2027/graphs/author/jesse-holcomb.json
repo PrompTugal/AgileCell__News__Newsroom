@@ -112,6 +112,42 @@
       "label": "Appear in right-leaning media spaces to show audiences who journalists are",
       "kind": "recommendation",
       "summary": "Appear in right-leaning media spaces to show audiences who journalists are."
+    },
+    {
+      "id": "transparency-goes-mainstream/piece",
+      "label": "Transparency goes mainstream",
+      "kind": "piece",
+      "summary": "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. She sees creator standards moving from neutrality towards transparency about bias. Quote: \"Creators have an audience that decides, post by post, whether to keep believing them.\""
+    },
+    {
+      "id": "person:rachel-lobdell",
+      "label": "Rachel Lobdell",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "partisan-media-will-compete-to-narrate-american-discontent/piece",
+      "label": "Partisan media will compete to narrate American discontent",
+      "kind": "piece",
+      "summary": "Nadler argues that after the 2026 midterms American discontent is widespread but politically unformed, and voters are dealigning rather than simply polarising. As traditional political homes such as local news, unions and churches erode, online political voices fill the gap, and partisan media on both sides will fight to give that discontent meaning. Progressives have momentum, but the Right's media power is underestimated. Quote: \"Trust in institutions will remain low and cynicism high.\""
+    },
+    {
+      "id": "person:anthony-nadler",
+      "label": "Anthony Nadler",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "mistrust-of-national-outlets-will-grow/piece",
+      "label": "Mistrust of national outlets will grow",
+      "kind": "piece",
+      "summary": "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. She predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive. Quote: \"Older people may continue to watch CNN, but Gen Z will not.\""
+    },
+    {
+      "id": "person:celeste-headlee",
+      "label": "Celeste Headlee",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -244,6 +280,57 @@
       "from": "establishment-media-will-court-the-right/recommendation-2",
       "to": "establishment-media-will-court-the-right/claim",
       "rel": "answers"
+    },
+    {
+      "from": "transparency-goes-mainstream/piece",
+      "to": "person:rachel-lobdell",
+      "rel": "authored-by"
+    },
+    {
+      "from": "establishment-media-will-court-the-right/piece",
+      "to": "transparency-goes-mainstream/piece",
+      "rel": "contradicts",
+      "note": "Holcomb finds newsroom trust-building practices have not clearly reversed mistrust; Lobdell expects transparency about process and bias to earn trust."
+    },
+    {
+      "from": "person:jesse-holcomb",
+      "to": "person:rachel-lobdell",
+      "rel": "contradicts",
+      "note": "Holcomb finds newsroom trust-building practices have not clearly reversed mistrust; Lobdell expects transparency about process and bias to earn trust."
+    },
+    {
+      "from": "partisan-media-will-compete-to-narrate-american-discontent/piece",
+      "to": "person:anthony-nadler",
+      "rel": "authored-by"
+    },
+    {
+      "from": "partisan-media-will-compete-to-narrate-american-discontent/piece",
+      "to": "establishment-media-will-court-the-right/piece",
+      "rel": "supports",
+      "note": "Both treat partisanship and forces outside newsrooms as the drivers of low trust."
+    },
+    {
+      "from": "person:anthony-nadler",
+      "to": "person:jesse-holcomb",
+      "rel": "supports",
+      "note": "Both treat partisanship and forces outside newsrooms as the drivers of low trust."
+    },
+    {
+      "from": "mistrust-of-national-outlets-will-grow/piece",
+      "to": "person:celeste-headlee",
+      "rel": "authored-by"
+    },
+    {
+      "from": "mistrust-of-national-outlets-will-grow/piece",
+      "to": "establishment-media-will-court-the-right/piece",
+      "rel": "extends",
+      "note": "Headlee adds a widening gap between trusted local outlets and distrusted national ones to Holcomb's account of trust."
+    },
+    {
+      "from": "person:celeste-headlee",
+      "to": "person:jesse-holcomb",
+      "rel": "extends",
+      "note": "Headlee adds a widening gap between trusted local outlets and distrusted national ones to Holcomb's account of trust."
     }
   ]
 }

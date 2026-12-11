@@ -100,6 +100,18 @@
       "label": "Integrate content and product in one curriculum rather than creating separate degrees",
       "kind": "recommendation",
       "summary": "Integrate content and product in one curriculum rather than creating separate degrees."
+    },
+    {
+      "id": "the-next-j-school-class-already-has-millions-of-followers/piece",
+      "label": "The next j-school class already has millions of followers",
+      "kind": "piece",
+      "summary": "Werkmeister observes that more journalism students already run their own content channels, so 2027 cohorts will collectively command far bigger followings than before. He argues schools should build one-to-one creator coaching into traditional degrees rather than spin off separate programmes, since journalism training still offers story skills, ethics and a trust signal. The line between content and journalism now depends on the individual post, not on credentials. Quote: \"Creators can cross that journalism line from one post to the next.\""
+    },
+    {
+      "id": "person:tristan-werkmeister",
+      "label": "Tristan Werkmeister",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -232,6 +244,23 @@
       "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/recommendation-4",
       "to": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/claim",
       "rel": "answers"
+    },
+    {
+      "from": "the-next-j-school-class-already-has-millions-of-followers/piece",
+      "to": "person:tristan-werkmeister",
+      "rel": "authored-by"
+    },
+    {
+      "from": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/piece",
+      "to": "the-next-j-school-class-already-has-millions-of-followers/piece",
+      "rel": "supports",
+      "note": "Both expect journalism degrees to build in content creation and creator skills."
+    },
+    {
+      "from": "person:cindy-royal",
+      "to": "person:tristan-werkmeister",
+      "rel": "supports",
+      "note": "Both expect journalism degrees to build in content creation and creator skills."
     }
   ]
 }

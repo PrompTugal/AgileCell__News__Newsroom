@@ -100,6 +100,30 @@
       "label": "Use detectors to prompt questions rather than issue verdicts (implied)",
       "kind": "recommendation",
       "summary": "Use detectors to prompt questions rather than issue verdicts (implied)."
+    },
+    {
+      "id": "journalists-will-have-to-prove-theyre-human/piece",
+      "label": "Journalists will have to prove they're human",
+      "kind": "piece",
+      "summary": "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story. Quote: \"Audiences will want to know that there is an actual person behind the words.\""
+    },
+    {
+      "id": "person:gretel-kahn",
+      "label": "Gretel Kahn",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "small-newsrooms-will-redefine-what-ai-literacy-means-for-them/piece",
+      "label": "Small newsrooms will redefine what AI literacy means for them",
+      "kind": "piece",
+      "summary": "Raina argues that cheap, realistic synthetic media makes AI literacy essential, and small newsrooms and fact-checkers without verification teams must define it for themselves. Detection tools are often short-lived and trained on Global North data, so newsrooms should test multiple tools, collaborate with researchers, and help close gaps in underserved languages. Quote: \"This becomes particularly challenging in a breaking news scenario.\""
+    },
+    {
+      "id": "person:pamposh-raina",
+      "label": "Pamposh Raina",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -232,6 +256,40 @@
       "from": "ai-detectors-become-must-have-software-for-anyone-working-in-journalism/recommendation-1",
       "to": "ai-detectors-become-must-have-software-for-anyone-working-in-journalism/claim",
       "rel": "answers"
+    },
+    {
+      "from": "journalists-will-have-to-prove-theyre-human/piece",
+      "to": "person:gretel-kahn",
+      "rel": "authored-by"
+    },
+    {
+      "from": "ai-detectors-become-must-have-software-for-anyone-working-in-journalism/piece",
+      "to": "journalists-will-have-to-prove-theyre-human/piece",
+      "rel": "extends",
+      "note": "Mintz adds detection software to Kahn's interest in tools that authenticate human authorship."
+    },
+    {
+      "from": "person:sam-mintz",
+      "to": "person:gretel-kahn",
+      "rel": "extends",
+      "note": "Mintz adds detection software to Kahn's interest in tools that authenticate human authorship."
+    },
+    {
+      "from": "small-newsrooms-will-redefine-what-ai-literacy-means-for-them/piece",
+      "to": "person:pamposh-raina",
+      "rel": "authored-by"
+    },
+    {
+      "from": "small-newsrooms-will-redefine-what-ai-literacy-means-for-them/piece",
+      "to": "ai-detectors-become-must-have-software-for-anyone-working-in-journalism/piece",
+      "rel": "extends",
+      "note": "Raina agrees detection tools matter but warns they are short-lived and trained on Global North data, so newsrooms should test several."
+    },
+    {
+      "from": "person:pamposh-raina",
+      "to": "person:sam-mintz",
+      "rel": "extends",
+      "note": "Raina agrees detection tools matter but warns they are short-lived and trained on Global North data, so newsrooms should test several."
     }
   ]
 }

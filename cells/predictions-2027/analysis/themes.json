@@ -1,0 +1,892 @@
+{
+  "note": "Membership re-judged from content; a piece sits in one or two themes, so counts sum to more than the pieces.",
+  "pieces": 103,
+  "themes": [
+    {
+      "id": "ai-must-pay",
+      "label": "AI must pay",
+      "summary": "AI answers and platform changes take traffic and value from publishers. These pieces ask for payment, leverage, regulation or a way out of dependence on Google and AI firms.",
+      "slugs": [
+        "dear-google-can-we-talk",
+        "cooperation-is-the-new-competition",
+        "own-the-immaculate-bit",
+        "another-ai-future-is-possible",
+        "stronger-together-with-a-people-first-internet",
+        "news-orgs-steer-ai-development-away-from-big-techs-capture",
+        "ai-isnt-just-a-tool-its-a-team-sport",
+        "publishers-will-start-seeing-bots-as-customers"
+      ],
+      "count": 8
+    },
+    {
+      "id": "agents-as-readers",
+      "label": "Agents as readers",
+      "summary": "Bots, personal agents and chat interfaces become the reader. These pieces ask how journalism reaches, serves and charges an audience that arrives through an AI layer.",
+      "slugs": [
+        "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it",
+        "the-year-ai-upends-the-natural-order",
+        "subscriptions-in-a-world-of-agents",
+        "another-ai-future-is-possible",
+        "newsroom-ai-agents-should-help-people-talk-about-the-news",
+        "stronger-together-with-a-people-first-internet",
+        "we-move-past-the-attention-economy",
+        "publishers-will-start-seeing-bots-as-customers",
+        "reality-bites",
+        "well-adapt-to-an-audience-that-is-unlearning-how-to-read",
+        "news-organizations-will-finally-understand-the-value-of-what-they-produce"
+      ],
+      "count": 11
+    },
+    {
+      "id": "builders-and-open-models",
+      "label": "Builders and open models",
+      "summary": "Journalists build their own tools with AI coding assistants, run open-weight models locally, share infrastructure and keep their own records and archives.",
+      "slugs": [
+        "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business",
+        "cooperation-is-the-new-competition",
+        "journalism-escapes-the-ai-subsidy-trap",
+        "now-we-will-all-build",
+        "local-news-learns-to-finish-the-job",
+        "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter",
+        "regional-ai-powers-on-the-rise",
+        "our-journalism-should-outlive-us",
+        "ai-isnt-just-a-tool-its-a-team-sport",
+        "small-newsrooms-will-redefine-what-ai-literacy-means-for-them",
+        "bet-on-the-builders-your-future-depends-on-it",
+        "newsrooms-will-choose-open-ai-models-that-do-less",
+        "newsrooms-will-plan-tools-the-way-they-plan-content",
+        "the-builder-journalist-is-the-new-creator-journalist",
+        "behold-a-new-cottage-industry-of-journalism-entrepreneurs"
+      ],
+      "count": 15
+    },
+    {
+      "id": "provenance-and-proof-of-human",
+      "label": "Provenance, trust and proof of human",
+      "summary": "As synthetic content spreads, these pieces look at how journalism shows where information comes from, who made it, and why audiences or creators should be trusted.",
+      "slugs": [
+        "make-another-bet-on-visual-journalism",
+        "we-cant-keep-trying-to-reach-audiences-where-they-are",
+        "creators-will-write-their-own-rules",
+        "a-year-of-scrappy-innovations-and-experiments",
+        "the-year-ai-upends-the-natural-order",
+        "mistrust-of-national-outlets-will-grow",
+        "establishment-media-will-court-the-right",
+        "journalists-will-have-to-prove-theyre-human",
+        "everyone-will-try-to-credential-news-creators-in-2027-nobody-should",
+        "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter",
+        "our-journalism-should-outlive-us",
+        "transparency-goes-mainstream",
+        "creator-journalism-will-become-just-journalism",
+        "ai-detectors-become-must-have-software-for-anyone-working-in-journalism",
+        "small-newsrooms-will-redefine-what-ai-literacy-means-for-them",
+        "validation-culture-gets-worse",
+        "the-future-of-data-visualization-is-hand-drawn",
+        "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local",
+        "artisanal-organic-all-natural-news",
+        "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop",
+        "newsrooms-bad-romance-with-prediction-markets",
+        "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust"
+      ],
+      "count": 22
+    },
+    {
+      "id": "sceptics-and-offline",
+      "label": "Sceptics and going offline",
+      "summary": "Doubts about generative AI as the industry's fix: the subsidy trap, the backlash against slop, screen-time fatigue, print and in-person community as the response.",
+      "slugs": [
+        "news-orgs-will-think-about-how-to-not-get-bricked",
+        "audience-development-starts-to-get-interesting",
+        "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy",
+        "the-backlash-against-ai-slop-is-just-getting-started",
+        "journalism-escapes-the-ai-subsidy-trap",
+        "humans-will-wrest-editorial-power-from-platforms",
+        "my-inbox-will-be-lousy-with-ai-products-i-dont-want",
+        "nostalgic-consumption-of-magazines",
+        "the-future-of-data-visualization-is-hand-drawn",
+        "to-survive-ai-newsrooms-build-community-offline",
+        "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems",
+        "shattered-is-a-choice",
+        "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local",
+        "artisanal-organic-all-natural-news",
+        "well-adapt-to-an-audience-that-is-unlearning-how-to-read"
+      ],
+      "count": 15
+    },
+    {
+      "id": "business-models",
+      "label": "Business models",
+      "summary": "Who pays for journalism in 2027: local and state funders, impact investment, for-profit and nonprofit models, subscriptions, creators, collaboration and shared services.",
+      "slugs": [
+        "dear-google-can-we-talk",
+        "local-news-funding-goes-local",
+        "a-year-of-scrappy-innovations-and-experiments",
+        "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business",
+        "journalism-exits-the-safe-zone",
+        "lets-stop-waiting-for-good-journalism-to-save-journalism",
+        "something-wild-needs-to-happen",
+        "influencers-are-not-one-thing",
+        "local-news-funding-builds-learning-in",
+        "journalisms-class-divides-will-become-harder-to-ignore",
+        "media-companies-move-past-storytelling-to-the-next-level-closeness",
+        "subscriptions-in-a-world-of-agents",
+        "independence-needs-a-new-definition",
+        "own-the-immaculate-bit",
+        "publishers-build-a-creator-army-to-defend-their-subs-business",
+        "humans-will-wrest-editorial-power-from-platforms",
+        "were-going-to-tackle-the-proximity-paradox",
+        "publishers-unbundle-their-newsletters",
+        "a-california-policy-byproduct-toughens-up-independent-publishers",
+        "local-public-media-organizations-come-together",
+        "we-move-past-the-attention-economy",
+        "news-orgs-find-new-ways-to-get-more-doers",
+        "the-year-that-local-news-becomes-an-investable-asset",
+        "journalism-remains-bad-at-self-promotion",
+        "the-year-we-learn-to-stop-worrying-and-love-audience-capture",
+        "the-year-of-public-medias-revival",
+        "public-media-and-nonprofit-news-outlets-will-increase-their-partnerships",
+        "creator-collaborations-will-price-out-most-of-news-media",
+        "california-continues-to-be-a-bright-spot-for-local-news",
+        "well-see-a-for-profit-boom-in-local-news",
+        "newsrooms-bad-romance-with-prediction-markets",
+        "news-organizations-will-finally-understand-the-value-of-what-they-produce",
+        "subscriptions-stop-being-about-access",
+        "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed",
+        "behold-a-new-cottage-industry-of-journalism-entrepreneurs",
+        "without-investment-the-spanish-language-gap-will-widen"
+      ],
+      "count": 36
+    },
+    {
+      "id": "the-rest",
+      "label": "The rest",
+      "summary": "Predictions about coverage, formats, talent, politics and craft that sit outside the six main themes.",
+      "slugs": [
+        "no-more-gates",
+        "civic-media-becomes-a-field-of-its-own",
+        "ai-will-make-the-best-journalists-even-more-essential",
+        "the-podcast-industry-stops-arguing-with-the-future",
+        "corruption-reporting-roars-back-into-style",
+        "let-journalism-play-were-allowed-to-enjoy-this",
+        "young-reporters-will-find-their-sources-outside-the-journalism-bubble",
+        "the-future-of-news-is-funnier",
+        "local-will-really-mean-local",
+        "journalism-will-rebuild-the-apprenticeship-ladder",
+        "newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior",
+        "a-watergate-moment-for-sports-journalism",
+        "partisan-media-will-compete-to-narrate-american-discontent",
+        "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen",
+        "when-the-border-is-everywhere-border-journalism-needs-particular-care",
+        "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs",
+        "another-year-of-pretending-newsrooms-never-promised-to-diversify",
+        "a-critical-year-for-keeping-the-opposition-honest",
+        "the-next-j-school-class-already-has-millions-of-followers",
+        "journalism-will-confront-its-crisis-of-imagination"
+      ],
+      "count": 20
+    }
+  ],
+  "assignments": {
+    "no-more-gates": [
+      "the-rest"
+    ],
+    "make-another-bet-on-visual-journalism": [
+      "provenance-and-proof-of-human"
+    ],
+    "dear-google-can-we-talk": [
+      "ai-must-pay",
+      "business-models"
+    ],
+    "we-cant-keep-trying-to-reach-audiences-where-they-are": [
+      "provenance-and-proof-of-human"
+    ],
+    "civic-media-becomes-a-field-of-its-own": [
+      "the-rest"
+    ],
+    "local-news-funding-goes-local": [
+      "business-models"
+    ],
+    "creators-will-write-their-own-rules": [
+      "provenance-and-proof-of-human"
+    ],
+    "a-year-of-scrappy-innovations-and-experiments": [
+      "business-models",
+      "provenance-and-proof-of-human"
+    ],
+    "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it": [
+      "agents-as-readers"
+    ],
+    "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business": [
+      "builders-and-open-models",
+      "business-models"
+    ],
+    "cooperation-is-the-new-competition": [
+      "ai-must-pay",
+      "builders-and-open-models"
+    ],
+    "journalism-exits-the-safe-zone": [
+      "business-models"
+    ],
+    "lets-stop-waiting-for-good-journalism-to-save-journalism": [
+      "business-models"
+    ],
+    "something-wild-needs-to-happen": [
+      "business-models"
+    ],
+    "news-orgs-will-think-about-how-to-not-get-bricked": [
+      "sceptics-and-offline"
+    ],
+    "influencers-are-not-one-thing": [
+      "business-models"
+    ],
+    "the-year-ai-upends-the-natural-order": [
+      "agents-as-readers",
+      "provenance-and-proof-of-human"
+    ],
+    "ai-will-make-the-best-journalists-even-more-essential": [
+      "the-rest"
+    ],
+    "local-news-funding-builds-learning-in": [
+      "business-models"
+    ],
+    "the-podcast-industry-stops-arguing-with-the-future": [
+      "the-rest"
+    ],
+    "corruption-reporting-roars-back-into-style": [
+      "the-rest"
+    ],
+    "audience-development-starts-to-get-interesting": [
+      "sceptics-and-offline"
+    ],
+    "journalisms-class-divides-will-become-harder-to-ignore": [
+      "business-models"
+    ],
+    "let-journalism-play-were-allowed-to-enjoy-this": [
+      "the-rest"
+    ],
+    "media-companies-move-past-storytelling-to-the-next-level-closeness": [
+      "business-models"
+    ],
+    "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy": [
+      "sceptics-and-offline"
+    ],
+    "the-backlash-against-ai-slop-is-just-getting-started": [
+      "sceptics-and-offline"
+    ],
+    "journalism-escapes-the-ai-subsidy-trap": [
+      "builders-and-open-models",
+      "sceptics-and-offline"
+    ],
+    "subscriptions-in-a-world-of-agents": [
+      "agents-as-readers",
+      "business-models"
+    ],
+    "mistrust-of-national-outlets-will-grow": [
+      "provenance-and-proof-of-human"
+    ],
+    "now-we-will-all-build": [
+      "builders-and-open-models"
+    ],
+    "independence-needs-a-new-definition": [
+      "business-models"
+    ],
+    "establishment-media-will-court-the-right": [
+      "provenance-and-proof-of-human"
+    ],
+    "local-news-learns-to-finish-the-job": [
+      "builders-and-open-models"
+    ],
+    "young-reporters-will-find-their-sources-outside-the-journalism-bubble": [
+      "the-rest"
+    ],
+    "the-future-of-news-is-funnier": [
+      "the-rest"
+    ],
+    "journalists-will-have-to-prove-theyre-human": [
+      "provenance-and-proof-of-human"
+    ],
+    "own-the-immaculate-bit": [
+      "ai-must-pay",
+      "business-models"
+    ],
+    "publishers-build-a-creator-army-to-defend-their-subs-business": [
+      "business-models"
+    ],
+    "everyone-will-try-to-credential-news-creators-in-2027-nobody-should": [
+      "provenance-and-proof-of-human"
+    ],
+    "humans-will-wrest-editorial-power-from-platforms": [
+      "sceptics-and-offline",
+      "business-models"
+    ],
+    "another-ai-future-is-possible": [
+      "agents-as-readers",
+      "ai-must-pay"
+    ],
+    "were-going-to-tackle-the-proximity-paradox": [
+      "business-models"
+    ],
+    "publishers-unbundle-their-newsletters": [
+      "business-models"
+    ],
+    "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter": [
+      "builders-and-open-models",
+      "provenance-and-proof-of-human"
+    ],
+    "a-california-policy-byproduct-toughens-up-independent-publishers": [
+      "business-models"
+    ],
+    "regional-ai-powers-on-the-rise": [
+      "builders-and-open-models"
+    ],
+    "newsroom-ai-agents-should-help-people-talk-about-the-news": [
+      "agents-as-readers"
+    ],
+    "our-journalism-should-outlive-us": [
+      "builders-and-open-models",
+      "provenance-and-proof-of-human"
+    ],
+    "local-will-really-mean-local": [
+      "the-rest"
+    ],
+    "local-public-media-organizations-come-together": [
+      "business-models"
+    ],
+    "transparency-goes-mainstream": [
+      "provenance-and-proof-of-human"
+    ],
+    "journalism-will-rebuild-the-apprenticeship-ladder": [
+      "the-rest"
+    ],
+    "my-inbox-will-be-lousy-with-ai-products-i-dont-want": [
+      "sceptics-and-offline"
+    ],
+    "creator-journalism-will-become-just-journalism": [
+      "provenance-and-proof-of-human"
+    ],
+    "nostalgic-consumption-of-magazines": [
+      "sceptics-and-offline"
+    ],
+    "stronger-together-with-a-people-first-internet": [
+      "ai-must-pay",
+      "agents-as-readers"
+    ],
+    "newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior": [
+      "the-rest"
+    ],
+    "we-move-past-the-attention-economy": [
+      "business-models",
+      "agents-as-readers"
+    ],
+    "ai-detectors-become-must-have-software-for-anyone-working-in-journalism": [
+      "provenance-and-proof-of-human"
+    ],
+    "news-orgs-steer-ai-development-away-from-big-techs-capture": [
+      "ai-must-pay"
+    ],
+    "a-watergate-moment-for-sports-journalism": [
+      "the-rest"
+    ],
+    "news-orgs-find-new-ways-to-get-more-doers": [
+      "business-models"
+    ],
+    "partisan-media-will-compete-to-narrate-american-discontent": [
+      "the-rest"
+    ],
+    "the-year-that-local-news-becomes-an-investable-asset": [
+      "business-models"
+    ],
+    "ai-isnt-just-a-tool-its-a-team-sport": [
+      "builders-and-open-models",
+      "ai-must-pay"
+    ],
+    "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen": [
+      "the-rest"
+    ],
+    "publishers-will-start-seeing-bots-as-customers": [
+      "ai-must-pay",
+      "agents-as-readers"
+    ],
+    "journalism-remains-bad-at-self-promotion": [
+      "business-models"
+    ],
+    "the-year-we-learn-to-stop-worrying-and-love-audience-capture": [
+      "business-models"
+    ],
+    "small-newsrooms-will-redefine-what-ai-literacy-means-for-them": [
+      "provenance-and-proof-of-human",
+      "builders-and-open-models"
+    ],
+    "when-the-border-is-everywhere-border-journalism-needs-particular-care": [
+      "the-rest"
+    ],
+    "validation-culture-gets-worse": [
+      "provenance-and-proof-of-human"
+    ],
+    "reality-bites": [
+      "agents-as-readers"
+    ],
+    "bet-on-the-builders-your-future-depends-on-it": [
+      "builders-and-open-models"
+    ],
+    "newsrooms-will-choose-open-ai-models-that-do-less": [
+      "builders-and-open-models"
+    ],
+    "the-year-of-public-medias-revival": [
+      "business-models"
+    ],
+    "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs": [
+      "the-rest"
+    ],
+    "the-future-of-data-visualization-is-hand-drawn": [
+      "provenance-and-proof-of-human",
+      "sceptics-and-offline"
+    ],
+    "public-media-and-nonprofit-news-outlets-will-increase-their-partnerships": [
+      "business-models"
+    ],
+    "to-survive-ai-newsrooms-build-community-offline": [
+      "sceptics-and-offline"
+    ],
+    "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems": [
+      "sceptics-and-offline"
+    ],
+    "another-year-of-pretending-newsrooms-never-promised-to-diversify": [
+      "the-rest"
+    ],
+    "newsrooms-will-plan-tools-the-way-they-plan-content": [
+      "builders-and-open-models"
+    ],
+    "shattered-is-a-choice": [
+      "sceptics-and-offline"
+    ],
+    "creator-collaborations-will-price-out-most-of-news-media": [
+      "business-models"
+    ],
+    "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local": [
+      "provenance-and-proof-of-human",
+      "sceptics-and-offline"
+    ],
+    "a-critical-year-for-keeping-the-opposition-honest": [
+      "the-rest"
+    ],
+    "artisanal-organic-all-natural-news": [
+      "provenance-and-proof-of-human",
+      "sceptics-and-offline"
+    ],
+    "the-builder-journalist-is-the-new-creator-journalist": [
+      "builders-and-open-models"
+    ],
+    "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop": [
+      "provenance-and-proof-of-human"
+    ],
+    "well-adapt-to-an-audience-that-is-unlearning-how-to-read": [
+      "agents-as-readers",
+      "sceptics-and-offline"
+    ],
+    "california-continues-to-be-a-bright-spot-for-local-news": [
+      "business-models"
+    ],
+    "well-see-a-for-profit-boom-in-local-news": [
+      "business-models"
+    ],
+    "newsrooms-bad-romance-with-prediction-markets": [
+      "business-models",
+      "provenance-and-proof-of-human"
+    ],
+    "news-organizations-will-finally-understand-the-value-of-what-they-produce": [
+      "business-models",
+      "agents-as-readers"
+    ],
+    "the-next-j-school-class-already-has-millions-of-followers": [
+      "the-rest"
+    ],
+    "subscriptions-stop-being-about-access": [
+      "business-models"
+    ],
+    "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed": [
+      "business-models"
+    ],
+    "behold-a-new-cottage-industry-of-journalism-entrepreneurs": [
+      "builders-and-open-models",
+      "business-models"
+    ],
+    "journalism-will-confront-its-crisis-of-imagination": [
+      "the-rest"
+    ],
+    "without-investment-the-spanish-language-gap-will-widen": [
+      "business-models"
+    ],
+    "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust": [
+      "provenance-and-proof-of-human"
+    ]
+  },
+  "changed_from_import": [
+    {
+      "slug": "dear-google-can-we-talk",
+      "import": [
+        "ai-must-pay"
+      ],
+      "now": [
+        "ai-must-pay",
+        "business-models"
+      ]
+    },
+    {
+      "slug": "civic-media-becomes-a-field-of-its-own",
+      "import": [
+        "business-models",
+        "provenance-and-proof-of-human"
+      ],
+      "now": [
+        "the-rest"
+      ]
+    },
+    {
+      "slug": "the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it",
+      "import": [
+        "agents-as-readers",
+        "sceptics-and-offline"
+      ],
+      "now": [
+        "agents-as-readers"
+      ]
+    },
+    {
+      "slug": "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business",
+      "import": [
+        "ai-must-pay",
+        "builders-and-open-models",
+        "business-models"
+      ],
+      "now": [
+        "builders-and-open-models",
+        "business-models"
+      ]
+    },
+    {
+      "slug": "cooperation-is-the-new-competition",
+      "import": [
+        "agents-as-readers",
+        "ai-must-pay",
+        "builders-and-open-models"
+      ],
+      "now": [
+        "ai-must-pay",
+        "builders-and-open-models"
+      ]
+    },
+    {
+      "slug": "lets-stop-waiting-for-good-journalism-to-save-journalism",
+      "import": [
+        "builders-and-open-models",
+        "business-models"
+      ],
+      "now": [
+        "business-models"
+      ]
+    },
+    {
+      "slug": "news-orgs-will-think-about-how-to-not-get-bricked",
+      "import": [
+        "the-rest"
+      ],
+      "now": [
+        "sceptics-and-offline"
+      ]
+    },
+    {
+      "slug": "the-podcast-industry-stops-arguing-with-the-future",
+      "import": [
+        "ai-must-pay"
+      ],
+      "now": [
+        "the-rest"
+      ]
+    },
+    {
+      "slug": "audience-development-starts-to-get-interesting",
+      "import": [
+        "the-rest"
+      ],
+      "now": [
+        "sceptics-and-offline"
+      ]
+    },
+    {
+      "slug": "let-journalism-play-were-allowed-to-enjoy-this",
+      "import": [
+        "business-models"
+      ],
+      "now": [
+        "the-rest"
+      ]
+    },
+    {
+      "slug": "media-companies-move-past-storytelling-to-the-next-level-closeness",
+      "import": [
+        "the-rest"
+      ],
+      "now": [
+        "business-models"
+      ]
+    },
+    {
+      "slug": "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy",
+      "import": [
+        "ai-must-pay"
+      ],
+      "now": [
+        "sceptics-and-offline"
+      ]
+    },
+    {
+      "slug": "journalism-escapes-the-ai-subsidy-trap",
+      "import": [
+        "builders-and-open-models",
+        "business-models"
+      ],
+      "now": [
+        "builders-and-open-models",
+        "sceptics-and-offline"
+      ]
+    },
+    {
+      "slug": "subscriptions-in-a-world-of-agents",
+      "import": [
+        "agents-as-readers",
+        "ai-must-pay",
+        "business-models"
+      ],
+      "now": [
+        "agents-as-readers",
+        "business-models"
+      ]
+    },
+    {
+      "slug": "young-reporters-will-find-their-sources-outside-the-journalism-bubble",
+      "import": [
+        "business-models"
+      ],
+      "now": [
+        "the-rest"
+      ]
+    },
+    {
+      "slug": "journalists-will-have-to-prove-theyre-human",
+      "import": [
+        "provenance-and-proof-of-human",
+        "sceptics-and-offline"
+      ],
+      "now": [
+        "provenance-and-proof-of-human"
+      ]
+    },
+    {
+      "slug": "own-the-immaculate-bit",
+      "import": [
+        "ai-must-pay",
+        "business-models",
+        "provenance-and-proof-of-human"
+      ],
+      "now": [
+        "ai-must-pay",
+        "business-models"
+      ]
+    },
+    {
+      "slug": "another-ai-future-is-possible",
+      "import": [
+        "agents-as-readers",
+        "ai-must-pay",
+        "builders-and-open-models"
+      ],
+      "now": [
+        "agents-as-readers",
+        "ai-must-pay"
+      ]
+    },
+    {
+      "slug": "were-going-to-tackle-the-proximity-paradox",
+      "import": [
+        "the-rest"
+      ],
+      "now": [
+        "business-models"
+      ]
+    },
+    {
+      "slug": "our-journalism-should-outlive-us",
+      "import": [
+        "builders-and-open-models",
+        "business-models"
+      ],
+      "now": [
+        "builders-and-open-models",
+        "provenance-and-proof-of-human"
+      ]
+    },
+    {
+      "slug": "nostalgic-consumption-of-magazines",
+      "import": [
+        "business-models",
+        "sceptics-and-offline"
+      ],
+      "now": [
+        "sceptics-and-offline"
+      ]
+    },
+    {
+      "slug": "stronger-together-with-a-people-first-internet",
+      "import": [
+        "ai-must-pay",
+        "provenance-and-proof-of-human"
+      ],
+      "now": [
+        "ai-must-pay",
+        "agents-as-readers"
+      ]
+    },
+    {
+      "slug": "newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior",
+      "import": [
+        "agents-as-readers"
+      ],
+      "now": [
+        "the-rest"
+      ]
+    },
+    {
+      "slug": "news-orgs-steer-ai-development-away-from-big-techs-capture",
+      "import": [
+        "ai-must-pay",
+        "business-models"
+      ],
+      "now": [
+        "ai-must-pay"
+      ]
+    },
+    {
+      "slug": "publishers-will-start-seeing-bots-as-customers",
+      "import": [
+        "agents-as-readers",
+        "ai-must-pay",
+        "business-models"
+      ],
+      "now": [
+        "ai-must-pay",
+        "agents-as-readers"
+      ]
+    },
+    {
+      "slug": "when-the-border-is-everywhere-border-journalism-needs-particular-care",
+      "import": [
+        "business-models"
+      ],
+      "now": [
+        "the-rest"
+      ]
+    },
+    {
+      "slug": "reality-bites",
+      "import": [
+        "agents-as-readers",
+        "ai-must-pay"
+      ],
+      "now": [
+        "agents-as-readers"
+      ]
+    },
+    {
+      "slug": "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs",
+      "import": [
+        "builders-and-open-models"
+      ],
+      "now": [
+        "the-rest"
+      ]
+    },
+    {
+      "slug": "to-survive-ai-newsrooms-build-community-offline",
+      "import": [
+        "ai-must-pay"
+      ],
+      "now": [
+        "sceptics-and-offline"
+      ]
+    },
+    {
+      "slug": "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems",
+      "import": [
+        "ai-must-pay",
+        "sceptics-and-offline"
+      ],
+      "now": [
+        "sceptics-and-offline"
+      ]
+    },
+    {
+      "slug": "another-year-of-pretending-newsrooms-never-promised-to-diversify",
+      "import": [
+        "business-models"
+      ],
+      "now": [
+        "the-rest"
+      ]
+    },
+    {
+      "slug": "artisanal-organic-all-natural-news",
+      "import": [
+        "business-models",
+        "provenance-and-proof-of-human",
+        "sceptics-and-offline"
+      ],
+      "now": [
+        "provenance-and-proof-of-human",
+        "sceptics-and-offline"
+      ]
+    },
+    {
+      "slug": "well-adapt-to-an-audience-that-is-unlearning-how-to-read",
+      "import": [
+        "ai-must-pay"
+      ],
+      "now": [
+        "agents-as-readers",
+        "sceptics-and-offline"
+      ]
+    },
+    {
+      "slug": "news-organizations-will-finally-understand-the-value-of-what-they-produce",
+      "import": [
+        "agents-as-readers",
+        "ai-must-pay",
+        "provenance-and-proof-of-human"
+      ],
+      "now": [
+        "business-models",
+        "agents-as-readers"
+      ]
+    },
+    {
+      "slug": "the-next-j-school-class-already-has-millions-of-followers",
+      "import": [
+        "provenance-and-proof-of-human"
+      ],
+      "now": [
+        "the-rest"
+      ]
+    },
+    {
+      "slug": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust",
+      "import": [
+        "ai-must-pay",
+        "provenance-and-proof-of-human"
+      ],
+      "now": [
+        "provenance-and-proof-of-human"
+      ]
+    }
+  ],
+  "pending_judgement": []
+}

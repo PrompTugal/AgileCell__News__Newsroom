@@ -142,6 +142,30 @@
       "label": "Keep free experiences that built the audience while offering paid extras",
       "kind": "recommendation",
       "summary": "Keep free experiences that built the audience while offering paid extras."
+    },
+    {
+      "id": "publishers-unbundle-their-newsletters/piece",
+      "label": "Publishers unbundle their newsletters",
+      "kind": "piece",
+      "summary": "Kodner argues that unbundling, selling smaller products separately, is a proven revenue route, citing the New York Times' non-news subscriptions and Substack. He predicts established publishers will sell standalone, lower-priced newsletters in 2027 as a cheap way to build paid relationships with readers not ready for full subscriptions, using Haaretz's early results as evidence. Quote: \"Email delivery is probably the best way to find audience segments and communicate with them.\""
+    },
+    {
+      "id": "person:lior-kodner",
+      "label": "Lior Kodner",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "label": "Publishers build a creator army to defend their subs business",
+      "kind": "piece",
+      "summary": "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition. Quote: \"The reality is that the days of free attention are waning\""
+    },
+    {
+      "id": "person:ryan-kellett",
+      "label": "Ryan Kellett",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -344,6 +368,40 @@
       "from": "subscriptions-stop-being-about-access/recommendation-3",
       "to": "subscriptions-stop-being-about-access/claim",
       "rel": "answers"
+    },
+    {
+      "from": "publishers-unbundle-their-newsletters/piece",
+      "to": "person:lior-kodner",
+      "rel": "authored-by"
+    },
+    {
+      "from": "publishers-unbundle-their-newsletters/piece",
+      "to": "subscriptions-stop-being-about-access/piece",
+      "rel": "supports",
+      "note": "Both expect publishers to sell products beside the core subscription, such as paid newsletters and tiers."
+    },
+    {
+      "from": "person:lior-kodner",
+      "to": "person:madeleine-white",
+      "rel": "supports",
+      "note": "Both expect publishers to sell products beside the core subscription, such as paid newsletters and tiers."
+    },
+    {
+      "from": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "to": "person:ryan-kellett",
+      "rel": "authored-by"
+    },
+    {
+      "from": "subscriptions-stop-being-about-access/piece",
+      "to": "publishers-build-a-creator-army-to-defend-their-subs-business/piece",
+      "rel": "supports",
+      "note": "Both put subscriber retention and the value of the relationship ahead of access and acquisition."
+    },
+    {
+      "from": "person:madeleine-white",
+      "to": "person:ryan-kellett",
+      "rel": "supports",
+      "note": "Both put subscriber retention and the value of the relationship ahead of access and acquisition."
     }
   ]
 }

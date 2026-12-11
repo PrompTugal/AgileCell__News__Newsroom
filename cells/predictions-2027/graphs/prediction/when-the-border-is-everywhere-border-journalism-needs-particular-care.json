@@ -85,36 +85,30 @@
     },
     {
       "id": "evidence-1",
-      "label": "record number",
-      "kind": "evidence",
-      "summary": "People caught in detention and deportation operations in the past fiscal year. Source: DHS, as cited by Kavitha Rajagopalan."
-    },
-    {
-      "id": "evidence-2",
       "label": "100-mile",
       "kind": "evidence",
       "summary": "Border enforcement zone. Source: Southern Border Communities Coalition (linked), as cited by Kavitha Rajagopalan."
     },
     {
-      "id": "evidence-3",
+      "id": "evidence-2",
       "label": "nearly 2,000 miles",
       "kind": "evidence",
       "summary": "Length of the border region. Source: author, unsourced."
     },
     {
-      "id": "evidence-4",
+      "id": "evidence-3",
       "label": "about 30 years",
       "kind": "evidence",
       "summary": "Period of intensifying military and law enforcement presence at the border. Source: author, unsourced."
     },
     {
-      "id": "evidence-5",
+      "id": "evidence-4",
       "label": "more than 180",
       "kind": "evidence",
       "summary": "Journalists killed on the southern side of the border. Source: author, unsourced."
     },
     {
-      "id": "evidence-6",
+      "id": "evidence-5",
       "label": "an estimated 50",
       "kind": "evidence",
       "summary": "Journalists disappeared. Source: author, unsourced."
@@ -250,11 +244,6 @@
     },
     {
       "from": "evidence-5",
-      "to": "claim",
-      "rel": "supports"
-    },
-    {
-      "from": "evidence-6",
       "to": "claim",
       "rel": "supports"
     },

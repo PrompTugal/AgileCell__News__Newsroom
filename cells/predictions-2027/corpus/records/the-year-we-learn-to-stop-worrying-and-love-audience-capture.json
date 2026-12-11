@@ -31,13 +31,6 @@
       "source": "YouTube video",
       "source_url": "https://www.youtube.com/watch?v=LDy7vn7-LX4",
       "as_cited_by": "Matthew Pressman"
-    },
-    {
-      "value": "no figure",
-      "measures": "subscription fatigue among news consumers",
-      "source": "Editor & Publisher (on a Pew study)",
-      "source_url": "https://www.editorandpublisher.com/stories/pew-study-examines-why-americans-hesitate-to-pay-for-news,261264",
-      "as_cited_by": "Matthew Pressman"
     }
   ],
   "entities": [
@@ -93,6 +86,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-year-we-learn-to-stop-worrying-and-love-audience-capture.json",
-    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced. Dropped non-figures: no figure."
   }
 }

@@ -100,6 +100,18 @@
       "label": "Embrace new skills because the extra reach is worth it",
       "kind": "recommendation",
       "summary": "Embrace new skills because the extra reach is worth it."
+    },
+    {
+      "id": "the-podcast-industry-stops-arguing-with-the-future/piece",
+      "label": "The podcast industry stops arguing with the future",
+      "kind": "piece",
+      "summary": "Reflecting on the 2026 Resonate Podcast Festival, Deutsch argues that fears about AI, video and clips need not make podcasting less human or less audio-centred. Video improves accessibility and reach, AI recommendations and video metadata aid discovery, and ethically used AI tools free time for creativity, so podcasters who embrace these changes will succeed in 2027. Quote: \"So long as editorial guardrails are enacted, AI won’t replace human creativity.\""
+    },
+    {
+      "id": "person:joni-deutsch",
+      "label": "Joni Deutsch",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -227,6 +239,23 @@
       "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/recommendation-4",
       "to": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/claim",
       "rel": "answers"
+    },
+    {
+      "from": "the-podcast-industry-stops-arguing-with-the-future/piece",
+      "to": "person:joni-deutsch",
+      "rel": "authored-by"
+    },
+    {
+      "from": "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/piece",
+      "to": "the-podcast-industry-stops-arguing-with-the-future/piece",
+      "rel": "contradicts",
+      "note": "Deutsch expects podcasters who embrace video to succeed; Nuzum argues the goal is listening and video helps only when it deepens that."
+    },
+    {
+      "from": "person:eric-nuzum",
+      "to": "person:joni-deutsch",
+      "rel": "contradicts",
+      "note": "Deutsch expects podcasters who embrace video to succeed; Nuzum argues the goal is listening and video helps only when it deepens that."
     }
   ]
 }

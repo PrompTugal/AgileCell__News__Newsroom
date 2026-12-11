@@ -25,9 +25,9 @@
     },
     {
       "id": "a-critical-year-for-keeping-the-opposition-honest/claim-1",
-      "label": "Trump has dominated politics for nearly nine of the last 12 years and that era is…",
+      "label": "Trump has dominated politics for almost nine of the last 12 years and that era is…",
       "kind": "claim",
-      "summary": "Trump has dominated politics for nearly nine of the last 12 years and that era is starting to close."
+      "summary": "Trump has dominated politics for almost nine of the last 12 years and that era is starting to close."
     },
     {
       "id": "a-critical-year-for-keeping-the-opposition-honest/claim-2",
@@ -91,7 +91,7 @@
     },
     {
       "id": "a-critical-year-for-keeping-the-opposition-honest/evidence-1",
-      "label": "nearly nine of the last 12 years",
+      "label": "almost nine of the last 12 years",
       "kind": "evidence",
       "summary": "Period of Trump's dominance of US politics. Source: author, unsourced."
     },
@@ -124,6 +124,18 @@
       "label": "Restore meaningful standards of public conduct while dropping empty formalities",
       "kind": "recommendation",
       "summary": "Restore meaningful standards of public conduct while dropping empty formalities."
+    },
+    {
+      "id": "corruption-reporting-roars-back-into-style/piece",
+      "label": "Corruption reporting roars back into style",
+      "kind": "piece",
+      "summary": "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting his own earlier predictions about democracy-focused coverage missed, he expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers. Quote: \"The public cares deeply about corruption.\""
+    },
+    {
+      "id": "person:andrew-donohue",
+      "label": "Andrew Donohue",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -281,6 +293,23 @@
       "from": "a-critical-year-for-keeping-the-opposition-honest/recommendation-5",
       "to": "a-critical-year-for-keeping-the-opposition-honest/claim",
       "rel": "answers"
+    },
+    {
+      "from": "corruption-reporting-roars-back-into-style/piece",
+      "to": "person:andrew-donohue",
+      "rel": "authored-by"
+    },
+    {
+      "from": "corruption-reporting-roars-back-into-style/piece",
+      "to": "a-critical-year-for-keeping-the-opposition-honest/piece",
+      "rel": "supports",
+      "note": "Both expect accountability and corruption coverage to matter in 2027, across parties."
+    },
+    {
+      "from": "person:andrew-donohue",
+      "to": "person:richard-tofel",
+      "rel": "supports",
+      "note": "Both expect accountability and corruption coverage to matter in 2027, across parties."
     }
   ]
 }

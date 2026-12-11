@@ -79,7 +79,7 @@
     },
     {
       "id": "journalism-exits-the-safe-zone/evidence-1",
-      "label": "nearly six decades",
+      "label": "almost six decades",
       "kind": "evidence",
       "summary": "Length of federal funding commitment to public media before it ended in 2025. Source: author, unsourced."
     },
@@ -106,6 +106,30 @@
       "label": "Collaborate on investigations, fundraising, new revenue models, community ventures and…",
       "kind": "recommendation",
       "summary": "Collaborate on investigations, fundraising, new revenue models, community ventures and DEI work."
+    },
+    {
+      "id": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
+      "label": "Everyone will try to credential news creators in 2027. Nobody should.",
+      "kind": "piece",
+      "summary": "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. She argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges. Quote: \"Bias is allowed, but hiding it is not.\""
+    },
+    {
+      "id": "person:liz-kelly-nelson",
+      "label": "Liz Kelly Nelson",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "cooperation-is-the-new-competition/piece",
+      "label": "Cooperation is the new competition",
+      "kind": "piece",
+      "summary": "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish. Quote: \"In the AI age, connection will likely be the new reach.\""
+    },
+    {
+      "id": "person:alexandra-borchardt",
+      "label": "Alexandra Borchardt",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -238,6 +262,40 @@
       "from": "journalism-exits-the-safe-zone/recommendation-4",
       "to": "journalism-exits-the-safe-zone/claim",
       "rel": "answers"
+    },
+    {
+      "from": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
+      "to": "person:liz-kelly-nelson",
+      "rel": "authored-by"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "everyone-will-try-to-credential-news-creators-in-2027-nobody-should/piece",
+      "rel": "contradicts",
+      "note": "Brown calls on news outlets to help creators establish credibility standards; Nelson argues the legacy journalism industry should not be given power to credential creators."
+    },
+    {
+      "from": "person:tracy-l-brown",
+      "to": "person:liz-kelly-nelson",
+      "rel": "contradicts",
+      "note": "Brown calls on news outlets to help creators establish credibility standards; Nelson argues the legacy journalism industry should not be given power to credential creators."
+    },
+    {
+      "from": "cooperation-is-the-new-competition/piece",
+      "to": "person:alexandra-borchardt",
+      "rel": "authored-by"
+    },
+    {
+      "from": "journalism-exits-the-safe-zone/piece",
+      "to": "cooperation-is-the-new-competition/piece",
+      "rel": "supports",
+      "note": "Both expect the majority of outlets to turn to collective action and collaboration in 2027."
+    },
+    {
+      "from": "person:tracy-l-brown",
+      "to": "person:alexandra-borchardt",
+      "rel": "supports",
+      "note": "Both expect the majority of outlets to turn to collective action and collaboration in 2027."
     }
   ]
 }

@@ -1,4 +1,5 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#evidence-1> a pred:Evidence ;
@@ -25,31 +26,6 @@
     pred:kind "evidence" ;
     pred:summary "Regional publishers in Germany's DRIVE data-pooling initiative. Source: author, unsourced."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> .
-
-<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#piece> a pred:Piece ;
-    rdfs:label "Cooperation is the new competition"@en ;
-    pred:authored-by <https://promptugal.news/id/pred/person/alexandra-borchardt> ;
-    pred:kind "piece" ;
-    pred:states <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim>,
-        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-1>,
-        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-2>,
-        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-3>,
-        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-4>,
-        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-5>,
-        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-1>,
-        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-2>,
-        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-3>,
-        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-4>,
-        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#recommendation-1>,
-        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#recommendation-2>,
-        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#recommendation-3>,
-        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#recommendation-4> ;
-    pred:summary "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish. Quote: \"In the AI age, connection will likely be the new reach.\""@en .
-
-<https://promptugal.news/id/pred/person/alexandra-borchardt> a pred:Person ;
-    rdfs:label "Alexandra Borchardt"@en ;
-    pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-1> a pred:Claim ;
     rdfs:label "Protests in Prague, Bern and Istanbul show renewed solidarity around journalism"@en ;
@@ -135,6 +111,19 @@
     pred:kind "recommendation" ;
     pred:summary "Develop human-to-human skills alongside machine-readable content."@en .
 
+<https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#piece> a pred:Piece ;
+    rdfs:label "Journalism exits the safe zone"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/tracy-l-brown> ;
+    pred:kind "piece" ;
+    pred:summary "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. She calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027. Quote: \"It means no longer staying in the safe zone.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#piece> .
+
+<https://promptugal.news/id/pred/person/tracy-l-brown> a pred:Person ;
+    rdfs:label "Tracy L. Brown"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/alexandra-borchardt> .
+
 <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-reporters-without-borders> a pred:Organisation ;
     rdfs:label "Reporters Without Borders"@en ;
     pred:kind "organisation" ;
@@ -160,6 +149,57 @@
     pred:kind "prediction" ;
     pred:summary "Winner-take-all dynamics will persist in English-language media."@en .
 
+<https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> a pred:Piece ;
+    rdfs:label "Independence needs a new definition"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/kerri-hoffman> ;
+    pred:kind "piece" ;
+    pred:summary "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and she predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""@en .
+
+<https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> a pred:Piece ;
+    rdfs:label "News orgs steer AI development away from Big Tech's capture"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/karina-montoya> ;
+    pred:kind "piece" ;
+    pred:summary "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and she urges the industry not to be divided by Big Tech's familiar tactics. Quote: \"Its recipe is to sow discord and exploit rivalries.\""@en .
+
+<https://promptugal.news/id/pred/person/karina-montoya> a pred:Person ;
+    rdfs:label "Karina Montoya"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://promptugal.news/id/pred/person/kerri-hoffman> a pred:Person ;
+    rdfs:label "Kerri Hoffman"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#piece> a pred:Piece ;
+    rdfs:label "Cooperation is the new competition"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/alexandra-borchardt> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-1>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-2>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-3>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-4>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim-5>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-4>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#recommendation-4> ;
+    pred:summary "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, she expects cooperation with peers and the public to flourish. Quote: \"In the AI age, connection will likely be the new reach.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece>,
+        <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> .
+
+<https://promptugal.news/id/pred/person/alexandra-borchardt> a pred:Person ;
+    rdfs:label "Alexandra Borchardt"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en ;
+    pred:supports <https://promptugal.news/id/pred/person/karina-montoya>,
+        <https://promptugal.news/id/pred/person/kerri-hoffman> .
+
 <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#claim> a pred:Claim ;
     rdfs:label "Borchardt argues that political, technological and capability pressures are making it…"@en ;
     pred:cites <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#org-capital-stacks-of-journalism-study>,
@@ -175,4 +215,40 @@
         <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-2>,
         <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-3>,
         <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#prediction-4> .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/karina-montoya> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/alexandra-borchardt> ;
+    pred:note "Both expect collective action on AI policy to be the industry's lever with big AI firms."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#piece> ;
+    pred:note "Both expect collaboration among former competitors to replace going it alone."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/alexandra-borchardt> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/tracy-l-brown> ;
+    pred:note "Both expect the majority of outlets to turn to collective action and collaboration in 2027."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#piece> ;
+    pred:note "Both expect collective action on AI policy to be the industry's lever with big AI firms."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://promptugal.news/id/pred/person/kerri-hoffman> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://promptugal.news/id/pred/person/alexandra-borchardt> ;
+    pred:note "Both expect collaboration among former competitors to replace going it alone."@en .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#piece> ;
+    rdf:predicate pred:supports ;
+    rdf:subject <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#piece> ;
+    pred:note "Both expect the majority of outlets to turn to collective action and collaboration in 2027."@en .
 

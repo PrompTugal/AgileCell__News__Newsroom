@@ -130,6 +130,42 @@
       "label": "Avoid repeating the elitism shown towards creator-journalists",
       "kind": "recommendation",
       "summary": "Avoid repeating the elitism shown towards creator-journalists."
+    },
+    {
+      "id": "creator-journalism-will-become-just-journalism/piece",
+      "label": "Creator journalism will become just journalism",
+      "kind": "piece",
+      "summary": "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. She hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks. Quote: \"Let's stop pretending creators are a different species of communicators.\""
+    },
+    {
+      "id": "person:joy-mayer",
+      "label": "Joy Mayer",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "now-we-will-all-build/piece",
+      "label": "Now we will all build",
+      "kind": "piece",
+      "summary": "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight. Quote: \"Coding agents are generally good at helping people think of potential edge cases\""
+    },
+    {
+      "id": "person:burt-herman",
+      "label": "Burt Herman",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "label": "Bet on the builders. Your future depends on it.",
+      "kind": "piece",
+      "summary": "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. He criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things. Quote: \"Innovation in journalism comes from understanding the jobs people face and optimizing for that.\""
+    },
+    {
+      "id": "person:ryan-restivo",
+      "label": "Ryan Restivo",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -297,6 +333,57 @@
       "from": "the-builder-journalist-is-the-new-creator-journalist/recommendation-5",
       "to": "the-builder-journalist-is-the-new-creator-journalist/claim",
       "rel": "answers"
+    },
+    {
+      "from": "creator-journalism-will-become-just-journalism/piece",
+      "to": "person:joy-mayer",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-builder-journalist-is-the-new-creator-journalist/piece",
+      "to": "creator-journalism-will-become-just-journalism/piece",
+      "rel": "supports",
+      "note": "Tordecilla warns against repeating the condescension shown to creators, echoing Mayer's call to stop dismissing them."
+    },
+    {
+      "from": "person:jaemark-tordecilla",
+      "to": "person:joy-mayer",
+      "rel": "supports",
+      "note": "Tordecilla warns against repeating the condescension shown to creators, echoing Mayer's call to stop dismissing them."
+    },
+    {
+      "from": "now-we-will-all-build/piece",
+      "to": "person:burt-herman",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-builder-journalist-is-the-new-creator-journalist/piece",
+      "to": "now-we-will-all-build/piece",
+      "rel": "extends",
+      "note": "Tordecilla extends Herman's builders to independent builder-journalists outside newsrooms."
+    },
+    {
+      "from": "person:jaemark-tordecilla",
+      "to": "person:burt-herman",
+      "rel": "extends",
+      "note": "Tordecilla extends Herman's builders to independent builder-journalists outside newsrooms."
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "to": "person:ryan-restivo",
+      "rel": "authored-by"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "to": "the-builder-journalist-is-the-new-creator-journalist/piece",
+      "rel": "supports",
+      "note": "Both ask organisations to back individual builders rather than hold them inside rigid structures."
+    },
+    {
+      "from": "person:ryan-restivo",
+      "to": "person:jaemark-tordecilla",
+      "rel": "supports",
+      "note": "Both ask organisations to back individual builders rather than hold them inside rigid structures."
     }
   ]
 }

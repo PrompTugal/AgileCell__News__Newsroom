@@ -3,7 +3,7 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#evidence-1> a pred:Evidence ;
-    rdfs:label "nearly nine of the last 12 years"@en ;
+    rdfs:label "almost nine of the last 12 years"@en ;
     pred:kind "evidence" ;
     pred:summary "Period of Trump's dominance of US politics. Source: author, unsourced."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#claim> .
@@ -35,9 +35,9 @@
     pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#claim-1> a pred:Claim ;
-    rdfs:label "Trump has dominated politics for nearly nine of the last 12 years and that era is…"@en ;
+    rdfs:label "Trump has dominated politics for almost nine of the last 12 years and that era is…"@en ;
     pred:kind "claim" ;
-    pred:summary "Trump has dominated politics for nearly nine of the last 12 years and that era is starting to close."@en ;
+    pred:summary "Trump has dominated politics for almost nine of the last 12 years and that era is starting to close."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#claim> .
 
 <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#claim-2> a pred:Claim ;

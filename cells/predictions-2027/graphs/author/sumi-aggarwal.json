@@ -94,6 +94,18 @@
       "label": "Ask loyal readers what they need rather than relying on platforms",
       "kind": "recommendation",
       "summary": "Ask loyal readers what they need rather than relying on platforms."
+    },
+    {
+      "id": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "label": "We can't keep trying to reach audiences where they are",
+      "kind": "piece",
+      "summary": "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come. Quote: \"And if we build it, the audience will come.\""
+    },
+    {
+      "id": "person:simon-allison",
+      "label": "Simon Allison",
+      "kind": "person",
+      "summary": "Author of the piece."
     }
   ],
   "edges": [
@@ -211,6 +223,23 @@
       "from": "dear-google-can-we-talk/recommendation-3",
       "to": "dear-google-can-we-talk/claim",
       "rel": "answers"
+    },
+    {
+      "from": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "to": "person:simon-allison",
+      "rel": "authored-by"
+    },
+    {
+      "from": "dear-google-can-we-talk/piece",
+      "to": "we-cant-keep-trying-to-reach-audiences-where-they-are/piece",
+      "rel": "supports",
+      "note": "Aggarwal's call to shift investment from Google to loyal, direct audiences matches Allison's case against chasing platforms."
+    },
+    {
+      "from": "person:sumi-aggarwal",
+      "to": "person:simon-allison",
+      "rel": "supports",
+      "note": "Aggarwal's call to shift investment from Google to loyal, direct audiences matches Allison's case against chasing platforms."
     }
   ]
 }
