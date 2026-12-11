@@ -1,0 +1,261 @@
+{
+ "about": "Exact text edits applied to the lead's drafts before packaging, so the site rules hold: no quotes (paraphrased), no repository paths, no banned words. _all edits apply wherever they match; per-article edits must match exactly once.",
+ "_all": [
+  [
+   "Quotes are as extracted.",
+   "We quote none of the pieces here; their words are paraphrased."
+  ],
+  [
+   "Our map, every claim linked to the original.",
+   "Our map; every piece we cite is listed under References."
+  ],
+  [
+   "Every claim is linked to the original.",
+   "Every piece we cite is listed under References."
+  ],
+  [
+   "Every claim is linked to the original",
+   "Every piece we cite is listed under References"
+  ]
+ ],
+ "hub": [
+  [
+   "Four are the ones the brief asked us to test; five came out of the records.",
+   "Four are the ones we set out to test; five came out of the records."
+  ],
+  [
+   "expects at least one major publisher to have built",
+   "expects one or more major publishers to have built"
+  ],
+  [
+   "The full list, with how to check each, is in `analysis/checkable.md`.",
+   "The full list, with how to check each, is in the vault."
+  ],
+  [
+   "Open it in the [vault browser (beta)]",
+   "Open it, as listed under References, in the [vault browser (beta)]"
+  ],
+  [
+   "This page uses only our own counts, from `analysis/` and `graphs/` on 11 December 2026:",
+   "This page uses only our own counts, from our analysis and graphs in the vault, on 11 December 2026:"
+  ],
+  [
+   "from the Nieman Lab collection page and the lead's extracts;",
+   "from the Nieman Lab collection page and our extracts of each piece;"
+  ],
+  [
+   ", from `analysis/themes.json`;",
+   ", from our theme analysis;"
+  ],
+  [
+   ", from `analysis/evidence.json`;",
+   ", from our evidence ratings;"
+  ],
+  [
+   ", from `analysis/relations.json`;",
+   ", from our relations analysis;"
+  ],
+  [
+   ", from `analysis/stakes.json`;",
+   ", from our stakes analysis;"
+  ],
+  [
+   ", from `analysis/checkable.json`;",
+   ", from our list of checkable predictions;"
+  ],
+  [
+   "14,451 triples in `graphs/all.ttl`.",
+   "14,451 triples in the combined RDF file."
+  ],
+  [
+   "Where our fact-check asks for page confirmation, the articles say \"as cited by\" and link the piece.",
+   "Where our fact-check asks for page confirmation, the articles credit a figure to the author who cited it and list the piece under References."
+  ]
+ ],
+ "our-view": [
+  [
+   "*This sits on top of [the hub](hub.md). It is an opinion",
+   "*This sits on top of our map of the 103 predictions. It is an opinion"
+  ],
+  [
+   "which is what Karolian's \"immaculate bit\" depends on",
+   "which is what Karolian's scarce first record depends on"
+  ],
+  [
+   "- The 13 near pieces and what each does and does not say: [our-view-notes.md](our-view-notes.md), from our 103 records in `corpus/corpus.json`.",
+   "- The 13 near pieces, and what each does and does not say, are in our notes in the vault, drawn from our 103 records."
+  ],
+  [
+   "- The gaps, checked against the extracts: `analysis/gaps.md`.",
+   "- The gaps, checked against the extracts, are in the vault."
+  ],
+  [
+   "- Every link above goes to the original prediction on Nieman Lab.",
+   "- Every piece named above is listed under References, with its link to Nieman Lab."
+  ]
+ ],
+ "ai-must-pay": [
+  [
+   "asks for more: \"The real crisis is the power asymmetry with AI companies.\" In Klein's",
+   "asks for more: for Klein, the real crisis is the imbalance of power between newsrooms and AI companies. In Klein's"
+  ],
+  [
+   "The first digital record of an event, the \"immaculate bit\", is the scarce input",
+   "The first digital record of an event is, in Karolian's argument, the scarce input"
+  ]
+ ],
+ "agents-as-readers": [
+  [
+   "says of the search-to-subscription funnel: \"To no one's surprise in media, that model has been dying fast.\" The larger",
+   "says the funnel from search to subscription is in rapid decline, as people in media expected. The larger"
+  ],
+  [
+   "by the end of 2027, at least one major publisher will have built",
+   "by the end of 2027, one or more major publishers will have built"
+  ],
+  [
+   "a market for AI-free \"artisanal\" news",
+   "a market for AI-free, handmade news"
+  ],
+  [
+   "Havens's channel prediction is in `analysis/checkable.md`, to score in December 2027.",
+   "Havens's channel prediction is on our list of checkable predictions in the vault, to score in December 2027."
+  ],
+  [
+   "- **\"Agent\" is the authors' word,** used in different senses",
+   "- **The word agent is the authors',** used in different senses"
+  ]
+ ],
+ "builders-and-open-models": [
+  [
+   "condescension shown to creators: \"We've always had builders inside the newsroom.\" [Ryan",
+   "condescension shown to creators, noting that newsrooms have always had builders inside them. [Ryan"
+  ],
+  [
+   "rigid structures and industry \"herding\".",
+   "rigid structures and the industry habit of moving as a herd."
+  ],
+  [
+   "Grut's answer: \"Running open models on hardware inside the newsroom is key to journalistic independence.\"",
+   "Grut's answer: run open models on hardware inside the newsroom, as a condition of journalistic independence."
+  ],
+  [
+   "urges archive \"estate plans\" made with librarians.",
+   "urges plans for the archive's future, like an estate plan, made with librarians."
+  ],
+  [
+   "Rinehart's and Kolawole's predictions are in `analysis/checkable.md`.",
+   "Rinehart's and Kolawole's predictions are on our list of checkable predictions in the vault."
+  ],
+  [
+   "- **Figures marked \"the author, unsourced\" are the authors' own,**",
+   "- **Figures marked as the author's, unsourced, are the authors' own,**"
+  ]
+ ],
+ "provenance-and-proof-of-human": [
+  [
+   "argues that as AI writing spreads, \"Audiences will want to know that there is an actual person behind the words.\" Because",
+   "argues that as AI writing spreads, audiences will want to know that a real person wrote what they read. Because"
+  ],
+  [
+   "had at least one misleading element",
+   "had one or more misleading elements"
+  ],
+  [
+   "are genuine: \"And if we build it, the audience will come.\"",
+   "are genuine, and expects the audience to come if that destination is built."
+  ],
+  [
+   "| at least two national surveys |",
+   "| two national surveys |"
+  ],
+  [
+   "getting news from social media at least sometimes |",
+   "getting news from social media sometimes or often |"
+  ]
+ ],
+ "sceptics-and-offline": [
+  [
+   "commoditise: \"Instead of chasing scale, smart publishers will prioritize deepening relationships with their communities and audiences.\" [David",
+   "commoditise, and expects smart publishers to put deeper relationships with their communities and audiences ahead of scale. [David"
+  ],
+  [
+   "though it is no single fix: \"Sometimes, all it takes is an experiment.\"",
+   "though it is no single fix, and that an experiment is sometimes all it takes."
+  ],
+  [
+   "grows formulaic: \"Physical media hasn't gone away.\"",
+   "grows formulaic, noting that physical media never went away."
+  ],
+  [
+   "Green's Congress prediction and Ryckman's in-person prediction are in `analysis/checkable.md`.",
+   "Green's Congress prediction and Ryckman's in-person prediction are on our list of checkable predictions in the vault."
+  ]
+ ],
+ "business-models": [
+  [
+   "Anglin's advice: \"Your newsroom's next funder could be your neighbor.\"",
+   "Anglin's advice: a newsroom's next funder may live next door."
+  ],
+  [
+   "what is happening locally: \"The closer to home, the tougher it is to find news and information.\"",
+   "what is happening locally; in Knobel's reading, news gets harder to find the closer it is to home."
+  ],
+  [
+   "argues \"While storytelling isn't scarce, closeness is.\"",
+   "argues that storytelling is not scarce, but closeness is."
+  ],
+  [
+   "are in `analysis/checkable.md`.",
+   "are on our list of checkable predictions in the vault."
+  ]
+ ],
+ "the-rest": [
+  [
+   "because it crosses partisan lines: \"The public cares deeply about corruption.\"",
+   "because it crosses partisan lines and the public cares deeply about it."
+  ],
+  [
+   "to grow: \"We have to shut up and listen.\"",
+   "to grow, and says journalists have to stop talking and listen."
+  ],
+  [
+   "apprenticeship pathway: \"We don't need to recreate the old ladder.\"",
+   "apprenticeship pathway rather than a copy of the old ladder."
+  ],
+  [
+   "will drop \"-gate\";",
+   "will drop the -gate suffix;"
+  ],
+  [
+   "Tofel's and Johns's predictions are in `analysis/checkable.md`.",
+   "Tofel's and Johns's predictions are on our list of checkable predictions in the vault."
+  ],
+  [
+   "- **\"The rest\" is our grouping,** not Nieman Lab's.",
+   "- **The rest is our grouping,** not Nieman Lab's."
+  ]
+ ],
+ "the-contradictions": [
+  [
+   "four the brief asked us to check, five that came out of the records",
+   "four we set out to check, five that came out of the records"
+  ],
+  [
+   "): \"It is not enough to merely meet audiences where they are.\"",
+   ") says that meeting audiences where they are is not enough."
+  ],
+  [
+   "should hold that power, \"Bias is allowed, but hiding it is not.\"",
+   "should hold that power, and a creator may have a bias as long as it is disclosed."
+  ],
+  [
+   "): \"Listening isn't an audio experience; listening is a state of mind.\"",
+   ") answers that listening is a state of mind rather than an audio experience."
+  ],
+  [
+   "from `analysis/contradictions.json` and `analysis/relations.json`, built from our records",
+   "from our contradictions and relations analysis, built from our records"
+  ]
+ ]
+}
