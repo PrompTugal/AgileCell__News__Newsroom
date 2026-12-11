@@ -1,0 +1,127 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#evidence-1> a pred:Evidence ;
+    rdfs:label "2021"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Report on the state of digital news preservation. Source: The State of Digital News Preservation 2021 (RJI), as cited by Dana Lacey."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim> .
+
+<https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#evidence-2> a pred:Evidence ;
+    rdfs:label "10 years"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Author's career as a journalist. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim> .
+
+<https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#piece> a pred:Piece ;
+    rdfs:label "Our journalism should outlive us"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/dana-lacey> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim>,
+        <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim-1>,
+        <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim-2>,
+        <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim-3>,
+        <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim-4>,
+        <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#recommendation-4>,
+        <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#recommendation-5> ;
+    pred:summary "Having seen much of her own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. She urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content. Quote: \"We should start having these conversations now.\""@en .
+
+<https://promptugal.news/id/pred/person/dana-lacey> a pred:Person ;
+    rdfs:label "Dana Lacey"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim-1> a pred:Claim ;
+    rdfs:label "Journalism disappears through CMS migrations, acquisitions, bankruptcies and careless…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalism disappears through CMS migrations, acquisitions, bankruptcies and careless staff departures."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim> .
+
+<https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim-2> a pred:Claim ;
+    rdfs:label "Librarians have long experience preserving digital content and metadata through format…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Librarians have long experience preserving digital content and metadata through format changes."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim> .
+
+<https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim-3> a pred:Claim ;
+    rdfs:label "A library technology ecosystem exists that publishers largely do not know about"@en ;
+    pred:kind "claim" ;
+    pred:summary "A library technology ecosystem exists that publishers largely do not know about."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim> .
+
+<https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim-4> a pred:Claim ;
+    rdfs:label "Flaming Hydra is building an open-source tool letting newsletter writers produce archives…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Flaming Hydra is building an open-source tool letting newsletter writers produce archives that libraries can buy and lend."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim> .
+
+<https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#org-atlantic> a pred:Organisation ;
+    rdfs:label "The Atlantic"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Author's employer; her library work began through her role there"@en .
+
+<https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#org-charleston-conference> a pred:Organisation ;
+    rdfs:label "Charleston Conference"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Where she encountered library technology publishers should know about"@en .
+
+<https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#org-flaming-hydra> a pred:Organisation ;
+    rdfs:label "Flaming Hydra"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Writers' cooperative building an open-source archiving tool for newsletters"@en .
+
+<https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Talk to librarians and learn from library preservation tools"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Talk to librarians and learn from library preservation tools."@en .
+
+<https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "When choosing a CMS, check what can be exported, including photos, captions and…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "When choosing a CMS, check what can be exported, including photos, captions and corrections."@en .
+
+<https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Keep copies of work outside the publishing platform and check they stay readable"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Keep copies of work outside the publishing platform and check they stay readable."@en .
+
+<https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Draw up archive 'estate plans' with libraries covering ownership, acquisition and…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Draw up archive 'estate plans' with libraries covering ownership, acquisition and shutdown."@en .
+
+<https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#recommendation-5> a pred:Recommendation ;
+    rdfs:label "Start these conversations now"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Start these conversations now."@en .
+
+<https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#prediction-1> a pred:Prediction ;
+    rdfs:label "Asking how journalism can outlive its publisher will become a routine question, not just…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Asking how journalism can outlive its publisher will become a routine question, not just a crisis one."@en .
+
+<https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#prediction-2> a pred:Prediction ;
+    rdfs:label "That question will shape tech stack choices, partnerships and long-term planning"@en ;
+    pred:kind "prediction" ;
+    pred:summary "That question will shape tech stack choices, partnerships and long-term planning."@en .
+
+<https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim> a pred:Claim ;
+    rdfs:label "Having seen much of her own reporting vanish through CMS migrations, acquisitions and…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#org-atlantic>,
+        <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#org-charleston-conference>,
+        <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#org-flaming-hydra> ;
+    pred:kind "claim" ;
+    pred:summary "Having seen much of her own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. She urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#prediction-2> .
+

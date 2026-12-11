@@ -1,0 +1,107 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#piece> a pred:Piece ;
+    rdfs:label "Creator collaborations will price out the majority of of news media"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/sophia-smith-galer> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim>,
+        <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim-1>,
+        <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim-2>,
+        <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim-3>,
+        <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim-4>,
+        <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#prediction-4>,
+        <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#recommendation-3> ;
+    pred:summary "Smith Galer argues that newsrooms which held back from working with creators missed the moment when top talent was affordable, as leading creators have since professionalised and scaled. In 2027 the majority of newsrooms will only afford small deals with smaller creators, while deeper partnerships like co-owned IP will be out of reach, and even smaller creators may decline if they can earn similar sums independently. Quote: \"Those working at the top of their game have professionalized and scaled.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/> .
+
+<https://promptugal.news/id/pred/person/sophia-smith-galer> a pred:Person ;
+    rdfs:label "Sophia Smith Galer"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim-1> a pred:Claim ;
+    rdfs:label "Top creators have professionalised and scaled, raising their price"@en ;
+    pred:kind "claim" ;
+    pred:summary "Top creators have professionalised and scaled, raising their price."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim> .
+
+<https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim-2> a pred:Claim ;
+    rdfs:label "Newsrooms missed the window when audience-grabbing talent was affordable"@en ;
+    pred:kind "claim" ;
+    pred:summary "Newsrooms missed the window when audience-grabbing talent was affordable."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim> .
+
+<https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim-3> a pred:Claim ;
+    rdfs:label "Professionalised creator work brings benefits such as cleaner output and lower burnout…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Professionalised creator work brings benefits such as cleaner output and lower burnout risk."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim> .
+
+<https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim-4> a pred:Claim ;
+    rdfs:label "Newsroom prestige is declining as a bargaining chip"@en ;
+    pred:kind "claim" ;
+    pred:summary "Newsroom prestige is declining as a bargaining chip."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim> .
+
+<https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#org-viralect> a pred:Organisation ;
+    rdfs:label "Viralect"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/viralect> ;
+    pred:kind "organisation" ;
+    pred:summary "Author's social media consultancy."@en .
+
+<https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Stop treating video and social as low-value, ephemeral content (implied)"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Stop treating video and social as low-value, ephemeral content (implied)."@en .
+
+<https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Budget realistically for production, distribution and IP co-ownership (implied)"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Budget realistically for production, distribution and IP co-ownership (implied)."@en .
+
+<https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Consider offering creators new kinds of services (implied)"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Consider offering creators new kinds of services (implied)."@en .
+
+<https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#prediction-1> a pred:Prediction ;
+    rdfs:label "Affordable newsroom deals such as presenter fees or one-off videos will only be possible…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Affordable newsroom deals such as presenter fees or one-off videos will only be possible with smaller-audience creators."@en .
+
+<https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#prediction-2> a pred:Prediction ;
+    rdfs:label "Co-owned IP, co-developed series and full production funding will be out of reach for…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Co-owned IP, co-developed series and full production funding will be out of reach for newsrooms that undervalue video and social."@en .
+
+<https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#prediction-3> a pred:Prediction ;
+    rdfs:label "Budgets newsrooms set aside for creator projects will fail to attract the talent or…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Budgets newsrooms set aside for creator projects will fail to attract the talent or results needed."@en .
+
+<https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#prediction-4> a pred:Prediction ;
+    rdfs:label "Smaller creators may reject newsroom offers if they can earn similar amounts while…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Smaller creators may reject newsroom offers if they can earn similar amounts while keeping their IP."@en .
+
+<https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim> a pred:Claim ;
+    rdfs:label "Smith Galer argues that newsrooms which held back from working with creators missed the…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#org-viralect> ;
+    pred:kind "claim" ;
+    pred:summary "Smith Galer argues that newsrooms which held back from working with creators missed the moment when top talent was affordable, as leading creators have since professionalised and scaled. In 2027 the majority of newsrooms will only afford small deals with smaller creators, while deeper partnerships like co-owned IP will be out of reach, and even smaller creators may decline if they can earn similar sums independently."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#prediction-4> .
+

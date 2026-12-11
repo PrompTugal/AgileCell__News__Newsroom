@@ -1,0 +1,226 @@
+{
+  "id": "ai-will-make-the-best-journalists-even-more-essential",
+  "kind": "prediction",
+  "title": "AI will make the best journalists even more essential",
+  "source_url": "https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "AI will make the best journalists even more essential",
+      "kind": "piece",
+      "summary": "Drawing on her dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public. Quote: \"LLMs are a means to an end.\""
+    },
+    {
+      "id": "person:phoebe-connelly",
+      "label": "Phoebe Connelly",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Drawing on her dissertation research with OSINT investigative journalists, Connelly…",
+      "kind": "claim",
+      "summary": "Drawing on her dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public."
+    },
+    {
+      "id": "claim-1",
+      "label": "OSINT journalists say tools are learned by applying them to real reporting problems, not…",
+      "kind": "claim",
+      "summary": "OSINT journalists say tools are learned by applying them to real reporting problems, not tutorials."
+    },
+    {
+      "id": "claim-2",
+      "label": "Leading journalists already use LLMs to find angles in datasets, automate web navigation…",
+      "kind": "claim",
+      "summary": "Leading journalists already use LLMs to find angles in datasets, automate web navigation and sketch visualisations."
+    },
+    {
+      "id": "claim-3",
+      "label": "Verification, context and second sourcing remain the reporter's job",
+      "kind": "claim",
+      "summary": "Verification, context and second sourcing remain the reporter's job."
+    },
+    {
+      "id": "claim-4",
+      "label": "Understanding LLMs helps journalists spot polished but shallow AI reasoning",
+      "kind": "claim",
+      "summary": "Understanding LLMs helps journalists spot polished but shallow AI reasoning."
+    },
+    {
+      "id": "claim-5",
+      "label": "Human value lies in surfacing non-public information such as hidden data, backstory and…",
+      "kind": "claim",
+      "summary": "Human value lies in surfacing non-public information such as hidden data, backstory and human knowledge."
+    },
+    {
+      "id": "org-bloomberg",
+      "label": "Bloomberg",
+      "kind": "organisation",
+      "summary": "Author's employer, where she leads AI strategy for content creation products"
+    },
+    {
+      "id": "prediction-1",
+      "label": "The the majority of forward-looking newsrooms will use AI across every part of the job…",
+      "kind": "prediction",
+      "summary": "The the majority of forward-looking newsrooms will use AI across every part of the job next year."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Top journalists will concentrate on information that is not publicly accessible",
+      "kind": "prediction",
+      "summary": "Top journalists will concentrate on information that is not publicly accessible."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Use AI tools hands-on in real reporting to learn them",
+      "kind": "recommendation",
+      "summary": "Use AI tools hands-on in real reporting to learn them."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Take care with sensitive material and sources when using AI",
+      "kind": "recommendation",
+      "summary": "Take care with sensitive material and sources when using AI."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Keep fact-checking, context-checking and second sourcing",
+      "kind": "recommendation",
+      "summary": "Keep fact-checking, context-checking and second sourcing."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Use knowledge of AI's capabilities to define what human reporting adds",
+      "kind": "recommendation",
+      "summary": "Use knowledge of AI's capabilities to define what human reporting adds."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:phoebe-connelly",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-bloomberg",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

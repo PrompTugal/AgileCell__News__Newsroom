@@ -1,0 +1,85 @@
+{
+  "slug": "no-more-gates",
+  "url": "https://www.niemanlab.org/2026/12/no-more-gates/",
+  "author": {
+    "name": "Bill Adair",
+    "id": "bill-adair",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Bill Adair is the Knight Professor of the Practice of Journalism and Public Policy at Duke University."
+  },
+  "headline": "No more \"-gates\"",
+  "thesis": "Adair argues that attaching '-gate' to scandals, a habit dating from Watergate, is a lazy cliché that has spread to hundreds of unrelated controversies despite years of criticism. He playfully predicts that in 2027 headline writers and pundits will finally recognise it as lame and stop using it.",
+  "claims": [
+    "The '-gate' suffix began with Watergate and has spread widely.",
+    "It functions as a libfix, a fragment turned productive suffix.",
+    "It is a cliché rather than a creative choice.",
+    "Critics, including a 2012 Chicago Tribune column, have long complained about it."
+  ],
+  "numbers": [
+    {
+      "value": "350",
+      "measures": "entries in Wikipedia's list of -gate scandals and controversies",
+      "source": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_-gate_scandals_and_controversies",
+      "as_cited_by": "Bill Adair"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Chicago Tribune",
+      "kind": "organisation",
+      "said": "Writer Rob Manker criticised the suffix in 2012."
+    },
+    {
+      "name": "Society for the Promotion of Good Grammar",
+      "kind": "organisation",
+      "said": "Founder Martha Brockenbrough questioned Watergate's many imitators."
+    },
+    {
+      "name": "The Onion",
+      "kind": "organisation",
+      "said": "Satirised the trend."
+    },
+    {
+      "name": "Wikipedia",
+      "kind": "organisation",
+      "said": "Hosts the list of -gate entries."
+    },
+    {
+      "name": "The Atlantic",
+      "kind": "organisation",
+      "said": "Editor Jeffrey Goldberg was in the Signal chat behind 'Signalgate'."
+    },
+    {
+      "name": "Duke University",
+      "kind": "organisation",
+      "said": "Author's affiliation."
+    }
+  ],
+  "quote": "The practice is tiring but understandable.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Stop using the '-gate' suffix and describe controversies more creatively (implied)."
+  ],
+  "predictions": [
+    {
+      "text": "In 2027 headline writers and pundits will realise '-gate' is lame and stop using it.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "other"
+  ],
+  "themes": [
+    "the-rest"
+  ],
+  "evidence_strength": "opinion",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/no-more-gates.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

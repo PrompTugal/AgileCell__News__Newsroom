@@ -1,0 +1,259 @@
+{
+  "id": "kirsten-eddy",
+  "kind": "author",
+  "title": "Kirsten Eddy: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "journalisms-class-divides-will-become-harder-to-ignore/piece",
+      "label": "Journalism’s class divides will become harder to ignore",
+      "kind": "piece",
+      "summary": "Eddy argues that income and education shape who uses news, which sources they use and how, and that newsrooms face tension between serving the affluent audiences who pay and reaching the wider public. The divide is not simply engaged rich versus disengaged poor; local news use complicates that, and different groups have different needs and resources. Quote: \"The challenge is not to simply persuade more people to follow the news.\""
+    },
+    {
+      "id": "person:kirsten-eddy",
+      "label": "Kirsten Eddy",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "journalisms-class-divides-will-become-harder-to-ignore/claim",
+      "label": "Eddy argues that income and education shape who uses news, which sources they use and…",
+      "kind": "claim",
+      "summary": "Eddy argues that income and education shape who uses news, which sources they use and how, and that newsrooms face tension between serving the affluent audiences who pay and reaching the wider public. The divide is not simply engaged rich versus disengaged poor; local news use complicates that, and different groups have different needs and resources."
+    },
+    {
+      "id": "journalisms-class-divides-will-become-harder-to-ignore/claim-1",
+      "label": "Economic and educational differences shape news habits and sources",
+      "kind": "claim",
+      "summary": "Economic and educational differences shape news habits and sources."
+    },
+    {
+      "id": "journalisms-class-divides-will-become-harder-to-ignore/claim-2",
+      "label": "Several major outlets draw disproportionately college-educated audiences",
+      "kind": "claim",
+      "summary": "Several major outlets draw disproportionately college-educated audiences."
+    },
+    {
+      "id": "journalisms-class-divides-will-become-harder-to-ignore/claim-3",
+      "label": "Lower-income people do not simply tune out; local news patterns complicate the picture",
+      "kind": "claim",
+      "summary": "Lower-income people do not simply tune out; local news patterns complicate the picture."
+    },
+    {
+      "id": "journalisms-class-divides-will-become-harder-to-ignore/claim-4",
+      "label": "Financial pressure can push journalism towards reinforcing inequality rather than…",
+      "kind": "claim",
+      "summary": "Financial pressure can push journalism towards reinforcing inequality rather than broadening understanding."
+    },
+    {
+      "id": "journalisms-class-divides-will-become-harder-to-ignore/org-pew-research-center",
+      "label": "Pew Research Center",
+      "kind": "organisation",
+      "summary": "Author's employer; research on demographics and news habits"
+    },
+    {
+      "id": "journalisms-class-divides-will-become-harder-to-ignore/org-atlantic",
+      "label": "The Atlantic",
+      "kind": "organisation",
+      "summary": "Audience disproportionately college-educated"
+    },
+    {
+      "id": "journalisms-class-divides-will-become-harder-to-ignore/org-axios-npr-and-the-new-york-times",
+      "label": "Axios, NPR and The New York Times",
+      "kind": "organisation",
+      "summary": "Also attract disproportionately college-educated audiences"
+    },
+    {
+      "id": "journalisms-class-divides-will-become-harder-to-ignore/org-columbia-university-press",
+      "label": "Columbia University Press",
+      "kind": "organisation",
+      "summary": "Publisher of 'News for the Rich, White, and Blue', cited on journalism reinforcing inequality"
+    },
+    {
+      "id": "journalisms-class-divides-will-become-harder-to-ignore/prediction-1",
+      "label": "In 2027 class divides in news will become harder to ignore",
+      "kind": "prediction",
+      "summary": "In 2027 class divides in news will become harder to ignore."
+    },
+    {
+      "id": "journalisms-class-divides-will-become-harder-to-ignore/prediction-2",
+      "label": "Scrutiny will grow, inside and outside the industry, over whose information needs…",
+      "kind": "prediction",
+      "summary": "Scrutiny will grow, inside and outside the industry, over whose information needs journalism serves."
+    },
+    {
+      "id": "journalisms-class-divides-will-become-harder-to-ignore/evidence-1",
+      "label": "62%",
+      "kind": "evidence",
+      "summary": "Share of regular The Atlantic news consumers with at least a bachelor's degree. Source: Pew Research Center 2025 study of 30 major news sources, as cited by Kirsten Eddy."
+    },
+    {
+      "id": "journalisms-class-divides-will-become-harder-to-ignore/evidence-2",
+      "label": "36%",
+      "kind": "evidence",
+      "summary": "Share of all US adults with at least a bachelor's degree. Source: Pew Research Center 2025 study of 30 major news sources, as cited by Kirsten Eddy."
+    },
+    {
+      "id": "journalisms-class-divides-will-become-harder-to-ignore/recommendation-1",
+      "label": "Make news useful and accessible across income and education groups",
+      "kind": "recommendation",
+      "summary": "Make news useful and accessible across income and education groups."
+    },
+    {
+      "id": "journalisms-class-divides-will-become-harder-to-ignore/recommendation-2",
+      "label": "Stop assuming everyone needs, wants or can afford the same relationship with news",
+      "kind": "recommendation",
+      "summary": "Stop assuming everyone needs, wants or can afford the same relationship with news."
+    },
+    {
+      "id": "journalisms-class-divides-will-become-harder-to-ignore/recommendation-3",
+      "label": "Account for time constraints, perceived relevance, access and personal responsibilities",
+      "kind": "recommendation",
+      "summary": "Account for time constraints, perceived relevance, access and personal responsibilities."
+    }
+  ],
+  "edges": [
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/piece",
+      "to": "person:kirsten-eddy",
+      "rel": "authored-by"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/piece",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/claim",
+      "rel": "states"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/piece",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/claim-1",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/piece",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/claim-2",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/piece",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/claim-3",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/piece",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/claim-4",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/claim",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/org-pew-research-center",
+      "rel": "cites"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/claim",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/org-atlantic",
+      "rel": "cites"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/claim",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/org-axios-npr-and-the-new-york-times",
+      "rel": "cites"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/claim",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/org-columbia-university-press",
+      "rel": "cites"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/piece",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/claim",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/piece",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/claim",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/evidence-1",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/evidence-1",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/org-pew-research-center",
+      "rel": "cites"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/evidence-2",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/evidence-2",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/org-pew-research-center",
+      "rel": "cites"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/piece",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/recommendation-1",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/piece",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/recommendation-2",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/piece",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "journalisms-class-divides-will-become-harder-to-ignore/recommendation-3",
+      "to": "journalisms-class-divides-will-become-harder-to-ignore/claim",
+      "rel": "answers"
+    }
+  ]
+}

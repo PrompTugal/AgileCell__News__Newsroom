@@ -1,11 +1,96 @@
 {
   "source": "https://www.niemanlab.org/collection/predictions-2027/",
-  "built_at": "2026-12-11T19:41:08Z",
-  "count": 84,
+  "built_at": "2026-12-11T19:47:49Z",
+  "count": 103,
   "status_counts": {
-    "extracted": 84
+    "extracted": 103
   },
   "records": [
+    {
+      "slug": "no-more-gates",
+      "url": "https://www.niemanlab.org/2026/12/no-more-gates/",
+      "author": {
+        "name": "Bill Adair",
+        "id": "bill-adair",
+        "role": null,
+        "organisation": null,
+        "role_as_stated": "Bill Adair is the Knight Professor of the Practice of Journalism and Public Policy at Duke University."
+      },
+      "headline": "No more \"-gates\"",
+      "thesis": "Adair argues that attaching '-gate' to scandals, a habit dating from Watergate, is a lazy cliché that has spread to hundreds of unrelated controversies despite years of criticism. He playfully predicts that in 2027 headline writers and pundits will finally recognise it as lame and stop using it.",
+      "claims": [
+        "The '-gate' suffix began with Watergate and has spread widely.",
+        "It functions as a libfix, a fragment turned productive suffix.",
+        "It is a cliché rather than a creative choice.",
+        "Critics, including a 2012 Chicago Tribune column, have long complained about it."
+      ],
+      "numbers": [
+        {
+          "value": "350",
+          "measures": "entries in Wikipedia's list of -gate scandals and controversies",
+          "source": "Wikipedia",
+          "source_url": "https://en.wikipedia.org/wiki/List_of_-gate_scandals_and_controversies",
+          "as_cited_by": "Bill Adair"
+        }
+      ],
+      "entities": [
+        {
+          "name": "Chicago Tribune",
+          "kind": "organisation",
+          "said": "Writer Rob Manker criticised the suffix in 2012."
+        },
+        {
+          "name": "Society for the Promotion of Good Grammar",
+          "kind": "organisation",
+          "said": "Founder Martha Brockenbrough questioned Watergate's many imitators."
+        },
+        {
+          "name": "The Onion",
+          "kind": "organisation",
+          "said": "Satirised the trend."
+        },
+        {
+          "name": "Wikipedia",
+          "kind": "organisation",
+          "said": "Hosts the list of -gate entries."
+        },
+        {
+          "name": "The Atlantic",
+          "kind": "organisation",
+          "said": "Editor Jeffrey Goldberg was in the Signal chat behind 'Signalgate'."
+        },
+        {
+          "name": "Duke University",
+          "kind": "organisation",
+          "said": "Author's affiliation."
+        }
+      ],
+      "quote": "The practice is tiring but understandable.",
+      "quote_status": "as-extracted",
+      "recommendations": [
+        "Stop using the '-gate' suffix and describe controversies more creatively (implied)."
+      ],
+      "predictions": [
+        {
+          "text": "In 2027 headline writers and pundits will realise '-gate' is lame and stop using it.",
+          "checkable": false
+        }
+      ],
+      "tags": [
+        "other"
+      ],
+      "themes": [
+        "the-rest"
+      ],
+      "evidence_strength": "opinion",
+      "verification": {
+        "status": "extracted",
+        "read_at": "2026-12-11",
+        "checked_at": null,
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/no-more-gates.json",
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+      }
+    },
     {
       "slug": "make-another-bet-on-visual-journalism",
       "url": "https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/",
@@ -84,7 +169,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/make-another-bet-on-visual-journalism.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/make-another-bet-on-visual-journalism.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -158,7 +243,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/dear-google-can-we-talk.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/dear-google-can-we-talk.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -230,7 +315,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/we-cant-keep-trying-to-reach-audiences-where-they-are.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/we-cant-keep-trying-to-reach-audiences-where-they-are.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -348,7 +433,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/civic-media-becomes-a-field-of-its-own.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/civic-media-becomes-a-field-of-its-own.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -448,7 +533,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/local-news-funding-goes-local.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/local-news-funding-goes-local.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -556,7 +641,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/creators-will-write-their-own-rules.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/creators-will-write-their-own-rules.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -669,7 +754,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/a-year-of-scrappy-innovations-and-experiments.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/a-year-of-scrappy-innovations-and-experiments.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -729,7 +814,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -851,7 +936,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -982,7 +1067,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/cooperation-is-the-new-competition.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/cooperation-is-the-new-competition.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -1062,7 +1147,94 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/journalism-exits-the-safe-zone.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/journalism-exits-the-safe-zone.json",
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+      }
+    },
+    {
+      "slug": "lets-stop-waiting-for-good-journalism-to-save-journalism",
+      "url": "https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/",
+      "author": {
+        "name": "P. Kim Bui",
+        "id": "p-kim-bui",
+        "role": null,
+        "organisation": null,
+        "role_as_stated": "a news product and strategy consultant and a former John S. Knight Journalism Fellow at Stanford"
+      },
+      "headline": "Let’s stop waiting for good journalism to save journalism",
+      "thesis": "Bui argues that quality reporting alone will not keep small and solo newsrooms alive; what they lack is operational infrastructure such as payroll, bookkeeping, fundraising, succession planning and staff benefits. She calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants.",
+      "claims": [
+        "Small and solo newsrooms serving neglected communities rarely have time for big investigations and must focus on keeping going.",
+        "Founders are skilled storytellers but often lack business operations experience, and a single founder's illness can halt an outlet.",
+        "Philanthropy largely funds scale, revenue experiments, training and journalism itself, not the operational backbone.",
+        "Project-based grants can leave newsrooms weaker once the money stops."
+      ],
+      "numbers": [
+        {
+          "value": "not stated in text",
+          "measures": "Decline in press freedom",
+          "source": "Reporters Without Borders 2026 World Press Freedom Index",
+          "source_url": "https://rsf.org/en/2026-rsf-index-press-freedom-25-year-low",
+          "as_cited_by": "P. Kim Bui"
+        }
+      ],
+      "entities": [
+        {
+          "name": "Reporters Without Borders (RSF)",
+          "kind": "organisation",
+          "said": "Index linked as evidence of declining press freedom"
+        },
+        {
+          "name": "Poynter",
+          "kind": "organisation",
+          "said": "Linked on the relentless pace of independent local newsrooms"
+        },
+        {
+          "name": "Tiny News Collective",
+          "kind": "organisation",
+          "said": "Example of deeper support; disclosed as a client of the author"
+        },
+        {
+          "name": "Listening Post Collective",
+          "kind": "organisation",
+          "said": "Example of deeper support; disclosed as a client of the author"
+        },
+        {
+          "name": "Lenfest Institute",
+          "kind": "organisation",
+          "said": "Cited as having done some of this support work"
+        }
+      ],
+      "quote": "Good journalism isn’t going to save journalism.",
+      "quote_status": "as-extracted",
+      "recommendations": [
+        "Funders should pay for durable operational infrastructure, beyond general operating grants.",
+        "Newsrooms should pool resources to share back-office help.",
+        "Create an editors corps able to step in when needed.",
+        "Offer fractional operations and financial support.",
+        "Do not treat training pipelines or single-topic reporting projects as a substitute for infrastructure."
+      ],
+      "predictions": [
+        {
+          "text": "Hopes for growth in shared infrastructure such as editor corps and fractional operations and finance support, rather than continued failure of small ventures.",
+          "checkable": false
+        }
+      ],
+      "tags": [
+        "funding-business-model",
+        "local-news",
+        "builders"
+      ],
+      "themes": [
+        "builders-and-open-models",
+        "business-models"
+      ],
+      "evidence_strength": "opinion",
+      "verification": {
+        "status": "extracted",
+        "read_at": "2026-12-11",
+        "checked_at": null,
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/lets-stop-waiting-for-good-journalism-to-save-journalism.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -1159,7 +1331,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/something-wild-needs-to-happen.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/something-wild-needs-to-happen.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -1222,7 +1394,91 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/news-orgs-will-think-about-how-to-not-get-bricked.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/news-orgs-will-think-about-how-to-not-get-bricked.json",
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+      }
+    },
+    {
+      "slug": "influencers-are-not-one-thing",
+      "url": "https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/",
+      "author": {
+        "name": "Angèle Christin",
+        "id": "angele-christin",
+        "role": null,
+        "organisation": null,
+        "role_as_stated": "an associate professor in the Department of Communication at Stanford University"
+      },
+      "headline": "Influencers are not one thing",
+      "thesis": "Christin argues that 'influencer' lumps together very different careers, and that a creator's revenue model shapes what they publish. From seven years of research she identifies hucksters (sponsorship), entertainers (platform ad shares) and gurus (direct audience payments), each with distinct content incentives that AI is amplifying.",
+      "claims": [
+        "Sponsorship-funded 'hucksters' are pushed by brand safety towards bland, consumerist, apolitical content.",
+        "Ad-share-funded 'entertainers' chase views and watch time, favouring extreme and shocking material.",
+        "Audience-funded 'gurus' depend on loyalty, which can encourage polarising us-versus-them content and feuds.",
+        "These incentives explain the mix of bland and inflammatory content in feeds, and AI intensifies them.",
+        "The 'influencer' label is condescending and gendered, and many creators are hybrids."
+      ],
+      "numbers": [
+        {
+          "value": "50 million to 200 million",
+          "measures": "People worldwide who identify as influencers or content creators",
+          "source": "author, unsourced",
+          "source_url": null
+        },
+        {
+          "value": "seven years",
+          "measures": "Length of the author's research",
+          "source": "author",
+          "source_url": null
+        },
+        {
+          "value": "hundreds",
+          "measures": "Creators interviewed for the research",
+          "source": "author",
+          "source_url": null
+        }
+      ],
+      "entities": [
+        {
+          "name": "Stanford University",
+          "kind": "organisation",
+          "said": "Author's employer"
+        },
+        {
+          "name": "University of Chicago Press",
+          "kind": "organisation",
+          "said": "Publisher of her book 'Gurus, Hucksters, Entertainers'"
+        }
+      ],
+      "quote": "In 2027, we need to change how we talk about social media influencers.",
+      "quote_status": "as-extracted",
+      "recommendations": [
+        "Analyse creators by revenue model rather than as one group.",
+        "Press for financial transparency from creators, platforms and brands."
+      ],
+      "predictions": [
+        {
+          "text": "In 2027 attention will need to shift to how social media producers make money.",
+          "checkable": false
+        },
+        {
+          "text": "AI will amplify the content patterns of each career path.",
+          "checkable": false
+        }
+      ],
+      "tags": [
+        "creators",
+        "platforms",
+        "funding-business-model"
+      ],
+      "themes": [
+        "business-models"
+      ],
+      "evidence_strength": "mixed",
+      "verification": {
+        "status": "extracted",
+        "read_at": "2026-12-11",
+        "checked_at": null,
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/influencers-are-not-one-thing.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -1309,7 +1565,68 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/the-year-ai-upends-the-natural-order.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-year-ai-upends-the-natural-order.json",
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+      }
+    },
+    {
+      "slug": "ai-will-make-the-best-journalists-even-more-essential",
+      "url": "https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/",
+      "author": {
+        "name": "Phoebe Connelly",
+        "id": "phoebe-connelly",
+        "role": null,
+        "organisation": null,
+        "role_as_stated": "leads AI strategy for content creation products at Bloomberg"
+      },
+      "headline": "AI will make the best journalists even more essential",
+      "thesis": "Drawing on her dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public.",
+      "claims": [
+        "OSINT journalists say tools are learned by applying them to real reporting problems, not tutorials.",
+        "Leading journalists already use LLMs to find angles in datasets, automate web navigation and sketch visualisations.",
+        "Verification, context and second sourcing remain the reporter's job.",
+        "Understanding LLMs helps journalists spot polished but shallow AI reasoning.",
+        "Human value lies in surfacing non-public information such as hidden data, backstory and human knowledge."
+      ],
+      "numbers": [],
+      "entities": [
+        {
+          "name": "Bloomberg",
+          "kind": "organisation",
+          "said": "Author's employer, where she leads AI strategy for content creation products"
+        }
+      ],
+      "quote": "LLMs are a means to an end.",
+      "quote_status": "as-extracted",
+      "recommendations": [
+        "Use AI tools hands-on in real reporting to learn them.",
+        "Take care with sensitive material and sources when using AI.",
+        "Keep fact-checking, context-checking and second sourcing.",
+        "Use knowledge of AI's capabilities to define what human reporting adds."
+      ],
+      "predictions": [
+        {
+          "text": "The the majority of forward-looking newsrooms will use AI across every part of the job next year.",
+          "checkable": false
+        },
+        {
+          "text": "Top journalists will concentrate on information that is not publicly accessible.",
+          "checkable": false
+        }
+      ],
+      "tags": [
+        "ai-in-newsroom",
+        "education-talent"
+      ],
+      "themes": [
+        "the-rest"
+      ],
+      "evidence_strength": "anecdote",
+      "verification": {
+        "status": "extracted",
+        "read_at": "2026-12-11",
+        "checked_at": null,
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/ai-will-make-the-best-journalists-even-more-essential.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -1397,7 +1714,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/local-news-funding-builds-learning-in.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/local-news-funding-builds-learning-in.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -1503,7 +1820,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/the-podcast-industry-stops-arguing-with-the-future.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-podcast-industry-stops-arguing-with-the-future.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -1581,7 +1898,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/corruption-reporting-roars-back-into-style.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/corruption-reporting-roars-back-into-style.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -1694,7 +2011,98 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/audience-development-starts-to-get-interesting.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/audience-development-starts-to-get-interesting.json",
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+      }
+    },
+    {
+      "slug": "journalisms-class-divides-will-become-harder-to-ignore",
+      "url": "https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/",
+      "author": {
+        "name": "Kirsten Eddy",
+        "id": "kirsten-eddy",
+        "role": null,
+        "organisation": null,
+        "role_as_stated": "a senior researcher in news and information at Pew Research Center"
+      },
+      "headline": "Journalism’s class divides will become harder to ignore",
+      "thesis": "Eddy argues that income and education shape who uses news, which sources they use and how, and that newsrooms face tension between serving the affluent audiences who pay and reaching the wider public. The divide is not simply engaged rich versus disengaged poor; local news use complicates that, and different groups have different needs and resources.",
+      "claims": [
+        "Economic and educational differences shape news habits and sources.",
+        "Several major outlets draw disproportionately college-educated audiences.",
+        "Lower-income people do not simply tune out; local news patterns complicate the picture.",
+        "Financial pressure can push journalism towards reinforcing inequality rather than broadening understanding."
+      ],
+      "numbers": [
+        {
+          "value": "62%",
+          "measures": "Share of regular The Atlantic news consumers with at least a bachelor's degree",
+          "source": "Pew Research Center 2025 study of 30 major news sources",
+          "source_url": "https://www.pewresearch.org/short-reads/2025/08/18/how-the-audiences-of-30-major-news-sources-differ-in-their-levels-of-education/",
+          "as_cited_by": "Kirsten Eddy"
+        },
+        {
+          "value": "36%",
+          "measures": "Share of all US adults with at least a bachelor's degree",
+          "source": "Pew Research Center 2025 study of 30 major news sources",
+          "source_url": "https://www.pewresearch.org/short-reads/2025/08/18/how-the-audiences-of-30-major-news-sources-differ-in-their-levels-of-education/",
+          "as_cited_by": "Kirsten Eddy"
+        }
+      ],
+      "entities": [
+        {
+          "name": "Pew Research Center",
+          "kind": "organisation",
+          "said": "Author's employer; research on demographics and news habits"
+        },
+        {
+          "name": "The Atlantic",
+          "kind": "organisation",
+          "said": "Audience disproportionately college-educated"
+        },
+        {
+          "name": "Axios, NPR and The New York Times",
+          "kind": "organisation",
+          "said": "Also attract disproportionately college-educated audiences"
+        },
+        {
+          "name": "Columbia University Press",
+          "kind": "organisation",
+          "said": "Publisher of 'News for the Rich, White, and Blue', cited on journalism reinforcing inequality"
+        }
+      ],
+      "quote": "The challenge is not to simply persuade more people to follow the news.",
+      "quote_status": "as-extracted",
+      "recommendations": [
+        "Make news useful and accessible across income and education groups.",
+        "Stop assuming everyone needs, wants or can afford the same relationship with news.",
+        "Account for time constraints, perceived relevance, access and personal responsibilities."
+      ],
+      "predictions": [
+        {
+          "text": "In 2027 class divides in news will become harder to ignore.",
+          "checkable": false
+        },
+        {
+          "text": "Scrutiny will grow, inside and outside the industry, over whose information needs journalism serves.",
+          "checkable": false
+        }
+      ],
+      "tags": [
+        "audience",
+        "local-news",
+        "funding-business-model",
+        "subscriptions"
+      ],
+      "themes": [
+        "business-models"
+      ],
+      "evidence_strength": "data",
+      "verification": {
+        "status": "extracted",
+        "read_at": "2026-12-11",
+        "checked_at": null,
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/journalisms-class-divides-will-become-harder-to-ignore.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -1759,7 +2167,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/let-journalism-play-were-allowed-to-enjoy-this.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/let-journalism-play-were-allowed-to-enjoy-this.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -1858,7 +2266,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/media-companies-move-past-storytelling-to-the-next-level-closeness.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/media-companies-move-past-storytelling-to-the-next-level-closeness.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -1969,7 +2377,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -2044,7 +2452,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/the-backlash-against-ai-slop-is-just-getting-started.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-backlash-against-ai-slop-is-just-getting-started.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -2169,7 +2577,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/journalism-escapes-the-ai-subsidy-trap.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/journalism-escapes-the-ai-subsidy-trap.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -2251,7 +2659,99 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/subscriptions-in-a-world-of-agents.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/subscriptions-in-a-world-of-agents.json",
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+      }
+    },
+    {
+      "slug": "mistrust-of-national-outlets-will-grow",
+      "url": "https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/",
+      "author": {
+        "name": "Celeste Headlee",
+        "id": "celeste-headlee",
+        "role": null,
+        "organisation": null,
+        "role_as_stated": "Celeste Headlee is an assistant professor at Morgan State University’s School of Global Journalism and Communication."
+      },
+      "headline": "Mistrust of national outlets will grow",
+      "thesis": "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. She predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive.",
+      "claims": [
+        "Colleagues were indifferent to a nationwide FAA ground stop, showing a raised threshold for crisis news.",
+        "Americans trust local news more than national sources, though that trust has slipped somewhat.",
+        "Billionaire ownership of national outlets is damaging their trust as views of the very wealthy sour.",
+        "Corporate ownership increasingly signals untrustworthiness.",
+        "Small hyper-local newsrooms such as The 51st show a viable model."
+      ],
+      "numbers": [],
+      "entities": [
+        {
+          "name": "FAA",
+          "kind": "organisation",
+          "said": "Grounded flights nationwide after a systems outage that drew little attention."
+        },
+        {
+          "name": "The 51st",
+          "kind": "organisation",
+          "said": "Hyper-local DC newsroom cited as a model."
+        },
+        {
+          "name": "Tiny News Collective",
+          "kind": "organisation",
+          "said": "Supports small newsrooms."
+        },
+        {
+          "name": "CNN",
+          "kind": "organisation",
+          "said": "Older audiences may keep watching but Gen Z will not."
+        },
+        {
+          "name": "Morgan State University",
+          "kind": "organisation",
+          "said": "Author's employer."
+        }
+      ],
+      "quote": "Older people may continue to watch CNN, but Gen Z will not.",
+      "quote_status": "as-extracted",
+      "recommendations": [
+        "Build small, hyper-local teams whose journalists use social media naturally (implied)."
+      ],
+      "predictions": [
+        {
+          "text": "Crisis coverage will thin, with major stories leaving front pages faster.",
+          "checkable": false
+        },
+        {
+          "text": "The gap between local and national outlets will widen sharply.",
+          "checkable": false
+        },
+        {
+          "text": "Mistrust of national outlets will grow.",
+          "checkable": false
+        },
+        {
+          "text": "Gen Z will largely skip national outlets such as CNN.",
+          "checkable": false
+        },
+        {
+          "text": "Local outlets posting natively on social platforms will be well positioned to survive.",
+          "checkable": false
+        }
+      ],
+      "tags": [
+        "local-news",
+        "provenance-trust",
+        "audience",
+        "platforms"
+      ],
+      "themes": [
+        "provenance-and-proof-of-human"
+      ],
+      "evidence_strength": "opinion",
+      "verification": {
+        "status": "extracted",
+        "read_at": "2026-12-11",
+        "checked_at": null,
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/mistrust-of-national-outlets-will-grow.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -2345,7 +2845,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/now-we-will-all-build.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/now-we-will-all-build.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -2440,7 +2940,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/independence-needs-a-new-definition.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/independence-needs-a-new-definition.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -2530,7 +3030,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/establishment-media-will-court-the-right.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/establishment-media-will-court-the-right.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -2602,7 +3102,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/local-news-learns-to-finish-the-job.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/local-news-learns-to-finish-the-job.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -2689,7 +3189,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/young-reporters-will-find-their-sources-outside-the-journalism-bubble.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/young-reporters-will-find-their-sources-outside-the-journalism-bubble.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -2791,7 +3291,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/the-future-of-news-is-funnier.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-future-of-news-is-funnier.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -2863,7 +3363,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/journalists-will-have-to-prove-theyre-human.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/journalists-will-have-to-prove-theyre-human.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -2933,7 +3433,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/own-the-immaculate-bit.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/own-the-immaculate-bit.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -3047,7 +3547,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/publishers-build-a-creator-army-to-defend-their-subs-business.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/publishers-build-a-creator-army-to-defend-their-subs-business.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -3156,7 +3656,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/everyone-will-try-to-credential-news-creators-in-2027-nobody-should.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/everyone-will-try-to-credential-news-creators-in-2027-nobody-should.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -3278,7 +3778,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/humans-will-wrest-editorial-power-from-platforms.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/humans-will-wrest-editorial-power-from-platforms.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -3386,7 +3886,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/another-ai-future-is-possible.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/another-ai-future-is-possible.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -3512,7 +4012,140 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/were-going-to-tackle-the-proximity-paradox.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/were-going-to-tackle-the-proximity-paradox.json",
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+      }
+    },
+    {
+      "slug": "publishers-unbundle-their-newsletters",
+      "url": "https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/",
+      "author": {
+        "name": "Lior Kodner",
+        "id": "lior-kodner",
+        "role": null,
+        "organisation": null,
+        "role_as_stated": "Lior Kodner is CEO of Haaretz Digital."
+      },
+      "headline": "Publishers unbundle their newsletters",
+      "thesis": "Kodner argues that unbundling, selling smaller products separately, is a proven revenue route, citing the New York Times' non-news subscriptions and Substack. He predicts established publishers will sell standalone, lower-priced newsletters in 2027 as a cheap way to build paid relationships with readers not ready for full subscriptions, using Haaretz's early results as evidence.",
+      "claims": [
+        "The New York Times has unbundled for about a decade and has millions paying for non-news products.",
+        "Substack's growth shows demand for individually sold writing.",
+        "Email is a strong way to find and talk to audience segments.",
+        "Publishers can charge for newsletters in-house without external platforms.",
+        "Established journalists and editors give publishers an edge over individual creators.",
+        "Haaretz's first paid newsletter gained over 1,200 subscribers in two months."
+      ],
+      "numbers": [
+        {
+          "value": "3.5 million",
+          "measures": "people paying for New York Times non-news products",
+          "source": "author, unsourced",
+          "source_url": null
+        },
+        {
+          "value": "5 million",
+          "measures": "paying Substack subscribers as of March 2025",
+          "source": "author, unsourced",
+          "source_url": null
+        },
+        {
+          "value": "more than 100K",
+          "measures": "paying Haaretz subscribers across its three sites",
+          "source": "author, unsourced",
+          "source_url": null
+        },
+        {
+          "value": "$10 per month",
+          "measures": "market-standard price for a paid newsletter",
+          "source": "beehiiv, The State of Paid Newsletters 2026",
+          "source_url": "https://www.beehiiv.com/blog/the-state-of-paid-newsletters-2026",
+          "as_cited_by": "Lior Kodner"
+        },
+        {
+          "value": "more than 1,200",
+          "measures": "paying subscribers to Haaretz's first email product two months after launch",
+          "source": "author, unsourced",
+          "source_url": null
+        },
+        {
+          "value": "$5 per month",
+          "measures": "price of Haaretz's daily newsletter",
+          "source": "author, unsourced",
+          "source_url": null
+        },
+        {
+          "value": "at least one-third",
+          "measures": "share of the newsletter's subscribers who open it daily",
+          "source": "author, unsourced",
+          "source_url": null
+        }
+      ],
+      "entities": [
+        {
+          "name": "The New York Times",
+          "kind": "organisation",
+          "said": "Model of unbundling via cooking, sports and games subscriptions."
+        },
+        {
+          "name": "Substack",
+          "kind": "organisation",
+          "said": "Evidence of demand; co-founder Hamish McKenzie urges legacy outlets to use it, which the author cautions against ceding control to."
+        },
+        {
+          "name": "beehiiv",
+          "kind": "organisation",
+          "said": "Source of the $10 monthly market price."
+        },
+        {
+          "name": "Haaretz",
+          "kind": "organisation",
+          "said": "Author's company; launched a newsletter-only subscription and is expanding in the US."
+        },
+        {
+          "name": "Netscape",
+          "kind": "organisation",
+          "said": "Former CEO Jim Barksdale's bundling and unbundling remark frames the piece."
+        }
+      ],
+      "quote": "Email delivery is probably the best way to find audience segments and communicate with them.",
+      "quote_status": "as-extracted",
+      "recommendations": [
+        "Use email to identify and communicate with audience segments.",
+        "Charge for newsletters in-house rather than ceding control to platforms.",
+        "Find the right audience segment before launching.",
+        "Unbundle your top writers or coverage areas.",
+        "Treat paid newsletters as a low-cost revenue addition."
+      ],
+      "predictions": [
+        {
+          "text": "Established publications will sell more standalone, lower-priced newsletters in 2027.",
+          "checkable": false
+        },
+        {
+          "text": "Some newsletter buyers will upgrade to full subscriptions but the majority of will stay with the partial product.",
+          "checkable": false
+        },
+        {
+          "text": "Haaretz will launch three more newsletter subscriptions next year .",
+          "checkable": true
+        }
+      ],
+      "tags": [
+        "subscriptions",
+        "funding-business-model",
+        "audience",
+        "creators"
+      ],
+      "themes": [
+        "business-models"
+      ],
+      "evidence_strength": "data",
+      "verification": {
+        "status": "extracted",
+        "read_at": "2026-12-11",
+        "checked_at": null,
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/publishers-unbundle-their-newsletters.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -3623,7 +4256,106 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter.json",
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+      }
+    },
+    {
+      "slug": "a-california-policy-byproduct-toughens-up-independent-publishers",
+      "url": "https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/",
+      "author": {
+        "name": "Chris Krewson",
+        "id": "chris-krewson",
+        "role": null,
+        "organisation": null,
+        "role_as_stated": "Chris Krewson is the executive director of LION Publishers."
+      },
+      "headline": "A California policy byproduct toughens up independent publishers",
+      "thesis": "Krewson argues that California's new journalist tax credit, which requires recipients to carry media liability insurance, will have a welcome side effect: pushing independent publishers to insure themselves against lawsuits that could otherwise destroy them. He welcomes the financial boost but is more excited about the reduction in legal risk, and notes insurance may also unlock local news financing.",
+      "claims": [
+        "Many independent publishers lack media liability insurance and could be wiped out by a single lawsuit.",
+        "Publishers often prioritise spending on freelance help over insurance.",
+        "California's tax credit makes media liability insurance a condition of eligibility.",
+        "Proof of insurance may help publishers access local news financing from Social Finance."
+      ],
+      "numbers": [
+        {
+          "value": "about 40 percent",
+          "measures": "publishers LION works with that do not carry media liability insurance",
+          "source": "LION Publishers Audits program",
+          "source_url": "https://lionpublishers.com/audit-dashboard/",
+          "as_cited_by": "Chris Krewson"
+        },
+        {
+          "value": "up to $20,000",
+          "measures": "California tax credit per full-time newsroom journalist, tax years 2027 to 2031",
+          "source": "California Franchise Tax Board",
+          "source_url": "https://www.ftb.ca.gov/tax-pros/law/legislation/2025-2026/AB2222-030926.pdf",
+          "as_cited_by": "Chris Krewson"
+        },
+        {
+          "value": "$7,500",
+          "measures": "California tax credit per part-time newsroom journalist, tax years 2027 to 2031",
+          "source": "California Franchise Tax Board",
+          "source_url": "https://www.ftb.ca.gov/tax-pros/law/legislation/2025-2026/AB2222-030926.pdf",
+          "as_cited_by": "Chris Krewson"
+        },
+        {
+          "value": "$21 million",
+          "measures": "local news financing fund",
+          "source": "Social Finance",
+          "source_url": "https://socialfinance.org/news/21m-fund-to-bring-impact-investing-to-local-news/",
+          "as_cited_by": "Chris Krewson"
+        }
+      ],
+      "entities": [
+        {
+          "name": "LION Publishers",
+          "kind": "organisation",
+          "said": "Author's organisation; runs the Audits programme and advises members to insure."
+        },
+        {
+          "name": "State of California",
+          "kind": "organisation",
+          "said": "Enacted the journalist tax credit, signed by Governor Newsom, requiring liability insurance."
+        },
+        {
+          "name": "CalMatters",
+          "kind": "organisation",
+          "said": "Linked coverage of the local news tax breaks."
+        },
+        {
+          "name": "Social Finance",
+          "kind": "organisation",
+          "said": "Offers $21 million in local news financing that insurance may help unlock."
+        }
+      ],
+      "quote": "Yes, the tax credits will be a welcome bolstering of bottom lines.",
+      "quote_status": "as-extracted",
+      "recommendations": [
+        "Carry media liability insurance.",
+        "Use proof of coverage to pursue financing such as Social Finance's local news fund."
+      ],
+      "predictions": [
+        {
+          "text": "California's tax credit will make media liability insurance more common among independent publishers .",
+          "checkable": true
+        }
+      ],
+      "tags": [
+        "local-news",
+        "policy-politics",
+        "funding-business-model"
+      ],
+      "themes": [
+        "business-models"
+      ],
+      "evidence_strength": "data",
+      "verification": {
+        "status": "extracted",
+        "read_at": "2026-12-11",
+        "checked_at": null,
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/a-california-policy-byproduct-toughens-up-independent-publishers.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -3678,7 +4410,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/regional-ai-powers-on-the-rise.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/regional-ai-powers-on-the-rise.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -3775,7 +4507,94 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/newsroom-ai-agents-should-help-people-talk-about-the-news.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/newsroom-ai-agents-should-help-people-talk-about-the-news.json",
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+      }
+    },
+    {
+      "slug": "our-journalism-should-outlive-us",
+      "url": "https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/",
+      "author": {
+        "name": "Dana Lacey",
+        "id": "dana-lacey",
+        "role": null,
+        "organisation": null,
+        "role_as_stated": "manages subscription partnerships for The Atlantic"
+      },
+      "headline": "Our journalism should outlive us",
+      "thesis": "Having seen much of her own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. She urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content.",
+      "claims": [
+        "Journalism disappears through CMS migrations, acquisitions, bankruptcies and careless staff departures.",
+        "Librarians have long experience preserving digital content and metadata through format changes.",
+        "A library technology ecosystem exists that publishers largely do not know about.",
+        "Flaming Hydra is building an open-source tool letting newsletter writers produce archives that libraries can buy and lend."
+      ],
+      "numbers": [
+        {
+          "value": "2021",
+          "measures": "Report on the state of digital news preservation",
+          "source": "The State of Digital News Preservation 2021 (RJI)",
+          "source_url": "https://rjionline.org/rji/wp-content/uploads/sites/2/2021/03/The-State-of-Digital-News-Preservation-2021-04-19.pdf#page=115",
+          "as_cited_by": "Dana Lacey"
+        },
+        {
+          "value": "10 years",
+          "measures": "Author's career as a journalist",
+          "source": "author, unsourced",
+          "source_url": null
+        }
+      ],
+      "entities": [
+        {
+          "name": "The Atlantic",
+          "kind": "organisation",
+          "said": "Author's employer; her library work began through her role there"
+        },
+        {
+          "name": "Charleston Conference",
+          "kind": "organisation",
+          "said": "Where she encountered library technology publishers should know about"
+        },
+        {
+          "name": "Flaming Hydra",
+          "kind": "organisation",
+          "said": "Writers' cooperative building an open-source archiving tool for newsletters"
+        }
+      ],
+      "quote": "We should start having these conversations now.",
+      "quote_status": "as-extracted",
+      "recommendations": [
+        "Talk to librarians and learn from library preservation tools.",
+        "When choosing a CMS, check what can be exported, including photos, captions and corrections.",
+        "Keep copies of work outside the publishing platform and check they stay readable.",
+        "Draw up archive 'estate plans' with libraries covering ownership, acquisition and shutdown.",
+        "Start these conversations now."
+      ],
+      "predictions": [
+        {
+          "text": "Asking how journalism can outlive its publisher will become a routine question, not just a crisis one.",
+          "checkable": false
+        },
+        {
+          "text": "That question will shape tech stack choices, partnerships and long-term planning.",
+          "checkable": false
+        }
+      ],
+      "tags": [
+        "data-and-archives",
+        "builders",
+        "funding-business-model"
+      ],
+      "themes": [
+        "builders-and-open-models",
+        "business-models"
+      ],
+      "evidence_strength": "anecdote",
+      "verification": {
+        "status": "extracted",
+        "read_at": "2026-12-11",
+        "checked_at": null,
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/our-journalism-should-outlive-us.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -3869,7 +4688,104 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/local-will-really-mean-local.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/local-will-really-mean-local.json",
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+      }
+    },
+    {
+      "slug": "local-public-media-organizations-come-together",
+      "url": "https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/",
+      "author": {
+        "name": "Erik Langner",
+        "id": "erik-langner",
+        "role": null,
+        "organisation": null,
+        "role_as_stated": "executive director of the Public Media Bridge Fund"
+      },
+      "headline": "Local public media organizations come together",
+      "thesis": "Langner says US public media faces a choice between fragmentation and collaboration after federal funding was rescinded and the Corporation for Public Broadcasting closed. He is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which he believes will make the system more resilient.",
+      "claims": [
+        "Public media is at a fork between stations protecting their own interests and system-wide collaboration.",
+        "Since the funding rescission, station managers have brought forward plans for efficiencies, mergers and shared services.",
+        "Partnerships now extend beyond traditional public media to digital nonprofit newsrooms and community outlets.",
+        "Shared infrastructure for emergency alerts and syndicated newsletters is bringing organisations together."
+      ],
+      "numbers": [
+        {
+          "value": "just over a year",
+          "measures": "Time since federal public media funding was rescinded and CPB closed",
+          "source": "author, unsourced",
+          "source_url": null
+        },
+        {
+          "value": "nearly six decades",
+          "measures": "Age of the decentralised public media system",
+          "source": "author, unsourced",
+          "source_url": null
+        }
+      ],
+      "entities": [
+        {
+          "name": "Public Media Bridge Fund",
+          "kind": "organisation",
+          "said": "Pooled philanthropic fund run by the author"
+        },
+        {
+          "name": "Corporation for Public Broadcasting",
+          "kind": "organisation",
+          "said": "Closed after federal funding was rescinded"
+        },
+        {
+          "name": "San Antonio Report and Texas Public Radio",
+          "kind": "organisation",
+          "said": "Partnership between a digital nonprofit and a public radio station"
+        },
+        {
+          "name": "Radio Catskill and WIOX Community Radio",
+          "kind": "organisation",
+          "said": "Community media merger"
+        },
+        {
+          "name": "Public Media Alerts",
+          "kind": "organisation",
+          "said": "Emergency communications infrastructure project"
+        },
+        {
+          "name": "Quoted Network",
+          "kind": "organisation",
+          "said": "Syndicated newsletter content project"
+        }
+      ],
+      "quote": "Based on what I’ve seen over the last year, I’m feeling optimistic.",
+      "quote_status": "as-extracted",
+      "recommendations": [
+        "Implied: pursue mergers, shared services and partnerships across public media and beyond."
+      ],
+      "predictions": [
+        {
+          "text": "In 2027 public media entities will mobilise collectively to secure local service for generations.",
+          "checkable": false
+        },
+        {
+          "text": "The funding crisis will not be wasted if the collaborative path is taken.",
+          "checkable": false
+        }
+      ],
+      "tags": [
+        "public-media",
+        "local-news",
+        "funding-business-model",
+        "policy-politics"
+      ],
+      "themes": [
+        "business-models"
+      ],
+      "evidence_strength": "anecdote",
+      "verification": {
+        "status": "extracted",
+        "read_at": "2026-12-11",
+        "checked_at": null,
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/local-public-media-organizations-come-together.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -3931,7 +4847,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/transparency-goes-mainstream.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/transparency-goes-mainstream.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -3990,7 +4906,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/journalism-will-rebuild-the-apprenticeship-ladder.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/journalism-will-rebuild-the-apprenticeship-ladder.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -4067,7 +4983,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/my-inbox-will-be-lousy-with-ai-products-i-dont-want.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/my-inbox-will-be-lousy-with-ai-products-i-dont-want.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -4152,7 +5068,96 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/creator-journalism-will-become-just-journalism.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/creator-journalism-will-become-just-journalism.json",
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+      }
+    },
+    {
+      "slug": "nostalgic-consumption-of-magazines",
+      "url": "https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/",
+      "author": {
+        "name": "Joanne McNeil",
+        "id": "joanne-mcneil",
+        "role": null,
+        "organisation": null,
+        "role_as_stated": "the author of Wrong Way and Lurking"
+      },
+      "headline": "Nostalgic consumption of magazines",
+      "thesis": "McNeil argues physical media is enduring, valued now for quality and durability rather than trendiness. As online content becomes more formulaic and AI-generated, she expects renewed interest in print magazines, including vintage issues, and in the cohesive vision of well-edited titles, particularly among younger readers used to consuming media piecemeal.",
+      "claims": [
+        "Video rental shops, record buying and clothing resale show physical and second-hand goods remain popular.",
+        "Interest in older goods now rests on quality and durability.",
+        "Online content is becoming more formulaic and AI-generated as newsrooms shrink.",
+        "A well-edited magazine offers cohesion that link-by-link reading lacks.",
+        "Past magazines such as Omni, Spin, Raygun and Life offered strong visual identity, voice and room for long-form writing."
+      ],
+      "numbers": [],
+      "entities": [
+        {
+          "name": "The RealReal and ThredUp",
+          "kind": "organisation",
+          "said": "Resale sites cited as more popular than ever"
+        },
+        {
+          "name": "Whammy, Videotheque, Be Kind, CineFile and Vidots",
+          "kind": "organisation",
+          "said": "Los Angeles video rental shops showing physical media persists"
+        },
+        {
+          "name": "The New Yorker",
+          "kind": "organisation",
+          "said": "Named for editor William Shawn's vision"
+        },
+        {
+          "name": "Harper's Bazaar",
+          "kind": "organisation",
+          "said": "Named for editor Liz Tilberis's vision"
+        },
+        {
+          "name": "Omni, Spin, Hot Rod, Raygun, Life and Look",
+          "kind": "organisation",
+          "said": "Examples of distinctive, voice-driven magazines"
+        }
+      ],
+      "quote": "Physical media hasn't gone away.",
+      "quote_status": "as-extracted",
+      "recommendations": [
+        "Implied: read, buy and support print publications still operating."
+      ],
+      "predictions": [
+        {
+          "text": "Interest in print will grow as online news quality declines.",
+          "checkable": false
+        },
+        {
+          "text": "Collectors will buy vintage magazine issues.",
+          "checkable": false
+        },
+        {
+          "text": "Younger readers will come to value edited magazine cohesion.",
+          "checkable": false
+        },
+        {
+          "text": "Newsstands might see a revival.",
+          "checkable": false
+        }
+      ],
+      "tags": [
+        "audience",
+        "ai-skepticism",
+        "subscriptions",
+        "other"
+      ],
+      "themes": [
+        "business-models",
+        "sceptics-and-offline"
+      ],
+      "evidence_strength": "anecdote",
+      "verification": {
+        "status": "extracted",
+        "read_at": "2026-12-11",
+        "checked_at": null,
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/nostalgic-consumption-of-magazines.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -4222,7 +5227,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/stronger-together-with-a-people-first-internet.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/stronger-together-with-a-people-first-internet.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -4318,7 +5323,208 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior.json",
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+      }
+    },
+    {
+      "slug": "we-move-past-the-attention-economy",
+      "url": "https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/",
+      "author": {
+        "name": "AX Mina",
+        "id": "ax-mina",
+        "role": null,
+        "organisation": null,
+        "role_as_stated": "founding board member of the News Product Alliance and senior vice president of specialized support at the American Journalism Project"
+      },
+      "headline": "We move past the attention economy",
+      "thesis": "Mina argues that the attention economy is saturated and audiences' capacity for news is strained, so journalism should invest in demand-side work: finding out what people actually need and building lasting relationships around it. Drawing on the idea of an 'intention economy', she warns that generative AI firms will compete to shape what users ask next, and says local outlets, embedded in their communities, are well placed to respond.",
+      "claims": [
+        "Competing purely for attention is a losing game as feeds grow noisier and audience attention shrinks.",
+        "Generative AI lets companies steer user curiosity, so publishers will also compete for intention, not just attention.",
+        "Local and community newsrooms have an advantage because their staff live among the people they serve.",
+        "Audience needs should inform editorial judgement without turning journalism into straightforward crowd-pleasing.",
+        "Metrics should favour signs of commitment such as recurring revenue and repeat engagement, while top-of-funnel reach still has a place."
+      ],
+      "numbers": [
+        {
+          "value": "no figure given",
+          "measures": "Search referrals declining while internal pageviews and private social referrals grow (qualitative finding)",
+          "source": "Chartbeat (Renaldo Smith)",
+          "source_url": null,
+          "as_cited_by": "AX Mina"
+        }
+      ],
+      "entities": [
+        {
+          "name": "American Journalism Project",
+          "kind": "organisation",
+          "said": "Author's employer"
+        },
+        {
+          "name": "News Product Alliance",
+          "kind": "organisation",
+          "said": "Author is a founding board member"
+        },
+        {
+          "name": "Press Forward and Beekeeper Group",
+          "kind": "organisation",
+          "said": "Their 'Words That Work' research found people want local information and community connection"
+        },
+        {
+          "name": "University of Maryland Merrill College",
+          "kind": "organisation",
+          "said": "Research suggests newsrooms can act as proactive platforms helping residents navigate their communities"
+        },
+        {
+          "name": "Chartbeat",
+          "kind": "organisation",
+          "said": "Data showing falling search traffic and growth in internal and private social referrals"
+        },
+        {
+          "name": "Village Media",
+          "kind": "organisation",
+          "said": "Builds advertising around habitual, repeatable audiences"
+        },
+        {
+          "name": "YouTube",
+          "kind": "organisation",
+          "said": "Creator investment favours sustained attention over virality"
+        },
+        {
+          "name": "ASOS and e.l.f. Cosmetics",
+          "kind": "organisation",
+          "said": "Brands optimising for community metrics such as event attendance"
+        },
+        {
+          "name": "LEGO",
+          "kind": "organisation",
+          "said": "Engages fans in person and takes product ideas from them"
+        },
+        {
+          "name": "The Colorado Sun and Montana Free Press",
+          "kind": "organisation",
+          "said": "Found mission and ongoing relationships drove donations of all sizes"
+        }
+      ],
+      "quote": "Searls’s intention economy is a vision and not a current reality.",
+      "quote_status": "as-extracted",
+      "recommendations": [
+        "Learn audiences' changing needs through conversations, surveys and outreach.",
+        "Prioritise mid- and bottom-of-funnel conversion, ongoing engagement and recurring revenue.",
+        "Pair quantitative metrics with qualitative signals such as why donors and sponsors give.",
+        "Design products around people's information needs."
+      ],
+      "predictions": [
+        {
+          "text": "In 2027 more news organisations will try to convert attention into durable audience relationships.",
+          "checkable": false
+        },
+        {
+          "text": "Competition over user intention, shaped by generative AI tools, will become a significant pressure on publishers.",
+          "checkable": false
+        }
+      ],
+      "tags": [
+        "audience",
+        "local-news",
+        "funding-business-model",
+        "agents",
+        "platforms"
+      ],
+      "themes": [
+        "agents-as-readers",
+        "business-models"
+      ],
+      "evidence_strength": "anecdote",
+      "verification": {
+        "status": "extracted",
+        "read_at": "2026-12-11",
+        "checked_at": null,
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/we-move-past-the-attention-economy.json",
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+      }
+    },
+    {
+      "slug": "ai-detectors-become-must-have-software-for-anyone-working-in-journalism",
+      "url": "https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/",
+      "author": {
+        "name": "Sam Mintz",
+        "id": "sam-mintz",
+        "role": null,
+        "organisation": null,
+        "role_as_stated": "Sam Mintz is founding editor of Brookline.News."
+      },
+      "headline": "AI detectors become must-have software for anyone working in journalism",
+      "thesis": "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. He acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions.",
+      "claims": [
+        "Good AI writing now exists and is hard to spot by eye.",
+        "Pangram leads the available detectors, though controversial and imperfect.",
+        "Detection matters for hiring, judging whether freelancers can deliver and understanding whose views official statements reflect.",
+        "Not knowing whether a human wrote something unsettles readers.",
+        "Pangram's bounty for human-written work it misflagged reportedly turned up only one confirmed case."
+      ],
+      "numbers": [
+        {
+          "value": "one",
+          "measures": "confirmed human-written text Pangram says it misflagged in its bounty challenge",
+          "source": "Pangram, via an X post",
+          "source_url": "https://x.com/max_spero_/status/2122032840204226687",
+          "as_cited_by": "Sam Mintz"
+        },
+        {
+          "value": "4,000 times",
+          "measures": "repetitions of a six-word line in the poem that was the misflagged case",
+          "source": "Pangram, via an X post",
+          "source_url": "https://x.com/max_spero_/status/2122032840204226687",
+          "as_cited_by": "Sam Mintz"
+        }
+      ],
+      "entities": [
+        {
+          "name": "Pangram",
+          "kind": "organisation",
+          "said": "AI-writing detector the author uses and rates ahead of the alternatives, despite controversy."
+        },
+        {
+          "name": "Brookline.News",
+          "kind": "organisation",
+          "said": "Author's outlet."
+        }
+      ],
+      "quote": "Pangram is controversial, and far from perfect.",
+      "quote_status": "as-extracted",
+      "recommendations": [
+        "Use detectors to prompt questions rather than issue verdicts (implied)."
+      ],
+      "predictions": [
+        {
+          "text": "Checking for AI will become a routine part of running a newsroom.",
+          "checkable": false
+        },
+        {
+          "text": "Debate will move from whether to use detectors to how to use them well.",
+          "checkable": false
+        },
+        {
+          "text": "Arguments about AI detection will increase.",
+          "checkable": false
+        }
+      ],
+      "tags": [
+        "provenance-trust",
+        "ai-in-newsroom",
+        "local-news"
+      ],
+      "themes": [
+        "provenance-and-proof-of-human"
+      ],
+      "evidence_strength": "anecdote",
+      "verification": {
+        "status": "extracted",
+        "read_at": "2026-12-11",
+        "checked_at": null,
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/ai-detectors-become-must-have-software-for-anyone-working-in-journalism.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -4422,7 +5628,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/news-orgs-steer-ai-development-away-from-big-techs-capture.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/news-orgs-steer-ai-development-away-from-big-techs-capture.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -4536,7 +5742,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/a-watergate-moment-for-sports-journalism.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/a-watergate-moment-for-sports-journalism.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -4598,7 +5804,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/news-orgs-find-new-ways-to-get-more-doers.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/news-orgs-find-new-ways-to-get-more-doers.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -4702,7 +5908,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/partisan-media-will-compete-to-narrate-american-discontent.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/partisan-media-will-compete-to-narrate-american-discontent.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -4836,7 +6042,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/the-year-that-local-news-becomes-an-investable-asset.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-year-that-local-news-becomes-an-investable-asset.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -4985,7 +6191,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/ai-isnt-just-a-tool-its-a-team-sport.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/ai-isnt-just-a-tool-its-a-team-sport.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -5054,7 +6260,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -5171,7 +6377,99 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/publishers-will-start-seeing-bots-as-customers.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/publishers-will-start-seeing-bots-as-customers.json",
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+      }
+    },
+    {
+      "slug": "journalism-remains-bad-at-self-promotion",
+      "url": "https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/",
+      "author": {
+        "name": "Garry Pierre-Pierre",
+        "id": "garry-pierre-pierre",
+        "role": null,
+        "organisation": null,
+        "role_as_stated": "a Pulitzer Prize-winning former journalist at The New York Times and founder of The Haitian Times"
+      },
+      "headline": "Journalism remains bad at self-promotion",
+      "thesis": "Pierre-Pierre argues journalism has never made a convincing case for its own value, having assumed it was self-evident while advertising paid the bills. With advertising gone to platforms and philanthropy unreliable, local outlets must drop clinical distance and treat communities as partners who understand and support the work.",
+      "claims": [
+        "Coverage of the news industry's own collapse was gloomy, unlike coverage of other bailed-out industries.",
+        "Advertising revenue has moved to platforms and philanthropic support can vanish when funders shift priorities.",
+        "Journalists built extractive relationships with sources rather than genuine community ties.",
+        "Local outlets such as Baltimore Beat and The Platia show community-partnership models working.",
+        "Bringing community leaders into industry discussions builds understanding of journalism's finances."
+      ],
+      "numbers": [],
+      "entities": [
+        {
+          "name": "The Haitian Times",
+          "kind": "organisation",
+          "said": "Author's outlet, where he engages the community directly"
+        },
+        {
+          "name": "The New York Times",
+          "kind": "organisation",
+          "said": "Author's former employer"
+        },
+        {
+          "name": "Baltimore Beat",
+          "kind": "organisation",
+          "said": "Pay-what-you-can ads for local businesses and newspaper boxes doubling as resource points"
+        },
+        {
+          "name": "The Platia",
+          "kind": "organisation",
+          "said": "Philadelphia publication described as journalism as mutual aid"
+        },
+        {
+          "name": "Ford Foundation",
+          "kind": "organisation",
+          "said": "Hosted a journalism gathering attended by Haitian community leaders"
+        },
+        {
+          "name": "CNN",
+          "kind": "organisation",
+          "said": "Example of prominence wrongly equated with wealth"
+        }
+      ],
+      "quote": "That luxury no longer exists.",
+      "quote_status": "as-extracted",
+      "recommendations": [
+        "Build real community relationships rather than extractive source relationships.",
+        "Make an explicit case for why audiences should pay for local journalism.",
+        "Involve community members in conversations about the industry's challenges.",
+        "Experiment with models such as pay-what-you-can advertising."
+      ],
+      "predictions": [
+        {
+          "text": "Journalism will continue to struggle to promote its value while local outlets look for a business model.",
+          "checkable": false
+        },
+        {
+          "text": "Local media will rely more on audiences as symbiotic partners.",
+          "checkable": false
+        },
+        {
+          "text": "More publishers will adopt community engagement approaches.",
+          "checkable": false
+        }
+      ],
+      "tags": [
+        "local-news",
+        "funding-business-model",
+        "audience",
+        "platforms"
+      ],
+      "themes": [
+        "business-models"
+      ],
+      "evidence_strength": "anecdote",
+      "verification": {
+        "status": "extracted",
+        "read_at": "2026-12-11",
+        "checked_at": null,
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/journalism-remains-bad-at-self-promotion.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -5269,7 +6567,121 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/the-year-we-learn-to-stop-worrying-and-love-audience-capture.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-year-we-learn-to-stop-worrying-and-love-audience-capture.json",
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+      }
+    },
+    {
+      "slug": "small-newsrooms-will-redefine-what-ai-literacy-means-for-them",
+      "url": "https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/",
+      "author": {
+        "name": "Pamposh Raina",
+        "id": "pamposh-raina",
+        "role": null,
+        "organisation": null,
+        "role_as_stated": "leads the Deepfakes Analysis Unit of the Trusted Information Alliance"
+      },
+      "headline": "Small newsrooms will redefine what AI literacy means for them",
+      "thesis": "Raina argues that cheap, realistic synthetic media makes AI literacy essential, and small newsrooms and fact-checkers without verification teams must define it for themselves. Detection tools are often short-lived and trained on Global North data, so newsrooms should test multiple tools, collaborate with researchers, and help close gaps in underserved languages.",
+      "claims": [
+        "Realistic AI content is cheap to make, making breaking-news verification especially hard.",
+        "Free detection tools offered around 2024 elections faded once project funding ended.",
+        "AI misuse such as deepfake financial scams continues well beyond election cycles.",
+        "Detection tools are often not trained on Global Majority languages, with synthetic audio a particular weakness.",
+        "Shrinking budgets limit formal AI training, so self-directed learning and partnerships matter."
+      ],
+      "numbers": [
+        {
+          "value": "2024",
+          "measures": "AI robocalls impersonating Joe Biden in the New Hampshire primary",
+          "source": "The Guardian",
+          "source_url": "https://www.theguardian.com/technology/article/2024/aug/22/fake-biden-robocalls-fine-lingo-telecom",
+          "as_cited_by": "Pamposh Raina"
+        },
+        {
+          "value": "2023",
+          "measures": "AI misuse in Slovak parliamentary elections",
+          "source": "CNN",
+          "source_url": "https://edition.cnn.com/2024/02/01/politics/election-deepfake-threats-invs",
+          "as_cited_by": "Pamposh Raina"
+        },
+        {
+          "value": "2024",
+          "measures": "Year of global elections",
+          "source": "Pew Research Center",
+          "source_url": "https://www.pewresearch.org/global/2024/12/11/global-elections-in-2024-what-we-learned-in-a-year-of-political-disruption/",
+          "as_cited_by": "Pamposh Raina"
+        },
+        {
+          "value": "about one year",
+          "measures": "Runway detection startups and labs had to prove concepts",
+          "source": "author, unsourced",
+          "source_url": null
+        }
+      ],
+      "entities": [
+        {
+          "name": "Trusted Information Alliance",
+          "kind": "organisation",
+          "said": "Author's organisation; its Deepfakes Analysis Unit tracks scams and targeted campaigns"
+        },
+        {
+          "name": "The Guardian",
+          "kind": "organisation",
+          "said": "Cited on Biden robocalls"
+        },
+        {
+          "name": "CNN",
+          "kind": "organisation",
+          "said": "Cited on Slovak election deepfakes"
+        },
+        {
+          "name": "Pew Research Center",
+          "kind": "organisation",
+          "said": "Cited on 2024 global elections"
+        }
+      ],
+      "quote": "This becomes particularly challenging in a breaking news scenario.",
+      "quote_status": "as-extracted",
+      "recommendations": [
+        "Test detection tools continually and learn to interpret their outputs.",
+        "Use several detection tools rather than relying on one.",
+        "Check whether tools work across languages, including South Asian and Latin American ones.",
+        "Partner with university researchers and detection startups.",
+        "Run pilots, set accuracy and disclosure standards, and document where voice AI fails.",
+        "Contribute consented real-world speech in underserved languages to close the voice data gap."
+      ],
+      "predictions": [
+        {
+          "text": "Small newsrooms and fact-checkers will redefine AI literacy for themselves and their audiences.",
+          "checkable": false
+        },
+        {
+          "text": "More journalists will vibe-code newsroom-specific tools in the coming year.",
+          "checkable": false
+        },
+        {
+          "text": "Multilingual audio will offer a way to reach audiences who prefer listening.",
+          "checkable": false
+        }
+      ],
+      "tags": [
+        "provenance-trust",
+        "ai-in-newsroom",
+        "education-talent",
+        "local-news",
+        "builders"
+      ],
+      "themes": [
+        "builders-and-open-models",
+        "provenance-and-proof-of-human"
+      ],
+      "evidence_strength": "mixed",
+      "verification": {
+        "status": "extracted",
+        "read_at": "2026-12-11",
+        "checked_at": null,
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/small-newsrooms-will-redefine-what-ai-literacy-means-for-them.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -5379,7 +6791,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/when-the-border-is-everywhere-border-journalism-needs-particular-care.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/when-the-border-is-everywhere-border-journalism-needs-particular-care.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -5445,7 +6857,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/validation-culture-gets-worse.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/validation-culture-gets-worse.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -5515,7 +6927,90 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/reality-bites.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/reality-bites.json",
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+      }
+    },
+    {
+      "slug": "bet-on-the-builders-your-future-depends-on-it",
+      "url": "https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/",
+      "author": {
+        "name": "Ryan Restivo",
+        "id": "ryan-restivo",
+        "role": null,
+        "organisation": null,
+        "role_as_stated": "created YESEO as a 2022-23 Reynolds Journalism Institute fellow"
+      },
+      "headline": "Bet on the builders. Your future depends on it.",
+      "thesis": "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. He criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things.",
+      "claims": [
+        "People are more capable than organisations give them credit for.",
+        "Journalism too often rejects ideas outright instead of probing them with follow-up questions.",
+        "Innovation comes from understanding the jobs people need done.",
+        "Many organisational structures are too rigid, and herding turns good practice into mere shared practices.",
+        "Independent projects such as fellowships can transform the people who pursue them."
+      ],
+      "numbers": [
+        {
+          "value": "no figure given",
+          "measures": "Reasons people do not use chatbots",
+          "source": "Pew Research Center",
+          "source_url": "https://www.pewresearch.org/internet/2026/06/17/why-dont-people-use-chatbots/",
+          "as_cited_by": "Ryan Restivo"
+        }
+      ],
+      "entities": [
+        {
+          "name": "Reynolds Journalism Institute (RJI)",
+          "kind": "organisation",
+          "said": "Funded the author's fellowship; current fellows said to be building valuable tools"
+        },
+        {
+          "name": "YESEO",
+          "kind": "organisation",
+          "said": "The author's fellowship project"
+        },
+        {
+          "name": "Bananaball",
+          "kind": "organisation",
+          "said": "Example of someone reinventing baseball"
+        },
+        {
+          "name": "Pew Research Center",
+          "kind": "organisation",
+          "said": "Poll on why people do not use chatbots"
+        }
+      ],
+      "quote": "Innovation in journalism comes from understanding the jobs people face and optimizing for that.",
+      "quote_status": "as-extracted",
+      "recommendations": [
+        "Leaders should support staff with distinctive ideas and give them room to build.",
+        "Respond to proposals with 'did you consider...?' rather than a flat no.",
+        "Let teams work beyond their formal scope."
+      ],
+      "predictions": [
+        {
+          "text": "The individuals newsrooms back will help the industry embrace innovation.",
+          "checkable": false
+        },
+        {
+          "text": "Newsrooms will need to move away from herding towards bolder ideas.",
+          "checkable": false
+        }
+      ],
+      "tags": [
+        "builders",
+        "education-talent"
+      ],
+      "themes": [
+        "builders-and-open-models"
+      ],
+      "evidence_strength": "anecdote",
+      "verification": {
+        "status": "extracted",
+        "read_at": "2026-12-11",
+        "checked_at": null,
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/bet-on-the-builders-your-future-depends-on-it.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -5634,7 +7129,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-will-choose-open-ai-models-that-do-less.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-will-choose-open-ai-models-that-do-less.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -5744,7 +7239,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/the-year-of-public-medias-revival.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-year-of-public-medias-revival.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -5811,7 +7306,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -5887,7 +7382,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/the-future-of-data-visualization-is-hand-drawn.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-future-of-data-visualization-is-hand-drawn.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -6017,7 +7512,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -6081,7 +7576,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/to-survive-ai-newsrooms-build-community-offline.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/to-survive-ai-newsrooms-build-community-offline.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -6173,7 +7668,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -6280,7 +7775,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/another-year-of-pretending-newsrooms-never-promised-to-diversify.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/another-year-of-pretending-newsrooms-never-promised-to-diversify.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -6348,7 +7843,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-will-plan-tools-the-way-they-plan-content.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-will-plan-tools-the-way-they-plan-content.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -6428,7 +7923,75 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/shattered-is-a-choice.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/shattered-is-a-choice.json",
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+      }
+    },
+    {
+      "slug": "creator-collaborations-will-price-out-most-of-news-media",
+      "url": "https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/",
+      "author": {
+        "name": "Sophia Smith Galer",
+        "id": "sophia-smith-galer",
+        "role": null,
+        "organisation": null,
+        "role_as_stated": "Sophia Smith Galer is a creator, journalist, and founder of social media consultancy Viralect."
+      },
+      "headline": "Creator collaborations will price out the majority of of news media",
+      "thesis": "Smith Galer argues that newsrooms which held back from working with creators missed the moment when top talent was affordable, as leading creators have since professionalised and scaled. In 2027 the majority of newsrooms will only afford small deals with smaller creators, while deeper partnerships like co-owned IP will be out of reach, and even smaller creators may decline if they can earn similar sums independently.",
+      "claims": [
+        "Top creators have professionalised and scaled, raising their price.",
+        "Newsrooms missed the window when audience-grabbing talent was affordable.",
+        "Professionalised creator work brings benefits such as cleaner output and lower burnout risk.",
+        "Newsroom prestige is declining as a bargaining chip."
+      ],
+      "numbers": [],
+      "entities": [
+        {
+          "name": "Viralect",
+          "kind": "organisation",
+          "said": "Author's social media consultancy."
+        }
+      ],
+      "quote": "Those working at the top of their game have professionalized and scaled.",
+      "quote_status": "as-extracted",
+      "recommendations": [
+        "Stop treating video and social as low-value, ephemeral content (implied).",
+        "Budget realistically for production, distribution and IP co-ownership (implied).",
+        "Consider offering creators new kinds of services (implied)."
+      ],
+      "predictions": [
+        {
+          "text": "Affordable newsroom deals such as presenter fees or one-off videos will only be possible with smaller-audience creators.",
+          "checkable": false
+        },
+        {
+          "text": "Co-owned IP, co-developed series and full production funding will be out of reach for newsrooms that undervalue video and social.",
+          "checkable": false
+        },
+        {
+          "text": "Budgets newsrooms set aside for creator projects will fail to attract the talent or results needed.",
+          "checkable": false
+        },
+        {
+          "text": "Smaller creators may reject newsroom offers if they can earn similar amounts while keeping their IP.",
+          "checkable": false
+        }
+      ],
+      "tags": [
+        "creators",
+        "funding-business-model",
+        "platforms"
+      ],
+      "themes": [
+        "business-models"
+      ],
+      "evidence_strength": "opinion",
+      "verification": {
+        "status": "extracted",
+        "read_at": "2026-12-11",
+        "checked_at": null,
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/creator-collaborations-will-price-out-most-of-news-media.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -6500,7 +8063,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -6583,7 +8146,99 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/a-critical-year-for-keeping-the-opposition-honest.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/a-critical-year-for-keeping-the-opposition-honest.json",
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+      }
+    },
+    {
+      "slug": "artisanal-organic-all-natural-news",
+      "url": "https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/",
+      "author": {
+        "name": "Benjamin Toff",
+        "id": "benjamin-toff",
+        "role": null,
+        "organisation": null,
+        "role_as_stated": "Benjamin Toff is director of the Minnesota Journalism Center and an associate professor at the University of Minnesota."
+      },
+      "headline": "Artisanal, organic, all-natural news",
+      "thesis": "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. He acknowledges this is expensive and unproven as a business.",
+      "claims": [
+        "Feeds are filling with synthetic posts designed to provoke outrage.",
+        "Some outlets, reportedly including McClatchy, are replacing newsrooms with AI tools for cheap scaled content.",
+        "Original human-led reporting is harder to commoditise.",
+        "Attention to news continues to decline.",
+        "Human-centred reporting is expensive and it is unclear audiences will pay, especially as LLMs reuse information freely."
+      ],
+      "numbers": [
+        {
+          "value": "no figure given",
+          "measures": "declining attention to news among Americans",
+          "source": "Pew Research Center",
+          "source_url": "https://www.pewresearch.org/short-reads/2025/12/03/americans-are-following-the-news-less-closely-than-they-used-to/",
+          "as_cited_by": "Benjamin Toff"
+        }
+      ],
+      "entities": [
+        {
+          "name": "McClatchy",
+          "kind": "organisation",
+          "said": "Reportedly eager to lead in replacing newsrooms with AI tools."
+        },
+        {
+          "name": "Pew Research Center",
+          "kind": "organisation",
+          "said": "Source for declining news attention."
+        },
+        {
+          "name": "Minnesota Journalism Center, University of Minnesota",
+          "kind": "organisation",
+          "said": "Author's affiliations."
+        }
+      ],
+      "quote": "It is not enough to merely meet audiences where they are.",
+      "quote_status": "as-extracted",
+      "recommendations": [
+        "Make the human labour behind reporting visible.",
+        "Use social channels as showcases that drive people to owned products, not to maximise reach.",
+        "Move audiences to owned spaces for ads and subscriptions.",
+        "Differentiate authentic journalism from synthetic competitors."
+      ],
+      "predictions": [
+        {
+          "text": "Digital spaces will keep declining into AI-generated content.",
+          "checkable": false
+        },
+        {
+          "text": "Some news organisations will replace newsrooms with AI to produce content at scale.",
+          "checkable": false
+        },
+        {
+          "text": "Other outlets will reject fighting AI with AI and emphasise human reporting.",
+          "checkable": false
+        },
+        {
+          "text": "Audience attention to news will keep falling.",
+          "checkable": false
+        }
+      ],
+      "tags": [
+        "ai-skepticism",
+        "provenance-trust",
+        "audience",
+        "platforms",
+        "subscriptions"
+      ],
+      "themes": [
+        "business-models",
+        "provenance-and-proof-of-human",
+        "sceptics-and-offline"
+      ],
+      "evidence_strength": "opinion",
+      "verification": {
+        "status": "extracted",
+        "read_at": "2026-12-11",
+        "checked_at": null,
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/artisanal-organic-all-natural-news.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -6673,7 +8328,82 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/the-builder-journalist-is-the-new-creator-journalist.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-builder-journalist-is-the-new-creator-journalist.json",
+        "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+      }
+    },
+    {
+      "slug": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop",
+      "url": "https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/",
+      "author": {
+        "name": "Ethan Toven-Lindsey",
+        "id": "ethan-toven-lindsey",
+        "role": null,
+        "organisation": null,
+        "role_as_stated": "editor-in-chief of KQED"
+      },
+      "headline": "The news industry will stop worrying and learn to love AI slop",
+      "thesis": "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's feed, Toven-Lindsey argues publishers should stop fighting entertainment for attention in social feeds. As feeds fill with low-quality AI content, real journalism will stand out by contrast, and audiences will enjoy both while knowing which is which.",
+      "claims": [
+        "AI-generated 'slop' can be genuinely entertaining, and its volume will keep growing.",
+        "Publishers chasing attention against entertainment are playing a game they cannot win.",
+        "Audience expectations of social feeds are drifting away from what they want from news sites and apps.",
+        "Social platforms still matter to publishers, but not as the core of news consumption."
+      ],
+      "numbers": [],
+      "entities": [
+        {
+          "name": "KQED",
+          "kind": "organisation",
+          "said": "Author's newsroom; Bay Area storm coverage used as an example of news people seek out"
+        },
+        {
+          "name": "TikTok, Instagram and Facebook",
+          "kind": "organisation",
+          "said": "Platforms where publishers still post but where news use is drifting"
+        },
+        {
+          "name": "YouTube",
+          "kind": "organisation",
+          "said": "Younger generations love influencer content there"
+        }
+      ],
+      "quote": "I didn't hate them.",
+      "quote_status": "as-extracted",
+      "recommendations": [
+        "Stop competing for space in the attention economy.",
+        "Position journalism as the trustworthy contrast to the flood of synthetic content."
+      ],
+      "predictions": [
+        {
+          "text": "In 2027 publishers will accept AI slop in feeds and define themselves against it.",
+          "checkable": false
+        },
+        {
+          "text": "Audiences will consume both slop and news and be able to tell them apart.",
+          "checkable": false
+        },
+        {
+          "text": "Local news sites will be where people turn for fast, accurate answers on local matters.",
+          "checkable": false
+        }
+      ],
+      "tags": [
+        "ai-in-newsroom",
+        "platforms",
+        "audience",
+        "provenance-trust",
+        "local-news"
+      ],
+      "themes": [
+        "provenance-and-proof-of-human"
+      ],
+      "evidence_strength": "anecdote",
+      "verification": {
+        "status": "extracted",
+        "read_at": "2026-12-11",
+        "checked_at": null,
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -6732,7 +8462,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/well-adapt-to-an-audience-that-is-unlearning-how-to-read.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/well-adapt-to-an-audience-that-is-unlearning-how-to-read.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -6836,7 +8566,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/california-continues-to-be-a-bright-spot-for-local-news.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/california-continues-to-be-a-bright-spot-for-local-news.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -6922,7 +8652,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/well-see-a-for-profit-boom-in-local-news.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/well-see-a-for-profit-boom-in-local-news.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -7030,7 +8760,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-bad-romance-with-prediction-markets.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-bad-romance-with-prediction-markets.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -7163,7 +8893,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/news-organizations-will-finally-understand-the-value-of-what-they-produce.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/news-organizations-will-finally-understand-the-value-of-what-they-produce.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -7248,7 +8978,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/the-next-j-school-class-already-has-millions-of-followers.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-next-j-school-class-already-has-millions-of-followers.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -7365,7 +9095,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/subscriptions-stop-being-about-access.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/subscriptions-stop-being-about-access.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -7432,7 +9162,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -7530,7 +9260,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/behold-a-new-cottage-industry-of-journalism-entrepreneurs.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/behold-a-new-cottage-industry-of-journalism-entrepreneurs.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -7641,7 +9371,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/journalism-will-confront-its-crisis-of-imagination.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/journalism-will-confront-its-crisis-of-imagination.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -7765,7 +9495,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/without-investment-the-spanish-language-gap-will-widen.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/without-investment-the-spanish-language-gap-will-widen.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     },
@@ -7860,7 +9590,7 @@
         "status": "extracted",
         "read_at": "2026-12-11",
         "checked_at": null,
-        "extract": "SGit-AI/SGit-AI__Website__Newsroom@5f22045d069:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust.json",
+        "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust.json",
         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
       }
     }

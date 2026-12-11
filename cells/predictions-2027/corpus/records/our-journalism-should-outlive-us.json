@@ -1,0 +1,87 @@
+{
+  "slug": "our-journalism-should-outlive-us",
+  "url": "https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/",
+  "author": {
+    "name": "Dana Lacey",
+    "id": "dana-lacey",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "manages subscription partnerships for The Atlantic"
+  },
+  "headline": "Our journalism should outlive us",
+  "thesis": "Having seen much of her own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. She urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content.",
+  "claims": [
+    "Journalism disappears through CMS migrations, acquisitions, bankruptcies and careless staff departures.",
+    "Librarians have long experience preserving digital content and metadata through format changes.",
+    "A library technology ecosystem exists that publishers largely do not know about.",
+    "Flaming Hydra is building an open-source tool letting newsletter writers produce archives that libraries can buy and lend."
+  ],
+  "numbers": [
+    {
+      "value": "2021",
+      "measures": "Report on the state of digital news preservation",
+      "source": "The State of Digital News Preservation 2021 (RJI)",
+      "source_url": "https://rjionline.org/rji/wp-content/uploads/sites/2/2021/03/The-State-of-Digital-News-Preservation-2021-04-19.pdf#page=115",
+      "as_cited_by": "Dana Lacey"
+    },
+    {
+      "value": "10 years",
+      "measures": "Author's career as a journalist",
+      "source": "author, unsourced",
+      "source_url": null
+    }
+  ],
+  "entities": [
+    {
+      "name": "The Atlantic",
+      "kind": "organisation",
+      "said": "Author's employer; her library work began through her role there"
+    },
+    {
+      "name": "Charleston Conference",
+      "kind": "organisation",
+      "said": "Where she encountered library technology publishers should know about"
+    },
+    {
+      "name": "Flaming Hydra",
+      "kind": "organisation",
+      "said": "Writers' cooperative building an open-source archiving tool for newsletters"
+    }
+  ],
+  "quote": "We should start having these conversations now.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Talk to librarians and learn from library preservation tools.",
+    "When choosing a CMS, check what can be exported, including photos, captions and corrections.",
+    "Keep copies of work outside the publishing platform and check they stay readable.",
+    "Draw up archive 'estate plans' with libraries covering ownership, acquisition and shutdown.",
+    "Start these conversations now."
+  ],
+  "predictions": [
+    {
+      "text": "Asking how journalism can outlive its publisher will become a routine question, not just a crisis one.",
+      "checkable": false
+    },
+    {
+      "text": "That question will shape tech stack choices, partnerships and long-term planning.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "data-and-archives",
+    "builders",
+    "funding-business-model"
+  ],
+  "themes": [
+    "builders-and-open-models",
+    "business-models"
+  ],
+  "evidence_strength": "anecdote",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/our-journalism-should-outlive-us.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

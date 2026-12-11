@@ -1,0 +1,61 @@
+{
+  "slug": "ai-will-make-the-best-journalists-even-more-essential",
+  "url": "https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/",
+  "author": {
+    "name": "Phoebe Connelly",
+    "id": "phoebe-connelly",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "leads AI strategy for content creation products at Bloomberg"
+  },
+  "headline": "AI will make the best journalists even more essential",
+  "thesis": "Drawing on her dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public.",
+  "claims": [
+    "OSINT journalists say tools are learned by applying them to real reporting problems, not tutorials.",
+    "Leading journalists already use LLMs to find angles in datasets, automate web navigation and sketch visualisations.",
+    "Verification, context and second sourcing remain the reporter's job.",
+    "Understanding LLMs helps journalists spot polished but shallow AI reasoning.",
+    "Human value lies in surfacing non-public information such as hidden data, backstory and human knowledge."
+  ],
+  "numbers": [],
+  "entities": [
+    {
+      "name": "Bloomberg",
+      "kind": "organisation",
+      "said": "Author's employer, where she leads AI strategy for content creation products"
+    }
+  ],
+  "quote": "LLMs are a means to an end.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Use AI tools hands-on in real reporting to learn them.",
+    "Take care with sensitive material and sources when using AI.",
+    "Keep fact-checking, context-checking and second sourcing.",
+    "Use knowledge of AI's capabilities to define what human reporting adds."
+  ],
+  "predictions": [
+    {
+      "text": "The the majority of forward-looking newsrooms will use AI across every part of the job next year.",
+      "checkable": false
+    },
+    {
+      "text": "Top journalists will concentrate on information that is not publicly accessible.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "ai-in-newsroom",
+    "education-talent"
+  ],
+  "themes": [
+    "the-rest"
+  ],
+  "evidence_strength": "anecdote",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/ai-will-make-the-best-journalists-even-more-essential.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

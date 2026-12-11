@@ -1,0 +1,270 @@
+{
+  "id": "mistrust-of-national-outlets-will-grow",
+  "kind": "prediction",
+  "title": "Mistrust of national outlets will grow",
+  "source_url": "https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Mistrust of national outlets will grow",
+      "kind": "piece",
+      "summary": "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. She predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive. Quote: \"Older people may continue to watch CNN, but Gen Z will not.\""
+    },
+    {
+      "id": "person:celeste-headlee",
+      "label": "Celeste Headlee",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Headlee argues that after two years of relentless major news, the bar for what counts as…",
+      "kind": "claim",
+      "summary": "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. She predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive."
+    },
+    {
+      "id": "claim-1",
+      "label": "Colleagues were indifferent to a nationwide FAA ground stop, showing a raised threshold…",
+      "kind": "claim",
+      "summary": "Colleagues were indifferent to a nationwide FAA ground stop, showing a raised threshold for crisis news."
+    },
+    {
+      "id": "claim-2",
+      "label": "Americans trust local news more than national sources, though that trust has slipped…",
+      "kind": "claim",
+      "summary": "Americans trust local news more than national sources, though that trust has slipped somewhat."
+    },
+    {
+      "id": "claim-3",
+      "label": "Billionaire ownership of national outlets is damaging their trust as views of the very…",
+      "kind": "claim",
+      "summary": "Billionaire ownership of national outlets is damaging their trust as views of the very wealthy sour."
+    },
+    {
+      "id": "claim-4",
+      "label": "Corporate ownership increasingly signals untrustworthiness",
+      "kind": "claim",
+      "summary": "Corporate ownership increasingly signals untrustworthiness."
+    },
+    {
+      "id": "claim-5",
+      "label": "Small hyper-local newsrooms such as The 51st show a viable model",
+      "kind": "claim",
+      "summary": "Small hyper-local newsrooms such as The 51st show a viable model."
+    },
+    {
+      "id": "org-faa",
+      "label": "FAA",
+      "kind": "organisation",
+      "summary": "Grounded flights nationwide after a systems outage that drew little attention."
+    },
+    {
+      "id": "org-51st",
+      "label": "The 51st",
+      "kind": "organisation",
+      "summary": "Hyper-local DC newsroom cited as a model."
+    },
+    {
+      "id": "org-tiny-news-collective",
+      "label": "Tiny News Collective",
+      "kind": "organisation",
+      "summary": "Supports small newsrooms."
+    },
+    {
+      "id": "org-cnn",
+      "label": "CNN",
+      "kind": "organisation",
+      "summary": "Older audiences may keep watching but Gen Z will not."
+    },
+    {
+      "id": "org-morgan-state-university",
+      "label": "Morgan State University",
+      "kind": "organisation",
+      "summary": "Author's employer."
+    },
+    {
+      "id": "prediction-1",
+      "label": "Crisis coverage will thin, with major stories leaving front pages faster",
+      "kind": "prediction",
+      "summary": "Crisis coverage will thin, with major stories leaving front pages faster."
+    },
+    {
+      "id": "prediction-2",
+      "label": "The gap between local and national outlets will widen sharply",
+      "kind": "prediction",
+      "summary": "The gap between local and national outlets will widen sharply."
+    },
+    {
+      "id": "prediction-3",
+      "label": "Mistrust of national outlets will grow",
+      "kind": "prediction",
+      "summary": "Mistrust of national outlets will grow."
+    },
+    {
+      "id": "prediction-4",
+      "label": "Gen Z will largely skip national outlets such as CNN",
+      "kind": "prediction",
+      "summary": "Gen Z will largely skip national outlets such as CNN."
+    },
+    {
+      "id": "prediction-5",
+      "label": "Local outlets posting natively on social platforms will be well positioned to survive",
+      "kind": "prediction",
+      "summary": "Local outlets posting natively on social platforms will be well positioned to survive."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Build small, hyper-local teams whose journalists use social media naturally (implied)",
+      "kind": "recommendation",
+      "summary": "Build small, hyper-local teams whose journalists use social media naturally (implied)."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:celeste-headlee",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-faa",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-51st",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-tiny-news-collective",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-cnn",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-morgan-state-university",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-4",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-5",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

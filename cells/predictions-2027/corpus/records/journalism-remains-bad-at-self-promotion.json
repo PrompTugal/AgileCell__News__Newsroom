@@ -1,0 +1,92 @@
+{
+  "slug": "journalism-remains-bad-at-self-promotion",
+  "url": "https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/",
+  "author": {
+    "name": "Garry Pierre-Pierre",
+    "id": "garry-pierre-pierre",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "a Pulitzer Prize-winning former journalist at The New York Times and founder of The Haitian Times"
+  },
+  "headline": "Journalism remains bad at self-promotion",
+  "thesis": "Pierre-Pierre argues journalism has never made a convincing case for its own value, having assumed it was self-evident while advertising paid the bills. With advertising gone to platforms and philanthropy unreliable, local outlets must drop clinical distance and treat communities as partners who understand and support the work.",
+  "claims": [
+    "Coverage of the news industry's own collapse was gloomy, unlike coverage of other bailed-out industries.",
+    "Advertising revenue has moved to platforms and philanthropic support can vanish when funders shift priorities.",
+    "Journalists built extractive relationships with sources rather than genuine community ties.",
+    "Local outlets such as Baltimore Beat and The Platia show community-partnership models working.",
+    "Bringing community leaders into industry discussions builds understanding of journalism's finances."
+  ],
+  "numbers": [],
+  "entities": [
+    {
+      "name": "The Haitian Times",
+      "kind": "organisation",
+      "said": "Author's outlet, where he engages the community directly"
+    },
+    {
+      "name": "The New York Times",
+      "kind": "organisation",
+      "said": "Author's former employer"
+    },
+    {
+      "name": "Baltimore Beat",
+      "kind": "organisation",
+      "said": "Pay-what-you-can ads for local businesses and newspaper boxes doubling as resource points"
+    },
+    {
+      "name": "The Platia",
+      "kind": "organisation",
+      "said": "Philadelphia publication described as journalism as mutual aid"
+    },
+    {
+      "name": "Ford Foundation",
+      "kind": "organisation",
+      "said": "Hosted a journalism gathering attended by Haitian community leaders"
+    },
+    {
+      "name": "CNN",
+      "kind": "organisation",
+      "said": "Example of prominence wrongly equated with wealth"
+    }
+  ],
+  "quote": "That luxury no longer exists.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Build real community relationships rather than extractive source relationships.",
+    "Make an explicit case for why audiences should pay for local journalism.",
+    "Involve community members in conversations about the industry's challenges.",
+    "Experiment with models such as pay-what-you-can advertising."
+  ],
+  "predictions": [
+    {
+      "text": "Journalism will continue to struggle to promote its value while local outlets look for a business model.",
+      "checkable": false
+    },
+    {
+      "text": "Local media will rely more on audiences as symbiotic partners.",
+      "checkable": false
+    },
+    {
+      "text": "More publishers will adopt community engagement approaches.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "local-news",
+    "funding-business-model",
+    "audience",
+    "platforms"
+  ],
+  "themes": [
+    "business-models"
+  ],
+  "evidence_strength": "anecdote",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/journalism-remains-bad-at-self-promotion.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

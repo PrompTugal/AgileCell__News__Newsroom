@@ -1,0 +1,249 @@
+{
+  "id": "chris-krewson",
+  "kind": "author",
+  "title": "Chris Krewson: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "a-california-policy-byproduct-toughens-up-independent-publishers/piece",
+      "label": "A California policy byproduct toughens up independent publishers",
+      "kind": "piece",
+      "summary": "Krewson argues that California's new journalist tax credit, which requires recipients to carry media liability insurance, will have a welcome side effect: pushing independent publishers to insure themselves against lawsuits that could otherwise destroy them. He welcomes the financial boost but is more excited about the reduction in legal risk, and notes insurance may also unlock local news financing. Quote: \"Yes, the tax credits will be a welcome bolstering of bottom lines.\""
+    },
+    {
+      "id": "person:chris-krewson",
+      "label": "Chris Krewson",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "a-california-policy-byproduct-toughens-up-independent-publishers/claim",
+      "label": "Krewson argues that California's new journalist tax credit, which requires recipients to…",
+      "kind": "claim",
+      "summary": "Krewson argues that California's new journalist tax credit, which requires recipients to carry media liability insurance, will have a welcome side effect: pushing independent publishers to insure themselves against lawsuits that could otherwise destroy them. He welcomes the financial boost but is more excited about the reduction in legal risk, and notes insurance may also unlock local news financing."
+    },
+    {
+      "id": "a-california-policy-byproduct-toughens-up-independent-publishers/claim-1",
+      "label": "Many independent publishers lack media liability insurance and could be wiped out by a…",
+      "kind": "claim",
+      "summary": "Many independent publishers lack media liability insurance and could be wiped out by a single lawsuit."
+    },
+    {
+      "id": "a-california-policy-byproduct-toughens-up-independent-publishers/claim-2",
+      "label": "Publishers often prioritise spending on freelance help over insurance",
+      "kind": "claim",
+      "summary": "Publishers often prioritise spending on freelance help over insurance."
+    },
+    {
+      "id": "a-california-policy-byproduct-toughens-up-independent-publishers/claim-3",
+      "label": "California's tax credit makes media liability insurance a condition of eligibility",
+      "kind": "claim",
+      "summary": "California's tax credit makes media liability insurance a condition of eligibility."
+    },
+    {
+      "id": "a-california-policy-byproduct-toughens-up-independent-publishers/claim-4",
+      "label": "Proof of insurance may help publishers access local news financing from Social Finance",
+      "kind": "claim",
+      "summary": "Proof of insurance may help publishers access local news financing from Social Finance."
+    },
+    {
+      "id": "a-california-policy-byproduct-toughens-up-independent-publishers/org-lion-publishers",
+      "label": "LION Publishers",
+      "kind": "organisation",
+      "summary": "Author's organisation; runs the Audits programme and advises members to insure."
+    },
+    {
+      "id": "a-california-policy-byproduct-toughens-up-independent-publishers/org-state-of-california",
+      "label": "State of California",
+      "kind": "organisation",
+      "summary": "Enacted the journalist tax credit, signed by Governor Newsom, requiring liability insurance."
+    },
+    {
+      "id": "a-california-policy-byproduct-toughens-up-independent-publishers/org-calmatters",
+      "label": "CalMatters",
+      "kind": "organisation",
+      "summary": "Linked coverage of the local news tax breaks."
+    },
+    {
+      "id": "a-california-policy-byproduct-toughens-up-independent-publishers/org-social-finance",
+      "label": "Social Finance",
+      "kind": "organisation",
+      "summary": "Offers $21 million in local news financing that insurance may help unlock."
+    },
+    {
+      "id": "a-california-policy-byproduct-toughens-up-independent-publishers/prediction-1",
+      "label": "California's tax credit will make media liability insurance more common among independent…",
+      "kind": "prediction",
+      "summary": "California's tax credit will make media liability insurance more common among independent publishers  (checkable)."
+    },
+    {
+      "id": "a-california-policy-byproduct-toughens-up-independent-publishers/evidence-1",
+      "label": "about 40 percent",
+      "kind": "evidence",
+      "summary": "Publishers LION works with that do not carry media liability insurance. Source: LION Publishers Audits program, as cited by Chris Krewson."
+    },
+    {
+      "id": "a-california-policy-byproduct-toughens-up-independent-publishers/evidence-2",
+      "label": "up to $20,000",
+      "kind": "evidence",
+      "summary": "California tax credit per full-time newsroom journalist, tax years 2027 to 2031. Source: California Franchise Tax Board, as cited by Chris Krewson."
+    },
+    {
+      "id": "a-california-policy-byproduct-toughens-up-independent-publishers/evidence-3",
+      "label": "$7,500",
+      "kind": "evidence",
+      "summary": "California tax credit per part-time newsroom journalist, tax years 2027 to 2031. Source: California Franchise Tax Board, as cited by Chris Krewson."
+    },
+    {
+      "id": "a-california-policy-byproduct-toughens-up-independent-publishers/evidence-4",
+      "label": "$21 million",
+      "kind": "evidence",
+      "summary": "Local news financing fund. Source: Social Finance, as cited by Chris Krewson."
+    },
+    {
+      "id": "a-california-policy-byproduct-toughens-up-independent-publishers/recommendation-1",
+      "label": "Carry media liability insurance",
+      "kind": "recommendation",
+      "summary": "Carry media liability insurance."
+    },
+    {
+      "id": "a-california-policy-byproduct-toughens-up-independent-publishers/recommendation-2",
+      "label": "Use proof of coverage to pursue financing such as Social Finance's local news fund",
+      "kind": "recommendation",
+      "summary": "Use proof of coverage to pursue financing such as Social Finance's local news fund."
+    }
+  ],
+  "edges": [
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/piece",
+      "to": "person:chris-krewson",
+      "rel": "authored-by"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/piece",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/claim",
+      "rel": "states"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/piece",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/claim-1",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/piece",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/claim-2",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/piece",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/claim-3",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/piece",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/claim-4",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/claim",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/org-lion-publishers",
+      "rel": "cites"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/claim",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/org-state-of-california",
+      "rel": "cites"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/claim",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/org-calmatters",
+      "rel": "cites"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/claim",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/org-social-finance",
+      "rel": "cites"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/piece",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/claim",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/evidence-1",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/evidence-1",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/org-lion-publishers",
+      "rel": "cites"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/evidence-2",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/evidence-3",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/evidence-4",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/evidence-4",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/org-social-finance",
+      "rel": "cites"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/piece",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/recommendation-1",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/piece",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "a-california-policy-byproduct-toughens-up-independent-publishers/recommendation-2",
+      "to": "a-california-policy-byproduct-toughens-up-independent-publishers/claim",
+      "rel": "answers"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#evidence-1> a pred:Evidence ;
+    rdfs:label "one"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#org-pangram> ;
+    pred:kind "evidence" ;
+    pred:summary "Confirmed human-written text Pangram says it misflagged in its bounty challenge. Source: Pangram, via an X post, as cited by Sam Mintz."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim> .
+
+<https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#evidence-2> a pred:Evidence ;
+    rdfs:label "4,000 times"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#org-pangram> ;
+    pred:kind "evidence" ;
+    pred:summary "Repetitions of a six-word line in the poem that was the misflagged case. Source: Pangram, via an X post, as cited by Sam Mintz."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim> .
+
+<https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#piece> a pred:Piece ;
+    rdfs:label "AI detectors become must-have software for anyone working in journalism"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/sam-mintz> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-1>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-2>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-3>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-4>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-5>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#recommendation-1> ;
+    pred:summary "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. He acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions. Quote: \"Pangram is controversial, and far from perfect.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/> .
+
+<https://promptugal.news/id/pred/person/sam-mintz> a pred:Person ;
+    rdfs:label "Sam Mintz"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-1> a pred:Claim ;
+    rdfs:label "Good AI writing now exists and is hard to spot by eye"@en ;
+    pred:kind "claim" ;
+    pred:summary "Good AI writing now exists and is hard to spot by eye."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim> .
+
+<https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-2> a pred:Claim ;
+    rdfs:label "Pangram leads the available detectors, though controversial and imperfect"@en ;
+    pred:kind "claim" ;
+    pred:summary "Pangram leads the available detectors, though controversial and imperfect."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim> .
+
+<https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-3> a pred:Claim ;
+    rdfs:label "Detection matters for hiring, judging whether freelancers can deliver and understanding…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Detection matters for hiring, judging whether freelancers can deliver and understanding whose views official statements reflect."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim> .
+
+<https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-4> a pred:Claim ;
+    rdfs:label "Not knowing whether a human wrote something unsettles readers"@en ;
+    pred:kind "claim" ;
+    pred:summary "Not knowing whether a human wrote something unsettles readers."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim> .
+
+<https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-5> a pred:Claim ;
+    rdfs:label "Pangram's bounty for human-written work it misflagged reportedly turned up only one…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Pangram's bounty for human-written work it misflagged reportedly turned up only one confirmed case."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim> .
+
+<https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#org-brookline-news> a pred:Organisation ;
+    rdfs:label "Brookline.News"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/brookline-news> ;
+    pred:kind "organisation" ;
+    pred:summary "Author's outlet."@en .
+
+<https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Use detectors to prompt questions rather than issue verdicts (implied)"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Use detectors to prompt questions rather than issue verdicts (implied)."@en .
+
+<https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-1> a pred:Prediction ;
+    rdfs:label "Checking for AI will become a routine part of running a newsroom"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Checking for AI will become a routine part of running a newsroom."@en .
+
+<https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-2> a pred:Prediction ;
+    rdfs:label "Debate will move from whether to use detectors to how to use them well"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Debate will move from whether to use detectors to how to use them well."@en .
+
+<https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-3> a pred:Prediction ;
+    rdfs:label "Arguments about AI detection will increase"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Arguments about AI detection will increase."@en .
+
+<https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#org-pangram> a pred:Organisation ;
+    rdfs:label "Pangram"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/pangram> ;
+    pred:kind "organisation" ;
+    pred:summary "AI-writing detector the author uses and rates ahead of the alternatives, despite controversy."@en .
+
+<https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim> a pred:Claim ;
+    rdfs:label "Mintz, who uses AI for research, transcription and editing, argues that AI-writing…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#org-brookline-news>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#org-pangram> ;
+    pred:kind "claim" ;
+    pred:summary "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. He acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-3> .
+

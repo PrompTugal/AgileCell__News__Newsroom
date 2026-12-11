@@ -1,0 +1,217 @@
+{
+  "id": "no-more-gates",
+  "kind": "prediction",
+  "title": "No more \"-gates\"",
+  "source_url": "https://www.niemanlab.org/2026/12/no-more-gates/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "No more \"-gates\"",
+      "kind": "piece",
+      "summary": "Adair argues that attaching '-gate' to scandals, a habit dating from Watergate, is a lazy cliché that has spread to hundreds of unrelated controversies despite years of criticism. He playfully predicts that in 2027 headline writers and pundits will finally recognise it as lame and stop using it. Quote: \"The practice is tiring but understandable.\""
+    },
+    {
+      "id": "person:bill-adair",
+      "label": "Bill Adair",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Adair argues that attaching '-gate' to scandals, a habit dating from Watergate, is a lazy…",
+      "kind": "claim",
+      "summary": "Adair argues that attaching '-gate' to scandals, a habit dating from Watergate, is a lazy cliché that has spread to hundreds of unrelated controversies despite years of criticism. He playfully predicts that in 2027 headline writers and pundits will finally recognise it as lame and stop using it."
+    },
+    {
+      "id": "claim-1",
+      "label": "The '-gate' suffix began with Watergate and has spread widely",
+      "kind": "claim",
+      "summary": "The '-gate' suffix began with Watergate and has spread widely."
+    },
+    {
+      "id": "claim-2",
+      "label": "It functions as a libfix, a fragment turned productive suffix",
+      "kind": "claim",
+      "summary": "It functions as a libfix, a fragment turned productive suffix."
+    },
+    {
+      "id": "claim-3",
+      "label": "It is a cliché rather than a creative choice",
+      "kind": "claim",
+      "summary": "It is a cliché rather than a creative choice."
+    },
+    {
+      "id": "claim-4",
+      "label": "Critics, including a 2012 Chicago Tribune column, have long complained about it",
+      "kind": "claim",
+      "summary": "Critics, including a 2012 Chicago Tribune column, have long complained about it."
+    },
+    {
+      "id": "org-chicago-tribune",
+      "label": "Chicago Tribune",
+      "kind": "organisation",
+      "summary": "Writer Rob Manker criticised the suffix in 2012."
+    },
+    {
+      "id": "org-society-for-the-promotion-of-good-grammar",
+      "label": "Society for the Promotion of Good Grammar",
+      "kind": "organisation",
+      "summary": "Founder Martha Brockenbrough questioned Watergate's many imitators."
+    },
+    {
+      "id": "org-onion",
+      "label": "The Onion",
+      "kind": "organisation",
+      "summary": "Satirised the trend."
+    },
+    {
+      "id": "org-wikipedia",
+      "label": "Wikipedia",
+      "kind": "organisation",
+      "summary": "Hosts the list of -gate entries."
+    },
+    {
+      "id": "org-atlantic",
+      "label": "The Atlantic",
+      "kind": "organisation",
+      "summary": "Editor Jeffrey Goldberg was in the Signal chat behind 'Signalgate'."
+    },
+    {
+      "id": "org-duke-university",
+      "label": "Duke University",
+      "kind": "organisation",
+      "summary": "Author's affiliation."
+    },
+    {
+      "id": "prediction-1",
+      "label": "In 2027 headline writers and pundits will realise '-gate' is lame and stop using it",
+      "kind": "prediction",
+      "summary": "In 2027 headline writers and pundits will realise '-gate' is lame and stop using it."
+    },
+    {
+      "id": "evidence-1",
+      "label": "350",
+      "kind": "evidence",
+      "summary": "Entries in Wikipedia's list of -gate scandals and controversies. Source: Wikipedia, as cited by Bill Adair."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Stop using the '-gate' suffix and describe controversies more creatively (implied)",
+      "kind": "recommendation",
+      "summary": "Stop using the '-gate' suffix and describe controversies more creatively (implied)."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:bill-adair",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-chicago-tribune",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-society-for-the-promotion-of-good-grammar",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-onion",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-wikipedia",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-atlantic",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-duke-university",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "org-wikipedia",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

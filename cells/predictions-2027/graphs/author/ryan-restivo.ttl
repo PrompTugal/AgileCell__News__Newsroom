@@ -1,0 +1,121 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#evidence-1> a pred:Evidence ;
+    rdfs:label "no figure given"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#org-pew-research-center> ;
+    pred:kind "evidence" ;
+    pred:summary "Reasons people do not use chatbots. Source: Pew Research Center, as cited by Ryan Restivo."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim> .
+
+<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#piece> a pred:Piece ;
+    rdfs:label "Bet on the builders. Your future depends on it."@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/ryan-restivo> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim>,
+        <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim-1>,
+        <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim-2>,
+        <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim-3>,
+        <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim-4>,
+        <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim-5>,
+        <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#recommendation-3> ;
+    pred:summary "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. He criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things. Quote: \"Innovation in journalism comes from understanding the jobs people face and optimizing for that.\""@en .
+
+<https://promptugal.news/id/pred/person/ryan-restivo> a pred:Person ;
+    rdfs:label "Ryan Restivo"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim-1> a pred:Claim ;
+    rdfs:label "People are more capable than organisations give them credit for"@en ;
+    pred:kind "claim" ;
+    pred:summary "People are more capable than organisations give them credit for."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim> .
+
+<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim-2> a pred:Claim ;
+    rdfs:label "Journalism too often rejects ideas outright instead of probing them with follow-up…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalism too often rejects ideas outright instead of probing them with follow-up questions."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim> .
+
+<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim-3> a pred:Claim ;
+    rdfs:label "Innovation comes from understanding the jobs people need done"@en ;
+    pred:kind "claim" ;
+    pred:summary "Innovation comes from understanding the jobs people need done."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim> .
+
+<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim-4> a pred:Claim ;
+    rdfs:label "Many organisational structures are too rigid, and herding turns good practice into mere…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Many organisational structures are too rigid, and herding turns good practice into mere shared practices."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim> .
+
+<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim-5> a pred:Claim ;
+    rdfs:label "Independent projects such as fellowships can transform the people who pursue them"@en ;
+    pred:kind "claim" ;
+    pred:summary "Independent projects such as fellowships can transform the people who pursue them."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim> .
+
+<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#org-bananaball> a pred:Organisation ;
+    rdfs:label "Bananaball"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Example of someone reinventing baseball"@en .
+
+<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#org-reynolds-journalism-institute-rji> a pred:Organisation ;
+    rdfs:label "Reynolds Journalism Institute (RJI)"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Funded the author's fellowship; current fellows said to be building valuable tools"@en .
+
+<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#org-yeseo> a pred:Organisation ;
+    rdfs:label "YESEO"@en ;
+    pred:kind "organisation" ;
+    pred:summary "The author's fellowship project"@en .
+
+<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Leaders should support staff with distinctive ideas and give them room to build"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Leaders should support staff with distinctive ideas and give them room to build."@en .
+
+<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Respond to proposals with 'did you consider...?' rather than a flat no"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Respond to proposals with 'did you consider...?' rather than a flat no."@en .
+
+<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Let teams work beyond their formal scope"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Let teams work beyond their formal scope."@en .
+
+<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#org-pew-research-center> a pred:Organisation ;
+    rdfs:label "Pew Research Center"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Poll on why people do not use chatbots"@en .
+
+<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#prediction-1> a pred:Prediction ;
+    rdfs:label "The individuals newsrooms back will help the industry embrace innovation"@en ;
+    pred:kind "prediction" ;
+    pred:summary "The individuals newsrooms back will help the industry embrace innovation."@en .
+
+<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#prediction-2> a pred:Prediction ;
+    rdfs:label "Newsrooms will need to move away from herding towards bolder ideas"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Newsrooms will need to move away from herding towards bolder ideas."@en .
+
+<https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim> a pred:Claim ;
+    rdfs:label "Restivo argues newsroom leaders should back individuals with bold ideas and room to…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#org-bananaball>,
+        <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#org-pew-research-center>,
+        <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#org-reynolds-journalism-institute-rji>,
+        <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#org-yeseo> ;
+    pred:kind "claim" ;
+    pred:summary "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. He criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#prediction-2> .
+

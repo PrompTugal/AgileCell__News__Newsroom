@@ -1,0 +1,238 @@
+{
+  "id": "angele-christin",
+  "kind": "author",
+  "title": "Angèle Christin: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "influencers-are-not-one-thing/piece",
+      "label": "Influencers are not one thing",
+      "kind": "piece",
+      "summary": "Christin argues that 'influencer' lumps together very different careers, and that a creator's revenue model shapes what they publish. From seven years of research she identifies hucksters (sponsorship), entertainers (platform ad shares) and gurus (direct audience payments), each with distinct content incentives that AI is amplifying. Quote: \"In 2027, we need to change how we talk about social media influencers.\""
+    },
+    {
+      "id": "person:angele-christin",
+      "label": "Angèle Christin",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "influencers-are-not-one-thing/claim",
+      "label": "Christin argues that 'influencer' lumps together very different careers, and that a…",
+      "kind": "claim",
+      "summary": "Christin argues that 'influencer' lumps together very different careers, and that a creator's revenue model shapes what they publish. From seven years of research she identifies hucksters (sponsorship), entertainers (platform ad shares) and gurus (direct audience payments), each with distinct content incentives that AI is amplifying."
+    },
+    {
+      "id": "influencers-are-not-one-thing/claim-1",
+      "label": "Sponsorship-funded 'hucksters' are pushed by brand safety towards bland, consumerist…",
+      "kind": "claim",
+      "summary": "Sponsorship-funded 'hucksters' are pushed by brand safety towards bland, consumerist, apolitical content."
+    },
+    {
+      "id": "influencers-are-not-one-thing/claim-2",
+      "label": "Ad-share-funded 'entertainers' chase views and watch time, favouring extreme and shocking…",
+      "kind": "claim",
+      "summary": "Ad-share-funded 'entertainers' chase views and watch time, favouring extreme and shocking material."
+    },
+    {
+      "id": "influencers-are-not-one-thing/claim-3",
+      "label": "Audience-funded 'gurus' depend on loyalty, which can encourage polarising us-versus-them…",
+      "kind": "claim",
+      "summary": "Audience-funded 'gurus' depend on loyalty, which can encourage polarising us-versus-them content and feuds."
+    },
+    {
+      "id": "influencers-are-not-one-thing/claim-4",
+      "label": "These incentives explain the mix of bland and inflammatory content in feeds, and AI…",
+      "kind": "claim",
+      "summary": "These incentives explain the mix of bland and inflammatory content in feeds, and AI intensifies them."
+    },
+    {
+      "id": "influencers-are-not-one-thing/claim-5",
+      "label": "The 'influencer' label is condescending and gendered, and many creators are hybrids",
+      "kind": "claim",
+      "summary": "The 'influencer' label is condescending and gendered, and many creators are hybrids."
+    },
+    {
+      "id": "influencers-are-not-one-thing/org-stanford-university",
+      "label": "Stanford University",
+      "kind": "organisation",
+      "summary": "Author's employer"
+    },
+    {
+      "id": "influencers-are-not-one-thing/org-university-of-chicago-press",
+      "label": "University of Chicago Press",
+      "kind": "organisation",
+      "summary": "Publisher of her book 'Gurus, Hucksters, Entertainers'"
+    },
+    {
+      "id": "influencers-are-not-one-thing/prediction-1",
+      "label": "In 2027 attention will need to shift to how social media producers make money",
+      "kind": "prediction",
+      "summary": "In 2027 attention will need to shift to how social media producers make money."
+    },
+    {
+      "id": "influencers-are-not-one-thing/prediction-2",
+      "label": "AI will amplify the content patterns of each career path",
+      "kind": "prediction",
+      "summary": "AI will amplify the content patterns of each career path."
+    },
+    {
+      "id": "influencers-are-not-one-thing/evidence-1",
+      "label": "50 million to 200 million",
+      "kind": "evidence",
+      "summary": "People worldwide who identify as influencers or content creators. Source: author, unsourced."
+    },
+    {
+      "id": "influencers-are-not-one-thing/evidence-2",
+      "label": "seven years",
+      "kind": "evidence",
+      "summary": "Length of the author's research. Source: author."
+    },
+    {
+      "id": "influencers-are-not-one-thing/evidence-3",
+      "label": "hundreds",
+      "kind": "evidence",
+      "summary": "Creators interviewed for the research. Source: author."
+    },
+    {
+      "id": "influencers-are-not-one-thing/recommendation-1",
+      "label": "Analyse creators by revenue model rather than as one group",
+      "kind": "recommendation",
+      "summary": "Analyse creators by revenue model rather than as one group."
+    },
+    {
+      "id": "influencers-are-not-one-thing/recommendation-2",
+      "label": "Press for financial transparency from creators, platforms and brands",
+      "kind": "recommendation",
+      "summary": "Press for financial transparency from creators, platforms and brands."
+    }
+  ],
+  "edges": [
+    {
+      "from": "influencers-are-not-one-thing/piece",
+      "to": "person:angele-christin",
+      "rel": "authored-by"
+    },
+    {
+      "from": "influencers-are-not-one-thing/piece",
+      "to": "influencers-are-not-one-thing/claim",
+      "rel": "states"
+    },
+    {
+      "from": "influencers-are-not-one-thing/piece",
+      "to": "influencers-are-not-one-thing/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "influencers-are-not-one-thing/claim-1",
+      "to": "influencers-are-not-one-thing/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "influencers-are-not-one-thing/piece",
+      "to": "influencers-are-not-one-thing/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "influencers-are-not-one-thing/claim-2",
+      "to": "influencers-are-not-one-thing/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "influencers-are-not-one-thing/piece",
+      "to": "influencers-are-not-one-thing/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "influencers-are-not-one-thing/claim-3",
+      "to": "influencers-are-not-one-thing/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "influencers-are-not-one-thing/piece",
+      "to": "influencers-are-not-one-thing/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "influencers-are-not-one-thing/claim-4",
+      "to": "influencers-are-not-one-thing/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "influencers-are-not-one-thing/piece",
+      "to": "influencers-are-not-one-thing/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "influencers-are-not-one-thing/claim-5",
+      "to": "influencers-are-not-one-thing/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "influencers-are-not-one-thing/claim",
+      "to": "influencers-are-not-one-thing/org-stanford-university",
+      "rel": "cites"
+    },
+    {
+      "from": "influencers-are-not-one-thing/claim",
+      "to": "influencers-are-not-one-thing/org-university-of-chicago-press",
+      "rel": "cites"
+    },
+    {
+      "from": "influencers-are-not-one-thing/piece",
+      "to": "influencers-are-not-one-thing/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "influencers-are-not-one-thing/claim",
+      "to": "influencers-are-not-one-thing/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "influencers-are-not-one-thing/piece",
+      "to": "influencers-are-not-one-thing/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "influencers-are-not-one-thing/claim",
+      "to": "influencers-are-not-one-thing/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "influencers-are-not-one-thing/evidence-1",
+      "to": "influencers-are-not-one-thing/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "influencers-are-not-one-thing/evidence-2",
+      "to": "influencers-are-not-one-thing/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "influencers-are-not-one-thing/evidence-3",
+      "to": "influencers-are-not-one-thing/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "influencers-are-not-one-thing/piece",
+      "to": "influencers-are-not-one-thing/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "influencers-are-not-one-thing/recommendation-1",
+      "to": "influencers-are-not-one-thing/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "influencers-are-not-one-thing/piece",
+      "to": "influencers-are-not-one-thing/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "influencers-are-not-one-thing/recommendation-2",
+      "to": "influencers-are-not-one-thing/claim",
+      "rel": "answers"
+    }
+  ]
+}

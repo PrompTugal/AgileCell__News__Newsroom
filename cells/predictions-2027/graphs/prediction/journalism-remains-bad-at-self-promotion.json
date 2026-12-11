@@ -1,0 +1,297 @@
+{
+  "id": "journalism-remains-bad-at-self-promotion",
+  "kind": "prediction",
+  "title": "Journalism remains bad at self-promotion",
+  "source_url": "https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Journalism remains bad at self-promotion",
+      "kind": "piece",
+      "summary": "Pierre-Pierre argues journalism has never made a convincing case for its own value, having assumed it was self-evident while advertising paid the bills. With advertising gone to platforms and philanthropy unreliable, local outlets must drop clinical distance and treat communities as partners who understand and support the work. Quote: \"That luxury no longer exists.\""
+    },
+    {
+      "id": "person:garry-pierre-pierre",
+      "label": "Garry Pierre-Pierre",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Pierre-Pierre argues journalism has never made a convincing case for its own value…",
+      "kind": "claim",
+      "summary": "Pierre-Pierre argues journalism has never made a convincing case for its own value, having assumed it was self-evident while advertising paid the bills. With advertising gone to platforms and philanthropy unreliable, local outlets must drop clinical distance and treat communities as partners who understand and support the work."
+    },
+    {
+      "id": "claim-1",
+      "label": "Coverage of the news industry's own collapse was gloomy, unlike coverage of other…",
+      "kind": "claim",
+      "summary": "Coverage of the news industry's own collapse was gloomy, unlike coverage of other bailed-out industries."
+    },
+    {
+      "id": "claim-2",
+      "label": "Advertising revenue has moved to platforms and philanthropic support can vanish when…",
+      "kind": "claim",
+      "summary": "Advertising revenue has moved to platforms and philanthropic support can vanish when funders shift priorities."
+    },
+    {
+      "id": "claim-3",
+      "label": "Journalists built extractive relationships with sources rather than genuine community…",
+      "kind": "claim",
+      "summary": "Journalists built extractive relationships with sources rather than genuine community ties."
+    },
+    {
+      "id": "claim-4",
+      "label": "Local outlets such as Baltimore Beat and The Platia show community-partnership models…",
+      "kind": "claim",
+      "summary": "Local outlets such as Baltimore Beat and The Platia show community-partnership models working."
+    },
+    {
+      "id": "claim-5",
+      "label": "Bringing community leaders into industry discussions builds understanding of journalism's…",
+      "kind": "claim",
+      "summary": "Bringing community leaders into industry discussions builds understanding of journalism's finances."
+    },
+    {
+      "id": "org-haitian-times",
+      "label": "The Haitian Times",
+      "kind": "organisation",
+      "summary": "Author's outlet, where he engages the community directly"
+    },
+    {
+      "id": "org-new-york-times",
+      "label": "The New York Times",
+      "kind": "organisation",
+      "summary": "Author's former employer"
+    },
+    {
+      "id": "org-baltimore-beat",
+      "label": "Baltimore Beat",
+      "kind": "organisation",
+      "summary": "Pay-what-you-can ads for local businesses and newspaper boxes doubling as resource points"
+    },
+    {
+      "id": "org-platia",
+      "label": "The Platia",
+      "kind": "organisation",
+      "summary": "Philadelphia publication described as journalism as mutual aid"
+    },
+    {
+      "id": "org-ford-foundation",
+      "label": "Ford Foundation",
+      "kind": "organisation",
+      "summary": "Hosted a journalism gathering attended by Haitian community leaders"
+    },
+    {
+      "id": "org-cnn",
+      "label": "CNN",
+      "kind": "organisation",
+      "summary": "Example of prominence wrongly equated with wealth"
+    },
+    {
+      "id": "prediction-1",
+      "label": "Journalism will continue to struggle to promote its value while local outlets look for a…",
+      "kind": "prediction",
+      "summary": "Journalism will continue to struggle to promote its value while local outlets look for a business model."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Local media will rely more on audiences as symbiotic partners",
+      "kind": "prediction",
+      "summary": "Local media will rely more on audiences as symbiotic partners."
+    },
+    {
+      "id": "prediction-3",
+      "label": "More publishers will adopt community engagement approaches",
+      "kind": "prediction",
+      "summary": "More publishers will adopt community engagement approaches."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Build real community relationships rather than extractive source relationships",
+      "kind": "recommendation",
+      "summary": "Build real community relationships rather than extractive source relationships."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Make an explicit case for why audiences should pay for local journalism",
+      "kind": "recommendation",
+      "summary": "Make an explicit case for why audiences should pay for local journalism."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Involve community members in conversations about the industry's challenges",
+      "kind": "recommendation",
+      "summary": "Involve community members in conversations about the industry's challenges."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Experiment with models such as pay-what-you-can advertising",
+      "kind": "recommendation",
+      "summary": "Experiment with models such as pay-what-you-can advertising."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:garry-pierre-pierre",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-haitian-times",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-new-york-times",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-baltimore-beat",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-platia",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-ford-foundation",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-cnn",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

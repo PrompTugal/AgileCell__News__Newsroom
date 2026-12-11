@@ -1,0 +1,99 @@
+{
+  "slug": "a-california-policy-byproduct-toughens-up-independent-publishers",
+  "url": "https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/",
+  "author": {
+    "name": "Chris Krewson",
+    "id": "chris-krewson",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Chris Krewson is the executive director of LION Publishers."
+  },
+  "headline": "A California policy byproduct toughens up independent publishers",
+  "thesis": "Krewson argues that California's new journalist tax credit, which requires recipients to carry media liability insurance, will have a welcome side effect: pushing independent publishers to insure themselves against lawsuits that could otherwise destroy them. He welcomes the financial boost but is more excited about the reduction in legal risk, and notes insurance may also unlock local news financing.",
+  "claims": [
+    "Many independent publishers lack media liability insurance and could be wiped out by a single lawsuit.",
+    "Publishers often prioritise spending on freelance help over insurance.",
+    "California's tax credit makes media liability insurance a condition of eligibility.",
+    "Proof of insurance may help publishers access local news financing from Social Finance."
+  ],
+  "numbers": [
+    {
+      "value": "about 40 percent",
+      "measures": "publishers LION works with that do not carry media liability insurance",
+      "source": "LION Publishers Audits program",
+      "source_url": "https://lionpublishers.com/audit-dashboard/",
+      "as_cited_by": "Chris Krewson"
+    },
+    {
+      "value": "up to $20,000",
+      "measures": "California tax credit per full-time newsroom journalist, tax years 2027 to 2031",
+      "source": "California Franchise Tax Board",
+      "source_url": "https://www.ftb.ca.gov/tax-pros/law/legislation/2025-2026/AB2222-030926.pdf",
+      "as_cited_by": "Chris Krewson"
+    },
+    {
+      "value": "$7,500",
+      "measures": "California tax credit per part-time newsroom journalist, tax years 2027 to 2031",
+      "source": "California Franchise Tax Board",
+      "source_url": "https://www.ftb.ca.gov/tax-pros/law/legislation/2025-2026/AB2222-030926.pdf",
+      "as_cited_by": "Chris Krewson"
+    },
+    {
+      "value": "$21 million",
+      "measures": "local news financing fund",
+      "source": "Social Finance",
+      "source_url": "https://socialfinance.org/news/21m-fund-to-bring-impact-investing-to-local-news/",
+      "as_cited_by": "Chris Krewson"
+    }
+  ],
+  "entities": [
+    {
+      "name": "LION Publishers",
+      "kind": "organisation",
+      "said": "Author's organisation; runs the Audits programme and advises members to insure."
+    },
+    {
+      "name": "State of California",
+      "kind": "organisation",
+      "said": "Enacted the journalist tax credit, signed by Governor Newsom, requiring liability insurance."
+    },
+    {
+      "name": "CalMatters",
+      "kind": "organisation",
+      "said": "Linked coverage of the local news tax breaks."
+    },
+    {
+      "name": "Social Finance",
+      "kind": "organisation",
+      "said": "Offers $21 million in local news financing that insurance may help unlock."
+    }
+  ],
+  "quote": "Yes, the tax credits will be a welcome bolstering of bottom lines.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Carry media liability insurance.",
+    "Use proof of coverage to pursue financing such as Social Finance's local news fund."
+  ],
+  "predictions": [
+    {
+      "text": "California's tax credit will make media liability insurance more common among independent publishers .",
+      "checkable": true
+    }
+  ],
+  "tags": [
+    "local-news",
+    "policy-politics",
+    "funding-business-model"
+  ],
+  "themes": [
+    "business-models"
+  ],
+  "evidence_strength": "data",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/a-california-policy-byproduct-toughens-up-independent-publishers.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

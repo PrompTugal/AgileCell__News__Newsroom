@@ -1,0 +1,296 @@
+{
+  "id": "benjamin-toff",
+  "kind": "author",
+  "title": "Benjamin Toff: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "artisanal-organic-all-natural-news/piece",
+      "label": "Artisanal, organic, all-natural news",
+      "kind": "piece",
+      "summary": "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. He acknowledges this is expensive and unproven as a business. Quote: \"It is not enough to merely meet audiences where they are.\""
+    },
+    {
+      "id": "person:benjamin-toff",
+      "label": "Benjamin Toff",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/claim",
+      "label": "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some…",
+      "kind": "claim",
+      "summary": "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. He acknowledges this is expensive and unproven as a business."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/claim-1",
+      "label": "Feeds are filling with synthetic posts designed to provoke outrage",
+      "kind": "claim",
+      "summary": "Feeds are filling with synthetic posts designed to provoke outrage."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/claim-2",
+      "label": "Some outlets, reportedly including McClatchy, are replacing newsrooms with AI tools for…",
+      "kind": "claim",
+      "summary": "Some outlets, reportedly including McClatchy, are replacing newsrooms with AI tools for cheap scaled content."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/claim-3",
+      "label": "Original human-led reporting is harder to commoditise",
+      "kind": "claim",
+      "summary": "Original human-led reporting is harder to commoditise."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/claim-4",
+      "label": "Attention to news continues to decline",
+      "kind": "claim",
+      "summary": "Attention to news continues to decline."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/claim-5",
+      "label": "Human-centred reporting is expensive and it is unclear audiences will pay, especially as…",
+      "kind": "claim",
+      "summary": "Human-centred reporting is expensive and it is unclear audiences will pay, especially as LLMs reuse information freely."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/org-mcclatchy",
+      "label": "McClatchy",
+      "kind": "organisation",
+      "summary": "Reportedly eager to lead in replacing newsrooms with AI tools."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/org-pew-research-center",
+      "label": "Pew Research Center",
+      "kind": "organisation",
+      "summary": "Source for declining news attention."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/org-minnesota-journalism-center-university-of-minnesota",
+      "label": "Minnesota Journalism Center, University of Minnesota",
+      "kind": "organisation",
+      "summary": "Author's affiliations."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/prediction-1",
+      "label": "Digital spaces will keep declining into AI-generated content",
+      "kind": "prediction",
+      "summary": "Digital spaces will keep declining into AI-generated content."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/prediction-2",
+      "label": "Some news organisations will replace newsrooms with AI to produce content at scale",
+      "kind": "prediction",
+      "summary": "Some news organisations will replace newsrooms with AI to produce content at scale."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/prediction-3",
+      "label": "Other outlets will reject fighting AI with AI and emphasise human reporting",
+      "kind": "prediction",
+      "summary": "Other outlets will reject fighting AI with AI and emphasise human reporting."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/prediction-4",
+      "label": "Audience attention to news will keep falling",
+      "kind": "prediction",
+      "summary": "Audience attention to news will keep falling."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/evidence-1",
+      "label": "no figure given",
+      "kind": "evidence",
+      "summary": "Declining attention to news among Americans. Source: Pew Research Center, as cited by Benjamin Toff."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/recommendation-1",
+      "label": "Make the human labour behind reporting visible",
+      "kind": "recommendation",
+      "summary": "Make the human labour behind reporting visible."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/recommendation-2",
+      "label": "Use social channels as showcases that drive people to owned products, not to maximise…",
+      "kind": "recommendation",
+      "summary": "Use social channels as showcases that drive people to owned products, not to maximise reach."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/recommendation-3",
+      "label": "Move audiences to owned spaces for ads and subscriptions",
+      "kind": "recommendation",
+      "summary": "Move audiences to owned spaces for ads and subscriptions."
+    },
+    {
+      "id": "artisanal-organic-all-natural-news/recommendation-4",
+      "label": "Differentiate authentic journalism from synthetic competitors",
+      "kind": "recommendation",
+      "summary": "Differentiate authentic journalism from synthetic competitors."
+    }
+  ],
+  "edges": [
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "person:benjamin-toff",
+      "rel": "authored-by"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "artisanal-organic-all-natural-news/claim",
+      "rel": "states"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "artisanal-organic-all-natural-news/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/claim-1",
+      "to": "artisanal-organic-all-natural-news/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "artisanal-organic-all-natural-news/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/claim-2",
+      "to": "artisanal-organic-all-natural-news/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "artisanal-organic-all-natural-news/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/claim-3",
+      "to": "artisanal-organic-all-natural-news/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "artisanal-organic-all-natural-news/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/claim-4",
+      "to": "artisanal-organic-all-natural-news/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "artisanal-organic-all-natural-news/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/claim-5",
+      "to": "artisanal-organic-all-natural-news/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/claim",
+      "to": "artisanal-organic-all-natural-news/org-mcclatchy",
+      "rel": "cites"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/claim",
+      "to": "artisanal-organic-all-natural-news/org-pew-research-center",
+      "rel": "cites"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/claim",
+      "to": "artisanal-organic-all-natural-news/org-minnesota-journalism-center-university-of-minnesota",
+      "rel": "cites"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "artisanal-organic-all-natural-news/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/claim",
+      "to": "artisanal-organic-all-natural-news/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "artisanal-organic-all-natural-news/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/claim",
+      "to": "artisanal-organic-all-natural-news/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "artisanal-organic-all-natural-news/prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/claim",
+      "to": "artisanal-organic-all-natural-news/prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "artisanal-organic-all-natural-news/prediction-4",
+      "rel": "states"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/claim",
+      "to": "artisanal-organic-all-natural-news/prediction-4",
+      "rel": "supports"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/evidence-1",
+      "to": "artisanal-organic-all-natural-news/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/evidence-1",
+      "to": "artisanal-organic-all-natural-news/org-pew-research-center",
+      "rel": "cites"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "artisanal-organic-all-natural-news/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/recommendation-1",
+      "to": "artisanal-organic-all-natural-news/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "artisanal-organic-all-natural-news/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/recommendation-2",
+      "to": "artisanal-organic-all-natural-news/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "artisanal-organic-all-natural-news/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/recommendation-3",
+      "to": "artisanal-organic-all-natural-news/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/piece",
+      "to": "artisanal-organic-all-natural-news/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "artisanal-organic-all-natural-news/recommendation-4",
+      "to": "artisanal-organic-all-natural-news/claim",
+      "rel": "answers"
+    }
+  ]
+}

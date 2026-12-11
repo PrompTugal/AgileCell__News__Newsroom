@@ -1,0 +1,128 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#evidence-1> a pred:Evidence ;
+    rdfs:label "62%"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#org-pew-research-center> ;
+    pred:kind "evidence" ;
+    pred:summary "Share of regular The Atlantic news consumers with at least a bachelor's degree. Source: Pew Research Center 2025 study of 30 major news sources, as cited by Kirsten Eddy."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#evidence-2> a pred:Evidence ;
+    rdfs:label "36%"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#org-pew-research-center> ;
+    pred:kind "evidence" ;
+    pred:summary "Share of all US adults with at least a bachelor's degree. Source: Pew Research Center 2025 study of 30 major news sources, as cited by Kirsten Eddy."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#piece> a pred:Piece ;
+    rdfs:label "Journalism’s class divides will become harder to ignore"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/kirsten-eddy> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim>,
+        <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim-1>,
+        <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim-2>,
+        <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim-3>,
+        <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim-4>,
+        <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#recommendation-3> ;
+    pred:summary "Eddy argues that income and education shape who uses news, which sources they use and how, and that newsrooms face tension between serving the affluent audiences who pay and reaching the wider public. The divide is not simply engaged rich versus disengaged poor; local news use complicates that, and different groups have different needs and resources. Quote: \"The challenge is not to simply persuade more people to follow the news.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/> .
+
+<https://promptugal.news/id/pred/person/kirsten-eddy> a pred:Person ;
+    rdfs:label "Kirsten Eddy"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim-1> a pred:Claim ;
+    rdfs:label "Economic and educational differences shape news habits and sources"@en ;
+    pred:kind "claim" ;
+    pred:summary "Economic and educational differences shape news habits and sources."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim-2> a pred:Claim ;
+    rdfs:label "Several major outlets draw disproportionately college-educated audiences"@en ;
+    pred:kind "claim" ;
+    pred:summary "Several major outlets draw disproportionately college-educated audiences."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim-3> a pred:Claim ;
+    rdfs:label "Lower-income people do not simply tune out; local news patterns complicate the picture"@en ;
+    pred:kind "claim" ;
+    pred:summary "Lower-income people do not simply tune out; local news patterns complicate the picture."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim-4> a pred:Claim ;
+    rdfs:label "Financial pressure can push journalism towards reinforcing inequality rather than…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Financial pressure can push journalism towards reinforcing inequality rather than broadening understanding."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#org-atlantic> a pred:Organisation ;
+    rdfs:label "The Atlantic"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/atlantic> ;
+    pred:kind "organisation" ;
+    pred:summary "Audience disproportionately college-educated"@en .
+
+<https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#org-axios-npr-and-the-new-york-times> a pred:Organisation ;
+    rdfs:label "Axios, NPR and The New York Times"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/axios-npr-and-the-new-york-times> ;
+    pred:kind "organisation" ;
+    pred:summary "Also attract disproportionately college-educated audiences"@en .
+
+<https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#org-columbia-university-press> a pred:Organisation ;
+    rdfs:label "Columbia University Press"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/columbia-university-press> ;
+    pred:kind "organisation" ;
+    pred:summary "Publisher of 'News for the Rich, White, and Blue', cited on journalism reinforcing inequality"@en .
+
+<https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Make news useful and accessible across income and education groups"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Make news useful and accessible across income and education groups."@en .
+
+<https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Stop assuming everyone needs, wants or can afford the same relationship with news"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Stop assuming everyone needs, wants or can afford the same relationship with news."@en .
+
+<https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Account for time constraints, perceived relevance, access and personal responsibilities"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Account for time constraints, perceived relevance, access and personal responsibilities."@en .
+
+<https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#prediction-1> a pred:Prediction ;
+    rdfs:label "In 2027 class divides in news will become harder to ignore"@en ;
+    pred:kind "prediction" ;
+    pred:summary "In 2027 class divides in news will become harder to ignore."@en .
+
+<https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#prediction-2> a pred:Prediction ;
+    rdfs:label "Scrutiny will grow, inside and outside the industry, over whose information needs…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Scrutiny will grow, inside and outside the industry, over whose information needs journalism serves."@en .
+
+<https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#org-pew-research-center> a pred:Organisation ;
+    rdfs:label "Pew Research Center"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/pew-research-center> ;
+    pred:kind "organisation" ;
+    pred:summary "Author's employer; research on demographics and news habits"@en .
+
+<https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim> a pred:Claim ;
+    rdfs:label "Eddy argues that income and education shape who uses news, which sources they use and…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#org-atlantic>,
+        <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#org-axios-npr-and-the-new-york-times>,
+        <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#org-columbia-university-press>,
+        <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#org-pew-research-center> ;
+    pred:kind "claim" ;
+    pred:summary "Eddy argues that income and education shape who uses news, which sources they use and how, and that newsrooms face tension between serving the affluent audiences who pay and reaching the wider public. The divide is not simply engaged rich versus disengaged poor; local news use complicates that, and different groups have different needs and resources."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#prediction-2> .
+

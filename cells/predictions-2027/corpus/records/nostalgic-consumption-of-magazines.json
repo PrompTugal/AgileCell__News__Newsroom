@@ -1,0 +1,89 @@
+{
+  "slug": "nostalgic-consumption-of-magazines",
+  "url": "https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/",
+  "author": {
+    "name": "Joanne McNeil",
+    "id": "joanne-mcneil",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "the author of Wrong Way and Lurking"
+  },
+  "headline": "Nostalgic consumption of magazines",
+  "thesis": "McNeil argues physical media is enduring, valued now for quality and durability rather than trendiness. As online content becomes more formulaic and AI-generated, she expects renewed interest in print magazines, including vintage issues, and in the cohesive vision of well-edited titles, particularly among younger readers used to consuming media piecemeal.",
+  "claims": [
+    "Video rental shops, record buying and clothing resale show physical and second-hand goods remain popular.",
+    "Interest in older goods now rests on quality and durability.",
+    "Online content is becoming more formulaic and AI-generated as newsrooms shrink.",
+    "A well-edited magazine offers cohesion that link-by-link reading lacks.",
+    "Past magazines such as Omni, Spin, Raygun and Life offered strong visual identity, voice and room for long-form writing."
+  ],
+  "numbers": [],
+  "entities": [
+    {
+      "name": "The RealReal and ThredUp",
+      "kind": "organisation",
+      "said": "Resale sites cited as more popular than ever"
+    },
+    {
+      "name": "Whammy, Videotheque, Be Kind, CineFile and Vidots",
+      "kind": "organisation",
+      "said": "Los Angeles video rental shops showing physical media persists"
+    },
+    {
+      "name": "The New Yorker",
+      "kind": "organisation",
+      "said": "Named for editor William Shawn's vision"
+    },
+    {
+      "name": "Harper's Bazaar",
+      "kind": "organisation",
+      "said": "Named for editor Liz Tilberis's vision"
+    },
+    {
+      "name": "Omni, Spin, Hot Rod, Raygun, Life and Look",
+      "kind": "organisation",
+      "said": "Examples of distinctive, voice-driven magazines"
+    }
+  ],
+  "quote": "Physical media hasn't gone away.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Implied: read, buy and support print publications still operating."
+  ],
+  "predictions": [
+    {
+      "text": "Interest in print will grow as online news quality declines.",
+      "checkable": false
+    },
+    {
+      "text": "Collectors will buy vintage magazine issues.",
+      "checkable": false
+    },
+    {
+      "text": "Younger readers will come to value edited magazine cohesion.",
+      "checkable": false
+    },
+    {
+      "text": "Newsstands might see a revival.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "audience",
+    "ai-skepticism",
+    "subscriptions",
+    "other"
+  ],
+  "themes": [
+    "business-models",
+    "sceptics-and-offline"
+  ],
+  "evidence_strength": "anecdote",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/nostalgic-consumption-of-magazines.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

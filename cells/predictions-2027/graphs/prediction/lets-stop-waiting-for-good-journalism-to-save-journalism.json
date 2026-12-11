@@ -1,0 +1,265 @@
+{
+  "id": "lets-stop-waiting-for-good-journalism-to-save-journalism",
+  "kind": "prediction",
+  "title": "Let’s stop waiting for good journalism to save journalism",
+  "source_url": "https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Let’s stop waiting for good journalism to save journalism",
+      "kind": "piece",
+      "summary": "Bui argues that quality reporting alone will not keep small and solo newsrooms alive; what they lack is operational infrastructure such as payroll, bookkeeping, fundraising, succession planning and staff benefits. She calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants. Quote: \"Good journalism isn’t going to save journalism.\""
+    },
+    {
+      "id": "person:p-kim-bui",
+      "label": "P. Kim Bui",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Bui argues that quality reporting alone will not keep small and solo newsrooms alive…",
+      "kind": "claim",
+      "summary": "Bui argues that quality reporting alone will not keep small and solo newsrooms alive; what they lack is operational infrastructure such as payroll, bookkeeping, fundraising, succession planning and staff benefits. She calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants."
+    },
+    {
+      "id": "claim-1",
+      "label": "Small and solo newsrooms serving neglected communities rarely have time for big…",
+      "kind": "claim",
+      "summary": "Small and solo newsrooms serving neglected communities rarely have time for big investigations and must focus on keeping going."
+    },
+    {
+      "id": "claim-2",
+      "label": "Founders are skilled storytellers but often lack business operations experience, and a…",
+      "kind": "claim",
+      "summary": "Founders are skilled storytellers but often lack business operations experience, and a single founder's illness can halt an outlet."
+    },
+    {
+      "id": "claim-3",
+      "label": "Philanthropy largely funds scale, revenue experiments, training and journalism itself…",
+      "kind": "claim",
+      "summary": "Philanthropy largely funds scale, revenue experiments, training and journalism itself, not the operational backbone."
+    },
+    {
+      "id": "claim-4",
+      "label": "Project-based grants can leave newsrooms weaker once the money stops",
+      "kind": "claim",
+      "summary": "Project-based grants can leave newsrooms weaker once the money stops."
+    },
+    {
+      "id": "org-reporters-without-borders-rsf",
+      "label": "Reporters Without Borders (RSF)",
+      "kind": "organisation",
+      "summary": "Index linked as evidence of declining press freedom"
+    },
+    {
+      "id": "org-poynter",
+      "label": "Poynter",
+      "kind": "organisation",
+      "summary": "Linked on the relentless pace of independent local newsrooms"
+    },
+    {
+      "id": "org-tiny-news-collective",
+      "label": "Tiny News Collective",
+      "kind": "organisation",
+      "summary": "Example of deeper support; disclosed as a client of the author"
+    },
+    {
+      "id": "org-listening-post-collective",
+      "label": "Listening Post Collective",
+      "kind": "organisation",
+      "summary": "Example of deeper support; disclosed as a client of the author"
+    },
+    {
+      "id": "org-lenfest-institute",
+      "label": "Lenfest Institute",
+      "kind": "organisation",
+      "summary": "Cited as having done some of this support work"
+    },
+    {
+      "id": "prediction-1",
+      "label": "Hopes for growth in shared infrastructure such as editor corps and fractional operations…",
+      "kind": "prediction",
+      "summary": "Hopes for growth in shared infrastructure such as editor corps and fractional operations and finance support, rather than continued failure of small ventures."
+    },
+    {
+      "id": "evidence-1",
+      "label": "not stated in text",
+      "kind": "evidence",
+      "summary": "Decline in press freedom. Source: Reporters Without Borders 2026 World Press Freedom Index, as cited by P. Kim Bui."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Funders should pay for durable operational infrastructure, beyond general operating…",
+      "kind": "recommendation",
+      "summary": "Funders should pay for durable operational infrastructure, beyond general operating grants."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Newsrooms should pool resources to share back-office help",
+      "kind": "recommendation",
+      "summary": "Newsrooms should pool resources to share back-office help."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Create an editors corps able to step in when needed",
+      "kind": "recommendation",
+      "summary": "Create an editors corps able to step in when needed."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Offer fractional operations and financial support",
+      "kind": "recommendation",
+      "summary": "Offer fractional operations and financial support."
+    },
+    {
+      "id": "recommendation-5",
+      "label": "Do not treat training pipelines or single-topic reporting projects as a substitute for…",
+      "kind": "recommendation",
+      "summary": "Do not treat training pipelines or single-topic reporting projects as a substitute for infrastructure."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:p-kim-bui",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-reporters-without-borders-rsf",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-poynter",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-tiny-news-collective",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-listening-post-collective",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-lenfest-institute",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-5",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-5",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

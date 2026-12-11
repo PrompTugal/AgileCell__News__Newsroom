@@ -1,0 +1,254 @@
+{
+  "id": "joanne-mcneil",
+  "kind": "author",
+  "title": "Joanne McNeil: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "nostalgic-consumption-of-magazines/piece",
+      "label": "Nostalgic consumption of magazines",
+      "kind": "piece",
+      "summary": "McNeil argues physical media is enduring, valued now for quality and durability rather than trendiness. As online content becomes more formulaic and AI-generated, she expects renewed interest in print magazines, including vintage issues, and in the cohesive vision of well-edited titles, particularly among younger readers used to consuming media piecemeal. Quote: \"Physical media hasn't gone away.\""
+    },
+    {
+      "id": "person:joanne-mcneil",
+      "label": "Joanne McNeil",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "nostalgic-consumption-of-magazines/claim",
+      "label": "McNeil argues physical media is enduring, valued now for quality and durability rather…",
+      "kind": "claim",
+      "summary": "McNeil argues physical media is enduring, valued now for quality and durability rather than trendiness. As online content becomes more formulaic and AI-generated, she expects renewed interest in print magazines, including vintage issues, and in the cohesive vision of well-edited titles, particularly among younger readers used to consuming media piecemeal."
+    },
+    {
+      "id": "nostalgic-consumption-of-magazines/claim-1",
+      "label": "Video rental shops, record buying and clothing resale show physical and second-hand goods…",
+      "kind": "claim",
+      "summary": "Video rental shops, record buying and clothing resale show physical and second-hand goods remain popular."
+    },
+    {
+      "id": "nostalgic-consumption-of-magazines/claim-2",
+      "label": "Interest in older goods now rests on quality and durability",
+      "kind": "claim",
+      "summary": "Interest in older goods now rests on quality and durability."
+    },
+    {
+      "id": "nostalgic-consumption-of-magazines/claim-3",
+      "label": "Online content is becoming more formulaic and AI-generated as newsrooms shrink",
+      "kind": "claim",
+      "summary": "Online content is becoming more formulaic and AI-generated as newsrooms shrink."
+    },
+    {
+      "id": "nostalgic-consumption-of-magazines/claim-4",
+      "label": "A well-edited magazine offers cohesion that link-by-link reading lacks",
+      "kind": "claim",
+      "summary": "A well-edited magazine offers cohesion that link-by-link reading lacks."
+    },
+    {
+      "id": "nostalgic-consumption-of-magazines/claim-5",
+      "label": "Past magazines such as Omni, Spin, Raygun and Life offered strong visual identity, voice…",
+      "kind": "claim",
+      "summary": "Past magazines such as Omni, Spin, Raygun and Life offered strong visual identity, voice and room for long-form writing."
+    },
+    {
+      "id": "nostalgic-consumption-of-magazines/org-realreal-and-thredup",
+      "label": "The RealReal and ThredUp",
+      "kind": "organisation",
+      "summary": "Resale sites cited as more popular than ever"
+    },
+    {
+      "id": "nostalgic-consumption-of-magazines/org-whammy-videotheque-be-kind-cinefile-and-vidots",
+      "label": "Whammy, Videotheque, Be Kind, CineFile and Vidots",
+      "kind": "organisation",
+      "summary": "Los Angeles video rental shops showing physical media persists"
+    },
+    {
+      "id": "nostalgic-consumption-of-magazines/org-new-yorker",
+      "label": "The New Yorker",
+      "kind": "organisation",
+      "summary": "Named for editor William Shawn's vision"
+    },
+    {
+      "id": "nostalgic-consumption-of-magazines/org-harper-s-bazaar",
+      "label": "Harper's Bazaar",
+      "kind": "organisation",
+      "summary": "Named for editor Liz Tilberis's vision"
+    },
+    {
+      "id": "nostalgic-consumption-of-magazines/org-omni-spin-hot-rod-raygun-life-and-look",
+      "label": "Omni, Spin, Hot Rod, Raygun, Life and Look",
+      "kind": "organisation",
+      "summary": "Examples of distinctive, voice-driven magazines"
+    },
+    {
+      "id": "nostalgic-consumption-of-magazines/prediction-1",
+      "label": "Interest in print will grow as online news quality declines",
+      "kind": "prediction",
+      "summary": "Interest in print will grow as online news quality declines."
+    },
+    {
+      "id": "nostalgic-consumption-of-magazines/prediction-2",
+      "label": "Collectors will buy vintage magazine issues",
+      "kind": "prediction",
+      "summary": "Collectors will buy vintage magazine issues."
+    },
+    {
+      "id": "nostalgic-consumption-of-magazines/prediction-3",
+      "label": "Younger readers will come to value edited magazine cohesion",
+      "kind": "prediction",
+      "summary": "Younger readers will come to value edited magazine cohesion."
+    },
+    {
+      "id": "nostalgic-consumption-of-magazines/prediction-4",
+      "label": "Newsstands might see a revival",
+      "kind": "prediction",
+      "summary": "Newsstands might see a revival."
+    },
+    {
+      "id": "nostalgic-consumption-of-magazines/recommendation-1",
+      "label": "Implied: read, buy and support print publications still operating",
+      "kind": "recommendation",
+      "summary": "Implied: read, buy and support print publications still operating."
+    }
+  ],
+  "edges": [
+    {
+      "from": "nostalgic-consumption-of-magazines/piece",
+      "to": "person:joanne-mcneil",
+      "rel": "authored-by"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/piece",
+      "to": "nostalgic-consumption-of-magazines/claim",
+      "rel": "states"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/piece",
+      "to": "nostalgic-consumption-of-magazines/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/claim-1",
+      "to": "nostalgic-consumption-of-magazines/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/piece",
+      "to": "nostalgic-consumption-of-magazines/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/claim-2",
+      "to": "nostalgic-consumption-of-magazines/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/piece",
+      "to": "nostalgic-consumption-of-magazines/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/claim-3",
+      "to": "nostalgic-consumption-of-magazines/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/piece",
+      "to": "nostalgic-consumption-of-magazines/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/claim-4",
+      "to": "nostalgic-consumption-of-magazines/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/piece",
+      "to": "nostalgic-consumption-of-magazines/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/claim-5",
+      "to": "nostalgic-consumption-of-magazines/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/claim",
+      "to": "nostalgic-consumption-of-magazines/org-realreal-and-thredup",
+      "rel": "cites"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/claim",
+      "to": "nostalgic-consumption-of-magazines/org-whammy-videotheque-be-kind-cinefile-and-vidots",
+      "rel": "cites"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/claim",
+      "to": "nostalgic-consumption-of-magazines/org-new-yorker",
+      "rel": "cites"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/claim",
+      "to": "nostalgic-consumption-of-magazines/org-harper-s-bazaar",
+      "rel": "cites"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/claim",
+      "to": "nostalgic-consumption-of-magazines/org-omni-spin-hot-rod-raygun-life-and-look",
+      "rel": "cites"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/piece",
+      "to": "nostalgic-consumption-of-magazines/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/claim",
+      "to": "nostalgic-consumption-of-magazines/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/piece",
+      "to": "nostalgic-consumption-of-magazines/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/claim",
+      "to": "nostalgic-consumption-of-magazines/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/piece",
+      "to": "nostalgic-consumption-of-magazines/prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/claim",
+      "to": "nostalgic-consumption-of-magazines/prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/piece",
+      "to": "nostalgic-consumption-of-magazines/prediction-4",
+      "rel": "states"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/claim",
+      "to": "nostalgic-consumption-of-magazines/prediction-4",
+      "rel": "supports"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/piece",
+      "to": "nostalgic-consumption-of-magazines/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "nostalgic-consumption-of-magazines/recommendation-1",
+      "to": "nostalgic-consumption-of-magazines/claim",
+      "rel": "answers"
+    }
+  ]
+}

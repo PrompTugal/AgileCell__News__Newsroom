@@ -1,0 +1,117 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#evidence-1> a pred:Evidence ;
+    rdfs:label "just over a year"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Time since federal public media funding was rescinded and CPB closed. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim> .
+
+<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#evidence-2> a pred:Evidence ;
+    rdfs:label "nearly six decades"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Age of the decentralised public media system. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim> .
+
+<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#piece> a pred:Piece ;
+    rdfs:label "Local public media organizations come together"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/erik-langner> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-1>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-2>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-3>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-4>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#recommendation-1> ;
+    pred:summary "Langner says US public media faces a choice between fragmentation and collaboration after federal funding was rescinded and the Corporation for Public Broadcasting closed. He is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which he believes will make the system more resilient. Quote: \"Based on what I’ve seen over the last year, I’m feeling optimistic.\""@en .
+
+<https://promptugal.news/id/pred/person/erik-langner> a pred:Person ;
+    rdfs:label "Erik Langner"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-1> a pred:Claim ;
+    rdfs:label "Public media is at a fork between stations protecting their own interests and system-wide…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Public media is at a fork between stations protecting their own interests and system-wide collaboration."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim> .
+
+<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-2> a pred:Claim ;
+    rdfs:label "Since the funding rescission, station managers have brought forward plans for…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Since the funding rescission, station managers have brought forward plans for efficiencies, mergers and shared services."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim> .
+
+<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-3> a pred:Claim ;
+    rdfs:label "Partnerships now extend beyond traditional public media to digital nonprofit newsrooms…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Partnerships now extend beyond traditional public media to digital nonprofit newsrooms and community outlets."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim> .
+
+<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-4> a pred:Claim ;
+    rdfs:label "Shared infrastructure for emergency alerts and syndicated newsletters is bringing…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Shared infrastructure for emergency alerts and syndicated newsletters is bringing organisations together."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim> .
+
+<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#org-corporation-for-public-broadcasting> a pred:Organisation ;
+    rdfs:label "Corporation for Public Broadcasting"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Closed after federal funding was rescinded"@en .
+
+<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#org-public-media-alerts> a pred:Organisation ;
+    rdfs:label "Public Media Alerts"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Emergency communications infrastructure project"@en .
+
+<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#org-public-media-bridge-fund> a pred:Organisation ;
+    rdfs:label "Public Media Bridge Fund"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Pooled philanthropic fund run by the author"@en .
+
+<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#org-quoted-network> a pred:Organisation ;
+    rdfs:label "Quoted Network"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Syndicated newsletter content project"@en .
+
+<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#org-radio-catskill-and-wiox-community-radio> a pred:Organisation ;
+    rdfs:label "Radio Catskill and WIOX Community Radio"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Community media merger"@en .
+
+<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#org-san-antonio-report-and-texas-public-radio> a pred:Organisation ;
+    rdfs:label "San Antonio Report and Texas Public Radio"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Partnership between a digital nonprofit and a public radio station"@en .
+
+<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Implied: pursue mergers, shared services and partnerships across public media and beyond"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Implied: pursue mergers, shared services and partnerships across public media and beyond."@en .
+
+<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#prediction-1> a pred:Prediction ;
+    rdfs:label "In 2027 public media entities will mobilise collectively to secure local service for…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "In 2027 public media entities will mobilise collectively to secure local service for generations."@en .
+
+<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#prediction-2> a pred:Prediction ;
+    rdfs:label "The funding crisis will not be wasted if the collaborative path is taken"@en ;
+    pred:kind "prediction" ;
+    pred:summary "The funding crisis will not be wasted if the collaborative path is taken."@en .
+
+<https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim> a pred:Claim ;
+    rdfs:label "Langner says US public media faces a choice between fragmentation and collaboration after…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#org-corporation-for-public-broadcasting>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#org-public-media-alerts>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#org-public-media-bridge-fund>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#org-quoted-network>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#org-radio-catskill-and-wiox-community-radio>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#org-san-antonio-report-and-texas-public-radio> ;
+    pred:kind "claim" ;
+    pred:summary "Langner says US public media faces a choice between fragmentation and collaboration after federal funding was rescinded and the Corporation for Public Broadcasting closed. He is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which he believes will make the system more resilient."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#prediction-2> .
+

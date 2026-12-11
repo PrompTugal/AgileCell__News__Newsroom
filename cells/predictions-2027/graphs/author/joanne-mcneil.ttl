@@ -1,0 +1,120 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#piece> a pred:Piece ;
+    rdfs:label "Nostalgic consumption of magazines"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/joanne-mcneil> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim>,
+        <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim-1>,
+        <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim-2>,
+        <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim-3>,
+        <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim-4>,
+        <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim-5>,
+        <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#prediction-4>,
+        <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#recommendation-1> ;
+    pred:summary "McNeil argues physical media is enduring, valued now for quality and durability rather than trendiness. As online content becomes more formulaic and AI-generated, she expects renewed interest in print magazines, including vintage issues, and in the cohesive vision of well-edited titles, particularly among younger readers used to consuming media piecemeal. Quote: \"Physical media hasn't gone away.\""@en .
+
+<https://promptugal.news/id/pred/person/joanne-mcneil> a pred:Person ;
+    rdfs:label "Joanne McNeil"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim-1> a pred:Claim ;
+    rdfs:label "Video rental shops, record buying and clothing resale show physical and second-hand goods…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Video rental shops, record buying and clothing resale show physical and second-hand goods remain popular."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim> .
+
+<https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim-2> a pred:Claim ;
+    rdfs:label "Interest in older goods now rests on quality and durability"@en ;
+    pred:kind "claim" ;
+    pred:summary "Interest in older goods now rests on quality and durability."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim> .
+
+<https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim-3> a pred:Claim ;
+    rdfs:label "Online content is becoming more formulaic and AI-generated as newsrooms shrink"@en ;
+    pred:kind "claim" ;
+    pred:summary "Online content is becoming more formulaic and AI-generated as newsrooms shrink."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim> .
+
+<https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim-4> a pred:Claim ;
+    rdfs:label "A well-edited magazine offers cohesion that link-by-link reading lacks"@en ;
+    pred:kind "claim" ;
+    pred:summary "A well-edited magazine offers cohesion that link-by-link reading lacks."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim> .
+
+<https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim-5> a pred:Claim ;
+    rdfs:label "Past magazines such as Omni, Spin, Raygun and Life offered strong visual identity, voice…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Past magazines such as Omni, Spin, Raygun and Life offered strong visual identity, voice and room for long-form writing."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim> .
+
+<https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#org-harper-s-bazaar> a pred:Organisation ;
+    rdfs:label "Harper's Bazaar"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Named for editor Liz Tilberis's vision"@en .
+
+<https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#org-new-yorker> a pred:Organisation ;
+    rdfs:label "The New Yorker"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Named for editor William Shawn's vision"@en .
+
+<https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#org-omni-spin-hot-rod-raygun-life-and-look> a pred:Organisation ;
+    rdfs:label "Omni, Spin, Hot Rod, Raygun, Life and Look"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Examples of distinctive, voice-driven magazines"@en .
+
+<https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#org-realreal-and-thredup> a pred:Organisation ;
+    rdfs:label "The RealReal and ThredUp"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Resale sites cited as more popular than ever"@en .
+
+<https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#org-whammy-videotheque-be-kind-cinefile-and-vidots> a pred:Organisation ;
+    rdfs:label "Whammy, Videotheque, Be Kind, CineFile and Vidots"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Los Angeles video rental shops showing physical media persists"@en .
+
+<https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Implied: read, buy and support print publications still operating"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Implied: read, buy and support print publications still operating."@en .
+
+<https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#prediction-1> a pred:Prediction ;
+    rdfs:label "Interest in print will grow as online news quality declines"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Interest in print will grow as online news quality declines."@en .
+
+<https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#prediction-2> a pred:Prediction ;
+    rdfs:label "Collectors will buy vintage magazine issues"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Collectors will buy vintage magazine issues."@en .
+
+<https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#prediction-3> a pred:Prediction ;
+    rdfs:label "Younger readers will come to value edited magazine cohesion"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Younger readers will come to value edited magazine cohesion."@en .
+
+<https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#prediction-4> a pred:Prediction ;
+    rdfs:label "Newsstands might see a revival"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Newsstands might see a revival."@en .
+
+<https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim> a pred:Claim ;
+    rdfs:label "McNeil argues physical media is enduring, valued now for quality and durability rather…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#org-harper-s-bazaar>,
+        <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#org-new-yorker>,
+        <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#org-omni-spin-hot-rod-raygun-life-and-look>,
+        <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#org-realreal-and-thredup>,
+        <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#org-whammy-videotheque-be-kind-cinefile-and-vidots> ;
+    pred:kind "claim" ;
+    pred:summary "McNeil argues physical media is enduring, valued now for quality and durability rather than trendiness. As online content becomes more formulaic and AI-generated, she expects renewed interest in print magazines, including vintage issues, and in the cohesive vision of well-edited titles, particularly among younger readers used to consuming media piecemeal."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#prediction-4> .
+

@@ -1,0 +1,237 @@
+{
+  "id": "ai-detectors-become-must-have-software-for-anyone-working-in-journalism",
+  "kind": "prediction",
+  "title": "AI detectors become must-have software for anyone working in journalism",
+  "source_url": "https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "AI detectors become must-have software for anyone working in journalism",
+      "kind": "piece",
+      "summary": "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. He acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions. Quote: \"Pangram is controversial, and far from perfect.\""
+    },
+    {
+      "id": "person:sam-mintz",
+      "label": "Sam Mintz",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Mintz, who uses AI for research, transcription and editing, argues that AI-writing…",
+      "kind": "claim",
+      "summary": "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. He acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions."
+    },
+    {
+      "id": "claim-1",
+      "label": "Good AI writing now exists and is hard to spot by eye",
+      "kind": "claim",
+      "summary": "Good AI writing now exists and is hard to spot by eye."
+    },
+    {
+      "id": "claim-2",
+      "label": "Pangram leads the available detectors, though controversial and imperfect",
+      "kind": "claim",
+      "summary": "Pangram leads the available detectors, though controversial and imperfect."
+    },
+    {
+      "id": "claim-3",
+      "label": "Detection matters for hiring, judging whether freelancers can deliver and understanding…",
+      "kind": "claim",
+      "summary": "Detection matters for hiring, judging whether freelancers can deliver and understanding whose views official statements reflect."
+    },
+    {
+      "id": "claim-4",
+      "label": "Not knowing whether a human wrote something unsettles readers",
+      "kind": "claim",
+      "summary": "Not knowing whether a human wrote something unsettles readers."
+    },
+    {
+      "id": "claim-5",
+      "label": "Pangram's bounty for human-written work it misflagged reportedly turned up only one…",
+      "kind": "claim",
+      "summary": "Pangram's bounty for human-written work it misflagged reportedly turned up only one confirmed case."
+    },
+    {
+      "id": "org-pangram",
+      "label": "Pangram",
+      "kind": "organisation",
+      "summary": "AI-writing detector the author uses and rates ahead of the alternatives, despite controversy."
+    },
+    {
+      "id": "org-brookline-news",
+      "label": "Brookline.News",
+      "kind": "organisation",
+      "summary": "Author's outlet."
+    },
+    {
+      "id": "prediction-1",
+      "label": "Checking for AI will become a routine part of running a newsroom",
+      "kind": "prediction",
+      "summary": "Checking for AI will become a routine part of running a newsroom."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Debate will move from whether to use detectors to how to use them well",
+      "kind": "prediction",
+      "summary": "Debate will move from whether to use detectors to how to use them well."
+    },
+    {
+      "id": "prediction-3",
+      "label": "Arguments about AI detection will increase",
+      "kind": "prediction",
+      "summary": "Arguments about AI detection will increase."
+    },
+    {
+      "id": "evidence-1",
+      "label": "one",
+      "kind": "evidence",
+      "summary": "Confirmed human-written text Pangram says it misflagged in its bounty challenge. Source: Pangram, via an X post, as cited by Sam Mintz."
+    },
+    {
+      "id": "evidence-2",
+      "label": "4,000 times",
+      "kind": "evidence",
+      "summary": "Repetitions of a six-word line in the poem that was the misflagged case. Source: Pangram, via an X post, as cited by Sam Mintz."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Use detectors to prompt questions rather than issue verdicts (implied)",
+      "kind": "recommendation",
+      "summary": "Use detectors to prompt questions rather than issue verdicts (implied)."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:sam-mintz",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-pangram",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-brookline-news",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "org-pangram",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "org-pangram",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

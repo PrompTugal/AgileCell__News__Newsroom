@@ -1,0 +1,259 @@
+{
+  "id": "ryan-restivo",
+  "kind": "author",
+  "title": "Ryan Restivo: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "label": "Bet on the builders. Your future depends on it.",
+      "kind": "piece",
+      "summary": "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. He criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things. Quote: \"Innovation in journalism comes from understanding the jobs people face and optimizing for that.\""
+    },
+    {
+      "id": "person:ryan-restivo",
+      "label": "Ryan Restivo",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "bet-on-the-builders-your-future-depends-on-it/claim",
+      "label": "Restivo argues newsroom leaders should back individuals with bold ideas and room to…",
+      "kind": "claim",
+      "summary": "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. He criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things."
+    },
+    {
+      "id": "bet-on-the-builders-your-future-depends-on-it/claim-1",
+      "label": "People are more capable than organisations give them credit for",
+      "kind": "claim",
+      "summary": "People are more capable than organisations give them credit for."
+    },
+    {
+      "id": "bet-on-the-builders-your-future-depends-on-it/claim-2",
+      "label": "Journalism too often rejects ideas outright instead of probing them with follow-up…",
+      "kind": "claim",
+      "summary": "Journalism too often rejects ideas outright instead of probing them with follow-up questions."
+    },
+    {
+      "id": "bet-on-the-builders-your-future-depends-on-it/claim-3",
+      "label": "Innovation comes from understanding the jobs people need done",
+      "kind": "claim",
+      "summary": "Innovation comes from understanding the jobs people need done."
+    },
+    {
+      "id": "bet-on-the-builders-your-future-depends-on-it/claim-4",
+      "label": "Many organisational structures are too rigid, and herding turns good practice into mere…",
+      "kind": "claim",
+      "summary": "Many organisational structures are too rigid, and herding turns good practice into mere shared practices."
+    },
+    {
+      "id": "bet-on-the-builders-your-future-depends-on-it/claim-5",
+      "label": "Independent projects such as fellowships can transform the people who pursue them",
+      "kind": "claim",
+      "summary": "Independent projects such as fellowships can transform the people who pursue them."
+    },
+    {
+      "id": "bet-on-the-builders-your-future-depends-on-it/org-reynolds-journalism-institute-rji",
+      "label": "Reynolds Journalism Institute (RJI)",
+      "kind": "organisation",
+      "summary": "Funded the author's fellowship; current fellows said to be building valuable tools"
+    },
+    {
+      "id": "bet-on-the-builders-your-future-depends-on-it/org-yeseo",
+      "label": "YESEO",
+      "kind": "organisation",
+      "summary": "The author's fellowship project"
+    },
+    {
+      "id": "bet-on-the-builders-your-future-depends-on-it/org-bananaball",
+      "label": "Bananaball",
+      "kind": "organisation",
+      "summary": "Example of someone reinventing baseball"
+    },
+    {
+      "id": "bet-on-the-builders-your-future-depends-on-it/org-pew-research-center",
+      "label": "Pew Research Center",
+      "kind": "organisation",
+      "summary": "Poll on why people do not use chatbots"
+    },
+    {
+      "id": "bet-on-the-builders-your-future-depends-on-it/prediction-1",
+      "label": "The individuals newsrooms back will help the industry embrace innovation",
+      "kind": "prediction",
+      "summary": "The individuals newsrooms back will help the industry embrace innovation."
+    },
+    {
+      "id": "bet-on-the-builders-your-future-depends-on-it/prediction-2",
+      "label": "Newsrooms will need to move away from herding towards bolder ideas",
+      "kind": "prediction",
+      "summary": "Newsrooms will need to move away from herding towards bolder ideas."
+    },
+    {
+      "id": "bet-on-the-builders-your-future-depends-on-it/evidence-1",
+      "label": "no figure given",
+      "kind": "evidence",
+      "summary": "Reasons people do not use chatbots. Source: Pew Research Center, as cited by Ryan Restivo."
+    },
+    {
+      "id": "bet-on-the-builders-your-future-depends-on-it/recommendation-1",
+      "label": "Leaders should support staff with distinctive ideas and give them room to build",
+      "kind": "recommendation",
+      "summary": "Leaders should support staff with distinctive ideas and give them room to build."
+    },
+    {
+      "id": "bet-on-the-builders-your-future-depends-on-it/recommendation-2",
+      "label": "Respond to proposals with 'did you consider...?' rather than a flat no",
+      "kind": "recommendation",
+      "summary": "Respond to proposals with 'did you consider...?' rather than a flat no."
+    },
+    {
+      "id": "bet-on-the-builders-your-future-depends-on-it/recommendation-3",
+      "label": "Let teams work beyond their formal scope",
+      "kind": "recommendation",
+      "summary": "Let teams work beyond their formal scope."
+    }
+  ],
+  "edges": [
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "to": "person:ryan-restivo",
+      "rel": "authored-by"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "to": "bet-on-the-builders-your-future-depends-on-it/claim",
+      "rel": "states"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "to": "bet-on-the-builders-your-future-depends-on-it/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/claim-1",
+      "to": "bet-on-the-builders-your-future-depends-on-it/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "to": "bet-on-the-builders-your-future-depends-on-it/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/claim-2",
+      "to": "bet-on-the-builders-your-future-depends-on-it/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "to": "bet-on-the-builders-your-future-depends-on-it/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/claim-3",
+      "to": "bet-on-the-builders-your-future-depends-on-it/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "to": "bet-on-the-builders-your-future-depends-on-it/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/claim-4",
+      "to": "bet-on-the-builders-your-future-depends-on-it/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "to": "bet-on-the-builders-your-future-depends-on-it/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/claim-5",
+      "to": "bet-on-the-builders-your-future-depends-on-it/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/claim",
+      "to": "bet-on-the-builders-your-future-depends-on-it/org-reynolds-journalism-institute-rji",
+      "rel": "cites"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/claim",
+      "to": "bet-on-the-builders-your-future-depends-on-it/org-yeseo",
+      "rel": "cites"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/claim",
+      "to": "bet-on-the-builders-your-future-depends-on-it/org-bananaball",
+      "rel": "cites"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/claim",
+      "to": "bet-on-the-builders-your-future-depends-on-it/org-pew-research-center",
+      "rel": "cites"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "to": "bet-on-the-builders-your-future-depends-on-it/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/claim",
+      "to": "bet-on-the-builders-your-future-depends-on-it/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "to": "bet-on-the-builders-your-future-depends-on-it/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/claim",
+      "to": "bet-on-the-builders-your-future-depends-on-it/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/evidence-1",
+      "to": "bet-on-the-builders-your-future-depends-on-it/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/evidence-1",
+      "to": "bet-on-the-builders-your-future-depends-on-it/org-pew-research-center",
+      "rel": "cites"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "to": "bet-on-the-builders-your-future-depends-on-it/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/recommendation-1",
+      "to": "bet-on-the-builders-your-future-depends-on-it/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "to": "bet-on-the-builders-your-future-depends-on-it/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/recommendation-2",
+      "to": "bet-on-the-builders-your-future-depends-on-it/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/piece",
+      "to": "bet-on-the-builders-your-future-depends-on-it/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "bet-on-the-builders-your-future-depends-on-it/recommendation-3",
+      "to": "bet-on-the-builders-your-future-depends-on-it/claim",
+      "rel": "answers"
+    }
+  ]
+}

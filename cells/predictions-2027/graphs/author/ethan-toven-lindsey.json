@@ -1,0 +1,216 @@
+{
+  "id": "ethan-toven-lindsey",
+  "kind": "author",
+  "title": "Ethan Toven-Lindsey: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "label": "The news industry will stop worrying and learn to love AI slop",
+      "kind": "piece",
+      "summary": "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's feed, Toven-Lindsey argues publishers should stop fighting entertainment for attention in social feeds. As feeds fill with low-quality AI content, real journalism will stand out by contrast, and audiences will enjoy both while knowing which is which. Quote: \"I didn't hate them.\""
+    },
+    {
+      "id": "person:ethan-toven-lindsey",
+      "label": "Ethan Toven-Lindsey",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim",
+      "label": "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's…",
+      "kind": "claim",
+      "summary": "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's feed, Toven-Lindsey argues publishers should stop fighting entertainment for attention in social feeds. As feeds fill with low-quality AI content, real journalism will stand out by contrast, and audiences will enjoy both while knowing which is which."
+    },
+    {
+      "id": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim-1",
+      "label": "AI-generated 'slop' can be genuinely entertaining, and its volume will keep growing",
+      "kind": "claim",
+      "summary": "AI-generated 'slop' can be genuinely entertaining, and its volume will keep growing."
+    },
+    {
+      "id": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim-2",
+      "label": "Publishers chasing attention against entertainment are playing a game they cannot win",
+      "kind": "claim",
+      "summary": "Publishers chasing attention against entertainment are playing a game they cannot win."
+    },
+    {
+      "id": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim-3",
+      "label": "Audience expectations of social feeds are drifting away from what they want from news…",
+      "kind": "claim",
+      "summary": "Audience expectations of social feeds are drifting away from what they want from news sites and apps."
+    },
+    {
+      "id": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim-4",
+      "label": "Social platforms still matter to publishers, but not as the core of news consumption",
+      "kind": "claim",
+      "summary": "Social platforms still matter to publishers, but not as the core of news consumption."
+    },
+    {
+      "id": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/org-kqed",
+      "label": "KQED",
+      "kind": "organisation",
+      "summary": "Author's newsroom; Bay Area storm coverage used as an example of news people seek out"
+    },
+    {
+      "id": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/org-tiktok-instagram-and-facebook",
+      "label": "TikTok, Instagram and Facebook",
+      "kind": "organisation",
+      "summary": "Platforms where publishers still post but where news use is drifting"
+    },
+    {
+      "id": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/org-youtube",
+      "label": "YouTube",
+      "kind": "organisation",
+      "summary": "Younger generations love influencer content there"
+    },
+    {
+      "id": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/prediction-1",
+      "label": "In 2027 publishers will accept AI slop in feeds and define themselves against it",
+      "kind": "prediction",
+      "summary": "In 2027 publishers will accept AI slop in feeds and define themselves against it."
+    },
+    {
+      "id": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/prediction-2",
+      "label": "Audiences will consume both slop and news and be able to tell them apart",
+      "kind": "prediction",
+      "summary": "Audiences will consume both slop and news and be able to tell them apart."
+    },
+    {
+      "id": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/prediction-3",
+      "label": "Local news sites will be where people turn for fast, accurate answers on local matters",
+      "kind": "prediction",
+      "summary": "Local news sites will be where people turn for fast, accurate answers on local matters."
+    },
+    {
+      "id": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/recommendation-1",
+      "label": "Stop competing for space in the attention economy",
+      "kind": "recommendation",
+      "summary": "Stop competing for space in the attention economy."
+    },
+    {
+      "id": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/recommendation-2",
+      "label": "Position journalism as the trustworthy contrast to the flood of synthetic content",
+      "kind": "recommendation",
+      "summary": "Position journalism as the trustworthy contrast to the flood of synthetic content."
+    }
+  ],
+  "edges": [
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "to": "person:ethan-toven-lindsey",
+      "rel": "authored-by"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim",
+      "rel": "states"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim-1",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim-2",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim-3",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim-4",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/org-kqed",
+      "rel": "cites"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/org-tiktok-instagram-and-facebook",
+      "rel": "cites"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/org-youtube",
+      "rel": "cites"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/recommendation-1",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/piece",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/recommendation-2",
+      "to": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/claim",
+      "rel": "answers"
+    }
+  ]
+}

@@ -83,7 +83,7 @@ pred:authored-by a owl:ObjectProperty ;
 
 pred:built-from a owl:DatatypeProperty ;
     rdfs:label "built from"@en ;
-    rdfs:comment "The verification status of the record a piece node was built from: unverified-digest, read or fact-checked."@en ;
+    rdfs:comment "The verification status of the record a piece node was built from: unverified-digest, extracted, read or fact-checked."@en ;
     rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
 
 pred:cites a owl:ObjectProperty ;

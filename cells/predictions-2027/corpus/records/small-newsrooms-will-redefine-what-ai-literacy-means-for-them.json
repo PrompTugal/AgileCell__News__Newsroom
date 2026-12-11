@@ -1,0 +1,114 @@
+{
+  "slug": "small-newsrooms-will-redefine-what-ai-literacy-means-for-them",
+  "url": "https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/",
+  "author": {
+    "name": "Pamposh Raina",
+    "id": "pamposh-raina",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "leads the Deepfakes Analysis Unit of the Trusted Information Alliance"
+  },
+  "headline": "Small newsrooms will redefine what AI literacy means for them",
+  "thesis": "Raina argues that cheap, realistic synthetic media makes AI literacy essential, and small newsrooms and fact-checkers without verification teams must define it for themselves. Detection tools are often short-lived and trained on Global North data, so newsrooms should test multiple tools, collaborate with researchers, and help close gaps in underserved languages.",
+  "claims": [
+    "Realistic AI content is cheap to make, making breaking-news verification especially hard.",
+    "Free detection tools offered around 2024 elections faded once project funding ended.",
+    "AI misuse such as deepfake financial scams continues well beyond election cycles.",
+    "Detection tools are often not trained on Global Majority languages, with synthetic audio a particular weakness.",
+    "Shrinking budgets limit formal AI training, so self-directed learning and partnerships matter."
+  ],
+  "numbers": [
+    {
+      "value": "2024",
+      "measures": "AI robocalls impersonating Joe Biden in the New Hampshire primary",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/technology/article/2024/aug/22/fake-biden-robocalls-fine-lingo-telecom",
+      "as_cited_by": "Pamposh Raina"
+    },
+    {
+      "value": "2023",
+      "measures": "AI misuse in Slovak parliamentary elections",
+      "source": "CNN",
+      "source_url": "https://edition.cnn.com/2024/02/01/politics/election-deepfake-threats-invs",
+      "as_cited_by": "Pamposh Raina"
+    },
+    {
+      "value": "2024",
+      "measures": "Year of global elections",
+      "source": "Pew Research Center",
+      "source_url": "https://www.pewresearch.org/global/2024/12/11/global-elections-in-2024-what-we-learned-in-a-year-of-political-disruption/",
+      "as_cited_by": "Pamposh Raina"
+    },
+    {
+      "value": "about one year",
+      "measures": "Runway detection startups and labs had to prove concepts",
+      "source": "author, unsourced",
+      "source_url": null
+    }
+  ],
+  "entities": [
+    {
+      "name": "Trusted Information Alliance",
+      "kind": "organisation",
+      "said": "Author's organisation; its Deepfakes Analysis Unit tracks scams and targeted campaigns"
+    },
+    {
+      "name": "The Guardian",
+      "kind": "organisation",
+      "said": "Cited on Biden robocalls"
+    },
+    {
+      "name": "CNN",
+      "kind": "organisation",
+      "said": "Cited on Slovak election deepfakes"
+    },
+    {
+      "name": "Pew Research Center",
+      "kind": "organisation",
+      "said": "Cited on 2024 global elections"
+    }
+  ],
+  "quote": "This becomes particularly challenging in a breaking news scenario.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Test detection tools continually and learn to interpret their outputs.",
+    "Use several detection tools rather than relying on one.",
+    "Check whether tools work across languages, including South Asian and Latin American ones.",
+    "Partner with university researchers and detection startups.",
+    "Run pilots, set accuracy and disclosure standards, and document where voice AI fails.",
+    "Contribute consented real-world speech in underserved languages to close the voice data gap."
+  ],
+  "predictions": [
+    {
+      "text": "Small newsrooms and fact-checkers will redefine AI literacy for themselves and their audiences.",
+      "checkable": false
+    },
+    {
+      "text": "More journalists will vibe-code newsroom-specific tools in the coming year.",
+      "checkable": false
+    },
+    {
+      "text": "Multilingual audio will offer a way to reach audiences who prefer listening.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "provenance-trust",
+    "ai-in-newsroom",
+    "education-talent",
+    "local-news",
+    "builders"
+  ],
+  "themes": [
+    "builders-and-open-models",
+    "provenance-and-proof-of-human"
+  ],
+  "evidence_strength": "mixed",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/small-newsrooms-will-redefine-what-ai-literacy-means-for-them.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

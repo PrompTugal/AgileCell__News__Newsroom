@@ -1,0 +1,118 @@
+{
+  "slug": "we-move-past-the-attention-economy",
+  "url": "https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/",
+  "author": {
+    "name": "AX Mina",
+    "id": "ax-mina",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "founding board member of the News Product Alliance and senior vice president of specialized support at the American Journalism Project"
+  },
+  "headline": "We move past the attention economy",
+  "thesis": "Mina argues that the attention economy is saturated and audiences' capacity for news is strained, so journalism should invest in demand-side work: finding out what people actually need and building lasting relationships around it. Drawing on the idea of an 'intention economy', she warns that generative AI firms will compete to shape what users ask next, and says local outlets, embedded in their communities, are well placed to respond.",
+  "claims": [
+    "Competing purely for attention is a losing game as feeds grow noisier and audience attention shrinks.",
+    "Generative AI lets companies steer user curiosity, so publishers will also compete for intention, not just attention.",
+    "Local and community newsrooms have an advantage because their staff live among the people they serve.",
+    "Audience needs should inform editorial judgement without turning journalism into straightforward crowd-pleasing.",
+    "Metrics should favour signs of commitment such as recurring revenue and repeat engagement, while top-of-funnel reach still has a place."
+  ],
+  "numbers": [
+    {
+      "value": "no figure given",
+      "measures": "Search referrals declining while internal pageviews and private social referrals grow (qualitative finding)",
+      "source": "Chartbeat (Renaldo Smith)",
+      "source_url": null,
+      "as_cited_by": "AX Mina"
+    }
+  ],
+  "entities": [
+    {
+      "name": "American Journalism Project",
+      "kind": "organisation",
+      "said": "Author's employer"
+    },
+    {
+      "name": "News Product Alliance",
+      "kind": "organisation",
+      "said": "Author is a founding board member"
+    },
+    {
+      "name": "Press Forward and Beekeeper Group",
+      "kind": "organisation",
+      "said": "Their 'Words That Work' research found people want local information and community connection"
+    },
+    {
+      "name": "University of Maryland Merrill College",
+      "kind": "organisation",
+      "said": "Research suggests newsrooms can act as proactive platforms helping residents navigate their communities"
+    },
+    {
+      "name": "Chartbeat",
+      "kind": "organisation",
+      "said": "Data showing falling search traffic and growth in internal and private social referrals"
+    },
+    {
+      "name": "Village Media",
+      "kind": "organisation",
+      "said": "Builds advertising around habitual, repeatable audiences"
+    },
+    {
+      "name": "YouTube",
+      "kind": "organisation",
+      "said": "Creator investment favours sustained attention over virality"
+    },
+    {
+      "name": "ASOS and e.l.f. Cosmetics",
+      "kind": "organisation",
+      "said": "Brands optimising for community metrics such as event attendance"
+    },
+    {
+      "name": "LEGO",
+      "kind": "organisation",
+      "said": "Engages fans in person and takes product ideas from them"
+    },
+    {
+      "name": "The Colorado Sun and Montana Free Press",
+      "kind": "organisation",
+      "said": "Found mission and ongoing relationships drove donations of all sizes"
+    }
+  ],
+  "quote": "Searls’s intention economy is a vision and not a current reality.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Learn audiences' changing needs through conversations, surveys and outreach.",
+    "Prioritise mid- and bottom-of-funnel conversion, ongoing engagement and recurring revenue.",
+    "Pair quantitative metrics with qualitative signals such as why donors and sponsors give.",
+    "Design products around people's information needs."
+  ],
+  "predictions": [
+    {
+      "text": "In 2027 more news organisations will try to convert attention into durable audience relationships.",
+      "checkable": false
+    },
+    {
+      "text": "Competition over user intention, shaped by generative AI tools, will become a significant pressure on publishers.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "audience",
+    "local-news",
+    "funding-business-model",
+    "agents",
+    "platforms"
+  ],
+  "themes": [
+    "agents-as-readers",
+    "business-models"
+  ],
+  "evidence_strength": "anecdote",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/we-move-past-the-attention-economy.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

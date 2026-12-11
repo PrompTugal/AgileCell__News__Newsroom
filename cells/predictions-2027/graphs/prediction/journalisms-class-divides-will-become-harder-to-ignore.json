@@ -1,0 +1,259 @@
+{
+  "id": "journalisms-class-divides-will-become-harder-to-ignore",
+  "kind": "prediction",
+  "title": "Journalism’s class divides will become harder to ignore",
+  "source_url": "https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Journalism’s class divides will become harder to ignore",
+      "kind": "piece",
+      "summary": "Eddy argues that income and education shape who uses news, which sources they use and how, and that newsrooms face tension between serving the affluent audiences who pay and reaching the wider public. The divide is not simply engaged rich versus disengaged poor; local news use complicates that, and different groups have different needs and resources. Quote: \"The challenge is not to simply persuade more people to follow the news.\""
+    },
+    {
+      "id": "person:kirsten-eddy",
+      "label": "Kirsten Eddy",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Eddy argues that income and education shape who uses news, which sources they use and…",
+      "kind": "claim",
+      "summary": "Eddy argues that income and education shape who uses news, which sources they use and how, and that newsrooms face tension between serving the affluent audiences who pay and reaching the wider public. The divide is not simply engaged rich versus disengaged poor; local news use complicates that, and different groups have different needs and resources."
+    },
+    {
+      "id": "claim-1",
+      "label": "Economic and educational differences shape news habits and sources",
+      "kind": "claim",
+      "summary": "Economic and educational differences shape news habits and sources."
+    },
+    {
+      "id": "claim-2",
+      "label": "Several major outlets draw disproportionately college-educated audiences",
+      "kind": "claim",
+      "summary": "Several major outlets draw disproportionately college-educated audiences."
+    },
+    {
+      "id": "claim-3",
+      "label": "Lower-income people do not simply tune out; local news patterns complicate the picture",
+      "kind": "claim",
+      "summary": "Lower-income people do not simply tune out; local news patterns complicate the picture."
+    },
+    {
+      "id": "claim-4",
+      "label": "Financial pressure can push journalism towards reinforcing inequality rather than…",
+      "kind": "claim",
+      "summary": "Financial pressure can push journalism towards reinforcing inequality rather than broadening understanding."
+    },
+    {
+      "id": "org-pew-research-center",
+      "label": "Pew Research Center",
+      "kind": "organisation",
+      "summary": "Author's employer; research on demographics and news habits"
+    },
+    {
+      "id": "org-atlantic",
+      "label": "The Atlantic",
+      "kind": "organisation",
+      "summary": "Audience disproportionately college-educated"
+    },
+    {
+      "id": "org-axios-npr-and-the-new-york-times",
+      "label": "Axios, NPR and The New York Times",
+      "kind": "organisation",
+      "summary": "Also attract disproportionately college-educated audiences"
+    },
+    {
+      "id": "org-columbia-university-press",
+      "label": "Columbia University Press",
+      "kind": "organisation",
+      "summary": "Publisher of 'News for the Rich, White, and Blue', cited on journalism reinforcing inequality"
+    },
+    {
+      "id": "prediction-1",
+      "label": "In 2027 class divides in news will become harder to ignore",
+      "kind": "prediction",
+      "summary": "In 2027 class divides in news will become harder to ignore."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Scrutiny will grow, inside and outside the industry, over whose information needs…",
+      "kind": "prediction",
+      "summary": "Scrutiny will grow, inside and outside the industry, over whose information needs journalism serves."
+    },
+    {
+      "id": "evidence-1",
+      "label": "62%",
+      "kind": "evidence",
+      "summary": "Share of regular The Atlantic news consumers with at least a bachelor's degree. Source: Pew Research Center 2025 study of 30 major news sources, as cited by Kirsten Eddy."
+    },
+    {
+      "id": "evidence-2",
+      "label": "36%",
+      "kind": "evidence",
+      "summary": "Share of all US adults with at least a bachelor's degree. Source: Pew Research Center 2025 study of 30 major news sources, as cited by Kirsten Eddy."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Make news useful and accessible across income and education groups",
+      "kind": "recommendation",
+      "summary": "Make news useful and accessible across income and education groups."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Stop assuming everyone needs, wants or can afford the same relationship with news",
+      "kind": "recommendation",
+      "summary": "Stop assuming everyone needs, wants or can afford the same relationship with news."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Account for time constraints, perceived relevance, access and personal responsibilities",
+      "kind": "recommendation",
+      "summary": "Account for time constraints, perceived relevance, access and personal responsibilities."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:kirsten-eddy",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-pew-research-center",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-atlantic",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-axios-npr-and-the-new-york-times",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-columbia-university-press",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "org-pew-research-center",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "org-pew-research-center",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

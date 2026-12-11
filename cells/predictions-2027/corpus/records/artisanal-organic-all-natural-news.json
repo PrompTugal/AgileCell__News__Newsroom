@@ -1,0 +1,92 @@
+{
+  "slug": "artisanal-organic-all-natural-news",
+  "url": "https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/",
+  "author": {
+    "name": "Benjamin Toff",
+    "id": "benjamin-toff",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Benjamin Toff is director of the Minnesota Journalism Center and an associate professor at the University of Minnesota."
+  },
+  "headline": "Artisanal, organic, all-natural news",
+  "thesis": "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. He acknowledges this is expensive and unproven as a business.",
+  "claims": [
+    "Feeds are filling with synthetic posts designed to provoke outrage.",
+    "Some outlets, reportedly including McClatchy, are replacing newsrooms with AI tools for cheap scaled content.",
+    "Original human-led reporting is harder to commoditise.",
+    "Attention to news continues to decline.",
+    "Human-centred reporting is expensive and it is unclear audiences will pay, especially as LLMs reuse information freely."
+  ],
+  "numbers": [
+    {
+      "value": "no figure given",
+      "measures": "declining attention to news among Americans",
+      "source": "Pew Research Center",
+      "source_url": "https://www.pewresearch.org/short-reads/2025/12/03/americans-are-following-the-news-less-closely-than-they-used-to/",
+      "as_cited_by": "Benjamin Toff"
+    }
+  ],
+  "entities": [
+    {
+      "name": "McClatchy",
+      "kind": "organisation",
+      "said": "Reportedly eager to lead in replacing newsrooms with AI tools."
+    },
+    {
+      "name": "Pew Research Center",
+      "kind": "organisation",
+      "said": "Source for declining news attention."
+    },
+    {
+      "name": "Minnesota Journalism Center, University of Minnesota",
+      "kind": "organisation",
+      "said": "Author's affiliations."
+    }
+  ],
+  "quote": "It is not enough to merely meet audiences where they are.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Make the human labour behind reporting visible.",
+    "Use social channels as showcases that drive people to owned products, not to maximise reach.",
+    "Move audiences to owned spaces for ads and subscriptions.",
+    "Differentiate authentic journalism from synthetic competitors."
+  ],
+  "predictions": [
+    {
+      "text": "Digital spaces will keep declining into AI-generated content.",
+      "checkable": false
+    },
+    {
+      "text": "Some news organisations will replace newsrooms with AI to produce content at scale.",
+      "checkable": false
+    },
+    {
+      "text": "Other outlets will reject fighting AI with AI and emphasise human reporting.",
+      "checkable": false
+    },
+    {
+      "text": "Audience attention to news will keep falling.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "ai-skepticism",
+    "provenance-trust",
+    "audience",
+    "platforms",
+    "subscriptions"
+  ],
+  "themes": [
+    "business-models",
+    "provenance-and-proof-of-human",
+    "sceptics-and-offline"
+  ],
+  "evidence_strength": "opinion",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/artisanal-organic-all-natural-news.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

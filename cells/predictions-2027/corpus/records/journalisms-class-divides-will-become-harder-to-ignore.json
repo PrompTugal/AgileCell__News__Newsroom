@@ -1,0 +1,91 @@
+{
+  "slug": "journalisms-class-divides-will-become-harder-to-ignore",
+  "url": "https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/",
+  "author": {
+    "name": "Kirsten Eddy",
+    "id": "kirsten-eddy",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "a senior researcher in news and information at Pew Research Center"
+  },
+  "headline": "Journalism’s class divides will become harder to ignore",
+  "thesis": "Eddy argues that income and education shape who uses news, which sources they use and how, and that newsrooms face tension between serving the affluent audiences who pay and reaching the wider public. The divide is not simply engaged rich versus disengaged poor; local news use complicates that, and different groups have different needs and resources.",
+  "claims": [
+    "Economic and educational differences shape news habits and sources.",
+    "Several major outlets draw disproportionately college-educated audiences.",
+    "Lower-income people do not simply tune out; local news patterns complicate the picture.",
+    "Financial pressure can push journalism towards reinforcing inequality rather than broadening understanding."
+  ],
+  "numbers": [
+    {
+      "value": "62%",
+      "measures": "Share of regular The Atlantic news consumers with at least a bachelor's degree",
+      "source": "Pew Research Center 2025 study of 30 major news sources",
+      "source_url": "https://www.pewresearch.org/short-reads/2025/08/18/how-the-audiences-of-30-major-news-sources-differ-in-their-levels-of-education/",
+      "as_cited_by": "Kirsten Eddy"
+    },
+    {
+      "value": "36%",
+      "measures": "Share of all US adults with at least a bachelor's degree",
+      "source": "Pew Research Center 2025 study of 30 major news sources",
+      "source_url": "https://www.pewresearch.org/short-reads/2025/08/18/how-the-audiences-of-30-major-news-sources-differ-in-their-levels-of-education/",
+      "as_cited_by": "Kirsten Eddy"
+    }
+  ],
+  "entities": [
+    {
+      "name": "Pew Research Center",
+      "kind": "organisation",
+      "said": "Author's employer; research on demographics and news habits"
+    },
+    {
+      "name": "The Atlantic",
+      "kind": "organisation",
+      "said": "Audience disproportionately college-educated"
+    },
+    {
+      "name": "Axios, NPR and The New York Times",
+      "kind": "organisation",
+      "said": "Also attract disproportionately college-educated audiences"
+    },
+    {
+      "name": "Columbia University Press",
+      "kind": "organisation",
+      "said": "Publisher of 'News for the Rich, White, and Blue', cited on journalism reinforcing inequality"
+    }
+  ],
+  "quote": "The challenge is not to simply persuade more people to follow the news.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Make news useful and accessible across income and education groups.",
+    "Stop assuming everyone needs, wants or can afford the same relationship with news.",
+    "Account for time constraints, perceived relevance, access and personal responsibilities."
+  ],
+  "predictions": [
+    {
+      "text": "In 2027 class divides in news will become harder to ignore.",
+      "checkable": false
+    },
+    {
+      "text": "Scrutiny will grow, inside and outside the industry, over whose information needs journalism serves.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "audience",
+    "local-news",
+    "funding-business-model",
+    "subscriptions"
+  ],
+  "themes": [
+    "business-models"
+  ],
+  "evidence_strength": "data",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/journalisms-class-divides-will-become-harder-to-ignore.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

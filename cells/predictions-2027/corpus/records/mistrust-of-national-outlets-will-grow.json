@@ -1,0 +1,92 @@
+{
+  "slug": "mistrust-of-national-outlets-will-grow",
+  "url": "https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/",
+  "author": {
+    "name": "Celeste Headlee",
+    "id": "celeste-headlee",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "Celeste Headlee is an assistant professor at Morgan State University’s School of Global Journalism and Communication."
+  },
+  "headline": "Mistrust of national outlets will grow",
+  "thesis": "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. She predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive.",
+  "claims": [
+    "Colleagues were indifferent to a nationwide FAA ground stop, showing a raised threshold for crisis news.",
+    "Americans trust local news more than national sources, though that trust has slipped somewhat.",
+    "Billionaire ownership of national outlets is damaging their trust as views of the very wealthy sour.",
+    "Corporate ownership increasingly signals untrustworthiness.",
+    "Small hyper-local newsrooms such as The 51st show a viable model."
+  ],
+  "numbers": [],
+  "entities": [
+    {
+      "name": "FAA",
+      "kind": "organisation",
+      "said": "Grounded flights nationwide after a systems outage that drew little attention."
+    },
+    {
+      "name": "The 51st",
+      "kind": "organisation",
+      "said": "Hyper-local DC newsroom cited as a model."
+    },
+    {
+      "name": "Tiny News Collective",
+      "kind": "organisation",
+      "said": "Supports small newsrooms."
+    },
+    {
+      "name": "CNN",
+      "kind": "organisation",
+      "said": "Older audiences may keep watching but Gen Z will not."
+    },
+    {
+      "name": "Morgan State University",
+      "kind": "organisation",
+      "said": "Author's employer."
+    }
+  ],
+  "quote": "Older people may continue to watch CNN, but Gen Z will not.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Build small, hyper-local teams whose journalists use social media naturally (implied)."
+  ],
+  "predictions": [
+    {
+      "text": "Crisis coverage will thin, with major stories leaving front pages faster.",
+      "checkable": false
+    },
+    {
+      "text": "The gap between local and national outlets will widen sharply.",
+      "checkable": false
+    },
+    {
+      "text": "Mistrust of national outlets will grow.",
+      "checkable": false
+    },
+    {
+      "text": "Gen Z will largely skip national outlets such as CNN.",
+      "checkable": false
+    },
+    {
+      "text": "Local outlets posting natively on social platforms will be well positioned to survive.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "local-news",
+    "provenance-trust",
+    "audience",
+    "platforms"
+  ],
+  "themes": [
+    "provenance-and-proof-of-human"
+  ],
+  "evidence_strength": "opinion",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/mistrust-of-national-outlets-will-grow.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

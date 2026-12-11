@@ -1,0 +1,114 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/no-more-gates/#evidence-1> a pred:Evidence ;
+    rdfs:label "350"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/no-more-gates/#org-wikipedia> ;
+    pred:kind "evidence" ;
+    pred:summary "Entries in Wikipedia's list of -gate scandals and controversies. Source: Wikipedia, as cited by Bill Adair."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/no-more-gates/#claim> .
+
+<https://www.niemanlab.org/2026/12/no-more-gates/#piece> a pred:Piece ;
+    rdfs:label "No more \"-gates\""@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/bill-adair> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/no-more-gates/#claim>,
+        <https://www.niemanlab.org/2026/12/no-more-gates/#claim-1>,
+        <https://www.niemanlab.org/2026/12/no-more-gates/#claim-2>,
+        <https://www.niemanlab.org/2026/12/no-more-gates/#claim-3>,
+        <https://www.niemanlab.org/2026/12/no-more-gates/#claim-4>,
+        <https://www.niemanlab.org/2026/12/no-more-gates/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/no-more-gates/#recommendation-1> ;
+    pred:summary "Adair argues that attaching '-gate' to scandals, a habit dating from Watergate, is a lazy cliché that has spread to hundreds of unrelated controversies despite years of criticism. He playfully predicts that in 2027 headline writers and pundits will finally recognise it as lame and stop using it. Quote: \"The practice is tiring but understandable.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/no-more-gates/> .
+
+<https://promptugal.news/id/pred/person/bill-adair> a pred:Person ;
+    rdfs:label "Bill Adair"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/no-more-gates/#claim-1> a pred:Claim ;
+    rdfs:label "The '-gate' suffix began with Watergate and has spread widely"@en ;
+    pred:kind "claim" ;
+    pred:summary "The '-gate' suffix began with Watergate and has spread widely."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/no-more-gates/#claim> .
+
+<https://www.niemanlab.org/2026/12/no-more-gates/#claim-2> a pred:Claim ;
+    rdfs:label "It functions as a libfix, a fragment turned productive suffix"@en ;
+    pred:kind "claim" ;
+    pred:summary "It functions as a libfix, a fragment turned productive suffix."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/no-more-gates/#claim> .
+
+<https://www.niemanlab.org/2026/12/no-more-gates/#claim-3> a pred:Claim ;
+    rdfs:label "It is a cliché rather than a creative choice"@en ;
+    pred:kind "claim" ;
+    pred:summary "It is a cliché rather than a creative choice."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/no-more-gates/#claim> .
+
+<https://www.niemanlab.org/2026/12/no-more-gates/#claim-4> a pred:Claim ;
+    rdfs:label "Critics, including a 2012 Chicago Tribune column, have long complained about it"@en ;
+    pred:kind "claim" ;
+    pred:summary "Critics, including a 2012 Chicago Tribune column, have long complained about it."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/no-more-gates/#claim> .
+
+<https://www.niemanlab.org/2026/12/no-more-gates/#org-atlantic> a pred:Organisation ;
+    rdfs:label "The Atlantic"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/atlantic> ;
+    pred:kind "organisation" ;
+    pred:summary "Editor Jeffrey Goldberg was in the Signal chat behind 'Signalgate'."@en .
+
+<https://www.niemanlab.org/2026/12/no-more-gates/#org-chicago-tribune> a pred:Organisation ;
+    rdfs:label "Chicago Tribune"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/chicago-tribune> ;
+    pred:kind "organisation" ;
+    pred:summary "Writer Rob Manker criticised the suffix in 2012."@en .
+
+<https://www.niemanlab.org/2026/12/no-more-gates/#org-duke-university> a pred:Organisation ;
+    rdfs:label "Duke University"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/duke-university> ;
+    pred:kind "organisation" ;
+    pred:summary "Author's affiliation."@en .
+
+<https://www.niemanlab.org/2026/12/no-more-gates/#org-onion> a pred:Organisation ;
+    rdfs:label "The Onion"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/onion> ;
+    pred:kind "organisation" ;
+    pred:summary "Satirised the trend."@en .
+
+<https://www.niemanlab.org/2026/12/no-more-gates/#org-society-for-the-promotion-of-good-grammar> a pred:Organisation ;
+    rdfs:label "Society for the Promotion of Good Grammar"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/society-for-the-promotion-of-good-grammar> ;
+    pred:kind "organisation" ;
+    pred:summary "Founder Martha Brockenbrough questioned Watergate's many imitators."@en .
+
+<https://www.niemanlab.org/2026/12/no-more-gates/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Stop using the '-gate' suffix and describe controversies more creatively (implied)"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/no-more-gates/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Stop using the '-gate' suffix and describe controversies more creatively (implied)."@en .
+
+<https://www.niemanlab.org/2026/12/no-more-gates/#org-wikipedia> a pred:Organisation ;
+    rdfs:label "Wikipedia"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/wikipedia> ;
+    pred:kind "organisation" ;
+    pred:summary "Hosts the list of -gate entries."@en .
+
+<https://www.niemanlab.org/2026/12/no-more-gates/#prediction-1> a pred:Prediction ;
+    rdfs:label "In 2027 headline writers and pundits will realise '-gate' is lame and stop using it"@en ;
+    pred:kind "prediction" ;
+    pred:summary "In 2027 headline writers and pundits will realise '-gate' is lame and stop using it."@en .
+
+<https://www.niemanlab.org/2026/12/no-more-gates/#claim> a pred:Claim ;
+    rdfs:label "Adair argues that attaching '-gate' to scandals, a habit dating from Watergate, is a lazy…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/no-more-gates/#org-atlantic>,
+        <https://www.niemanlab.org/2026/12/no-more-gates/#org-chicago-tribune>,
+        <https://www.niemanlab.org/2026/12/no-more-gates/#org-duke-university>,
+        <https://www.niemanlab.org/2026/12/no-more-gates/#org-onion>,
+        <https://www.niemanlab.org/2026/12/no-more-gates/#org-society-for-the-promotion-of-good-grammar>,
+        <https://www.niemanlab.org/2026/12/no-more-gates/#org-wikipedia> ;
+    pred:kind "claim" ;
+    pred:summary "Adair argues that attaching '-gate' to scandals, a habit dating from Watergate, is a lazy cliché that has spread to hundreds of unrelated controversies despite years of criticism. He playfully predicts that in 2027 headline writers and pundits will finally recognise it as lame and stop using it."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/no-more-gates/#prediction-1> .
+

@@ -1,0 +1,216 @@
+{
+  "id": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop",
+  "kind": "prediction",
+  "title": "The news industry will stop worrying and learn to love AI slop",
+  "source_url": "https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "The news industry will stop worrying and learn to love AI slop",
+      "kind": "piece",
+      "summary": "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's feed, Toven-Lindsey argues publishers should stop fighting entertainment for attention in social feeds. As feeds fill with low-quality AI content, real journalism will stand out by contrast, and audiences will enjoy both while knowing which is which. Quote: \"I didn't hate them.\""
+    },
+    {
+      "id": "person:ethan-toven-lindsey",
+      "label": "Ethan Toven-Lindsey",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's…",
+      "kind": "claim",
+      "summary": "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's feed, Toven-Lindsey argues publishers should stop fighting entertainment for attention in social feeds. As feeds fill with low-quality AI content, real journalism will stand out by contrast, and audiences will enjoy both while knowing which is which."
+    },
+    {
+      "id": "claim-1",
+      "label": "AI-generated 'slop' can be genuinely entertaining, and its volume will keep growing",
+      "kind": "claim",
+      "summary": "AI-generated 'slop' can be genuinely entertaining, and its volume will keep growing."
+    },
+    {
+      "id": "claim-2",
+      "label": "Publishers chasing attention against entertainment are playing a game they cannot win",
+      "kind": "claim",
+      "summary": "Publishers chasing attention against entertainment are playing a game they cannot win."
+    },
+    {
+      "id": "claim-3",
+      "label": "Audience expectations of social feeds are drifting away from what they want from news…",
+      "kind": "claim",
+      "summary": "Audience expectations of social feeds are drifting away from what they want from news sites and apps."
+    },
+    {
+      "id": "claim-4",
+      "label": "Social platforms still matter to publishers, but not as the core of news consumption",
+      "kind": "claim",
+      "summary": "Social platforms still matter to publishers, but not as the core of news consumption."
+    },
+    {
+      "id": "org-kqed",
+      "label": "KQED",
+      "kind": "organisation",
+      "summary": "Author's newsroom; Bay Area storm coverage used as an example of news people seek out"
+    },
+    {
+      "id": "org-tiktok-instagram-and-facebook",
+      "label": "TikTok, Instagram and Facebook",
+      "kind": "organisation",
+      "summary": "Platforms where publishers still post but where news use is drifting"
+    },
+    {
+      "id": "org-youtube",
+      "label": "YouTube",
+      "kind": "organisation",
+      "summary": "Younger generations love influencer content there"
+    },
+    {
+      "id": "prediction-1",
+      "label": "In 2027 publishers will accept AI slop in feeds and define themselves against it",
+      "kind": "prediction",
+      "summary": "In 2027 publishers will accept AI slop in feeds and define themselves against it."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Audiences will consume both slop and news and be able to tell them apart",
+      "kind": "prediction",
+      "summary": "Audiences will consume both slop and news and be able to tell them apart."
+    },
+    {
+      "id": "prediction-3",
+      "label": "Local news sites will be where people turn for fast, accurate answers on local matters",
+      "kind": "prediction",
+      "summary": "Local news sites will be where people turn for fast, accurate answers on local matters."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Stop competing for space in the attention economy",
+      "kind": "recommendation",
+      "summary": "Stop competing for space in the attention economy."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Position journalism as the trustworthy contrast to the flood of synthetic content",
+      "kind": "recommendation",
+      "summary": "Position journalism as the trustworthy contrast to the flood of synthetic content."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:ethan-toven-lindsey",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-kqed",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-tiktok-instagram-and-facebook",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-youtube",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

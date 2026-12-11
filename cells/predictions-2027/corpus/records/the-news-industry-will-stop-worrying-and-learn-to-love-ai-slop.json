@@ -1,0 +1,75 @@
+{
+  "slug": "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop",
+  "url": "https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/",
+  "author": {
+    "name": "Ethan Toven-Lindsey",
+    "id": "ethan-toven-lindsey",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "editor-in-chief of KQED"
+  },
+  "headline": "The news industry will stop worrying and learn to love AI slop",
+  "thesis": "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's feed, Toven-Lindsey argues publishers should stop fighting entertainment for attention in social feeds. As feeds fill with low-quality AI content, real journalism will stand out by contrast, and audiences will enjoy both while knowing which is which.",
+  "claims": [
+    "AI-generated 'slop' can be genuinely entertaining, and its volume will keep growing.",
+    "Publishers chasing attention against entertainment are playing a game they cannot win.",
+    "Audience expectations of social feeds are drifting away from what they want from news sites and apps.",
+    "Social platforms still matter to publishers, but not as the core of news consumption."
+  ],
+  "numbers": [],
+  "entities": [
+    {
+      "name": "KQED",
+      "kind": "organisation",
+      "said": "Author's newsroom; Bay Area storm coverage used as an example of news people seek out"
+    },
+    {
+      "name": "TikTok, Instagram and Facebook",
+      "kind": "organisation",
+      "said": "Platforms where publishers still post but where news use is drifting"
+    },
+    {
+      "name": "YouTube",
+      "kind": "organisation",
+      "said": "Younger generations love influencer content there"
+    }
+  ],
+  "quote": "I didn't hate them.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Stop competing for space in the attention economy.",
+    "Position journalism as the trustworthy contrast to the flood of synthetic content."
+  ],
+  "predictions": [
+    {
+      "text": "In 2027 publishers will accept AI slop in feeds and define themselves against it.",
+      "checkable": false
+    },
+    {
+      "text": "Audiences will consume both slop and news and be able to tell them apart.",
+      "checkable": false
+    },
+    {
+      "text": "Local news sites will be where people turn for fast, accurate answers on local matters.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "ai-in-newsroom",
+    "platforms",
+    "audience",
+    "provenance-trust",
+    "local-news"
+  ],
+  "themes": [
+    "provenance-and-proof-of-human"
+  ],
+  "evidence_strength": "anecdote",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

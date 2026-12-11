@@ -1,0 +1,103 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#piece> a pred:Piece ;
+    rdfs:label "AI will make the best journalists even more essential"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/phoebe-connelly> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-1>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-2>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-3>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-4>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-5>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-4> ;
+    pred:summary "Drawing on her dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public. Quote: \"LLMs are a means to an end.\""@en .
+
+<https://promptugal.news/id/pred/person/phoebe-connelly> a pred:Person ;
+    rdfs:label "Phoebe Connelly"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-1> a pred:Claim ;
+    rdfs:label "OSINT journalists say tools are learned by applying them to real reporting problems, not…"@en ;
+    pred:kind "claim" ;
+    pred:summary "OSINT journalists say tools are learned by applying them to real reporting problems, not tutorials."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim> .
+
+<https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-2> a pred:Claim ;
+    rdfs:label "Leading journalists already use LLMs to find angles in datasets, automate web navigation…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Leading journalists already use LLMs to find angles in datasets, automate web navigation and sketch visualisations."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim> .
+
+<https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-3> a pred:Claim ;
+    rdfs:label "Verification, context and second sourcing remain the reporter's job"@en ;
+    pred:kind "claim" ;
+    pred:summary "Verification, context and second sourcing remain the reporter's job."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim> .
+
+<https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-4> a pred:Claim ;
+    rdfs:label "Understanding LLMs helps journalists spot polished but shallow AI reasoning"@en ;
+    pred:kind "claim" ;
+    pred:summary "Understanding LLMs helps journalists spot polished but shallow AI reasoning."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim> .
+
+<https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim-5> a pred:Claim ;
+    rdfs:label "Human value lies in surfacing non-public information such as hidden data, backstory and…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Human value lies in surfacing non-public information such as hidden data, backstory and human knowledge."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim> .
+
+<https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#org-bloomberg> a pred:Organisation ;
+    rdfs:label "Bloomberg"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Author's employer, where she leads AI strategy for content creation products"@en .
+
+<https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Use AI tools hands-on in real reporting to learn them"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Use AI tools hands-on in real reporting to learn them."@en .
+
+<https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Take care with sensitive material and sources when using AI"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Take care with sensitive material and sources when using AI."@en .
+
+<https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Keep fact-checking, context-checking and second sourcing"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Keep fact-checking, context-checking and second sourcing."@en .
+
+<https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Use knowledge of AI's capabilities to define what human reporting adds"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Use knowledge of AI's capabilities to define what human reporting adds."@en .
+
+<https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#prediction-1> a pred:Prediction ;
+    rdfs:label "The the majority of forward-looking newsrooms will use AI across every part of the job…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "The the majority of forward-looking newsrooms will use AI across every part of the job next year."@en .
+
+<https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#prediction-2> a pred:Prediction ;
+    rdfs:label "Top journalists will concentrate on information that is not publicly accessible"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Top journalists will concentrate on information that is not publicly accessible."@en .
+
+<https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#claim> a pred:Claim ;
+    rdfs:label "Drawing on her dissertation research with OSINT investigative journalists, Connelly…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#org-bloomberg> ;
+    pred:kind "claim" ;
+    pred:summary "Drawing on her dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#prediction-2> .
+

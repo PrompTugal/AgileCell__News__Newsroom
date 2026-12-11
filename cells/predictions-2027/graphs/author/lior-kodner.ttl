@@ -1,0 +1,191 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#evidence-1> a pred:Evidence ;
+    rdfs:label "3.5 million"@en ;
+    pred:kind "evidence" ;
+    pred:summary "People paying for New York Times non-news products. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#evidence-2> a pred:Evidence ;
+    rdfs:label "5 million"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Paying Substack subscribers as of March 2025. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#evidence-3> a pred:Evidence ;
+    rdfs:label "more than 100K"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Paying Haaretz subscribers across its three sites. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#evidence-4> a pred:Evidence ;
+    rdfs:label "$10 per month"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#org-beehiiv> ;
+    pred:kind "evidence" ;
+    pred:summary "Market-standard price for a paid newsletter. Source: beehiiv, The State of Paid Newsletters 2026, as cited by Lior Kodner."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#evidence-5> a pred:Evidence ;
+    rdfs:label "more than 1,200"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Paying subscribers to Haaretz's first email product two months after launch. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#evidence-6> a pred:Evidence ;
+    rdfs:label "$5 per month"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Price of Haaretz's daily newsletter. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#evidence-7> a pred:Evidence ;
+    rdfs:label "at least one-third"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Share of the newsletter's subscribers who open it daily. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#piece> a pred:Piece ;
+    rdfs:label "Publishers unbundle their newsletters"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/lior-kodner> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim-1>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim-2>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim-3>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim-4>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim-5>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim-6>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#recommendation-4>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#recommendation-5> ;
+    pred:summary "Kodner argues that unbundling, selling smaller products separately, is a proven revenue route, citing the New York Times' non-news subscriptions and Substack. He predicts established publishers will sell standalone, lower-priced newsletters in 2027 as a cheap way to build paid relationships with readers not ready for full subscriptions, using Haaretz's early results as evidence. Quote: \"Email delivery is probably the best way to find audience segments and communicate with them.\""@en .
+
+<https://promptugal.news/id/pred/person/lior-kodner> a pred:Person ;
+    rdfs:label "Lior Kodner"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim-1> a pred:Claim ;
+    rdfs:label "The New York Times has unbundled for about a decade and has millions paying for non-news…"@en ;
+    pred:kind "claim" ;
+    pred:summary "The New York Times has unbundled for about a decade and has millions paying for non-news products."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim-2> a pred:Claim ;
+    rdfs:label "Substack's growth shows demand for individually sold writing"@en ;
+    pred:kind "claim" ;
+    pred:summary "Substack's growth shows demand for individually sold writing."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim-3> a pred:Claim ;
+    rdfs:label "Email is a strong way to find and talk to audience segments"@en ;
+    pred:kind "claim" ;
+    pred:summary "Email is a strong way to find and talk to audience segments."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim-4> a pred:Claim ;
+    rdfs:label "Publishers can charge for newsletters in-house without external platforms"@en ;
+    pred:kind "claim" ;
+    pred:summary "Publishers can charge for newsletters in-house without external platforms."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim-5> a pred:Claim ;
+    rdfs:label "Established journalists and editors give publishers an edge over individual creators"@en ;
+    pred:kind "claim" ;
+    pred:summary "Established journalists and editors give publishers an edge over individual creators."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim-6> a pred:Claim ;
+    rdfs:label "Haaretz's first paid newsletter gained over 1,200 subscribers in two months"@en ;
+    pred:kind "claim" ;
+    pred:summary "Haaretz's first paid newsletter gained over 1,200 subscribers in two months."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#org-haaretz> a pred:Organisation ;
+    rdfs:label "Haaretz"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Author's company; launched a newsletter-only subscription and is expanding in the US."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#org-netscape> a pred:Organisation ;
+    rdfs:label "Netscape"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Former CEO Jim Barksdale's bundling and unbundling remark frames the piece."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#org-new-york-times> a pred:Organisation ;
+    rdfs:label "The New York Times"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Model of unbundling via cooking, sports and games subscriptions."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#org-substack> a pred:Organisation ;
+    rdfs:label "Substack"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Evidence of demand; co-founder Hamish McKenzie urges legacy outlets to use it, which the author cautions against ceding control to."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Use email to identify and communicate with audience segments"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Use email to identify and communicate with audience segments."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Charge for newsletters in-house rather than ceding control to platforms"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Charge for newsletters in-house rather than ceding control to platforms."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Find the right audience segment before launching"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Find the right audience segment before launching."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Unbundle your top writers or coverage areas"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Unbundle your top writers or coverage areas."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#recommendation-5> a pred:Recommendation ;
+    rdfs:label "Treat paid newsletters as a low-cost revenue addition"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Treat paid newsletters as a low-cost revenue addition."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#org-beehiiv> a pred:Organisation ;
+    rdfs:label "beehiiv"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Source of the $10 monthly market price."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#prediction-1> a pred:Prediction ;
+    rdfs:label "Established publications will sell more standalone, lower-priced newsletters in 2027"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Established publications will sell more standalone, lower-priced newsletters in 2027."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#prediction-2> a pred:Prediction ;
+    rdfs:label "Some newsletter buyers will upgrade to full subscriptions but the majority of will stay…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Some newsletter buyers will upgrade to full subscriptions but the majority of will stay with the partial product."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#prediction-3> a pred:Prediction ;
+    rdfs:label "Haaretz will launch three more newsletter subscriptions next year "@en ;
+    pred:kind "prediction" ;
+    pred:summary "Haaretz will launch three more newsletter subscriptions next year  (checkable)."@en .
+
+<https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#claim> a pred:Claim ;
+    rdfs:label "Kodner argues that unbundling, selling smaller products separately, is a proven revenue…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#org-beehiiv>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#org-haaretz>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#org-netscape>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#org-new-york-times>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#org-substack> ;
+    pred:kind "claim" ;
+    pred:summary "Kodner argues that unbundling, selling smaller products separately, is a proven revenue route, citing the New York Times' non-news subscriptions and Substack. He predicts established publishers will sell standalone, lower-priced newsletters in 2027 as a cheap way to build paid relationships with readers not ready for full subscriptions, using Haaretz's early results as evidence."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#prediction-3> .
+

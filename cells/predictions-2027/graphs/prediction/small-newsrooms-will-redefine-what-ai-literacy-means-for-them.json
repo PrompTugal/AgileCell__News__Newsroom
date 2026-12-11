@@ -1,0 +1,366 @@
+{
+  "id": "small-newsrooms-will-redefine-what-ai-literacy-means-for-them",
+  "kind": "prediction",
+  "title": "Small newsrooms will redefine what AI literacy means for them",
+  "source_url": "https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Small newsrooms will redefine what AI literacy means for them",
+      "kind": "piece",
+      "summary": "Raina argues that cheap, realistic synthetic media makes AI literacy essential, and small newsrooms and fact-checkers without verification teams must define it for themselves. Detection tools are often short-lived and trained on Global North data, so newsrooms should test multiple tools, collaborate with researchers, and help close gaps in underserved languages. Quote: \"This becomes particularly challenging in a breaking news scenario.\""
+    },
+    {
+      "id": "person:pamposh-raina",
+      "label": "Pamposh Raina",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Raina argues that cheap, realistic synthetic media makes AI literacy essential, and small…",
+      "kind": "claim",
+      "summary": "Raina argues that cheap, realistic synthetic media makes AI literacy essential, and small newsrooms and fact-checkers without verification teams must define it for themselves. Detection tools are often short-lived and trained on Global North data, so newsrooms should test multiple tools, collaborate with researchers, and help close gaps in underserved languages."
+    },
+    {
+      "id": "claim-1",
+      "label": "Realistic AI content is cheap to make, making breaking-news verification especially hard",
+      "kind": "claim",
+      "summary": "Realistic AI content is cheap to make, making breaking-news verification especially hard."
+    },
+    {
+      "id": "claim-2",
+      "label": "Free detection tools offered around 2024 elections faded once project funding ended",
+      "kind": "claim",
+      "summary": "Free detection tools offered around 2024 elections faded once project funding ended."
+    },
+    {
+      "id": "claim-3",
+      "label": "AI misuse such as deepfake financial scams continues well beyond election cycles",
+      "kind": "claim",
+      "summary": "AI misuse such as deepfake financial scams continues well beyond election cycles."
+    },
+    {
+      "id": "claim-4",
+      "label": "Detection tools are often not trained on Global Majority languages, with synthetic audio…",
+      "kind": "claim",
+      "summary": "Detection tools are often not trained on Global Majority languages, with synthetic audio a particular weakness."
+    },
+    {
+      "id": "claim-5",
+      "label": "Shrinking budgets limit formal AI training, so self-directed learning and partnerships…",
+      "kind": "claim",
+      "summary": "Shrinking budgets limit formal AI training, so self-directed learning and partnerships matter."
+    },
+    {
+      "id": "org-trusted-information-alliance",
+      "label": "Trusted Information Alliance",
+      "kind": "organisation",
+      "summary": "Author's organisation; its Deepfakes Analysis Unit tracks scams and targeted campaigns"
+    },
+    {
+      "id": "org-guardian",
+      "label": "The Guardian",
+      "kind": "organisation",
+      "summary": "Cited on Biden robocalls"
+    },
+    {
+      "id": "org-cnn",
+      "label": "CNN",
+      "kind": "organisation",
+      "summary": "Cited on Slovak election deepfakes"
+    },
+    {
+      "id": "org-pew-research-center",
+      "label": "Pew Research Center",
+      "kind": "organisation",
+      "summary": "Cited on 2024 global elections"
+    },
+    {
+      "id": "prediction-1",
+      "label": "Small newsrooms and fact-checkers will redefine AI literacy for themselves and their…",
+      "kind": "prediction",
+      "summary": "Small newsrooms and fact-checkers will redefine AI literacy for themselves and their audiences."
+    },
+    {
+      "id": "prediction-2",
+      "label": "More journalists will vibe-code newsroom-specific tools in the coming year",
+      "kind": "prediction",
+      "summary": "More journalists will vibe-code newsroom-specific tools in the coming year."
+    },
+    {
+      "id": "prediction-3",
+      "label": "Multilingual audio will offer a way to reach audiences who prefer listening",
+      "kind": "prediction",
+      "summary": "Multilingual audio will offer a way to reach audiences who prefer listening."
+    },
+    {
+      "id": "evidence-1",
+      "label": "2024",
+      "kind": "evidence",
+      "summary": "AI robocalls impersonating Joe Biden in the New Hampshire primary. Source: The Guardian, as cited by Pamposh Raina."
+    },
+    {
+      "id": "evidence-2",
+      "label": "2023",
+      "kind": "evidence",
+      "summary": "AI misuse in Slovak parliamentary elections. Source: CNN, as cited by Pamposh Raina."
+    },
+    {
+      "id": "evidence-3",
+      "label": "2024",
+      "kind": "evidence",
+      "summary": "Year of global elections. Source: Pew Research Center, as cited by Pamposh Raina."
+    },
+    {
+      "id": "evidence-4",
+      "label": "about one year",
+      "kind": "evidence",
+      "summary": "Runway detection startups and labs had to prove concepts. Source: author, unsourced."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Test detection tools continually and learn to interpret their outputs",
+      "kind": "recommendation",
+      "summary": "Test detection tools continually and learn to interpret their outputs."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Use several detection tools rather than relying on one",
+      "kind": "recommendation",
+      "summary": "Use several detection tools rather than relying on one."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Check whether tools work across languages, including South Asian and Latin American ones",
+      "kind": "recommendation",
+      "summary": "Check whether tools work across languages, including South Asian and Latin American ones."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Partner with university researchers and detection startups",
+      "kind": "recommendation",
+      "summary": "Partner with university researchers and detection startups."
+    },
+    {
+      "id": "recommendation-5",
+      "label": "Run pilots, set accuracy and disclosure standards, and document where voice AI fails",
+      "kind": "recommendation",
+      "summary": "Run pilots, set accuracy and disclosure standards, and document where voice AI fails."
+    },
+    {
+      "id": "recommendation-6",
+      "label": "Contribute consented real-world speech in underserved languages to close the voice data…",
+      "kind": "recommendation",
+      "summary": "Contribute consented real-world speech in underserved languages to close the voice data gap."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:pamposh-raina",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "claim-5",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-trusted-information-alliance",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-guardian",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-cnn",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-pew-research-center",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "org-guardian",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "org-cnn",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-3",
+      "to": "org-pew-research-center",
+      "rel": "cites"
+    },
+    {
+      "from": "evidence-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-5",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-5",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-6",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-6",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

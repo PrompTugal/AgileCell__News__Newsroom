@@ -1,0 +1,169 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#evidence-1> a pred:Evidence ;
+    rdfs:label "2024"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#org-guardian> ;
+    pred:kind "evidence" ;
+    pred:summary "AI robocalls impersonating Joe Biden in the New Hampshire primary. Source: The Guardian, as cited by Pamposh Raina."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim> .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#evidence-2> a pred:Evidence ;
+    rdfs:label "2023"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#org-cnn> ;
+    pred:kind "evidence" ;
+    pred:summary "AI misuse in Slovak parliamentary elections. Source: CNN, as cited by Pamposh Raina."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim> .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#evidence-3> a pred:Evidence ;
+    rdfs:label "2024"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#org-pew-research-center> ;
+    pred:kind "evidence" ;
+    pred:summary "Year of global elections. Source: Pew Research Center, as cited by Pamposh Raina."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim> .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#evidence-4> a pred:Evidence ;
+    rdfs:label "about one year"@en ;
+    pred:kind "evidence" ;
+    pred:summary "Runway detection startups and labs had to prove concepts. Source: author, unsourced."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim> .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#piece> a pred:Piece ;
+    rdfs:label "Small newsrooms will redefine what AI literacy means for them"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/pamposh-raina> ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim>,
+        <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim-1>,
+        <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim-2>,
+        <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim-3>,
+        <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim-4>,
+        <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim-5>,
+        <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#recommendation-4>,
+        <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#recommendation-5>,
+        <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#recommendation-6> ;
+    pred:summary "Raina argues that cheap, realistic synthetic media makes AI literacy essential, and small newsrooms and fact-checkers without verification teams must define it for themselves. Detection tools are often short-lived and trained on Global North data, so newsrooms should test multiple tools, collaborate with researchers, and help close gaps in underserved languages. Quote: \"This becomes particularly challenging in a breaking news scenario.\""@en .
+
+<https://promptugal.news/id/pred/person/pamposh-raina> a pred:Person ;
+    rdfs:label "Pamposh Raina"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim-1> a pred:Claim ;
+    rdfs:label "Realistic AI content is cheap to make, making breaking-news verification especially hard"@en ;
+    pred:kind "claim" ;
+    pred:summary "Realistic AI content is cheap to make, making breaking-news verification especially hard."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim> .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim-2> a pred:Claim ;
+    rdfs:label "Free detection tools offered around 2024 elections faded once project funding ended"@en ;
+    pred:kind "claim" ;
+    pred:summary "Free detection tools offered around 2024 elections faded once project funding ended."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim> .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim-3> a pred:Claim ;
+    rdfs:label "AI misuse such as deepfake financial scams continues well beyond election cycles"@en ;
+    pred:kind "claim" ;
+    pred:summary "AI misuse such as deepfake financial scams continues well beyond election cycles."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim> .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim-4> a pred:Claim ;
+    rdfs:label "Detection tools are often not trained on Global Majority languages, with synthetic audio…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Detection tools are often not trained on Global Majority languages, with synthetic audio a particular weakness."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim> .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim-5> a pred:Claim ;
+    rdfs:label "Shrinking budgets limit formal AI training, so self-directed learning and partnerships…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Shrinking budgets limit formal AI training, so self-directed learning and partnerships matter."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim> .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#org-trusted-information-alliance> a pred:Organisation ;
+    rdfs:label "Trusted Information Alliance"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Author's organisation; its Deepfakes Analysis Unit tracks scams and targeted campaigns"@en .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Test detection tools continually and learn to interpret their outputs"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Test detection tools continually and learn to interpret their outputs."@en .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Use several detection tools rather than relying on one"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Use several detection tools rather than relying on one."@en .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Check whether tools work across languages, including South Asian and Latin American ones"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Check whether tools work across languages, including South Asian and Latin American ones."@en .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Partner with university researchers and detection startups"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Partner with university researchers and detection startups."@en .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#recommendation-5> a pred:Recommendation ;
+    rdfs:label "Run pilots, set accuracy and disclosure standards, and document where voice AI fails"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Run pilots, set accuracy and disclosure standards, and document where voice AI fails."@en .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#recommendation-6> a pred:Recommendation ;
+    rdfs:label "Contribute consented real-world speech in underserved languages to close the voice data…"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Contribute consented real-world speech in underserved languages to close the voice data gap."@en .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#org-cnn> a pred:Organisation ;
+    rdfs:label "CNN"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Cited on Slovak election deepfakes"@en .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#org-guardian> a pred:Organisation ;
+    rdfs:label "The Guardian"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Cited on Biden robocalls"@en .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#org-pew-research-center> a pred:Organisation ;
+    rdfs:label "Pew Research Center"@en ;
+    pred:kind "organisation" ;
+    pred:summary "Cited on 2024 global elections"@en .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#prediction-1> a pred:Prediction ;
+    rdfs:label "Small newsrooms and fact-checkers will redefine AI literacy for themselves and their…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Small newsrooms and fact-checkers will redefine AI literacy for themselves and their audiences."@en .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#prediction-2> a pred:Prediction ;
+    rdfs:label "More journalists will vibe-code newsroom-specific tools in the coming year"@en ;
+    pred:kind "prediction" ;
+    pred:summary "More journalists will vibe-code newsroom-specific tools in the coming year."@en .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#prediction-3> a pred:Prediction ;
+    rdfs:label "Multilingual audio will offer a way to reach audiences who prefer listening"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Multilingual audio will offer a way to reach audiences who prefer listening."@en .
+
+<https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim> a pred:Claim ;
+    rdfs:label "Raina argues that cheap, realistic synthetic media makes AI literacy essential, and small…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#org-cnn>,
+        <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#org-guardian>,
+        <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#org-pew-research-center>,
+        <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#org-trusted-information-alliance> ;
+    pred:kind "claim" ;
+    pred:summary "Raina argues that cheap, realistic synthetic media makes AI literacy essential, and small newsrooms and fact-checkers without verification teams must define it for themselves. Detection tools are often short-lived and trained on Global North data, so newsrooms should test multiple tools, collaborate with researchers, and help close gaps in underserved languages."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#prediction-3> .
+

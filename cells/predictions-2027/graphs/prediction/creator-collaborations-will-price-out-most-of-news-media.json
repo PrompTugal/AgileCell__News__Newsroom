@@ -1,0 +1,226 @@
+{
+  "id": "creator-collaborations-will-price-out-most-of-news-media",
+  "kind": "prediction",
+  "title": "Creator collaborations will price out the majority of of news media",
+  "source_url": "https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Creator collaborations will price out the majority of of news media",
+      "kind": "piece",
+      "summary": "Smith Galer argues that newsrooms which held back from working with creators missed the moment when top talent was affordable, as leading creators have since professionalised and scaled. In 2027 the majority of newsrooms will only afford small deals with smaller creators, while deeper partnerships like co-owned IP will be out of reach, and even smaller creators may decline if they can earn similar sums independently. Quote: \"Those working at the top of their game have professionalized and scaled.\""
+    },
+    {
+      "id": "person:sophia-smith-galer",
+      "label": "Sophia Smith Galer",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Smith Galer argues that newsrooms which held back from working with creators missed the…",
+      "kind": "claim",
+      "summary": "Smith Galer argues that newsrooms which held back from working with creators missed the moment when top talent was affordable, as leading creators have since professionalised and scaled. In 2027 the majority of newsrooms will only afford small deals with smaller creators, while deeper partnerships like co-owned IP will be out of reach, and even smaller creators may decline if they can earn similar sums independently."
+    },
+    {
+      "id": "claim-1",
+      "label": "Top creators have professionalised and scaled, raising their price",
+      "kind": "claim",
+      "summary": "Top creators have professionalised and scaled, raising their price."
+    },
+    {
+      "id": "claim-2",
+      "label": "Newsrooms missed the window when audience-grabbing talent was affordable",
+      "kind": "claim",
+      "summary": "Newsrooms missed the window when audience-grabbing talent was affordable."
+    },
+    {
+      "id": "claim-3",
+      "label": "Professionalised creator work brings benefits such as cleaner output and lower burnout…",
+      "kind": "claim",
+      "summary": "Professionalised creator work brings benefits such as cleaner output and lower burnout risk."
+    },
+    {
+      "id": "claim-4",
+      "label": "Newsroom prestige is declining as a bargaining chip",
+      "kind": "claim",
+      "summary": "Newsroom prestige is declining as a bargaining chip."
+    },
+    {
+      "id": "org-viralect",
+      "label": "Viralect",
+      "kind": "organisation",
+      "summary": "Author's social media consultancy."
+    },
+    {
+      "id": "prediction-1",
+      "label": "Affordable newsroom deals such as presenter fees or one-off videos will only be possible…",
+      "kind": "prediction",
+      "summary": "Affordable newsroom deals such as presenter fees or one-off videos will only be possible with smaller-audience creators."
+    },
+    {
+      "id": "prediction-2",
+      "label": "Co-owned IP, co-developed series and full production funding will be out of reach for…",
+      "kind": "prediction",
+      "summary": "Co-owned IP, co-developed series and full production funding will be out of reach for newsrooms that undervalue video and social."
+    },
+    {
+      "id": "prediction-3",
+      "label": "Budgets newsrooms set aside for creator projects will fail to attract the talent or…",
+      "kind": "prediction",
+      "summary": "Budgets newsrooms set aside for creator projects will fail to attract the talent or results needed."
+    },
+    {
+      "id": "prediction-4",
+      "label": "Smaller creators may reject newsroom offers if they can earn similar amounts while…",
+      "kind": "prediction",
+      "summary": "Smaller creators may reject newsroom offers if they can earn similar amounts while keeping their IP."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Stop treating video and social as low-value, ephemeral content (implied)",
+      "kind": "recommendation",
+      "summary": "Stop treating video and social as low-value, ephemeral content (implied)."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "Budget realistically for production, distribution and IP co-ownership (implied)",
+      "kind": "recommendation",
+      "summary": "Budget realistically for production, distribution and IP co-ownership (implied)."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Consider offering creators new kinds of services (implied)",
+      "kind": "recommendation",
+      "summary": "Consider offering creators new kinds of services (implied)."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:sophia-smith-galer",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-viralect",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-4",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

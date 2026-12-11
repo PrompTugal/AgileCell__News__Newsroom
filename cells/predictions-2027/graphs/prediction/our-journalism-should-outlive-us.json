@@ -1,0 +1,270 @@
+{
+  "id": "our-journalism-should-outlive-us",
+  "kind": "prediction",
+  "title": "Our journalism should outlive us",
+  "source_url": "https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Our journalism should outlive us",
+      "kind": "piece",
+      "summary": "Having seen much of her own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. She urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content. Quote: \"We should start having these conversations now.\""
+    },
+    {
+      "id": "person:dana-lacey",
+      "label": "Dana Lacey",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Having seen much of her own reporting vanish through CMS migrations, acquisitions and…",
+      "kind": "claim",
+      "summary": "Having seen much of her own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. She urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content."
+    },
+    {
+      "id": "claim-1",
+      "label": "Journalism disappears through CMS migrations, acquisitions, bankruptcies and careless…",
+      "kind": "claim",
+      "summary": "Journalism disappears through CMS migrations, acquisitions, bankruptcies and careless staff departures."
+    },
+    {
+      "id": "claim-2",
+      "label": "Librarians have long experience preserving digital content and metadata through format…",
+      "kind": "claim",
+      "summary": "Librarians have long experience preserving digital content and metadata through format changes."
+    },
+    {
+      "id": "claim-3",
+      "label": "A library technology ecosystem exists that publishers largely do not know about",
+      "kind": "claim",
+      "summary": "A library technology ecosystem exists that publishers largely do not know about."
+    },
+    {
+      "id": "claim-4",
+      "label": "Flaming Hydra is building an open-source tool letting newsletter writers produce archives…",
+      "kind": "claim",
+      "summary": "Flaming Hydra is building an open-source tool letting newsletter writers produce archives that libraries can buy and lend."
+    },
+    {
+      "id": "org-atlantic",
+      "label": "The Atlantic",
+      "kind": "organisation",
+      "summary": "Author's employer; her library work began through her role there"
+    },
+    {
+      "id": "org-charleston-conference",
+      "label": "Charleston Conference",
+      "kind": "organisation",
+      "summary": "Where she encountered library technology publishers should know about"
+    },
+    {
+      "id": "org-flaming-hydra",
+      "label": "Flaming Hydra",
+      "kind": "organisation",
+      "summary": "Writers' cooperative building an open-source archiving tool for newsletters"
+    },
+    {
+      "id": "prediction-1",
+      "label": "Asking how journalism can outlive its publisher will become a routine question, not just…",
+      "kind": "prediction",
+      "summary": "Asking how journalism can outlive its publisher will become a routine question, not just a crisis one."
+    },
+    {
+      "id": "prediction-2",
+      "label": "That question will shape tech stack choices, partnerships and long-term planning",
+      "kind": "prediction",
+      "summary": "That question will shape tech stack choices, partnerships and long-term planning."
+    },
+    {
+      "id": "evidence-1",
+      "label": "2021",
+      "kind": "evidence",
+      "summary": "Report on the state of digital news preservation. Source: The State of Digital News Preservation 2021 (RJI), as cited by Dana Lacey."
+    },
+    {
+      "id": "evidence-2",
+      "label": "10 years",
+      "kind": "evidence",
+      "summary": "Author's career as a journalist. Source: author, unsourced."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Talk to librarians and learn from library preservation tools",
+      "kind": "recommendation",
+      "summary": "Talk to librarians and learn from library preservation tools."
+    },
+    {
+      "id": "recommendation-2",
+      "label": "When choosing a CMS, check what can be exported, including photos, captions and…",
+      "kind": "recommendation",
+      "summary": "When choosing a CMS, check what can be exported, including photos, captions and corrections."
+    },
+    {
+      "id": "recommendation-3",
+      "label": "Keep copies of work outside the publishing platform and check they stay readable",
+      "kind": "recommendation",
+      "summary": "Keep copies of work outside the publishing platform and check they stay readable."
+    },
+    {
+      "id": "recommendation-4",
+      "label": "Draw up archive 'estate plans' with libraries covering ownership, acquisition and…",
+      "kind": "recommendation",
+      "summary": "Draw up archive 'estate plans' with libraries covering ownership, acquisition and shutdown."
+    },
+    {
+      "id": "recommendation-5",
+      "label": "Start these conversations now",
+      "kind": "recommendation",
+      "summary": "Start these conversations now."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:dana-lacey",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-atlantic",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-charleston-conference",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-flaming-hydra",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-2",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-3",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-4",
+      "to": "claim",
+      "rel": "answers"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-5",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-5",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

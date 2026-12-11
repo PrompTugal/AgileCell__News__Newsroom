@@ -1,0 +1,265 @@
+{
+  "id": "p-kim-bui",
+  "kind": "author",
+  "title": "P. Kim Bui: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/lets-stop-waiting-for-good-journalism-to-save-journalism/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
+      "label": "Let’s stop waiting for good journalism to save journalism",
+      "kind": "piece",
+      "summary": "Bui argues that quality reporting alone will not keep small and solo newsrooms alive; what they lack is operational infrastructure such as payroll, bookkeeping, fundraising, succession planning and staff benefits. She calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants. Quote: \"Good journalism isn’t going to save journalism.\""
+    },
+    {
+      "id": "person:p-kim-bui",
+      "label": "P. Kim Bui",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
+      "label": "Bui argues that quality reporting alone will not keep small and solo newsrooms alive…",
+      "kind": "claim",
+      "summary": "Bui argues that quality reporting alone will not keep small and solo newsrooms alive; what they lack is operational infrastructure such as payroll, bookkeeping, fundraising, succession planning and staff benefits. She calls on funders and newsrooms to build lasting shared 'systems support' rather than short project grants."
+    },
+    {
+      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim-1",
+      "label": "Small and solo newsrooms serving neglected communities rarely have time for big…",
+      "kind": "claim",
+      "summary": "Small and solo newsrooms serving neglected communities rarely have time for big investigations and must focus on keeping going."
+    },
+    {
+      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim-2",
+      "label": "Founders are skilled storytellers but often lack business operations experience, and a…",
+      "kind": "claim",
+      "summary": "Founders are skilled storytellers but often lack business operations experience, and a single founder's illness can halt an outlet."
+    },
+    {
+      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim-3",
+      "label": "Philanthropy largely funds scale, revenue experiments, training and journalism itself…",
+      "kind": "claim",
+      "summary": "Philanthropy largely funds scale, revenue experiments, training and journalism itself, not the operational backbone."
+    },
+    {
+      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim-4",
+      "label": "Project-based grants can leave newsrooms weaker once the money stops",
+      "kind": "claim",
+      "summary": "Project-based grants can leave newsrooms weaker once the money stops."
+    },
+    {
+      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/org-reporters-without-borders-rsf",
+      "label": "Reporters Without Borders (RSF)",
+      "kind": "organisation",
+      "summary": "Index linked as evidence of declining press freedom"
+    },
+    {
+      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/org-poynter",
+      "label": "Poynter",
+      "kind": "organisation",
+      "summary": "Linked on the relentless pace of independent local newsrooms"
+    },
+    {
+      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/org-tiny-news-collective",
+      "label": "Tiny News Collective",
+      "kind": "organisation",
+      "summary": "Example of deeper support; disclosed as a client of the author"
+    },
+    {
+      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/org-listening-post-collective",
+      "label": "Listening Post Collective",
+      "kind": "organisation",
+      "summary": "Example of deeper support; disclosed as a client of the author"
+    },
+    {
+      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/org-lenfest-institute",
+      "label": "Lenfest Institute",
+      "kind": "organisation",
+      "summary": "Cited as having done some of this support work"
+    },
+    {
+      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/prediction-1",
+      "label": "Hopes for growth in shared infrastructure such as editor corps and fractional operations…",
+      "kind": "prediction",
+      "summary": "Hopes for growth in shared infrastructure such as editor corps and fractional operations and finance support, rather than continued failure of small ventures."
+    },
+    {
+      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/evidence-1",
+      "label": "not stated in text",
+      "kind": "evidence",
+      "summary": "Decline in press freedom. Source: Reporters Without Borders 2026 World Press Freedom Index, as cited by P. Kim Bui."
+    },
+    {
+      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/recommendation-1",
+      "label": "Funders should pay for durable operational infrastructure, beyond general operating…",
+      "kind": "recommendation",
+      "summary": "Funders should pay for durable operational infrastructure, beyond general operating grants."
+    },
+    {
+      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/recommendation-2",
+      "label": "Newsrooms should pool resources to share back-office help",
+      "kind": "recommendation",
+      "summary": "Newsrooms should pool resources to share back-office help."
+    },
+    {
+      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/recommendation-3",
+      "label": "Create an editors corps able to step in when needed",
+      "kind": "recommendation",
+      "summary": "Create an editors corps able to step in when needed."
+    },
+    {
+      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/recommendation-4",
+      "label": "Offer fractional operations and financial support",
+      "kind": "recommendation",
+      "summary": "Offer fractional operations and financial support."
+    },
+    {
+      "id": "lets-stop-waiting-for-good-journalism-to-save-journalism/recommendation-5",
+      "label": "Do not treat training pipelines or single-topic reporting projects as a substitute for…",
+      "kind": "recommendation",
+      "summary": "Do not treat training pipelines or single-topic reporting projects as a substitute for infrastructure."
+    }
+  ],
+  "edges": [
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
+      "to": "person:p-kim-bui",
+      "rel": "authored-by"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
+      "rel": "states"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim-1",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim-2",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim-3",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim-4",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/org-reporters-without-borders-rsf",
+      "rel": "cites"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/org-poynter",
+      "rel": "cites"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/org-tiny-news-collective",
+      "rel": "cites"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/org-listening-post-collective",
+      "rel": "cites"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/org-lenfest-institute",
+      "rel": "cites"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/evidence-1",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/recommendation-1",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/recommendation-2",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/recommendation-3",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/recommendation-4",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/piece",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/recommendation-5",
+      "rel": "states"
+    },
+    {
+      "from": "lets-stop-waiting-for-good-journalism-to-save-journalism/recommendation-5",
+      "to": "lets-stop-waiting-for-good-journalism-to-save-journalism/claim",
+      "rel": "answers"
+    }
+  ]
+}

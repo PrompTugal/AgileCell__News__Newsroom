@@ -1,0 +1,149 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#piece> a pred:Piece ;
+    rdfs:label "Journalism remains bad at self-promotion"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/garry-pierre-pierre> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim>,
+        <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim-1>,
+        <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim-2>,
+        <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim-3>,
+        <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim-4>,
+        <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim-5>,
+        <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#recommendation-1>,
+        <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#recommendation-2>,
+        <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#recommendation-3>,
+        <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#recommendation-4> ;
+    pred:summary "Pierre-Pierre argues journalism has never made a convincing case for its own value, having assumed it was self-evident while advertising paid the bills. With advertising gone to platforms and philanthropy unreliable, local outlets must drop clinical distance and treat communities as partners who understand and support the work. Quote: \"That luxury no longer exists.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/> .
+
+<https://promptugal.news/id/pred/person/garry-pierre-pierre> a pred:Person ;
+    rdfs:label "Garry Pierre-Pierre"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim-1> a pred:Claim ;
+    rdfs:label "Coverage of the news industry's own collapse was gloomy, unlike coverage of other…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Coverage of the news industry's own collapse was gloomy, unlike coverage of other bailed-out industries."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim-2> a pred:Claim ;
+    rdfs:label "Advertising revenue has moved to platforms and philanthropic support can vanish when…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Advertising revenue has moved to platforms and philanthropic support can vanish when funders shift priorities."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim-3> a pred:Claim ;
+    rdfs:label "Journalists built extractive relationships with sources rather than genuine community…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Journalists built extractive relationships with sources rather than genuine community ties."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim-4> a pred:Claim ;
+    rdfs:label "Local outlets such as Baltimore Beat and The Platia show community-partnership models…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Local outlets such as Baltimore Beat and The Platia show community-partnership models working."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim-5> a pred:Claim ;
+    rdfs:label "Bringing community leaders into industry discussions builds understanding of journalism's…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Bringing community leaders into industry discussions builds understanding of journalism's finances."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim> .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#org-baltimore-beat> a pred:Organisation ;
+    rdfs:label "Baltimore Beat"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/baltimore-beat> ;
+    pred:kind "organisation" ;
+    pred:summary "Pay-what-you-can ads for local businesses and newspaper boxes doubling as resource points"@en .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#org-cnn> a pred:Organisation ;
+    rdfs:label "CNN"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/cnn> ;
+    pred:kind "organisation" ;
+    pred:summary "Example of prominence wrongly equated with wealth"@en .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#org-ford-foundation> a pred:Organisation ;
+    rdfs:label "Ford Foundation"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/ford-foundation> ;
+    pred:kind "organisation" ;
+    pred:summary "Hosted a journalism gathering attended by Haitian community leaders"@en .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#org-haitian-times> a pred:Organisation ;
+    rdfs:label "The Haitian Times"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/haitian-times> ;
+    pred:kind "organisation" ;
+    pred:summary "Author's outlet, where he engages the community directly"@en .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#org-new-york-times> a pred:Organisation ;
+    rdfs:label "The New York Times"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/new-york-times> ;
+    pred:kind "organisation" ;
+    pred:summary "Author's former employer"@en .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#org-platia> a pred:Organisation ;
+    rdfs:label "The Platia"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/platia> ;
+    pred:kind "organisation" ;
+    pred:summary "Philadelphia publication described as journalism as mutual aid"@en .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Build real community relationships rather than extractive source relationships"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Build real community relationships rather than extractive source relationships."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#recommendation-2> a pred:Recommendation ;
+    rdfs:label "Make an explicit case for why audiences should pay for local journalism"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Make an explicit case for why audiences should pay for local journalism."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#recommendation-3> a pred:Recommendation ;
+    rdfs:label "Involve community members in conversations about the industry's challenges"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Involve community members in conversations about the industry's challenges."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#recommendation-4> a pred:Recommendation ;
+    rdfs:label "Experiment with models such as pay-what-you-can advertising"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Experiment with models such as pay-what-you-can advertising."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#prediction-1> a pred:Prediction ;
+    rdfs:label "Journalism will continue to struggle to promote its value while local outlets look for a…"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Journalism will continue to struggle to promote its value while local outlets look for a business model."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#prediction-2> a pred:Prediction ;
+    rdfs:label "Local media will rely more on audiences as symbiotic partners"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Local media will rely more on audiences as symbiotic partners."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#prediction-3> a pred:Prediction ;
+    rdfs:label "More publishers will adopt community engagement approaches"@en ;
+    pred:kind "prediction" ;
+    pred:summary "More publishers will adopt community engagement approaches."@en .
+
+<https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#claim> a pred:Claim ;
+    rdfs:label "Pierre-Pierre argues journalism has never made a convincing case for its own value…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#org-baltimore-beat>,
+        <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#org-cnn>,
+        <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#org-ford-foundation>,
+        <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#org-haitian-times>,
+        <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#org-new-york-times>,
+        <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#org-platia> ;
+    pred:kind "claim" ;
+    pred:summary "Pierre-Pierre argues journalism has never made a convincing case for its own value, having assumed it was self-evident while advertising paid the bills. With advertising gone to platforms and philanthropy unreliable, local outlets must drop clinical distance and treat communities as partners who understand and support the work."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#prediction-3> .
+

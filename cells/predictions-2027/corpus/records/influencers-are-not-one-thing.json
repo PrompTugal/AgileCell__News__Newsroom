@@ -1,0 +1,84 @@
+{
+  "slug": "influencers-are-not-one-thing",
+  "url": "https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/",
+  "author": {
+    "name": "Angèle Christin",
+    "id": "angele-christin",
+    "role": null,
+    "organisation": null,
+    "role_as_stated": "an associate professor in the Department of Communication at Stanford University"
+  },
+  "headline": "Influencers are not one thing",
+  "thesis": "Christin argues that 'influencer' lumps together very different careers, and that a creator's revenue model shapes what they publish. From seven years of research she identifies hucksters (sponsorship), entertainers (platform ad shares) and gurus (direct audience payments), each with distinct content incentives that AI is amplifying.",
+  "claims": [
+    "Sponsorship-funded 'hucksters' are pushed by brand safety towards bland, consumerist, apolitical content.",
+    "Ad-share-funded 'entertainers' chase views and watch time, favouring extreme and shocking material.",
+    "Audience-funded 'gurus' depend on loyalty, which can encourage polarising us-versus-them content and feuds.",
+    "These incentives explain the mix of bland and inflammatory content in feeds, and AI intensifies them.",
+    "The 'influencer' label is condescending and gendered, and many creators are hybrids."
+  ],
+  "numbers": [
+    {
+      "value": "50 million to 200 million",
+      "measures": "People worldwide who identify as influencers or content creators",
+      "source": "author, unsourced",
+      "source_url": null
+    },
+    {
+      "value": "seven years",
+      "measures": "Length of the author's research",
+      "source": "author",
+      "source_url": null
+    },
+    {
+      "value": "hundreds",
+      "measures": "Creators interviewed for the research",
+      "source": "author",
+      "source_url": null
+    }
+  ],
+  "entities": [
+    {
+      "name": "Stanford University",
+      "kind": "organisation",
+      "said": "Author's employer"
+    },
+    {
+      "name": "University of Chicago Press",
+      "kind": "organisation",
+      "said": "Publisher of her book 'Gurus, Hucksters, Entertainers'"
+    }
+  ],
+  "quote": "In 2027, we need to change how we talk about social media influencers.",
+  "quote_status": "as-extracted",
+  "recommendations": [
+    "Analyse creators by revenue model rather than as one group.",
+    "Press for financial transparency from creators, platforms and brands."
+  ],
+  "predictions": [
+    {
+      "text": "In 2027 attention will need to shift to how social media producers make money.",
+      "checkable": false
+    },
+    {
+      "text": "AI will amplify the content patterns of each career path.",
+      "checkable": false
+    }
+  ],
+  "tags": [
+    "creators",
+    "platforms",
+    "funding-business-model"
+  ],
+  "themes": [
+    "business-models"
+  ],
+  "evidence_strength": "mixed",
+  "verification": {
+    "status": "extracted",
+    "read_at": "2026-12-11",
+    "checked_at": null,
+    "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/influencers-are-not-one-thing.json",
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+  }
+}

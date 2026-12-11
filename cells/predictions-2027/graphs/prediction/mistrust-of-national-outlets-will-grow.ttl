@@ -1,0 +1,135 @@
+@prefix pred: <https://promptugal.news/ns/pred#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#piece> a pred:Piece ;
+    rdfs:label "Mistrust of national outlets will grow"@en ;
+    pred:authored-by <https://promptugal.news/id/pred/person/celeste-headlee> ;
+    pred:built-from "extracted" ;
+    pred:kind "piece" ;
+    pred:states <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim>,
+        <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim-1>,
+        <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim-2>,
+        <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim-3>,
+        <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim-4>,
+        <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim-5>,
+        <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-4>,
+        <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-5>,
+        <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#recommendation-1> ;
+    pred:summary "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. She predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive. Quote: \"Older people may continue to watch CNN, but Gen Z will not.\""@en ;
+    schema:url <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/> .
+
+<https://promptugal.news/id/pred/person/celeste-headlee> a pred:Person ;
+    rdfs:label "Celeste Headlee"@en ;
+    pred:kind "person" ;
+    pred:summary "Author of the piece."@en .
+
+<https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim-1> a pred:Claim ;
+    rdfs:label "Colleagues were indifferent to a nationwide FAA ground stop, showing a raised threshold…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Colleagues were indifferent to a nationwide FAA ground stop, showing a raised threshold for crisis news."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim> .
+
+<https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim-2> a pred:Claim ;
+    rdfs:label "Americans trust local news more than national sources, though that trust has slipped…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Americans trust local news more than national sources, though that trust has slipped somewhat."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim> .
+
+<https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim-3> a pred:Claim ;
+    rdfs:label "Billionaire ownership of national outlets is damaging their trust as views of the very…"@en ;
+    pred:kind "claim" ;
+    pred:summary "Billionaire ownership of national outlets is damaging their trust as views of the very wealthy sour."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim> .
+
+<https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim-4> a pred:Claim ;
+    rdfs:label "Corporate ownership increasingly signals untrustworthiness"@en ;
+    pred:kind "claim" ;
+    pred:summary "Corporate ownership increasingly signals untrustworthiness."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim> .
+
+<https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim-5> a pred:Claim ;
+    rdfs:label "Small hyper-local newsrooms such as The 51st show a viable model"@en ;
+    pred:kind "claim" ;
+    pred:summary "Small hyper-local newsrooms such as The 51st show a viable model."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim> .
+
+<https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#org-51st> a pred:Organisation ;
+    rdfs:label "The 51st"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/51st> ;
+    pred:kind "organisation" ;
+    pred:summary "Hyper-local DC newsroom cited as a model."@en .
+
+<https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#org-cnn> a pred:Organisation ;
+    rdfs:label "CNN"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/cnn> ;
+    pred:kind "organisation" ;
+    pred:summary "Older audiences may keep watching but Gen Z will not."@en .
+
+<https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#org-faa> a pred:Organisation ;
+    rdfs:label "FAA"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/faa> ;
+    pred:kind "organisation" ;
+    pred:summary "Grounded flights nationwide after a systems outage that drew little attention."@en .
+
+<https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#org-morgan-state-university> a pred:Organisation ;
+    rdfs:label "Morgan State University"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/morgan-state-university> ;
+    pred:kind "organisation" ;
+    pred:summary "Author's employer."@en .
+
+<https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#org-tiny-news-collective> a pred:Organisation ;
+    rdfs:label "Tiny News Collective"@en ;
+    rdfs:seeAlso <https://promptugal.news/id/pred/org/tiny-news-collective> ;
+    pred:kind "organisation" ;
+    pred:summary "Supports small newsrooms."@en .
+
+<https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#recommendation-1> a pred:Recommendation ;
+    rdfs:label "Build small, hyper-local teams whose journalists use social media naturally (implied)"@en ;
+    pred:answers <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim> ;
+    pred:kind "recommendation" ;
+    pred:summary "Build small, hyper-local teams whose journalists use social media naturally (implied)."@en .
+
+<https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-1> a pred:Prediction ;
+    rdfs:label "Crisis coverage will thin, with major stories leaving front pages faster"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Crisis coverage will thin, with major stories leaving front pages faster."@en .
+
+<https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-2> a pred:Prediction ;
+    rdfs:label "The gap between local and national outlets will widen sharply"@en ;
+    pred:kind "prediction" ;
+    pred:summary "The gap between local and national outlets will widen sharply."@en .
+
+<https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-3> a pred:Prediction ;
+    rdfs:label "Mistrust of national outlets will grow"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Mistrust of national outlets will grow."@en .
+
+<https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-4> a pred:Prediction ;
+    rdfs:label "Gen Z will largely skip national outlets such as CNN"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Gen Z will largely skip national outlets such as CNN."@en .
+
+<https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-5> a pred:Prediction ;
+    rdfs:label "Local outlets posting natively on social platforms will be well positioned to survive"@en ;
+    pred:kind "prediction" ;
+    pred:summary "Local outlets posting natively on social platforms will be well positioned to survive."@en .
+
+<https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim> a pred:Claim ;
+    rdfs:label "Headlee argues that after two years of relentless major news, the bar for what counts as…"@en ;
+    pred:cites <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#org-51st>,
+        <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#org-cnn>,
+        <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#org-faa>,
+        <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#org-morgan-state-university>,
+        <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#org-tiny-news-collective> ;
+    pred:kind "claim" ;
+    pred:summary "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. She predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-1>,
+        <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-2>,
+        <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-3>,
+        <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-4>,
+        <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-5> .
+

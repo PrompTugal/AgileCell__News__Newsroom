@@ -1,0 +1,297 @@
+{
+  "id": "garry-pierre-pierre",
+  "kind": "author",
+  "title": "Garry Pierre-Pierre: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "journalism-remains-bad-at-self-promotion/piece",
+      "label": "Journalism remains bad at self-promotion",
+      "kind": "piece",
+      "summary": "Pierre-Pierre argues journalism has never made a convincing case for its own value, having assumed it was self-evident while advertising paid the bills. With advertising gone to platforms and philanthropy unreliable, local outlets must drop clinical distance and treat communities as partners who understand and support the work. Quote: \"That luxury no longer exists.\""
+    },
+    {
+      "id": "person:garry-pierre-pierre",
+      "label": "Garry Pierre-Pierre",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/claim",
+      "label": "Pierre-Pierre argues journalism has never made a convincing case for its own value…",
+      "kind": "claim",
+      "summary": "Pierre-Pierre argues journalism has never made a convincing case for its own value, having assumed it was self-evident while advertising paid the bills. With advertising gone to platforms and philanthropy unreliable, local outlets must drop clinical distance and treat communities as partners who understand and support the work."
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/claim-1",
+      "label": "Coverage of the news industry's own collapse was gloomy, unlike coverage of other…",
+      "kind": "claim",
+      "summary": "Coverage of the news industry's own collapse was gloomy, unlike coverage of other bailed-out industries."
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/claim-2",
+      "label": "Advertising revenue has moved to platforms and philanthropic support can vanish when…",
+      "kind": "claim",
+      "summary": "Advertising revenue has moved to platforms and philanthropic support can vanish when funders shift priorities."
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/claim-3",
+      "label": "Journalists built extractive relationships with sources rather than genuine community…",
+      "kind": "claim",
+      "summary": "Journalists built extractive relationships with sources rather than genuine community ties."
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/claim-4",
+      "label": "Local outlets such as Baltimore Beat and The Platia show community-partnership models…",
+      "kind": "claim",
+      "summary": "Local outlets such as Baltimore Beat and The Platia show community-partnership models working."
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/claim-5",
+      "label": "Bringing community leaders into industry discussions builds understanding of journalism's…",
+      "kind": "claim",
+      "summary": "Bringing community leaders into industry discussions builds understanding of journalism's finances."
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/org-haitian-times",
+      "label": "The Haitian Times",
+      "kind": "organisation",
+      "summary": "Author's outlet, where he engages the community directly"
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/org-new-york-times",
+      "label": "The New York Times",
+      "kind": "organisation",
+      "summary": "Author's former employer"
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/org-baltimore-beat",
+      "label": "Baltimore Beat",
+      "kind": "organisation",
+      "summary": "Pay-what-you-can ads for local businesses and newspaper boxes doubling as resource points"
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/org-platia",
+      "label": "The Platia",
+      "kind": "organisation",
+      "summary": "Philadelphia publication described as journalism as mutual aid"
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/org-ford-foundation",
+      "label": "Ford Foundation",
+      "kind": "organisation",
+      "summary": "Hosted a journalism gathering attended by Haitian community leaders"
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/org-cnn",
+      "label": "CNN",
+      "kind": "organisation",
+      "summary": "Example of prominence wrongly equated with wealth"
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/prediction-1",
+      "label": "Journalism will continue to struggle to promote its value while local outlets look for a…",
+      "kind": "prediction",
+      "summary": "Journalism will continue to struggle to promote its value while local outlets look for a business model."
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/prediction-2",
+      "label": "Local media will rely more on audiences as symbiotic partners",
+      "kind": "prediction",
+      "summary": "Local media will rely more on audiences as symbiotic partners."
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/prediction-3",
+      "label": "More publishers will adopt community engagement approaches",
+      "kind": "prediction",
+      "summary": "More publishers will adopt community engagement approaches."
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/recommendation-1",
+      "label": "Build real community relationships rather than extractive source relationships",
+      "kind": "recommendation",
+      "summary": "Build real community relationships rather than extractive source relationships."
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/recommendation-2",
+      "label": "Make an explicit case for why audiences should pay for local journalism",
+      "kind": "recommendation",
+      "summary": "Make an explicit case for why audiences should pay for local journalism."
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/recommendation-3",
+      "label": "Involve community members in conversations about the industry's challenges",
+      "kind": "recommendation",
+      "summary": "Involve community members in conversations about the industry's challenges."
+    },
+    {
+      "id": "journalism-remains-bad-at-self-promotion/recommendation-4",
+      "label": "Experiment with models such as pay-what-you-can advertising",
+      "kind": "recommendation",
+      "summary": "Experiment with models such as pay-what-you-can advertising."
+    }
+  ],
+  "edges": [
+    {
+      "from": "journalism-remains-bad-at-self-promotion/piece",
+      "to": "person:garry-pierre-pierre",
+      "rel": "authored-by"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/piece",
+      "to": "journalism-remains-bad-at-self-promotion/claim",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/piece",
+      "to": "journalism-remains-bad-at-self-promotion/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/claim-1",
+      "to": "journalism-remains-bad-at-self-promotion/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/piece",
+      "to": "journalism-remains-bad-at-self-promotion/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/claim-2",
+      "to": "journalism-remains-bad-at-self-promotion/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/piece",
+      "to": "journalism-remains-bad-at-self-promotion/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/claim-3",
+      "to": "journalism-remains-bad-at-self-promotion/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/piece",
+      "to": "journalism-remains-bad-at-self-promotion/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/claim-4",
+      "to": "journalism-remains-bad-at-self-promotion/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/piece",
+      "to": "journalism-remains-bad-at-self-promotion/claim-5",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/claim-5",
+      "to": "journalism-remains-bad-at-self-promotion/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/claim",
+      "to": "journalism-remains-bad-at-self-promotion/org-haitian-times",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/claim",
+      "to": "journalism-remains-bad-at-self-promotion/org-new-york-times",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/claim",
+      "to": "journalism-remains-bad-at-self-promotion/org-baltimore-beat",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/claim",
+      "to": "journalism-remains-bad-at-self-promotion/org-platia",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/claim",
+      "to": "journalism-remains-bad-at-self-promotion/org-ford-foundation",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/claim",
+      "to": "journalism-remains-bad-at-self-promotion/org-cnn",
+      "rel": "cites"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/piece",
+      "to": "journalism-remains-bad-at-self-promotion/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/claim",
+      "to": "journalism-remains-bad-at-self-promotion/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/piece",
+      "to": "journalism-remains-bad-at-self-promotion/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/claim",
+      "to": "journalism-remains-bad-at-self-promotion/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/piece",
+      "to": "journalism-remains-bad-at-self-promotion/prediction-3",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/claim",
+      "to": "journalism-remains-bad-at-self-promotion/prediction-3",
+      "rel": "supports"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/piece",
+      "to": "journalism-remains-bad-at-self-promotion/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/recommendation-1",
+      "to": "journalism-remains-bad-at-self-promotion/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/piece",
+      "to": "journalism-remains-bad-at-self-promotion/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/recommendation-2",
+      "to": "journalism-remains-bad-at-self-promotion/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/piece",
+      "to": "journalism-remains-bad-at-self-promotion/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/recommendation-3",
+      "to": "journalism-remains-bad-at-self-promotion/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/piece",
+      "to": "journalism-remains-bad-at-self-promotion/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "journalism-remains-bad-at-self-promotion/recommendation-4",
+      "to": "journalism-remains-bad-at-self-promotion/claim",
+      "rel": "answers"
+    }
+  ]
+}

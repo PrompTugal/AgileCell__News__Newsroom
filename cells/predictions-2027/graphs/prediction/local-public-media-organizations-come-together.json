@@ -1,0 +1,239 @@
+{
+  "id": "local-public-media-organizations-come-together",
+  "kind": "prediction",
+  "title": "Local public media organizations come together",
+  "source_url": "https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "piece",
+      "label": "Local public media organizations come together",
+      "kind": "piece",
+      "summary": "Langner says US public media faces a choice between fragmentation and collaboration after federal funding was rescinded and the Corporation for Public Broadcasting closed. He is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which he believes will make the system more resilient. Quote: \"Based on what I’ve seen over the last year, I’m feeling optimistic.\""
+    },
+    {
+      "id": "person:erik-langner",
+      "label": "Erik Langner",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "claim",
+      "label": "Langner says US public media faces a choice between fragmentation and collaboration after…",
+      "kind": "claim",
+      "summary": "Langner says US public media faces a choice between fragmentation and collaboration after federal funding was rescinded and the Corporation for Public Broadcasting closed. He is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which he believes will make the system more resilient."
+    },
+    {
+      "id": "claim-1",
+      "label": "Public media is at a fork between stations protecting their own interests and system-wide…",
+      "kind": "claim",
+      "summary": "Public media is at a fork between stations protecting their own interests and system-wide collaboration."
+    },
+    {
+      "id": "claim-2",
+      "label": "Since the funding rescission, station managers have brought forward plans for…",
+      "kind": "claim",
+      "summary": "Since the funding rescission, station managers have brought forward plans for efficiencies, mergers and shared services."
+    },
+    {
+      "id": "claim-3",
+      "label": "Partnerships now extend beyond traditional public media to digital nonprofit newsrooms…",
+      "kind": "claim",
+      "summary": "Partnerships now extend beyond traditional public media to digital nonprofit newsrooms and community outlets."
+    },
+    {
+      "id": "claim-4",
+      "label": "Shared infrastructure for emergency alerts and syndicated newsletters is bringing…",
+      "kind": "claim",
+      "summary": "Shared infrastructure for emergency alerts and syndicated newsletters is bringing organisations together."
+    },
+    {
+      "id": "org-public-media-bridge-fund",
+      "label": "Public Media Bridge Fund",
+      "kind": "organisation",
+      "summary": "Pooled philanthropic fund run by the author"
+    },
+    {
+      "id": "org-corporation-for-public-broadcasting",
+      "label": "Corporation for Public Broadcasting",
+      "kind": "organisation",
+      "summary": "Closed after federal funding was rescinded"
+    },
+    {
+      "id": "org-san-antonio-report-and-texas-public-radio",
+      "label": "San Antonio Report and Texas Public Radio",
+      "kind": "organisation",
+      "summary": "Partnership between a digital nonprofit and a public radio station"
+    },
+    {
+      "id": "org-radio-catskill-and-wiox-community-radio",
+      "label": "Radio Catskill and WIOX Community Radio",
+      "kind": "organisation",
+      "summary": "Community media merger"
+    },
+    {
+      "id": "org-public-media-alerts",
+      "label": "Public Media Alerts",
+      "kind": "organisation",
+      "summary": "Emergency communications infrastructure project"
+    },
+    {
+      "id": "org-quoted-network",
+      "label": "Quoted Network",
+      "kind": "organisation",
+      "summary": "Syndicated newsletter content project"
+    },
+    {
+      "id": "prediction-1",
+      "label": "In 2027 public media entities will mobilise collectively to secure local service for…",
+      "kind": "prediction",
+      "summary": "In 2027 public media entities will mobilise collectively to secure local service for generations."
+    },
+    {
+      "id": "prediction-2",
+      "label": "The funding crisis will not be wasted if the collaborative path is taken",
+      "kind": "prediction",
+      "summary": "The funding crisis will not be wasted if the collaborative path is taken."
+    },
+    {
+      "id": "evidence-1",
+      "label": "just over a year",
+      "kind": "evidence",
+      "summary": "Time since federal public media funding was rescinded and CPB closed. Source: author, unsourced."
+    },
+    {
+      "id": "evidence-2",
+      "label": "nearly six decades",
+      "kind": "evidence",
+      "summary": "Age of the decentralised public media system. Source: author, unsourced."
+    },
+    {
+      "id": "recommendation-1",
+      "label": "Implied: pursue mergers, shared services and partnerships across public media and beyond",
+      "kind": "recommendation",
+      "summary": "Implied: pursue mergers, shared services and partnerships across public media and beyond."
+    }
+  ],
+  "edges": [
+    {
+      "from": "piece",
+      "to": "person:erik-langner",
+      "rel": "authored-by"
+    },
+    {
+      "from": "piece",
+      "to": "claim",
+      "rel": "states"
+    },
+    {
+      "from": "piece",
+      "to": "claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "claim-3",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "claim-4",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "claim",
+      "to": "org-public-media-bridge-fund",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-corporation-for-public-broadcasting",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-san-antonio-report-and-texas-public-radio",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-radio-catskill-and-wiox-community-radio",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-public-media-alerts",
+      "rel": "cites"
+    },
+    {
+      "from": "claim",
+      "to": "org-quoted-network",
+      "rel": "cites"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "claim",
+      "to": "prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-1",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "evidence-2",
+      "to": "claim",
+      "rel": "supports"
+    },
+    {
+      "from": "piece",
+      "to": "recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "recommendation-1",
+      "to": "claim",
+      "rel": "answers"
+    }
+  ]
+}

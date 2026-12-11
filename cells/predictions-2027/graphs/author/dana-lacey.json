@@ -1,0 +1,270 @@
+{
+  "id": "dana-lacey",
+  "kind": "author",
+  "title": "Dana Lacey: predictions for 2027",
+  "source_url": "https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/",
+  "built_from": "extracted",
+  "nodes": [
+    {
+      "id": "our-journalism-should-outlive-us/piece",
+      "label": "Our journalism should outlive us",
+      "kind": "piece",
+      "summary": "Having seen much of her own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. She urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content. Quote: \"We should start having these conversations now.\""
+    },
+    {
+      "id": "person:dana-lacey",
+      "label": "Dana Lacey",
+      "kind": "person",
+      "summary": "Author of the piece."
+    },
+    {
+      "id": "our-journalism-should-outlive-us/claim",
+      "label": "Having seen much of her own reporting vanish through CMS migrations, acquisitions and…",
+      "kind": "claim",
+      "summary": "Having seen much of her own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. She urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content."
+    },
+    {
+      "id": "our-journalism-should-outlive-us/claim-1",
+      "label": "Journalism disappears through CMS migrations, acquisitions, bankruptcies and careless…",
+      "kind": "claim",
+      "summary": "Journalism disappears through CMS migrations, acquisitions, bankruptcies and careless staff departures."
+    },
+    {
+      "id": "our-journalism-should-outlive-us/claim-2",
+      "label": "Librarians have long experience preserving digital content and metadata through format…",
+      "kind": "claim",
+      "summary": "Librarians have long experience preserving digital content and metadata through format changes."
+    },
+    {
+      "id": "our-journalism-should-outlive-us/claim-3",
+      "label": "A library technology ecosystem exists that publishers largely do not know about",
+      "kind": "claim",
+      "summary": "A library technology ecosystem exists that publishers largely do not know about."
+    },
+    {
+      "id": "our-journalism-should-outlive-us/claim-4",
+      "label": "Flaming Hydra is building an open-source tool letting newsletter writers produce archives…",
+      "kind": "claim",
+      "summary": "Flaming Hydra is building an open-source tool letting newsletter writers produce archives that libraries can buy and lend."
+    },
+    {
+      "id": "our-journalism-should-outlive-us/org-atlantic",
+      "label": "The Atlantic",
+      "kind": "organisation",
+      "summary": "Author's employer; her library work began through her role there"
+    },
+    {
+      "id": "our-journalism-should-outlive-us/org-charleston-conference",
+      "label": "Charleston Conference",
+      "kind": "organisation",
+      "summary": "Where she encountered library technology publishers should know about"
+    },
+    {
+      "id": "our-journalism-should-outlive-us/org-flaming-hydra",
+      "label": "Flaming Hydra",
+      "kind": "organisation",
+      "summary": "Writers' cooperative building an open-source archiving tool for newsletters"
+    },
+    {
+      "id": "our-journalism-should-outlive-us/prediction-1",
+      "label": "Asking how journalism can outlive its publisher will become a routine question, not just…",
+      "kind": "prediction",
+      "summary": "Asking how journalism can outlive its publisher will become a routine question, not just a crisis one."
+    },
+    {
+      "id": "our-journalism-should-outlive-us/prediction-2",
+      "label": "That question will shape tech stack choices, partnerships and long-term planning",
+      "kind": "prediction",
+      "summary": "That question will shape tech stack choices, partnerships and long-term planning."
+    },
+    {
+      "id": "our-journalism-should-outlive-us/evidence-1",
+      "label": "2021",
+      "kind": "evidence",
+      "summary": "Report on the state of digital news preservation. Source: The State of Digital News Preservation 2021 (RJI), as cited by Dana Lacey."
+    },
+    {
+      "id": "our-journalism-should-outlive-us/evidence-2",
+      "label": "10 years",
+      "kind": "evidence",
+      "summary": "Author's career as a journalist. Source: author, unsourced."
+    },
+    {
+      "id": "our-journalism-should-outlive-us/recommendation-1",
+      "label": "Talk to librarians and learn from library preservation tools",
+      "kind": "recommendation",
+      "summary": "Talk to librarians and learn from library preservation tools."
+    },
+    {
+      "id": "our-journalism-should-outlive-us/recommendation-2",
+      "label": "When choosing a CMS, check what can be exported, including photos, captions and…",
+      "kind": "recommendation",
+      "summary": "When choosing a CMS, check what can be exported, including photos, captions and corrections."
+    },
+    {
+      "id": "our-journalism-should-outlive-us/recommendation-3",
+      "label": "Keep copies of work outside the publishing platform and check they stay readable",
+      "kind": "recommendation",
+      "summary": "Keep copies of work outside the publishing platform and check they stay readable."
+    },
+    {
+      "id": "our-journalism-should-outlive-us/recommendation-4",
+      "label": "Draw up archive 'estate plans' with libraries covering ownership, acquisition and…",
+      "kind": "recommendation",
+      "summary": "Draw up archive 'estate plans' with libraries covering ownership, acquisition and shutdown."
+    },
+    {
+      "id": "our-journalism-should-outlive-us/recommendation-5",
+      "label": "Start these conversations now",
+      "kind": "recommendation",
+      "summary": "Start these conversations now."
+    }
+  ],
+  "edges": [
+    {
+      "from": "our-journalism-should-outlive-us/piece",
+      "to": "person:dana-lacey",
+      "rel": "authored-by"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/piece",
+      "to": "our-journalism-should-outlive-us/claim",
+      "rel": "states"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/piece",
+      "to": "our-journalism-should-outlive-us/claim-1",
+      "rel": "states"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/claim-1",
+      "to": "our-journalism-should-outlive-us/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/piece",
+      "to": "our-journalism-should-outlive-us/claim-2",
+      "rel": "states"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/claim-2",
+      "to": "our-journalism-should-outlive-us/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/piece",
+      "to": "our-journalism-should-outlive-us/claim-3",
+      "rel": "states"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/claim-3",
+      "to": "our-journalism-should-outlive-us/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/piece",
+      "to": "our-journalism-should-outlive-us/claim-4",
+      "rel": "states"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/claim-4",
+      "to": "our-journalism-should-outlive-us/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/claim",
+      "to": "our-journalism-should-outlive-us/org-atlantic",
+      "rel": "cites"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/claim",
+      "to": "our-journalism-should-outlive-us/org-charleston-conference",
+      "rel": "cites"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/claim",
+      "to": "our-journalism-should-outlive-us/org-flaming-hydra",
+      "rel": "cites"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/piece",
+      "to": "our-journalism-should-outlive-us/prediction-1",
+      "rel": "states"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/claim",
+      "to": "our-journalism-should-outlive-us/prediction-1",
+      "rel": "supports"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/piece",
+      "to": "our-journalism-should-outlive-us/prediction-2",
+      "rel": "states"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/claim",
+      "to": "our-journalism-should-outlive-us/prediction-2",
+      "rel": "supports"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/evidence-1",
+      "to": "our-journalism-should-outlive-us/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/evidence-2",
+      "to": "our-journalism-should-outlive-us/claim",
+      "rel": "supports"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/piece",
+      "to": "our-journalism-should-outlive-us/recommendation-1",
+      "rel": "states"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/recommendation-1",
+      "to": "our-journalism-should-outlive-us/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/piece",
+      "to": "our-journalism-should-outlive-us/recommendation-2",
+      "rel": "states"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/recommendation-2",
+      "to": "our-journalism-should-outlive-us/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/piece",
+      "to": "our-journalism-should-outlive-us/recommendation-3",
+      "rel": "states"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/recommendation-3",
+      "to": "our-journalism-should-outlive-us/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/piece",
+      "to": "our-journalism-should-outlive-us/recommendation-4",
+      "rel": "states"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/recommendation-4",
+      "to": "our-journalism-should-outlive-us/claim",
+      "rel": "answers"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/piece",
+      "to": "our-journalism-should-outlive-us/recommendation-5",
+      "rel": "states"
+    },
+    {
+      "from": "our-journalism-should-outlive-us/recommendation-5",
+      "to": "our-journalism-should-outlive-us/claim",
+      "rel": "answers"
+    }
+  ]
+}
