@@ -213,9 +213,10 @@ def check_fidelity(s, rec, ext):
             continue
         page_wording = fld in ("headline", "author.role_as_stated") or ".value" in fld or ".measures" in fld \
             or fld.endswith(".source") or fld.endswith(".name")
-        if page_wording and IMP.raw(before) == after:
+        surname = name.split()[-1]
+        if page_wording and (IMP.raw(before) == after or IMP.neutral(IMP.raw(before), surname) == after):
             continue
-        if not page_wording and IMP.clean(before, figs) == after:
+        if not page_wording and IMP.neutral(IMP.clean(before, figs), surname) == after:
             if before != after:
                 s.rewrites.append({"field": fld, "before": before, "after": after})
             if re.search(r"\b(\w+) \1\b", after, re.I) and not re.search(r"\b(\w+) \1\b", before, re.I):
