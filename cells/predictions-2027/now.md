@@ -14,10 +14,10 @@ Updated 2026-12-11, about 21:05 UTC. Title: 🟢 ▶️ 📰 cl-1.newsroom.predi
 
 ## Next
 - PrompTugal package for cl-6.editor: done (`promptugal/`, HANDOFF.md); Our contribution held until Dinis confirms 4 points; Our view line to recopy when the lead sends it.
-- Delivery repository (Dinis in this session, ~20:56 UTC): asked of cl-1.infra through cl-1.maestro (R14: no session creates repositories). Filed as F-0036 (`SovereignWeb-Site/Site__Delivery__F-0036__Predictions-2027`); waits on Dinis's yes in cl-1.infra's session. Tree staged locally (24 files, no media or keys; CI renders the vault into _site/vault/; build and a static clone tested). `tools/build_delivery.py` builds its tree (the vault published as static files, tested by cloning from a local static server).
+- Delivery repository (Dinis in this session, ~20:56 UTC): asked of cl-1.infra through cl-1.maestro (R14: no session creates repositories). F-0036 exists (`SovereignWeb-Site/Site__Delivery__F-0036__Predictions-2027`, created on Dinis's word in cl-1.infra's session). Key commit 48cc7b2 (signed, signer check passed), tree 577a30e (signed); Pages run in progress. Checker: cl-1.services.conductor. `tools/build_delivery.py` builds its tree (the vault published as static files, tested by cloning from a local static server).
 - The lead reviews and takes the drafts to Dinis; publishing goes through cl-6.editor.
 - Pieces Nieman Lab adds by 17 December: rerun `tools/import_extracts.py` on new extracts, then the
   build chain (corpus, analysis, graphs, Turtle, charts, vault).
 
 ## Blocked
-- Waiting on cl-1.infra for the delivery repository.
+- Nothing. Waiting on Dinis for the four Our contribution points and the media-in-Git question.
