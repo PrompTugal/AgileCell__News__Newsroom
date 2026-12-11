@@ -547,22 +547,37 @@
         "slug": "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust",
         "model": "google/gemini-nano-banana-3",
         "usd": 0.03933
+      },
+      {
+        "slug": "a-california-policy-byproduct-toughens-up-independent-publishers",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.040318
+      },
+      {
+        "slug": "dear-google-can-we-talk",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.03877
+      },
+      {
+        "slug": "validation-culture-gets-worse",
+        "model": "google/gemini-nano-banana-3",
+        "usd": 0.039137
       }
     ],
     "video_calls": [],
     "totals": {
-      "image_calls": 104,
+      "image_calls": 107,
       "video_calls": 0,
-      "usd_estimate": 4.132767
+      "usd_estimate": 4.250992
     }
   },
   "phases": {
     "1_corpus": "done (103 of 103)",
     "2_graphs": "done (rebuilt with each import)",
     "3_analysis": "done",
-    "4_visuals": "charts drafted; infographics next",
+    "4_visuals": "done (103 infographics, 4 charts)",
     "5_vault": "open, growing",
-    "6_articles": "todo",
+    "6_articles": "drafts done; Our view with the lead",
     "7_video": "todo"
   }
 }

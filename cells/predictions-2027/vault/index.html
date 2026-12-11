@@ -11,7 +11,7 @@
   --accent:#1b64be;--accent-ink:#ffffff;--wash:#eef4fc;
   --warn-bg:#fff4d6;--warn-line:#e0a800;--warn-ink:#4a3600;
   --k1:#257de0;--k2:#f47230;--k3:#00b894;--kn:#8a8a8a;
-  --o-data:#0e3d7e;--o-mixed:#2370cd;--o-anecdote:#84b9f3;
+  --o-data:#0e3d7e;--o-mixed:#2370cd;--o-anecdote:#84b9f3;--o-opinion:#c9ced6;
   --edge:#b8b5ae;--edge-x:#ec4647;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --serif:ui-serif,Georgia,"Times New Roman",serif;
@@ -24,7 +24,7 @@
     --accent:#6aabf1;--accent-ink:#0b0b0b;--wash:#14243a;
     --warn-bg:#2b2410;--warn-line:#d28e05;--warn-ink:#f5dc9c;
     --k1:#338ced;--k2:#e76624;--k3:#00a888;--kn:#8f8f8f;
-    --o-data:#9dc8f7;--o-mixed:#338ced;--o-anecdote:#1757ac;
+    --o-data:#9dc8f7;--o-mixed:#338ced;--o-anecdote:#1757ac;--o-opinion:#5b6472;
     --edge:#555;--edge-x:#eb6263;
   }
 }
@@ -130,7 +130,7 @@ summary{cursor:pointer;font-size:14px;color:var(--ink2)}
 .pos{font-weight:600;font-size:15px;margin-bottom:6px}
 .strength{display:inline-flex;align-items:center;gap:6px;font-size:13px}
 .strength i{width:10px;height:10px;border-radius:2px;display:inline-block}
-.sw-data{background:var(--o-data)}.sw-mixed{background:var(--o-mixed)}.sw-anecdote{background:var(--o-anecdote)}
+.sw-data{background:var(--o-data)}.sw-mixed{background:var(--o-mixed)}.sw-anecdote{background:var(--o-anecdote)}.sw-opinion{background:var(--o-opinion)}
 .stack{display:flex;height:14px;gap:2px;min-width:0}
 .stack i{display:block;height:100%}
 .stack i:last-child{border-radius:0 4px 4px 0}
@@ -185,7 +185,7 @@ const THEMES = [
   ["the-rest","The rest","Politics, culture and craft that sit outside the main threads."]
 ];
 const THEME_LABEL = Object.fromEntries(THEMES.map(t => [t[0], t[1]]));
-const STRENGTHS = [["data","Rests on data"],["mixed","Data and anecdote"],["anecdote","Rests on anecdote"]];
+const STRENGTHS = [["data","Rests on data"],["mixed","Data and anecdote"],["anecdote","Rests on anecdote"],["opinion","Argument, no evidence offered"]];
 const UNVERIFIED = "Seeded from a first-pass digest; not yet checked against the page.";
 /* Node kinds: three colours (validated all-pairs) plus grey; shape is the second channel. */
 const KIND = {
@@ -216,7 +216,8 @@ function normStrength(v){
   v = String(v||"").toLowerCase();
   if (/^(data|strong|high|evidence)/.test(v)) return "data";
   if (/^(mix|some|medium|moderate|partial)/.test(v)) return "mixed";
-  if (/^(anec|weak|low|opinion|none|assert)/.test(v)) return "anecdote";
+  if (/^(opinion|none|assert)/.test(v)) return "opinion";
+  if (/^(anec|weak|low)/.test(v)) return "anecdote";
   return null;
 }
 function normEvidence(d){
@@ -547,7 +548,7 @@ function viewPrediction(m){
     left.appendChild(h("div", {class:"tablewrap"}, h("table", null,
       h("thead", null, h("tr", null, h("th", null, "Figure"), h("th", null, "What it measures"), h("th", null, "Source"))),
       h("tbody", null, r.numbers.map(x => h("tr", null, h("td", {class:"v"}, x.value), h("td", null, x.measures, x.illustrative ? h("span", {class:"tag"}, "illustrative") : null),
-        h("td", null, (x.source === "the author" || !x.source) ? "The author's own figure" : x.source + (x.as_cited_by && !/as cited by/i.test(x.source) ? ", as cited by " + x.as_cited_by : ""))))))));
+        h("td", null, (x.source === "the author" || !x.source) ? "The author's own figure" : x.source + (x.as_cited_by && !/as cited by/i.test(x.source) ? ", as cited by " + x.as_cited_by : "") + (x.link === "cited, unlinked" ? "; the page gives no link" : ""))))))));
   } else left.appendChild(h("p", {class:"muted"}, "This piece cites no figures."));
   const fig = h("figure", {hidden:true});
   const img = h("img", {alt:"Infographic summarising " + (r.title)});
@@ -610,17 +611,26 @@ function viewDebate(m){
   if (!Object.keys(ev).length){ m.appendChild(h("div", {class:"placeholder"}, "The analysis is coming. Each piece will be rated by whether it rests on data, anecdote or both.")); }
   else {
     m.appendChild(h("div", {class:"legend", style:"font-size:13px"}, STRENGTHS.map(([k, l]) => h("span", null, h("i", {class:"sw-" + k, style:"width:10px;height:10px;border-radius:2px;display:inline-block"}), l))));
-    const rows = THEMES.map(([id, label]) => { const c = {data:0, mixed:0, anecdote:0}; D.records.forEach(r => { if (r.themes.includes(id) && ev[r.slug]) c[ev[r.slug].s]++; }); return [label, c]; });
-    const max = Math.max(1, ...rows.map(([, c]) => c.data + c.mixed + c.anecdote));
+    const rows = THEMES.map(([id, label]) => { const c = {data:0, mixed:0, anecdote:0, opinion:0}; D.records.forEach(r => { if (r.themes.includes(id) && ev[r.slug]) c[ev[r.slug].s]++; }); return [label, c]; });
+    const max = Math.max(1, ...rows.map(([, c]) => c.data + c.mixed + c.anecdote + c.opinion));
     m.appendChild(h("div", {class:"tablewrap"}, h("table", null,
       h("thead", null, h("tr", null, h("th", null, "Theme"), h("th", {style:"width:45%"}, "Pieces"), ...STRENGTHS.map(([, l]) => h("th", null, l.replace("Rests on ", ""))))),
       h("tbody", null, rows.map(([label, c]) => h("tr", null, h("td", null, label),
-        h("td", null, h("div", {class:"stack", style:"width:" + (100 * (c.data + c.mixed + c.anecdote) / max) + "%"}, STRENGTHS.filter(([k]) => c[k]).map(([k, l]) => h("i", {class:"sw-" + k, style:"flex:" + c[k], title:label + ", " + l.toLowerCase() + ": " + c[k]})))),
+        h("td", null, h("div", {class:"stack", style:"width:" + (100 * (c.data + c.mixed + c.anecdote + c.opinion) / max) + "%"}, STRENGTHS.filter(([k]) => c[k]).map(([k, l]) => h("i", {class:"sw-" + k, style:"flex:" + c[k], title:label + ", " + l.toLowerCase() + ": " + c[k]})))),
         ...STRENGTHS.map(([k]) => h("td", {class:"v"}, String(c[k])))))))));
     STRENGTHS.forEach(([k, l]) => {
       const list = D.records.filter(r => ev[r.slug] && ev[r.slug].s === k);
       if (list.length) m.appendChild(h("details", null, h("summary", null, l + ": " + list.length + " pieces"), piecesList(list)));
     });
+  }
+  const unlinked = [];
+  D.records.forEach(r => (r.numbers || []).forEach(x => { if (x.link === "cited, unlinked") unlinked.push([r, x]); }));
+  if (unlinked.length){
+    m.appendChild(h("h2", null, "Cited, unlinked"));
+    m.appendChild(h("p", {class:"muted"}, "Figures a piece attributes to a study or body without linking it. We show them as cited by the author; the page gives no link, and we have not looked the studies up."));
+    m.appendChild(h("div", {class:"tablewrap"}, h("table", null,
+      h("thead", null, h("tr", null, h("th", null, "Figure"), h("th", null, "What it measures"), h("th", null, "Source, as cited"), h("th", null, "Piece"))),
+      h("tbody", null, unlinked.map(([r, x]) => h("tr", null, h("td", {class:"v"}, x.value), h("td", null, x.measures), h("td", null, x.source + ", as cited by " + (x.as_cited_by || r.author.name)), h("td", null, pieceLink(r, {byAuthor:true}))))))));
   }
   const charts = Object.entries(D.charts || {});
   if (charts.length){
