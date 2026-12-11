@@ -1,0 +1,30 @@
+{
+  "about": "How the Predictions 2027 vault was built: pinned sources, tool versions and the models used. The only file in the vault that names models. Built by tools/build_vault.py, which adds vault_built_from (the cell commit) to the copy in the vault.",
+  "cell": "cl-1.newsroom.predictions-2027@dinis",
+  "written": "2026-12-11",
+  "repositories": {
+    "cell": {"repo": "PrompTugal/AgileCell__News__Newsroom", "branch": "dev", "folder": "cells/predictions-2027"},
+    "brief_and_extracts": {"repo": "SGit-AI/SGit-AI__Website__Newsroom", "brief_commit": "307876b011a3aaa82dae872e45371c13fba0fc13", "extracts_commit": "28892c9f32fb77663df20e56a0dc87b35c1189c5", "folder": "admin/notes/2026-12-11__predictions-2027/"},
+    "site_validator": {"repo": "PrompTugal/promptugal__news__website", "commit": "3184d6ccca943f4f3655542a61cf5cfaaa09e2e1", "used_by": "promptugal/check.mjs (build/content.mjs: checkStories, fromArticles)"},
+    "editor_pin": {"repo": "PrompTugal/PrompTugal__Agent__Editor", "commit": "21462fb2e30aba53aaa79c14cdb19bb34eb794ac", "used_for": "site/factory/dinis-cruz/account-f/lets/towns.json, read by promptugal/check.mjs; entries.json follows the articles.json shape at this commit"}
+  },
+  "dependencies": {
+    "python3": "3.13.18",
+    "rdflib": "7.6.0",
+    "jsonschema": "4.26.0",
+    "playwright (Python)": "1.66.0",
+    "chromium headless shell": "Chrome for Testing 158.0.8127.88 (playwright build 1243)",
+    "node": "22.23.5",
+    "ffmpeg": "6.1.1-3ubuntu5",
+    "sgit-ai": "0.27.0"
+  },
+  "models": {
+    "agents": "Claude Opus 5.5 (claude-opus-5-5): the cell session and its sub-agents (ontologist, librarian, fact-checker, analyst, designer, video), as the session reports its own model; no other text model was called.",
+    "images": "google/gemini-nano-banana-3 through OpenRouter, for the 103 infographics (107 calls, about 4.25 USD; every call in cell.json spend and visuals/infographics/calls.jsonl).",
+    "video": "none: ffmpeg and Playwright only, no voice, no AI video model."
+  },
+  "not_reproducible_offline": [
+    "visuals/infographics/*.png: image generation is not deterministic; the images in the vault are the record.",
+    "the lead's extracts and digest: made by the lead from the Nieman Lab pages on 11 December 2026; pinned at extracts_commit."
+  ]
+}

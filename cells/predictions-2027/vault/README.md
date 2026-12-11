@@ -22,6 +22,7 @@ Open the vault and the app starts (`app.json`). Everything below is also readabl
 | `data/graphs/corpus.json` | The corpus graph: themes, shared organisations, agreement and disagreement (incompatible, tension, complementary) between pieces. |
 | `data/rdf/...` | The same graphs as RDF/Turtle (`prediction/`, `author/`, `corpus.ttl`, and everything in one file, `all.ttl`) and SPARQL examples. |
 | `RECOUNT.md` | Each headline number, the file that holds it and a one-line command to recount it. |
+| `build/` | How the vault was built: pinned commits (the cell, the extracts, the site validator, the Editor pin), tool versions, the brief and digest, a summary of each sub-agent's brief, the image prompt template, and the tools and analysis judgement the data was built with. See `build/README.md`. |
 | `analysis/` | Themes, disagreements (`disagreements.json`, until 11 December 2026 `contradictions.json`), type of evidence (`evidence.json`), stakes, gaps and checkable predictions. |
 | `visuals/infographics/<slug>.png` | One infographic per piece, from our paraphrase and the piece's own figures. |
 | `visuals/charts/*.svg` | Corpus charts: pieces per theme, type of evidence by theme, organisations named, the disagreements (`disagreements.svg`, coloured by type). |

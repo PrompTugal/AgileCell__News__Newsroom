@@ -21,7 +21,9 @@ Updated 2026-12-11, about 21:05 UTC. Title: 🟢 ▶️ 📰 cl-1.newsroom.predi
   the READMEs, app and chart.
 - Task 3 done: the 16 checkable predictions frozen on 2026-12-11 (criterion, deadline 2027-12-31, evidence
   allowed; our operationalisation marked); sha256 afba0b678925... in `analysis/README.md`.
-- Next: vault `build/`; vault `reviews/`.
+- Task 4 done: `vault/build/` (README with pinned refs, metadata.json with versions and models, brief, digest,
+  prompts, image prompt template); `tools/build_vault.py` copies it with the tools and judgement to the vault's `build/`.
+- Next: vault `reviews/`.
 
 ## Next
 - Media moved to the vault only (Dinis, 21:58 UTC): infographics, video, frames and PrompTugal images untracked from Git; `tools/fetch_media.py` restores them with the public read key.

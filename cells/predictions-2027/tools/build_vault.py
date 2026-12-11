@@ -15,6 +15,9 @@ Layout written:
   data/schema/*            the record schema and the graph vocabulary
   analysis/*               the analyst's files, as written
   visuals/infographics/<slug>.png  visuals/charts/*.svg
+  build/                   how the vault was built: vault/build/* (README, metadata.json with the cell commit
+                           added, brief, digest, prompts) plus the cell's tools/*.py, analysis/build.py,
+                           analysis/judgement/, articles/check.py and promptugal/check.mjs, copied now
 
 Only these managed paths are replaced in OUT_DIR; anything else there (for example sgit's own
 metadata) is left alone. Does not commit or push.
@@ -32,7 +35,8 @@ import sys
 import tempfile
 
 PLACEHOLDER = "const FALLBACK = /*__DATA__*/{};"
-MANAGED = ["index.html", "app.json", "README.md", "RECOUNT.md", "data", "analysis", "visuals", "articles", "video", "promptugal"]
+MANAGED = ["index.html", "app.json", "README.md", "RECOUNT.md", "data", "analysis", "visuals", "articles", "video", "promptugal",
+           "build"]
 
 
 def load(path):
@@ -53,6 +57,37 @@ def copy_glob(pattern, dest_dir, written):
             shutil.copy2(src, os.path.join(dest_dir, os.path.basename(src)))
             written.append(os.path.join(dest_dir, os.path.basename(src)))
             n += 1
+    return n
+
+
+def cell_commit(cell):
+    """The cell's git commit, and whether the cell folder has uncommitted changes."""
+    try:
+        head = subprocess.run(["git", "-C", cell, "rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
+        dirty = bool(subprocess.run(["git", "-C", cell, "status", "--porcelain", "--", "."], capture_output=True, text=True).stdout.strip())
+        return head, dirty
+    except (OSError, subprocess.CalledProcessError):
+        return None, None
+
+
+def write_build(cell, src_vault, out, written):
+    """build/: the files in vault/build/, plus the tools and judgement the data was built with."""
+    b = os.path.join(out, "build")
+    n = copy_glob(os.path.join(src_vault, "build", "*"), b, written)
+    n += copy_glob(os.path.join(cell, "tools", "*.py"), os.path.join(b, "tools"), written)
+    n += copy_glob(os.path.join(cell, "analysis", "build.py"), os.path.join(b, "analysis"), written)
+    n += copy_glob(os.path.join(cell, "analysis", "judgement", "*.json"), os.path.join(b, "analysis", "judgement"), written)
+    n += copy_glob(os.path.join(cell, "articles", "check.py"), os.path.join(b, "articles"), written)
+    n += copy_glob(os.path.join(cell, "promptugal", "check.mjs"), os.path.join(b, "promptugal"), written)
+    meta_path = os.path.join(b, "metadata.json")
+    meta = load(meta_path)
+    if meta is not None:
+        head, dirty = cell_commit(cell)
+        meta["vault_built_from"] = {"repo": "PrompTugal/AgileCell__News__Newsroom", "commit": head,
+                                    "uncommitted_changes": dirty}
+        with open(meta_path, "w", encoding="utf-8") as f:
+            json.dump(meta, f, ensure_ascii=False, indent=2)
+            f.write("\n")
     return n
 
 
@@ -220,6 +255,7 @@ def main(argv=None):
                       + copy_glob(os.path.join(cell, "promptugal", "images", "*"), os.path.join(out, "promptugal", "images"), written)
                       + copy_glob(os.path.join(cell, "promptugal", "pt", "*"), os.path.join(out, "promptugal", "pt"), written),
         "articles": copy_glob(os.path.join(cell, "articles", "*.md"), os.path.join(out, "articles"), written),
+        "build": write_build(cell, src_vault, out, written),
     }
 
     with open(os.path.join(src_vault, "index.html"), encoding="utf-8") as f:
