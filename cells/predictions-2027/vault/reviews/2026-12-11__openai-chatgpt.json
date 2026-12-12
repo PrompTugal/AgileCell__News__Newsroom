@@ -1,0 +1,163 @@
+{
+ "schema": "newsroom-review/v1",
+ "criteria": "v1.2",
+ "slug": "predictions-2027-mapped",
+ "article_version": "v0.14.300",
+ "article_hash": "36670730f6ad",
+ "reviewer": "openai-chatgpt",
+ "kind": "agent",
+ "model": "ChatGPT (OpenAI), one instance applying several review perspectives",
+ "run_by": "the editor, Dinis Cruz, who ran it with the same prompt as Perplexity's and pasted the review into the newsroom's session; transcribed by newsroom.writer without changing its findings",
+ "at": "2026-12-11T23:40:00Z",
+ "verdict": "approve-with-changes",
+ "summary": "Reference CHATGPT-SGIT-PRED2027-R01. Qualified editorial endorsement, full data certification withheld: the reviewer could not install sgit or open the decrypted vault, so it checked the article and the companion page, not the data. It agrees with the vault as a research deliverable, knowledge graphs as an editorial tool, the split between opinion and findings, and the December 2027 register. The published numbers are internally consistent (103, 110, 127, 16, 62 minutes, 207 graph files); the 14,451 triples were not recounted. To change: bound the headline and the gap to the extracts, call the evidence rating a type not a strength, use a richer word than 'contradicts', include scripts and prompts for reproducibility, separate cost and copyright limits, freeze the scoring criteria, reconcile the file paths, and pin the vault revision reviewed. It signs as an attributed AI review, not an accredited or cryptographically signed certification.",
+ "checks": {
+  "facts": {
+   "result": "pass",
+   "notes": "Internal arithmetic consistent; vault data not opened."
+  },
+  "voice": {
+   "result": "not-checked",
+   "notes": ""
+  },
+  "claims": {
+   "result": "issues",
+   "notes": "Headline coverage, universal negative, evidence strength, contradiction label."
+  },
+  "conversions": {
+   "result": "not-checked",
+   "notes": ""
+  },
+  "health": {
+   "result": "issues",
+   "notes": "Reproducibility and pinned revision."
+  },
+  "people": {
+   "result": "not-checked",
+   "notes": ""
+  }
+ },
+ "findings": [
+  {
+   "id": "f1",
+   "criterion": "claims",
+   "severity": "high",
+   "section": "title",
+   "quote": "103 pieces read",
+   "issue": "The headline suggests a full read; the method is analysis of page extracts.",
+   "verification": "overstated",
+   "suggestion": "Describe the work as mapping extracts from 103 articles available on 11 December 2026."
+  },
+  {
+   "id": "f2",
+   "criterion": "claims",
+   "severity": "high",
+   "section": "gap",
+   "quote": "none of them proposes",
+   "issue": "Absence from extracted records does not establish absence from every original article.",
+   "verification": "overstated",
+   "suggestion": "Say the proposal was not found in the records analysed; check the full articles before strengthening it."
+  },
+  {
+   "id": "f3",
+   "criterion": "claims",
+   "severity": "high",
+   "section": "contradictions",
+   "quote": "nine contradictions",
+   "issue": "Strategic differences are labelled contradictions without showing they are mutually exclusive; agents reading the RDF could infer incompatibility.",
+   "verification": "overstated",
+   "suggestion": "Add relation types (incompatible, tension, complementary) and review all 24 edges."
+  },
+  {
+   "id": "f4",
+   "criterion": "claims",
+   "severity": "high",
+   "section": "evidence",
+   "quote": "How strong the evidence is",
+   "issue": "The classification records the type of evidence, not its quality or predictive value.",
+   "verification": "overstated",
+   "suggestion": "Rename to evidence type, or assess reliability, relevance and reasoning separately."
+  },
+  {
+   "id": "f5",
+   "criterion": "health",
+   "severity": "high",
+   "section": "vault",
+   "quote": "scripts live in the cell's repository",
+   "issue": "Outputs are inspectable but the build cannot be reproduced from the vault alone.",
+   "verification": "unsupported",
+   "suggestion": "Include scripts or pinned repository references, dependency versions, prompts, model identifiers and build instructions."
+  },
+  {
+   "id": "f6",
+   "criterion": "claims",
+   "severity": "medium",
+   "section": "limits",
+   "quote": "The cost covers image calls only",
+   "issue": "The $4.25 is image generation, not the full cost; keep that wherever the figure is repeated.",
+   "verification": "overstated",
+   "suggestion": "Publish a separate account of inference, images, compute, storage, human supervision and time."
+  },
+  {
+   "id": "f7",
+   "criterion": "claims",
+   "severity": "medium",
+   "section": "limits",
+   "quote": "one short quote",
+   "issue": "A self-imposed 20-word quote limit is an editorial rule, not a legal exemption.",
+   "verification": "overstated",
+   "suggestion": "Separate the quote policy from the legal basis for reuse; say licensing the analysis does not relicense third-party text."
+  },
+  {
+   "id": "f8",
+   "criterion": "claims",
+   "severity": "medium",
+   "section": "checkable",
+   "quote": "16 checkable predictions",
+   "issue": "Terms such as major publisher or notable journalist need measurable definitions.",
+   "verification": "overstated",
+   "suggestion": "Freeze objective criteria, deadlines and allowed evidence before the forecasts resolve."
+  },
+  {
+   "id": "f9",
+   "criterion": "facts",
+   "severity": "low",
+   "section": "sources",
+   "quote": "corpus/corpus.json",
+   "issue": "The article names corpus/corpus.json and graphs/all.ttl; the companion page names data/corpus.json and data/rdf/all.ttl.",
+   "verification": "inconsistent",
+   "suggestion": "Say which are repository and which vault paths, with a mapping."
+  },
+  {
+   "id": "f10",
+   "criterion": "health",
+   "severity": "medium",
+   "section": "vault",
+   "quote": "wh0vdu7y",
+   "issue": "The article gives the vault id but not the revision readers should check against.",
+   "verification": "unsupported",
+   "suggestion": "Publish the vault commit and a signed manifest with each article version."
+  }
+ ],
+ "verified": [
+  "Evidence types sum to 103",
+  "Relations 65+21+24=110",
+  "Theme assignments sum to 127",
+  "16 of 103 checkable",
+  "103 infographics from 107 calls",
+  "19:20 to 20:22, 62 minutes",
+  "207 graph files"
+ ],
+ "not_checked": [
+  "The vault's files, RDF and queries (sgit would not install in the reviewer's environment)",
+  "14,451 triples",
+  "Records against Nieman Lab's pages",
+  "Infographics and video",
+  "Cost logs",
+  "Vault encryption"
+ ],
+ "ambiguous": [
+  "Themes mix subjects (business models) and positions (sceptics); 'other topics' holds about one piece in five",
+  "Source ownership is a proposal worth developing, not a finding; custody, copyright, privacy, consent, licensing, attribution, pay and editorial independence are separate questions"
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "slug": "predictions-2027-mapped",
+ "by": "newsroom.writer",
+ "findings": {
+  "2026-12-11__perplexity.json#f1": {
+   "status": "fixed",
+   "in": "v0.14.303",
+   "at": "2026-12-11",
+   "note": "The title now ends 'the one idea none of the 103 records proposes'."
+  },
+  "2026-12-11__perplexity.json#f2": {
+   "status": "fixed",
+   "in": "v0.14.303",
+   "at": "2026-12-11",
+   "note": "The title now says the pieces were worked from extracts of each page; the abstract already said 'through an extract of its page'."
+  },
+  "2026-12-11__perplexity.json#f3": {
+   "status": "fixed",
+   "in": "v0.14.303",
+   "at": "2026-12-11",
+   "note": "Now says the cell's own fact-checker, an agent checking each record against its extract, rated nothing high severity, and that this is the cell assessing its own work, not an independent review."
+  },
+  "2026-12-11__perplexity.json#f4": {
+   "status": "declined",
+   "at": "2026-12-11",
+   "note": "Not a mismatch: the byline carries the version the article was published in (v0.14.300) and the footer the version of the site serving it (v0.14.302 at the time). Both are right."
+  },
+  "2026-12-11__perplexity.json#f5": {
+   "status": "fixed",
+   "in": "v0.14.303",
+   "at": "2026-12-11",
+   "note": "Recounted by the newsroom from the vault files on 11 December: 7 data pieces, 4 of them in business models (analysis/themes.json, analysis/evidence.json); 12 ratings corrected; 16 items in analysis/checkable.json; 14,451 triples parsed from graphs/all.ttl with rdflib; Rinehart's is the only one of 103 records that mentions a vault. The limits now say where each number lives. The first recount used the cell's repository copies; the triple count was rechecked in the vault itself (data/rdf/all.ttl, commit c88a3f39a27e)."
+  },
+  "2026-12-11__perplexity.json#f6": {
+   "status": "fixed",
+   "in": "v0.14.303",
+   "at": "2026-12-11",
+   "note": "That sentence is not in this article (it is not in the source or the built page); the article does say the vault is encrypted, so the limits now add that the encryption is sgit's design, not something this article tests."
+  },
+  "2026-12-11__perplexity.json#f7": {
+   "status": "fixed",
+   "in": "v0.14.303",
+   "at": "2026-12-11",
+   "note": "Checked: every record has one author, 103 pieces by 103 people. The limits now say so."
+  },
+  "2026-12-11__perplexity.json#f8": {
+   "status": "fixed",
+   "in": "v0.14.303",
+   "at": "2026-12-11",
+   "note": "The limits now say 'contradicts' is the analyst's call and that some pairs could both come true, with the reviewer's example."
+  },
+  "2026-12-11__openai-chatgpt.json#f1": {
+   "status": "fixed",
+   "at": "2026-12-11",
+   "note": "The title now says the 103 pieces were worked from extracts of each page (also Perplexity's f2).",
+   "in": "v0.14.303"
+  },
+  "2026-12-11__openai-chatgpt.json#f2": {
+   "status": "fixed",
+   "at": "2026-12-11",
+   "note": "The title now ends 'the one idea none of the 103 records proposes', and the limits say 'not in our 103 records', not 'nobody holds this view'. Checking the full pages is not done yet.",
+   "in": "v0.14.303"
+  },
+  "2026-12-11__openai-chatgpt.json#f3": {
+   "status": "fixed",
+   "at": "2026-12-11",
+   "note": "The article now says 'nine disagreements', and the limits say 'contradicts' is the label in the data, with the reviewer's reading that eight of the nine are tensions or approaches that can coexist. Splitting the label in the RDF and re-reviewing the 24 edges is asked of the cell; this answer covers the article only.",
+   "in": "v0.14.303"
+  },
+  "2026-12-11__openai-chatgpt.json#f4": {
+   "status": "fixed",
+   "at": "2026-12-11",
+   "note": "Renamed: 'the type of evidence behind each piece' and the section 'What kind of evidence each piece offers', which now says it is the type, not its quality.",
+   "in": "v0.14.303"
+  },
+  "2026-12-11__openai-chatgpt.json#f5": {
+   "status": "open",
+   "at": "2026-12-11",
+   "note": "The limits now say the vault is not yet fully reproducible. The analysis script (analysis/build.py) is in the vault; the cell's prompts and other scripts are not. Asked of the cell. Model identifiers stay out of the newsroom's pages by house rule."
+  },
+  "2026-12-11__openai-chatgpt.json#f6": {
+   "status": "fixed",
+   "at": "2026-12-11",
+   "note": "The limits already said the cost covers image calls only; the article repeats the $4.25 nowhere without that. A full account of agent time is not kept yet.",
+   "in": "v0.14.303"
+  },
+  "2026-12-11__openai-chatgpt.json#f7": {
+   "status": "fixed",
+   "at": "2026-12-11",
+   "note": "The limits now say the 20-word limit is our editorial rule, not a legal clearance, and our licence covers our analysis, not Nieman Lab's text or the authors'.",
+   "in": "v0.14.303"
+  },
+  "2026-12-11__openai-chatgpt.json#f8": {
+   "status": "open",
+   "at": "2026-12-11",
+   "note": "Asked of the cell: freeze measurable criteria, deadlines and allowed evidence for each of the 16 in analysis/checkable.json before any resolve."
+  },
+  "2026-12-11__openai-chatgpt.json#f9": {
+   "status": "fixed",
+   "at": "2026-12-11",
+   "note": "The reviewer is right. The article named the cell's repository paths; it now names the vault's (data/corpus.json, data/rdf/all.ttl) and says the repository holds them as corpus/ and graphs/. Rechecked in the vault: 14,451 triples in data/rdf/all.ttl with rdflib.",
+   "in": "v0.14.303"
+  },
+  "2026-12-11__openai-chatgpt.json#f10": {
+   "status": "fixed",
+   "at": "2026-12-11",
+   "note": "The vault section now names the commit the figures were rechecked against, c88a3f39a27e. A signed manifest outside the vault is not built yet.",
+   "in": "v0.14.303"
+  }
+ }
+}

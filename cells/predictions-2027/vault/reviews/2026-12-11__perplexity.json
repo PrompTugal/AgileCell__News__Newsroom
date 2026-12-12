@@ -1,0 +1,135 @@
+{
+ "schema": "newsroom-review/v1",
+ "criteria": "v1.2",
+ "slug": "predictions-2027-mapped",
+ "article_version": "v0.14.300",
+ "article_hash": "36670730f6ad",
+ "reviewer": "perplexity",
+ "kind": "agent",
+ "model": "Perplexity (model and version not stated)",
+ "run_by": "the editor, Dinis Cruz, who ran it and pasted the review into the newsroom's session; transcribed by newsroom.writer without changing its findings",
+ "at": "2026-12-11T23:20:00Z",
+ "verdict": "approve-with-changes",
+ "summary": "A review of the article text only, for internal consistency; nothing was checked against Nieman Lab's pieces or the vault files, and the reviewer declined to call it a certification. The counts add up (evidence 7+41+23+32=103, relations 65+21+24=110, nine contradictions, ten drafts, theme counts totalling 127 because a piece can sit in two themes, timing, cost about $0.04 a call), and the limits section scopes the work honestly. To change: the title should carry the 'not in our 103 records' limit, the abstract should not imply a full read, the fact-check should be labelled as a self-assessment, the byline and footer versions differ, and five claims could not be checked without the vault.",
+ "checks": {
+  "facts": {
+   "result": "issues",
+   "notes": "Internal arithmetic checked on the page and found consistent; vault-backed figures not checked."
+  },
+  "voice": {
+   "result": "not-checked",
+   "notes": ""
+  },
+  "claims": {
+   "result": "issues",
+   "notes": "Title overclaims against the body's own caveat; fact-check result stated without method; vault security claims need independent review."
+  },
+  "conversions": {
+   "result": "not-checked",
+   "notes": ""
+  },
+  "health": {
+   "result": "not-checked",
+   "notes": ""
+  },
+  "people": {
+   "result": "not-checked",
+   "notes": ""
+  }
+ },
+ "findings": [
+  {
+   "id": "f1",
+   "criterion": "claims",
+   "severity": "medium",
+   "section": "title",
+   "quote": "and the one idea none of them proposes",
+   "issue": "The body limits the gap to 'not in our 103 records'; the title states it without that limit.",
+   "verification": "overstated",
+   "suggestion": "Carry the limit in the title, for example 'none of the 103 records'."
+  },
+  {
+   "id": "f2",
+   "criterion": "claims",
+   "severity": "medium",
+   "section": "summary",
+   "quote": "103 pieces read in one evening",
+   "issue": "The agents read extracts of each page, and the fact-check was not yet against every page; the abstract implies a full read.",
+   "verification": "overstated",
+   "suggestion": "Say 'extracts of' or 'summaries of'."
+  },
+  {
+   "id": "f3",
+   "criterion": "claims",
+   "severity": "medium",
+   "section": "limits",
+   "quote": "The fact-check found no high-severity issue",
+   "issue": "An agent's self-assessment with no stated method.",
+   "verification": "unsupported",
+   "suggestion": "Label it as the cell's own assessment, or show the checks run."
+  },
+  {
+   "id": "f4",
+   "criterion": "facts",
+   "severity": "low",
+   "section": "byline",
+   "quote": "newsroom v0.14.300",
+   "issue": "The byline says v0.14.300 and the footer says v0.14.302.",
+   "verification": "inconsistent",
+   "suggestion": "Reconcile the two."
+  },
+  {
+   "id": "f5",
+   "criterion": "facts",
+   "severity": "medium",
+   "section": "evidence",
+   "quote": "Business models holds four of the seven data pieces",
+   "issue": "This, 'Rinehart is the only one to name a vault', the 14,451 triples, the 16 checkable predictions and the 12 corrected ratings cannot be checked from the page.",
+   "verification": "unverifiable",
+   "suggestion": "Point each to the vault file that holds it."
+  },
+  {
+   "id": "f6",
+   "criterion": "claims",
+   "severity": "low",
+   "section": "vault",
+   "quote": "a fully compromised server leaks nothing",
+   "issue": "Vault security claims are design claims and need an independent security review before being treated as fact.",
+   "verification": "unsupported",
+   "suggestion": "Mark them as design claims."
+  },
+  {
+   "id": "f7",
+   "criterion": "claims",
+   "severity": "low",
+   "section": "why",
+   "quote": "103 records, from 103 authors",
+   "issue": "Unclear whether any piece has co-authors.",
+   "verification": "unverifiable",
+   "suggestion": "Say whether any piece is co-written."
+  },
+  {
+   "id": "f8",
+   "criterion": "claims",
+   "severity": "low",
+   "section": "contradictions",
+   "quote": "24 that one contradicts another",
+   "issue": "Whether a pair contradicts is a judgement: Pachal's bots as customers and Belton's owned networks could both be true at once.",
+   "verification": "overstated",
+   "suggestion": "Say that 'contradicts' is the analyst's judgement."
+  }
+ ],
+ "verified": [
+  "Evidence ratings 7, 41, 23 and 32 sum to 103",
+  "Relations 65, 21 and 24 sum to 110",
+  "Nine contradictions: two described, seven named",
+  "Ten drafts: hub, seven themes, the contradictions and Our view",
+  "Theme counts 36, 22, 15, 15, 11, 8 and 20 total 127, consistent with two themes per piece",
+  "Brief at about 19:20 and last commit 20:22 fit 'about an hour'",
+  "107 image calls for about $4.25 is about $0.04 a call"
+ ],
+ "not_checked": [
+  "Every vault-backed figure: the reviewer could not open or clone the vault",
+  "The summaries against Nieman Lab's pages"
+ ]
+}
