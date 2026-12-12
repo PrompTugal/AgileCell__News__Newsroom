@@ -6,7 +6,7 @@
     "id": "andrew-donohue",
     "role": null,
     "organisation": null,
-    "note": "Investigations editor at CalMatters."
+    "role_as_stated": "Andrew Donohue is the investigative editor at CalMatters."
   },
   "headline": "Corruption reporting roars back into style",
   "thesis": "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting Donohue's own earlier predictions about democracy-focused coverage missed, Donohue expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers.",
@@ -43,8 +43,8 @@
       "said": "Venue of Simon's 2009 testimony on the decline of local newspapers."
     }
   ],
-  "quote": null,
-  "quote_status": null,
+  "quote": "The public cares deeply about corruption.",
+  "quote_status": "as-extracted",
   "recommendations": [
     "Prioritise corruption reporting because it resonates across political lines.",
     "Treat holding officials to account as a core mission."
@@ -73,6 +73,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/corruption-reporting-roars-back-into-style.json",
-    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

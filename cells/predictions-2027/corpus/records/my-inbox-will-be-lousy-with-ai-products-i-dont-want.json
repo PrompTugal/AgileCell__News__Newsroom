@@ -6,7 +6,7 @@
     "id": "christiaan-mader",
     "role": null,
     "organisation": null,
-    "note": "Edits The Current, a local outlet in Louisiana."
+    "role_as_stated": "Christiaan Mader is the editor-in-chief of The Current in Lafayette, La."
   },
   "headline": "My inbox will be lousy with AI products I don’t want",
   "thesis": "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something Mader doubts AI can do.",
@@ -40,8 +40,8 @@
       "said": "Helpful for some newsroom tasks."
     }
   ],
-  "quote": null,
-  "quote_status": null,
+  "quote": "Instead of chasing scale, smart publishers will prioritize deepening relationships with their communities and audiences.",
+  "quote_status": "as-extracted",
   "recommendations": [
     "Do not compete with AI-native outlets on volume.",
     "Meet audiences in person, for example through informal lunches.",
@@ -72,6 +72,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/my-inbox-will-be-lousy-with-ai-products-i-dont-want.json",
-    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

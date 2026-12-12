@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#evidence-1> a pred:Evidence ;
     rdfs:label "82 counties"@en ;
@@ -71,10 +70,9 @@
     pred:summary "Credited with helping the newsroom grow."@en .
 
 <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#piece> a pred:Piece ;
-    rdfs:label "Donna Ladd's prediction"@en ;
+    rdfs:label "\"Local\" will really mean local"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/donna-ladd> ;
     pred:kind "piece" ;
-    pred:linkName "\"Local\" will really mean local"@en ;
     pred:states <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#claim>,
         <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#claim-1>,
         <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#claim-2>,
@@ -87,9 +85,8 @@
         <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#recommendation-4> ;
-    pred:summary "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide outlets often cover only the capital and serve political or advertising interests rather than residents. Truly local coverage must start with listening to communities about the problems they want solved, and Ladd expects demand for genuinely local news to grow in 2027."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/local-will-really-mean-local/> .
+    pred:summary "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide outlets often cover only the capital and serve political or advertising interests rather than residents. Truly local coverage must start with listening to communities about the problems they want solved, and Ladd expects demand for genuinely local news to grow in 2027. Quote: \"We have to shut up and listen.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> .
 
 <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Listen to residents first about what they want solved before designing coverage"@en ;
@@ -118,7 +115,7 @@
 <https://promptugal.news/id/pred/person/donna-ladd> a pred:Person ;
     rdfs:label "Donna Ladd"@en ;
     pred:kind "person" ;
-    pred:summary "Founded and leads the Mississippi Free Press."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/lance-knobel> .
 
 <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#prediction-1> a pred:Prediction ;
@@ -132,17 +129,15 @@
     pred:summary "Residents will judge whether newsrooms are truly serving them."@en .
 
 <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> a pred:Piece ;
-    rdfs:label "Lance Knobel's prediction"@en ;
+    rdfs:label "We're going to tackle the proximity paradox"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/lance-knobel> ;
     pred:kind "piece" ;
-    pred:linkName "We're going to tackle the proximity paradox"@en ;
-    pred:summary "A Cityside survey in Marin County found people overwhelmingly value local news yet find it harder to get information the closer to home it is, a pattern called the proximity paradox. Knobel argues local newsrooms, which will never return to past staffing levels, must be ruthlessly selective, exploit their physical closeness to communities and invest as much in audience development as in reporting."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/> .
+    pred:summary "A Cityside survey in Marin County found people overwhelmingly value local news yet find it harder to get information the closer to home it is, a pattern called the proximity paradox. Knobel argues local newsrooms, which will never return to past staffing levels, must be ruthlessly selective, exploit their physical closeness to communities and invest as much in audience development as in reporting. Quote: \"The closer to home, the tougher it is to find news and information.\""@en .
 
 <https://promptugal.news/id/pred/person/lance-knobel> a pred:Person ;
     rdfs:label "Lance Knobel"@en ;
     pred:kind "person" ;
-    pred:summary "Leads Cityside Journalism Initiative as chief executive."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#claim> a pred:Claim ;
     rdfs:label "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide…"@en ;

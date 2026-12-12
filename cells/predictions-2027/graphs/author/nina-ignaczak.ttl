@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#evidence-1> a pred:Evidence ;
     rdfs:label "dozens"@en ;
@@ -10,13 +9,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#claim> .
 
 <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#piece> a pred:Piece ;
-    rdfs:label "Ashley Woods Branch's prediction"@en ;
+    rdfs:label "Behold, a new cottage industry of journalism entrepreneurs"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ashley-woods-branch> ;
     pred:extends <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#piece> ;
     pred:kind "piece" ;
-    pred:linkName "Behold, a new cottage industry of journalism entrepreneurs"@en ;
-    pred:summary "Branch argues that newsrooms always had the expertise and ideas to build problem-solving products for their communities but lacked the money. AI has cut the cost of building, so small newsrooms can now create and license specialised tools to peers, turning journalists into small product developers by 2027."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/> .
+    pred:summary "Branch argues that newsrooms always had the expertise and ideas to build problem-solving products for their communities but lacked the money. AI has cut the cost of building, so small newsrooms can now create and license specialised tools to peers, turning journalists into small product developers by 2027. Quote: \"It was never our imagination that was the problem. It was the bottom line.\""@en .
 
 <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#claim-1> a pred:Claim ;
     rdfs:label "Stories often describe decisions without telling readers when meetings are, how to…"@en ;
@@ -98,15 +95,13 @@
     rdfs:label "Ashley Woods Branch"@en ;
     pred:extends <https://promptugal.news/id/pred/person/nina-ignaczak> ;
     pred:kind "person" ;
-    pred:summary "Leads partnerships and revenue at Planet Detroit."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#piece> a pred:Piece ;
-    rdfs:label "Anika Anand's prediction"@en ;
+    rdfs:label "Civic media becomes a field of its own"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/anika-anand> ;
     pred:kind "piece" ;
-    pred:linkName "Civic media becomes a field of its own"@en ;
-    pred:summary "The collapse of local news is one symptom of Americans disconnecting from one another and from shared civic institutions. Anand predicts 2027 will be the year civic media is recognised as a distinct field, combining journalism, democracy work and community development to rebuild civic life, much as public health and accounting emerged from adjacent fields."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/> .
+    pred:summary "The collapse of local news is one symptom of Americans disconnecting from one another and from shared civic institutions. Anand predicts 2027 will be the year civic media is recognised as a distinct field, combining journalism, democracy work and community development to rebuild civic life, much as public health and accounting emerged from adjacent fields. Quote: \"New fields are created all the time out of necessity.\""@en .
 
 <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#prediction-1> a pred:Prediction ;
     rdfs:label "More local newsrooms will act as civic pathway providers while continuing strong…"@en ;
@@ -116,14 +111,13 @@
 <https://promptugal.news/id/pred/person/anika-anand> a pred:Person ;
     rdfs:label "Anika Anand"@en ;
     pred:kind "person" ;
-    pred:summary "Co-founded Commoner Co."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#piece> a pred:Piece ;
-    rdfs:label "Nina Ignaczak's prediction"@en ;
+    rdfs:label "Local news learns to finish the job"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/nina-ignaczak> ;
     pred:extends <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#piece> ;
     pred:kind "piece" ;
-    pred:linkName "Local news learns to finish the job"@en ;
     pred:states <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#claim>,
         <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#claim-1>,
         <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#claim-2>,
@@ -137,14 +131,13 @@
         <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#recommendation-5> ;
-    pred:summary "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on Ignaczak's planning background and Tom Rosenstiel's argument that journalism should help people improve communities, Ignaczak predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/> .
+    pred:summary "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on Ignaczak's planning background and Tom Rosenstiel's argument that journalism should help people improve communities, Ignaczak predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox. Quote: \"Journalism has a last-mile problem.\""@en .
 
 <https://promptugal.news/id/pred/person/nina-ignaczak> a pred:Person ;
     rdfs:label "Nina Ignaczak"@en ;
     pred:extends <https://promptugal.news/id/pred/person/anika-anand> ;
     pred:kind "person" ;
-    pred:summary "Founded Planet Detroit."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#claim> a pred:Claim ;
     rdfs:label "Ignaczak argues journalism has a last-mile problem: stories explain important local…"@en ;

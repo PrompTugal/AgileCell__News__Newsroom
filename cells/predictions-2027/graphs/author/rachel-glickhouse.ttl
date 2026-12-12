@@ -1,26 +1,21 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#piece> a pred:Piece ;
-    rdfs:label "Annemarie Dooling's prediction"@en ;
+    rdfs:label "Audience development starts to get interesting"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/annemarie-dooling> ;
     pred:extends <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;
     pred:kind "piece" ;
-    pred:linkName "Audience development starts to get interesting"@en ;
-    pred:summary "Audience work has become dominated by tracking data, click metrics and platform referrals, while news creators now redistribute journalism in ways newsrooms cannot measure or monetise. Dooling argues that young people are not rejecting information but rejecting algorithmic news, and that audience teams should judge success by real-world community impact rather than analytics."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/> .
+    pred:summary "Audience work has become dominated by tracking data, click metrics and platform referrals, while news creators now redistribute journalism in ways newsrooms cannot measure or monetise. Dooling argues that young people are not rejecting information but rejecting algorithmic news, and that audience teams should judge success by real-world community impact rather than analytics. Quote: \"Creators read newspapers, websites, and newsletters and distill complicated topics for fringe communities.\""@en .
 
 <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#piece> a pred:Piece ;
-    rdfs:label "Nisha Chittal's prediction"@en ;
+    rdfs:label "News orgs will think about how to not get Bricked"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/nisha-chittal> ;
     pred:kind "piece" ;
-    pred:linkName "News orgs will think about how to not get Bricked"@en ;
-    pred:summary "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. Chittal argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/> .
+    pred:summary "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. Chittal argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives. Quote: \"Every minute that people spend consuming our journalism must feel worthwhile.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim-1> a pred:Claim ;
     rdfs:label "Newsrooms are anxious that audiences no longer reach their sites because of AI summaries…"@en ;
@@ -144,45 +139,41 @@
     pred:summary "Partner with local organisations and other newsrooms."@en .
 
 <https://www.niemanlab.org/2026/12/reality-bites/#piece> a pred:Piece ;
-    rdfs:label "Ole Reißmann's prediction"@en ;
+    rdfs:label "Reality bites"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ole-reimann> ;
     pred:kind "piece" ;
-    pred:linkName "Reality bites"@en ;
-    pred:summary "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly."@en ;
-    pred:tension <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/reality-bites/> .
+    pred:summary "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly. Quote: \"AI has become pretty good at some of the things journalists do.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> .
 
 <https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/#piece> a pred:Piece ;
-    rdfs:label "Larry Ryckman's prediction"@en ;
+    rdfs:label "To survive AI, newsrooms build community offline"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/larry-ryckman> ;
     pred:kind "piece" ;
-    pred:linkName "To survive AI, newsrooms build community offline"@en ;
-    pred:summary "As AI summaries erode search traffic, newsrooms must focus on what AI cannot do: explaining why and how things happen, taking readers to the scene and meeting people face to face. Ryckman predicts The Colorado Sun and other newsrooms will be far more visible in person in 2027, building real community where readers help set the agenda."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/> .
+    pred:summary "As AI summaries erode search traffic, newsrooms must focus on what AI cannot do: explaining why and how things happen, taking readers to the scene and meeting people face to face. Ryckman predicts The Colorado Sun and other newsrooms will be far more visible in person in 2027, building real community where readers help set the agenda. Quote: \"That's not something AI can take away from us.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> .
 
 <https://promptugal.news/id/pred/person/annemarie-dooling> a pred:Person ;
     rdfs:label "Annemarie Dooling"@en ;
     pred:extends <https://promptugal.news/id/pred/person/rachel-glickhouse> ;
     pred:kind "person" ;
-    pred:summary "Runs a creator programme at News Creator Corps; leads The Platia."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://promptugal.news/id/pred/person/larry-ryckman> a pred:Person ;
     rdfs:label "Larry Ryckman"@en ;
     pred:kind "person" ;
-    pred:summary "Co-founded and publishes The Colorado Sun."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/rachel-glickhouse> .
 
 <https://promptugal.news/id/pred/person/nisha-chittal> a pred:Person ;
     rdfs:label "Nisha Chittal"@en ;
     pred:kind "person" ;
-    pred:summary "Senior development executive and chief of staff at Vox."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/rachel-glickhouse> .
 
 <https://promptugal.news/id/pred/person/ole-reimann> a pred:Person ;
     rdfs:label "Ole Reißmann"@en ;
     pred:kind "person" ;
-    pred:summary "Leads AI work at Spiegel Group; writes a newsletter."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:tension <https://promptugal.news/id/pred/person/rachel-glickhouse> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#prediction-1> a pred:Prediction ;
@@ -191,10 +182,9 @@
     pred:summary "More newsrooms will pursue strategies that get journalism to audiences while avoiding the web altogether."@en .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> a pred:Piece ;
-    rdfs:label "Rachel Glickhouse's prediction"@en ;
+    rdfs:label "Newsrooms will go offline to AI-proof their audience strategy"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/rachel-glickhouse> ;
     pred:kind "piece" ;
-    pred:linkName "Newsrooms will go offline to AI-proof their audience strategy"@en ;
     pred:states <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim-1>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim-2>,
@@ -208,13 +198,12 @@
         <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#recommendation-5>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#recommendation-6> ;
-    pred:summary "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. Glickhouse surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/> .
+    pred:summary "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. Glickhouse surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix. Quote: \"Sometimes, all it takes is an experiment.\""@en .
 
 <https://promptugal.news/id/pred/person/rachel-glickhouse> a pred:Person ;
     rdfs:label "Rachel Glickhouse"@en ;
     pred:kind "person" ;
-    pred:summary "Directs partnerships at Grist."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#claim> a pred:Claim ;
     rdfs:label "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening…"@en ;

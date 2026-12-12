@@ -7,17 +7,15 @@
   "nodes": [
     {
       "id": "newsroom-ai-agents-should-help-people-talk-about-the-news/piece",
-      "label": "Robin Kwong's prediction",
+      "label": "Newsroom AI agents should help people talk about the news",
       "kind": "piece",
-      "summary": "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. Kwong predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre.",
-      "link": "https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/",
-      "link_name": "Newsroom AI agents should help people talk about the news"
+      "summary": "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. Kwong predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre. Quote: \"We create products for news to be consumed, rather than socialized and passed on.\""
     },
     {
       "id": "person:robin-kwong",
       "label": "Robin Kwong",
       "kind": "person",
-      "summary": "Co-founded Contemporary Narratives Lab; fellow at Harvard's Shorenstein Center."
+      "summary": "Author of the piece."
     },
     {
       "id": "newsroom-ai-agents-should-help-people-talk-about-the-news/claim",
@@ -147,17 +145,15 @@
     },
     {
       "id": "another-ai-future-is-possible/piece",
-      "label": "Scott Klein's prediction",
+      "label": "Another AI future is possible",
       "kind": "piece",
-      "summary": "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it.",
-      "link": "https://www.niemanlab.org/2026/12/another-ai-future-is-possible/",
-      "link_name": "Another AI future is possible"
+      "summary": "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it. Quote: \"The real crisis is the power asymmetry with AI companies.\""
     },
     {
       "id": "person:scott-klein",
       "label": "Scott Klein",
       "kind": "person",
-      "summary": "Former ProPublica editor building Envoy, an AI agent project for newsrooms."
+      "summary": "Author of the piece."
     }
   ],
   "edges": [

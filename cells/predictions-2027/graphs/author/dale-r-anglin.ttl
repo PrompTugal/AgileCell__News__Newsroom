@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#evidence-1> a pred:Evidence ;
     rdfs:label "50 regions and states"@en ;
@@ -32,13 +31,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#claim> .
 
 <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#piece> a pred:Piece ;
-    rdfs:label "Joshua P. Darr's prediction"@en ;
+    rdfs:label "Local news funding builds learning in"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/joshua-p-darr> ;
     pred:extends <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#piece> ;
     pred:kind "piece" ;
-    pred:linkName "Local news funding builds learning in"@en ;
-    pred:summary "Darr argues that local news produces wide civic benefits, from crowdfunding success to lower loneliness and fairer mortgage lending, that clicks and pageviews cannot capture. As funders and policymakers increasingly treat local news as civic infrastructure, they will want evidence of civic return. Darr urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/> .
+    pred:summary "Darr argues that local news produces wide civic benefits, from crowdfunding success to lower loneliness and fairer mortgage lending, that clicks and pageviews cannot capture. As funders and policymakers increasingly treat local news as civic infrastructure, they will want evidence of civic return. Darr urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms. Quote: \"Randomization, when feasible, is the gold standard.\""@en .
 
 <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#claim-1> a pred:Claim ;
     rdfs:label "Local leaders in 50 regions and states have formed Press Forward chapters to fund local…"@en ;
@@ -107,13 +104,12 @@
     rdfs:label "Joshua P. Darr"@en ;
     pred:extends <https://promptugal.news/id/pred/person/dale-r-anglin> ;
     pred:kind "person" ;
-    pred:summary "Runs Local NExT Lab and teaches at Syracuse University."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#piece> a pred:Piece ;
-    rdfs:label "Dale R. Anglin's prediction"@en ;
+    rdfs:label "Local news funding goes…local"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/dale-r-anglin> ;
     pred:kind "piece" ;
-    pred:linkName "Local news funding goes…local"@en ;
     pred:states <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#claim>,
         <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#claim-1>,
         <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#claim-2>,
@@ -124,8 +120,7 @@
         <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#recommendation-3> ;
-    pred:summary "Anglin argues that support for local news is broadening from national foundations to local donors, with Press Forward chapters across 50 regions and states pooling money for newsrooms. Anglin predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/> .
+    pred:summary "Anglin argues that support for local news is broadening from national foundations to local donors, with Press Forward chapters across 50 regions and states pooling money for newsrooms. Anglin predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity. Quote: \"Your newsroom's next funder could be your neighbor.\""@en .
 
 <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#prediction-1> a pred:Prediction ;
     rdfs:label "More local foundations will fund local news for the first time in 2027 "@en ;
@@ -135,7 +130,7 @@
 <https://promptugal.news/id/pred/person/dale-r-anglin> a pred:Person ;
     rdfs:label "Dale R. Anglin"@en ;
     pred:kind "person" ;
-    pred:summary "Leads Press Forward as executive director."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#org-press-forward> a pred:Organisation ;
     rdfs:label "Press Forward"@en ;

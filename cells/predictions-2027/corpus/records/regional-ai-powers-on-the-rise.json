@@ -6,7 +6,7 @@
     "id": "ernest-kung",
     "role": null,
     "organisation": null,
-    "note": "AI product manager at the Associated Press."
+    "role_as_stated": "Ernest Kung is the senior AI product manager on the workflow solutions team at the Associated Press."
   },
   "headline": "Regional AI powers on the rise",
   "thesis": "Kung argues that AI is becoming a political and economic weapon, pushing nations towards domestic technologies. Kung predicts this regional tribalism will slow journalists' adoption of useful AI tools and hinder cross-border sharing, and calls for an equitable global approach to AI adoption in news.",
@@ -24,8 +24,8 @@
       "said": "Author's employer; views stated as not reflecting the AP's."
     }
   ],
-  "quote": null,
-  "quote_status": null,
+  "quote": "AI is being positioned as a political and economic weapon.",
+  "quote_status": "as-extracted",
   "recommendations": [
     "Build an equitable global approach to AI adoption across the news industry.",
     "Consider settling on shared models once they exceed journalists' needs rather than backing national champions."
@@ -50,6 +50,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/regional-ai-powers-on-the-rise.json",
-    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

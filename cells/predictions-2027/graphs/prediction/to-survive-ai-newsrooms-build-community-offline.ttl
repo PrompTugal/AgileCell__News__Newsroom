@@ -3,11 +3,10 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/#piece> a pred:Piece ;
-    rdfs:label "Larry Ryckman's prediction"@en ;
+    rdfs:label "To survive AI, newsrooms build community offline"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/larry-ryckman> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "To survive AI, newsrooms build community offline"@en ;
     pred:states <https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/#claim>,
         <https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/#claim-1>,
         <https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/#claim-2>,
@@ -21,13 +20,13 @@
         <https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/#recommendation-5> ;
-    pred:summary "As AI summaries erode search traffic, newsrooms must focus on what AI cannot do: explaining why and how things happen, taking readers to the scene and meeting people face to face. Ryckman predicts The Colorado Sun and other newsrooms will be far more visible in person in 2027, building real community where readers help set the agenda."@en ;
+    pred:summary "As AI summaries erode search traffic, newsrooms must focus on what AI cannot do: explaining why and how things happen, taking readers to the scene and meeting people face to face. Ryckman predicts The Colorado Sun and other newsrooms will be far more visible in person in 2027, building real community where readers help set the agenda. Quote: \"That's not something AI can take away from us.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/> .
 
 <https://promptugal.news/id/pred/person/larry-ryckman> a pred:Person ;
     rdfs:label "Larry Ryckman"@en ;
     pred:kind "person" ;
-    pred:summary "Co-founded and publishes The Colorado Sun."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/#claim-1> a pred:Claim ;
     rdfs:label "AI will play a bigger role in journalism, and AI summaries are already shrinking search…"@en ;

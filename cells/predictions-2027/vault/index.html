@@ -259,10 +259,10 @@ function prepare(raw){
   raw = raw || {};
   const corpus = raw.corpus || {};
   const records = (corpus.records || []).filter(r => r && r.slug).slice().sort((a,b) => String(a.author&&a.author.name).localeCompare(String(b.author&&b.author.name)));
-  records.forEach(r => { r.author = r.author || {name:"Unknown"}; if (!r.author.id) r.author.id = slugify(r.author.name); r.title = r.author.name + "'s prediction"; /* the headline is only ever the text of the link to the original (originalLink) */ r.themes = r.themes || []; r.numbers = r.numbers || []; r.entities = r.entities || []; });
+  records.forEach(r => { r.author = r.author || {name:"Unknown"}; if (!r.author.id) r.author.id = slugify(r.author.name); r.title = r.headline || (r.thesis ? clip(r.thesis, 90) : "A prediction by " + r.author.name); r.themes = r.themes || []; r.numbers = r.numbers || []; r.entities = r.entities || []; });
   const bySlug = Object.fromEntries(records.map(r => [r.slug, r]));
   const authors = {};
-  records.forEach(r => { const a = authors[r.author.id] || (authors[r.author.id] = {id:r.author.id, name:r.author.name, role:r.author.role, organisation:r.author.organisation, note:r.author.note, slugs:[]}); a.slugs.push(r.slug); if (!a.note && r.author.note) a.note = r.author.note; if (!a.role && r.author.role) a.role = r.author.role; if (!a.organisation && r.author.organisation) a.organisation = r.author.organisation; });
+  records.forEach(r => { const a = authors[r.author.id] || (authors[r.author.id] = {id:r.author.id, name:r.author.name, role:r.author.role, organisation:r.author.organisation, slugs:[]}); a.slugs.push(r.slug); if (!a.role && r.author.role) a.role = r.author.role; if (!a.organisation && r.author.organisation) a.organisation = r.author.organisation; });
   const an = raw.analysis || {};
   const orgs = {};
   records.forEach(r => new Set(r.entities.filter(e => e.kind === "organisation").map(e => (e.name||"").trim()).filter(Boolean)).forEach(n => { const k = n.toLowerCase(); (orgs[k] = orgs[k] || {name:n, slugs:[]}).slugs.push(r.slug); }));
@@ -320,10 +320,6 @@ function go(view, arg){
 function pieceLink(r, opts){
   return h("button", {class:"linkish", type:"button", onclick:() => go("prediction", r.slug)}, (opts && opts.byAuthor) ? r.author.name : (r.title));
 }
-function originalLink(r, attrs){ /* the headline appears only here, as the text of the link to its original */
-  return r.url ? h("a", Object.assign({href:r.url, rel:"noopener"}, attrs || {}), r.headline || "The original on Nieman Lab") : null;
-}
-function noteOf(a){ return a.note || [a.role, a.organisation].filter(Boolean).join(", "); }
 function authorLink(id, name){ return h("button", {class:"linkish", type:"button", onclick:() => go("author", id)}, name); }
 function warnTag(r){ return r.verification && r.verification.status === "unverified-digest" ? h("span", {class:"tag warn", title:UNVERIFIED}, "digest only") : null; }
 function banner(){
@@ -332,7 +328,7 @@ function banner(){
     h("span", null, UNVERIFIED));
 }
 function byline(r){
-  const a = r.author, bits = noteOf(a);
+  const a = r.author, bits = [a.role, a.organisation].filter(Boolean).join(", ");
   return h("div", {class:"by"}, a.name + (bits ? " · " + bits : ""));
 }
 function piecesList(list){
@@ -449,7 +445,6 @@ function drawGraph(host, g, opts){
       info.appendChild(h("b", null, (KIND[d.kind] ? KIND[d.kind].label : d.kind) + ": "));
       info.appendChild(document.createTextNode(d.label || d.id));
       if (d.summary) info.appendChild(h("span", {class:"muted"}, ". " + d.summary));
-      if (d.link && d.link_name) info.appendChild(h("span", null, " The original: ", h("a", {href:d.link, rel:"noopener"}, d.link_name), "."));
       const target = opts && opts.onNode && opts.onNode(d);
       if (target) info.appendChild(h("span", null, " ", h("button", {class:"linkish", type:"button", onclick:target.go}, target.label)));
     };
@@ -504,7 +499,7 @@ function viewOverview(m){
     return h("section", {class:"card theme"},
       h("h3", null, h("button", {type:"button", onclick:() => go("pieces", id)}, note.label || label), h("span", {class:"muted"}, String(c[id]))),
       meter, h("p", {class:"muted", style:"margin:0 0 8px;font-size:14px"}, note.summary || blurb),
-      h("ul", {class:"plain", style:"font-size:14px"}, list.slice(0, 4).map(r => h("li", null, pieceLink(r, {byAuthor:true}), r.thesis ? h("span", {class:"muted"}, " · " + clip(r.thesis, 60)) : null))),
+      h("ul", {class:"plain", style:"font-size:14px"}, list.slice(0, 4).map(r => h("li", null, pieceLink(r, {byAuthor:true}), (r.headline || r.thesis) ? h("span", {class:"muted"}, " · " + clip(r.title, 60)) : null))),
       list.length > 4 ? h("button", {class:"linkish", type:"button", style:"font-size:13px;color:var(--accent);margin-top:6px", onclick:() => go("pieces", id)}, "All " + list.length + " pieces") : null);
   })));
   const orgs = Object.values(D.orgs).filter(o => o.slugs.length >= 2).sort((a,b) => b.slugs.length - a.slugs.length || a.name.localeCompare(b.name));
@@ -532,10 +527,10 @@ function viewPieces(m){
 function viewAuthors(m){
   const A = Object.values(S.data.authors).sort((a,b) => a.name.localeCompare(b.name));
   m.appendChild(h("h1", null, "Authors"));
-  m.appendChild(h("p", {class:"muted"}, A.length + " authors, as named on the page, each with our own one-line note on their role and organisation."));
+  m.appendChild(h("p", {class:"muted"}, A.length + " authors, as named on the page, with the role and organisation the page gives."));
   m.appendChild(h("ul", {class:"plain plist"}, A.map(a => h("li", null, authorLink(a.id, a.name),
-    h("div", {class:"by"}, noteOf(a) || " "),
-    h("div", {class:"by"}, ...a.slugs.map((sl, i) => h("span", null, i ? "; " : "", originalLink(S.data.bySlug[sl]))))))));
+    h("div", {class:"by"}, [a.role, a.organisation].filter(Boolean).join(", ") || " "),
+    h("div", {class:"by"}, a.slugs.map(sl => S.data.bySlug[sl].title).join("; "))))));
 }
 function contraFor(slug){ return S.data.disagreements.filter(c => c.a.slugs.includes(slug) || c.b.slugs.includes(slug)); }
 function viewPrediction(m){
@@ -543,16 +538,14 @@ function viewPrediction(m){
   if (!r){ m.appendChild(h("p", null, "That piece is not in the map.")); return; }
   m.appendChild(h("div", {class:"crumbs"}, h("button", {type:"button", onclick:() => go("pieces", null)}, "Predictions"), " / ", h("button", {type:"button", onclick:() => go("author", r.author.id)}, r.author.name)));
   if (r.verification && r.verification.status === "unverified-digest") m.appendChild(banner());
-  m.appendChild(h("h1", null, r.author.name + "'s prediction for 2027"));
+  m.appendChild(h("h1", null, r.headline || (r.author.name + "'s prediction for 2027")));
   m.appendChild(byline(r));
   const direct = /niemanlab\.org\/\d{4}\//.test(r.url || "");
-  if (r.url) m.appendChild(h("p", {class:"muted", style:"margin:6px 0 2px;font-size:14px"}, direct ? "The original on Nieman Lab:" : "Find it in Nieman Lab's collection:"));
-  if (r.url) m.appendChild(h("a", {class:"original", href:r.url, rel:"noopener"}, r.headline || (direct ? "Read the original on Nieman Lab" : "Find it in Nieman Lab's collection"), h("small", null, "→")));
+  m.appendChild(h("a", {class:"original", href:r.url, rel:"noopener"}, direct ? "Read the original on Nieman Lab" : "Find it in Nieman Lab's collection", h("small", null, "→")));
   const cols = h("div", {class:"cols"}), left = h("div"), side = h("aside", {class:"side"});
   cols.appendChild(left); cols.appendChild(side); m.appendChild(cols);
   left.appendChild(h("h2", null, "The argument, in our words"));
   left.appendChild(h("p", {class:"thesis"}, r.thesis || "Summary to come."));
-  /* no quotes (cl-6.rights, 12 Dec 2026): the records hold none; nothing is shown when quote is null */
   if (r.quote) left.appendChild(h("blockquote", null, "“" + r.quote + "”", h("cite", null, r.author.name + ", in Nieman Lab")));
   if (r.numbers.length){
     left.appendChild(h("h2", null, "The figures and their sources"));
@@ -562,7 +555,7 @@ function viewPrediction(m){
         h("td", null, (x.source === "the author" || !x.source) ? "The author's own figure" : x.source + (x.as_cited_by && !/as cited by/i.test(x.source) ? ", as cited by " + x.as_cited_by : "") + (x.link === "cited, unlinked" ? "; the page gives no link" : ""))))))));
   } else left.appendChild(h("p", {class:"muted"}, "This piece cites no figures."));
   const fig = h("figure", {hidden:true});
-  const img = h("img", {alt:"Infographic summarising " + r.title});
+  const img = h("img", {alt:"Infographic summarising " + (r.title)});
   fig.appendChild(img); fig.appendChild(h("figcaption", null, "Our infographic, drawn from our summary and the piece's own figures."));
   left.appendChild(fig);
   loadImage(img, "visuals/infographics/" + r.slug + ".png", fig);
@@ -588,13 +581,13 @@ function viewAuthor(m){
   const list = a.slugs.map(sl => D.bySlug[sl]);
   m.appendChild(h("div", {class:"crumbs"}, h("button", {type:"button", onclick:() => go("authors")}, "Authors")));
   m.appendChild(h("h1", null, a.name));
-  m.appendChild(h("p", {class:"muted"}, noteOf(a) || "No note yet."));
+  m.appendChild(h("p", {class:"muted"}, [a.role, a.organisation].filter(Boolean).join(", ") || "Role not stated on the page."));
   if (list.some(r => r.verification && r.verification.status === "unverified-digest")) m.appendChild(banner());
   m.appendChild(h("h2", null, list.length > 1 ? "Their pieces" : "Their piece"));
   list.forEach(r => {
     m.appendChild(h("div", {class:"card", style:"margin-bottom:12px;max-width:var(--measure)"},
-      h("h3", null, h("button", {class:"linkish", type:"button", onclick:() => go("prediction", r.slug)}, list.length > 1 ? r.title + " (" + (list.indexOf(r) + 1) + ")" : r.title)), h("p", {style:"margin:0 0 8px"}, r.thesis || ""),
-      h("p", {style:"margin:0;font-size:14px"}, "The original on Nieman Lab: ", originalLink(r))));
+      h("h3", null, h("button", {class:"linkish", type:"button", onclick:() => go("prediction", r.slug)}, r.headline || "Their prediction for 2027")), h("p", {style:"margin:0 0 8px"}, r.thesis || ""),
+      h("a", {href:r.url, rel:"noopener", style:"font-size:14px"}, "The original on Nieman Lab")));
   });
   const cs = list.flatMap(r => contraFor(r.slug).map(c => [r, c]));
   if (cs.length){
@@ -614,7 +607,7 @@ function viewDebate(m){
   m.appendChild(h("p", {class:"muted"}, "Each disagreement has a type, the analyst's call from the records: incompatible (both cannot be true), tension (they pull in different directions but can coexist) or complementary (different approaches that can coexist and even help each other)."));
   if (!D.disagreements.length) m.appendChild(h("div", {class:"placeholder"}, "The analysis is coming. The cell's analyst is still pairing the pieces that disagree; this page fills in when it lands."));
   D.disagreements.forEach(c => {
-    const side = (x, cls) => h("div", {class:cls}, h("div", {class:"pos"}, x.position || ""), h("ul", {class:"plain", style:"font-size:14px"}, x.slugs.filter(sl => D.bySlug[sl]).map(sl => h("li", null, pieceLink(D.bySlug[sl], {byAuthor:true}), h("span", {class:"muted"}, " · " + clip(D.bySlug[sl].thesis || "", 50))))));
+    const side = (x, cls) => h("div", {class:cls}, h("div", {class:"pos"}, x.position || ""), h("ul", {class:"plain", style:"font-size:14px"}, x.slugs.filter(sl => D.bySlug[sl]).map(sl => h("li", null, pieceLink(D.bySlug[sl], {byAuthor:true}), h("span", {class:"muted"}, " · " + clip(D.bySlug[sl].title, 50))))));
     m.appendChild(h("section", {class:"card", style:"margin-bottom:12px"}, h("h3", null, c.type ? h("span", {class:"dtype " + c.type}, c.type) : null, c.title), c.why ? h("p", {class:"muted", style:"margin-top:0;font-size:14px"}, c.why) : null,
       c.reason ? h("p", {style:"margin-top:0;font-size:14px"}, h("b", null, "Why " + c.type + ": "), c.reason) : null,
       h("div", {class:"vs"}, side(c.a, "side-a"), h("div", {class:"mid"}, "against"), side(c.b, "side-b"))));
@@ -661,9 +654,9 @@ function search(){
   if (q.length < 2 || !S.data){ R.classList.remove("open"); return; }
   const D = S.data, out = [];
   THEMES.forEach(([id, label]) => { if (label.toLowerCase().includes(q) || id.includes(q)) out.push(["Theme", label, () => go("pieces", id)]); });
-  Object.values(D.authors).forEach(a => { if ([a.name, a.role, a.organisation, a.note].join(" ").toLowerCase().includes(q)) out.push(["Author", a.name + (a.organisation ? ", " + a.organisation : ""), () => go("author", a.id)]); });
-  Object.values(D.orgs).forEach(o => { if (o.name.toLowerCase().includes(q)) o.slugs.forEach(sl => out.push(["Names " + o.name, clip(D.bySlug[sl].title, 60), () => go("prediction", sl)])); });
-  D.records.forEach(r => { if ([r.title, r.thesis, (r.tags||[]).join(" ")].join(" ").toLowerCase().includes(q)) out.push(["Piece", r.title + (r.thesis ? ": " + clip(r.thesis, 60) : ""), () => go("prediction", r.slug)]); });
+  Object.values(D.authors).forEach(a => { if ([a.name, a.role, a.organisation].join(" ").toLowerCase().includes(q)) out.push(["Author", a.name + (a.organisation ? ", " + a.organisation : ""), () => go("author", a.id)]); });
+  Object.values(D.orgs).forEach(o => { if (o.name.toLowerCase().includes(q)) o.slugs.forEach(sl => out.push(["Names " + o.name, D.bySlug[sl].author.name + ": " + clip(D.bySlug[sl].title, 60), () => go("prediction", sl)])); });
+  D.records.forEach(r => { if ([r.title, r.thesis, (r.tags||[]).join(" ")].join(" ").toLowerCase().includes(q)) out.push(["Piece", clip(r.title, 70) + " (" + r.author.name + ")", () => go("prediction", r.slug)]); });
   const seen = new Set();
   const uniq = out.filter(([k, l]) => { const key = k + l; if (seen.has(key)) return false; seen.add(key); return true; }).slice(0, 30);
   if (!uniq.length) R.appendChild(h("div", {class:"none"}, "Nothing matches “" + q + "”."));

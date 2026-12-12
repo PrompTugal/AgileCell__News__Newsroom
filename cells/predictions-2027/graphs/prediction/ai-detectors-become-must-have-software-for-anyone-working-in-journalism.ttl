@@ -17,11 +17,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim> .
 
 <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#piece> a pred:Piece ;
-    rdfs:label "Sam Mintz's prediction"@en ;
+    rdfs:label "AI detectors become must-have software for anyone working in journalism"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/sam-mintz> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "AI detectors become must-have software for anyone working in journalism"@en ;
     pred:states <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim>,
         <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-1>,
         <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-2>,
@@ -32,13 +31,13 @@
         <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-2>,
         <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#prediction-3>,
         <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#recommendation-1> ;
-    pred:summary "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. Mintz acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions."@en ;
+    pred:summary "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. Mintz acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions. Quote: \"Pangram is controversial, and far from perfect.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/> .
 
 <https://promptugal.news/id/pred/person/sam-mintz> a pred:Person ;
     rdfs:label "Sam Mintz"@en ;
     pred:kind "person" ;
-    pred:summary "Founded and edits the local site Brookline.News."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#claim-1> a pred:Claim ;
     rdfs:label "Good AI writing now exists and is hard to spot by eye"@en ;

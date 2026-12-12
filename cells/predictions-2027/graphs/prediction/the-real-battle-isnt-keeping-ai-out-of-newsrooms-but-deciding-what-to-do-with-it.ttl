@@ -3,11 +3,10 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> a pred:Piece ;
-    rdfs:label "Charlie Beckett's prediction"@en ;
+    rdfs:label "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/charlie-beckett> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it"@en ;
     pred:states <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim>,
         <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim-1>,
         <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim-2>,
@@ -17,13 +16,13 @@
         <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#prediction-2>,
         <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#recommendation-2> ;
-    pred:summary "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI."@en ;
+    pred:summary "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI. Quote: \"The real battle is not to keep the AI tech out of newsrooms.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/> .
 
 <https://promptugal.news/id/pred/person/charlie-beckett> a pred:Person ;
     rdfs:label "Charlie Beckett"@en ;
     pred:kind "person" ;
-    pred:summary "Directs JournalismAI at the London School of Economics."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#claim-1> a pred:Claim ;
     rdfs:label "Framing AI as adopt or reject was a false choice"@en ;

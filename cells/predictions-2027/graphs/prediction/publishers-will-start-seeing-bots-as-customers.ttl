@@ -23,11 +23,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim> .
 
 <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> a pred:Piece ;
-    rdfs:label "Pete Pachal's prediction"@en ;
+    rdfs:label "Publishers will start seeing bots as customers"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/pete-pachal> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "Publishers will start seeing bots as customers"@en ;
     pred:states <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim>,
         <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim-1>,
         <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim-2>,
@@ -40,13 +39,13 @@
         <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#recommendation-3> ;
-    pred:summary "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms."@en ;
+    pred:summary "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms. Quote: \"AI isn’t a threat. It’s simply how people consume information today.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/> .
 
 <https://promptugal.news/id/pred/person/pete-pachal> a pred:Person ;
     rdfs:label "Pete Pachal"@en ;
     pred:kind "person" ;
-    pred:summary "Founded The Media Copilot."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#claim-1> a pred:Claim ;
     rdfs:label "Bots read and summarise content while skipping ads and often paywalls, so people stop…"@en ;

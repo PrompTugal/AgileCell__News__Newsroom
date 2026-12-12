@@ -13,9 +13,9 @@
     "extracts_without_record": [],
     "issues_by_severity": {
       "high": 0,
-      "medium": 19,
-      "low": 28,
-      "info": 17
+      "medium": 27,
+      "low": 61,
+      "info": 119
     },
     "issues_by_check": {
       "digest": {
@@ -23,81 +23,23 @@
         "medium": 1
       },
       "fidelity": {
-        "info": 17
+        "info": 16
       },
       "numbers": {
         "low": 13,
         "medium": 14
+      },
+      "people": {
+        "info": 103,
+        "low": 33,
+        "medium": 8
       },
       "style": {
         "medium": 4,
         "low": 2
       }
     },
-    "slugs_clean": [
-      "a-california-policy-byproduct-toughens-up-independent-publishers",
-      "a-watergate-moment-for-sports-journalism",
-      "ai-detectors-become-must-have-software-for-anyone-working-in-journalism",
-      "ai-will-make-the-best-journalists-even-more-essential",
-      "amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local",
-      "another-ai-future-is-possible",
-      "audience-development-starts-to-get-interesting",
-      "california-continues-to-be-a-bright-spot-for-local-news",
-      "civic-media-becomes-a-field-of-its-own",
-      "corruption-reporting-roars-back-into-style",
-      "creator-collaborations-will-price-out-most-of-news-media",
-      "creator-journalism-will-become-just-journalism",
-      "creators-will-write-their-own-rules",
-      "establishment-media-will-court-the-right",
-      "everyone-will-try-to-credential-news-creators-in-2027-nobody-should",
-      "humans-will-wrest-editorial-power-from-platforms",
-      "independence-needs-a-new-definition",
-      "influencers-are-not-one-thing",
-      "journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs",
-      "journalism-remains-bad-at-self-promotion",
-      "journalism-will-confront-its-crisis-of-imagination",
-      "journalism-will-rebuild-the-apprenticeship-ladder",
-      "journalisms-class-divides-will-become-harder-to-ignore",
-      "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter",
-      "journalists-will-have-to-prove-theyre-human",
-      "let-journalism-play-were-allowed-to-enjoy-this",
-      "local-news-funding-builds-learning-in",
-      "local-news-learns-to-finish-the-job",
-      "media-companies-move-past-storytelling-to-the-next-level-closeness",
-      "media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen",
-      "news-orgs-find-new-ways-to-get-more-doers",
-      "news-orgs-will-think-about-how-to-not-get-bricked",
-      "newsrooms-bad-romance-with-prediction-markets",
-      "newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust",
-      "newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems",
-      "newsrooms-will-choose-open-ai-models-that-do-less",
-      "newsrooms-will-go-offline-to-ai-proof-their-audience-strategy",
-      "newsrooms-will-plan-tools-the-way-they-plan-content",
-      "newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior",
-      "nostalgic-consumption-of-magazines",
-      "now-we-will-all-build",
-      "our-journalism-should-outlive-us",
-      "public-media-and-nonprofit-news-outlets-will-increase-their-partnerships",
-      "publishers-build-a-creator-army-to-defend-their-subs-business",
-      "publishers-unbundle-their-newsletters",
-      "regional-ai-powers-on-the-rise",
-      "small-newsrooms-will-redefine-what-ai-literacy-means-for-them",
-      "stronger-together-with-a-people-first-internet",
-      "subscriptions-in-a-world-of-agents",
-      "the-builder-journalist-is-the-new-creator-journalist",
-      "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed",
-      "the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop",
-      "the-podcast-industry-stops-arguing-with-the-future",
-      "the-year-ai-upends-the-natural-order",
-      "the-year-of-public-medias-revival",
-      "to-survive-ai-newsrooms-build-community-offline",
-      "transparency-goes-mainstream",
-      "validation-culture-gets-worse",
-      "we-cant-keep-trying-to-reach-audiences-where-they-are",
-      "well-adapt-to-an-audience-that-is-unlearning-how-to-read",
-      "well-see-a-for-profit-boom-in-local-news",
-      "young-reporters-will-find-their-sources-outside-the-journalism-bubble"
-    ],
+    "slugs_clean": [],
     "style_rewrites": 110
   },
   "digest": {
@@ -554,17 +496,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -578,13 +526,12 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "issues",
-        "people": "pass",
+        "people": "issues",
         "style": "issues"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "people"
+        "fidelity"
       ],
       "issues": [
         {
@@ -614,6 +561,32 @@
           "field": "predictions[0]",
           "message": "year '2016' has no evidence entry",
           "text": "The 2028 race will feature open nomination contests in both parties for the first time since 2016, with no dominant front-runner ."
+        },
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "books or newsletters beyond role: 'author of'",
+          "text": "Richard J. Tofel is author of the Second Rough Draft newsletter and former president of ProPublica."
+        },
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "career history: 'former'",
+          "text": "Richard J. Tofel is author of the Second Rough Draft newsletter and former president of ProPublica."
+        },
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.name",
+          "message": "bio names 'Richard J. Tofel', record 'Richard Tofel'"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": []
@@ -623,17 +596,30 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "books or newsletters beyond role: 'author of'",
+          "text": "Brian Moritz is an associate professor at St. Bonaventure University's Jandoli School of Communication and author of Sports Media Guy."
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "a-year-of-scrappy-innovations-and-experiments": {
@@ -641,13 +627,12 @@
         "digest": "pass",
         "fidelity": "issues",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
@@ -662,6 +647,12 @@
           "severity": "info",
           "field": "numbers",
           "message": "not a figure, dropped on import and noted: risen"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": []
@@ -671,17 +662,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -705,14 +702,13 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "issues"
       },
       "passed": [
         "digest",
         "fidelity",
-        "numbers",
-        "people"
+        "numbers"
       ],
       "issues": [
         {
@@ -721,6 +717,19 @@
           "field": "thesis",
           "message": "superlative 'greatest' (rule says superlatives 'and so on')",
           "text": "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice."
+        },
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "description of an organisation: 'a frontier research space'",
+          "text": "editor for AI Science, a frontier research space inside The New York Times"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -741,17 +750,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -780,17 +795,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -814,17 +835,44 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "description of an organisation: 'a project to'",
+          "text": "Scott Klein, a former deputy managing editor of ProPublica, is building Envoy, a project to help newsrooms publish AI agents."
+        },
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "career history: 'former'",
+          "text": "Scott Klein, a former deputy managing editor of ProPublica, is building Envoy, a project to help newsrooms publish AI agents."
+        },
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "several roles listed; pick the one the piece runs under",
+          "text": "Scott Klein, a former deputy managing editor of ProPublica, is building Envoy, a project to help newsrooms publish AI agents."
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "another-year-of-pretending-newsrooms-never-promised-to-diversify": {
@@ -832,12 +880,11 @@
         "digest": "pass",
         "fidelity": "issues",
         "numbers": "issues",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
-        "people",
         "style"
       ],
       "issues": [
@@ -866,6 +913,12 @@
           "severity": "info",
           "field": "numbers",
           "message": "not a figure, dropped on import and noted: significant backsliding"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -886,13 +939,12 @@
         "digest": "pass",
         "fidelity": "issues",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
@@ -901,6 +953,12 @@
           "severity": "info",
           "field": "numbers",
           "message": "not a figure, dropped on import and noted: no figure given"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -916,17 +974,30 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "description of an organisation: 'a hyperlocal site'",
+          "text": "runs the Trusted Creator program at News Creator Corps and The Platia, a hyperlocal site in South Philadelphia"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "behold-a-new-cottage-industry-of-journalism-entrepreneurs": {
@@ -934,13 +1005,12 @@
         "digest": "issues",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
@@ -950,6 +1020,12 @@
           "field": "digest:quote",
           "message": "digest quotes \"Claude does a lot of heavy lifting\"; extract quote is \"It was never our imagination that was the problem. It was the bottom line.\"; the digest's words are not in the extract",
           "digest_line": 30
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": []
@@ -959,13 +1035,12 @@
         "digest": "pass",
         "fidelity": "issues",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
@@ -974,6 +1049,12 @@
           "severity": "info",
           "field": "numbers",
           "message": "not a figure, dropped on import and noted: no figure given"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -994,17 +1075,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "civic-media-becomes-a-field-of-its-own": {
@@ -1012,17 +1099,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "cooperation-is-the-new-competition": {
@@ -1030,13 +1123,12 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "issues",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
-        "people",
         "style"
       ],
       "issues": [
@@ -1045,6 +1137,26 @@
           "severity": "medium",
           "field": "numbers[2]",
           "message": "figure '25-year low' cites 'Reporters Without Borders' with no link from the page; confirm the page names it"
+        },
+        {
+          "check": "people",
+          "severity": "medium",
+          "field": "author.role_as_stated",
+          "message": "bio is 21 words; keep name, role, organisation",
+          "text": "Alexandra Borchardt is an independent media researcher, board director, and honorary professor for leadership and digitalization at TUM School of Management."
+        },
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "several roles listed; pick the one the piece runs under",
+          "text": "Alexandra Borchardt is an independent media researcher, board director, and honorary professor for leadership and digitalization at TUM School of Management."
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -1060,17 +1172,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -1084,17 +1202,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -1108,17 +1232,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -1137,17 +1267,30 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "medium",
+          "field": "author.role_as_stated",
+          "message": "bio is 21 words; keep name, role, organisation",
+          "text": "Knight Chair in Audience Engagement and Trust at the Walter Cronkite School of Journalism and Mass Communication at Arizona State University"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "dear-google-can-we-talk": {
@@ -1155,13 +1298,12 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "issues",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
-        "people",
         "style"
       ],
       "issues": [
@@ -1171,6 +1313,26 @@
           "field": "claims[0]",
           "message": "'20' has no evidence entry in numbers",
           "text": "For over 20 years newsrooms wrote SEO-driven content and adapted to Google's changing rules."
+        },
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "books or newsletters beyond role: 'author of'",
+          "text": "Sumi Aggarwal is a longtime newsroom leader and author of After the Algorithm."
+        },
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "career history: 'longtime'",
+          "text": "Sumi Aggarwal is a longtime newsroom leader and author of After the Algorithm."
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": []
@@ -1180,17 +1342,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -1204,17 +1372,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -1228,17 +1402,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -1252,17 +1432,30 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "career history: 'former'",
+          "text": "Kerri Hoffman is the former CEO of PRX."
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -1281,17 +1474,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -1310,17 +1509,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -1334,12 +1539,11 @@
         "digest": "issues",
         "fidelity": "pass",
         "numbers": "issues",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "fidelity",
-        "people",
         "style"
       ],
       "issues": [
@@ -1368,6 +1572,12 @@
           "field": "digest:quote",
           "message": "digest quotes \"as little as a few percent\"; extract quote is \"Running open models on hardware inside the newsroom is key to journalistic independence.\"; the digest's words are not in the extract",
           "digest_line": 36
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -1383,13 +1593,12 @@
         "digest": "issues",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
@@ -1399,6 +1608,12 @@
           "field": "digest:name",
           "message": "digest 'Tracy Brown', extract 'Tracy L. Brown'",
           "digest_line": 65
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -1419,17 +1634,30 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "career history: 'former'",
+          "text": "a Pulitzer Prize-winning former journalist at The New York Times and founder of The Haitian Times"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "entities[0].said",
@@ -1443,17 +1671,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -1472,17 +1706,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -1496,17 +1736,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter": {
@@ -1514,17 +1760,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "journalists-will-have-to-prove-theyre-human": {
@@ -1532,17 +1784,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "let-journalism-play-were-allowed-to-enjoy-this": {
@@ -1550,17 +1808,37 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "description of an organisation: 'a news service'",
+          "text": "founder and director of Conecta Arizona, a news service in Spanish connecting communities in Arizona and Sonora"
+        },
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "several roles listed; pick the one the piece runs under",
+          "text": "founder and director of Conecta Arizona, a news service in Spanish connecting communities in Arizona and Sonora"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "lets-stop-waiting-for-good-journalism-to-save-journalism": {
@@ -1568,21 +1846,33 @@
         "digest": "pass",
         "fidelity": "issues",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "career history: 'former'",
+          "text": "a news product and strategy consultant and a former John S. Knight Journalism Fellow at Stanford"
+        },
         {
           "check": "fidelity",
           "severity": "info",
           "field": "numbers",
           "message": "not a figure, dropped on import and noted: not stated in text"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -1603,17 +1893,30 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "medium",
+          "field": "author.role_as_stated",
+          "message": "bio is 23 words; keep name, role, organisation",
+          "text": "Joshua P. Darr is director of Local NExT Lab and an associate professor in the Newhouse School of Public Communications at Syracuse University."
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -1627,22 +1930,33 @@
         "digest": "issues",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.name",
+          "message": "bio names 'Dale Anglin', record 'Dale R. Anglin'"
+        },
         {
           "check": "digest",
           "severity": "low",
           "field": "digest:name",
           "message": "digest 'Dale Anglin', extract 'Dale R. Anglin'",
           "digest_line": 63
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -1658,17 +1972,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -1692,13 +2012,12 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "issues",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
-        "people",
         "style"
       ],
       "issues": [
@@ -1707,6 +2026,12 @@
           "severity": "low",
           "field": "numbers[0]",
           "message": "evidence entry has no figure: 'just over a year'"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -1722,13 +2047,12 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "issues",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
-        "people",
         "style"
       ],
       "issues": [
@@ -1738,6 +2062,12 @@
           "field": "thesis",
           "message": "'24' has no evidence entry in numbers",
           "text": "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide outlets often cover only the capital and serve political or advertising interests rather than residents. Truly local coverage must start with listening to communities about the problems they want solved, and Ladd expects demand for genuinely local news to grow in 2027."
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -1758,13 +2088,12 @@
         "digest": "pass",
         "fidelity": "issues",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
@@ -1773,6 +2102,12 @@
           "severity": "info",
           "field": "numbers",
           "message": "not a figure, dropped on import and noted: for the first time"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": []
@@ -1782,17 +2117,30 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "description of an organisation: 'focused on'",
+          "text": "Nico Gendron is a consultant focused on consumer products and their people."
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -1806,17 +2154,30 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "books or newsletters beyond role: 'writes The'",
+          "text": "writes The Audio Insurgent and is co-founder of Magnificent Noise"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -1828,23 +2189,23 @@
     "mistrust-of-national-outlets-will-grow": {
       "checks": {
         "digest": "pass",
-        "fidelity": "issues",
+        "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
+        "fidelity",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
         {
-          "check": "fidelity",
+          "check": "people",
           "severity": "info",
-          "field": "predictions[2]",
-          "message": "reworded by hand: the extract's wording repeated the headline (cl-6.rights, 12 Dec 2026)"
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -1865,13 +2226,12 @@
         "digest": "issues",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
@@ -1881,6 +2241,12 @@
           "field": "digest:quote",
           "message": "digest quotes \"janky and underwhelming\"; extract quote is \"Instead of chasing scale, smart publishers will prioritize deepening relationships with their communities and audiences.\"; the digest's words are not in the extract",
           "digest_line": 51
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -1906,22 +2272,34 @@
         "digest": "issues",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "several roles listed; pick the one the piece runs under",
+          "text": "leads INMA's Newsroom Innovation Initiative, coaches AI labs for the Blue Engine Collaborative, and supports the Lenfest Institute's AI Fellowship"
+        },
         {
           "check": "digest",
           "severity": "low",
           "field": "digest:quote",
           "message": "digest quotes \"News doesn't have a finance problem, it has a focus problem.\"; extract quote is \"2027 will bring more examples like this and help us build sustainable news businesses.\"; the digest's words are not in the extract",
           "digest_line": 16
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -1937,17 +2315,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "news-orgs-steer-ai-development-away-from-big-techs-capture": {
@@ -1955,13 +2339,12 @@
         "digest": "pass",
         "fidelity": "issues",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
@@ -1970,6 +2353,12 @@
           "severity": "info",
           "field": "numbers",
           "message": "not a figure, dropped on import and noted: 40 (in linked article address)"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -1985,17 +2374,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -2009,21 +2404,40 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "issues",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
-        "people",
         "style"
       ],
       "issues": [
+        {
+          "check": "people",
+          "severity": "medium",
+          "field": "author.role_as_stated",
+          "message": "bio is 25 words; keep name, role, organisation",
+          "text": "Robin Kwong is co-founder of Contemporary Narratives Lab and a fellow at the Shorenstein Center on Media, Politics and Public Policy at Harvard Kennedy School."
+        },
         {
           "check": "numbers",
           "severity": "low",
           "field": "numbers[0]",
           "message": "figure 'roughly 1,600' marked 'author, unsourced (page links The Canadian Encyclopedia on Farm Radio Forum)' yet has a link (https://thecanadianencyclopedia.ca/en/article/farm-radio-forum); decide which"
+        },
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "several roles listed; pick the one the piece runs under",
+          "text": "Robin Kwong is co-founder of Contemporary Narratives Lab and a fellow at the Shorenstein Center on Media, Politics and Public Policy at Harvard Kennedy School."
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -2044,17 +2458,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "claims[5]",
@@ -2068,17 +2488,30 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "description of an organisation: 'a newsroom launching'",
+          "text": "founder of The Bell, a newsroom launching in 2027 to give Miami parents school news they can act on"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -2097,17 +2530,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -2121,17 +2560,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "claims[1]",
@@ -2145,17 +2590,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -2169,17 +2620,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior": {
@@ -2187,17 +2644,30 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "description of an organisation: 'a nonprofit research lab'",
+          "text": "Swapneel Mehta is executive director and co-founder of SimPPL, a nonprofit research lab focused on rebuilding digital trust."
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -2211,13 +2681,12 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "issues",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
-        "people",
         "style"
       ],
       "issues": [
@@ -2227,6 +2696,12 @@
           "field": "claims[3]",
           "message": "year '2012' has no evidence entry",
           "text": "Critics, including a 2012 Chicago Tribune column, have long complained about it."
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -2242,17 +2717,30 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "books or newsletters beyond role: 'author of'",
+          "text": "the author of Wrong Way and Lurking"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -2266,17 +2754,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "our-journalism-should-outlive-us": {
@@ -2284,17 +2778,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -2318,14 +2818,13 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "issues"
       },
       "passed": [
         "digest",
         "fidelity",
-        "numbers",
-        "people"
+        "numbers"
       ],
       "issues": [
         {
@@ -2334,6 +2833,12 @@
           "field": "predictions[0]",
           "message": "superlative 'strongest' (rule says superlatives 'and so on')",
           "text": "A small group of the strongest publishers will reorganise as information companies in 2027."
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -2349,13 +2854,12 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "issues",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
-        "people",
         "style"
       ],
       "issues": [
@@ -2365,6 +2869,12 @@
           "field": "predictions[4]",
           "message": "year '2028' has no evidence entry",
           "text": "Which voices win attention may predict 2028 better than polls."
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": []
@@ -2374,17 +2884,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "claims[0]",
@@ -2398,17 +2914,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "publishers-unbundle-their-newsletters": {
@@ -2416,17 +2938,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -2455,12 +2983,11 @@
         "digest": "issues",
         "fidelity": "pass",
         "numbers": "issues",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "fidelity",
-        "people",
         "style"
       ],
       "issues": [
@@ -2488,6 +3015,12 @@
           "field": "digest:quote",
           "message": "digest quotes \"you can't take AI visibility to the bank and cash it\"; extract quote is \"AI isn’t a threat. It’s simply how people consume information today.\"; the digest's words are not in the extract",
           "digest_line": 9
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": []
@@ -2497,22 +3030,34 @@
         "digest": "issues",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "books or newsletters beyond role: 'writes the newsletter'",
+          "text": "director of AI at Spiegel Group and writes the newsletter THEFUTURE"
+        },
         {
           "check": "digest",
           "severity": "low",
           "field": "digest:name",
           "message": "digest spells 'Ole Reissmann', extract 'Ole Reißmann' (diacritics)",
           "digest_line": 20
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -2528,17 +3073,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -2557,13 +3108,12 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "issues",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
-        "people",
         "style"
       ],
       "issues": [
@@ -2573,6 +3123,19 @@
           "field": "thesis",
           "message": "year '2025' has no evidence entry",
           "text": "Revisiting Sleight's bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech. Media owners who complied early with the administration will not become defenders of journalism, so journalists and independent institutions must band together and refuse to treat the damage as permanent."
+        },
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "description of an organisation: 'a design and media consultancy'",
+          "text": "principal of Stuntbox LLC, a design and media consultancy"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -2588,17 +3151,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business": {
@@ -2606,15 +3175,28 @@
         "digest": "issues",
         "fidelity": "issues",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "books or newsletters beyond role: 'author of'",
+          "text": "former editor-in-chief of HuffPost and The Root and currently author of The Black Snob"
+        },
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "career history: 'former'",
+          "text": "former editor-in-chief of HuffPost and The Root and currently author of The Black Snob"
+        },
         {
           "check": "digest",
           "severity": "low",
@@ -2633,6 +3215,12 @@
           "severity": "info",
           "field": "numbers",
           "message": "not a figure, dropped on import and noted: decline (no figure)"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": []
@@ -2642,13 +3230,12 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "issues",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
-        "people",
         "style"
       ],
       "issues": [
@@ -2657,6 +3244,12 @@
           "severity": "low",
           "field": "numbers[0]",
           "message": "figure 'more than 90' marked 'author, unsourced (nearby link to Nieman Lab report on McClatchy)' yet has a link (https://www.niemanlab.org/2026/11/after-gutting-newsrooms-mcclatchy-plans-to-rebuild-itself-around-ai/); decide which"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -2672,17 +3265,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -2696,17 +3295,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "subscriptions-stop-being-about-access": {
@@ -2714,13 +3319,12 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "issues",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
-        "people",
         "style"
       ],
       "issues": [
@@ -2735,6 +3339,12 @@
           "severity": "medium",
           "field": "numbers[1]",
           "message": "figure 'about 85%' cites 'Audiencers review' with no link from the page; confirm the page names it"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -2760,13 +3370,12 @@
         "digest": "issues",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
@@ -2776,6 +3385,12 @@
           "field": "digest:name",
           "message": "digest 'Melanie Green', extract 'Melanie C. Green'",
           "digest_line": 52
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": []
@@ -2785,17 +3400,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed": {
@@ -2803,17 +3424,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -2837,13 +3464,12 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "issues",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
-        "people",
         "style"
       ],
       "issues": [
@@ -2852,6 +3478,26 @@
           "severity": "medium",
           "field": "numbers[0]",
           "message": "figure '99 out of 100' cites 'unnamed recent peer-reviewed study' with no link from the page; confirm the page names it"
+        },
+        {
+          "check": "people",
+          "severity": "medium",
+          "field": "author.role_as_stated",
+          "message": "bio is 22 words; keep name, role, organisation",
+          "text": "Annie Rudd is an associate professor at the University of Calgary and author of the upcoming Candid: A History of Unposed Photography."
+        },
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "books or newsletters beyond role: 'author of'",
+          "text": "Annie Rudd is an associate professor at the University of Calgary and author of the upcoming Candid: A History of Unposed Photography."
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -2867,13 +3513,12 @@
         "digest": "pass",
         "fidelity": "issues",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
@@ -2882,6 +3527,12 @@
           "severity": "info",
           "field": "numbers",
           "message": "not a figure, dropped on import and noted: no figure"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -2897,17 +3548,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "the-next-j-school-class-already-has-millions-of-followers": {
@@ -2915,13 +3572,12 @@
         "digest": "pass",
         "fidelity": "issues",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
@@ -2930,6 +3586,12 @@
           "severity": "info",
           "field": "numbers",
           "message": "not a figure, dropped on import and noted: no figure given"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -2945,17 +3607,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "entities[1].said",
@@ -2969,16 +3637,29 @@
         "digest": "issues",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
+        {
+          "check": "people",
+          "severity": "medium",
+          "field": "author.role_as_stated",
+          "message": "bio is 23 words; keep name, role, organisation",
+          "text": "Charlie Beckett is the director of JournalismAI at the London School of Economics and the author of Reimagining Journalism in the AI Era."
+        },
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "books or newsletters beyond role: 'author of'",
+          "text": "Charlie Beckett is the director of JournalismAI at the London School of Economics and the author of Reimagining Journalism in the AI Era."
+        },
         {
           "check": "digest",
           "severity": "low",
@@ -2992,6 +3673,12 @@
           "field": "digest:quote",
           "message": "digest quotes \"revenue-raising\"; extract quote is \"The real battle is not to keep the AI tech out of newsrooms.\"; the digest's words are not in the extract",
           "digest_line": 25
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -3022,17 +3709,30 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "medium",
+          "field": "author.role_as_stated",
+          "message": "bio is 25 words; keep name, role, organisation",
+          "text": "Gina Chua is executive director of the Tow-Knight Center for Journalism Futures at the Newmark J-School at CUNY and executive editor at large at Semafor."
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "the-year-of-public-medias-revival": {
@@ -3040,17 +3740,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -3064,13 +3770,12 @@
         "digest": "issues",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
@@ -3080,6 +3785,12 @@
           "field": "digest:source",
           "message": "digest ties '400' to Indiegraf ('Indiegraf 400+ orgs, $5M PRI'); extract source: 'over 400' <- author, unsourced",
           "digest_line": 62
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": []
@@ -3089,21 +3800,40 @@
         "digest": "pass",
         "fidelity": "issues",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
+        {
+          "check": "people",
+          "severity": "medium",
+          "field": "author.role_as_stated",
+          "message": "bio is 24 words; keep name, role, organisation",
+          "text": "associate professor of journalism at Seton Hall University and author of The People's Paper: The Rise and Fall of the New York Daily News"
+        },
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "books or newsletters beyond role: 'author of'",
+          "text": "associate professor of journalism at Seton Hall University and author of The People's Paper: The Rise and Fall of the New York Daily News"
+        },
         {
           "check": "fidelity",
           "severity": "info",
           "field": "numbers",
           "message": "not a figure, dropped on import and noted: no figure"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": []
@@ -3113,17 +3843,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "transparency-goes-mainstream": {
@@ -3131,17 +3867,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -3155,17 +3897,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -3184,17 +3932,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": []
     },
     "we-move-past-the-attention-economy": {
@@ -3202,13 +3956,12 @@
         "digest": "pass",
         "fidelity": "issues",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
@@ -3217,6 +3970,12 @@
           "severity": "info",
           "field": "numbers",
           "message": "not a figure, dropped on import and noted: no figure given"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -3237,17 +3996,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -3266,17 +4031,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "thesis",
@@ -3290,13 +4061,12 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "issues",
-        "people": "pass",
+        "people": "issues",
         "style": "issues"
       },
       "passed": [
         "digest",
-        "fidelity",
-        "people"
+        "fidelity"
       ],
       "issues": [
         {
@@ -3342,6 +4112,12 @@
           "field": "numbers[5].measures",
           "message": "banned word 'largest'",
           "text": "editors and reporters at Oaklandside, the largest newsroom in the 45th-largest US city"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": [
@@ -3362,13 +4138,12 @@
         "digest": "pass",
         "fidelity": "issues",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "numbers",
-        "people",
         "style"
       ],
       "issues": [
@@ -3377,6 +4152,12 @@
           "severity": "info",
           "field": "numbers",
           "message": "not a figure, dropped on import and noted: record number"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": []
@@ -3386,14 +4167,13 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "issues"
       },
       "passed": [
         "digest",
         "fidelity",
-        "numbers",
-        "people"
+        "numbers"
       ],
       "issues": [
         {
@@ -3402,6 +4182,19 @@
           "field": "numbers[1].measures",
           "message": "banned word 'mostly'",
           "text": "recent Latino immigrants who mostly get news in Spanish"
+        },
+        {
+          "check": "people",
+          "severity": "low",
+          "field": "author.role_as_stated",
+          "message": "description of an organisation: 'an audience strategy consultancy'",
+          "text": "founder and principal of Agencia Media, an audience strategy consultancy"
+        },
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
         }
       ],
       "style_rewrites": []
@@ -3411,17 +4204,23 @@
         "digest": "pass",
         "fidelity": "pass",
         "numbers": "pass",
-        "people": "pass",
+        "people": "issues",
         "style": "pass"
       },
       "passed": [
         "digest",
         "fidelity",
         "numbers",
-        "people",
         "style"
       ],
-      "issues": [],
+      "issues": [
+        {
+          "check": "people",
+          "severity": "info",
+          "field": "author.role",
+          "message": "role and organisation are null; split from role_as_stated when checked on the page"
+        }
+      ],
       "style_rewrites": [
         {
           "field": "claims[3]",

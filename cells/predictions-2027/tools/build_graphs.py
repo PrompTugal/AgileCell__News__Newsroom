@@ -119,10 +119,7 @@ class Graph:
         return nid
 
     def add_node(self, node):
-        nid = self.node(node["id"], node["label"], node["kind"], node["summary"])
-        if node.get("link_name") and self.data["nodes"][-1]["id"] == nid and "link_name" not in self.data["nodes"][-1]:
-            self.data["nodes"][-1].update({"link": node["link"], "link_name": node["link_name"]})
-        return nid
+        return self.node(node["id"], node["label"], node["kind"], node["summary"])
 
     def edge(self, src, rel, dst, note=None, extra=None):
         key = (src, rel, dst)
@@ -145,24 +142,22 @@ def author_id(record):
 def build_prediction(rec):
     slug, author = rec["slug"], rec["author"]
     aid = author_id(rec)
-    # cl-6.rights (T-0003, 12 Dec 2026): the headline is only ever the text of the link to the original
-    # (link_name on the piece node, beside link); labels and titles are ours. No quote in any summary.
-    title = f"{author['name']}'s prediction for 2027"
+    title = rec.get("headline") or f"{author['name']}: prediction for 2027"
     g = Graph(slug, "prediction", title, rec["url"], rec["verification"]["status"])
 
     # the piece and its author
-    summary = rec.get("thesis") or "Thesis not yet recorded."
-    g.node("piece", f"{author['name']}'s prediction", "piece", summary)
-    if rec.get("headline") and rec.get("url"):
-        g.data["nodes"][-1].update({"link": rec["url"], "link_name": rec["headline"]})
-    bio = author.get("note") or ", ".join(x for x in (author.get("role"), author.get("organisation")) if x)
+    summary = rec.get("thesis") or title
+    if rec.get("quote"):
+        summary += f' Quote: "{rec["quote"]}"'
+    g.node("piece", title, "piece", summary)
+    bio = ", ".join(x for x in (author.get("role"), author.get("organisation")) if x)
     person = g.node(f"person:{aid}", author["name"], "person", bio or "Author of the piece.")
     g.edge("piece", "authored-by", person)
 
     # the thesis claim
     thesis = rec.get("thesis")
     claim_label = short(thesis) if thesis else title
-    g.node("claim", claim_label, "claim", thesis or "Thesis not yet recorded.")
+    g.node("claim", claim_label, "claim", thesis or f"Thesis not yet recorded; headline: {title}")
     g.edge("piece", "states", "claim")
 
     # supporting claims

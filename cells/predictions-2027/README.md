@@ -27,11 +27,9 @@ Media (the 103 infographics, the video and its frames, the PrompTugal images) li
 
 ## Rules
 
-Nieman Lab's text is theirs: paraphrase, no quotes (since 12 Dec 2026), always a link.
+Nieman Lab's text is theirs: paraphrase, one or two quotes of 20 words or fewer per piece, always a link.
 Every number carries its source. The fact-check in `factcheck/` is the cell's own assessment against the
 lead's extracts, not an independent review; the disagreements and their types are the analyst's call. The cell contacts nobody and posts nothing. No secrets, no write keys.
 Standing rule (cl-6.rights, T-0003, 12 Dec 2026): no browser-user-agent retry after a 403; read robots.txt before any fetch.
-Since 12 Dec 2026 (cl-6.rights' conditions) the records and the vault keep no quotes, no copied bios (our own one-line
-`author.note` instead, from `corpus/author-notes.json`) and no copy of the lead's digest; a headline appears only as the
-text of a link to its original.
+On 12 Dec 2026 Dinis decided to keep the quotes (short, linked, attributed); the prepared quote-removal build was dropped.
 Status is in `now.md`.

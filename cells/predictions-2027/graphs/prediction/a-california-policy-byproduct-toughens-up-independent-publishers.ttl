@@ -29,11 +29,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim> .
 
 <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#piece> a pred:Piece ;
-    rdfs:label "Chris Krewson's prediction"@en ;
+    rdfs:label "A California policy byproduct toughens up independent publishers"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/chris-krewson> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "A California policy byproduct toughens up independent publishers"@en ;
     pred:states <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim>,
         <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim-1>,
         <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim-2>,
@@ -42,13 +41,13 @@
         <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#prediction-1>,
         <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#recommendation-2> ;
-    pred:summary "Krewson argues that California's new journalist tax credit, which requires recipients to carry media liability insurance, will have a welcome side effect: pushing independent publishers to insure themselves against lawsuits that could otherwise destroy them. Krewson welcomes the financial boost but is more excited about the reduction in legal risk, and notes insurance may also unlock local news financing."@en ;
+    pred:summary "Krewson argues that California's new journalist tax credit, which requires recipients to carry media liability insurance, will have a welcome side effect: pushing independent publishers to insure themselves against lawsuits that could otherwise destroy them. Krewson welcomes the financial boost but is more excited about the reduction in legal risk, and notes insurance may also unlock local news financing. Quote: \"Yes, the tax credits will be a welcome bolstering of bottom lines.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/> .
 
 <https://promptugal.news/id/pred/person/chris-krewson> a pred:Person ;
     rdfs:label "Chris Krewson"@en ;
     pred:kind "person" ;
-    pred:summary "Leads LION Publishers as its executive director."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/#claim-1> a pred:Claim ;
     rdfs:label "Many independent publishers lack media liability insurance and could be wiped out by a…"@en ;

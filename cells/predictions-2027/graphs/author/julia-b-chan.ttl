@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/#evidence-1> a pred:Evidence ;
     rdfs:label "more than 90"@en ;
@@ -78,10 +77,9 @@
     pred:summary "Launching a Substack video podcast sourced from its local stations."@en .
 
 <https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/#piece> a pred:Piece ;
-    rdfs:label "Julia B. Chan's prediction"@en ;
+    rdfs:label "Something wild needs to happen"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/julia-b-chan> ;
     pred:kind "piece" ;
-    pred:linkName "Something wild needs to happen"@en ;
     pred:states <https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/#claim>,
         <https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/#claim-1>,
         <https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/#claim-2>,
@@ -93,9 +91,8 @@
         <https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/#recommendation-3> ;
-    pred:summary "Chan argues that journalism's slow, tradition-bound habits mean new ideas go unfunded while AI races ahead, so newsrooms default to cost cutting rather than learning what audiences need. Chan calls on wealthy tech figures to pool multiyear, risk-tolerant funding for audience-led experiments, pointing to outlets that grew by serving community needs."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/> .
+    pred:summary "Chan argues that journalism's slow, tradition-bound habits mean new ideas go unfunded while AI races ahead, so newsrooms default to cost cutting rather than learning what audiences need. Chan calls on wealthy tech figures to pool multiyear, risk-tolerant funding for audience-led experiments, pointing to outlets that grew by serving community needs. Quote: \"Journalism has never had that kind of risk capital (or tolerance).\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#piece> .
 
 <https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Wealthy tech figures should pool money into multiyear funding for experiments grounded in…"@en ;
@@ -118,16 +115,14 @@
 <https://promptugal.news/id/pred/person/julia-b-chan> a pred:Person ;
     rdfs:label "Julia B. Chan"@en ;
     pred:kind "person" ;
-    pred:summary "Edits The 19th."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/maritza-l-felix> .
 
 <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#piece> a pred:Piece ;
-    rdfs:label "Maritza L. Félix's prediction"@en ;
+    rdfs:label "Let journalism play. We’re allowed to enjoy this."@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/maritza-l-felix> ;
     pred:kind "piece" ;
-    pred:linkName "Let journalism play. We’re allowed to enjoy this."@en ;
-    pred:summary "After years of survival mode driven by attacks on immigrants, Félix argues journalism should rediscover play: prototyping, failing quickly and enjoying storytelling. Play needs explicit time, budget and permission from leaders, and should extend to collaboration, curiosity and rest rather than being measured only by output."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/> .
+    pred:summary "After years of survival mode driven by attacks on immigrants, Félix argues journalism should rediscover play: prototyping, failing quickly and enjoying storytelling. Play needs explicit time, budget and permission from leaders, and should extend to collaboration, curiosity and rest rather than being measured only by output. Quote: \"Play can make failing hurt a little less.\""@en .
 
 <https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/#org-mcclatchy> a pred:Organisation ;
     rdfs:label "McClatchy"@en ;
@@ -142,7 +137,7 @@
 <https://promptugal.news/id/pred/person/maritza-l-felix> a pred:Person ;
     rdfs:label "Maritza L. Félix"@en ;
     pred:kind "person" ;
-    pred:summary "Founded and runs Conecta Arizona, a Spanish-language news service."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/something-wild-needs-to-happen/#claim> a pred:Claim ;
     rdfs:label "Chan argues that journalism's slow, tradition-bound habits mean new ideas go unfunded…"@en ;

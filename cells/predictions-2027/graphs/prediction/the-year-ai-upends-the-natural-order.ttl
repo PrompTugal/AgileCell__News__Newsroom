@@ -3,11 +3,10 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#piece> a pred:Piece ;
-    rdfs:label "Gina Chua's prediction"@en ;
+    rdfs:label "The year AI upends the natural order"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/gina-chua> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "The year AI upends the natural order"@en ;
     pred:states <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim>,
         <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-1>,
         <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-2>,
@@ -20,13 +19,13 @@
         <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#prediction-3>,
         <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#recommendation-2> ;
-    pred:summary "Chua argues that while attention has focused on the rapid release cycle of AI capabilities, AI has already been quietly overturning established structures, and 2027 is when this becomes visible. Cheap AI changes who gets hacked, moves misinformation upstream into AI systems, makes preliminary investigation of anyone nearly free and shifts audiences from attention to intent. Transformative uses will arrive far faster than with past technologies, so newsrooms need broader imagination."@en ;
+    pred:summary "Chua argues that while attention has focused on the rapid release cycle of AI capabilities, AI has already been quietly overturning established structures, and 2027 is when this becomes visible. Cheap AI changes who gets hacked, moves misinformation upstream into AI systems, makes preliminary investigation of anyone nearly free and shifts audiences from attention to intent. Transformative uses will arrive far faster than with past technologies, so newsrooms need broader imagination. Quote: \"2027 will be the year when the rules change.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/> .
 
 <https://promptugal.news/id/pred/person/gina-chua> a pred:Person ;
     rdfs:label "Gina Chua"@en ;
     pred:kind "person" ;
-    pred:summary "Leads the Tow-Knight Center at CUNY; editor at large at Semafor."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/#claim-1> a pred:Claim ;
     rdfs:label "Cheap AI-driven hacking makes previously low-value targets worth attacking, as with…"@en ;

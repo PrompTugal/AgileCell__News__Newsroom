@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#evidence-1> a pred:Evidence ;
     rdfs:label "2024"@en ;
@@ -66,11 +65,10 @@
     pred:summary "Author's organisation; its Deepfakes Analysis Unit tracks scams and targeted campaigns"@en .
 
 <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#piece> a pred:Piece ;
-    rdfs:label "Pamposh Raina's prediction"@en ;
+    rdfs:label "Small newsrooms will redefine what AI literacy means for them"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/pamposh-raina> ;
     pred:extends <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#piece> ;
     pred:kind "piece" ;
-    pred:linkName "Small newsrooms will redefine what AI literacy means for them"@en ;
     pred:states <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim>,
         <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim-1>,
         <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim-2>,
@@ -86,8 +84,7 @@
         <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#recommendation-5>,
         <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#recommendation-6> ;
-    pred:summary "Raina argues that cheap, realistic synthetic media makes AI literacy essential, and small newsrooms and fact-checkers without verification teams must define it for themselves. Detection tools are often short-lived and trained on Global North data, so newsrooms should test multiple tools, collaborate with researchers, and help close gaps in underserved languages."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/> .
+    pred:summary "Raina argues that cheap, realistic synthetic media makes AI literacy essential, and small newsrooms and fact-checkers without verification teams must define it for themselves. Detection tools are often short-lived and trained on Global North data, so newsrooms should test multiple tools, collaborate with researchers, and help close gaps in underserved languages. Quote: \"This becomes particularly challenging in a breaking news scenario.\""@en .
 
 <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Test detection tools continually and learn to interpret their outputs"@en ;
@@ -129,15 +126,13 @@
     rdfs:label "Pamposh Raina"@en ;
     pred:extends <https://promptugal.news/id/pred/person/sam-mintz> ;
     pred:kind "person" ;
-    pred:summary "Leads a deepfake analysis unit at the Trusted Information Alliance."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#piece> a pred:Piece ;
-    rdfs:label "Sam Mintz's prediction"@en ;
+    rdfs:label "AI detectors become must-have software for anyone working in journalism"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/sam-mintz> ;
     pred:kind "piece" ;
-    pred:linkName "AI detectors become must-have software for anyone working in journalism"@en ;
-    pred:summary "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. Mintz acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/> .
+    pred:summary "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. Mintz acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions. Quote: \"Pangram is controversial, and far from perfect.\""@en .
 
 <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#org-cnn> a pred:Organisation ;
     rdfs:label "CNN"@en ;
@@ -172,7 +167,7 @@
 <https://promptugal.news/id/pred/person/sam-mintz> a pred:Person ;
     rdfs:label "Sam Mintz"@en ;
     pred:kind "person" ;
-    pred:summary "Founded and edits the local site Brookline.News."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim> a pred:Claim ;
     rdfs:label "Raina argues that cheap, realistic synthetic media makes AI literacy essential, and small…"@en ;

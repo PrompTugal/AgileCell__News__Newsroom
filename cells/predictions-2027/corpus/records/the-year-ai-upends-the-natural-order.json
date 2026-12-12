@@ -6,7 +6,7 @@
     "id": "gina-chua",
     "role": null,
     "organisation": null,
-    "note": "Leads the Tow-Knight Center at CUNY; editor at large at Semafor."
+    "role_as_stated": "Gina Chua is executive director of the Tow-Knight Center for Journalism Futures at the Newmark J-School at CUNY and executive editor at large at Semafor."
   },
   "headline": "The year AI upends the natural order",
   "thesis": "Chua argues that while attention has focused on the rapid release cycle of AI capabilities, AI has already been quietly overturning established structures, and 2027 is when this becomes visible. Cheap AI changes who gets hacked, moves misinformation upstream into AI systems, makes preliminary investigation of anyone nearly free and shifts audiences from attention to intent. Transformative uses will arrive far faster than with past technologies, so newsrooms need broader imagination.",
@@ -46,8 +46,8 @@
       "said": "Sources for the hacking examples."
     }
   ],
-  "quote": null,
-  "quote_status": null,
+  "quote": "2027 will be the year when the rules change.",
+  "quote_status": "as-extracted",
   "recommendations": [
     "Explore new uses of AI rather than only optimising current workflows (implied).",
     "Imagine what the landscape could become, not what newsrooms would prefer (implied)."
@@ -82,6 +82,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-year-ai-upends-the-natural-order.json",
-    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

@@ -9,11 +9,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim> .
 
 <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#piece> a pred:Piece ;
-    rdfs:label "Mallory Johns's prediction"@en ;
+    rdfs:label "Young reporters will find their sources outside the journalism bubble"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/mallory-johns> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "Young reporters will find their sources outside the journalism bubble"@en ;
     pred:states <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim>,
         <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim-1>,
         <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim-2>,
@@ -26,13 +25,13 @@
         <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#recommendation-3> ;
-    pred:summary "As AI absorbs entry-level tasks and newsrooms cut internships, travel and conferences, the apprenticeship path for young reporters is collapsing. Johns predicts early-career journalists will instead learn sourcing at issue-specific gatherings, community meetings and legislatures, and argues funders and outlets should deliberately pay for this, since trusted human source networks cannot be automated."@en ;
+    pred:summary "As AI absorbs entry-level tasks and newsrooms cut internships, travel and conferences, the apprenticeship path for young reporters is collapsing. Johns predicts early-career journalists will instead learn sourcing at issue-specific gatherings, community meetings and legislatures, and argues funders and outlets should deliberately pay for this, since trusted human source networks cannot be automated. Quote: \"The real-life sourcing network is the part of our jobs that can't be automated.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/> .
 
 <https://promptugal.news/id/pred/person/mallory-johns> a pred:Person ;
     rdfs:label "Mallory Johns"@en ;
     pred:kind "person" ;
-    pred:summary "Leads Rewire News Group as president."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#claim-1> a pred:Claim ;
     rdfs:label "AI is absorbing the apprenticeship-style tasks young journalists once learned on"@en ;

@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#evidence-1> a pred:Evidence ;
@@ -23,13 +22,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> .
 
 <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> a pred:Piece ;
-    rdfs:label "Pete Pachal's prediction"@en ;
+    rdfs:label "Publishers will start seeing bots as customers"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/pete-pachal> ;
     pred:complementary <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> ;
     pred:kind "piece" ;
-    pred:linkName "Publishers will start seeing bots as customers"@en ;
-    pred:summary "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/> .
+    pred:summary "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms. Quote: \"AI isn’t a threat. It’s simply how people consume information today.\""@en .
 
 <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim-1> a pred:Claim ;
     rdfs:label "Publishers gave away control of distribution and content, relying on ads, SEO and social…"@en ;
@@ -119,7 +116,7 @@
     rdfs:label "Pete Pachal"@en ;
     pred:complementary <https://promptugal.news/id/pred/person/danielle-c-belton> ;
     pred:kind "person" ;
-    pred:summary "Founded The Media Copilot."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#prediction-1> a pred:Prediction ;
     rdfs:label "The tide could turn towards news outlets regaining control over distribution if…"@en ;
@@ -127,24 +124,21 @@
     pred:summary "The tide could turn towards news outlets regaining control over distribution if publishers act collectively."@en .
 
 <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> a pred:Piece ;
-    rdfs:label "Simon Allison's prediction"@en ;
+    rdfs:label "We can't keep trying to reach audiences where they are"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/simon-allison> ;
     pred:kind "piece" ;
-    pred:linkName "We can't keep trying to reach audiences where they are"@en ;
-    pred:summary "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/> .
+    pred:summary "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come. Quote: \"And if we build it, the audience will come.\""@en .
 
 <https://promptugal.news/id/pred/person/simon-allison> a pred:Person ;
     rdfs:label "Simon Allison"@en ;
     pred:kind "person" ;
-    pred:summary "Edits Coda Story; co-founded The Continent."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> a pred:Piece ;
-    rdfs:label "Danielle C. Belton's prediction"@en ;
+    rdfs:label "Social media is in the media business, so why isn't the media in the social media business?"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/danielle-c-belton> ;
     pred:extends <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     pred:kind "piece" ;
-    pred:linkName "Social media is in the media business, so why isn't the media in the social media business?"@en ;
     pred:states <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim>,
         <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim-1>,
         <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim-2>,
@@ -156,14 +150,13 @@
         <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#recommendation-4> ;
-    pred:summary "News organisations surrendered distribution to platforms that later turned against them, while AI search answers now drain traffic. Belton argues publishers should stop waiting for platforms or government and jointly build a link-friendly, news-centred social network run by an independent nonprofit, giving the industry back control over how audiences find its work."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/> .
+    pred:summary "News organisations surrendered distribution to platforms that later turned against them, while AI search answers now drain traffic. Belton argues publishers should stop waiting for platforms or government and jointly build a link-friendly, news-centred social network run by an independent nonprofit, giving the industry back control over how audiences find its work. Quote: \"No one is coming to save us.\""@en .
 
 <https://promptugal.news/id/pred/person/danielle-c-belton> a pred:Person ;
     rdfs:label "Danielle C. Belton"@en ;
     pred:extends <https://promptugal.news/id/pred/person/simon-allison> ;
     pred:kind "person" ;
-    pred:summary "Former editor of HuffPost and The Root; writes a newsletter."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> a pred:Claim ;
     rdfs:label "News organisations surrendered distribution to platforms that later turned against them…"@en ;

@@ -1,17 +1,14 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/#piece> a pred:Piece ;
-    rdfs:label "Phoebe Connelly's prediction"@en ;
+    rdfs:label "AI will make the best journalists even more essential"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/phoebe-connelly> ;
     pred:kind "piece" ;
-    pred:linkName "AI will make the best journalists even more essential"@en ;
-    pred:summary "Drawing on Connelly's dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public."@en ;
-    pred:tension <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential/> .
+    pred:summary "Drawing on Connelly's dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public. Quote: \"LLMs are a means to an end.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> .
 
 <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#claim-1> a pred:Claim ;
     rdfs:label "Feeds are filling with synthetic posts designed to provoke outrage"@en ;
@@ -83,69 +80,61 @@
     pred:summary "Differentiate authentic journalism from synthetic competitors."@en .
 
 <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> a pred:Piece ;
-    rdfs:label "Joy Mayer's prediction"@en ;
+    rdfs:label "Creator journalism will become just journalism"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/joy-mayer> ;
     pred:complementary <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
     pred:kind "piece" ;
-    pred:linkName "Creator journalism will become just journalism"@en ;
-    pred:summary "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. Mayer hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/> .
+    pred:summary "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. Mayer hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks. Quote: \"Let's stop pretending creators are a different species of communicators.\""@en .
 
 <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> a pred:Piece ;
-    rdfs:label "M. Scott Havens's prediction"@en ;
+    rdfs:label "Subscriptions in a world of agents"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/m-scott-havens> ;
     pred:complementary <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
     pred:kind "piece" ;
-    pred:linkName "Subscriptions in a world of agents"@en ;
-    pred:summary "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/> .
+    pred:summary "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""@en .
 
 <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#piece> a pred:Piece ;
-    rdfs:label "Ethan Toven-Lindsey's prediction"@en ;
+    rdfs:label "The news industry will stop worrying and learn to love AI slop"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ethan-toven-lindsey> ;
     pred:kind "piece" ;
-    pred:linkName "The news industry will stop worrying and learn to love AI slop"@en ;
-    pred:summary "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's feed, Toven-Lindsey argues publishers should stop fighting entertainment for attention in social feeds. As feeds fill with low-quality AI content, real journalism will stand out by contrast, and audiences will enjoy both while knowing which is which."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/> .
+    pred:summary "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's feed, Toven-Lindsey argues publishers should stop fighting entertainment for attention in social feeds. As feeds fill with low-quality AI content, real journalism will stand out by contrast, and audiences will enjoy both while knowing which is which. Quote: \"I didn't hate them.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> .
 
 <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> a pred:Piece ;
-    rdfs:label "Daniel Trielli's prediction"@en ;
+    rdfs:label "We'll adapt to an audience that is unlearning how to read"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/daniel-trielli> ;
     pred:kind "piece" ;
-    pred:linkName "We'll adapt to an audience that is unlearning how to read"@en ;
-    pred:summary "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but Trielli cautions against simply satisfying readers, since journalism should provoke and help people ask better questions."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/> .
+    pred:summary "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but Trielli cautions against simply satisfying readers, since journalism should provoke and help people ask better questions. Quote: \"Rather than provide simple answers, we might prefer to help our readers ask better questions.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> .
 
 <https://promptugal.news/id/pred/person/daniel-trielli> a pred:Person ;
     rdfs:label "Daniel Trielli"@en ;
     pred:kind "person" ;
-    pred:summary "Teaches media and democracy at the University of Maryland."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/benjamin-toff> .
 
 <https://promptugal.news/id/pred/person/ethan-toven-lindsey> a pred:Person ;
     rdfs:label "Ethan Toven-Lindsey"@en ;
     pred:kind "person" ;
-    pred:summary "Edits KQED."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/benjamin-toff> .
 
 <https://promptugal.news/id/pred/person/joy-mayer> a pred:Person ;
     rdfs:label "Joy Mayer"@en ;
     pred:complementary <https://promptugal.news/id/pred/person/benjamin-toff> ;
     pred:kind "person" ;
-    pred:summary "Leads Trusting News as executive director."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://promptugal.news/id/pred/person/m-scott-havens> a pred:Person ;
     rdfs:label "M. Scott Havens"@en ;
     pred:complementary <https://promptugal.news/id/pred/person/benjamin-toff> ;
     pred:kind "person" ;
-    pred:summary "Leads growth and consumer business at Dow Jones."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://promptugal.news/id/pred/person/phoebe-connelly> a pred:Person ;
     rdfs:label "Phoebe Connelly"@en ;
     pred:kind "person" ;
-    pred:summary "Leads AI strategy for newsroom products at Bloomberg."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:tension <https://promptugal.news/id/pred/person/benjamin-toff> .
 
 <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#prediction-1> a pred:Prediction ;
@@ -169,17 +158,15 @@
     pred:summary "Audience attention to news will keep falling."@en .
 
 <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> a pred:Piece ;
-    rdfs:label "Simon Allison's prediction"@en ;
+    rdfs:label "We can't keep trying to reach audiences where they are"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/simon-allison> ;
     pred:kind "piece" ;
-    pred:linkName "We can't keep trying to reach audiences where they are"@en ;
-    pred:summary "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/> .
+    pred:summary "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come. Quote: \"And if we build it, the audience will come.\""@en .
 
 <https://promptugal.news/id/pred/person/simon-allison> a pred:Person ;
     rdfs:label "Simon Allison"@en ;
     pred:kind "person" ;
-    pred:summary "Edits Coda Story; co-founded The Continent."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#claim> a pred:Claim ;
     rdfs:label "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some…"@en ;
@@ -194,10 +181,9 @@
         <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#prediction-4> .
 
 <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> a pred:Piece ;
-    rdfs:label "Benjamin Toff's prediction"@en ;
+    rdfs:label "Artisanal, organic, all-natural news"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/benjamin-toff> ;
     pred:kind "piece" ;
-    pred:linkName "Artisanal, organic, all-natural news"@en ;
     pred:states <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#claim>,
         <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#claim-1>,
         <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#claim-2>,
@@ -212,14 +198,13 @@
         <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#recommendation-4> ;
-    pred:summary "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. Toff acknowledges this is expensive and unproven as a business."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/> .
+    pred:summary "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. Toff acknowledges this is expensive and unproven as a business. Quote: \"It is not enough to merely meet audiences where they are.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> .
 
 <https://promptugal.news/id/pred/person/benjamin-toff> a pred:Person ;
     rdfs:label "Benjamin Toff"@en ;
     pred:kind "person" ;
-    pred:summary "Academic at the University of Minnesota; runs its journalism centre."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/simon-allison> .
 
 [] a rdf:Statement ;

@@ -15,11 +15,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim> .
 
 <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#piece> a pred:Piece ;
-    rdfs:label "Erik Langner's prediction"@en ;
+    rdfs:label "Local public media organizations come together"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/erik-langner> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "Local public media organizations come together"@en ;
     pred:states <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim>,
         <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-1>,
         <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-2>,
@@ -28,13 +27,13 @@
         <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#prediction-1>,
         <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#prediction-2>,
         <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#recommendation-1> ;
-    pred:summary "Langner says US public media faces a choice between fragmentation and collaboration after federal funding was rescinded and the Corporation for Public Broadcasting closed. Langner is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which Langner believes will make the system more resilient."@en ;
+    pred:summary "Langner says US public media faces a choice between fragmentation and collaboration after federal funding was rescinded and the Corporation for Public Broadcasting closed. Langner is optimistic because station leaders are pursuing mergers, shared services and partnerships, including with digital nonprofits and community media, which Langner believes will make the system more resilient. Quote: \"Based on what I’ve seen over the last year, I’m feeling optimistic.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/> .
 
 <https://promptugal.news/id/pred/person/erik-langner> a pred:Person ;
     rdfs:label "Erik Langner"@en ;
     pred:kind "person" ;
-    pred:summary "Leads the Public Media Bridge Fund."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/local-public-media-organizations-come-together/#claim-1> a pred:Claim ;
     rdfs:label "Public media is at a fork between stations protecting their own interests and system-wide…"@en ;

@@ -3,11 +3,10 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#piece> a pred:Piece ;
-    rdfs:label "Celeste Headlee's prediction"@en ;
+    rdfs:label "Mistrust of national outlets will grow"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/celeste-headlee> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "Mistrust of national outlets will grow"@en ;
     pred:states <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim>,
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim-1>,
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim-2>,
@@ -20,13 +19,13 @@
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-4>,
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-5>,
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#recommendation-1> ;
-    pred:summary "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. Headlee predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive."@en ;
+    pred:summary "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. Headlee predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive. Quote: \"Older people may continue to watch CNN, but Gen Z will not.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/> .
 
 <https://promptugal.news/id/pred/person/celeste-headlee> a pred:Person ;
     rdfs:label "Celeste Headlee"@en ;
     pred:kind "person" ;
-    pred:summary "Teaches journalism at Morgan State University."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim-1> a pred:Claim ;
     rdfs:label "Colleagues were indifferent to a nationwide FAA ground stop, showing a raised threshold…"@en ;
@@ -105,9 +104,9 @@
     pred:summary "The gap between local and national outlets will widen sharply."@en .
 
 <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-3> a pred:Prediction ;
-    rdfs:label "Distrust of national news outlets will rise"@en ;
+    rdfs:label "Mistrust of national outlets will grow"@en ;
     pred:kind "prediction" ;
-    pred:summary "Distrust of national news outlets will rise."@en .
+    pred:summary "Mistrust of national outlets will grow."@en .
 
 <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-4> a pred:Prediction ;
     rdfs:label "Gen Z will largely skip national outlets such as CNN"@en ;

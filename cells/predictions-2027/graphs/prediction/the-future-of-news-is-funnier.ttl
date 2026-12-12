@@ -15,11 +15,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim> .
 
 <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#piece> a pred:Piece ;
-    rdfs:label "TyLisa C. Johnson's prediction"@en ;
+    rdfs:label "The future of news is funnier"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/tylisa-c-johnson> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "The future of news is funnier"@en ;
     pred:states <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim>,
         <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim-1>,
         <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim-2>,
@@ -31,13 +30,13 @@
         <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#recommendation-3> ;
-    pred:summary "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must rethink delivery, and predicts that in 2027 more will use humour deliberately to build readership and loyalty. Drawing on satire's long history and Poynter's own meme experience, Johnson says humour attracts people who would scroll past news and can speak truth to power."@en ;
+    pred:summary "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must rethink delivery, and predicts that in 2027 more will use humour deliberately to build readership and loyalty. Drawing on satire's long history and Poynter's own meme experience, Johnson says humour attracts people who would scroll past news and can speak truth to power. Quote: \"Humor offers audiences and journalists catharsis, and also connection.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/> .
 
 <https://promptugal.news/id/pred/person/tylisa-c-johnson> a pred:Person ;
     rdfs:label "TyLisa C. Johnson"@en ;
     pred:kind "person" ;
-    pred:summary "Produces audience engagement work at the Poynter Institute."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#claim-1> a pred:Claim ;
     rdfs:label "AI-driven search and reduced social reach force newsrooms to rethink how stories are…"@en ;

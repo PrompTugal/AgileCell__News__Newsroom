@@ -6,7 +6,7 @@
     "id": "ole-reimann",
     "role": null,
     "organisation": null,
-    "note": "Leads AI work at Spiegel Group; writes a newsletter."
+    "role_as_stated": "director of AI at Spiegel Group and writes the newsletter THEFUTURE"
   },
   "headline": "Reality bites",
   "thesis": "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly.",
@@ -29,8 +29,8 @@
       "said": "author's newsletter"
     }
   ],
-  "quote": null,
-  "quote_status": null,
+  "quote": "AI has become pretty good at some of the things journalists do.",
+  "quote_status": "as-extracted",
   "recommendations": [
     "Test the latest models on real journalistic tasks rather than relying on old assumptions.",
     "Find a way into the AI layer where user interactions now happen.",
@@ -64,6 +64,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/reality-bites.json",
-    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

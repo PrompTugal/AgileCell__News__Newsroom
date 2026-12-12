@@ -6,7 +6,7 @@
     "id": "gretel-kahn",
     "role": null,
     "organisation": null,
-    "note": "Journalist at the Reuters Institute for the Study of Journalism."
+    "role_as_stated": "Gretel Kahn is a journalist at the Reuters Institute for the Study of Journalism."
   },
   "headline": "Journalists will have to prove they're human",
   "thesis": "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story.",
@@ -30,8 +30,8 @@
       "said": "Author's employer."
     }
   ],
-  "quote": null,
-  "quote_status": null,
+  "quote": "Audiences will want to know that there is an actual person behind the words.",
+  "quote_status": "as-extracted",
   "recommendations": [
     "Encourage journalists to show their individual voices and personalities.",
     "Consider technical ways to verify that authors are who they claim and are human.",
@@ -66,6 +66,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/journalists-will-have-to-prove-theyre-human.json",
-    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

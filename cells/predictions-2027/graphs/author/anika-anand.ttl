@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#evidence-1> a pred:Evidence ;
     rdfs:label "17% (down from 73% in 1958)"@en ;
@@ -97,34 +96,30 @@
     pred:summary "Aim to rebuild civic life rather than simply preserve local news."@en .
 
 <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#piece> a pred:Piece ;
-    rdfs:label "Nina Ignaczak's prediction"@en ;
+    rdfs:label "Local news learns to finish the job"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/nina-ignaczak> ;
     pred:extends <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#piece> ;
     pred:kind "piece" ;
-    pred:linkName "Local news learns to finish the job"@en ;
-    pred:summary "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on Ignaczak's planning background and Tom Rosenstiel's argument that journalism should help people improve communities, Ignaczak predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/> .
+    pred:summary "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on Ignaczak's planning background and Tom Rosenstiel's argument that journalism should help people improve communities, Ignaczak predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox. Quote: \"Journalism has a last-mile problem.\""@en .
 
 <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#piece> a pred:Piece ;
-    rdfs:label "Mike Rispoli's prediction"@en ;
+    rdfs:label "The year of public media's revival"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/mike-rispoli> ;
     pred:extends <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#piece> ;
     pred:kind "piece" ;
-    pred:linkName "The year of public media's revival"@en ;
-    pred:summary "After the closure of the Corporation for Public Broadcasting, Rispoli argues the moment calls not for restoration but for reinventing public media for a post-broadcast era. Rispoli predicts 2027 will begin a revival built on an alliance between public media and a growing civic media field, linking state funding campaigns to federal action."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/> .
+    pred:summary "After the closure of the Corporation for Public Broadcasting, Rispoli argues the moment calls not for restoration but for reinventing public media for a post-broadcast era. Rispoli predicts 2027 will begin a revival built on an alliance between public media and a growing civic media field, linking state funding campaigns to federal action. Quote: \"In 2027, this possibility will begin turning into reality.\""@en .
 
 <https://promptugal.news/id/pred/person/mike-rispoli> a pred:Person ;
     rdfs:label "Mike Rispoli"@en ;
     pred:extends <https://promptugal.news/id/pred/person/anika-anand> ;
     pred:kind "person" ;
-    pred:summary "Leads journalism and civic information work at Free Press."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://promptugal.news/id/pred/person/nina-ignaczak> a pred:Person ;
     rdfs:label "Nina Ignaczak"@en ;
     pred:extends <https://promptugal.news/id/pred/person/anika-anand> ;
     pred:kind "person" ;
-    pred:summary "Founded Planet Detroit."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#org-news-futures> a pred:Organisation ;
     rdfs:label "News Futures"@en ;
@@ -142,10 +137,9 @@
     pred:summary "More media will be designed to help people participate in their communities, not only to inform or entertain."@en .
 
 <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#piece> a pred:Piece ;
-    rdfs:label "Anika Anand's prediction"@en ;
+    rdfs:label "Civic media becomes a field of its own"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/anika-anand> ;
     pred:kind "piece" ;
-    pred:linkName "Civic media becomes a field of its own"@en ;
     pred:states <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#claim>,
         <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#claim-1>,
         <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#claim-2>,
@@ -156,13 +150,12 @@
         <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#prediction-2>,
         <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#recommendation-2> ;
-    pred:summary "The collapse of local news is one symptom of Americans disconnecting from one another and from shared civic institutions. Anand predicts 2027 will be the year civic media is recognised as a distinct field, combining journalism, democracy work and community development to rebuild civic life, much as public health and accounting emerged from adjacent fields."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/> .
+    pred:summary "The collapse of local news is one symptom of Americans disconnecting from one another and from shared civic institutions. Anand predicts 2027 will be the year civic media is recognised as a distinct field, combining journalism, democracy work and community development to rebuild civic life, much as public health and accounting emerged from adjacent fields. Quote: \"New fields are created all the time out of necessity.\""@en .
 
 <https://promptugal.news/id/pred/person/anika-anand> a pred:Person ;
     rdfs:label "Anika Anand"@en ;
     pred:kind "person" ;
-    pred:summary "Co-founded Commoner Co."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#claim> a pred:Claim ;
     rdfs:label "The collapse of local news is one symptom of Americans disconnecting from one another and…"@en ;

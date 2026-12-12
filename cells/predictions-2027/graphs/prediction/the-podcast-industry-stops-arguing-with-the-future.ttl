@@ -24,11 +24,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#claim> .
 
 <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#piece> a pred:Piece ;
-    rdfs:label "Joni Deutsch's prediction"@en ;
+    rdfs:label "The podcast industry stops arguing with the future"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/joni-deutsch> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "The podcast industry stops arguing with the future"@en ;
     pred:states <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#claim>,
         <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#claim-1>,
         <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#claim-2>,
@@ -39,13 +38,13 @@
         <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#recommendation-4> ;
-    pred:summary "Reflecting on the 2026 Resonate Podcast Festival, Deutsch argues that fears about AI, video and clips need not make podcasting less human or less audio-centred. Video improves accessibility and reach, AI recommendations and video metadata aid discovery, and ethically used AI tools free time for creativity, so podcasters who embrace these changes will succeed in 2027."@en ;
+    pred:summary "Reflecting on the 2026 Resonate Podcast Festival, Deutsch argues that fears about AI, video and clips need not make podcasting less human or less audio-centred. Video improves accessibility and reach, AI recommendations and video metadata aid discovery, and ethically used AI tools free time for creativity, so podcasters who embrace these changes will succeed in 2027. Quote: \"So long as editorial guardrails are enacted, AI won’t replace human creativity.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/> .
 
 <https://promptugal.news/id/pred/person/joni-deutsch> a pred:Person ;
     rdfs:label "Joni Deutsch"@en ;
     pred:kind "person" ;
-    pred:summary "Leads podcast marketing and audience work at The Podglomerate."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#claim-1> a pred:Claim ;
     rdfs:label "Video podcasts, especially on YouTube, reach younger listeners and captions help many…"@en ;

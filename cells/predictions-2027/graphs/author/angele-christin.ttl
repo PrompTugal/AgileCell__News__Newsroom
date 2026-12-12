@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#evidence-1> a pred:Evidence ;
     rdfs:label "50 million to 200 million"@en ;
@@ -74,26 +73,21 @@
     pred:summary "Press for financial transparency from creators, platforms and brands."@en .
 
 <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#piece> a pred:Piece ;
-    rdfs:label "Julia Angwin's prediction"@en ;
+    rdfs:label "Creators will write their own rules"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/julia-angwin> ;
     pred:kind "piece" ;
-    pred:linkName "Creators will write their own rules"@en ;
-    pred:summary "Platforms have long decided what content is amplified, but news creators now want to define their own standards of quality. Angwin describes creator-led efforts, including a working group of evidence-informed creators, a proposed Creator Constitution and funding disclosure experiments, aimed at distinguishing them from a wave of undisclosed paid influencer scandals."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/> .
+    pred:summary "Platforms have long decided what content is amplified, but news creators now want to define their own standards of quality. Angwin describes creator-led efforts, including a working group of evidence-informed creators, a proposed Creator Constitution and funding disclosure experiments, aimed at distinguishing them from a wave of undisclosed paid influencer scandals. Quote: \"Today, creators are looking to own their own ethics and the narratives around them.\""@en .
 
 <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> a pred:Piece ;
-    rdfs:label "Liz Kelly Nelson's prediction"@en ;
+    rdfs:label "Everyone will try to credential news creators in 2027. Nobody should."@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/liz-kelly-nelson> ;
     pred:kind "piece" ;
-    pred:linkName "Everyone will try to credential news creators in 2027. Nobody should."@en ;
-    pred:summary "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. Nelson argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/> .
+    pred:summary "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. Nelson argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges. Quote: \"Bias is allowed, but hiding it is not.\""@en .
 
 <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#piece> a pred:Piece ;
-    rdfs:label "Angèle Christin's prediction"@en ;
+    rdfs:label "Influencers are not one thing"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/angele-christin> ;
     pred:kind "piece" ;
-    pred:linkName "Influencers are not one thing"@en ;
     pred:states <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#claim>,
         <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#claim-1>,
         <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#claim-2>,
@@ -104,10 +98,9 @@
         <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#prediction-2>,
         <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#recommendation-2> ;
-    pred:summary "Christin argues that 'influencer' lumps together very different careers, and that a creator's revenue model shapes what they publish. From seven years of research Christin identifies hucksters (sponsorship), entertainers (platform ad shares) and gurus (direct audience payments), each with distinct content incentives that AI is amplifying."@en ;
+    pred:summary "Christin argues that 'influencer' lumps together very different careers, and that a creator's revenue model shapes what they publish. From seven years of research Christin identifies hucksters (sponsorship), entertainers (platform ad shares) and gurus (direct audience payments), each with distinct content incentives that AI is amplifying. Quote: \"In 2027, we need to change how we talk about social media influencers.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#piece>,
-        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/> .
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> .
 
 <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#prediction-1> a pred:Prediction ;
     rdfs:label "In 2027 attention will need to shift to how social media producers make money"@en ;
@@ -122,19 +115,19 @@
 <https://promptugal.news/id/pred/person/angele-christin> a pred:Person ;
     rdfs:label "Angèle Christin"@en ;
     pred:kind "person" ;
-    pred:summary "Teaches communication at Stanford University."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/julia-angwin>,
         <https://promptugal.news/id/pred/person/liz-kelly-nelson> .
 
 <https://promptugal.news/id/pred/person/julia-angwin> a pred:Person ;
     rdfs:label "Julia Angwin"@en ;
     pred:kind "person" ;
-    pred:summary "Holds an audience engagement chair at Arizona State's Cronkite School."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://promptugal.news/id/pred/person/liz-kelly-nelson> a pred:Person ;
     rdfs:label "Liz Kelly Nelson"@en ;
     pred:kind "person" ;
-    pred:summary "Founded Project C; co-founded the Independent Journalism Atlas."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#claim> a pred:Claim ;
     rdfs:label "Christin argues that 'influencer' lumps together very different careers, and that a…"@en ;

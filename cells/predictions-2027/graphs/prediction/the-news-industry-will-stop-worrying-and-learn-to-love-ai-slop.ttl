@@ -3,11 +3,10 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#piece> a pred:Piece ;
-    rdfs:label "Ethan Toven-Lindsey's prediction"@en ;
+    rdfs:label "The news industry will stop worrying and learn to love AI slop"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ethan-toven-lindsey> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "The news industry will stop worrying and learn to love AI slop"@en ;
     pred:states <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#claim>,
         <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#claim-1>,
         <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#claim-2>,
@@ -18,13 +17,13 @@
         <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#prediction-3>,
         <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#recommendation-2> ;
-    pred:summary "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's feed, Toven-Lindsey argues publishers should stop fighting entertainment for attention in social feeds. As feeds fill with low-quality AI content, real journalism will stand out by contrast, and audiences will enjoy both while knowing which is which."@en ;
+    pred:summary "Starting from an anecdote about enjoying AI-generated stormtrooper videos on a relative's feed, Toven-Lindsey argues publishers should stop fighting entertainment for attention in social feeds. As feeds fill with low-quality AI content, real journalism will stand out by contrast, and audiences will enjoy both while knowing which is which. Quote: \"I didn't hate them.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/> .
 
 <https://promptugal.news/id/pred/person/ethan-toven-lindsey> a pred:Person ;
     rdfs:label "Ethan Toven-Lindsey"@en ;
     pred:kind "person" ;
-    pred:summary "Edits KQED."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/the-news-industry-will-stop-worrying-and-learn-to-love-ai-slop/#claim-1> a pred:Claim ;
     rdfs:label "AI-generated 'slop' can be genuinely entertaining, and its volume will keep growing"@en ;

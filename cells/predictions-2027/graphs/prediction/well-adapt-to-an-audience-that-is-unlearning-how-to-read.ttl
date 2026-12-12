@@ -3,11 +3,10 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> a pred:Piece ;
-    rdfs:label "Daniel Trielli's prediction"@en ;
+    rdfs:label "We'll adapt to an audience that is unlearning how to read"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/daniel-trielli> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "We'll adapt to an audience that is unlearning how to read"@en ;
     pred:states <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#claim>,
         <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#claim-1>,
         <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#claim-2>,
@@ -17,13 +16,13 @@
         <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#prediction-2>,
         <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#recommendation-2> ;
-    pred:summary "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but Trielli cautions against simply satisfying readers, since journalism should provoke and help people ask better questions."@en ;
+    pred:summary "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but Trielli cautions against simply satisfying readers, since journalism should provoke and help people ask better questions. Quote: \"Rather than provide simple answers, we might prefer to help our readers ask better questions.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/> .
 
 <https://promptugal.news/id/pred/person/daniel-trielli> a pred:Person ;
     rdfs:label "Daniel Trielli"@en ;
     pred:kind "person" ;
-    pred:summary "Teaches media and democracy at the University of Maryland."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#claim-1> a pred:Claim ;
     rdfs:label "Fears that new media threaten reading are long-standing, from TV to vertical video"@en ;

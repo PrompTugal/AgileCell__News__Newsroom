@@ -6,7 +6,7 @@
     "id": "m-scott-havens",
     "role": null,
     "organisation": null,
-    "note": "Leads growth and consumer business at Dow Jones."
+    "role_as_stated": "chief growth officer and global head of consumer for Dow Jones"
   },
   "headline": "Subscriptions in a world of agents",
   "thesis": "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships.",
@@ -40,8 +40,8 @@
       "said": "protocol letting agents connect to outside services and act"
     }
   ],
-  "quote": null,
-  "quote_status": null,
+  "quote": "To no one’s surprise in media, that model has been dying fast.",
+  "quote_status": "as-extracted",
   "recommendations": [
     "Be open to partnerships and integrations that bring new readers.",
     "Guard the direct customer relationship carefully.",
@@ -76,6 +76,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/subscriptions-in-a-world-of-agents.json",
-    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

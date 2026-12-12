@@ -10,11 +10,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim> .
 
 <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#piece> a pred:Piece ;
-    rdfs:label "Andrew Donohue's prediction"@en ;
+    rdfs:label "Corruption reporting roars back into style"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/andrew-donohue> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "Corruption reporting roars back into style"@en ;
     pred:states <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim>,
         <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim-1>,
         <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim-2>,
@@ -25,13 +24,13 @@
         <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#prediction-2>,
         <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#recommendation-2> ;
-    pred:summary "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting Donohue's own earlier predictions about democracy-focused coverage missed, Donohue expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers."@en ;
+    pred:summary "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting Donohue's own earlier predictions about democracy-focused coverage missed, Donohue expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers. Quote: \"The public cares deeply about corruption.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/> .
 
 <https://promptugal.news/id/pred/person/andrew-donohue> a pred:Person ;
     rdfs:label "Andrew Donohue"@en ;
     pred:kind "person" ;
-    pred:summary "Investigations editor at CalMatters."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#claim-1> a pred:Claim ;
     rdfs:label "David Simon's 2009 congressional prediction of rising official graft has been borne out…"@en ;

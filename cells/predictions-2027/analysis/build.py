@@ -183,7 +183,7 @@ def build_stakes(records, judge):
             pending.append(r["slug"])
             gain = "pending judgement"
         rows.append({"slug": r["slug"], "author": r["author"]["name"],
-                     "author_note": r["author"].get("note"), "gain": gain})
+                     "role_as_stated": r["author"].get("role_as_stated"), "gain": gain})
     if pending:
         warn(f"stakes: {len(pending)} piece(s) without a judgement: {pending}")
     return {"note": judge.get("note", ""), "stakes": rows,

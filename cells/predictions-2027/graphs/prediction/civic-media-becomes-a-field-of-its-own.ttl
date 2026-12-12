@@ -34,11 +34,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#claim> .
 
 <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#piece> a pred:Piece ;
-    rdfs:label "Anika Anand's prediction"@en ;
+    rdfs:label "Civic media becomes a field of its own"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/anika-anand> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "Civic media becomes a field of its own"@en ;
     pred:states <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#claim>,
         <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#claim-1>,
         <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#claim-2>,
@@ -49,13 +48,13 @@
         <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#prediction-2>,
         <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#recommendation-2> ;
-    pred:summary "The collapse of local news is one symptom of Americans disconnecting from one another and from shared civic institutions. Anand predicts 2027 will be the year civic media is recognised as a distinct field, combining journalism, democracy work and community development to rebuild civic life, much as public health and accounting emerged from adjacent fields."@en ;
+    pred:summary "The collapse of local news is one symptom of Americans disconnecting from one another and from shared civic institutions. Anand predicts 2027 will be the year civic media is recognised as a distinct field, combining journalism, democracy work and community development to rebuild civic life, much as public health and accounting emerged from adjacent fields. Quote: \"New fields are created all the time out of necessity.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/> .
 
 <https://promptugal.news/id/pred/person/anika-anand> a pred:Person ;
     rdfs:label "Anika Anand"@en ;
     pred:kind "person" ;
-    pred:summary "Co-founded Commoner Co."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/#claim-1> a pred:Claim ;
     rdfs:label "Local news decline is part of a broader collapse in trust, neighbourly contact and civic…"@en ;

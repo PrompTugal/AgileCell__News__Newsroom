@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#evidence-1> a pred:Evidence ;
@@ -99,34 +98,30 @@
     pred:summary "Build newsroom agents that can supply context and receive feedback and payments."@en .
 
 <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/#piece> a pred:Piece ;
-    rdfs:label "Robin Kwong's prediction"@en ;
+    rdfs:label "Newsroom AI agents should help people talk about the news"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/robin-kwong> ;
     pred:incompatible <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
     pred:kind "piece" ;
-    pred:linkName "Newsroom AI agents should help people talk about the news"@en ;
-    pred:summary "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. Kwong predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/> .
+    pred:summary "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. Kwong predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre. Quote: \"We create products for news to be consumed, rather than socialized and passed on.\""@en .
 
 <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> a pred:Piece ;
-    rdfs:label "M. Scott Havens's prediction"@en ;
+    rdfs:label "Subscriptions in a world of agents"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/m-scott-havens> ;
     pred:kind "piece" ;
-    pred:linkName "Subscriptions in a world of agents"@en ;
-    pred:summary "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships."@en ;
-    pred:tension <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/> .
+    pred:summary "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> .
 
 <https://promptugal.news/id/pred/person/m-scott-havens> a pred:Person ;
     rdfs:label "M. Scott Havens"@en ;
     pred:kind "person" ;
-    pred:summary "Leads growth and consumer business at Dow Jones."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:tension <https://promptugal.news/id/pred/person/scott-klein> .
 
 <https://promptugal.news/id/pred/person/robin-kwong> a pred:Person ;
     rdfs:label "Robin Kwong"@en ;
     pred:incompatible <https://promptugal.news/id/pred/person/scott-klein> ;
     pred:kind "person" ;
-    pred:summary "Co-founded Contemporary Narratives Lab; fellow at Harvard's Shorenstein Center."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#org-german-public-broadcasters> a pred:Organisation ;
     rdfs:label "German public broadcasters"@en ;
@@ -149,37 +144,32 @@
     pred:summary "Without action by policymakers and industry, the platform-controlled outcome is the likely default."@en .
 
 <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> a pred:Piece ;
-    rdfs:label "Karina Montoya's prediction"@en ;
+    rdfs:label "News orgs steer AI development away from Big Tech's capture"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/karina-montoya> ;
     pred:kind "piece" ;
-    pred:linkName "News orgs steer AI development away from Big Tech's capture"@en ;
-    pred:summary "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and Montoya urges the industry not to be divided by Big Tech's familiar tactics."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/> .
+    pred:summary "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and Montoya urges the industry not to be divided by Big Tech's familiar tactics. Quote: \"Its recipe is to sow discord and exploit rivalries.\""@en .
 
 <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> a pred:Piece ;
-    rdfs:label "Pete Pachal's prediction"@en ;
+    rdfs:label "Publishers will start seeing bots as customers"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/pete-pachal> ;
     pred:kind "piece" ;
-    pred:linkName "Publishers will start seeing bots as customers"@en ;
-    pred:summary "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/> .
+    pred:summary "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms. Quote: \"AI isn’t a threat. It’s simply how people consume information today.\""@en .
 
 <https://promptugal.news/id/pred/person/karina-montoya> a pred:Person ;
     rdfs:label "Karina Montoya"@en ;
     pred:kind "person" ;
-    pred:summary "Journalist and programme manager at the Open Markets Institute."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://promptugal.news/id/pred/person/pete-pachal> a pred:Person ;
     rdfs:label "Pete Pachal"@en ;
     pred:kind "person" ;
-    pred:summary "Founded The Media Copilot."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> a pred:Piece ;
-    rdfs:label "Scott Klein's prediction"@en ;
+    rdfs:label "Another AI future is possible"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/scott-klein> ;
     pred:extends <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> ;
     pred:kind "piece" ;
-    pred:linkName "Another AI future is possible"@en ;
     pred:states <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim>,
         <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim-1>,
         <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim-2>,
@@ -193,15 +183,14 @@
         <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#recommendation-4> ;
-    pred:summary "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/> .
+    pred:summary "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it. Quote: \"The real crisis is the power asymmetry with AI companies.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> .
 
 <https://promptugal.news/id/pred/person/scott-klein> a pred:Person ;
     rdfs:label "Scott Klein"@en ;
     pred:extends <https://promptugal.news/id/pred/person/pete-pachal> ;
     pred:kind "person" ;
-    pred:summary "Former ProPublica editor building Envoy, an AI agent project for newsrooms."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/karina-montoya> .
 
 <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> a pred:Claim ;

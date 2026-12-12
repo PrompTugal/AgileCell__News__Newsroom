@@ -26,9 +26,9 @@ date: 2026-12-11
 
 ## Deals, or more than deals
 
-[Scott Klein](https://www.niemanlab.org/2026/12/another-ai-future-is-possible/) agrees that AI firms should pay, and asks for more: for Klein, the real crisis is the imbalance of power between newsrooms and AI companies. In Klein's preferred future, a personal assistant hands off to a trusted newsroom agent that sends context, feedback and money back to the outlet. The open protocols exist: more than 150 organisations support A2A, from a Linux Foundation release (as cited by Scott Klein). AI companies will not adopt them unprompted, so newsrooms should ask for connections to their audiences, not only fees.
+[Scott Klein](https://www.niemanlab.org/2026/12/another-ai-future-is-possible/) agrees that AI firms should pay, and asks for more: "The real crisis is the power asymmetry with AI companies." In Klein's preferred future, a personal assistant hands off to a trusted newsroom agent that sends context, feedback and money back to the outlet. The open protocols exist: more than 150 organisations support A2A, from a Linux Foundation release (as cited by Scott Klein). AI companies will not adopt them unprompted, so newsrooms should ask for connections to their audiences, not only fees.
 
-[Matt Karolian](https://www.niemanlab.org/2026/12/own-the-immaculate-bit/) moves the value further down. The first digital record of an event is, in Karolian's argument, the scarce input in the AI economy, and news organisations produce it at scale. Karolian expects a small group of publishers to reorganise as information companies in 2027, licensing continuously updated knowledge graphs to enterprise customers.
+[Matt Karolian](https://www.niemanlab.org/2026/12/own-the-immaculate-bit/) moves the value further down. The first digital record of an event, the "immaculate bit", is the scarce input in the AI economy, and news organisations produce it at scale. Karolian expects a small group of publishers to reorganise as information companies in 2027, licensing continuously updated knowledge graphs to enterprise customers.
 
 ## Leverage through numbers
 
@@ -72,7 +72,7 @@ Type of evidence across the eight, by our analysis (the type, not its quality): 
 
 ## What this does not claim
 
-- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages; we paraphrased them into our records. We quote none of the pieces here; their words are paraphrased.
+- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages; we paraphrased them into our records. Quotes are as extracted.
 - **The Pew, TollBit and Reporters Without Borders figures are as cited by the authors** and await page confirmation.
 - **Stakes come from stated roles only,** not motive.
 - **The services named here are beta,** ours included: the vault, sgit and SG/Send.

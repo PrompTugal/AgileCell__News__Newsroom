@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim-1> a pred:Claim ;
     rdfs:label "People are more capable than organisations give them credit for"@en ;
@@ -72,10 +71,9 @@
     pred:summary "Let teams work beyond their formal scope."@en .
 
 <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#piece> a pred:Piece ;
-    rdfs:label "Ryan Restivo's prediction"@en ;
+    rdfs:label "Bet on the builders. Your future depends on it."@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ryan-restivo> ;
     pred:kind "piece" ;
-    pred:linkName "Bet on the builders. Your future depends on it."@en ;
     pred:states <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim>,
         <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim-1>,
         <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim-2>,
@@ -87,10 +85,9 @@
         <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#recommendation-3> ;
-    pred:summary "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. Restivo criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things."@en ;
+    pred:summary "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. Restivo criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things. Quote: \"Innovation in journalism comes from understanding the jobs people face and optimizing for that.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece>,
-        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/> .
+        <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#piece> .
 
 <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#prediction-1> a pred:Prediction ;
     rdfs:label "The individuals newsrooms back will help the industry embrace innovation"@en ;
@@ -103,35 +100,31 @@
     pred:summary "Newsrooms will need to move away from herding towards bolder ideas."@en .
 
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> a pred:Piece ;
-    rdfs:label "Burt Herman's prediction"@en ;
+    rdfs:label "Now we will all build"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/burt-herman> ;
     pred:kind "piece" ;
-    pred:linkName "Now we will all build"@en ;
-    pred:summary "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/now-we-will-all-build/> .
+    pred:summary "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight. Quote: \"Coding agents are generally good at helping people think of potential edge cases\""@en .
 
 <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#piece> a pred:Piece ;
-    rdfs:label "Jaemark Tordecilla's prediction"@en ;
+    rdfs:label "The builder-journalist is the new creator-journalist"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/jaemark-tordecilla> ;
     pred:kind "piece" ;
-    pred:linkName "The builder-journalist is the new creator-journalist"@en ;
-    pred:summary "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/> .
+    pred:summary "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators. Quote: \"We’ve always had builders inside the newsroom.\""@en .
 
 <https://promptugal.news/id/pred/person/burt-herman> a pred:Person ;
     rdfs:label "Burt Herman"@en ;
     pred:kind "person" ;
-    pred:summary "Co-founded Hacks/Hackers and remains a principal."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://promptugal.news/id/pred/person/jaemark-tordecilla> a pred:Person ;
     rdfs:label "Jaemark Tordecilla"@en ;
     pred:kind "person" ;
-    pred:summary "Journalist, technologist and media adviser."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://promptugal.news/id/pred/person/ryan-restivo> a pred:Person ;
     rdfs:label "Ryan Restivo"@en ;
     pred:kind "person" ;
-    pred:summary "Built the YESEO tool during a Reynolds Journalism Institute fellowship."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/burt-herman>,
         <https://promptugal.news/id/pred/person/jaemark-tordecilla> .
 

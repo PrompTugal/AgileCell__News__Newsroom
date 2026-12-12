@@ -15,11 +15,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim> .
 
 <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#piece> a pred:Piece ;
-    rdfs:label "Mike Rispoli's prediction"@en ;
+    rdfs:label "The year of public media's revival"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/mike-rispoli> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "The year of public media's revival"@en ;
     pred:states <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim>,
         <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-1>,
         <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-2>,
@@ -33,13 +32,13 @@
         <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#recommendation-4> ;
-    pred:summary "After the closure of the Corporation for Public Broadcasting, Rispoli argues the moment calls not for restoration but for reinventing public media for a post-broadcast era. Rispoli predicts 2027 will begin a revival built on an alliance between public media and a growing civic media field, linking state funding campaigns to federal action."@en ;
+    pred:summary "After the closure of the Corporation for Public Broadcasting, Rispoli argues the moment calls not for restoration but for reinventing public media for a post-broadcast era. Rispoli predicts 2027 will begin a revival built on an alliance between public media and a growing civic media field, linking state funding campaigns to federal action. Quote: \"In 2027, this possibility will begin turning into reality.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/> .
 
 <https://promptugal.news/id/pred/person/mike-rispoli> a pred:Person ;
     rdfs:label "Mike Rispoli"@en ;
     pred:kind "person" ;
-    pred:summary "Leads journalism and civic information work at Free Press."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/#claim-1> a pred:Claim ;
     rdfs:label "The closure of CPB is a severe loss and stations serving as community lifelines need…"@en ;

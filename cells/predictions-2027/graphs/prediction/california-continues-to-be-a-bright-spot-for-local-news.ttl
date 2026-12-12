@@ -23,11 +23,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim> .
 
 <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#piece> a pred:Piece ;
-    rdfs:label "Doris Truong's prediction"@en ;
+    rdfs:label "California continues to be a bright spot for local news"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/doris-truong> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "California continues to be a bright spot for local news"@en ;
     pred:states <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim>,
         <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim-1>,
         <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim-2>,
@@ -37,13 +36,13 @@
         <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#recommendation-3> ;
-    pred:summary "Amid contraction and AI disruption, California stands out because state investment funds journalism for diverse communities and pays for reporters on local issues. Truong argues that pairing such funding with business training, like the Fire Up programme, helps outlets experiment and grow, and that other states should copy California's budget priorities."@en ;
+    pred:summary "Amid contraction and AI disruption, California stands out because state investment funds journalism for diverse communities and pays for reporters on local issues. Truong argues that pairing such funding with business training, like the Fire Up programme, helps outlets experiment and grow, and that other states should copy California's budget priorities. Quote: \"But one beacon for local news shines bright: California.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/> .
 
 <https://promptugal.news/id/pred/person/doris-truong> a pred:Person ;
     rdfs:label "Doris Truong"@en ;
     pred:kind "person" ;
-    pred:summary "Runs an entrepreneurship programme at the Maynard Institute."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/#claim-1> a pred:Claim ;
     rdfs:label "State programmes such as the Propel Local News Initiative and the Community NEWS Act fund…"@en ;

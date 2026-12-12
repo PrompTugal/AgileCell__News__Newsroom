@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#evidence-1> a pred:Evidence ;
@@ -17,13 +16,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim> .
 
 <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#piece> a pred:Piece ;
-    rdfs:label "Kirsten Eddy's prediction"@en ;
+    rdfs:label "Journalism’s class divides will become harder to ignore"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/kirsten-eddy> ;
     pred:extends <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#piece> ;
     pred:kind "piece" ;
-    pred:linkName "Journalism’s class divides will become harder to ignore"@en ;
-    pred:summary "Eddy argues that income and education shape who uses news, which sources they use and how, and that newsrooms face tension between serving the affluent audiences who pay and reaching the wider public. The divide is not simply engaged rich versus disengaged poor; local news use complicates that, and different groups have different needs and resources."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/> .
+    pred:summary "Eddy argues that income and education shape who uses news, which sources they use and how, and that newsrooms face tension between serving the affluent audiences who pay and reaching the wider public. The divide is not simply engaged rich versus disengaged poor; local news use complicates that, and different groups have different needs and resources. Quote: \"The challenge is not to simply persuade more people to follow the news.\""@en .
 
 <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim-1> a pred:Claim ;
     rdfs:label "Journalists prize independence, and audience capture is often framed as a threat to it"@en ;
@@ -96,7 +93,7 @@
     rdfs:label "Kirsten Eddy"@en ;
     pred:extends <https://promptugal.news/id/pred/person/matthew-pressman> ;
     pred:kind "person" ;
-    pred:summary "Researches news and information at Pew Research Center."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#prediction-1> a pred:Prediction ;
     rdfs:label "Audience-responsive journalism will become more accepted in 2027 (implied by the headline…"@en ;
@@ -104,23 +101,20 @@
     pred:summary "Audience-responsive journalism will become more accepted in 2027 (implied by the headline rather than stated outright)."@en .
 
 <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> a pred:Piece ;
-    rdfs:label "Daniel Trielli's prediction"@en ;
+    rdfs:label "We'll adapt to an audience that is unlearning how to read"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/daniel-trielli> ;
     pred:kind "piece" ;
-    pred:linkName "We'll adapt to an audience that is unlearning how to read"@en ;
-    pred:summary "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but Trielli cautions against simply satisfying readers, since journalism should provoke and help people ask better questions."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/> .
+    pred:summary "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but Trielli cautions against simply satisfying readers, since journalism should provoke and help people ask better questions. Quote: \"Rather than provide simple answers, we might prefer to help our readers ask better questions.\""@en .
 
 <https://promptugal.news/id/pred/person/daniel-trielli> a pred:Person ;
     rdfs:label "Daniel Trielli"@en ;
     pred:kind "person" ;
-    pred:summary "Teaches media and democracy at the University of Maryland."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#piece> a pred:Piece ;
-    rdfs:label "Matthew Pressman's prediction"@en ;
+    rdfs:label "The year we learn to stop worrying and love audience capture"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/matthew-pressman> ;
     pred:kind "piece" ;
-    pred:linkName "The year we learn to stop worrying and love audience capture"@en ;
     pred:states <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim>,
         <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim-1>,
         <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim-2>,
@@ -130,14 +124,13 @@
         <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#prediction-1>,
         <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#recommendation-2> ;
-    pred:summary "Journalists have long feared that pandering to audiences undermines independent news judgment, a worry now labelled audience capture. Pressman argues the concern is old, that subscription fatigue and niche media make audience responsiveness unavoidable, and that knowing and serving the audience should be seen as adaptation rather than capitulation."@en ;
-    pred:tension <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/> .
+    pred:summary "Journalists have long feared that pandering to audiences undermines independent news judgment, a worry now labelled audience capture. Pressman argues the concern is old, that subscription fatigue and niche media make audience responsiveness unavoidable, and that knowing and serving the audience should be seen as adaptation rather than capitulation. Quote: \"Knowing what your audience wants and trying to give it to them isn't a bad thing.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> .
 
 <https://promptugal.news/id/pred/person/matthew-pressman> a pred:Person ;
     rdfs:label "Matthew Pressman"@en ;
     pred:kind "person" ;
-    pred:summary "Teaches journalism at Seton Hall University; media historian."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:tension <https://promptugal.news/id/pred/person/daniel-trielli> .
 
 <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim> a pred:Claim ;

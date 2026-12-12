@@ -15,11 +15,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim> .
 
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> a pred:Piece ;
-    rdfs:label "Burt Herman's prediction"@en ;
+    rdfs:label "Now we will all build"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/burt-herman> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "Now we will all build"@en ;
     pred:states <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim>,
         <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-1>,
         <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-2>,
@@ -31,13 +30,13 @@
         <https://www.niemanlab.org/2026/12/now-we-will-all-build/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/now-we-will-all-build/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/now-we-will-all-build/#recommendation-3> ;
-    pred:summary "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight."@en ;
+    pred:summary "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight. Quote: \"Coding agents are generally good at helping people think of potential edge cases\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/now-we-will-all-build/> .
 
 <https://promptugal.news/id/pred/person/burt-herman> a pred:Person ;
     rdfs:label "Burt Herman"@en ;
     pred:kind "person" ;
-    pred:summary "Co-founded Hacks/Hackers and remains a principal."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#claim-1> a pred:Claim ;
     rdfs:label "Planet Detroit's founder built AI-assisted tools that cut newsletter work and added civic…"@en ;

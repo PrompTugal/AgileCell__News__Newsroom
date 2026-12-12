@@ -6,7 +6,7 @@
     "id": "tracy-l-brown",
     "role": null,
     "organisation": null,
-    "note": "Heads partnerships at Chicago Public Media."
+    "role_as_stated": "Tracy L. Brown is chief partnerships officer of Chicago Public Media."
   },
   "headline": "Journalism exits the safe zone",
   "thesis": "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. Brown calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027.",
@@ -42,8 +42,8 @@
       "said": "A possible Democratic majority is seen as a chance to restore funding."
     }
   ],
-  "quote": null,
-  "quote_status": null,
+  "quote": "It means no longer staying in the safe zone.",
+  "quote_status": "as-extracted",
   "recommendations": [
     "Leave the safe zone and stop staying quiet.",
     "Stand together against attacks on the press and against platform terms that reduce publishers' control of content.",
@@ -76,6 +76,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/journalism-exits-the-safe-zone.json",
-    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

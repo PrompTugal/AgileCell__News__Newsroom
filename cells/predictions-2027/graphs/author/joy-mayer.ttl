@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#evidence-1> a pred:Evidence ;
@@ -90,42 +89,36 @@
     pred:summary "Make newsrooms' own credibility more visible to build trust and news literacy."@en .
 
 <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#piece> a pred:Piece ;
-    rdfs:label "Jaemark Tordecilla's prediction"@en ;
+    rdfs:label "The builder-journalist is the new creator-journalist"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/jaemark-tordecilla> ;
     pred:kind "piece" ;
-    pred:linkName "The builder-journalist is the new creator-journalist"@en ;
-    pred:summary "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/> .
+    pred:summary "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators. Quote: \"We’ve always had builders inside the newsroom.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> .
 
 <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#piece> a pred:Piece ;
-    rdfs:label "Tristan Werkmeister's prediction"@en ;
+    rdfs:label "The next j-school class already has millions of followers"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/tristan-werkmeister> ;
     pred:kind "piece" ;
-    pred:linkName "The next j-school class already has millions of followers"@en ;
-    pred:summary "Werkmeister observes that more journalism students already run their own content channels, so 2027 cohorts will collectively command far bigger followings than before. Werkmeister argues schools should build one-to-one creator coaching into traditional degrees rather than spin off separate programmes, since journalism training still offers story skills, ethics and a trust signal. The line between content and journalism now depends on the individual post, not on credentials."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/> .
+    pred:summary "Werkmeister observes that more journalism students already run their own content channels, so 2027 cohorts will collectively command far bigger followings than before. Werkmeister argues schools should build one-to-one creator coaching into traditional degrees rather than spin off separate programmes, since journalism training still offers story skills, ethics and a trust signal. The line between content and journalism now depends on the individual post, not on credentials. Quote: \"Creators can cross that journalism line from one post to the next.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> .
 
 <https://promptugal.news/id/pred/person/jaemark-tordecilla> a pred:Person ;
     rdfs:label "Jaemark Tordecilla"@en ;
     pred:kind "person" ;
-    pred:summary "Journalist, technologist and media adviser."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/joy-mayer> .
 
 <https://promptugal.news/id/pred/person/tristan-werkmeister> a pred:Person ;
     rdfs:label "Tristan Werkmeister"@en ;
     pred:kind "person" ;
-    pred:summary "Producer at CNN; visiting lecturer at City St George's, University of London."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/joy-mayer> .
 
 <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> a pred:Piece ;
-    rdfs:label "Benjamin Toff's prediction"@en ;
+    rdfs:label "Artisanal, organic, all-natural news"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/benjamin-toff> ;
     pred:kind "piece" ;
-    pred:linkName "Artisanal, organic, all-natural news"@en ;
-    pred:summary "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. Toff acknowledges this is expensive and unproven as a business."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/> .
+    pred:summary "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. Toff acknowledges this is expensive and unproven as a business. Quote: \"It is not enough to merely meet audiences where they are.\""@en .
 
 <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#prediction-1> a pred:Prediction ;
     rdfs:label "The author hopes 2027 will be the year journalists stop dismissing the creator ecosystem"@en ;
@@ -133,29 +126,26 @@
     pred:summary "The author hopes 2027 will be the year journalists stop dismissing the creator ecosystem."@en .
 
 <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> a pred:Piece ;
-    rdfs:label "Liz Kelly Nelson's prediction"@en ;
+    rdfs:label "Everyone will try to credential news creators in 2027. Nobody should."@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/liz-kelly-nelson> ;
     pred:kind "piece" ;
-    pred:linkName "Everyone will try to credential news creators in 2027. Nobody should."@en ;
-    pred:summary "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. Nelson argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/> .
+    pred:summary "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. Nelson argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges. Quote: \"Bias is allowed, but hiding it is not.\""@en .
 
 <https://promptugal.news/id/pred/person/benjamin-toff> a pred:Person ;
     rdfs:label "Benjamin Toff"@en ;
     pred:kind "person" ;
-    pred:summary "Academic at the University of Minnesota; runs its journalism centre."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://promptugal.news/id/pred/person/liz-kelly-nelson> a pred:Person ;
     rdfs:label "Liz Kelly Nelson"@en ;
     pred:kind "person" ;
-    pred:summary "Founded Project C; co-founded the Independent Journalism Atlas."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> a pred:Piece ;
-    rdfs:label "Joy Mayer's prediction"@en ;
+    rdfs:label "Creator journalism will become just journalism"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/joy-mayer> ;
     pred:complementary <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
     pred:kind "piece" ;
-    pred:linkName "Creator journalism will become just journalism"@en ;
     pred:states <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim>,
         <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim-1>,
         <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim-2>,
@@ -167,15 +157,14 @@
         <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#recommendation-4> ;
-    pred:summary "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. Mayer hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/> .
+    pred:summary "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. Mayer hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks. Quote: \"Let's stop pretending creators are a different species of communicators.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> .
 
 <https://promptugal.news/id/pred/person/joy-mayer> a pred:Person ;
     rdfs:label "Joy Mayer"@en ;
     pred:complementary <https://promptugal.news/id/pred/person/benjamin-toff> ;
     pred:kind "person" ;
-    pred:summary "Leads Trusting News as executive director."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/liz-kelly-nelson> .
 
 <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim> a pred:Claim ;

@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#evidence-1> a pred:Evidence ;
     rdfs:label "40% fewer visitors"@en ;
@@ -45,10 +44,9 @@
     pred:summary "Criticised for prioritising AI Overviews and cutting publisher traffic."@en .
 
 <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#piece> a pred:Piece ;
-    rdfs:label "Sumi Aggarwal's prediction"@en ;
+    rdfs:label "Dear Google: Can we talk?"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/sumi-aggarwal> ;
     pred:kind "piece" ;
-    pred:linkName "Dear Google: Can we talk?"@en ;
     pred:states <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim>,
         <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-1>,
         <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-2>,
@@ -58,9 +56,8 @@
         <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-3> ;
-    pred:summary "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms bending to Google's search rules, Google has prioritised AI Overviews that keep users on its own pages and cut publisher traffic sharply. Having seen Facebook do the same, publishers should stop waiting for platforms and invest in loyal, direct audiences in 2027."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/> .
+    pred:summary "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms bending to Google's search rules, Google has prioritised AI Overviews that keep users on its own pages and cut publisher traffic sharply. Having seen Facebook do the same, publishers should stop waiting for platforms and invest in loyal, direct audiences in 2027. Quote: \"It's not us, Google. It's you.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> .
 
 <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Focus on direct visitors, newsletter subscribers and event attendees"@en ;
@@ -83,7 +80,7 @@
 <https://promptugal.news/id/pred/person/sumi-aggarwal> a pred:Person ;
     rdfs:label "Sumi Aggarwal"@en ;
     pred:kind "person" ;
-    pred:summary "Long-serving newsroom leader and author."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/simon-allison> .
 
 <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#org-chartbeat> a pred:Organisation ;
@@ -97,17 +94,15 @@
     pred:summary "In 2027 newsrooms will shift investment from platforms to audiences who value them."@en .
 
 <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> a pred:Piece ;
-    rdfs:label "Simon Allison's prediction"@en ;
+    rdfs:label "We can't keep trying to reach audiences where they are"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/simon-allison> ;
     pred:kind "piece" ;
-    pred:linkName "We can't keep trying to reach audiences where they are"@en ;
-    pred:summary "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/> .
+    pred:summary "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come. Quote: \"And if we build it, the audience will come.\""@en .
 
 <https://promptugal.news/id/pred/person/simon-allison> a pred:Person ;
     rdfs:label "Simon Allison"@en ;
     pred:kind "person" ;
-    pred:summary "Edits Coda Story; co-founded The Continent."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> a pred:Claim ;
     rdfs:label "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms…"@en ;

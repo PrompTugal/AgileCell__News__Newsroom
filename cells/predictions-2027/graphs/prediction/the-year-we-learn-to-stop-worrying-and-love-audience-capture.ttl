@@ -15,11 +15,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim> .
 
 <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#piece> a pred:Piece ;
-    rdfs:label "Matthew Pressman's prediction"@en ;
+    rdfs:label "The year we learn to stop worrying and love audience capture"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/matthew-pressman> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "The year we learn to stop worrying and love audience capture"@en ;
     pred:states <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim>,
         <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim-1>,
         <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim-2>,
@@ -29,13 +28,13 @@
         <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#prediction-1>,
         <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#recommendation-2> ;
-    pred:summary "Journalists have long feared that pandering to audiences undermines independent news judgment, a worry now labelled audience capture. Pressman argues the concern is old, that subscription fatigue and niche media make audience responsiveness unavoidable, and that knowing and serving the audience should be seen as adaptation rather than capitulation."@en ;
+    pred:summary "Journalists have long feared that pandering to audiences undermines independent news judgment, a worry now labelled audience capture. Pressman argues the concern is old, that subscription fatigue and niche media make audience responsiveness unavoidable, and that knowing and serving the audience should be seen as adaptation rather than capitulation. Quote: \"Knowing what your audience wants and trying to give it to them isn't a bad thing.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/> .
 
 <https://promptugal.news/id/pred/person/matthew-pressman> a pred:Person ;
     rdfs:label "Matthew Pressman"@en ;
     pred:kind "person" ;
-    pred:summary "Teaches journalism at Seton Hall University; media historian."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#claim-1> a pred:Claim ;
     rdfs:label "Journalists prize independence, and audience capture is often framed as a threat to it"@en ;

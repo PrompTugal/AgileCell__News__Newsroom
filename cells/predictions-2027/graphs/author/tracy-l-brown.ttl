@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#evidence-1> a pred:Evidence ;
@@ -74,26 +73,21 @@
     pred:summary "Collaborate on investigations, fundraising, new revenue models, community ventures and DEI work."@en .
 
 <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#piece> a pred:Piece ;
-    rdfs:label "Alexandra Borchardt's prediction"@en ;
+    rdfs:label "Cooperation is the new competition"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/alexandra-borchardt> ;
     pred:kind "piece" ;
-    pred:linkName "Cooperation is the new competition"@en ;
-    pred:summary "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, Borchardt expects cooperation with peers and the public to flourish."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/> .
+    pred:summary "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, Borchardt expects cooperation with peers and the public to flourish. Quote: \"In the AI age, connection will likely be the new reach.\""@en .
 
 <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> a pred:Piece ;
-    rdfs:label "Liz Kelly Nelson's prediction"@en ;
+    rdfs:label "Everyone will try to credential news creators in 2027. Nobody should."@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/liz-kelly-nelson> ;
     pred:kind "piece" ;
-    pred:linkName "Everyone will try to credential news creators in 2027. Nobody should."@en ;
-    pred:summary "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. Nelson argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/> .
+    pred:summary "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. Nelson argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges. Quote: \"Bias is allowed, but hiding it is not.\""@en .
 
 <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#piece> a pred:Piece ;
-    rdfs:label "Tracy L. Brown's prediction"@en ;
+    rdfs:label "Journalism exits the safe zone"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/tracy-l-brown> ;
     pred:kind "piece" ;
-    pred:linkName "Journalism exits the safe zone"@en ;
     pred:states <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim>,
         <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim-1>,
         <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim-2>,
@@ -105,10 +99,9 @@
         <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#recommendation-4> ;
-    pred:summary "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. Brown calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027."@en ;
+    pred:summary "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. Brown calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027. Quote: \"It means no longer staying in the safe zone.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#piece> ;
-    pred:tension <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/> .
+    pred:tension <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> .
 
 <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#prediction-1> a pred:Prediction ;
     rdfs:label "2027 will show the consequences of both the funding loss and AI pressures"@en ;
@@ -123,17 +116,17 @@
 <https://promptugal.news/id/pred/person/alexandra-borchardt> a pred:Person ;
     rdfs:label "Alexandra Borchardt"@en ;
     pred:kind "person" ;
-    pred:summary "Independent media researcher and honorary professor at TUM School of Management."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://promptugal.news/id/pred/person/liz-kelly-nelson> a pred:Person ;
     rdfs:label "Liz Kelly Nelson"@en ;
     pred:kind "person" ;
-    pred:summary "Founded Project C; co-founded the Independent Journalism Atlas."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://promptugal.news/id/pred/person/tracy-l-brown> a pred:Person ;
     rdfs:label "Tracy L. Brown"@en ;
     pred:kind "person" ;
-    pred:summary "Heads partnerships at Chicago Public Media."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/alexandra-borchardt> ;
     pred:tension <https://promptugal.news/id/pred/person/liz-kelly-nelson> .
 

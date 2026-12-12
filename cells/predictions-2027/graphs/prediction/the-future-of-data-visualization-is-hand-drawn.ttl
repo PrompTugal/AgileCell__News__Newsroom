@@ -9,11 +9,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/#claim> .
 
 <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/#piece> a pred:Piece ;
-    rdfs:label "Annie Rudd's prediction"@en ;
+    rdfs:label "The future of data visualization is hand-drawn"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/annie-rudd> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "The future of data visualization is hand-drawn"@en ;
     pred:states <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/#claim>,
         <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/#claim-1>,
         <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/#claim-2>,
@@ -23,13 +22,13 @@
         <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/#prediction-1>,
         <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/#recommendation-2> ;
-    pred:summary "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially oriented form, as audiences tire of misleading AI visuals and distrust claims of objectivity. Pointing to Mona Chalabi's appointment as New York City's first public artist-in-residence and to W.E.B. Du Bois's hand-drawn data portraits, Rudd frames this as a return to earlier practice."@en ;
+    pred:summary "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially oriented form, as audiences tire of misleading AI visuals and distrust claims of objectivity. Pointing to Mona Chalabi's appointment as New York City's first public artist-in-residence and to W.E.B. Du Bois's hand-drawn data portraits, Rudd frames this as a return to earlier practice. Quote: \"Most infographics we encounter today feel a bit like the place where humanness and truth go to die.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/> .
 
 <https://promptugal.news/id/pred/person/annie-rudd> a pred:Person ;
     rdfs:label "Annie Rudd"@en ;
     pred:kind "person" ;
-    pred:summary "Teaches at the University of Calgary; writes on photography's history."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/#claim-1> a pred:Claim ;
     rdfs:label "Chalabi's NYC appointment recognises hand-drawn, public-interest infographics"@en ;

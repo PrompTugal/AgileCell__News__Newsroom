@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#evidence-1> a pred:Evidence ;
     rdfs:label "10 times cheaper"@en ;
@@ -109,27 +108,23 @@
     pred:summary "Match model size to the task rather than using one giant model for everything."@en .
 
 <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#piece> a pred:Piece ;
-    rdfs:label "Dana Lacey's prediction"@en ;
+    rdfs:label "Our journalism should outlive us"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/dana-lacey> ;
     pred:kind "piece" ;
-    pred:linkName "Our journalism should outlive us"@en ;
-    pred:summary "Having seen much of Lacey's own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. Lacey urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/> .
+    pred:summary "Having seen much of Lacey's own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. Lacey urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content. Quote: \"We should start having these conversations now.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#piece> .
 
 <https://promptugal.news/id/pred/person/dana-lacey> a pred:Person ;
     rdfs:label "Dana Lacey"@en ;
     pred:kind "person" ;
-    pred:summary "Handles subscription partnerships at The Atlantic."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/aimee-rinehart> .
 
 <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> a pred:Piece ;
-    rdfs:label "Ståle Grut's prediction"@en ;
+    rdfs:label "Journalism escapes the AI subsidy trap"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/stale-grut> ;
     pred:kind "piece" ;
-    pred:linkName "Journalism escapes the AI subsidy trap"@en ;
-    pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. Grut predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/> .
+    pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. Grut predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration. Quote: \"Running open models on hardware inside the newsroom is key to journalistic independence.\""@en .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#prediction-1> a pred:Prediction ;
     rdfs:label "By 2027 even small newsrooms will test open-source models, some running them locally "@en ;
@@ -149,7 +144,7 @@
 <https://promptugal.news/id/pred/person/stale-grut> a pred:Person ;
     rdfs:label "Ståle Grut"@en ;
     pred:kind "person" ;
-    pred:summary "Leads technology and free expression work at the Fritt Ord Foundation."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#org-new-york-times> a pred:Organisation ;
     rdfs:label "The New York Times"@en ;
@@ -157,10 +152,9 @@
     pred:summary "AI editor reported overspending on large models; built News Agent on LibreChat; warned photographers about Photoshop AI."@en .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#piece> a pred:Piece ;
-    rdfs:label "Aimee Rinehart's prediction"@en ;
+    rdfs:label "Newsrooms will choose open AI models that do less"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/aimee-rinehart> ;
     pred:kind "piece" ;
-    pred:linkName "Newsrooms will choose open AI models that do less"@en ;
     pred:states <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim-1>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim-2>,
@@ -174,14 +168,13 @@
         <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#recommendation-4> ;
-    pred:summary "Rinehart predicts that by 2027 even small newsrooms will test open-source models, some running them locally, driven chiefly by cost pressure from finance departments. Narrower, customised models stabilise output and spending, keep data in-house and avoid vendor lock-in, and newsrooms are already favouring tools with fewer, approved functions."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/> .
+    pred:summary "Rinehart predicts that by 2027 even small newsrooms will test open-source models, some running them locally, driven chiefly by cost pressure from finance departments. Narrower, customised models stabilise output and spending, keep data in-house and avoid vendor lock-in, and newsrooms are already favouring tools with fewer, approved functions. Quote: \"If you’re running a model locally, your information never has to leave the building.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> .
 
 <https://promptugal.news/id/pred/person/aimee-rinehart> a pred:Person ;
     rdfs:label "Aimee Rinehart"@en ;
     pred:kind "person" ;
-    pred:summary "Advises news organisations on AI through Frontier Collective."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/stale-grut> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/#claim> a pred:Claim ;

@@ -6,7 +6,7 @@
     "id": "larry-ryckman",
     "role": null,
     "organisation": null,
-    "note": "Co-founded and publishes The Colorado Sun."
+    "role_as_stated": "publisher and co-founder of The Colorado Sun"
   },
   "headline": "To survive AI, newsrooms build community offline",
   "thesis": "As AI summaries erode search traffic, newsrooms must focus on what AI cannot do: explaining why and how things happen, taking readers to the scene and meeting people face to face. Ryckman predicts The Colorado Sun and other newsrooms will be far more visible in person in 2027, building real community where readers help set the agenda.",
@@ -25,8 +25,8 @@
       "said": "author's outlet; reviewing AI policy and planning more in-person events and listening sessions"
     }
   ],
-  "quote": null,
-  "quote_status": null,
+  "quote": "That's not something AI can take away from us.",
+  "quote_status": "as-extracted",
   "recommendations": [
     "Prioritise the why, the how and what comes next over bare facts.",
     "Use vivid, on-the-scene storytelling.",
@@ -59,6 +59,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/to-survive-ai-newsrooms-build-community-offline.json",
-    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

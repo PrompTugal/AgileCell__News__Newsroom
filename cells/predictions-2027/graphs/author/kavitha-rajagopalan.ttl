@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#evidence-1> a pred:Evidence ;
     rdfs:label "100-mile"@en ;
@@ -91,25 +90,22 @@
     pred:summary "Invest in immigrant border journalists and their outlets."@en .
 
 <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/#piece> a pred:Piece ;
-    rdfs:label "Amanda Zamora's prediction"@en ;
+    rdfs:label "Without investment, the Spanish-language gap will widen"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/amanda-zamora> ;
     pred:kind "piece" ;
-    pred:linkName "Without investment, the Spanish-language gap will widen"@en ;
-    pred:summary "There is clear unmet demand for Spanish-language news and podcasts, yet legacy publishers are cutting Spanish-language staff and leaning on AI translation. Zamora predicts the supply gap will widen in 2027 without more investment, and argues Spanish-first journalism must start from community questions, not translation, backed by multiyear funding and partnerships."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/> .
+    pred:summary "There is clear unmet demand for Spanish-language news and podcasts, yet legacy publishers are cutting Spanish-language staff and leaning on AI translation. Zamora predicts the supply gap will widen in 2027 without more investment, and argues Spanish-first journalism must start from community questions, not translation, backed by multiyear funding and partnerships. Quote: \"As Spanish-first outlets know best, translation alone isn't an audience strategy.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#piece> .
 
 <https://promptugal.news/id/pred/person/amanda-zamora> a pred:Person ;
     rdfs:label "Amanda Zamora"@en ;
     pred:kind "person" ;
-    pred:summary "Founded Agencia Media, an audience strategy consultancy."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/kavitha-rajagopalan> .
 
 <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#piece> a pred:Piece ;
-    rdfs:label "Kavitha Rajagopalan's prediction"@en ;
+    rdfs:label "When the border is everywhere, border journalism needs particular care"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/kavitha-rajagopalan> ;
     pred:kind "piece" ;
-    pred:linkName "When the border is everywhere, border journalism needs particular care"@en ;
     pred:states <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim>,
         <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim-1>,
         <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim-2>,
@@ -120,8 +116,7 @@
         <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#prediction-2>,
         <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#recommendation-2> ;
-    pred:summary "Immigration enforcement has spread well beyond the border zone, putting immigrant, exiled and in-language journalists under surveillance and threat nationwide. Rajagopalan argues that border journalists, long overlooked by a national crisis narrative, have built resilient hyperlocal and cross-border networks, and the wider news ecosystem should learn from and invest in them."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/> .
+    pred:summary "Immigration enforcement has spread well beyond the border zone, putting immigrant, exiled and in-language journalists under surveillance and threat nationwide. Rajagopalan argues that border journalists, long overlooked by a national crisis narrative, have built resilient hyperlocal and cross-border networks, and the wider news ecosystem should learn from and invest in them. Quote: \"The country as a whole has zoomed out from the border itself.\""@en .
 
 <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#prediction-1> a pred:Prediction ;
     rdfs:label "Harsh immigration enforcement tactics will continue through the coming year"@en ;
@@ -136,7 +131,7 @@
 <https://promptugal.news/id/pred/person/kavitha-rajagopalan> a pred:Person ;
     rdfs:label "Kavitha Rajagopalan"@en ;
     pred:kind "person" ;
-    pred:summary "Leads research at the Center for Community Media."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> a pred:Claim ;
     rdfs:label "Immigration enforcement has spread well beyond the border zone, putting immigrant, exiled…"@en ;

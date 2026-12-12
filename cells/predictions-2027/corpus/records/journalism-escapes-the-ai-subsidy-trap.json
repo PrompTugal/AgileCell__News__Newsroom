@@ -6,7 +6,7 @@
     "id": "stale-grut",
     "role": null,
     "organisation": null,
-    "note": "Leads technology and free expression work at the Fritt Ord Foundation."
+    "role_as_stated": "Ståle Grut is project lead for technology and freedom of expression at the Fritt Ord Foundation."
   },
   "headline": "Journalism escapes the AI subsidy trap",
   "thesis": "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. Grut predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration.",
@@ -77,8 +77,8 @@
       "said": "Cited on financial pressures from the AI boom."
     }
   ],
-  "quote": null,
-  "quote_status": null,
+  "quote": "Running open models on hardware inside the newsroom is key to journalistic independence.",
+  "quote_status": "as-extracted",
   "recommendations": [
     "Run open models on in-house hardware to protect data, sources and independence.",
     "Build robust systems before a crisis rather than after.",
@@ -120,6 +120,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/journalism-escapes-the-ai-subsidy-trap.json",
-    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

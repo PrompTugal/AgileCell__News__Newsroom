@@ -1,6 +1,5 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#evidence-1> a pred:Evidence ;
     rdfs:label "around 150"@en ;
@@ -9,10 +8,9 @@
     pred:supports <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#claim> .
 
 <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#piece> a pred:Piece ;
-    rdfs:label "Gabe Schneider's prediction"@en ;
+    rdfs:label "Another year of pretending newsrooms never promised to diversify"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/gabe-schneider> ;
     pred:kind "piece" ;
-    pred:linkName "Another year of pretending newsrooms never promised to diversify"@en ;
     pred:states <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#claim>,
         <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#claim-1>,
         <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#claim-2>,
@@ -22,13 +20,12 @@
         <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#prediction-1>,
         <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#recommendation-2> ;
-    pred:summary "The modest diversity commitments newsrooms made after George Floyd's murder in 2020 have been quietly abandoned. Schneider argues that in 2027 leaders preoccupied with revenue and new formats will act as if those promises were never made, and that equity requires sustained investment and continued outside pressure."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/> .
+    pred:summary "The modest diversity commitments newsrooms made after George Floyd's murder in 2020 have been quietly abandoned. Schneider argues that in 2027 leaders preoccupied with revenue and new formats will act as if those promises were never made, and that equity requires sustained investment and continued outside pressure. Quote: \"DEI is not a buzzword.\""@en .
 
 <https://promptugal.news/id/pred/person/gabe-schneider> a pred:Person ;
     rdfs:label "Gabe Schneider"@en ;
     pred:kind "person" ;
-    pred:summary "Founder and co-director of The Objective."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/#claim-1> a pred:Claim ;
     rdfs:label "After 2020, many newsrooms apologised and pledged better coverage and staff that…"@en ;

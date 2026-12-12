@@ -1,6 +1,5 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#evidence-1> a pred:Evidence ;
     rdfs:label "8-billion-agent"@en ;
@@ -15,10 +14,9 @@
     pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#piece> a pred:Piece ;
-    rdfs:label "Swapneel Mehta's prediction"@en ;
+    rdfs:label "Newsrooms will use simulation intelligence to predict audience behavior"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/swapneel-mehta> ;
     pred:kind "piece" ;
-    pred:linkName "Newsrooms will use simulation intelligence to predict audience behavior"@en ;
     pred:states <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim-1>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim-2>,
@@ -28,13 +26,12 @@
         <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#prediction-1>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#recommendation-2> ;
-    pred:summary "Mehta argues that 'simulation intelligence', using digital twins of people run many times to estimate responses, is a more useful frame than superintelligence. Drawing on its history in physics, economics and robotics, Mehta predicts newsrooms will adopt LLM-based simulations to model audience responses, while warning that changing conditions limit such predictions."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/> .
+    pred:summary "Mehta argues that 'simulation intelligence', using digital twins of people run many times to estimate responses, is a more useful frame than superintelligence. Drawing on its history in physics, economics and robotics, Mehta predicts newsrooms will adopt LLM-based simulations to model audience responses, while warning that changing conditions limit such predictions. Quote: \"newsrooms will warm up to audience response modeling using predictive simulations.\""@en .
 
 <https://promptugal.news/id/pred/person/swapneel-mehta> a pred:Person ;
     rdfs:label "Swapneel Mehta"@en ;
     pred:kind "person" ;
-    pred:summary "Co-founded and leads SimPPL, a non-profit research lab."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior/#claim-1> a pred:Claim ;
     rdfs:label "Simulation intelligence uses stochastic digital twins run repeatedly to produce more…"@en ;

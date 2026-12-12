@@ -6,7 +6,7 @@
     "id": "burt-herman",
     "role": null,
     "organisation": null,
-    "note": "Co-founded Hacks/Hackers and remains a principal."
+    "role_as_stated": "Burt Herman is co-founder and principal of Hacks/Hackers."
   },
   "headline": "Now we will all build",
   "thesis": "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight.",
@@ -58,8 +58,8 @@
       "said": "Cited for a study on how AI is changing work."
     }
   ],
-  "quote": null,
-  "quote_status": null,
+  "quote": "Coding agents are generally good at helping people think of potential edge cases",
+  "quote_status": "as-extracted",
   "recommendations": [
     "Let journalists build tools for their own problems with AI coding assistants.",
     "Test, secure and monitor AI-built tools for edge cases.",
@@ -89,6 +89,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/now-we-will-all-build.json",
-    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

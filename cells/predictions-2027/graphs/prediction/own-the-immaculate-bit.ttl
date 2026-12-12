@@ -3,11 +3,10 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#piece> a pred:Piece ;
-    rdfs:label "Matt Karolian's prediction"@en ;
+    rdfs:label "Own the immaculate bit"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/matt-karolian> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "Own the immaculate bit"@en ;
     pred:states <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#claim>,
         <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#claim-1>,
         <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#claim-2>,
@@ -20,13 +19,13 @@
         <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#recommendation-4> ;
-    pred:summary "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. Karolian predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs."@en ;
+    pred:summary "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. Karolian predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs. Quote: \"Nobody else makes immaculate bits at our scale.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/> .
 
 <https://promptugal.news/id/pred/person/matt-karolian> a pred:Person ;
     rdfs:label "Matt Karolian"@en ;
     pred:kind "person" ;
-    pred:summary "Leads platforms and AI work at Boston Globe Media."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/own-the-immaculate-bit/#claim-1> a pred:Claim ;
     rdfs:label "Original first-hand records of events are the scarcest input for AI"@en ;

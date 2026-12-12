@@ -6,7 +6,7 @@
     "id": "nik-usher",
     "role": null,
     "organisation": null,
-    "note": "Teaches at the University of San Diego."
+    "role_as_stated": "Nik Usher is an associate professor at the University of San Diego."
   },
   "headline": "Newsrooms' bad romance with prediction markets",
   "thesis": "Usher argues that news organisations' 2026 partnerships with prediction markets such as Kalshi and Polymarket repeat a familiar pattern of courting tech firms for reach and revenue, then being discarded once those firms have gained legitimacy. The deals lend credibility to companies with questionable ties and practices while giving newsrooms modest income, and they risk eroding public trust further.",
@@ -66,8 +66,8 @@
       "said": "Backed Polymarket's election betting."
     }
   ],
-  "quote": null,
-  "quote_status": null,
+  "quote": "People lie with money all the time, and news organizations should stop being duped.",
+  "quote_status": "as-extracted",
   "recommendations": [
     "Avoid or exit partnerships with prediction markets.",
     "Do not adopt the industry's 'event contracts' language; call it gambling.",
@@ -103,6 +103,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-bad-romance-with-prediction-markets.json",
-    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

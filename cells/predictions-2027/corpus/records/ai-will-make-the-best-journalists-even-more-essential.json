@@ -6,7 +6,7 @@
     "id": "phoebe-connelly",
     "role": null,
     "organisation": null,
-    "note": "Leads AI strategy for newsroom products at Bloomberg."
+    "role_as_stated": "leads AI strategy for content creation products at Bloomberg"
   },
   "headline": "AI will make the best journalists even more essential",
   "thesis": "Drawing on Connelly's dissertation research with OSINT investigative journalists, Connelly argues newsrooms should stop debating job losses and use AI throughout reporting, learning tools by applying them to real problems. Because LLMs handle publicly available information well, human journalists' value lies in uncovering what is not public.",
@@ -25,8 +25,8 @@
       "said": "Author's employer, where Connelly leads AI strategy for content creation products"
     }
   ],
-  "quote": null,
-  "quote_status": null,
+  "quote": "LLMs are a means to an end.",
+  "quote_status": "as-extracted",
   "recommendations": [
     "Use AI tools hands-on in real reporting to learn them.",
     "Take care with sensitive material and sources when using AI.",
@@ -56,6 +56,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/ai-will-make-the-best-journalists-even-more-essential.json",
-    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

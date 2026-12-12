@@ -6,7 +6,7 @@
     "id": "amanda-zamora",
     "role": null,
     "organisation": null,
-    "note": "Founded Agencia Media, an audience strategy consultancy."
+    "role_as_stated": "founder and principal of Agencia Media, an audience strategy consultancy"
   },
   "headline": "Without investment, the Spanish-language gap will widen",
   "thesis": "There is clear unmet demand for Spanish-language news and podcasts, yet legacy publishers are cutting Spanish-language staff and leaning on AI translation. Zamora predicts the supply gap will widen in 2027 without more investment, and argues Spanish-first journalism must start from community questions, not translation, backed by multiyear funding and partnerships.",
@@ -91,8 +91,8 @@
       "said": "fights Spanish-language misinformation through media allies; an Agencia Media client"
     }
   ],
-  "quote": null,
-  "quote_status": null,
+  "quote": "As Spanish-first outlets know best, translation alone isn't an audience strategy.",
+  "quote_status": "as-extracted",
   "recommendations": [
     "Give Spanish-first outlets unrestricted, multiyear grants supporting diversified revenue.",
     "Legacy newsrooms should partner with Spanish-first outlets to share resources and expand coverage.",
@@ -119,6 +119,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/without-investment-the-spanish-language-gap-will-widen.json",
-    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

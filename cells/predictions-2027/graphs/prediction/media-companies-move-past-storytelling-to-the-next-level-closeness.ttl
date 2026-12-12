@@ -16,11 +16,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim> .
 
 <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#piece> a pred:Piece ;
-    rdfs:label "Nico Gendron's prediction"@en ;
+    rdfs:label "Media companies move past \"storytelling\" to the next level: closeness"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/nico-gendron> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "Media companies move past \"storytelling\" to the next level: closeness"@en ;
     pred:states <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim>,
         <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim-1>,
         <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim-2>,
@@ -31,13 +30,13 @@
         <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#prediction-2>,
         <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#recommendation-2> ;
-    pred:summary "Gendron argues that while brands and newsrooms have embraced storytelling, stories are no longer scarce; closeness through direct, ongoing conversation with audiences is. Creator roles and comment sections have not delivered it, but community infrastructure such as Substack Chat has, and media firms that treat audiences as peers will prove more resilient."@en ;
+    pred:summary "Gendron argues that while brands and newsrooms have embraced storytelling, stories are no longer scarce; closeness through direct, ongoing conversation with audiences is. Creator roles and comment sections have not delivered it, but community infrastructure such as Substack Chat has, and media firms that treat audiences as peers will prove more resilient. Quote: \"While storytelling isn't scarce, closeness is.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/> .
 
 <https://promptugal.news/id/pred/person/nico-gendron> a pred:Person ;
     rdfs:label "Nico Gendron"@en ;
     pred:kind "person" ;
-    pred:summary "Consultant on consumer products and the teams behind them."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim-1> a pred:Claim ;
     rdfs:label "Tom Foremski's idea that every company is a media company still holds"@en ;

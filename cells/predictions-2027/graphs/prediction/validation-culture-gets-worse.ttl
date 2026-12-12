@@ -3,11 +3,10 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#piece> a pred:Piece ;
-    rdfs:label "Jon Ralston's prediction"@en ;
+    rdfs:label "Validation culture gets worse"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/jon-ralston> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "Validation culture gets worse"@en ;
     pred:states <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#claim>,
         <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#claim-1>,
         <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#claim-2>,
@@ -20,13 +19,13 @@
         <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#recommendation-4> ;
-    pred:summary "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. Ralston predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans."@en ;
+    pred:summary "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. Ralston predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans. Quote: \"Anyone with an IP address these days can claim to be a journalist.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/> .
 
 <https://promptugal.news/id/pred/person/jon-ralston> a pred:Person ;
     rdfs:label "Jon Ralston"@en ;
     pred:kind "person" ;
-    pred:summary "Founded and leads The Nevada Independent, a non-profit news site."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#claim-1> a pred:Claim ;
     rdfs:label "Nearly anyone online can claim to be a journalist"@en ;

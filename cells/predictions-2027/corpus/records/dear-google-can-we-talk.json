@@ -6,7 +6,7 @@
     "id": "sumi-aggarwal",
     "role": null,
     "organisation": null,
-    "note": "Long-serving newsroom leader and author."
+    "role_as_stated": "Sumi Aggarwal is a longtime newsroom leader and author of After the Algorithm."
   },
   "headline": "Dear Google: Can we talk?",
   "thesis": "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms bending to Google's search rules, Google has prioritised AI Overviews that keep users on its own pages and cut publisher traffic sharply. Having seen Facebook do the same, publishers should stop waiting for platforms and invest in loyal, direct audiences in 2027.",
@@ -42,8 +42,8 @@
       "said": "Source of the traffic decline figure."
     }
   ],
-  "quote": null,
-  "quote_status": null,
+  "quote": "It's not us, Google. It's you.",
+  "quote_status": "as-extracted",
   "recommendations": [
     "Focus on direct visitors, newsletter subscribers and event attendees.",
     "Collect audience contact information and engage readers where they are.",
@@ -70,6 +70,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/dear-google-can-we-talk.json",
-    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

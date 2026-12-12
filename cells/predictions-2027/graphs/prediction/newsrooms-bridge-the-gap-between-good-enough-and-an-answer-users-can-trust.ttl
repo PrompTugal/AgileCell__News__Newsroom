@@ -9,11 +9,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#piece> a pred:Piece ;
-    rdfs:label "Ariel Zirulnick's prediction"@en ;
+    rdfs:label "Newsrooms bridge the gap between “good enough” and an answer users can trust"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ariel-zirulnick> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "Newsrooms bridge the gap between “good enough” and an answer users can trust"@en ;
     pred:states <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim>,
         <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim-1>,
         <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim-2>,
@@ -27,13 +26,13 @@
         <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#recommendation-4> ;
-    pred:summary "People increasingly start with LLMs or social feeds, getting answers that are good enough for straightforward questions but unreliable for high-stakes local decisions. Zirulnick predicts some local newsrooms in 2027 will stop acting as the first stop for information and become the trusted second stop, where people verify what they have heard."@en ;
+    pred:summary "People increasingly start with LLMs or social feeds, getting answers that are good enough for straightforward questions but unreliable for high-stakes local decisions. Zirulnick predicts some local newsrooms in 2027 will stop acting as the first stop for information and become the trusted second stop, where people verify what they have heard. Quote: \"Notice where they didn’t go: to a journalist.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/> .
 
 <https://promptugal.news/id/pred/person/ariel-zirulnick> a pred:Person ;
     rdfs:label "Ariel Zirulnick"@en ;
     pred:kind "person" ;
-    pred:summary "Founded The Bell, a school news outlet for Miami parents."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/#claim-1> a pred:Claim ;
     rdfs:label "Miami-Dade parents moved from spreadsheets and group chats to ChatGPT, but found its…"@en ;

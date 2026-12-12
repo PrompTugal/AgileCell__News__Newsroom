@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim-1> a pred:Claim ;
     rdfs:label "App blockers such as Brick, dumbphones and phone-free events are rising in popularity"@en ;
@@ -37,10 +36,9 @@
     pred:summary "Author's employer."@en .
 
 <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#piece> a pred:Piece ;
-    rdfs:label "Nisha Chittal's prediction"@en ;
+    rdfs:label "News orgs will think about how to not get Bricked"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/nisha-chittal> ;
     pred:kind "piece" ;
-    pred:linkName "News orgs will think about how to not get Bricked"@en ;
     pred:states <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim>,
         <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim-1>,
         <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim-2>,
@@ -48,9 +46,8 @@
         <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#prediction-1>,
         <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#recommendation-2> ;
-    pred:summary "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. Chittal argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/> .
+    pred:summary "Chittal observes growing interest in cutting screen time through app blockers, dumbphones and phone-free events, which threatens digital outlets that depend on screen attention. Chittal argues news organisations must make every minute of consumption feel worthwhile so they are not blocked out of people's lives. Quote: \"Every minute that people spend consuming our journalism must feel worthwhile.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> .
 
 <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Judge each story by whether it is worth the audience's limited screen time"@en ;
@@ -67,7 +64,7 @@
 <https://promptugal.news/id/pred/person/nisha-chittal> a pred:Person ;
     rdfs:label "Nisha Chittal"@en ;
     pred:kind "person" ;
-    pred:summary "Senior development executive and chief of staff at Vox."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/rachel-glickhouse> .
 
 <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#prediction-1> a pred:Prediction ;
@@ -76,17 +73,15 @@
     pred:summary "News organisations will confront the screen-time backlash this year and rethink content value accordingly."@en .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> a pred:Piece ;
-    rdfs:label "Rachel Glickhouse's prediction"@en ;
+    rdfs:label "Newsrooms will go offline to AI-proof their audience strategy"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/rachel-glickhouse> ;
     pred:kind "piece" ;
-    pred:linkName "Newsrooms will go offline to AI-proof their audience strategy"@en ;
-    pred:summary "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. Glickhouse surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/> .
+    pred:summary "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. Glickhouse surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix. Quote: \"Sometimes, all it takes is an experiment.\""@en .
 
 <https://promptugal.news/id/pred/person/rachel-glickhouse> a pred:Person ;
     rdfs:label "Rachel Glickhouse"@en ;
     pred:kind "person" ;
-    pred:summary "Directs partnerships at Grist."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/#claim> a pred:Claim ;
     rdfs:label "Chittal observes growing interest in cutting screen time through app blockers, dumbphones…"@en ;

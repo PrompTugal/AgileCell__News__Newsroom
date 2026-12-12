@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#claim-1> a pred:Claim ;
     rdfs:label "Nearly anyone online can claim to be a journalist"@en ;
@@ -33,10 +32,9 @@
     pred:summary "Author's nonprofit outlet, which aims to help readers make sense of a chaotic world."@en .
 
 <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#piece> a pred:Piece ;
-    rdfs:label "Jon Ralston's prediction"@en ;
+    rdfs:label "Validation culture gets worse"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/jon-ralston> ;
     pred:kind "piece" ;
-    pred:linkName "Validation culture gets worse"@en ;
     pred:states <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#claim>,
         <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#claim-1>,
         <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#claim-2>,
@@ -49,9 +47,8 @@
         <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#recommendation-4> ;
-    pred:summary "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. Ralston predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/> .
+    pred:summary "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. Ralston predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans. Quote: \"Anyone with an IP address these days can claim to be a journalist.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#piece> .
 
 <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Demonstrate adaptability"@en ;
@@ -80,16 +77,14 @@
 <https://promptugal.news/id/pred/person/jon-ralston> a pred:Person ;
     rdfs:label "Jon Ralston"@en ;
     pred:kind "person" ;
-    pred:summary "Founded and leads The Nevada Independent, a non-profit news site."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/anthony-nadler> .
 
 <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#piece> a pred:Piece ;
-    rdfs:label "Anthony Nadler's prediction"@en ;
+    rdfs:label "Partisan media will compete to narrate American discontent"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/anthony-nadler> ;
     pred:kind "piece" ;
-    pred:linkName "Partisan media will compete to narrate American discontent"@en ;
-    pred:summary "Nadler argues that after the 2026 midterms American discontent is widespread but politically unformed, and voters are dealigning rather than simply polarising. As traditional political homes such as local news, unions and churches erode, online political voices fill the gap, and partisan media on both sides will fight to give that discontent meaning. Progressives have momentum, but the Right's media power is underestimated."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/> .
+    pred:summary "Nadler argues that after the 2026 midterms American discontent is widespread but politically unformed, and voters are dealigning rather than simply polarising. As traditional political homes such as local news, unions and churches erode, online political voices fill the gap, and partisan media on both sides will fight to give that discontent meaning. Progressives have momentum, but the Right's media power is underestimated. Quote: \"Trust in institutions will remain low and cynicism high.\""@en .
 
 <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#prediction-1> a pred:Prediction ;
     rdfs:label "Partisan sites posing as news and using AI to manipulate will multiply"@en ;
@@ -109,7 +104,7 @@
 <https://promptugal.news/id/pred/person/anthony-nadler> a pred:Person ;
     rdfs:label "Anthony Nadler"@en ;
     pred:kind "person" ;
-    pred:summary "Teaches media and communication at Ursinus College."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#claim> a pred:Claim ;
     rdfs:label "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as…"@en ;

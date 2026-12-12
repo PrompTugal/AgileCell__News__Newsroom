@@ -70,16 +70,15 @@ def main():
         f"Source: <{SOURCE}>. Built {built_at}. {len(records)} records.",
         "",
         "Records are built from the lead's per-page extracts (fetched 11 December 2026), one per piece. "
-        "Theses, claims and recommendations are paraphrase. The records keep no quotes and no copied bios "
-        "(cl-6.rights, 12 Dec 2026): each author has our own one-line note, and each headline appears only "
-        "as the text of the link to the original. Figures the page does not link carry the "
-        "label `author, unsourced`. Status `fact-checked` means the figures were checked again.",
+        "Theses, claims and recommendations are paraphrase. Quotes are as extracted (near-verbatim, 20 words "
+        "or fewer) and are used only with a link to the original. Figures the page does not link carry the "
+        "label `author, unsourced`. Status `fact-checked` means the quote and figures were checked again.",
         "",
         f"Pieces listed on the collection page but not yet extracted: {pending_n} (see `pending.json`).",
         "",
         "Status counts: " + ", ".join(f"{k}: {v}" for k, v in sorted(status_counts.items())) + ".",
         "",
-        "| Author | Our note | Theme | Piece | Verification |",
+        "| Author | Organisation | Theme | Piece | Verification |",
         "| --- | --- | --- | --- | --- |",
     ]
     for r in records:
@@ -87,7 +86,7 @@ def main():
         themes = ", ".join(THEME_LABELS.get(t, t) for t in r.get("themes", []))
         label = r["headline"] or (r["slug"] if not r["slug"].startswith("tbc-") else "slug to be confirmed")
         lines.append(
-            f"| {cell(a['name'])} | {cell(a.get('note')) or 'no note'} | {cell(themes)} | "
+            f"| {cell(a['name'])} | {cell(a.get('organisation')) or 'not stated'} | {cell(themes)} | "
             f"[{cell(label)}]({r['url']}) | {r['verification']['status']} |"
         )
     lines.append("")

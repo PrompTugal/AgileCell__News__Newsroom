@@ -3,11 +3,10 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#piece> a pred:Piece ;
-    rdfs:label "David Sleight's prediction"@en ;
+    rdfs:label "Shattered is a choice"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/david-sleight> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "Shattered is a choice"@en ;
     pred:states <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#claim>,
         <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#claim-1>,
         <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#claim-2>,
@@ -22,13 +21,13 @@
         <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#recommendation-4> ;
-    pred:summary "Revisiting Sleight's bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech. Media owners who complied early with the administration will not become defenders of journalism, so journalists and independent institutions must band together and refuse to treat the damage as permanent."@en ;
+    pred:summary "Revisiting Sleight's bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech. Media owners who complied early with the administration will not become defenders of journalism, so journalists and independent institutions must band together and refuse to treat the damage as permanent. Quote: \"Bad actors have spent two years shattering norms.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/shattered-is-a-choice/> .
 
 <https://promptugal.news/id/pred/person/david-sleight> a pred:Person ;
     rdfs:label "David Sleight"@en ;
     pred:kind "person" ;
-    pred:summary "Runs Stuntbox, a design and media consultancy."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#claim-1> a pred:Claim ;
     rdfs:label "The local news outlook remains bleak with only a few bright spots"@en ;

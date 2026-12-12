@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#claim-1> a pred:Claim ;
     rdfs:label "The local news outlook remains bleak with only a few bright spots"@en ;
@@ -49,10 +48,9 @@
     pred:summary "author's consultancy"@en .
 
 <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#piece> a pred:Piece ;
-    rdfs:label "David Sleight's prediction"@en ;
+    rdfs:label "Shattered is a choice"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/david-sleight> ;
     pred:kind "piece" ;
-    pred:linkName "Shattered is a choice"@en ;
     pred:states <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#claim>,
         <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#claim-1>,
         <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#claim-2>,
@@ -67,9 +65,8 @@
         <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#recommendation-4> ;
-    pred:summary "Revisiting Sleight's bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech. Media owners who complied early with the administration will not become defenders of journalism, so journalists and independent institutions must band together and refuse to treat the damage as permanent."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/shattered-is-a-choice/> .
+    pred:summary "Revisiting Sleight's bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech. Media owners who complied early with the administration will not become defenders of journalism, so journalists and independent institutions must band together and refuse to treat the damage as permanent. Quote: \"Bad actors have spent two years shattering norms.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece> .
 
 <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Journalists and aligned independent institutions should band together to build collective…"@en ;
@@ -98,16 +95,14 @@
 <https://promptugal.news/id/pred/person/david-sleight> a pred:Person ;
     rdfs:label "David Sleight"@en ;
     pred:kind "person" ;
-    pred:summary "Runs Stuntbox, a design and media consultancy."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/james-salanga> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece> a pred:Piece ;
-    rdfs:label "James Salanga's prediction"@en ;
+    rdfs:label "Newsrooms stop accepting generative AI as the solution to the industry's problems"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/james-salanga> ;
     pred:kind "piece" ;
-    pred:linkName "Newsrooms stop accepting generative AI as the solution to the industry's problems"@en ;
-    pred:summary "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. Salanga predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/> .
+    pred:summary "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. Salanga predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix. Quote: \"Publishers should be experimenting as much as possible.\""@en .
 
 <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#prediction-1> a pred:Prediction ;
     rdfs:label "Established media owners' pushback against executive overreach will be halting and uneven"@en ;
@@ -132,7 +127,7 @@
 <https://promptugal.news/id/pred/person/james-salanga> a pred:Person ;
     rdfs:label "James Salanga"@en ;
     pred:kind "person" ;
-    pred:summary "Co-director of The Objective."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#claim> a pred:Claim ;
     rdfs:label "Revisiting Sleight's bleak 2025 outlook, Sleight says local news remains grim, AI…"@en ;

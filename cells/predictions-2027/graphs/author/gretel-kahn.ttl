@@ -1,26 +1,21 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/#piece> a pred:Piece ;
-    rdfs:label "Sam Mintz's prediction"@en ;
+    rdfs:label "AI detectors become must-have software for anyone working in journalism"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/sam-mintz> ;
     pred:extends <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> ;
     pred:kind "piece" ;
-    pred:linkName "AI detectors become must-have software for anyone working in journalism"@en ;
-    pred:summary "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. Mintz acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/> .
+    pred:summary "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. Mintz acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions. Quote: \"Pangram is controversial, and far from perfect.\""@en .
 
 <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#piece> a pred:Piece ;
-    rdfs:label "Emily Sweeney's prediction"@en ;
+    rdfs:label "Amid the AI slop, newsrooms will embrace the weird and authentically local"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/emily-sweeney> ;
     pred:kind "piece" ;
-    pred:linkName "Amid the AI slop, newsrooms will embrace the weird and authentically local"@en ;
-    pred:summary "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on Sweeney's own path to becoming the Globe's first social video journalist after a viral video, Sweeney predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/> .
+    pred:summary "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on Sweeney's own path to becoming the Globe's first social video journalist after a viral video, Sweeney predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards. Quote: \"It also lets viewers know that you’re human.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> .
 
 <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim-1> a pred:Claim ;
     rdfs:label "Users on platforms like Reddit increasingly accuse one another of being bots or using AI"@en ;
@@ -83,14 +78,14 @@
 <https://promptugal.news/id/pred/person/emily-sweeney> a pred:Person ;
     rdfs:label "Emily Sweeney"@en ;
     pred:kind "person" ;
-    pred:summary "Makes social video for The Boston Globe."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/gretel-kahn> .
 
 <https://promptugal.news/id/pred/person/sam-mintz> a pred:Person ;
     rdfs:label "Sam Mintz"@en ;
     pred:extends <https://promptugal.news/id/pred/person/gretel-kahn> ;
     pred:kind "person" ;
-    pred:summary "Founded and edits the local site Brookline.News."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#prediction-1> a pred:Prediction ;
     rdfs:label "Journalists will increasingly have to prove a human is behind their work"@en ;
@@ -108,24 +103,21 @@
     pred:summary "Interest will grow in tools that authenticate the human authorship of writing, similar to verified accounts."@en .
 
 <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> a pred:Piece ;
-    rdfs:label "Rachel Lobdell's prediction"@en ;
+    rdfs:label "Transparency goes mainstream"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/rachel-lobdell> ;
     pred:kind "piece" ;
-    pred:linkName "Transparency goes mainstream"@en ;
-    pred:summary "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. Lobdell sees creator standards moving from neutrality towards transparency about bias."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/> .
+    pred:summary "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. Lobdell sees creator standards moving from neutrality towards transparency about bias. Quote: \"Creators have an audience that decides, post by post, whether to keep believing them.\""@en .
 
 <https://promptugal.news/id/pred/person/rachel-lobdell> a pred:Person ;
     rdfs:label "Rachel Lobdell"@en ;
     pred:kind "person" ;
-    pred:summary "Founding head of News Creator Corps."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> a pred:Piece ;
-    rdfs:label "Gretel Kahn's prediction"@en ;
+    rdfs:label "Journalists will have to prove they're human"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/gretel-kahn> ;
     pred:complementary <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
     pred:kind "piece" ;
-    pred:linkName "Journalists will have to prove they're human"@en ;
     pred:states <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim>,
         <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim-1>,
         <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim-2>,
@@ -138,14 +130,13 @@
         <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#recommendation-3> ;
-    pred:summary "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/> .
+    pred:summary "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story. Quote: \"Audiences will want to know that there is an actual person behind the words.\""@en .
 
 <https://promptugal.news/id/pred/person/gretel-kahn> a pred:Person ;
     rdfs:label "Gretel Kahn"@en ;
     pred:complementary <https://promptugal.news/id/pred/person/rachel-lobdell> ;
     pred:kind "person" ;
-    pred:summary "Journalist at the Reuters Institute for the Study of Journalism."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#claim> a pred:Claim ;
     rdfs:label "Kahn argues that as bots and AI-generated writing spread into every corner of the…"@en ;

@@ -23,11 +23,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim> .
 
 <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#piece> a pred:Piece ;
-    rdfs:label "Sonali Verma's prediction"@en ;
+    rdfs:label "News organizations will finally understand the value of what they produce"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/sonali-verma> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "News organizations will finally understand the value of what they produce"@en ;
     pred:states <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim>,
         <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-1>,
         <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-2>,
@@ -41,13 +40,13 @@
         <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#recommendation-5> ;
-    pred:summary "Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. Verma predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide."@en ;
+    pred:summary "Verma argues news suffers from a lack of focus rather than money, trying to serve too many audiences and ignoring what users actually need despite having the data. Verma predicts that in 2027, prompted by useful AI answer engines, news organisations will define what is distinctive, foreground human journalists and process, and recognise the value of their underlying knowledge, with examples already emerging worldwide. Quote: \"2027 will bring more examples like this and help us build sustainable news businesses.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/> .
 
 <https://promptugal.news/id/pred/person/sonali-verma> a pred:Person ;
     rdfs:label "Sonali Verma"@en ;
     pred:kind "person" ;
-    pred:summary "Leads newsroom innovation work at INMA and coaches newsroom AI projects."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/#claim-1> a pred:Claim ;
     rdfs:label "Newsrooms produce what they think is a good idea rather than what users need, and often…"@en ;

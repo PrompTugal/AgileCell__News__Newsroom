@@ -9,11 +9,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim> .
 
 <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#piece> a pred:Piece ;
-    rdfs:label "Meredith Artley's prediction"@en ;
+    rdfs:label "A year of scrappy innovations and experiments"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/meredith-artley> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "A year of scrappy innovations and experiments"@en ;
     pred:states <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim>,
         <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim-1>,
         <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim-2>,
@@ -24,13 +23,13 @@
         <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#prediction-2>,
         <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#recommendation-2> ;
-    pred:summary "Public media stations without federal funding, along with commercial media, face instability from consolidation, AI-generated content and deteriorating platforms. Artley argues this turbulence is also a catalyst, predicting 2027 will be full of scrappy experiments, and that strong demand for trusted human-made local journalism gives cause for hope."@en ;
+    pred:summary "Public media stations without federal funding, along with commercial media, face instability from consolidation, AI-generated content and deteriorating platforms. Artley argues this turbulence is also a catalyst, predicting 2027 will be full of scrappy experiments, and that strong demand for trusted human-made local journalism gives cause for hope. Quote: \"But this instability is also a terrific catalyst for change.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/> .
 
 <https://promptugal.news/id/pred/person/meredith-artley> a pred:Person ;
     rdfs:label "Meredith Artley"@en ;
     pred:kind "person" ;
-    pred:summary "Heads Hawaiʻi Public Radio as president and chief executive."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#claim-1> a pred:Claim ;
     rdfs:label "Community support for Hawaiʻi Public Radio surged after the 2025 rescission but has since…"@en ;

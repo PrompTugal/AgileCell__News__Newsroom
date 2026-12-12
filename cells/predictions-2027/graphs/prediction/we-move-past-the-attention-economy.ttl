@@ -3,11 +3,10 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#piece> a pred:Piece ;
-    rdfs:label "AX Mina's prediction"@en ;
+    rdfs:label "We move past the attention economy"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ax-mina> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "We move past the attention economy"@en ;
     pred:states <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#claim>,
         <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#claim-1>,
         <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#claim-2>,
@@ -20,13 +19,13 @@
         <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#recommendation-4> ;
-    pred:summary "Mina argues that the attention economy is saturated and audiences' capacity for news is strained, so journalism should invest in demand-side work: finding out what people actually need and building lasting relationships around it. Drawing on the idea of an 'intention economy', Mina warns that generative AI firms will compete to shape what users ask next, and says local outlets, embedded in their communities, are well placed to respond."@en ;
+    pred:summary "Mina argues that the attention economy is saturated and audiences' capacity for news is strained, so journalism should invest in demand-side work: finding out what people actually need and building lasting relationships around it. Drawing on the idea of an 'intention economy', Mina warns that generative AI firms will compete to shape what users ask next, and says local outlets, embedded in their communities, are well placed to respond. Quote: \"Searls’s intention economy is a vision and not a current reality.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/> .
 
 <https://promptugal.news/id/pred/person/ax-mina> a pred:Person ;
     rdfs:label "AX Mina"@en ;
     pred:kind "person" ;
-    pred:summary "Supports newsrooms at the American Journalism Project; News Product Alliance board."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#claim-1> a pred:Claim ;
     rdfs:label "Competing purely for attention is a losing game as feeds grow noisier and audience…"@en ;

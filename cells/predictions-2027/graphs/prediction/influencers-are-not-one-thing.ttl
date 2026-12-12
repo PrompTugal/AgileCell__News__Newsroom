@@ -21,11 +21,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#claim> .
 
 <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#piece> a pred:Piece ;
-    rdfs:label "Angèle Christin's prediction"@en ;
+    rdfs:label "Influencers are not one thing"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/angele-christin> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "Influencers are not one thing"@en ;
     pred:states <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#claim>,
         <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#claim-1>,
         <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#claim-2>,
@@ -36,13 +35,13 @@
         <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#prediction-2>,
         <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#recommendation-2> ;
-    pred:summary "Christin argues that 'influencer' lumps together very different careers, and that a creator's revenue model shapes what they publish. From seven years of research Christin identifies hucksters (sponsorship), entertainers (platform ad shares) and gurus (direct audience payments), each with distinct content incentives that AI is amplifying."@en ;
+    pred:summary "Christin argues that 'influencer' lumps together very different careers, and that a creator's revenue model shapes what they publish. From seven years of research Christin identifies hucksters (sponsorship), entertainers (platform ad shares) and gurus (direct audience payments), each with distinct content incentives that AI is amplifying. Quote: \"In 2027, we need to change how we talk about social media influencers.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/> .
 
 <https://promptugal.news/id/pred/person/angele-christin> a pred:Person ;
     rdfs:label "Angèle Christin"@en ;
     pred:kind "person" ;
-    pred:summary "Teaches communication at Stanford University."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#claim-1> a pred:Claim ;
     rdfs:label "Sponsorship-funded 'hucksters' are pushed by brand safety towards bland, consumerist…"@en ;

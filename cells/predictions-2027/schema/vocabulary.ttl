@@ -125,11 +125,6 @@ pred:kind a owl:DatatypeProperty ;
     rdfs:comment "The node kind as written in the graph JSON (claim, evidence, ...)."@en ;
     rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
 
-pred:linkName a owl:DatatypeProperty ;
-    rdfs:label "linkName"@en ;
-    rdfs:comment "On a piece: the original's headline, used only as the text of the link to it (schema:url); never a label (cl-6.rights, 12 Dec 2026)."@en ;
-    rdfs:isDefinedBy <https://promptugal.news/ns/pred> .
-
 pred:note a owl:DatatypeProperty ;
     rdfs:label "note"@en ;
     rdfs:comment "Free text on an edge, such as why two pieces agree or disagree; attached to an rdf:Statement."@en ;

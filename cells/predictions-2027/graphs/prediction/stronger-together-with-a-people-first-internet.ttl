@@ -3,11 +3,10 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#piece> a pred:Piece ;
-    rdfs:label "Bernadette Meehan's prediction"@en ;
+    rdfs:label "Stronger together with a people-first internet"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/bernadette-meehan> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "Stronger together with a people-first internet"@en ;
     pred:states <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim>,
         <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-1>,
         <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-2>,
@@ -20,13 +19,13 @@
         <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#recommendation-4> ;
-    pred:summary "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. Meehan predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one."@en ;
+    pred:summary "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. Meehan predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one. Quote: \"The promise of artificial intelligence should be to make human-produced knowledge more valuable, not less.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/> .
 
 <https://promptugal.news/id/pred/person/bernadette-meehan> a pred:Person ;
     rdfs:label "Bernadette Meehan"@en ;
     pred:kind "person" ;
-    pred:summary "Leads the Wikimedia Foundation as chief executive."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#claim-1> a pred:Claim ;
     rdfs:label "Content is scraped without permission or credit and chatbots do not send users back to…"@en ;

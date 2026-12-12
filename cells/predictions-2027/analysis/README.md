@@ -49,8 +49,7 @@ Run `python3 analysis/build.py` from the cell folder after any corpus or judgeme
 - **Type of evidence.** This is the type of evidence a piece offers for its case, not a measure of how good that evidence is: a piece rated data can rest on weak figures, and an opinion piece can be sound argument. Start from the record's `evidence_type`. A piece citing a named study or report is at
   least mixed; "data" needs named figures under the prediction. Corrections carry a note. `build.py`
   flags any opinion or anecdote piece with a named source that has no judgement yet.
-- **Stakes.** Judged from the author's bio line as extracted, only (the records no longer keep it since 12 Dec 2026;
-  `stakes.json` now carries our own `author_note` beside each judgement). "None evident" where the stated role gives no
+- **Stakes.** From `author.role_as_stated` only. "None evident" where the stated role gives no
   organisation that gains.
 - **Checkable.** Every prediction the records flag `checkable`, with a method written by hand.
 - **Frozen before any result (11 December 2026).** For each of the 16, `judgement/checkable.json`

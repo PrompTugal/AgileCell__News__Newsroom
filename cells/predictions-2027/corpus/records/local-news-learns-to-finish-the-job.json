@@ -6,7 +6,7 @@
     "id": "nina-ignaczak",
     "role": null,
     "organisation": null,
-    "note": "Founded Planet Detroit."
+    "role_as_stated": "Nina Ignaczak is the founder of Planet Detroit and inventor of the Civic Action Toolbox."
   },
   "headline": "Local news learns to finish the job",
   "thesis": "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on Ignaczak's planning background and Tom Rosenstiel's argument that journalism should help people improve communities, Ignaczak predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox.",
@@ -38,8 +38,8 @@
       "said": "Tool offering meeting calendars, official contacts and engagement tips, now being built for other newsrooms."
     }
   ],
-  "quote": null,
-  "quote_status": null,
+  "quote": "Journalism has a last-mile problem.",
+  "quote_status": "as-extracted",
   "recommendations": [
     "Keep producing compelling reporting that makes people care.",
     "Add practical civic information: decision-makers, contacts, upcoming meetings, related organisations.",
@@ -67,6 +67,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/local-news-learns-to-finish-the-job.json",
-    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

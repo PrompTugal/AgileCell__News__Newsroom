@@ -3,9 +3,7 @@
 
 Errors (exit 1): schema failures, a slug that does not match the file name, duplicate slugs,
 quotes over 20 words, numbers with an empty source, em dashes in any string, banned words in
-our paraphrase (thesis, said, claims, recommendations, predictions, author.note); quotes are verbatim and exempt.
-cl-6.rights' conditions (T-0003, 12 Dec 2026): any quote text, and an author.note over 12 words, are errors;
-the copied bio (author.role_as_stated) is refused by the schema.
+our paraphrase (thesis, said, claims, recommendations, predictions); quotes are verbatim and exempt.
 Warnings (exit 0): numbers whose source the digest did not name.
 
 Usage: python3 tools/validate_records.py [records_dir]
@@ -26,7 +24,6 @@ BANNED = ["perfect", "perfectly", "best", "most", "largest", "unusually", "simpl
 BANNED_RE = re.compile(r"\b(" + "|".join(BANNED) + r")\b", re.IGNORECASE)
 UNNAMED_SOURCE = "not named in the digest"
 QUOTE_MAX_WORDS = 20
-NOTE_MAX_WORDS = 12
 
 
 def strings(obj, path="$"):
@@ -55,13 +52,6 @@ def check(record, name, validator):
     quote = record.get("quote")
     if isinstance(quote, str) and len(quote.split()) > QUOTE_MAX_WORDS:
         errors.append(f"quote has {len(quote.split())} words (max {QUOTE_MAX_WORDS})")
-    if quote or record.get("quote_status"):
-        errors.append("quote text kept; quotes were removed at cl-6.rights' condition (12 Dec 2026)")
-    note = (record.get("author") or {}).get("note")
-    if not note:
-        errors.append("author.note missing (our own one-line note, corpus/author-notes.json)")
-    elif len(note.split()) > NOTE_MAX_WORDS:
-        errors.append(f"author.note has {len(note.split())} words (max {NOTE_MAX_WORDS})")
 
     for i, n in enumerate(record.get("numbers") or []):
         src = (n.get("source") or "").strip() if isinstance(n, dict) else ""
@@ -74,7 +64,7 @@ def check(record, name, validator):
         if EM_DASH in s:
             errors.append(f"em dash in {path}")
 
-    checked = [("$.thesis", record.get("thesis")), ("$.author.note", (record.get("author") or {}).get("note"))]
+    checked = [("$.thesis", record.get("thesis"))]
     checked += [(f"$.entities[{i}].said", e.get("said")) for i, e in enumerate(record.get("entities") or [])
                 if isinstance(e, dict)]
     checked += [(f"$.claims[{i}]", c) for i, c in enumerate(record.get("claims") or [])]

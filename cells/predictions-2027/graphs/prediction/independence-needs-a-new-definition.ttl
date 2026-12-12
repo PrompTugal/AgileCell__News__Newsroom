@@ -9,11 +9,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim> .
 
 <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> a pred:Piece ;
-    rdfs:label "Kerri Hoffman's prediction"@en ;
+    rdfs:label "Independence needs a new definition"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/kerri-hoffman> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "Independence needs a new definition"@en ;
     pred:states <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim>,
         <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-1>,
         <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-2>,
@@ -24,13 +23,13 @@
         <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#recommendation-3> ;
-    pred:summary "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and Hoffman predicts 2027 will start a phase of radical collaboration."@en ;
+    pred:summary "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and Hoffman predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/> .
 
 <https://promptugal.news/id/pred/person/kerri-hoffman> a pred:Person ;
     rdfs:label "Kerri Hoffman"@en ;
     pred:kind "person" ;
-    pred:summary "Formerly led PRX as chief executive."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#claim-1> a pred:Claim ;
     rdfs:label "Independence means freedom, not doing everything alone"@en ;

@@ -6,7 +6,7 @@
     "id": "jaemark-tordecilla",
     "role": null,
     "organisation": null,
-    "note": "Journalist, technologist and media adviser."
+    "role_as_stated": "a journalist, technologist, and media advisor"
   },
   "headline": "The builder-journalist is the new creator-journalist",
   "thesis": "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators.",
@@ -47,8 +47,8 @@
       "said": "short-form video platforms used in the creator comparison"
     }
   ],
-  "quote": null,
-  "quote_status": null,
+  "quote": "We’ve always had builders inside the newsroom.",
+  "quote_status": "as-extracted",
   "recommendations": [
     "Large organisations should embed product specialists and forward-deployed engineers in editorial teams under editorial management.",
     "Small outlets should give journalists space to experiment while managing technical risk.",
@@ -85,6 +85,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-builder-journalist-is-the-new-creator-journalist.json",
-    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

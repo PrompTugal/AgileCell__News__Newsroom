@@ -1,14 +1,15 @@
 # Fact-check: Predictions 2027 records
 
-Records 103, extracts 103 (commit 28892c9f32f), listed on the collection page 103. Checked against the lead's extracts and digest only; no page was fetched. The records keep no quotes and no copied bios (cl-6.rights, 12 Dec 2026).
+Records 103, extracts 103 (commit 28892c9f32f), listed on the collection page 103. Checked against the lead's extracts and digest only; no page was fetched, so every quote stays 'as extracted' until someone reads the page.
 
-Issues: high 0, medium 19, low 28, info 17. Records with no issues: 62.
+Issues: high 0, medium 27, low 61, info 119. Records with no issues: 0.
 
 | Check | high | medium | low | info |
 |---|---|---|---|---|
 | digest | 0 | 1 | 13 | 0 |
-| fidelity | 0 | 0 | 0 | 17 |
+| fidelity | 0 | 0 | 0 | 16 |
 | numbers | 0 | 14 | 13 | 0 |
+| people | 0 | 8 | 33 | 103 |
 | style | 0 | 4 | 2 | 0 |
 
 ## High and medium issues
@@ -18,12 +19,22 @@ Issues: high 0, medium 19, low 28, info 17. Records with no issues: 62.
 
 **cooperation-is-the-new-competition**
 - medium, numbers[2]: figure '25-year low' cites 'Reporters Without Borders' with no link from the page; confirm the page names it
+- medium, author.role_as_stated: bio is 21 words; keep name, role, organisation
+
+**creators-will-write-their-own-rules**
+- medium, author.role_as_stated: bio is 21 words; keep name, role, organisation
 
 **dear-google-can-we-talk**
 - medium, claims[0]: '20' has no evidence entry in numbers
 
+**local-news-funding-builds-learning-in**
+- medium, author.role_as_stated: bio is 23 words; keep name, role, organisation
+
 **local-will-really-mean-local**
 - medium, thesis: '24' has no evidence entry in numbers
+
+**newsroom-ai-agents-should-help-people-talk-about-the-news**
+- medium, author.role_as_stated: bio is 25 words; keep name, role, organisation
 
 **publishers-will-start-seeing-bots-as-customers**
 - medium, numbers[0]: figure '8% vs 15%' cites 'Pew study' with no link from the page; confirm the page names it
@@ -36,6 +47,16 @@ Issues: high 0, medium 19, low 28, info 17. Records with no issues: 62.
 
 **the-future-of-data-visualization-is-hand-drawn**
 - medium, numbers[0]: figure '99 out of 100' cites 'unnamed recent peer-reviewed study' with no link from the page; confirm the page names it
+- medium, author.role_as_stated: bio is 22 words; keep name, role, organisation
+
+**the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it**
+- medium, author.role_as_stated: bio is 23 words; keep name, role, organisation
+
+**the-year-ai-upends-the-natural-order**
+- medium, author.role_as_stated: bio is 25 words; keep name, role, organisation
+
+**the-year-we-learn-to-stop-worrying-and-love-audience-capture**
+- medium, author.role_as_stated: bio is 24 words; keep name, role, organisation
 
 **were-going-to-tackle-the-proximity-paradox**
 - medium, numbers[0]: figure '832' cites 'Cityside and Civic Information Needs Census survey' with no link from the page; confirm the page names it

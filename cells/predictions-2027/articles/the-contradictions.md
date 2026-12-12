@@ -24,7 +24,7 @@ date: 2026-12-11
 Type: tension. Both sides agree platform and AI referrals are falling. They differ on the answer, but both want a lasting tie with readers, and Toff and Havens use outside channels to lead people back.
 
 - **Go where they are.** [Ryan Kellett](https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/) wants networks of paid creators; [Joni Deutsch](https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/) wants podcasters on video; [M. Scott Havens](https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/) wants products in agent environments; [Ole Reißmann](https://www.niemanlab.org/2026/12/reality-bites/) wants publishers in the AI layer. [Joy Mayer](https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/) and [Celeste Headlee](https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/) lean the same way.
-- **Bring them home.** [Simon Allison](https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/) rejects the mantra outright and wants a trusted destination; [Benjamin Toff](https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/) says that meeting audiences where they are is not enough. [Danielle C. Belton](https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/), [Sipho Kings](https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/), [Sumi Aggarwal](https://www.niemanlab.org/2026/12/dear-google-can-we-talk/) and [Lior Kodner](https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/) build owned channels.
+- **Bring them home.** [Simon Allison](https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/) rejects the mantra outright and wants a trusted destination; [Benjamin Toff](https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/): "It is not enough to merely meet audiences where they are." [Danielle C. Belton](https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/), [Sipho Kings](https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/), [Sumi Aggarwal](https://www.niemanlab.org/2026/12/dear-google-can-we-talk/) and [Lior Kodner](https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/) build owned channels.
 
 ## 2. AI at scale, against the subsidy trap, the backlash and going offline
 
@@ -48,7 +48,7 @@ Type: complementary. Payment deals and owned networks concern different channels
 Type: tension. The two sides pull apart on who holds the power, yet Nelson's four filters are a kind of standard too.
 
 - **Set standards.** [Tracy L. Brown](https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/) wants newsrooms to help creators set credibility standards; [Julia Angwin](https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/) describes creators writing their own.
-- **Nobody should.** [Liz Kelly Nelson](https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/): no government, party, platform or legacy outlet should hold that power, and a creator may have a bias as long as it is disclosed. Mayer and [Tristan Werkmeister](https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/) judge the work, post by post.
+- **Nobody should.** [Liz Kelly Nelson](https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/): no government, party, platform or legacy outlet should hold that power, "Bias is allowed, but hiding it is not." Mayer and [Tristan Werkmeister](https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/) judge the work, post by post.
 
 ## 5. Agents in 2027, or not yet
 
@@ -68,7 +68,7 @@ Type: tension. More for-profit experiments in 2027 and a nonprofit majority can 
 
 ## 9. Podcasts: embrace video, or keep listening
 
-Type: complementary. Nuzum treats listening as the goal across audio and video, so video can serve it. Deutsch expects podcasters who adopt video and AI to succeed. [Eric Nuzum](https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/) answers that listening is a state of mind rather than an audio experience.
+Type: complementary. Nuzum treats listening as the goal across audio and video, so video can serve it. Deutsch expects podcasters who adopt video and AI to succeed. [Eric Nuzum](https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/): "Listening isn't an audio experience; listening is a state of mind."
 
 ## The evidence
 
@@ -82,7 +82,7 @@ This article uses no figures beyond our own counts: nine disagreements (1 incomp
 
 ## What this does not claim
 
-- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages; we paraphrased them into our records. We quote none of the pieces here; their words are paraphrased.
+- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages; we paraphrased them into our records. Quotes are as extracted.
 - **A disagreement here means the records expect or recommend different things,** and its type is the analyst's call from the records. Authors may agree on more than these summaries show, and none was asked.
 - **Eight of the nine can both come true.** Pete Pachal's bots as customers and Danielle C. Belton's owned networks sit on opposite sides of the platforms disagreement, yet one publisher could charge AI bots and build its own network. Only the agents forecast is incompatible, and only on our reading of both records.
 - **We take no side.** The stakes noted are from stated roles only.

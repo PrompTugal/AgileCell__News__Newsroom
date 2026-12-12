@@ -6,7 +6,7 @@
     "id": "lior-kodner",
     "role": null,
     "organisation": null,
-    "note": "Leads Haaretz Digital as chief executive."
+    "role_as_stated": "Lior Kodner is CEO of Haaretz Digital."
   },
   "headline": "Publishers unbundle their newsletters",
   "thesis": "Kodner argues that unbundling, selling smaller products separately, is a proven revenue route, citing the New York Times' non-news subscriptions and Substack. Kodner predicts established publishers will sell standalone, lower-priced newsletters in 2027 as a cheap way to build paid relationships with readers not ready for full subscriptions, using Haaretz's early results as evidence.",
@@ -90,8 +90,8 @@
       "said": "Former CEO Jim Barksdale's bundling and unbundling remark frames the piece."
     }
   ],
-  "quote": null,
-  "quote_status": null,
+  "quote": "Email delivery is probably the best way to find audience segments and communicate with them.",
+  "quote_status": "as-extracted",
   "recommendations": [
     "Use email to identify and communicate with audience segments.",
     "Charge for newsletters in-house rather than ceding control to platforms.",
@@ -128,6 +128,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/publishers-unbundle-their-newsletters.json",
-    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#evidence-1> a pred:Evidence ;
@@ -79,34 +78,30 @@
     pred:summary "Appear in right-leaning media spaces to show audiences who journalists are."@en .
 
 <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#piece> a pred:Piece ;
-    rdfs:label "Celeste Headlee's prediction"@en ;
+    rdfs:label "Mistrust of national outlets will grow"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/celeste-headlee> ;
     pred:extends <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#piece> ;
     pred:kind "piece" ;
-    pred:linkName "Mistrust of national outlets will grow"@en ;
-    pred:summary "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. Headlee predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/> .
+    pred:summary "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. Headlee predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive. Quote: \"Older people may continue to watch CNN, but Gen Z will not.\""@en .
 
 <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#piece> a pred:Piece ;
-    rdfs:label "Anthony Nadler's prediction"@en ;
+    rdfs:label "Partisan media will compete to narrate American discontent"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/anthony-nadler> ;
     pred:kind "piece" ;
-    pred:linkName "Partisan media will compete to narrate American discontent"@en ;
-    pred:summary "Nadler argues that after the 2026 midterms American discontent is widespread but politically unformed, and voters are dealigning rather than simply polarising. As traditional political homes such as local news, unions and churches erode, online political voices fill the gap, and partisan media on both sides will fight to give that discontent meaning. Progressives have momentum, but the Right's media power is underestimated."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/> .
+    pred:summary "Nadler argues that after the 2026 midterms American discontent is widespread but politically unformed, and voters are dealigning rather than simply polarising. As traditional political homes such as local news, unions and churches erode, online political voices fill the gap, and partisan media on both sides will fight to give that discontent meaning. Progressives have momentum, but the Right's media power is underestimated. Quote: \"Trust in institutions will remain low and cynicism high.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#piece> .
 
 <https://promptugal.news/id/pred/person/anthony-nadler> a pred:Person ;
     rdfs:label "Anthony Nadler"@en ;
     pred:kind "person" ;
-    pred:summary "Teaches media and communication at Ursinus College."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/jesse-holcomb> .
 
 <https://promptugal.news/id/pred/person/celeste-headlee> a pred:Person ;
     rdfs:label "Celeste Headlee"@en ;
     pred:extends <https://promptugal.news/id/pred/person/jesse-holcomb> ;
     pred:kind "person" ;
-    pred:summary "Teaches journalism at Morgan State University."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#prediction-1> a pred:Prediction ;
     rdfs:label "Well-funded national outlets may begin soft diplomacy with conservative opinion leaders…"@en ;
@@ -119,23 +114,20 @@
     pred:summary "Such outreach is unlikely to yield strong results."@en .
 
 <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> a pred:Piece ;
-    rdfs:label "Rachel Lobdell's prediction"@en ;
+    rdfs:label "Transparency goes mainstream"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/rachel-lobdell> ;
     pred:kind "piece" ;
-    pred:linkName "Transparency goes mainstream"@en ;
-    pred:summary "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. Lobdell sees creator standards moving from neutrality towards transparency about bias."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/> .
+    pred:summary "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. Lobdell sees creator standards moving from neutrality towards transparency about bias. Quote: \"Creators have an audience that decides, post by post, whether to keep believing them.\""@en .
 
 <https://promptugal.news/id/pred/person/rachel-lobdell> a pred:Person ;
     rdfs:label "Rachel Lobdell"@en ;
     pred:kind "person" ;
-    pred:summary "Founding head of News Creator Corps."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#piece> a pred:Piece ;
-    rdfs:label "Jesse Holcomb's prediction"@en ;
+    rdfs:label "Establishment media will court the right"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/jesse-holcomb> ;
     pred:kind "piece" ;
-    pred:linkName "Establishment media will court the right"@en ;
     pred:states <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#claim>,
         <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#claim-1>,
         <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#claim-2>,
@@ -146,14 +138,13 @@
         <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#prediction-2>,
         <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#recommendation-2> ;
-    pred:summary "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, Holcomb wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed."@en ;
-    pred:tension <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/> .
+    pred:summary "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, Holcomb wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed. Quote: \"Much distrust of media is downstream of partisanship\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> .
 
 <https://promptugal.news/id/pred/person/jesse-holcomb> a pred:Person ;
     rdfs:label "Jesse Holcomb"@en ;
     pred:kind "person" ;
-    pred:summary "Teaches journalism and communication at Calvin University."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:tension <https://promptugal.news/id/pred/person/rachel-lobdell> .
 
 <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#claim> a pred:Claim ;

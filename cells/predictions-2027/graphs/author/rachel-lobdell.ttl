@@ -1,26 +1,21 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#piece> a pred:Piece ;
-    rdfs:label "Jesse Holcomb's prediction"@en ;
+    rdfs:label "Establishment media will court the right"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/jesse-holcomb> ;
     pred:kind "piece" ;
-    pred:linkName "Establishment media will court the right"@en ;
-    pred:summary "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, Holcomb wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed."@en ;
-    pred:tension <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/> .
+    pred:summary "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, Holcomb wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed. Quote: \"Much distrust of media is downstream of partisanship\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> .
 
 <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> a pred:Piece ;
-    rdfs:label "Gretel Kahn's prediction"@en ;
+    rdfs:label "Journalists will have to prove they're human"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/gretel-kahn> ;
     pred:complementary <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> ;
     pred:kind "piece" ;
-    pred:linkName "Journalists will have to prove they're human"@en ;
-    pred:summary "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/> .
+    pred:summary "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story. Quote: \"Audiences will want to know that there is an actual person behind the words.\""@en .
 
 <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim-1> a pred:Claim ;
     rdfs:label "First-person storytelling works when it shows the work of judging what is true, not the…"@en ;
@@ -84,29 +79,25 @@
     rdfs:label "Gretel Kahn"@en ;
     pred:complementary <https://promptugal.news/id/pred/person/rachel-lobdell> ;
     pred:kind "person" ;
-    pred:summary "Journalist at the Reuters Institute for the Study of Journalism."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://promptugal.news/id/pred/person/jesse-holcomb> a pred:Person ;
     rdfs:label "Jesse Holcomb"@en ;
     pred:kind "person" ;
-    pred:summary "Teaches journalism and communication at Calvin University."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:tension <https://promptugal.news/id/pred/person/rachel-lobdell> .
 
 <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#piece> a pred:Piece ;
-    rdfs:label "Julia Angwin's prediction"@en ;
+    rdfs:label "Creators will write their own rules"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/julia-angwin> ;
     pred:kind "piece" ;
-    pred:linkName "Creators will write their own rules"@en ;
-    pred:summary "Platforms have long decided what content is amplified, but news creators now want to define their own standards of quality. Angwin describes creator-led efforts, including a working group of evidence-informed creators, a proposed Creator Constitution and funding disclosure experiments, aimed at distinguishing them from a wave of undisclosed paid influencer scandals."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/> .
+    pred:summary "Platforms have long decided what content is amplified, but news creators now want to define their own standards of quality. Angwin describes creator-led efforts, including a working group of evidence-informed creators, a proposed Creator Constitution and funding disclosure experiments, aimed at distinguishing them from a wave of undisclosed paid influencer scandals. Quote: \"Today, creators are looking to own their own ethics and the narratives around them.\""@en .
 
 <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> a pred:Piece ;
-    rdfs:label "Liz Kelly Nelson's prediction"@en ;
+    rdfs:label "Everyone will try to credential news creators in 2027. Nobody should."@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/liz-kelly-nelson> ;
     pred:kind "piece" ;
-    pred:linkName "Everyone will try to credential news creators in 2027. Nobody should."@en ;
-    pred:summary "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. Nelson argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/> .
+    pred:summary "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. Nelson argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges. Quote: \"Bias is allowed, but hiding it is not.\""@en .
 
 <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#prediction-1> a pred:Prediction ;
     rdfs:label "Transparency about bias and sourcing will become a mainstream standard for news creators"@en ;
@@ -116,18 +107,17 @@
 <https://promptugal.news/id/pred/person/julia-angwin> a pred:Person ;
     rdfs:label "Julia Angwin"@en ;
     pred:kind "person" ;
-    pred:summary "Holds an audience engagement chair at Arizona State's Cronkite School."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://promptugal.news/id/pred/person/liz-kelly-nelson> a pred:Person ;
     rdfs:label "Liz Kelly Nelson"@en ;
     pred:kind "person" ;
-    pred:summary "Founded Project C; co-founded the Independent Journalism Atlas."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> a pred:Piece ;
-    rdfs:label "Rachel Lobdell's prediction"@en ;
+    rdfs:label "Transparency goes mainstream"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/rachel-lobdell> ;
     pred:kind "piece" ;
-    pred:linkName "Transparency goes mainstream"@en ;
     pred:states <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim>,
         <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim-1>,
         <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim-2>,
@@ -138,15 +128,14 @@
         <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#recommendation-3> ;
-    pred:summary "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. Lobdell sees creator standards moving from neutrality towards transparency about bias."@en ;
+    pred:summary "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. Lobdell sees creator standards moving from neutrality towards transparency about bias. Quote: \"Creators have an audience that decides, post by post, whether to keep believing them.\""@en ;
     pred:supports <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#piece>,
-        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/> .
+        <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> .
 
 <https://promptugal.news/id/pred/person/rachel-lobdell> a pred:Person ;
     rdfs:label "Rachel Lobdell"@en ;
     pred:kind "person" ;
-    pred:summary "Founding head of News Creator Corps."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/julia-angwin>,
         <https://promptugal.news/id/pred/person/liz-kelly-nelson> .
 

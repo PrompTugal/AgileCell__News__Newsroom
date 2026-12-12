@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#evidence-1> a pred:Evidence ;
@@ -90,42 +89,36 @@
     pred:summary "Examine the power structures that make generative AI appear the obvious fix."@en .
 
 <https://www.niemanlab.org/2026/12/shattered-is-a-choice/#piece> a pred:Piece ;
-    rdfs:label "David Sleight's prediction"@en ;
+    rdfs:label "Shattered is a choice"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/david-sleight> ;
     pred:kind "piece" ;
-    pred:linkName "Shattered is a choice"@en ;
-    pred:summary "Revisiting Sleight's bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech. Media owners who complied early with the administration will not become defenders of journalism, so journalists and independent institutions must band together and refuse to treat the damage as permanent."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/shattered-is-a-choice/> .
+    pred:summary "Revisiting Sleight's bleak 2025 outlook, Sleight says local news remains grim, AI overinvestment continues towards a likely reckoning, and newsrooms still cede technical leadership to Big Tech. Media owners who complied early with the administration will not become defenders of journalism, so journalists and independent institutions must band together and refuse to treat the damage as permanent. Quote: \"Bad actors have spent two years shattering norms.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece> .
 
 <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> a pred:Piece ;
-    rdfs:label "Charlie Beckett's prediction"@en ;
+    rdfs:label "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/charlie-beckett> ;
     pred:kind "piece" ;
-    pred:linkName "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it"@en ;
-    pred:summary "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI."@en ;
-    pred:tension <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/> .
+    pred:summary "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI. Quote: \"The real battle is not to keep the AI tech out of newsrooms.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece> .
 
 <https://promptugal.news/id/pred/person/charlie-beckett> a pred:Person ;
     rdfs:label "Charlie Beckett"@en ;
     pred:kind "person" ;
-    pred:summary "Directs JournalismAI at the London School of Economics."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:tension <https://promptugal.news/id/pred/person/james-salanga> .
 
 <https://promptugal.news/id/pred/person/david-sleight> a pred:Person ;
     rdfs:label "David Sleight"@en ;
     pred:kind "person" ;
-    pred:summary "Runs Stuntbox, a design and media consultancy."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/james-salanga> .
 
 <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> a pred:Piece ;
-    rdfs:label "Ståle Grut's prediction"@en ;
+    rdfs:label "Journalism escapes the AI subsidy trap"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/stale-grut> ;
     pred:kind "piece" ;
-    pred:linkName "Journalism escapes the AI subsidy trap"@en ;
-    pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. Grut predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/> .
+    pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. Grut predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration. Quote: \"Running open models on hardware inside the newsroom is key to journalistic independence.\""@en .
 
 <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#prediction-1> a pred:Prediction ;
     rdfs:label "Newsroom leaders will face ethical limits on AI experiments under pressure from…"@en ;
@@ -140,13 +133,12 @@
 <https://promptugal.news/id/pred/person/stale-grut> a pred:Person ;
     rdfs:label "Ståle Grut"@en ;
     pred:kind "person" ;
-    pred:summary "Leads technology and free expression work at the Fritt Ord Foundation."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#piece> a pred:Piece ;
-    rdfs:label "James Salanga's prediction"@en ;
+    rdfs:label "Newsrooms stop accepting generative AI as the solution to the industry's problems"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/james-salanga> ;
     pred:kind "piece" ;
-    pred:linkName "Newsrooms stop accepting generative AI as the solution to the industry's problems"@en ;
     pred:states <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim>,
         <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim-1>,
         <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim-2>,
@@ -159,14 +151,13 @@
         <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#recommendation-4> ;
-    pred:summary "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. Salanga predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/> .
+    pred:summary "Drawing on science and technology studies, Salanga questions the assumption that technological innovation equals progress. Salanga predicts newsroom leaders will face ethical limits on AI experimentation from unionising journalists and scrutiny of tech ties, and calls for transparency over AI grants and deals and for examining the power structures that make generative AI look like the obvious fix. Quote: \"Publishers should be experimenting as much as possible.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> .
 
 <https://promptugal.news/id/pred/person/james-salanga> a pred:Person ;
     rdfs:label "James Salanga"@en ;
     pred:kind "person" ;
-    pred:summary "Co-director of The Objective."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/stale-grut> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/#claim> a pred:Claim ;

@@ -15,11 +15,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#claim> .
 
 <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> a pred:Piece ;
-    rdfs:label "Julia Turner's prediction"@en ;
+    rdfs:label "We'll see a for-profit boom in local news"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/julia-turner> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "We'll see a for-profit boom in local news"@en ;
     pred:states <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#claim>,
         <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#claim-1>,
         <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#claim-2>,
@@ -30,13 +29,13 @@
         <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#recommendation-3> ;
-    pred:summary "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, Turner rejects the resignation Turner heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants."@en ;
+    pred:summary "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, Turner rejects the resignation Turner heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants. Quote: \"Local news remains in crisis, as it has been now for decades.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/> .
 
 <https://promptugal.news/id/pred/person/julia-turner> a pred:Person ;
     rdfs:label "Julia Turner"@en ;
     pred:kind "person" ;
-    pred:summary "Co-founded L.A. Material and edits it."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#claim-1> a pred:Claim ;
     rdfs:label "Local news has been in crisis for decades"@en ;

@@ -9,11 +9,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#claim> .
 
 <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#piece> a pred:Piece ;
-    rdfs:label "Julia Wick's prediction"@en ;
+    rdfs:label "The Covid-cautious lesbian bar story shows where local news is headed"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/julia-wick> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "The Covid-cautious lesbian bar story shows where local news is headed"@en ;
     pred:states <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#claim>,
         <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#claim-1>,
         <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#claim-2>,
@@ -22,13 +21,13 @@
         <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#prediction-1>,
         <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#recommendation-2> ;
-    pred:summary "Wick holds up a Boston Globe feature about a western Massachusetts bar's pandemic masking dispute as proof that delightful, specific local storytelling can pay off commercially. Wick predicts more local outlets in 2027 will pair accountability reporting with vivid storytelling and humour."@en ;
+    pred:summary "Wick holds up a Boston Globe feature about a western Massachusetts bar's pandemic masking dispute as proof that delightful, specific local storytelling can pay off commercially. Wick predicts more local outlets in 2027 will pair accountability reporting with vivid storytelling and humour. Quote: \"Still, it can sometimes feel like all vegetables and no dessert.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/> .
 
 <https://promptugal.news/id/pred/person/julia-wick> a pred:Person ;
     rdfs:label "Julia Wick"@en ;
     pred:kind "person" ;
-    pred:summary "Co-founded L.A. Material and directs its editorial work."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#claim-1> a pred:Claim ;
     rdfs:label "The Globe's story was its top-performing piece of the year and drove substantial…"@en ;

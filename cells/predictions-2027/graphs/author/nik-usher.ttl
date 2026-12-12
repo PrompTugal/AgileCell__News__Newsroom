@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#evidence-1> a pred:Evidence ;
     rdfs:label "3000 BCE"@en ;
@@ -82,10 +81,9 @@
     pred:summary "Prediction market partnered with Dow Jones; linked to insider trading and misinformation concerns."@en .
 
 <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#piece> a pred:Piece ;
-    rdfs:label "Nik Usher's prediction"@en ;
+    rdfs:label "Newsrooms' bad romance with prediction markets"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/nik-usher> ;
     pred:kind "piece" ;
-    pred:linkName "Newsrooms' bad romance with prediction markets"@en ;
     pred:states <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim>,
         <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim-1>,
         <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim-2>,
@@ -99,9 +97,8 @@
         <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#recommendation-3> ;
-    pred:summary "Usher argues that news organisations' 2026 partnerships with prediction markets such as Kalshi and Polymarket repeat a familiar pattern of courting tech firms for reach and revenue, then being discarded once those firms have gained legitimacy. The deals lend credibility to companies with questionable ties and practices while giving newsrooms modest income, and they risk eroding public trust further."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/> .
+    pred:summary "Usher argues that news organisations' 2026 partnerships with prediction markets such as Kalshi and Polymarket repeat a familiar pattern of courting tech firms for reach and revenue, then being discarded once those firms have gained legitimacy. The deals lend credibility to companies with questionable ties and practices while giving newsrooms modest income, and they risk eroding public trust further. Quote: \"People lie with money all the time, and news organizations should stop being duped.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Avoid or exit partnerships with prediction markets"@en ;
@@ -124,16 +121,14 @@
 <https://promptugal.news/id/pred/person/nik-usher> a pred:Person ;
     rdfs:label "Nik Usher"@en ;
     pred:kind "person" ;
-    pred:summary "Teaches at the University of San Diego."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/stale-grut> .
 
 <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/#piece> a pred:Piece ;
-    rdfs:label "Ståle Grut's prediction"@en ;
+    rdfs:label "Journalism escapes the AI subsidy trap"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/stale-grut> ;
     pred:kind "piece" ;
-    pred:linkName "Journalism escapes the AI subsidy trap"@en ;
-    pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. Grut predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/> .
+    pred:summary "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. Grut predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration. Quote: \"Running open models on hardware inside the newsroom is key to journalistic independence.\""@en .
 
 <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#prediction-1> a pred:Prediction ;
     rdfs:label "The relationship between newsrooms and prediction markets will sour in 2027"@en ;
@@ -153,7 +148,7 @@
 <https://promptugal.news/id/pred/person/stale-grut> a pred:Person ;
     rdfs:label "Ståle Grut"@en ;
     pred:kind "person" ;
-    pred:summary "Leads technology and free expression work at the Fritt Ord Foundation."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim> a pred:Claim ;
     rdfs:label "Usher argues that news organisations' 2026 partnerships with prediction markets such as…"@en ;

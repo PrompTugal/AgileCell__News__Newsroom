@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/#claim-1> a pred:Claim ;
     rdfs:label "Content alone is just coverage; topic-linked services make an outlet's offer more…"@en ;
@@ -39,10 +38,9 @@
     pred:summary "non-media example of an emergency supply calculator"@en .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/#piece> a pred:Piece ;
-    rdfs:label "Dmitry Shishkin's prediction"@en ;
+    rdfs:label "Newsrooms will plan tools the way they plan content"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/dmitry-shishkin> ;
     pred:kind "piece" ;
-    pred:linkName "Newsrooms will plan tools the way they plan content"@en ;
     pred:states <https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/#claim>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/#claim-1>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/#claim-2>,
@@ -57,9 +55,8 @@
         <https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/#recommendation-5> ;
-    pred:summary "Shishkin predicts newsrooms will add services and tools as a third pillar alongside commodity and original reporting, building on the trust they have earned in each topic. Tools should be planned on a regular calendar like content, after user-needs strategy, taxonomy and data are sorted, with audience participation making them hard to copy."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/> .
+    pred:summary "Shishkin predicts newsrooms will add services and tools as a third pillar alongside commodity and original reporting, building on the trust they have earned in each topic. Tools should be planned on a regular calendar like content, after user-needs strategy, taxonomy and data are sorted, with audience participation making them hard to copy. Quote: \"Creativity multiplied by helpfulness equals media’s indispensability.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#piece> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Build a service or tool for each topic or niche the outlet wants to own"@en ;
@@ -94,16 +91,14 @@
 <https://promptugal.news/id/pred/person/dmitry-shishkin> a pred:Person ;
     rdfs:label "Dmitry Shishkin"@en ;
     pred:kind "person" ;
-    pred:summary "Independent adviser to media organisations."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/ashley-woods-branch> .
 
 <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#piece> a pred:Piece ;
-    rdfs:label "Ashley Woods Branch's prediction"@en ;
+    rdfs:label "Behold, a new cottage industry of journalism entrepreneurs"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ashley-woods-branch> ;
     pred:kind "piece" ;
-    pred:linkName "Behold, a new cottage industry of journalism entrepreneurs"@en ;
-    pred:summary "Branch argues that newsrooms always had the expertise and ideas to build problem-solving products for their communities but lacked the money. AI has cut the cost of building, so small newsrooms can now create and license specialised tools to peers, turning journalists into small product developers by 2027."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/> .
+    pred:summary "Branch argues that newsrooms always had the expertise and ideas to build problem-solving products for their communities but lacked the money. AI has cut the cost of building, so small newsrooms can now create and license specialised tools to peers, turning journalists into small product developers by 2027. Quote: \"It was never our imagination that was the problem. It was the bottom line.\""@en .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/#prediction-1> a pred:Prediction ;
     rdfs:label "Many newsrooms will routinely add services and tools as a third content pillar"@en ;
@@ -123,7 +118,7 @@
 <https://promptugal.news/id/pred/person/ashley-woods-branch> a pred:Person ;
     rdfs:label "Ashley Woods Branch"@en ;
     pred:kind "person" ;
-    pred:summary "Leads partnerships and revenue at Planet Detroit."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/#claim> a pred:Claim ;
     rdfs:label "Shishkin predicts newsrooms will add services and tools as a third pillar alongside…"@en ;

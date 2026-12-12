@@ -40,11 +40,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim> .
 
 <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#piece> a pred:Piece ;
-    rdfs:label "Duy Nguyen's prediction"@en ;
+    rdfs:label "AI isn't just a tool. It's a team sport."@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/duy-nguyen> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "AI isn't just a tool. It's a team sport."@en ;
     pred:states <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim>,
         <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim-1>,
         <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim-2>,
@@ -58,13 +57,13 @@
         <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#recommendation-5> ;
-    pred:summary "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice. Citing peers worldwide, Nguyen calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms."@en ;
+    pred:summary "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice. Citing peers worldwide, Nguyen calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms. Quote: \"AI can be a canvas for radical collaboration.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/> .
 
 <https://promptugal.news/id/pred/person/duy-nguyen> a pred:Person ;
     rdfs:label "Duy Nguyen"@en ;
     pred:kind "person" ;
-    pred:summary "Editor in an AI research team at The New York Times."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/#claim-1> a pred:Claim ;
     rdfs:label "The Times built AI search tools for the DOJ's Epstein release, and its main tool was a…"@en ;

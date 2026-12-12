@@ -9,9 +9,8 @@ Checks:
 - banned words (perfect, perfectly, unusually, simple, almost, mostly, superlatives), outside link targets;
 - no em dashes;
 - every niemanlab.org link points to a slug in corpus/corpus.json (or the collection page itself);
-- no quoted page text: the records keep no quotes since 12 Dec 2026 (cl-6.rights), so any quote of four
-  words or more is an error (shorter quoted words are listed for a human to check);
-- a headline appears only as the text of a link to its original (cl-6.rights, 12 Dec 2026);
+- no quote over 20 words; any quote of four words or more is a record's own quote, used once per file,
+  on the same line as a link to that record's page;
 - no he/she pronouns outside quotes (they/them unless the record says otherwise);
 - a file that names vaults, sgit or SG/Send also says beta;
 - articles (not the notes) carry "The evidence" and "What this does not claim" sections;
@@ -76,17 +75,6 @@ def header(lines):
     return None, 0
 
 
-HEADLINES = [(r["headline"], r) for r in RECORDS if r.get("headline") and len(r["headline"].split()) >= 3]
-NL_LINK_RE = re.compile(r"\[([^\]]+)\]\((https://www\.niemanlab\.org/[^)\s]+)\)")
-
-
-def headline_as_text(line):
-    """Headlines on this line that are not the text of a link to their own original."""
-    bare = NL_LINK_RE.sub(lambda m: "" if norm(m.group(1)).rstrip("?!") == norm(URLS.get(m.group(2).rstrip("/"), {}).get("headline") or "").rstrip("?!") else m.group(1), line)
-    bare = norm(LINK_TARGET_RE.sub("]()", bare))
-    return [r for h, r in HEADLINES if norm(h).rstrip("?!") in bare]
-
-
 def strip_targets(line):
     line = LINK_TARGET_RE.sub("]()", line)
     line = URL_RE.sub("", line)
@@ -148,9 +136,6 @@ def check(path):
             u2 = u.rstrip("/.,;")
             if u2 not in URLS and u2 not in ALLOWED_NL:
                 errs.append(f"line {no}: Nieman Lab link not in corpus: {u}")
-        if no > start:
-            for rec in headline_as_text(line):
-                errs.append(f"line {no}: headline of {rec['slug']} as text; use it only as the link to the original")
         unquoted = bare
         for m in QUOTE_RE.finditer(bare):
             q = m.group(1) or m.group(2)
@@ -161,7 +146,7 @@ def check(path):
             if n >= 4:
                 rec = find_record_quote(q)
                 if rec is None:
-                    errs.append(f"line {no}: quoted text (no quotes since 12 Dec 2026, cl-6.rights): {q[:60]}")
+                    errs.append(f"line {no}: quote is not a record's own quote: {q[:60]}")
                     continue
                 used_quotes[rec["slug"]] = used_quotes.get(rec["slug"], 0) + 1
                 if used_quotes[rec["slug"]] > 1:

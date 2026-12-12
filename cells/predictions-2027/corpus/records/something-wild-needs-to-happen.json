@@ -6,7 +6,7 @@
     "id": "julia-b-chan",
     "role": null,
     "organisation": null,
-    "note": "Edits The 19th."
+    "role_as_stated": "Julia B. Chan is editor-in-chief of The 19th."
   },
   "headline": "Something wild needs to happen",
   "thesis": "Chan argues that journalism's slow, tradition-bound habits mean new ideas go unfunded while AI races ahead, so newsrooms default to cost cutting rather than learning what audiences need. Chan calls on wealthy tech figures to pool multiyear, risk-tolerant funding for audience-led experiments, pointing to outlets that grew by serving community needs.",
@@ -64,8 +64,8 @@
       "said": "Examples of outlets that matched community needs with funder priorities."
     }
   ],
-  "quote": null,
-  "quote_status": null,
+  "quote": "Journalism has never had that kind of risk capital (or tolerance).",
+  "quote_status": "as-extracted",
   "recommendations": [
     "Wealthy tech figures should pool money into multiyear funding for experiments grounded in audience needs.",
     "Run more rigorous experiments to learn what people actually want.",
@@ -92,6 +92,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/something-wild-needs-to-happen.json",
-    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
+    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
   }
 }

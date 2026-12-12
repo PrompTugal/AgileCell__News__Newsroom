@@ -1,7 +1,6 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#evidence-1> a pred:Evidence ;
@@ -85,18 +84,16 @@
     pred:summary "Treat audiences as peers and collaborators."@en .
 
 <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/#piece> a pred:Piece ;
-    rdfs:label "AX Mina's prediction"@en ;
+    rdfs:label "We move past the attention economy"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ax-mina> ;
     pred:kind "piece" ;
-    pred:linkName "We move past the attention economy"@en ;
-    pred:summary "Mina argues that the attention economy is saturated and audiences' capacity for news is strained, so journalism should invest in demand-side work: finding out what people actually need and building lasting relationships around it. Drawing on the idea of an 'intention economy', Mina warns that generative AI firms will compete to shape what users ask next, and says local outlets, embedded in their communities, are well placed to respond."@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/we-move-past-the-attention-economy/> .
+    pred:summary "Mina argues that the attention economy is saturated and audiences' capacity for news is strained, so journalism should invest in demand-side work: finding out what people actually need and building lasting relationships around it. Drawing on the idea of an 'intention economy', Mina warns that generative AI firms will compete to shape what users ask next, and says local outlets, embedded in their communities, are well placed to respond. Quote: \"Searls’s intention economy is a vision and not a current reality.\""@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#piece> .
 
 <https://promptugal.news/id/pred/person/ax-mina> a pred:Person ;
     rdfs:label "AX Mina"@en ;
     pred:kind "person" ;
-    pred:summary "Supports newsrooms at the American Journalism Project; News Product Alliance board."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:supports <https://promptugal.news/id/pred/person/nico-gendron> .
 
 <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#org-press-gazette> a pred:Organisation ;
@@ -115,23 +112,20 @@
     pred:summary "Audience relationships built on community will withstand industry volatility."@en .
 
 <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> a pred:Piece ;
-    rdfs:label "Ryan Kellett's prediction"@en ;
+    rdfs:label "Publishers build a creator army to defend their subs business"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ryan-kellett> ;
     pred:kind "piece" ;
-    pred:linkName "Publishers build a creator army to defend their subs business"@en ;
-    pred:summary "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition."@en ;
-    schema:url <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/> .
+    pred:summary "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition. Quote: \"The reality is that the days of free attention are waning\""@en .
 
 <https://promptugal.news/id/pred/person/ryan-kellett> a pred:Person ;
     rdfs:label "Ryan Kellett"@en ;
     pred:kind "person" ;
-    pred:summary "Co-founded the Independent Journalism Atlas; AI adviser at American Public Media Group."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#piece> a pred:Piece ;
-    rdfs:label "Nico Gendron's prediction"@en ;
+    rdfs:label "Media companies move past \"storytelling\" to the next level: closeness"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/nico-gendron> ;
     pred:kind "piece" ;
-    pred:linkName "Media companies move past \"storytelling\" to the next level: closeness"@en ;
     pred:states <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim>,
         <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim-1>,
         <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim-2>,
@@ -142,14 +136,13 @@
         <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#prediction-2>,
         <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#recommendation-2> ;
-    pred:summary "Gendron argues that while brands and newsrooms have embraced storytelling, stories are no longer scarce; closeness through direct, ongoing conversation with audiences is. Creator roles and comment sections have not delivered it, but community infrastructure such as Substack Chat has, and media firms that treat audiences as peers will prove more resilient."@en ;
-    pred:tension <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
-    schema:url <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/> .
+    pred:summary "Gendron argues that while brands and newsrooms have embraced storytelling, stories are no longer scarce; closeness through direct, ongoing conversation with audiences is. Creator roles and comment sections have not delivered it, but community infrastructure such as Substack Chat has, and media firms that treat audiences as peers will prove more resilient. Quote: \"While storytelling isn't scarce, closeness is.\""@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> .
 
 <https://promptugal.news/id/pred/person/nico-gendron> a pred:Person ;
     rdfs:label "Nico Gendron"@en ;
     pred:kind "person" ;
-    pred:summary "Consultant on consumer products and the teams behind them."@en ;
+    pred:summary "Author of the piece."@en ;
     pred:tension <https://promptugal.news/id/pred/person/ryan-kellett> .
 
 <https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness/#claim> a pred:Claim ;

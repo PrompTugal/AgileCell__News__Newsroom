@@ -10,11 +10,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim> .
 
 <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#piece> a pred:Piece ;
-    rdfs:label "Sumi Aggarwal's prediction"@en ;
+    rdfs:label "Dear Google: Can we talk?"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/sumi-aggarwal> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
-    pred:linkName "Dear Google: Can we talk?"@en ;
     pred:states <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim>,
         <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-1>,
         <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-2>,
@@ -24,13 +23,13 @@
         <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#recommendation-3> ;
-    pred:summary "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms bending to Google's search rules, Google has prioritised AI Overviews that keep users on its own pages and cut publisher traffic sharply. Having seen Facebook do the same, publishers should stop waiting for platforms and invest in loyal, direct audiences in 2027."@en ;
+    pred:summary "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms bending to Google's search rules, Google has prioritised AI Overviews that keep users on its own pages and cut publisher traffic sharply. Having seen Facebook do the same, publishers should stop waiting for platforms and invest in loyal, direct audiences in 2027. Quote: \"It's not us, Google. It's you.\""@en ;
     schema:url <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/> .
 
 <https://promptugal.news/id/pred/person/sumi-aggarwal> a pred:Person ;
     rdfs:label "Sumi Aggarwal"@en ;
     pred:kind "person" ;
-    pred:summary "Long-serving newsroom leader and author."@en .
+    pred:summary "Author of the piece."@en .
 
 <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#claim-1> a pred:Claim ;
     rdfs:label "For over 20 years newsrooms wrote SEO-driven content and adapted to Google's changing…"@en ;
