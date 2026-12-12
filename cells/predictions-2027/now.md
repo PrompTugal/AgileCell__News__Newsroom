@@ -36,9 +36,8 @@ Updated 2026-12-11, about 21:05 UTC. Title: 🟢 ▶️ 📰 cl-1.newsroom.predi
 - Pieces Nieman Lab adds by 17 December: rerun `tools/import_extracts.py` on new extracts, then the
   build chain (corpus, analysis, graphs, Turtle, charts, vault).
 
-## Pins (12 Dec, 00:01 UTC)
-- F-0036 delivery cb6c414, vault head obj-cas-imm-11a32233cb89, cell 80aaa73 (signed manifest). The conductor holds the sign-off until the two follow-ups land, then wants the final pins with the word "final".
-- Follow-ups: the newsroom's review records into vault reviews/ (run tools/fetch_reviews.py once they are on Newsroom dev), and Our view's text from the lead (suggestions in factcheck/review-round-1-our-view.md).
+## Pins (final, 12 Dec)
+- F-0036 sign-off pins: see the conductor message; vault head obj-cas-imm-e3a827045fed, manifest in manifests/ (signed commit).
 
 ## Blocked
 - Review files for `vault/reviews/`: not yet on the newsroom's `dev` (75a2b7c). Otherwise waiting on Dinis for the four Our contribution points and the media-in-Git question.

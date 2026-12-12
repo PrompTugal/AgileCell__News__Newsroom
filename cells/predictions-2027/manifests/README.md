@@ -8,6 +8,7 @@ Check a clone: `sgit clone <public read key> v && cd v && sha256sum -c <manifest
 
 | Vault head | Manifest | Files | Made |
 | --- | --- | --- | --- |
+| obj-cas-imm-e3a827045fed | `vault-wh0vdu7y-obj-cas-imm-e3a827045fed.sha256` | 758 | 12 Dec 2026, final for F-0036 sign-off: review round 1 complete (records, Our view) |
 | obj-cas-imm-11a32233cb89 | `vault-wh0vdu7y-obj-cas-imm-11a32233cb89.sha256` | 754 | 11 Dec 2026, after external review round 1, part 2 |
 
 The commit that adds each manifest is signed with the cell's key (signing `sha256:1f1bdc33ed3a333a`, published at
