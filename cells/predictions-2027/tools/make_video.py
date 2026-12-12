@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the Predictions 2027 explainer video with ffmpeg only.
 
-Reads our records (corpus/corpus.json, analysis/themes.json, analysis/contradictions.json,
+Reads our records (corpus/corpus.json, analysis/themes.json, analysis/disagreements.json,
 analysis/evidence.json, analysis/gaps.md for wording) and our images (visuals/infographics/<slug>.png,
 visuals/charts/*.svg). Charts are rendered to PNG with Playwright (viewport sized to the SVG, no fullPage);
 title, section and end cards are rendered from HTML with Playwright. ffmpeg makes one clip per segment,
@@ -56,7 +56,7 @@ THEME_LINES = {
     "business-models": "ask who pays for journalism in 2027.",
     "the-rest": "are about coverage, formats, talent, politics and craft.",
 }
-# Two contradictions, one piece from each side.
+# Two disagreements (both tensions), one piece from each side.
 PAIRS = [
     ("where-audiences-are",
      "publishers-build-a-creator-army-to-defend-their-subs-business",
@@ -119,7 +119,7 @@ def render_assets(cell, frames, cards):
             pg.wait_for_timeout(200)
             pg.screenshot(path=os.path.join(frames, name + ".png"))
             pg.close()
-        for name in ("themes", "contradictions", "evidence"):
+        for name in ("themes", "disagreements", "evidence"):
             with open(os.path.join(cell, "visuals/charts", name + ".svg"), encoding="utf-8") as f:
                 svg = f.read()
             m = re.search(r'<svg[^>]*\bwidth="(\d+)"[^>]*\bheight="(\d+)"', svg)
@@ -128,8 +128,8 @@ def render_assets(cell, frames, cards):
             pg.set_content("<!doctype html><html><body style='margin:0;background:#fff'>" + svg + "</body></html>")
             pg.wait_for_timeout(200)
             pg.screenshot(path=os.path.join(frames, "chart-" + name + ".png"))
-            if name == "contradictions":
-                # Pages that fit the frame: whole contradiction blocks, split at the separator lines.
+            if name == "disagreements":
+                # Pages that fit the frame: whole disagreement blocks, split at the separator lines.
                 ys = pg.evaluate("""() => [...document.querySelector('svg').children]
                     .filter(e => e.tagName === 'line').map(e => e.getBBox().y)""")
                 bounds = sorted(set(round(y) for y in ys)) + [h]
@@ -138,10 +138,10 @@ def render_assets(cell, frames, cards):
                     if b2 - top > 420 and a > top:
                         pages.append((top, a)); top = a
                 pages.append((top, bounds[-1]))
-                for old_page in [f for f in os.listdir(frames) if f.startswith("chart-contradictions-p")]:
+                for old_page in [f for f in os.listdir(frames) if f.startswith(("chart-contradictions", "chart-disagreements-p"))]:
                     os.remove(os.path.join(frames, old_page))
                 for k, (y0, y1) in enumerate(pages, 1):
-                    pg.screenshot(path=os.path.join(frames, f"chart-contradictions-p{k}.png"),
+                    pg.screenshot(path=os.path.join(frames, f"chart-disagreements-p{k}.png"),
                                   clip={"x": 0, "y": y0, "width": w, "height": y1 - y0})
             pg.close()
         b.close()
@@ -269,11 +269,13 @@ def main():
     corpus = load(cell, "corpus/corpus.json")
     recs = {r["slug"]: r for r in corpus["records"]}
     themes = load(cell, "analysis/themes.json")["themes"]
-    contra = {c["id"]: c for c in load(cell, "analysis/contradictions.json")["contradictions"]}
+    dis = load(cell, "analysis/disagreements.json")["disagreements"]
+    contra = {c["id"]: c for c in dis}
+    by_type = {t: sum(1 for c in dis if c["type"] == t) for t in ("incompatible", "tension", "complementary")}
     ev = load(cell, "analysis/evidence.json")["summary"]
     with open(os.path.join(cell, "analysis/gaps.md"), encoding="utf-8") as f:
         gaps = f.read()
-    if "No record proposes" not in gaps:
+    if "None of the 103 records proposes" not in gaps:
         raise SystemExit("gaps.md no longer carries the gap wording; re-read it before building")
 
     n_pieces = corpus["count"]
@@ -281,7 +283,7 @@ def main():
     n_figures = sum(len(r["numbers"]) for r in recs.values())
     n_fig_pieces = sum(1 for r in recs.values() if r["numbers"])
     n_orgs = len({e["name"] for r in recs.values() for e in r["entities"]})
-    bs = ev["by_strength"]
+    bs = ev["by_type"]
 
     cards = {
         "title": card_html(
@@ -296,10 +298,10 @@ def main():
             f"<div class='stat'><b>{n_authors}</b><span>authors</span></div>"
             f"<div class='stat'><b>{n_figures}</b><span>figures with their sources, in {n_fig_pieces} pieces</span></div>"
             f"<div class='stat'><b>{n_orgs}</b><span>organisations named</span></div>"
-            "</div><div class='note'>Counts from our records, one per piece, made from each page on niemanlab.org.</div>"),
+            "</div><div class='note'>Counts from our records, one per piece, made from extracts of each page on niemanlab.org.</div>"),
         "gap": card_html(
             "<div class='kicker'>THE GAP WE SEE</div>"
-            "<h2>No piece proposes that sources own their data and license it themselves.</h2>"
+            "<h2>None of the 103 records proposes that sources own their data and license it themselves.</h2>"
             "<div class='note'>The pieces that come closest keep ownership and licensing with publishers, "
             "newsrooms or coalitions of institutions. Based on our records of the 103 pieces.</div>"),
         "end": card_html(
@@ -333,29 +335,30 @@ def main():
                      [(0, 4, [f"{th['label']}: {th['count']} pieces {THEME_LINES[th['id']]}",
                               f"Shown: {r['author']['name']}, “{r['headline']}”"])],
                      f"Theme {i} of {len(themes)}: {th['label']}"))
-    cpages = sorted(f for f in os.listdir(os.path.join(cell, "video/frames")) if f.startswith("chart-contradictions-p"))
+    cpages = sorted(f for f in os.listdir(os.path.join(cell, "video/frames")) if f.startswith("chart-disagreements-p"))
     per = round(11.0 / len(cpages), 2)
     for k, f in enumerate(cpages):
-        cap = (f"{len(contra)} contradictions: pieces that say the opposite of each other." if k == 0 else
-               "Authors as named on Nieman Lab. Here are two of the pairs." if k == len(cpages) - 1 else
-               f"The contradictions, {k + 1} of {len(cpages)}.")
+        cap = (f"{len(contra)} disagreements: {by_type['incompatible']} incompatible, {by_type['tension']} tensions, "
+               f"{by_type['complementary']} complementary." if k == 0 else
+               "Authors as named on Nieman Lab. Here are two of the tensions." if k == len(cpages) - 1 else
+               f"The disagreements, {k + 1} of {len(cpages)}.")
         segs.append(("chart", f"video/frames/{f}", per, [(0, per, [cap])], None))
     for cid, sa, ta, sb, tb in PAIRS:
         c = contra[cid]
-        if sa not in c["a"]["slugs"] or sb not in c["b"]["slugs"]:
-            raise SystemExit(f"pair {cid} no longer matches contradictions.json")
+        if sa not in c["a"]["slugs"] or sb not in c["b"]["slugs"] or c["type"] != "tension":
+            raise SystemExit(f"pair {cid} no longer matches disagreements.json (two tensions)")
         na, nb = recs[sa]["author"]["name"], recs[sb]["author"]["name"]
         segs.append(("info", f"visuals/infographics/{sa}.png", 4.0,
-                     [(0, 4, [ta.format(a=na)])], f"Contradiction: {c['title']}"))
+                     [(0, 4, [ta.format(a=na)])], f"Disagreement ({c['type']}): {c['title']}"))
         segs.append(("info", f"visuals/infographics/{sb}.png", 4.0,
-                     [(0, 4, [tb.format(b=nb)])], f"Contradiction: {c['title']}"))
+                     [(0, 4, [tb.format(b=nb)])], f"Disagreement ({c['type']}): {c['title']}"))
     segs.append(("chart", "video/frames/chart-evidence.png", 9.0,
-                 [(0, 4.5, [f"How the pieces back their case: {bs['data']} rest on data, {bs['mixed']} mix named sources "
-                            "with argument,"]),
+                 [(0, 4.5, [f"The type of evidence each piece offers, not its quality: {bs['data']} rest on data, "
+                            f"{bs['mixed']} mix named sources with argument,"]),
                   (4.5, 9, [f"{bs['anecdote']} rest on anecdote and {bs['opinion']} on opinion. "
                             "Opinion means an argument with no evidence offered."])], None))
     segs.append(("still", "video/frames/gap.png", 9.0,
-                 [(0, 4.5, ["The gap we see: no piece proposes that sources own their data and license it themselves."]),
+                 [(0, 4.5, ["The gap we see: none of the 103 records proposes that sources own their data and license it themselves."]),
                   (4.5, 9, ["The closest pieces keep ownership with publishers, newsrooms or coalitions of institutions."])],
                  None))
     segs.append(("still", "video/frames/end.png", 8.0,
