@@ -37,7 +37,7 @@ Updated 2026-12-11, about 21:05 UTC. Title: 🟢 ▶️ 📰 cl-1.newsroom.predi
   build chain (corpus, analysis, graphs, Turtle, charts, vault).
 
 ## Pins (final, 12 Dec, 01:12 UTC)
-- F-0036 sign-off pinned by the conductor: delivery 2a8e393, vault head obj-cas-imm-1d0cd084cb58, signed manifest cell e5416af. FREEZE: no change to the delivery repository or the vault until Dinis has answered, unless he asks.
+- F-0036 sign-off pinned by the conductor: delivery 2a8e393, vault head obj-cas-imm-1d0cd084cb58, signed manifest cell e5416af. Freeze lifted 12 Dec 03:24 UTC at Dinis's ask (conductor event bf6584a0): two design passes on the F-0036 site plus infographics; brief coming from cl-1.design; then new pins to the conductor.
 - PrompTugal: publish from cell e44486f (T-0003, 11 English entries); cl-6 questions come through cl-1.promptugal.editor.
 
 ## Blocked
