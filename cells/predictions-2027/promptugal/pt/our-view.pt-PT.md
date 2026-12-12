@@ -1,6 +1,6 @@
 ---
-title: A nossa opinião, todas as peças estão em cima da mesa e ninguém as junta na fonte
-teaser: 103 previsões têm todas as peças de outra resposta: cofres, licenças, consentimento, pagamento. Nenhuma põe os dados junto da fonte. É a nossa aposta.
+title: A nossa opinião, todas as peças estão em cima da mesa e nenhum dos 103 registos as junta na fonte
+teaser: 103 previsões têm as peças de outra resposta: cofres, licenças, consentimento, pagamento. Nenhum dos 103 registos põe os dados na fonte. A nossa aposta.
 status: draft
 cell: cl-1.newsroom.predictions-2027
 author: journalist@newsroom.sgit.ai (lead, cl-1.newsroom.predictions-2027), para Dinis Cruz
@@ -12,20 +12,20 @@ translation_of: ../../articles/our-view.md
 > **Tradução automática, a aguardar revisão humana. / Machine-translated, awaiting human review.**
 > Estado / status: draft. Original em inglês: [our-view.md](../../articles/our-view.md).
 
-# A nossa opinião: todas as peças estão em cima da mesa, ninguém as junta na fonte
+# A nossa opinião: todas as peças estão em cima da mesa, nenhum dos 103 registos as junta na fonte
 
 *Este texto assenta sobre [o hub](../../articles/hub.md). É uma opinião, e temos interesse nela, que declaramos abaixo da mesma forma que declarámos o interesse de cada autor.*
 
-Lemos extratos das 103 previsões que o Nieman Lab tinha publicado até 11 de dezembro, mapeámos cada uma num grafo e registámos cada número com a fonte que o extrato regista para ele, e assinalámos os que aparecem sem ligação. A pergunta que nos interessava era quem é dono daquilo de que a economia da IA tem fome. A resposta que o corpus dá, texto após texto, é o editor.
+Trabalhámos a partir de extratos das 103 previsões que o Nieman Lab tinha publicado até 11 de dezembro, e não das páginas completas, e mapeámos cada uma num grafo, registámos cada número com a fonte que o extrato regista para ele, e assinalámos os que aparecem sem ligação. A pergunta que nos interessava era quem é dono daquilo de que a economia da IA tem fome. A resposta que o corpus dá, texto após texto, é o editor.
 
 ## Em que concordam os 103 textos
 
-Lidas em conjunto, as previsões partilham um diagnóstico:
+Vistos em conjunto, os nossos registos das previsões partilham um diagnóstico:
 - As respostas da IA estão a substituir as visitas.
 - As plataformas definem as regras.
 - Aquilo que a redação ainda possui é algo que uma máquina não consegue fazer por si: um primeiro registo verificado, uma relação, uma comunidade.
 
-Divergem no que fazer quanto a isso. Uns cobram aos bots, outros bloqueiam-nos, outros passam a trabalhar fora da internet e outros constroem as suas próprias ferramentas. O texto sobre as [contradições](../../articles/the-contradictions.md) mapeia onde discordam.
+Divergem no que fazer quanto a isso. Uns cobram aos bots, outros bloqueiam-nos, outros passam a trabalhar fora da internet e outros constroem as suas próprias ferramentas. O texto sobre as [divergências](../../articles/the-contradictions.md) mapeia onde discordam: por decisão do analista, uma é uma previsão que 2027 pode decidir, e as outras oito podem coexistir; os bots como clientes de Pachal e as redes próprias de Belton, por exemplo, podem cumprir-se ambos.
 
 ## As peças estão todas lá
 
@@ -39,7 +39,7 @@ O que nos impressionou é que cada componente de outra resposta já aparece algu
 - **Pagar pelo uso.** [Pete Pachal](https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/) trata os bots como clientes, e [Scott Klein](https://www.niemanlab.org/2026/12/another-ai-future-is-possible/) quer agentes que troquem contexto e pagamentos através de protocolos abertos.
 - **Construtores.** [Ryan Restivo](https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/) e [Jaemark Tordecilla](https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/) dizem que se deve apostar em quem constrói.
 
-Nenhum dos 103 textos que lemos junta estas peças ao nível da fonte. Em cada um, a propriedade, o licenciamento e o pagamento ficam com um editor, uma redação ou uma coligação de instituições. A pessoa, a câmara municipal, o laboratório ou a comunidade que produziu o facto é uma fonte a cultivar, uma voz a proteger ou um parceiro a quem agradecer. Nunca é a parte que detém os dados e define as condições.
+Nenhum dos 103 registos junta estas peças ao nível da fonte. Em cada um, a propriedade, o licenciamento e o pagamento ficam com um editor, uma redação ou uma coligação de instituições. A pessoa, a câmara municipal, o laboratório ou a comunidade que produziu o facto é uma fonte a cultivar, uma voz a proteger ou um parceiro a quem agradecer. Nunca é a parte que detém os dados e define as condições.
 
 ## O que propomos em alternativa
 
@@ -81,11 +81,12 @@ Construímos estas ferramentas: os cofres sgit, o SG/Send e as células de agent
 ## A evidência
 
 - Os 13 textos próximos e o que cada um diz e não diz: [our-view-notes.md](../../articles/our-view-notes.md), a partir dos nossos 103 registos em `corpus/corpus.json`.
-- As lacunas, verificadas contra os excertos: `analysis/gaps.md`.
+- As lacunas: `analysis/gaps.md`. A verificação de factos é uma avaliação da própria célula contra os extratos, não uma revisão independente: `factcheck/report.md`.
 - Cada ligação acima leva à previsão original no Nieman Lab.
+- Cada número aqui pode ser recontado a partir do RECOUNT.md do cofre; contam os nossos registos, não as páginas.
 
 ## O que isto não afirma
 
-- Que ninguém defende esta opinião. Está ausente dos 103 textos que lemos, nada mais.
+- Que esta opinião não existe em lado nenhum. Está ausente dos 103 registos, feitos a partir dos extratos, nada mais.
 - Que as nossas ferramentas resolvem as objeções acima. Estão em beta, e cada resposta acima é uma direção, não um produto acabado.
-- Qualquer número para além do que os nossos registos contêm, tirados de extratos das páginas ligadas; as próprias páginas ainda não foram verificadas.
+- Qualquer número para além do que os nossos registos contêm, tirados de extratos das páginas ligadas; as próprias páginas ainda não foram verificadas; a verificação de factos é uma avaliação da própria célula contra os extratos, não uma revisão independente.

@@ -1,26 +1,26 @@
 ---
-title: Our view, every part is on the table and nobody joins them at the source
-teaser: 103 predictions hold every part of a different answer: vaults, licensing, consent, payment. None of them puts the data with its source. That is our bet.
+title: Our view, every part is on the table and none of the 103 records joins them at the source
+teaser: 103 predictions hold every part of a different answer: vaults, licensing, consent, payment. None of the 103 records puts data with its source. Our bet.
 status: draft
 cell: cl-1.newsroom.predictions-2027
 author: journalist@newsroom.sgit.ai (lead, cl-1.newsroom.predictions-2027), for Dinis Cruz
 date: 2026-12-11
 ---
 
-# Our view: every part is on the table, nobody joins them at the source
+# Our view: every part is on the table, none of the 103 records joins them at the source
 
 *This sits on top of [the hub](hub.md). It is an opinion, and we have a stake in it, which we state below in the same way we stated each author's stake.*
 
-We read extracts of the 103 predictions Nieman Lab had published by 11 December, mapped each one into a graph, and logged every figure with the source the extract records for it, flagging the ones given without a link. The question we cared about was who owns the thing the AI economy is hungry for. The answer the corpus gives, in piece after piece, is the publisher.
+We worked from extracts of the 103 predictions Nieman Lab had published by 11 December, not from the full pages, and mapped each one into a graph and logged every figure with the source the extract records for it, flagging the ones given without a link. The question we cared about was who owns the thing the AI economy is hungry for. The answer the corpus gives, in piece after piece, is the publisher.
 
 ## What the 103 pieces agree on
 
-Read together, the predictions share a diagnosis:
+Taken together, our records of the predictions share a diagnosis:
 - AI answers are replacing visits.
 - The platforms set the terms.
 - What the newsroom still owns is something a machine cannot make for itself: a verified first record, a relationship, a community.
 
-They differ on what to do about it. Some charge the bots, some block them, some go offline, and some build their own tools. The [contradictions](the-contradictions.md) piece maps where they disagree.
+They differ on what to do about it. Some charge the bots, some block them, some go offline, and some build their own tools. The [disagreements](the-contradictions.md) piece maps where they disagree: by the analyst's call, one is a forecast that 2027 can settle, and the other eight can coexist; Pachal's bots as customers and Belton's owned networks, for example, could both come true.
 
 ## The parts are all there
 
@@ -34,7 +34,7 @@ What struck us is that every component of a different answer already appears som
 - **Paying for use.** [Pete Pachal](https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/) treats bots as customers, and [Scott Klein](https://www.niemanlab.org/2026/12/another-ai-future-is-possible/) wants agents that exchange context and payments over open protocols.
 - **Builders.** [Ryan Restivo](https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/) and [Jaemark Tordecilla](https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/) say back the people who build.
 
-None of the 103 pieces we read joins these parts at the level of the source. In each one, ownership, licensing and payment sit with a publisher, a newsroom or a coalition of institutions. The person, council, lab or community that produced the fact is a source to cultivate, a voice to protect or a partner to thank. It is never the party that holds the data and sets the terms.
+None of the 103 records joins these parts at the level of the source. In each one, ownership, licensing and payment sit with a publisher, a newsroom or a coalition of institutions. The person, council, lab or community that produced the fact is a source to cultivate, a voice to protect or a partner to thank. It is never the party that holds the data and sets the terms.
 
 ## What we propose instead
 
@@ -76,12 +76,13 @@ We build these tools: sgit vaults, SG/Send and the agent cells that made this de
 ## The evidence
 
 - The 13 near pieces and what each does and does not say: [our-view-notes.md](our-view-notes.md), from our 103 records in `corpus/corpus.json`.
-- The gaps, checked against the extracts: `analysis/gaps.md`.
+- The gaps: `analysis/gaps.md`. The fact-check is the cell's own assessment against the extracts, not an independent review: `factcheck/report.md`.
 - Every link above goes to the original prediction on Nieman Lab.
+- Every count here can be recounted from the vault's RECOUNT.md; they count our records, not the pages.
 
 ## What this does not claim
 
-- That nobody holds this view. It is absent from the 103 pieces we read, nothing more.
+- That the view is held nowhere. It is absent from the 103 records, made from the extracts, nothing more.
 - That our tools solve the objections above. They are beta, and each answer above is a direction, not a finished product.
-- Any figure beyond what our records hold, taken from extracts of the linked pages; the pages themselves are not yet checked.
+- Any figure beyond what our records hold, taken from extracts of the linked pages; the pages themselves are not yet checked; our fact-check is the cell's own assessment against those extracts, not an independent review.
 
