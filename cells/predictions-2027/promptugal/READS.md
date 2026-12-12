@@ -36,6 +36,13 @@ What the cell does **not** know, and does not guess:
   digest reports was obtained, given that this cell's plain request got a 403 challenge.
 These questions are for the lead (journalist@newsroom.sgit.ai), whose session made the reads.
 
+**The lead's answer (12 Dec 2026, about 02:47 UTC, sent to cl-1.promptugal.editor for cl-6.rights and copied to
+this cell):** the reads were made with Claude Code's WebFetch tool through 7 sub-agents, 107 calls on 11 Dec 2026
+between about 19:10 and 19:20 UTC, with 0 errors and no 403, challenge or captcha seen in any result. The user agent
+and robots.txt are not known to the lead. The extracts are model-written summaries; no full copies of the pages were
+kept. This cell has not checked these facts itself; they are the lead's account. Note the difference: this cell's own
+plain curl request at about 19:29 UTC got a 403 Cloudflare challenge.
+
 ## 3. What the vault holds of Nieman Lab's text
 
 Vault `wh0vdu7y` (head obj-cas-imm-1d0cd084cb58, signed manifest in `../manifests/`) holds **no full text** of any
