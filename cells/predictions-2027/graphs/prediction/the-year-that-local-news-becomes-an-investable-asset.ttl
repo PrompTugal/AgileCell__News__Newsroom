@@ -43,10 +43,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim> .
 
 <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#piece> a pred:Piece ;
-    rdfs:label "The year that local news becomes an investable asset"@en ;
+    rdfs:label "Amalie Nash's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/amalie-nash> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "The year that local news becomes an investable asset"@en ;
     pred:states <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim>,
         <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim-1>,
         <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim-2>,
@@ -59,13 +60,13 @@
         <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#recommendation-3> ;
-    pred:summary "Local news is widely seen as a poor investment after decades of decline, leaving outlets with few ways to raise growth capital. Nash argues that impact investment tools beyond grants, such as Knight's forgivable loan to Indiegraf, its stake in Village Media and the Local News Impact Investment Fund, are beginning to reframe local news as worth investing in, with returns recycled into more newsrooms. Quote: \"Philanthropy alone can’t address the local news crisis.\""@en ;
+    pred:summary "Local news is widely seen as a poor investment after decades of decline, leaving outlets with few ways to raise growth capital. Nash argues that impact investment tools beyond grants, such as Knight's forgivable loan to Indiegraf, its stake in Village Media and the Local News Impact Investment Fund, are beginning to reframe local news as worth investing in, with returns recycled into more newsrooms."@en ;
     schema:url <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/> .
 
 <https://promptugal.news/id/pred/person/amalie-nash> a pred:Person ;
     rdfs:label "Amalie Nash"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Leads journalism grant-making at the Knight Foundation."@en .
 
 <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim-1> a pred:Claim ;
     rdfs:label "Decades of newspaper closures and job losses have made local news look like a bad…"@en ;

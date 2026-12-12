@@ -9,10 +9,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim> .
 
 <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#piece> a pred:Piece ;
-    rdfs:label "Journalism exits the safe zone"@en ;
+    rdfs:label "Tracy L. Brown's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/tracy-l-brown> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Journalism exits the safe zone"@en ;
     pred:states <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim>,
         <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim-1>,
         <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim-2>,
@@ -24,13 +25,13 @@
         <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#recommendation-4> ;
-    pred:summary "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. Brown calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027. Quote: \"It means no longer staying in the safe zone.\""@en ;
+    pred:summary "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. Brown calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027."@en ;
     schema:url <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/> .
 
 <https://promptugal.news/id/pred/person/tracy-l-brown> a pred:Person ;
     rdfs:label "Tracy L. Brown"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Heads partnerships at Chicago Public Media."@en .
 
 <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#claim-1> a pred:Claim ;
     rdfs:label "The industry is changing at record speed, with some outlets moving ahead and others…"@en ;

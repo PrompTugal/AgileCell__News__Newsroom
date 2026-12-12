@@ -20,7 +20,7 @@ date: 2026-12-11
 
 ## The reader who does not visit
 
-[M. Scott Havens](https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/) of Dow Jones says of the search-to-subscription funnel: "To no one's surprise in media, that model has been dying fast." The larger shift is agents acting for readers and using publishers' products, for example through MCP. That is a new channel and a risk: platforms could stand between publishers and their customers. Havens makes one of the corpus's checkable predictions: by the end of 2027, at least one major publisher will have built a significant new distribution channel through agent and AI platform integrations.
+[M. Scott Havens](https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/) of Dow Jones says the funnel from search to subscription is in rapid decline, as people in media expected. The larger shift is agents acting for readers and using publishers' products, for example through MCP. That is a new channel and a risk: platforms could stand between publishers and their customers. Havens makes one of the corpus's checkable predictions: by the end of 2027, at least one major publisher will have built a significant new distribution channel through agent and AI platform integrations.
 
 [Ole Reißmann](https://www.niemanlab.org/2026/12/reality-bites/), director of AI at Spiegel Group, warns that newsrooms with summary buttons and guidelines underestimate what current models can do at core journalistic tasks. Reißmann expects AI to serve users proactively, with personal agents delivering custom audio briefings that need only be more useful than a visit to a news site. Publishers must get into the AI layer, or excel at what AI does poorly.
 
@@ -34,7 +34,7 @@ date: 2026-12-11
 
 ## Serving the reader, or provoking it
 
-[Daniel Trielli](https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/) argues the bigger issue is an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations answer with summaries and chatbots; Trielli cautions against only satisfying readers, and expects a market for AI-free "artisanal" news.
+[Daniel Trielli](https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/) argues the bigger issue is an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations answer with summaries and chatbots; Trielli cautions against only satisfying readers, and expects a market for AI-free, handmade news.
 
 [Charlie Beckett](https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/) of JournalismAI at the LSE calls the adopt-or-reject debate the wrong frame: AI will be embedded throughout discovery, production, distribution and revenue, and the question is how to build human-centred services that compete with agentic AI. [Sonali Verma](https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/) expects useful answer engines to push newsrooms to define what is distinctive and value their underlying knowledge, citing The Times UK cutting content production by 25% while reporting record traffic, from INMA (as cited by Sonali Verma).
 
@@ -65,7 +65,7 @@ Our evidence rating for the eleven: one data, three mixed, two anecdote, five op
 
 ## What this does not claim
 
-- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages; we paraphrased them into our records. Quotes are as extracted.
+- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages; we paraphrased them into our records. We quote none of the pieces here; their words are paraphrased.
 - **"Agent" is the authors' word,** used in different senses; we do not define it for them.
 - **Stakes come from stated roles only,** not motive.
 - **The services named here are beta,** ours included: the vault, sgit and SG/Send.

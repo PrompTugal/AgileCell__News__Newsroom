@@ -6,7 +6,7 @@
     "id": "bill-adair",
     "role": null,
     "organisation": null,
-    "role_as_stated": "Bill Adair is the Knight Professor of the Practice of Journalism and Public Policy at Duke University."
+    "note": "Teaches journalism and public policy at Duke University."
   },
   "headline": "No more \"-gates\"",
   "thesis": "Adair argues that attaching '-gate' to scandals, a habit dating from Watergate, is a lazy cliché that has spread to hundreds of unrelated controversies despite years of criticism. Adair playfully predicts that in 2027 headline writers and pundits will finally recognise it as lame and stop using it.",
@@ -57,8 +57,8 @@
       "said": "Author's affiliation."
     }
   ],
-  "quote": "The practice is tiring but understandable.",
-  "quote_status": "as-extracted",
+  "quote": null,
+  "quote_status": null,
   "recommendations": [
     "Stop using the '-gate' suffix and describe controversies more creatively (implied)."
   ],
@@ -80,6 +80,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/no-more-gates.json",
-    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
   }
 }

@@ -3,10 +3,11 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> a pred:Piece ;
-    rdfs:label "Transparency goes mainstream"@en ;
+    rdfs:label "Rachel Lobdell's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/rachel-lobdell> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Transparency goes mainstream"@en ;
     pred:states <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim>,
         <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim-1>,
         <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim-2>,
@@ -17,13 +18,13 @@
         <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#recommendation-3> ;
-    pred:summary "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. Lobdell sees creator standards moving from neutrality towards transparency about bias. Quote: \"Creators have an audience that decides, post by post, whether to keep believing them.\""@en ;
+    pred:summary "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. Lobdell sees creator standards moving from neutrality towards transparency about bias."@en ;
     schema:url <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/> .
 
 <https://promptugal.news/id/pred/person/rachel-lobdell> a pred:Person ;
     rdfs:label "Rachel Lobdell"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Founding head of News Creator Corps."@en .
 
 <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#claim-1> a pred:Claim ;
     rdfs:label "First-person storytelling works when it shows the work of judging what is true, not the…"@en ;

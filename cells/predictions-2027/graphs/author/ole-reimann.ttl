@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/reality-bites/#claim-1> a pred:Claim ;
@@ -56,16 +57,20 @@
     pred:summary "Alternatively, identify what AI does poorly and become very good at that."@en .
 
 <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#piece> a pred:Piece ;
-    rdfs:label "My inbox will be lousy with AI products I don’t want"@en ;
+    rdfs:label "Christiaan Mader's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/christiaan-mader> ;
     pred:kind "piece" ;
-    pred:summary "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something Mader doubts AI can do. Quote: \"Instead of chasing scale, smart publishers will prioritize deepening relationships with their communities and audiences.\""@en .
+    pred:linkName "My inbox will be lousy with AI products I don’t want"@en ;
+    pred:summary "Mader argues that the majority of AI products pitched to newsrooms aim to boost output, such as meeting summaries and automated vote stories, solving problems that will soon matter less as general AI agents commoditise routine reporting. Rather than chasing scale, publishers should deepen relationships with communities through in-person connection, something Mader doubts AI can do."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> a pred:Piece ;
-    rdfs:label "Newsrooms will go offline to AI-proof their audience strategy"@en ;
+    rdfs:label "Rachel Glickhouse's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/rachel-glickhouse> ;
     pred:kind "piece" ;
-    pred:summary "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. Glickhouse surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix. Quote: \"Sometimes, all it takes is an experiment.\""@en .
+    pred:linkName "Newsrooms will go offline to AI-proof their audience strategy"@en ;
+    pred:summary "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. Glickhouse surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/> .
 
 <https://www.niemanlab.org/2026/12/reality-bites/#prediction-1> a pred:Prediction ;
     rdfs:label "AI systems will proactively serve users rather than waiting for prompts"@en ;
@@ -83,30 +88,33 @@
     pred:summary "These outputs will not need to be flawless, only more useful than visiting a news site."@en .
 
 <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> a pred:Piece ;
-    rdfs:label "We'll adapt to an audience that is unlearning how to read"@en ;
+    rdfs:label "Daniel Trielli's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/daniel-trielli> ;
     pred:kind "piece" ;
-    pred:summary "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but Trielli cautions against simply satisfying readers, since journalism should provoke and help people ask better questions. Quote: \"Rather than provide simple answers, we might prefer to help our readers ask better questions.\""@en .
+    pred:linkName "We'll adapt to an audience that is unlearning how to read"@en ;
+    pred:summary "Trielli argues that the bigger 2027 issue is not AI's effect on writing but an audience that now reads by conversing with chatbots, asking its own questions and framing information its own way. News organisations are responding with summaries and chatbots, but Trielli cautions against simply satisfying readers, since journalism should provoke and help people ask better questions."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/> .
 
 <https://promptugal.news/id/pred/person/christiaan-mader> a pred:Person ;
     rdfs:label "Christiaan Mader"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Edits The Current, a local outlet in Louisiana."@en .
 
 <https://promptugal.news/id/pred/person/daniel-trielli> a pred:Person ;
     rdfs:label "Daniel Trielli"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Teaches media and democracy at the University of Maryland."@en .
 
 <https://promptugal.news/id/pred/person/rachel-glickhouse> a pred:Person ;
     rdfs:label "Rachel Glickhouse"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Directs partnerships at Grist."@en .
 
 <https://www.niemanlab.org/2026/12/reality-bites/#piece> a pred:Piece ;
-    rdfs:label "Reality bites"@en ;
+    rdfs:label "Ole Reißmann's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ole-reimann> ;
     pred:kind "piece" ;
+    pred:linkName "Reality bites"@en ;
     pred:states <https://www.niemanlab.org/2026/12/reality-bites/#claim>,
         <https://www.niemanlab.org/2026/12/reality-bites/#claim-1>,
         <https://www.niemanlab.org/2026/12/reality-bites/#claim-2>,
@@ -118,15 +126,16 @@
         <https://www.niemanlab.org/2026/12/reality-bites/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/reality-bites/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/reality-bites/#recommendation-3> ;
-    pred:summary "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly. Quote: \"AI has become pretty good at some of the things journalists do.\""@en ;
+    pred:summary "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/#piece> ;
     pred:tension <https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/#piece>,
-        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> .
+        <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/reality-bites/> .
 
 <https://promptugal.news/id/pred/person/ole-reimann> a pred:Person ;
     rdfs:label "Ole Reißmann"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Leads AI work at Spiegel Group; writes a newsletter."@en ;
     pred:supports <https://promptugal.news/id/pred/person/daniel-trielli> ;
     pred:tension <https://promptugal.news/id/pred/person/christiaan-mader>,
         <https://promptugal.news/id/pred/person/rachel-glickhouse> .

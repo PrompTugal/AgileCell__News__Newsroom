@@ -3,10 +3,11 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#piece> a pred:Piece ;
-    rdfs:label "Journalism and mass communication degrees morph into content creation and product management programs"@en ;
+    rdfs:label "Cindy Royal's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/cindy-royal> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Journalism and mass communication degrees morph into content creation and product management programs"@en ;
     pred:states <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#claim>,
         <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#claim-1>,
         <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#claim-2>,
@@ -19,13 +20,13 @@
         <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#recommendation-4> ;
-    pred:summary "Royal predicts that media-related degrees will shift towards content creation and product management, though slowly. Content creation is a natural fit already reflected in new courses, while product management is harder, requiring coding, AI and product strategy skills. Royal argues for one integrated, flexible curriculum rather than new degrees for every technological shift. Quote: \"We need to craft programs that are current, flexible and adaptable.\""@en ;
+    pred:summary "Royal predicts that media-related degrees will shift towards content creation and product management, though slowly. Content creation is a natural fit already reflected in new courses, while product management is harder, requiring coding, AI and product strategy skills. Royal argues for one integrated, flexible curriculum rather than new degrees for every technological shift."@en ;
     schema:url <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/> .
 
 <https://promptugal.news/id/pred/person/cindy-royal> a pred:Person ;
     rdfs:label "Cindy Royal"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Teaches journalism at Texas State University."@en .
 
 <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#claim-1> a pred:Claim ;
     rdfs:label "Many programmes already offer or plan courses and certificates in social media…"@en ;

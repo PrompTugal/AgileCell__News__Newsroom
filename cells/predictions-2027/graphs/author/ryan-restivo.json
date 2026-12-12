@@ -7,15 +7,17 @@
   "nodes": [
     {
       "id": "bet-on-the-builders-your-future-depends-on-it/piece",
-      "label": "Bet on the builders. Your future depends on it.",
+      "label": "Ryan Restivo's prediction",
       "kind": "piece",
-      "summary": "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. Restivo criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things. Quote: \"Innovation in journalism comes from understanding the jobs people face and optimizing for that.\""
+      "summary": "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. Restivo criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things.",
+      "link": "https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/",
+      "link_name": "Bet on the builders. Your future depends on it."
     },
     {
       "id": "person:ryan-restivo",
       "label": "Ryan Restivo",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Built the YESEO tool during a Reynolds Journalism Institute fellowship."
     },
     {
       "id": "bet-on-the-builders-your-future-depends-on-it/claim",
@@ -109,27 +111,31 @@
     },
     {
       "id": "now-we-will-all-build/piece",
-      "label": "Now we will all build",
+      "label": "Burt Herman's prediction",
       "kind": "piece",
-      "summary": "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight. Quote: \"Coding agents are generally good at helping people think of potential edge cases\""
+      "summary": "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight.",
+      "link": "https://www.niemanlab.org/2026/12/now-we-will-all-build/",
+      "link_name": "Now we will all build"
     },
     {
       "id": "person:burt-herman",
       "label": "Burt Herman",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Co-founded Hacks/Hackers and remains a principal."
     },
     {
       "id": "the-builder-journalist-is-the-new-creator-journalist/piece",
-      "label": "The builder-journalist is the new creator-journalist",
+      "label": "Jaemark Tordecilla's prediction",
       "kind": "piece",
-      "summary": "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators. Quote: \"We’ve always had builders inside the newsroom.\""
+      "summary": "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators.",
+      "link": "https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/",
+      "link_name": "The builder-journalist is the new creator-journalist"
     },
     {
       "id": "person:jaemark-tordecilla",
       "label": "Jaemark Tordecilla",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Journalist, technologist and media adviser."
     }
   ],
   "edges": [

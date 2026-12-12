@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#evidence-1> a pred:Evidence ;
     rdfs:label "67%"@en ;
@@ -109,16 +110,18 @@
     pred:summary "Use print, zines, wheatpastes and volunteering to move information back into communities."@en .
 
 <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/#piece> a pred:Piece ;
-    rdfs:label "Journalism remains bad at self-promotion"@en ;
+    rdfs:label "Garry Pierre-Pierre's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/garry-pierre-pierre> ;
     pred:kind "piece" ;
-    pred:summary "Pierre-Pierre argues journalism has never made a convincing case for its own value, having assumed it was self-evident while advertising paid the bills. With advertising gone to platforms and philanthropy unreliable, local outlets must drop clinical distance and treat communities as partners who understand and support the work. Quote: \"That luxury no longer exists.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#piece> .
+    pred:linkName "Journalism remains bad at self-promotion"@en ;
+    pred:summary "Pierre-Pierre argues journalism has never made a convincing case for its own value, having assumed it was self-evident while advertising paid the bills. With advertising gone to platforms and philanthropy unreliable, local outlets must drop clinical distance and treat communities as partners who understand and support the work."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion/> .
 
 <https://promptugal.news/id/pred/person/garry-pierre-pierre> a pred:Person ;
     rdfs:label "Garry Pierre-Pierre"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Founded The Haitian Times; formerly a New York Times journalist."@en ;
     pred:supports <https://promptugal.news/id/pred/person/annemarie-dooling> .
 
 <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#prediction-1> a pred:Prediction ;
@@ -132,21 +135,24 @@
     pred:summary "Newsrooms will need to move away from value systems tied to impressions, ads and data validation."@en .
 
 <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> a pred:Piece ;
-    rdfs:label "Newsrooms will go offline to AI-proof their audience strategy"@en ;
+    rdfs:label "Rachel Glickhouse's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/rachel-glickhouse> ;
     pred:kind "piece" ;
-    pred:summary "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. Glickhouse surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix. Quote: \"Sometimes, all it takes is an experiment.\""@en .
+    pred:linkName "Newsrooms will go offline to AI-proof their audience strategy"@en ;
+    pred:summary "Glickhouse argues that with AI summaries, news fatigue and algorithm changes threatening web traffic, more newsrooms will reach audiences by bypassing the web entirely. Glickhouse surveys printed guides, messaging apps, direct mail, live events and community partnerships, and concludes that in-person outreach is worth the effort even though it is no single fix."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/> .
 
 <https://promptugal.news/id/pred/person/rachel-glickhouse> a pred:Person ;
     rdfs:label "Rachel Glickhouse"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Directs partnerships at Grist."@en .
 
 <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#piece> a pred:Piece ;
-    rdfs:label "Audience development starts to get interesting"@en ;
+    rdfs:label "Annemarie Dooling's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/annemarie-dooling> ;
     pred:extends <https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/#piece> ;
     pred:kind "piece" ;
+    pred:linkName "Audience development starts to get interesting"@en ;
     pred:states <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim>,
         <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim-1>,
         <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim-2>,
@@ -159,13 +165,14 @@
         <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#recommendation-4> ;
-    pred:summary "Audience work has become dominated by tracking data, click metrics and platform referrals, while news creators now redistribute journalism in ways newsrooms cannot measure or monetise. Dooling argues that young people are not rejecting information but rejecting algorithmic news, and that audience teams should judge success by real-world community impact rather than analytics. Quote: \"Creators read newspapers, websites, and newsletters and distill complicated topics for fringe communities.\""@en .
+    pred:summary "Audience work has become dominated by tracking data, click metrics and platform referrals, while news creators now redistribute journalism in ways newsrooms cannot measure or monetise. Dooling argues that young people are not rejecting information but rejecting algorithmic news, and that audience teams should judge success by real-world community impact rather than analytics."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/> .
 
 <https://promptugal.news/id/pred/person/annemarie-dooling> a pred:Person ;
     rdfs:label "Annemarie Dooling"@en ;
     pred:extends <https://promptugal.news/id/pred/person/rachel-glickhouse> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Runs a creator programme at News Creator Corps; leads The Platia."@en .
 
 <https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/#claim> a pred:Claim ;
     rdfs:label "Audience work has become dominated by tracking data, click metrics and platform…"@en ;

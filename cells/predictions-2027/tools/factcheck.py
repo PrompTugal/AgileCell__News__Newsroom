@@ -5,13 +5,15 @@ Writes factcheck/report.json (per slug: checks passed, issues with severity) and
 factcheck/report.md (short, for the lead). Reads only local files; fetches nothing.
 
 Checks
-  fidelity  record vs extract: figures (value, source, link), quote byte-identical,
-            author name, URL; every style rewrite listed before and after.
+  fidelity  record vs extract: figures (value, source, link), quote removed (cl-6.rights,
+            12 Dec 2026: the record keeps no quote and notes the removal), author name, URL,
+            author.note as in corpus/author-notes.json; every style rewrite listed before and after.
   numbers   every figure has a source; cited figures carry as_cited_by; "author, unsourced"
             kept; digit-bearing phrases in our paraphrase without an evidence entry.
   digest    figures, sources, quotes and names in the lead's digest vs the extract.
   style     quote length and count, em dashes, banned words, he/she pronouns.
-  people    role_as_stated holds only name, role and organisation.
+  people    author.note is our own line: present, 12 words or fewer, no personal details, no
+            copied bio (role_as_stated is gone from the records since 12 Dec 2026).
 
 Severity: high (record or source may be wrong), medium (rule breach or missing evidence),
 low (for a human to confirm), info.
@@ -137,6 +139,8 @@ def paraphrase_fields(rec):
         yield f"numbers[{i}].measures", n.get("measures", "")
     for i, e in enumerate(rec.get("entities") or []):
         yield f"entities[{i}].said", e.get("said", "")
+    if (rec.get("author") or {}).get("note"):
+        yield "author.note", rec["author"]["note"]
 
 
 def sentence_with(text, start):
@@ -156,25 +160,27 @@ def check_fidelity(s, rec, ext):
         s.add("fidelity", "high", "url", f"record {rec.get('url')} vs extract {ext.get('url')}")
     if rec.get("url") != f"https://www.niemanlab.org/2026/12/{s.slug}/":
         s.add("fidelity", "medium", "url", f"URL does not follow the collection pattern: {rec.get('url')}")
-    # quote
+    # quote: removed at cl-6.rights' condition (12 Dec 2026); expected and checked, not an issue
     eq = (ext.get("quote") or "").strip() or None
-    if rec.get("quote") != eq:
-        if eq and rec.get("quote") is None and len(eq.split()) > 20:
-            s.add("fidelity", "low", "quote", f"extract quote over 20 words ({len(eq.split())}); dropped on import")
-        else:
-            s.add("fidelity", "high", "quote", "quote is not byte-identical to the extract",
-                  record=rec.get("quote"), extract=eq)
-    if (ext.get("quote") or "") != (ext.get("quote") or "").strip():
-        s.add("fidelity", "info", "quote", "extract quote had surrounding whitespace, stripped on import")
-    if rec.get("quote") and rec.get("quote_status") != "as-extracted":
-        s.add("fidelity", "medium", "quote_status", "quote from a summarising fetch must be 'as-extracted' until checked on the page")
-    # role_as_stated
-    pairs = [("author.role_as_stated", ext.get("author_role"), rec["author"].get("role_as_stated")),
-             ("headline", ext.get("headline"), rec.get("headline")),
+    if rec.get("quote") or rec.get("quote_status"):
+        s.add("fidelity", "high", "quote", "record keeps a quote; quotes were removed at cl-6.rights' condition (12 Dec 2026)",
+              record=rec.get("quote"))
+    elif eq and IMP.QUOTE_REMOVED.lower() not in (rec.get("verification", {}).get("notes") or "").lower():
+        s.add("fidelity", "medium", "verification.notes", "quote removed but the record does not note the removal")
+    # author.note: ours, from corpus/author-notes.json; the page's bio is not in the record
+    if "role_as_stated" in rec["author"]:
+        s.add("fidelity", "high", "author.role_as_stated", "copied bio kept; dropped at cl-6.rights' condition (12 Dec 2026)")
+    if rec["author"].get("note") != IMP.AUTHOR_NOTES.get(s.slug):
+        s.add("fidelity", "high", "author.note", "note differs from corpus/author-notes.json",
+              record=rec["author"].get("note"), expected=IMP.AUTHOR_NOTES.get(s.slug))
+    pairs = [("headline", ext.get("headline"), rec.get("headline")),
              ("thesis", ext.get("thesis"), rec.get("thesis"))]
     pairs += [(f"claims[{i}]", e, r) for i, (e, r) in enumerate(zip(ext.get("claims", []), rec.get("claims") or []))]
     pairs += [(f"recommendations[{i}]", e, r) for i, (e, r) in enumerate(zip(ext.get("recommendations", []), rec.get("recommendations") or []))]
     for i, (e, r) in enumerate(zip(ext.get("predictions", []), rec.get("predictions") or [])):
+        if IMP.HEADLINE_ECHO.get(s.slug, {}).get(i) == r.get("text"):
+            s.add("fidelity", "info", f"predictions[{i}]", "reworded by hand: the extract's wording repeated the headline (cl-6.rights, 12 Dec 2026)")
+            continue
         pairs.append((f"predictions[{i}]", e.replace("(checkable)", "").strip(), r.get("text")))
     for i, (e, r) in enumerate(zip(ext.get("organisations", []), rec.get("entities") or [])):
         pairs.append((f"entities[{i}].name", e.get("name"), r.get("name")))
@@ -211,10 +217,10 @@ def check_fidelity(s, rec, ext):
             continue
         if before == after:
             continue
-        page_wording = fld in ("headline", "author.role_as_stated") or ".value" in fld or ".measures" in fld \
+        page_wording = fld == "headline" or ".value" in fld or ".measures" in fld \
             or fld.endswith(".source") or fld.endswith(".name")
         surname = name.split()[-1]
-        if page_wording and (IMP.raw(before) == after or IMP.neutral(IMP.raw(before), surname) == after or IMP.BIO_TRIM.get(IMP.raw(before)) == after):
+        if page_wording and (IMP.raw(before) == after or IMP.neutral(IMP.raw(before), surname) == after):
             continue
         if not page_wording and IMP.neutral(IMP.clean(before, figs), surname) == after:
             if before != after:
@@ -233,9 +239,6 @@ def check_fidelity(s, rec, ext):
                       before=before, after=after)
             elif fld == "headline":
                 s.add("fidelity", "high", fld, "style rewrite changed the page's headline",
-                      before=before, after=after)
-            elif fld == "author.role_as_stated":
-                s.add("fidelity", "medium", fld, "style rewrite changed page text (headline or bio is the page's, not ours)",
                       before=before, after=after)
             elif fld.endswith(".measures") and re.search(r"\bmostly\b|\bmost\b", before):
                 s.add("fidelity", "medium", fld, "style rewrite changed a survey category or measure; check meaning",
@@ -331,38 +334,34 @@ def all_strings(obj, path="$"):
 
 # ---------------------------------------------------------------- 5. people
 
-BIO_EXTRA = [
-    (r"\bbased in\b", "location"),
-    (r"\b(upcoming|author of|writes (the )?newsletter|writes the)\b", "books or newsletters beyond role"),
-    (r"\b(focused on|a news service|a newsroom launching|a design and media consultancy|an audience strategy consultancy|a project to|a frontier research space|a hyperlocal site|a nonprofit research lab)\b", "description of an organisation"),
-    (r"\b(currently|longtime|former)\b", "career history"),
-    (r"\b(wife|husband|mother|father|lives in|born|married|children|parent)\b", "personal detail"),
+NOTE_EXTRA = [
+    (r"\bbased in\b|\blives in\b|\bborn\b|\bmarried\b|\b(wife|husband|mother|father|children|parent)\b", "personal detail"),
 ]
 
 
-def check_people(s, rec):
+def check_people(s, rec, ext):
+    """author.note is our own one-line note (cl-6.rights, 12 Dec 2026): role and organisation in our words."""
     s.ran("people")
     a = rec["author"]
-    bio = a.get("role_as_stated") or ""
-    if not bio:
-        s.add("people", "low", "author.role_as_stated", "no bio line")
+    note = a.get("note") or ""
+    if not note:
+        s.add("people", "medium", "author.note", "no note")
         return
-    words = len(bio.split())
-    if words > 20:
-        s.add("people", "medium", "author.role_as_stated", f"bio is {words} words; keep name, role, organisation", text=bio)
-    for pat, what in BIO_EXTRA:
-        m = re.search(pat, bio, re.I)
+    words = len(note.split())
+    if words > 12:
+        s.add("people", "medium", "author.note", f"note is {words} words (max about 12)", text=note)
+    for pat, what in NOTE_EXTRA:
+        m = re.search(pat, note, re.I)
         if m:
-            sev = "medium" if what == "personal detail" else "low"
-            s.add("people", sev, "author.role_as_stated", f"{what}: '{m.group(0)}'", text=bio)
-    roles = len(re.findall(r",| and ", bio))
-    if roles >= 3 and words > 15:
-        s.add("people", "low", "author.role_as_stated", "several roles listed; pick the one the piece runs under", text=bio)
-    head = bio.split(" is ")[0] if " is " in bio else None
-    if head and head[0].isupper() and fold(head) != fold(a["name"]) and len(head.split()) <= 4:
-        s.add("people", "low", "author.name", f"bio names '{head}', record '{a['name']}'")
-    if a.get("role") is None and a.get("organisation") is None:
-        s.add("people", "info", "author.role", "role and organisation are null; split from role_as_stated when checked on the page")
+            s.add("people", "medium", "author.note", f"{what}: '{m.group(0)}'", text=note)
+    # wording, not names: drop capitalised words (organisation and place names) and short joiners,
+    # then look for a run of four of the bio's own words in the note
+    common = lambda t: [x for x in fold(re.sub(r"(?<!^)\b[A-Z][\w.&'-]*", " ", t)).replace(",", " ").replace(";", " ").rstrip(".").split()
+                        if x not in ("the", "of", "at", "a", "an", "and", "for", "in")]
+    bw, w = " ".join(common((ext or {}).get("author_role") or "")), common(note)
+    copied = [" ".join(w[i:i + 4]) for i in range(len(w) - 3) if " ".join(w[i:i + 4]) in bw]
+    if bw and copied:
+        s.add("people", "medium", "author.note", "note copies the page's bio wording", text=note, bio_run=copied[:1])
 
 
 # ---------------------------------------------------------------- 3. digest
@@ -546,7 +545,7 @@ def main():
             check_fidelity(s, rec, ext)
         check_numbers(s, rec, ext)
         check_style(s, rec)
-        check_people(s, rec)
+        check_people(s, rec, ext)
     orphans = sorted(set(exts) - set(recs))
     dis, agree, noext = compare_digest(a.digest, exts, slugs, index)
 
@@ -588,7 +587,7 @@ def markdown(report, slugs, rewrites):
     c = sm["issues_by_severity"]
     L = ["# Fact-check: Predictions 2027 records", "",
          f"Records {sm['records']}, extracts {sm['extracts']} (commit {report['inputs']['extract_commit']}), listed on the collection page {sm['listed_in_index']}. "
-         "Checked against the lead's extracts and digest only; no page was fetched, so every quote stays 'as extracted' until someone reads the page.", "",
+         "Checked against the lead's extracts and digest only; no page was fetched. The records keep no quotes and no copied bios (cl-6.rights, 12 Dec 2026).", "",
          f"Issues: high {c['high']}, medium {c['medium']}, low {c['low']}, info {c['info']}. "
          f"Records with no issues: {len(sm['slugs_clean'])}.", "",
          "| Check | high | medium | low | info |", "|---|---|---|---|---|"]

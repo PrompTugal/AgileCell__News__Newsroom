@@ -6,7 +6,7 @@
     "id": "robin-kwong",
     "role": null,
     "organisation": null,
-    "role_as_stated": "Robin Kwong is co-founder of Contemporary Narratives Lab and a fellow at the Shorenstein Center on Media, Politics and Public Policy at Harvard Kennedy School."
+    "note": "Co-founded Contemporary Narratives Lab; fellow at Harvard's Shorenstein Center."
   },
   "headline": "Newsroom AI agents should help people talk about the news",
   "thesis": "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. Kwong predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre.",
@@ -54,8 +54,8 @@
       "said": "Where users commonly ask Grok whether posts are true."
     }
   ],
-  "quote": "We create products for news to be consumed, rather than socialized and passed on.",
-  "quote_status": "as-extracted",
+  "quote": null,
+  "quote_status": null,
   "recommendations": [
     "Write interaction standards for agent behaviour alongside editorial standards.",
     "Be deliberate about convening groups and joining spaces where people gather.",
@@ -92,6 +92,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/newsroom-ai-agents-should-help-people-talk-about-the-news.json",
-    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
   }
 }

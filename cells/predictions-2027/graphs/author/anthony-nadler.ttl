@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#evidence-1> a pred:Evidence ;
     rdfs:label "swung sharply rightward in 2024, then sharply leftward in 2026"@en ;
@@ -66,23 +67,27 @@
     pred:summary "Source of demographic voting data."@en .
 
 <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/#piece> a pred:Piece ;
-    rdfs:label "Validation culture gets worse"@en ;
+    rdfs:label "Jon Ralston's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/jon-ralston> ;
     pred:kind "piece" ;
-    pred:summary "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. Ralston predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans. Quote: \"Anyone with an IP address these days can claim to be a journalist.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#piece> .
+    pred:linkName "Validation culture gets worse"@en ;
+    pred:summary "Ralston is pessimistic about 2027, expecting trends harmful to journalism to continue as anyone can claim to be a journalist and fact becomes harder to separate from fabrication. Ralston predicts more AI-driven partisan sites posing as news and a worsening culture of consuming only confirming content, and urges newsrooms to adapt, connect with audiences and confront charlatans."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/validation-culture-gets-worse/> .
 
 <https://promptugal.news/id/pred/person/jon-ralston> a pred:Person ;
     rdfs:label "Jon Ralston"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Founded and leads The Nevada Independent, a non-profit news site."@en ;
     pred:supports <https://promptugal.news/id/pred/person/anthony-nadler> .
 
 <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#piece> a pred:Piece ;
-    rdfs:label "Establishment media will court the right"@en ;
+    rdfs:label "Jesse Holcomb's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/jesse-holcomb> ;
     pred:kind "piece" ;
-    pred:summary "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, Holcomb wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed. Quote: \"Much distrust of media is downstream of partisanship\""@en .
+    pred:linkName "Establishment media will court the right"@en ;
+    pred:summary "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, Holcomb wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/> .
 
 <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#org-guardian> a pred:Organisation ;
     rdfs:label "The Guardian"@en ;
@@ -117,12 +122,13 @@
 <https://promptugal.news/id/pred/person/jesse-holcomb> a pred:Person ;
     rdfs:label "Jesse Holcomb"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Teaches journalism and communication at Calvin University."@en .
 
 <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#piece> a pred:Piece ;
-    rdfs:label "Partisan media will compete to narrate American discontent"@en ;
+    rdfs:label "Anthony Nadler's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/anthony-nadler> ;
     pred:kind "piece" ;
+    pred:linkName "Partisan media will compete to narrate American discontent"@en ;
     pred:states <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim>,
         <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim-1>,
         <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim-2>,
@@ -134,13 +140,14 @@
         <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-3>,
         <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-4>,
         <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-5> ;
-    pred:summary "Nadler argues that after the 2026 midterms American discontent is widespread but politically unformed, and voters are dealigning rather than simply polarising. As traditional political homes such as local news, unions and churches erode, online political voices fill the gap, and partisan media on both sides will fight to give that discontent meaning. Progressives have momentum, but the Right's media power is underestimated. Quote: \"Trust in institutions will remain low and cynicism high.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#piece> .
+    pred:summary "Nadler argues that after the 2026 midterms American discontent is widespread but politically unformed, and voters are dealigning rather than simply polarising. As traditional political homes such as local news, unions and churches erode, online political voices fill the gap, and partisan media on both sides will fight to give that discontent meaning. Progressives have momentum, but the Right's media power is underestimated."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/> .
 
 <https://promptugal.news/id/pred/person/anthony-nadler> a pred:Person ;
     rdfs:label "Anthony Nadler"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Teaches media and communication at Ursinus College."@en ;
     pred:supports <https://promptugal.news/id/pred/person/jesse-holcomb> .
 
 <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim> a pred:Claim ;

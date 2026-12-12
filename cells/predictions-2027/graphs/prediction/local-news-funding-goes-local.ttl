@@ -31,10 +31,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#claim> .
 
 <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#piece> a pred:Piece ;
-    rdfs:label "Local news funding goes…local"@en ;
+    rdfs:label "Dale R. Anglin's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/dale-r-anglin> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Local news funding goes…local"@en ;
     pred:states <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#claim>,
         <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#claim-1>,
         <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#claim-2>,
@@ -45,13 +46,13 @@
         <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#recommendation-3> ;
-    pred:summary "Anglin argues that support for local news is broadening from national foundations to local donors, with Press Forward chapters across 50 regions and states pooling money for newsrooms. Anglin predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity. Quote: \"Your newsroom's next funder could be your neighbor.\""@en ;
+    pred:summary "Anglin argues that support for local news is broadening from national foundations to local donors, with Press Forward chapters across 50 regions and states pooling money for newsrooms. Anglin predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity."@en ;
     schema:url <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/> .
 
 <https://promptugal.news/id/pred/person/dale-r-anglin> a pred:Person ;
     rdfs:label "Dale R. Anglin"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Leads Press Forward as executive director."@en .
 
 <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#claim-1> a pred:Claim ;
     rdfs:label "Local leaders in 50 regions and states have formed Press Forward chapters to fund local…"@en ;

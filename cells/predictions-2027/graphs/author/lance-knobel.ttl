@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#evidence-1> a pred:Evidence ;
@@ -46,11 +47,13 @@
     pred:supports <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim> .
 
 <https://www.niemanlab.org/2026/12/local-will-really-mean-local/#piece> a pred:Piece ;
-    rdfs:label "\"Local\" will really mean local"@en ;
+    rdfs:label "Donna Ladd's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/donna-ladd> ;
     pred:kind "piece" ;
-    pred:summary "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide outlets often cover only the capital and serve political or advertising interests rather than residents. Truly local coverage must start with listening to communities about the problems they want solved, and Ladd expects demand for genuinely local news to grow in 2027. Quote: \"We have to shut up and listen.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> .
+    pred:linkName "\"Local\" will really mean local"@en ;
+    pred:summary "Drawing on 24 years running Mississippi newsrooms, Ladd argues that so-called statewide outlets often cover only the capital and serve political or advertising interests rather than residents. Truly local coverage must start with listening to communities about the problems they want solved, and Ladd expects demand for genuinely local news to grow in 2027."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/local-will-really-mean-local/> .
 
 <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim-1> a pred:Claim ;
     rdfs:label "The majority of surveyed residents value staying informed locally, rebutting the idea…"@en ;
@@ -134,14 +137,16 @@
 <https://promptugal.news/id/pred/person/donna-ladd> a pred:Person ;
     rdfs:label "Donna Ladd"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Founded and leads the Mississippi Free Press."@en ;
     pred:supports <https://promptugal.news/id/pred/person/lance-knobel> .
 
 <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> a pred:Piece ;
-    rdfs:label "We'll see a for-profit boom in local news"@en ;
+    rdfs:label "Julia Turner's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/julia-turner> ;
     pred:kind "piece" ;
-    pred:summary "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, Turner rejects the resignation Turner heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants. Quote: \"Local news remains in crisis, as it has been now for decades.\""@en .
+    pred:linkName "We'll see a for-profit boom in local news"@en ;
+    pred:summary "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, Turner rejects the resignation Turner heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/> .
 
 <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#prediction-1> a pred:Prediction ;
     rdfs:label "The nonprofit model will win out for local news in the majority of places, partly because…"@en ;
@@ -151,12 +156,13 @@
 <https://promptugal.news/id/pred/person/julia-turner> a pred:Person ;
     rdfs:label "Julia Turner"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Co-founded L.A. Material and edits it."@en .
 
 <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> a pred:Piece ;
-    rdfs:label "We're going to tackle the proximity paradox"@en ;
+    rdfs:label "Lance Knobel's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/lance-knobel> ;
     pred:kind "piece" ;
+    pred:linkName "We're going to tackle the proximity paradox"@en ;
     pred:states <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim>,
         <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim-1>,
         <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim-2>,
@@ -168,13 +174,14 @@
         <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#recommendation-4> ;
-    pred:summary "A Cityside survey in Marin County found people overwhelmingly value local news yet find it harder to get information the closer to home it is, a pattern called the proximity paradox. Knobel argues local newsrooms, which will never return to past staffing levels, must be ruthlessly selective, exploit their physical closeness to communities and invest as much in audience development as in reporting. Quote: \"The closer to home, the tougher it is to find news and information.\""@en ;
-    pred:tension <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> .
+    pred:summary "A Cityside survey in Marin County found people overwhelmingly value local news yet find it harder to get information the closer to home it is, a pattern called the proximity paradox. Knobel argues local newsrooms, which will never return to past staffing levels, must be ruthlessly selective, exploit their physical closeness to communities and invest as much in audience development as in reporting."@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/> .
 
 <https://promptugal.news/id/pred/person/lance-knobel> a pred:Person ;
     rdfs:label "Lance Knobel"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Leads Cityside Journalism Initiative as chief executive."@en ;
     pred:tension <https://promptugal.news/id/pred/person/julia-turner> .
 
 <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#claim> a pred:Claim ;

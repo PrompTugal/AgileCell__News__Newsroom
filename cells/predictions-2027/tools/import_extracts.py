@@ -1,8 +1,14 @@
 #!/usr/bin/env python3
 """Convert the lead's per-page extracts into cell records (corpus/records/<slug>.json).
 
-Usage: import_extracts.py <extracts-dir> [--commit <sha>]
+Usage: import_extracts.py <extracts-dir> [--commit <sha>] [--keep-quotes]
 Replaces every record in corpus/records/. Deterministic: same extracts, same records.
+
+cl-6.rights' conditions (T-0003, 12 Dec 2026), applied by default:
+  - no quote: quote and quote_status are null and the record notes the removal (--keep-quotes restores
+    the old behaviour, for the cell's own checks only; never for the vault);
+  - no copied bio: author.role_as_stated is not written; author.note is our own one-line note from
+    corpus/author-notes.json (keyed by slug).
 """
 import json, re, sys, unicodedata, pathlib, argparse
 
@@ -28,10 +34,8 @@ THEME_ASSIGNMENTS = json.load(open(_themes)).get("assignments", {}) if _themes.e
 
 STYLE = json.load(open(HERE / "corpus" / "style-overrides.json"))
 
-BIO_TRIM = {  # the brief: name, role and organisation only; places of residence dropped
-    "a journalist, technologist, and media advisor based in Manila": "a journalist, technologist, and media advisor",
-    "independent media advisor based in London": "independent media advisor",
-}
+AUTHOR_NOTES = json.load(open(HERE / "corpus" / "author-notes.json"))["notes"]  # our words, not the page's bio
+QUOTE_REMOVED = "quote removed at cl-6.rights' condition, 12 Dec 2026"
 
 VERIFY_NOTES = {  # the lead, 11 Dec: page checks we cannot do from this session
     "creators-will-write-their-own-rules": "Spelling unverified: the extract writes Jorgensen here, other records Jorgenson; check on the page.",
@@ -64,6 +68,10 @@ def clean(s, protect=()):
 PRONOUN_KEEP = {  # pronouns about someone other than the author: rewritten by hand
     "whether he counted as a science journalist": "whether Yong counted as a science journalist",
 }
+HEADLINE_ECHO = {  # a prediction that repeats its piece's headline word for word, reworded by hand: the headline
+    # appears only as the text of the link to the original (cl-6.rights, 12 Dec 2026). slug -> {index: our wording}
+    "mistrust-of-national-outlets-will-grow": {2: "Distrust of national news outlets will rise."},
+}
 OBJ_AFTER = r"(?=\s*(?:[.,;:)]|$|\b(?:to|in|on|as|for|with|from|at|and|or|by|into|about)\b))"
 
 def neutral(s, surname):
@@ -87,7 +95,7 @@ IS_FIGURE = re.compile(r"\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|
                        r"|dozens?|hundreds?|thousands?|millions?|billions?|doubled|tripled|percent|months?|year)\b", re.I)
 ILLUSTRATIVE = re.compile(r"illustrative|hypothetical|for example|if \d|would earn|could earn", re.I)
 
-def convert(d, commit):
+def convert(d, commit, keep_quotes=False):
     name = d["author"]
     nums, dropped = [], []
     for e in d.get("evidence", []):
@@ -114,16 +122,22 @@ def convert(d, commit):
             n["link"] = "cited, unlinked"
     themes = THEME_ASSIGNMENTS.get(d["slug"]) or sorted({TAG_THEMES[t] for t in d.get("tags", []) if t in TAG_THEMES}) or ["the-rest"]
     preds = []
-    for p in d.get("predictions", []):
+    for i, p in enumerate(d.get("predictions", [])):
         checkable = "(checkable)" in p
-        preds.append({"text": c(p.replace("(checkable)", "").strip()), "checkable": checkable})
+        text = HEADLINE_ECHO.get(d["slug"], {}).get(i) or c(p.replace("(checkable)", "").strip())
+        preds.append({"text": text, "checkable": checkable})
     q = (d.get("quote") or "").strip() or None
     if q and len(q.split()) > 20:
         q = None
+    removed = bool(q) and not keep_quotes
+    if removed:
+        q = None
+    if d["slug"] not in AUTHOR_NOTES:
+        sys.exit(f"no author note for {d['slug']} in corpus/author-notes.json")
     return {
         "slug": d["slug"], "url": d["url"],
         "author": {"name": name, "id": slugify(name), "role": None, "organisation": None,
-                   "role_as_stated": BIO_TRIM.get(raw(d.get("author_role")), raw(d.get("author_role")))},
+                   "note": AUTHOR_NOTES[d["slug"]]},
         "headline": raw(d.get("headline")), "thesis": c(d.get("thesis")),
         "claims": [c(x) for x in d.get("claims", [])],
         "numbers": nums,
@@ -138,13 +152,17 @@ def convert(d, commit):
         "evidence_type": d.get("evidence_type", d.get("evidence_strength")),
         "verification": {"status": "extracted", "read_at": d.get("fetched"), "checked_at": None,
                          "extract": f"SGit-AI/SGit-AI__Website__Newsroom@{commit}:admin/notes/2026-12-11__predictions-2027/extracts/{d['slug']}.json",
-                         "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+                         "notes": "Built from the lead's per-page extract. "
+                                  + ("Quote as extracted (near-verbatim); " if q else "")
+                                  + "Figures the page does not link are marked author, unsourced."
+                                  + (f" {QUOTE_REMOVED[0].upper()}{QUOTE_REMOVED[1:]}." if removed else "")
                                   + (f" Dropped non-figures: {'; '.join(dropped)}." if dropped else "")
                                   + (" " + VERIFY_NOTES[d["slug"]] if d["slug"] in VERIFY_NOTES else "")},
     }
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("extracts"); ap.add_argument("--commit", default="unknown")
+    ap.add_argument("--keep-quotes", action="store_true", help="keep the extract's quote (not for the vault; cl-6.rights, 12 Dec 2026)")
     a = ap.parse_args()
     src = pathlib.Path(a.extracts)
     OUT.mkdir(parents=True, exist_ok=True)
@@ -154,7 +172,7 @@ def main():
     for f in sorted(src.glob("*.json")):
         if f.name == "index.json":
             continue
-        rec = convert(json.load(open(f)), a.commit)
+        rec = convert(json.load(open(f)), a.commit, a.keep_quotes)
         (OUT / f"{rec['slug']}.json").write_text(json.dumps(rec, indent=2, ensure_ascii=False) + "\n")
         n += 1
     idx = json.load(open(src / "index.json"))

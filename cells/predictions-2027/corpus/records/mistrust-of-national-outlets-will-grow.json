@@ -6,7 +6,7 @@
     "id": "celeste-headlee",
     "role": null,
     "organisation": null,
-    "role_as_stated": "Celeste Headlee is an assistant professor at Morgan State University’s School of Global Journalism and Communication."
+    "note": "Teaches journalism at Morgan State University."
   },
   "headline": "Mistrust of national outlets will grow",
   "thesis": "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. Headlee predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive.",
@@ -45,8 +45,8 @@
       "said": "Author's employer."
     }
   ],
-  "quote": "Older people may continue to watch CNN, but Gen Z will not.",
-  "quote_status": "as-extracted",
+  "quote": null,
+  "quote_status": null,
   "recommendations": [
     "Build small, hyper-local teams whose journalists use social media naturally (implied)."
   ],
@@ -60,7 +60,7 @@
       "checkable": false
     },
     {
-      "text": "Mistrust of national outlets will grow.",
+      "text": "Distrust of national news outlets will rise.",
       "checkable": false
     },
     {
@@ -87,6 +87,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/mistrust-of-national-outlets-will-grow.json",
-    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
   }
 }

@@ -1,63 +1,80 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> a pred:Piece ;
-    rdfs:label "Artisanal, organic, all-natural news"@en ;
+    rdfs:label "Benjamin Toff's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/benjamin-toff> ;
     pred:kind "piece" ;
-    pred:summary "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. Toff acknowledges this is expensive and unproven as a business. Quote: \"It is not enough to merely meet audiences where they are.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> .
+    pred:linkName "Artisanal, organic, all-natural news"@en ;
+    pred:summary "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. Toff acknowledges this is expensive and unproven as a business."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/> .
 
 <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/#piece> a pred:Piece ;
-    rdfs:label "Dear Google: Can we talk?"@en ;
+    rdfs:label "Sumi Aggarwal's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/sumi-aggarwal> ;
     pred:kind "piece" ;
-    pred:summary "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms bending to Google's search rules, Google has prioritised AI Overviews that keep users on its own pages and cut publisher traffic sharply. Having seen Facebook do the same, publishers should stop waiting for platforms and invest in loyal, direct audiences in 2027. Quote: \"It's not us, Google. It's you.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> .
+    pred:linkName "Dear Google: Can we talk?"@en ;
+    pred:summary "Written as a break-up letter, Aggarwal's piece argues that after two decades of newsrooms bending to Google's search rules, Google has prioritised AI Overviews that keep users on its own pages and cut publisher traffic sharply. Having seen Facebook do the same, publishers should stop waiting for platforms and invest in loyal, direct audiences in 2027."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/dear-google-can-we-talk/> .
 
 <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece> a pred:Piece ;
-    rdfs:label "Humans will wrest editorial power from platforms"@en ;
+    rdfs:label "Sipho Kings's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/sipho-kings> ;
     pred:kind "piece" ;
-    pred:summary "Kings argues that new extractive technologies have historically concentrated wealth and power and provoked uprisings, and that the AI boom is such a moment. Media owners repeating the social media playbook with AI firms will produce algorithm-pleasing products that audiences neither trust nor pay for. Against this, a worker-led wave of largely nonprofit, storytelling-driven experiments is moving editorial power back to direct human relationships. Quote: \"This is a worker-led revolution, accountable to communities across the world.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> .
+    pred:linkName "Humans will wrest editorial power from platforms"@en ;
+    pred:summary "Kings argues that new extractive technologies have historically concentrated wealth and power and provoked uprisings, and that the AI boom is such a moment. Media owners repeating the social media playbook with AI firms will produce algorithm-pleasing products that audiences neither trust nor pay for. Against this, a worker-led wave of largely nonprofit, storytelling-driven experiments is moving editorial power back to direct human relationships."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/> .
 
 <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#piece> a pred:Piece ;
-    rdfs:label "Mistrust of national outlets will grow"@en ;
+    rdfs:label "Celeste Headlee's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/celeste-headlee> ;
     pred:kind "piece" ;
-    pred:summary "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. Headlee predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive. Quote: \"Older people may continue to watch CNN, but Gen Z will not.\""@en ;
-    pred:tension <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> .
+    pred:linkName "Mistrust of national outlets will grow"@en ;
+    pred:summary "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. Headlee predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive."@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/> .
 
 <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> a pred:Piece ;
-    rdfs:label "Publishers build a creator army to defend their subs business"@en ;
+    rdfs:label "Ryan Kellett's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ryan-kellett> ;
     pred:kind "piece" ;
-    pred:summary "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition. Quote: \"The reality is that the days of free attention are waning\""@en ;
-    pred:tension <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> .
+    pred:linkName "Publishers build a creator army to defend their subs business"@en ;
+    pred:summary "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition."@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/> .
 
 <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#piece> a pred:Piece ;
-    rdfs:label "Publishers unbundle their newsletters"@en ;
+    rdfs:label "Lior Kodner's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/lior-kodner> ;
     pred:kind "piece" ;
-    pred:summary "Kodner argues that unbundling, selling smaller products separately, is a proven revenue route, citing the New York Times' non-news subscriptions and Substack. Kodner predicts established publishers will sell standalone, lower-priced newsletters in 2027 as a cheap way to build paid relationships with readers not ready for full subscriptions, using Haaretz's early results as evidence. Quote: \"Email delivery is probably the best way to find audience segments and communicate with them.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> .
+    pred:linkName "Publishers unbundle their newsletters"@en ;
+    pred:summary "Kodner argues that unbundling, selling smaller products separately, is a proven revenue route, citing the New York Times' non-news subscriptions and Substack. Kodner predicts established publishers will sell standalone, lower-priced newsletters in 2027 as a cheap way to build paid relationships with readers not ready for full subscriptions, using Haaretz's early results as evidence."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/> .
 
 <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> a pred:Piece ;
-    rdfs:label "Social media is in the media business, so why isn't the media in the social media business?"@en ;
+    rdfs:label "Danielle C. Belton's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/danielle-c-belton> ;
     pred:extends <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
     pred:kind "piece" ;
-    pred:summary "News organisations surrendered distribution to platforms that later turned against them, while AI search answers now drain traffic. Belton argues publishers should stop waiting for platforms or government and jointly build a link-friendly, news-centred social network run by an independent nonprofit, giving the industry back control over how audiences find its work. Quote: \"No one is coming to save us.\""@en .
+    pred:linkName "Social media is in the media business, so why isn't the media in the social media business?"@en ;
+    pred:summary "News organisations surrendered distribution to platforms that later turned against them, while AI search answers now drain traffic. Belton argues publishers should stop waiting for platforms or government and jointly build a link-friendly, news-centred social network run by an independent nonprofit, giving the industry back control over how audiences find its work."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/> .
 
 <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#piece> a pred:Piece ;
-    rdfs:label "The podcast industry stops arguing with the future"@en ;
+    rdfs:label "Joni Deutsch's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/joni-deutsch> ;
     pred:kind "piece" ;
-    pred:summary "Reflecting on the 2026 Resonate Podcast Festival, Deutsch argues that fears about AI, video and clips need not make podcasting less human or less audio-centred. Video improves accessibility and reach, AI recommendations and video metadata aid discovery, and ethically used AI tools free time for creativity, so podcasters who embrace these changes will succeed in 2027. Quote: \"So long as editorial guardrails are enacted, AI won’t replace human creativity.\""@en ;
-    pred:tension <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> .
+    pred:linkName "The podcast industry stops arguing with the future"@en ;
+    pred:summary "Reflecting on the 2026 Resonate Podcast Festival, Deutsch argues that fears about AI, video and clips need not make podcasting less human or less audio-centred. Video improves accessibility and reach, AI recommendations and video metadata aid discovery, and ethically used AI tools free time for creativity, so podcasters who embrace these changes will succeed in 2027."@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/> .
 
 <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim-1> a pred:Claim ;
     rdfs:label "The belief that journalism fails because it does not reach audiences on their platforms…"@en ;
@@ -130,49 +147,49 @@
 <https://promptugal.news/id/pred/person/benjamin-toff> a pred:Person ;
     rdfs:label "Benjamin Toff"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Academic at the University of Minnesota; runs its journalism centre."@en ;
     pred:supports <https://promptugal.news/id/pred/person/simon-allison> .
 
 <https://promptugal.news/id/pred/person/celeste-headlee> a pred:Person ;
     rdfs:label "Celeste Headlee"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Teaches journalism at Morgan State University."@en ;
     pred:tension <https://promptugal.news/id/pred/person/simon-allison> .
 
 <https://promptugal.news/id/pred/person/danielle-c-belton> a pred:Person ;
     rdfs:label "Danielle C. Belton"@en ;
     pred:extends <https://promptugal.news/id/pred/person/simon-allison> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Former editor of HuffPost and The Root; writes a newsletter."@en .
 
 <https://promptugal.news/id/pred/person/joni-deutsch> a pred:Person ;
     rdfs:label "Joni Deutsch"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Leads podcast marketing and audience work at The Podglomerate."@en ;
     pred:tension <https://promptugal.news/id/pred/person/simon-allison> .
 
 <https://promptugal.news/id/pred/person/lior-kodner> a pred:Person ;
     rdfs:label "Lior Kodner"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Leads Haaretz Digital as chief executive."@en ;
     pred:supports <https://promptugal.news/id/pred/person/simon-allison> .
 
 <https://promptugal.news/id/pred/person/ryan-kellett> a pred:Person ;
     rdfs:label "Ryan Kellett"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Co-founded the Independent Journalism Atlas; AI adviser at American Public Media Group."@en ;
     pred:tension <https://promptugal.news/id/pred/person/simon-allison> .
 
 <https://promptugal.news/id/pred/person/sipho-kings> a pred:Person ;
     rdfs:label "Sipho Kings"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Publishes The Continent."@en ;
     pred:supports <https://promptugal.news/id/pred/person/simon-allison> .
 
 <https://promptugal.news/id/pred/person/sumi-aggarwal> a pred:Person ;
     rdfs:label "Sumi Aggarwal"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Long-serving newsroom leader and author."@en ;
     pred:supports <https://promptugal.news/id/pred/person/simon-allison> .
 
 <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#prediction-1> a pred:Prediction ;
@@ -191,9 +208,10 @@
     pred:supports <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#prediction-1> .
 
 <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> a pred:Piece ;
-    rdfs:label "We can't keep trying to reach audiences where they are"@en ;
+    rdfs:label "Simon Allison's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/simon-allison> ;
     pred:kind "piece" ;
+    pred:linkName "We can't keep trying to reach audiences where they are"@en ;
     pred:states <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim>,
         <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim-1>,
         <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#claim-2>,
@@ -204,12 +222,13 @@
         <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#recommendation-3> ;
-    pred:summary "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come. Quote: \"And if we build it, the audience will come.\""@en .
+    pred:summary "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/> .
 
 <https://promptugal.news/id/pred/person/simon-allison> a pred:Person ;
     rdfs:label "Simon Allison"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Edits Coda Story; co-founded The Continent."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;

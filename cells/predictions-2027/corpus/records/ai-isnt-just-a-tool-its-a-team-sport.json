@@ -6,7 +6,7 @@
     "id": "duy-nguyen",
     "role": null,
     "organisation": null,
-    "role_as_stated": "editor for AI Science, a frontier research space inside The New York Times"
+    "note": "Editor in an AI research team at The New York Times."
   },
   "headline": "AI isn't just a tool. It's a team sport.",
   "thesis": "Using the New York Times's Epstein Files Engine as a case study, Nguyen argues AI's greatest value in newsrooms comes from collaboration, as shared spaces around tools build communities of practice. Citing peers worldwide, Nguyen calls for radical collaboration in 2027 and for journalism to rethink how it offers its products to AI platforms.",
@@ -109,8 +109,8 @@
       "said": "founder quoted on journalism's core products"
     }
   ],
-  "quote": "AI can be a canvas for radical collaboration.",
-  "quote_status": "as-extracted",
+  "quote": null,
+  "quote_status": null,
   "recommendations": [
     "Create shared spaces for AI experimentation and training.",
     "Run collaborative sessions such as prompt clinics.",
@@ -144,6 +144,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/ai-isnt-just-a-tool-its-a-team-sport.json",
-    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
   }
 }

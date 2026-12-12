@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim-1> a pred:Claim ;
@@ -65,16 +66,19 @@
     pred:summary "Build small, hyper-local teams whose journalists use social media naturally (implied)."@en .
 
 <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#piece> a pred:Piece ;
-    rdfs:label "Establishment media will court the right"@en ;
+    rdfs:label "Jesse Holcomb's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/jesse-holcomb> ;
     pred:kind "piece" ;
-    pred:summary "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, Holcomb wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed. Quote: \"Much distrust of media is downstream of partisanship\""@en .
+    pred:linkName "Establishment media will court the right"@en ;
+    pred:summary "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, Holcomb wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/> .
 
 <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#piece> a pred:Piece ;
-    rdfs:label "Mistrust of national outlets will grow"@en ;
+    rdfs:label "Celeste Headlee's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/celeste-headlee> ;
     pred:extends <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#piece> ;
     pred:kind "piece" ;
+    pred:linkName "Mistrust of national outlets will grow"@en ;
     pred:states <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim>,
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim-1>,
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim-2>,
@@ -87,8 +91,9 @@
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-4>,
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-5>,
         <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#recommendation-1> ;
-    pred:summary "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. Headlee predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive. Quote: \"Older people may continue to watch CNN, but Gen Z will not.\""@en ;
-    pred:tension <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> .
+    pred:summary "Headlee argues that after two years of relentless major news, the bar for what counts as a crisis has risen, so even significant events like a nationwide FAA ground stop draw little attention. Headlee predicts thinner crisis follow-up, a widening gap between trusted local outlets and increasingly distrusted, often billionaire-owned national outlets, and that small hyper-local teams fluent in social media are well placed to survive."@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/> .
 
 <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-1> a pred:Prediction ;
     rdfs:label "Crisis coverage will thin, with major stories leaving front pages faster"@en ;
@@ -101,9 +106,9 @@
     pred:summary "The gap between local and national outlets will widen sharply."@en .
 
 <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-3> a pred:Prediction ;
-    rdfs:label "Mistrust of national outlets will grow"@en ;
+    rdfs:label "Distrust of national news outlets will rise"@en ;
     pred:kind "prediction" ;
-    pred:summary "Mistrust of national outlets will grow."@en .
+    pred:summary "Distrust of national news outlets will rise."@en .
 
 <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#prediction-4> a pred:Prediction ;
     rdfs:label "Gen Z will largely skip national outlets such as CNN"@en ;
@@ -116,27 +121,29 @@
     pred:summary "Local outlets posting natively on social platforms will be well positioned to survive."@en .
 
 <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/#piece> a pred:Piece ;
-    rdfs:label "We can't keep trying to reach audiences where they are"@en ;
+    rdfs:label "Simon Allison's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/simon-allison> ;
     pred:kind "piece" ;
-    pred:summary "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come. Quote: \"And if we build it, the audience will come.\""@en .
+    pred:linkName "We can't keep trying to reach audiences where they are"@en ;
+    pred:summary "Allison rejects the industry mantra of meeting audiences where they are, arguing that chasing platforms has bent journalism to opaque algorithms and fed platforms that damage the information ecosystem. Instead, journalism should build its own trusted destination where readers can be sure quotes, photos and videos are genuine, and audiences will come."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/> .
 
 <https://promptugal.news/id/pred/person/celeste-headlee> a pred:Person ;
     rdfs:label "Celeste Headlee"@en ;
     pred:extends <https://promptugal.news/id/pred/person/jesse-holcomb> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Teaches journalism at Morgan State University."@en ;
     pred:tension <https://promptugal.news/id/pred/person/simon-allison> .
 
 <https://promptugal.news/id/pred/person/jesse-holcomb> a pred:Person ;
     rdfs:label "Jesse Holcomb"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Teaches journalism and communication at Calvin University."@en .
 
 <https://promptugal.news/id/pred/person/simon-allison> a pred:Person ;
     rdfs:label "Simon Allison"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Edits Coda Story; co-founded The Continent."@en .
 
 <https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/#claim> a pred:Claim ;
     rdfs:label "Headlee argues that after two years of relentless major news, the bar for what counts as…"@en ;

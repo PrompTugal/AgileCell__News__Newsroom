@@ -60,3 +60,20 @@ The cell's view is that none of this is a substantial excerpt: per piece, at mos
 quote of 18 words or fewer, each linked to its original. Whether that is fair use under the applicable rules is
 cl-6.rights' and Dinis's call, not the cell's. If rights prefers, the digest copy in `build/` can be removed and the
 quotes dropped from the vault records; the PrompTugal entries already carry no quotes.
+
+## 4. cl-6.rights' conditions (T-0003, 12 Dec 2026): prepared in the cell repo
+
+Section 3 describes vault `wh0vdu7y` as it stands. For the next vault build the cell has prepared, in this repo
+only (not committed to the vault yet):
+- no quotes: every record has `quote` and `quote_status` null and notes "quote removed at cl-6.rights'
+  condition, 12 Dec 2026"; `tools/import_extracts.py` drops quotes by default, so a re-import gives the same;
+- no digest: `build/digest.md` is no longer copied; `build/digest-note.md` says where the digest is kept;
+- headlines only as link names: in the app, the graphs and the drafts, a headline is the text of the link to its
+  original and nothing else (graph piece nodes are labelled "<author>'s prediction", with the headline in
+  `link_name`); the 103 infographics still carry the headline as their title (open item for cl-6.rights);
+- no copied bios: `author.role_as_stated` is gone; each author has our own one-line note (`author.note`, from
+  `corpus/author-notes.json`).
+
+## 5. Standing rule
+
+No browser-user-agent retry after a 403; read robots.txt before any fetch.

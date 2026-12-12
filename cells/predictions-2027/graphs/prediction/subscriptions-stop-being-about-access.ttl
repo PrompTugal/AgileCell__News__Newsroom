@@ -41,10 +41,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim> .
 
 <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#piece> a pred:Piece ;
-    rdfs:label "Subscriptions stop being about access"@en ;
+    rdfs:label "Madeleine White's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/madeleine-white> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Subscriptions stop being about access"@en ;
     pred:states <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim>,
         <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim-1>,
         <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim-2>,
@@ -56,13 +57,13 @@
         <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#recommendation-3> ;
-    pred:summary "White argues that news subscriptions have been sold nearly entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. White expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers. Quote: \"Subscription is one-way and built for volume, while membership is two-way\""@en ;
+    pred:summary "White argues that news subscriptions have been sold nearly entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. White expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers."@en ;
     schema:url <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/> .
 
 <https://promptugal.news/id/pred/person/madeleine-white> a pred:Person ;
     rdfs:label "Madeleine White"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Co-founded Audiencers."@en .
 
 <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim-1> a pred:Claim ;
     rdfs:label "The majority of paywalls frame the reader's choice around access, typically a prompt to…"@en ;

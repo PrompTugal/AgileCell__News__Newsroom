@@ -21,10 +21,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim> .
 
 <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#piece> a pred:Piece ;
-    rdfs:label "Behold, a new cottage industry of journalism entrepreneurs"@en ;
+    rdfs:label "Ashley Woods Branch's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ashley-woods-branch> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Behold, a new cottage industry of journalism entrepreneurs"@en ;
     pred:states <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim>,
         <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim-1>,
         <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim-2>,
@@ -35,13 +36,13 @@
         <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#recommendation-3> ;
-    pred:summary "Branch argues that newsrooms always had the expertise and ideas to build problem-solving products for their communities but lacked the money. AI has cut the cost of building, so small newsrooms can now create and license specialised tools to peers, turning journalists into small product developers by 2027. Quote: \"It was never our imagination that was the problem. It was the bottom line.\""@en ;
+    pred:summary "Branch argues that newsrooms always had the expertise and ideas to build problem-solving products for their communities but lacked the money. AI has cut the cost of building, so small newsrooms can now create and license specialised tools to peers, turning journalists into small product developers by 2027."@en ;
     schema:url <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/> .
 
 <https://promptugal.news/id/pred/person/ashley-woods-branch> a pred:Person ;
     rdfs:label "Ashley Woods Branch"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Leads partnerships and revenue at Planet Detroit."@en .
 
 <https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/#claim-1> a pred:Claim ;
     rdfs:label "Newsroom institutional knowledge is more valuable than ever despite cuts"@en ;

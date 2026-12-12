@@ -28,10 +28,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim> .
 
 <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#piece> a pred:Piece ;
-    rdfs:label "A Watergate moment for sports journalism"@en ;
+    rdfs:label "Brian Moritz's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/brian-moritz> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "A Watergate moment for sports journalism"@en ;
     pred:states <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim>,
         <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim-1>,
         <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim-2>,
@@ -43,13 +44,13 @@
         <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#recommendation-3> ;
-    pred:summary "Moritz argues that Pablo Torre's podcast investigation into the LA Clippers, which led the NBA to suspend owner Steve Ballmer and fine the team, could do for sports journalism what Watergate did for earlier generations. What will inspire students is not the video podcast format but that the reporting held a billionaire accountable, and there is ample new ground for investigative sports work. Quote: \"A billionaire was held accountable.\""@en ;
+    pred:summary "Moritz argues that Pablo Torre's podcast investigation into the LA Clippers, which led the NBA to suspend owner Steve Ballmer and fine the team, could do for sports journalism what Watergate did for earlier generations. What will inspire students is not the video podcast format but that the reporting held a billionaire accountable, and there is ample new ground for investigative sports work."@en ;
     schema:url <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/> .
 
 <https://promptugal.news/id/pred/person/brian-moritz> a pred:Person ;
     rdfs:label "Brian Moritz"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Teaches communication at St. Bonaventure University; writes about sports media."@en .
 
 <https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/#claim-1> a pred:Claim ;
     rdfs:label "Torre's reporting across 14 podcast episodes prompted the NBA investigation and won a…"@en ;

@@ -9,10 +9,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim> .
 
 <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#piece> a pred:Piece ;
-    rdfs:label "Make another bet on visual journalism"@en ;
+    rdfs:label "Yinka Adegoke's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/yinka-adegoke> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Make another bet on visual journalism"@en ;
     pred:states <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim>,
         <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim-1>,
         <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim-2>,
@@ -23,13 +24,13 @@
         <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#recommendation-3> ;
-    pred:summary "Adegoke argues that visual journalism has grown more slowly than expected, but audiences are now there and AI-made cheap content makes credibility and memorability more valuable. Visuals built on original reporting and proprietary data should be central to reporting, helping explain what text cannot and rebuild trust by showing how journalists know what they report. Quote: \"Visual journalism is not just about making journalism easier to consume.\""@en ;
+    pred:summary "Adegoke argues that visual journalism has grown more slowly than expected, but audiences are now there and AI-made cheap content makes credibility and memorability more valuable. Visuals built on original reporting and proprietary data should be central to reporting, helping explain what text cannot and rebuild trust by showing how journalists know what they report."@en ;
     schema:url <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/> .
 
 <https://promptugal.news/id/pred/person/yinka-adegoke> a pred:Person ;
     rdfs:label "Yinka Adegoke"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Edits Africa coverage at Semafor."@en .
 
 <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim-1> a pred:Claim ;
     rdfs:label "Social media and video networks have overtaken publishers' own sites and apps as routes…"@en ;

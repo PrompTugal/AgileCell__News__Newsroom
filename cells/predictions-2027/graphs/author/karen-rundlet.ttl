@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#evidence-1> a pred:Evidence ;
     rdfs:label "close to 60%"@en ;
@@ -97,9 +98,10 @@
     pred:summary "public broadcaster acquired a nonprofit newsroom"@en .
 
 <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#piece> a pred:Piece ;
-    rdfs:label "Public media and nonprofit news outlets will increase their partnerships"@en ;
+    rdfs:label "Karen Rundlet's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/karen-rundlet> ;
     pred:kind "piece" ;
+    pred:linkName "Public media and nonprofit news outlets will increase their partnerships"@en ;
     pred:states <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim>,
         <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim-1>,
         <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim-2>,
@@ -113,8 +115,9 @@
         <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#recommendation-4> ;
-    pred:summary "Nonprofit newsrooms and public media already collaborate heavily on editorial work, sharing a strong mission alignment. Rundlet predicts that 2027 will bring a broader definition of public media and deeper strategic partnerships beyond editorial, including mergers, joint fundraising and policy coalitions, with legacy public media treating nonprofits as equals. Quote: \"2027 is the year we’ll see a more expansive definition of who counts as public media.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> .
+    pred:summary "Nonprofit newsrooms and public media already collaborate heavily on editorial work, sharing a strong mission alignment. Rundlet predicts that 2027 will bring a broader definition of public media and deeper strategic partnerships beyond editorial, including mergers, joint fundraising and policy coalitions, with legacy public media treating nonprofits as equals."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/> .
 
 <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Learn from existing mergers and operational combinations"@en ;
@@ -143,14 +146,16 @@
 <https://promptugal.news/id/pred/person/karen-rundlet> a pred:Person ;
     rdfs:label "Karen Rundlet"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Leads the Institute for Nonprofit News."@en ;
     pred:supports <https://promptugal.news/id/pred/person/kerri-hoffman> .
 
 <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/#piece> a pred:Piece ;
-    rdfs:label "Independence needs a new definition"@en ;
+    rdfs:label "Kerri Hoffman's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/kerri-hoffman> ;
     pred:kind "piece" ;
-    pred:summary "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and Hoffman predicts 2027 will start a phase of radical collaboration. Quote: \"As financial pressure on media increases, we have conflated editorial independence with operational independence.\""@en .
+    pred:linkName "Independence needs a new definition"@en ;
+    pred:summary "Hoffman argues that financial pressure has led news organisations to conflate editorial independence with operational independence, producing many small, similar outlets with the same weaknesses. Distinguishing editorial, institutional, operational and financial independence opens the door to mergers, shared services and pooled funding, and Hoffman predicts 2027 will start a phase of radical collaboration."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/independence-needs-a-new-definition/> .
 
 <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#prediction-1> a pred:Prediction ;
     rdfs:label "2027 will bring a more expansive definition of who counts as public media"@en ;
@@ -170,7 +175,7 @@
 <https://promptugal.news/id/pred/person/kerri-hoffman> a pred:Person ;
     rdfs:label "Kerri Hoffman"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Formerly led PRX as chief executive."@en .
 
 <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim> a pred:Claim ;
     rdfs:label "Nonprofit newsrooms and public media already collaborate heavily on editorial work…"@en ;

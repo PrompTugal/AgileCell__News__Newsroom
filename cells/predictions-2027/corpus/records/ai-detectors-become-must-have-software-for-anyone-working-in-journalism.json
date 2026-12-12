@@ -6,7 +6,7 @@
     "id": "sam-mintz",
     "role": null,
     "organisation": null,
-    "role_as_stated": "Sam Mintz is founding editor of Brookline.News."
+    "note": "Founded and edits the local site Brookline.News."
   },
   "headline": "AI detectors become must-have software for anyone working in journalism",
   "thesis": "Mintz, who uses AI for research, transcription and editing, argues that AI-writing detectors such as Pangram are becoming essential for small newsrooms vetting job applicants, freelance pitches and official statements, and for protecting reader trust. Mintz acknowledges the controversy over false positives but predicts checking for AI will become routine, with debate shifting to how to use detectors to ask the right questions.",
@@ -45,8 +45,8 @@
       "said": "Author's outlet."
     }
   ],
-  "quote": "Pangram is controversial, and far from perfect.",
-  "quote_status": "as-extracted",
+  "quote": null,
+  "quote_status": null,
   "recommendations": [
     "Use detectors to prompt questions rather than issue verdicts (implied)."
   ],
@@ -78,6 +78,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/ai-detectors-become-must-have-software-for-anyone-working-in-journalism.json",
-    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
   }
 }

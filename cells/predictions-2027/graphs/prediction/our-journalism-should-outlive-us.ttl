@@ -15,10 +15,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim> .
 
 <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#piece> a pred:Piece ;
-    rdfs:label "Our journalism should outlive us"@en ;
+    rdfs:label "Dana Lacey's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/dana-lacey> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Our journalism should outlive us"@en ;
     pred:states <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim>,
         <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim-1>,
         <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim-2>,
@@ -31,13 +32,13 @@
         <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#recommendation-5> ;
-    pred:summary "Having seen much of Lacey's own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. Lacey urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content. Quote: \"We should start having these conversations now.\""@en ;
+    pred:summary "Having seen much of Lacey's own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. Lacey urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content."@en ;
     schema:url <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/> .
 
 <https://promptugal.news/id/pred/person/dana-lacey> a pred:Person ;
     rdfs:label "Dana Lacey"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Handles subscription partnerships at The Atlantic."@en .
 
 <https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/#claim-1> a pred:Claim ;
     rdfs:label "Journalism disappears through CMS migrations, acquisitions, bankruptcies and careless…"@en ;

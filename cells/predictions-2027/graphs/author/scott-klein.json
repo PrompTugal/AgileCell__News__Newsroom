@@ -7,15 +7,17 @@
   "nodes": [
     {
       "id": "another-ai-future-is-possible/piece",
-      "label": "Another AI future is possible",
+      "label": "Scott Klein's prediction",
       "kind": "piece",
-      "summary": "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it. Quote: \"The real crisis is the power asymmetry with AI companies.\""
+      "summary": "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it.",
+      "link": "https://www.niemanlab.org/2026/12/another-ai-future-is-possible/",
+      "link_name": "Another AI future is possible"
     },
     {
       "id": "person:scott-klein",
       "label": "Scott Klein",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Former ProPublica editor building Envoy, an AI agent project for newsrooms."
     },
     {
       "id": "another-ai-future-is-possible/claim",
@@ -145,51 +147,59 @@
     },
     {
       "id": "publishers-will-start-seeing-bots-as-customers/piece",
-      "label": "Publishers will start seeing bots as customers",
+      "label": "Pete Pachal's prediction",
       "kind": "piece",
-      "summary": "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms. Quote: \"AI isn’t a threat. It’s simply how people consume information today.\""
+      "summary": "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms.",
+      "link": "https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/",
+      "link_name": "Publishers will start seeing bots as customers"
     },
     {
       "id": "person:pete-pachal",
       "label": "Pete Pachal",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Founded The Media Copilot."
     },
     {
       "id": "news-orgs-steer-ai-development-away-from-big-techs-capture/piece",
-      "label": "News orgs steer AI development away from Big Tech's capture",
+      "label": "Karina Montoya's prediction",
       "kind": "piece",
-      "summary": "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and Montoya urges the industry not to be divided by Big Tech's familiar tactics. Quote: \"Its recipe is to sow discord and exploit rivalries.\""
+      "summary": "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and Montoya urges the industry not to be divided by Big Tech's familiar tactics.",
+      "link": "https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/",
+      "link_name": "News orgs steer AI development away from Big Tech's capture"
     },
     {
       "id": "person:karina-montoya",
       "label": "Karina Montoya",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Journalist and programme manager at the Open Markets Institute."
     },
     {
       "id": "newsroom-ai-agents-should-help-people-talk-about-the-news/piece",
-      "label": "Newsroom AI agents should help people talk about the news",
+      "label": "Robin Kwong's prediction",
       "kind": "piece",
-      "summary": "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. Kwong predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre. Quote: \"We create products for news to be consumed, rather than socialized and passed on.\""
+      "summary": "Kwong argues that news has always been socialised in groups, yet news products are built for solitary consumption. Kwong predicts newsrooms will deploy proactive AI agents into their community channels in 2027 and urges that these agents support, rather than displace, the people who already convene and facilitate conversation, drawing on traditions like Canada's Farm Radio Forum and participatory theatre.",
+      "link": "https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/",
+      "link_name": "Newsroom AI agents should help people talk about the news"
     },
     {
       "id": "person:robin-kwong",
       "label": "Robin Kwong",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Co-founded Contemporary Narratives Lab; fellow at Harvard's Shorenstein Center."
     },
     {
       "id": "subscriptions-in-a-world-of-agents/piece",
-      "label": "Subscriptions in a world of agents",
+      "label": "M. Scott Havens's prediction",
       "kind": "piece",
-      "summary": "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""
+      "summary": "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships.",
+      "link": "https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/",
+      "link_name": "Subscriptions in a world of agents"
     },
     {
       "id": "person:m-scott-havens",
       "label": "M. Scott Havens",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Leads growth and consumer business at Dow Jones."
     }
   ],
   "edges": [

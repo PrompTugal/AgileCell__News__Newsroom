@@ -10,10 +10,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/no-more-gates/#claim> .
 
 <https://www.niemanlab.org/2026/12/no-more-gates/#piece> a pred:Piece ;
-    rdfs:label "No more \"-gates\""@en ;
+    rdfs:label "Bill Adair's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/bill-adair> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "No more \"-gates\""@en ;
     pred:states <https://www.niemanlab.org/2026/12/no-more-gates/#claim>,
         <https://www.niemanlab.org/2026/12/no-more-gates/#claim-1>,
         <https://www.niemanlab.org/2026/12/no-more-gates/#claim-2>,
@@ -21,13 +22,13 @@
         <https://www.niemanlab.org/2026/12/no-more-gates/#claim-4>,
         <https://www.niemanlab.org/2026/12/no-more-gates/#prediction-1>,
         <https://www.niemanlab.org/2026/12/no-more-gates/#recommendation-1> ;
-    pred:summary "Adair argues that attaching '-gate' to scandals, a habit dating from Watergate, is a lazy cliché that has spread to hundreds of unrelated controversies despite years of criticism. Adair playfully predicts that in 2027 headline writers and pundits will finally recognise it as lame and stop using it. Quote: \"The practice is tiring but understandable.\""@en ;
+    pred:summary "Adair argues that attaching '-gate' to scandals, a habit dating from Watergate, is a lazy cliché that has spread to hundreds of unrelated controversies despite years of criticism. Adair playfully predicts that in 2027 headline writers and pundits will finally recognise it as lame and stop using it."@en ;
     schema:url <https://www.niemanlab.org/2026/12/no-more-gates/> .
 
 <https://promptugal.news/id/pred/person/bill-adair> a pred:Person ;
     rdfs:label "Bill Adair"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Teaches journalism and public policy at Duke University."@en .
 
 <https://www.niemanlab.org/2026/12/no-more-gates/#claim-1> a pred:Claim ;
     rdfs:label "The '-gate' suffix began with Watergate and has spread widely"@en ;

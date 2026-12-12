@@ -3,10 +3,11 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#piece> a pred:Piece ;
-    rdfs:label "Bet on the builders. Your future depends on it."@en ;
+    rdfs:label "Ryan Restivo's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ryan-restivo> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Bet on the builders. Your future depends on it."@en ;
     pred:states <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim>,
         <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim-1>,
         <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim-2>,
@@ -18,13 +19,13 @@
         <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#recommendation-3> ;
-    pred:summary "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. Restivo criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things. Quote: \"Innovation in journalism comes from understanding the jobs people face and optimizing for that.\""@en ;
+    pred:summary "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. Restivo criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things."@en ;
     schema:url <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/> .
 
 <https://promptugal.news/id/pred/person/ryan-restivo> a pred:Person ;
     rdfs:label "Ryan Restivo"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Built the YESEO tool during a Reynolds Journalism Institute fellowship."@en .
 
 <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#claim-1> a pred:Claim ;
     rdfs:label "People are more capable than organisations give them credit for"@en ;

@@ -20,13 +20,13 @@ date: 2026-12-11
 
 ## Prove you are human
 
-[Gretel Kahn](https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/) of the Reuters Institute argues that as AI writing spreads, "Audiences will want to know that there is an actual person behind the words." Because AI can imitate style, sounding human will not be enough; Kahn expects newsrooms to encourage voice and personality, and interest in tools that authenticate human authorship. That pulls against the norm of keeping reporters out of the story.
+[Gretel Kahn](https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/) of the Reuters Institute argues that as AI writing spreads, audiences will want to know that a real person wrote what they read. Because AI can imitate style, sounding human will not be enough; Kahn expects newsrooms to encourage voice and personality, and interest in tools that authenticate human authorship. That pulls against the norm of keeping reporters out of the story.
 
 [Emily Sweeney](https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/), a social video journalist at The Boston Globe, expects looser video formats that let journalists show who they are, without lowering standards. [Annie Rudd](https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/) expects hand-drawn, human data visualisation to regain value; Rudd cites an unnamed peer-reviewed study finding 99 out of 100 AI-generated infographics had at least one misleading element (as cited by Annie Rudd). [Benjamin Toff](https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/) expects some outlets to stand out through visibly human, original reporting, and says plainly this is expensive and unproven as a business.
 
 ## Show the process
 
-[Rachel Lobdell](https://www.niemanlab.org/2026/12/transparency-goes-mainstream/) of News Creator Corps takes the other side: trust comes from showing the process behind a story, not centring the storyteller, and creator standards are moving from neutrality to transparency about bias. [Yinka Adegoke](https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/) of Semafor makes a related case for visuals built on original reporting and proprietary data, which show how journalists know what they report. [Simon Allison](https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/) wants a destination where readers can be sure quotes, photos and videos are genuine: "And if we build it, the audience will come."
+[Rachel Lobdell](https://www.niemanlab.org/2026/12/transparency-goes-mainstream/) of News Creator Corps takes the other side: trust comes from showing the process behind a story, not centring the storyteller, and creator standards are moving from neutrality to transparency about bias. [Yinka Adegoke](https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/) of Semafor makes a related case for visuals built on original reporting and proprietary data, which show how journalists know what they report. [Simon Allison](https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/) wants a destination where readers can be sure quotes, photos and videos are genuine, and expects the audience to come if that destination is built.
 
 [Dana Lacey](https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/) adds durability: provenance means little if the archive disappears, so newsrooms should plan archives with librarians.
 
@@ -66,7 +66,7 @@ Our evidence rating for the twenty-two: none data, nine mixed, six anecdote, sev
 
 ## What this does not claim
 
-- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages; we paraphrased them into our records. Quotes are as extracted.
+- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages; we paraphrased them into our records. We quote none of the pieces here; their words are paraphrased.
 - **Rudd's 99 out of 100 figure cites an unnamed study.** Our fact-check, the cell's own assessment against the lead's extracts, asks for page confirmation; see the linked piece.
 - **That none of the 103 records says who audits the detectors is a gap in our records,** not a claim about every page.
 - **The services named here are beta,** ours included: the vault, sgit and SG/Send.

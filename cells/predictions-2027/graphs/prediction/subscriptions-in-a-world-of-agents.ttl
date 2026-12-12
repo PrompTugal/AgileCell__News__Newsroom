@@ -3,10 +3,11 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> a pred:Piece ;
-    rdfs:label "Subscriptions in a world of agents"@en ;
+    rdfs:label "M. Scott Havens's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/m-scott-havens> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Subscriptions in a world of agents"@en ;
     pred:states <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim>,
         <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim-1>,
         <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim-2>,
@@ -20,13 +21,13 @@
         <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#recommendation-5> ;
-    pred:summary "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""@en ;
+    pred:summary "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships."@en ;
     schema:url <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/> .
 
 <https://promptugal.news/id/pred/person/m-scott-havens> a pred:Person ;
     rdfs:label "M. Scott Havens"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Leads growth and consumer business at Dow Jones."@en .
 
 <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim-1> a pred:Claim ;
     rdfs:label "The model of readers finding publishers through search and converting to subscribers is…"@en ;

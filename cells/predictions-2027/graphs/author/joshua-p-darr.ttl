@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim-1> a pred:Claim ;
     rdfs:label "Research links stronger local news to outcomes such as crowdfunding success, reduced…"@en ;
@@ -52,10 +53,11 @@
     pred:summary "A 2026 state law strengthening local journalism is cited as a model for statewide measurement."@en .
 
 <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#piece> a pred:Piece ;
-    rdfs:label "Local news funding builds learning in"@en ;
+    rdfs:label "Joshua P. Darr's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/joshua-p-darr> ;
     pred:extends <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#piece> ;
     pred:kind "piece" ;
+    pred:linkName "Local news funding builds learning in"@en ;
     pred:states <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim>,
         <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim-1>,
         <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim-2>,
@@ -70,7 +72,8 @@
         <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-5>,
         <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-6> ;
-    pred:summary "Darr argues that local news produces wide civic benefits, from crowdfunding success to lower loneliness and fairer mortgage lending, that clicks and pageviews cannot capture. As funders and policymakers increasingly treat local news as civic infrastructure, they will want evidence of civic return. Darr urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms. Quote: \"Randomization, when feasible, is the gold standard.\""@en .
+    pred:summary "Darr argues that local news produces wide civic benefits, from crowdfunding success to lower loneliness and fairer mortgage lending, that clicks and pageviews cannot capture. As funders and policymakers increasingly treat local news as civic infrastructure, they will want evidence of civic return. Darr urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/> .
 
 <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Plan and budget research design before distributing funds"@en ;
@@ -112,7 +115,7 @@
     rdfs:label "Joshua P. Darr"@en ;
     pred:extends <https://promptugal.news/id/pred/person/dale-r-anglin> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Runs Local NExT Lab and teaches at Syracuse University."@en .
 
 <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#prediction-1> a pred:Prediction ;
     rdfs:label "Researchers will start working out how to measure local news impact without burdening…"@en ;
@@ -130,15 +133,17 @@
     pred:summary "2027 offers an opportunity to build a realistic evaluation framework linking newsroom work to research."@en .
 
 <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/#piece> a pred:Piece ;
-    rdfs:label "Local news funding goes…local"@en ;
+    rdfs:label "Dale R. Anglin's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/dale-r-anglin> ;
     pred:kind "piece" ;
-    pred:summary "Anglin argues that support for local news is broadening from national foundations to local donors, with Press Forward chapters across 50 regions and states pooling money for newsrooms. Anglin predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity. Quote: \"Your newsroom's next funder could be your neighbor.\""@en .
+    pred:linkName "Local news funding goes…local"@en ;
+    pred:summary "Anglin argues that support for local news is broadening from national foundations to local donors, with Press Forward chapters across 50 regions and states pooling money for newsrooms. Anglin predicts more local foundations will fund local news for the first time in 2027 and urges newsrooms to prepare by demonstrating community impact and building fundraising capacity."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/local-news-funding-goes-local/> .
 
 <https://promptugal.news/id/pred/person/dale-r-anglin> a pred:Person ;
     rdfs:label "Dale R. Anglin"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Leads Press Forward as executive director."@en .
 
 <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim> a pred:Claim ;
     rdfs:label "Darr argues that local news produces wide civic benefits, from crowdfunding success to…"@en ;

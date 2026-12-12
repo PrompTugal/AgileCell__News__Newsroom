@@ -3,10 +3,11 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#piece> a pred:Piece ;
-    rdfs:label "Let journalism play. We’re allowed to enjoy this."@en ;
+    rdfs:label "Maritza L. Félix's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/maritza-l-felix> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Let journalism play. We’re allowed to enjoy this."@en ;
     pred:states <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim>,
         <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim-1>,
         <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim-2>,
@@ -20,13 +21,13 @@
         <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#recommendation-5>,
         <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#recommendation-6> ;
-    pred:summary "After years of survival mode driven by attacks on immigrants, Félix argues journalism should rediscover play: prototyping, failing quickly and enjoying storytelling. Play needs explicit time, budget and permission from leaders, and should extend to collaboration, curiosity and rest rather than being measured only by output. Quote: \"Play can make failing hurt a little less.\""@en ;
+    pred:summary "After years of survival mode driven by attacks on immigrants, Félix argues journalism should rediscover play: prototyping, failing quickly and enjoying storytelling. Play needs explicit time, budget and permission from leaders, and should extend to collaboration, curiosity and rest rather than being measured only by output."@en ;
     schema:url <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/> .
 
 <https://promptugal.news/id/pred/person/maritza-l-felix> a pred:Person ;
     rdfs:label "Maritza L. Félix"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Founded and runs Conecta Arizona, a Spanish-language news service."@en .
 
 <https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/#claim-1> a pred:Claim ;
     rdfs:label "Play helped build Conecta Arizona during the pandemic, but recent hostility towards…"@en ;

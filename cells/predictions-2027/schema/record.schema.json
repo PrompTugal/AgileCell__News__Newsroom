@@ -57,12 +57,13 @@
             "null"
           ]
         },
-        "role_as_stated": {
+        "note": {
           "type": [
             "string",
             "null"
           ],
-          "description": "The bio line on the page, as extracted."
+          "maxLength": 100,
+          "description": "Our own one-line note on the author (role and organisation in our words, about 12 words at most, no personal details), from corpus/author-notes.json. Replaces role_as_stated (the page's bio line), dropped 12 Dec 2026 at cl-6.rights' condition (T-0003)."
         }
       }
     },
@@ -70,7 +71,8 @@
       "type": [
         "string",
         "null"
-      ]
+      ],
+      "description": "The page's headline, kept only as the text of a link to the original (cl-6.rights, 12 Dec 2026); never shown as standalone text."
     },
     "thesis": {
       "type": [
@@ -160,7 +162,7 @@
         "string",
         "null"
       ],
-      "description": "Verbatim, 20 words or fewer."
+      "description": "Null for every record since 12 Dec 2026: quotes removed at cl-6.rights' condition (T-0003); tools/import_extracts.py drops them unless run with --keep-quotes. When set: verbatim, 20 words or fewer."
     },
     "recommendations": {
       "type": "array",

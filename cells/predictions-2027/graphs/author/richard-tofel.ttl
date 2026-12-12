@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#evidence-1> a pred:Evidence ;
     rdfs:label "almost nine of the last 12 years"@en ;
@@ -89,22 +90,25 @@
     pred:summary "Restore meaningful standards of public conduct while dropping empty formalities."@en .
 
 <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/#piece> a pred:Piece ;
-    rdfs:label "Corruption reporting roars back into style"@en ;
+    rdfs:label "Andrew Donohue's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/andrew-donohue> ;
     pred:kind "piece" ;
-    pred:summary "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting Donohue's own earlier predictions about democracy-focused coverage missed, Donohue expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers. Quote: \"The public cares deeply about corruption.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#piece> .
+    pred:linkName "Corruption reporting roars back into style"@en ;
+    pred:summary "Donohue argues that David Simon's 2009 warning of an era of official graft proved correct, and that the 2026 midterms showed the public cares about corruption. Admitting Donohue's own earlier predictions about democracy-focused coverage missed, Donohue expects newsrooms of all sizes to put corruption reporting back at the centre of accountability work in 2027 because it crosses partisan lines and engages readers."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/> .
 
 <https://promptugal.news/id/pred/person/andrew-donohue> a pred:Person ;
     rdfs:label "Andrew Donohue"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Investigations editor at CalMatters."@en ;
     pred:supports <https://promptugal.news/id/pred/person/richard-tofel> .
 
 <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#piece> a pred:Piece ;
-    rdfs:label "A critical year for keeping the opposition honest"@en ;
+    rdfs:label "Richard Tofel's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/richard-tofel> ;
     pred:kind "piece" ;
+    pred:linkName "A critical year for keeping the opposition honest"@en ;
     pred:states <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#claim>,
         <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#claim-1>,
         <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#claim-2>,
@@ -118,7 +122,8 @@
         <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#recommendation-5> ;
-    pred:summary "Tofel argues Trump's dominance of US politics is beginning to end and rising forces, notably Democrats, now need scrutiny too. With genuinely open nomination contests in both parties for 2028, 2027 is a critical year for political journalism, which should apply proportionate, sceptical but not cynical scrutiny to the opposition while not easing off corruption coverage. Quote: \"Corruption has been concentrated recently in one party, and even more in one extended family.\""@en .
+    pred:summary "Tofel argues Trump's dominance of US politics is beginning to end and rising forces, notably Democrats, now need scrutiny too. With genuinely open nomination contests in both parties for 2028, 2027 is a critical year for political journalism, which should apply proportionate, sceptical but not cynical scrutiny to the opposition while not easing off corruption coverage."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/> .
 
 <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#prediction-1> a pred:Prediction ;
     rdfs:label "The 2028 race will feature open nomination contests in both parties for the first time…"@en ;
@@ -133,7 +138,7 @@
 <https://promptugal.news/id/pred/person/richard-tofel> a pred:Person ;
     rdfs:label "Richard Tofel"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Newsletter writer; formerly ran ProPublica as its president."@en .
 
 <https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/#claim> a pred:Claim ;
     rdfs:label "Tofel argues Trump's dominance of US politics is beginning to end and rising forces…"@en ;

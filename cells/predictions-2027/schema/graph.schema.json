@@ -22,7 +22,9 @@
           "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9:/_-]*$"},
           "label": {"type": "string", "minLength": 1},
           "kind": {"enum": ["claim", "evidence", "organisation", "product", "person", "prediction", "recommendation", "theme", "piece"]},
-          "summary": {"type": "string", "minLength": 1}
+          "summary": {"type": "string", "minLength": 1},
+          "link": {"type": "string", "pattern": "^https://", "description": "Piece nodes: the URL of the original."},
+          "link_name": {"type": "string", "minLength": 1, "description": "Piece nodes: the original's headline, used only as the text of the link to it (cl-6.rights, 12 Dec 2026). The label is ours: '<author>'s prediction'."}
         }
       }
     },

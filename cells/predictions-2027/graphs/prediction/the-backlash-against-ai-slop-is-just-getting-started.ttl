@@ -3,10 +3,11 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> a pred:Piece ;
-    rdfs:label "The backlash against AI slop is just getting started"@en ;
+    rdfs:label "Melanie C. Green's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/melanie-c-green> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "The backlash against AI slop is just getting started"@en ;
     pred:states <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim>,
         <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim-1>,
         <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim-2>,
@@ -18,13 +19,13 @@
         <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#recommendation-3> ;
-    pred:summary "Green makes two predictions: public backlash against low-quality AI content will persist even as the technology improves, creating demand for authentic, community-building local journalism; and journalism, higher education and funders will form new partnerships supporting local reporting and young people. Both rest on people's enduring need for human connection and meaning. Quote: \"Even amid the tidal wave of AI-generated content, people still value the human element.\""@en ;
+    pred:summary "Green makes two predictions: public backlash against low-quality AI content will persist even as the technology improves, creating demand for authentic, community-building local journalism; and journalism, higher education and funders will form new partnerships supporting local reporting and young people. Both rest on people's enduring need for human connection and meaning."@en ;
     schema:url <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/> .
 
 <https://promptugal.news/id/pred/person/melanie-c-green> a pred:Person ;
     rdfs:label "Melanie C. Green"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Professor and head of communication at the University at Buffalo."@en .
 
 <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim-1> a pred:Claim ;
     rdfs:label "Tech companies push AI into products regardless of user demand"@en ;

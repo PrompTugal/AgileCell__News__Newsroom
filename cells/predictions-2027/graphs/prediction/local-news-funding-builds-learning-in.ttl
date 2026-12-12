@@ -3,10 +3,11 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#piece> a pred:Piece ;
-    rdfs:label "Local news funding builds learning in"@en ;
+    rdfs:label "Joshua P. Darr's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/joshua-p-darr> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Local news funding builds learning in"@en ;
     pred:states <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim>,
         <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim-1>,
         <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim-2>,
@@ -21,13 +22,13 @@
         <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-5>,
         <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#recommendation-6> ;
-    pred:summary "Darr argues that local news produces wide civic benefits, from crowdfunding success to lower loneliness and fairer mortgage lending, that clicks and pageviews cannot capture. As funders and policymakers increasingly treat local news as civic infrastructure, they will want evidence of civic return. Darr urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms. Quote: \"Randomization, when feasible, is the gold standard.\""@en ;
+    pred:summary "Darr argues that local news produces wide civic benefits, from crowdfunding success to lower loneliness and fairer mortgage lending, that clicks and pageviews cannot capture. As funders and policymakers increasingly treat local news as civic infrastructure, they will want evidence of civic return. Darr urges building research design and measurement into funding from the outset, collectively, rather than burdening individual newsrooms."@en ;
     schema:url <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/> .
 
 <https://promptugal.news/id/pred/person/joshua-p-darr> a pred:Person ;
     rdfs:label "Joshua P. Darr"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Runs Local NExT Lab and teaches at Syracuse University."@en .
 
 <https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/#claim-1> a pred:Claim ;
     rdfs:label "Research links stronger local news to outcomes such as crowdfunding success, reduced…"@en ;

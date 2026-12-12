@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#evidence-1> a pred:Evidence ;
     rdfs:label "a third"@en ;
@@ -43,11 +44,13 @@
     pred:supports <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim> .
 
 <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#piece> a pred:Piece ;
-    rdfs:label "News orgs find new ways to get more doers"@en ;
+    rdfs:label "Kate Myers's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/kate-myers> ;
     pred:extends <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#piece> ;
     pred:kind "piece" ;
-    pred:summary "Good ideas in news organisations stall because stretched staff lack capacity to test them. Myers predicts that in 2027 newsrooms will bring in embedded, hands-on doers, fractional, temporary or shared across organisations, who build systems and test products before permanent commitment, supported by new forms of catalytic capital. Quote: \"Coaching imparts a method; consultants advise on a project.\""@en .
+    pred:linkName "News orgs find new ways to get more doers"@en ;
+    pred:summary "Good ideas in news organisations stall because stretched staff lack capacity to test them. Myers predicts that in 2027 newsrooms will bring in embedded, hands-on doers, fractional, temporary or shared across organisations, who build systems and test products before permanent commitment, supported by new forms of catalytic capital."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/> .
 
 <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim-1> a pred:Claim ;
     rdfs:label "Decades of newspaper closures and job losses have made local news look like a bad…"@en ;
@@ -121,7 +124,7 @@
     rdfs:label "Kate Myers"@en ;
     pred:extends <https://promptugal.news/id/pred/person/amalie-nash> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Founded Purple Pen Labs and leads it."@en .
 
 <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-indiegraf> a pred:Organisation ;
     rdfs:label "Indiegraf"@en ;
@@ -149,15 +152,17 @@
     pred:summary "Village Media will launch digital news sites in 15 US markets across three states  (checkable)."@en .
 
 <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> a pred:Piece ;
-    rdfs:label "We'll see a for-profit boom in local news"@en ;
+    rdfs:label "Julia Turner's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/julia-turner> ;
     pred:kind "piece" ;
-    pred:summary "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, Turner rejects the resignation Turner heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants. Quote: \"Local news remains in crisis, as it has been now for decades.\""@en .
+    pred:linkName "We'll see a for-profit boom in local news"@en ;
+    pred:summary "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, Turner rejects the resignation Turner heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/> .
 
 <https://promptugal.news/id/pred/person/julia-turner> a pred:Person ;
     rdfs:label "Julia Turner"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Co-founded L.A. Material and edits it."@en .
 
 <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#org-knight-foundation> a pred:Organisation ;
     rdfs:label "Knight Foundation"@en ;
@@ -165,9 +170,10 @@
     pred:summary "author's organisation; expanding from grants into loans and equity"@en .
 
 <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#piece> a pred:Piece ;
-    rdfs:label "The year that local news becomes an investable asset"@en ;
+    rdfs:label "Amalie Nash's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/amalie-nash> ;
     pred:kind "piece" ;
+    pred:linkName "The year that local news becomes an investable asset"@en ;
     pred:states <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim>,
         <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim-1>,
         <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim-2>,
@@ -180,13 +186,14 @@
         <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#recommendation-3> ;
-    pred:summary "Local news is widely seen as a poor investment after decades of decline, leaving outlets with few ways to raise growth capital. Nash argues that impact investment tools beyond grants, such as Knight's forgivable loan to Indiegraf, its stake in Village Media and the Local News Impact Investment Fund, are beginning to reframe local news as worth investing in, with returns recycled into more newsrooms. Quote: \"Philanthropy alone can’t address the local news crisis.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> .
+    pred:summary "Local news is widely seen as a poor investment after decades of decline, leaving outlets with few ways to raise growth capital. Nash argues that impact investment tools beyond grants, such as Knight's forgivable loan to Indiegraf, its stake in Village Media and the Local News Impact Investment Fund, are beginning to reframe local news as worth investing in, with returns recycled into more newsrooms."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/> .
 
 <https://promptugal.news/id/pred/person/amalie-nash> a pred:Person ;
     rdfs:label "Amalie Nash"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Leads journalism grant-making at the Knight Foundation."@en ;
     pred:supports <https://promptugal.news/id/pred/person/julia-turner> .
 
 <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#claim> a pred:Claim ;

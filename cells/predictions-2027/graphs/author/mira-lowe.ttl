@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim-1> a pred:Claim ;
     rdfs:label "Journalists traditionally learned the craft through routine tasks that AI now speeds up"@en ;
@@ -32,9 +33,10 @@
     pred:summary "Author's institution."@en .
 
 <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#piece> a pred:Piece ;
-    rdfs:label "Journalism will rebuild the apprenticeship ladder"@en ;
+    rdfs:label "Mira Lowe's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/mira-lowe> ;
     pred:kind "piece" ;
+    pred:linkName "Journalism will rebuild the apprenticeship ladder"@en ;
     pred:states <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim>,
         <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim-1>,
         <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim-2>,
@@ -45,8 +47,9 @@
         <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#recommendation-3> ;
-    pred:summary "Lowe argues that AI now completes routine tasks like archive and records searches in moments, freeing time but removing the learning those tasks once carried, such as patience, verification and news judgement. With fewer editors and coaches and rising expectations of young journalists, Lowe predicts 2027's debate will move from whether trainees use AI to how mentorship and experience are preserved, and calls for a new apprenticeship pathway rather than a rebuilt old one. Quote: \"We don’t need to recreate the old ladder.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#piece> .
+    pred:summary "Lowe argues that AI now completes routine tasks like archive and records searches in moments, freeing time but removing the learning those tasks once carried, such as patience, verification and news judgement. With fewer editors and coaches and rising expectations of young journalists, Lowe predicts 2027's debate will move from whether trainees use AI to how mentorship and experience are preserved, and calls for a new apprenticeship pathway rather than a rebuilt old one."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/> .
 
 <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Deliberately give young reporters time, mentorship, community experience and room to make…"@en ;
@@ -69,7 +72,7 @@
 <https://promptugal.news/id/pred/person/mira-lowe> a pred:Person ;
     rdfs:label "Mira Lowe"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Dean of journalism at Florida A&M University."@en ;
     pred:supports <https://promptugal.news/id/pred/person/mallory-johns> .
 
 <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#prediction-1> a pred:Prediction ;
@@ -83,15 +86,17 @@
     pred:summary "Building a new apprenticeship ladder will be one of journalism's key challenges in 2027."@en .
 
 <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/#piece> a pred:Piece ;
-    rdfs:label "Young reporters will find their sources outside the journalism bubble"@en ;
+    rdfs:label "Mallory Johns's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/mallory-johns> ;
     pred:kind "piece" ;
-    pred:summary "As AI absorbs entry-level tasks and newsrooms cut internships, travel and conferences, the apprenticeship path for young reporters is collapsing. Johns predicts early-career journalists will instead learn sourcing at issue-specific gatherings, community meetings and legislatures, and argues funders and outlets should deliberately pay for this, since trusted human source networks cannot be automated. Quote: \"The real-life sourcing network is the part of our jobs that can't be automated.\""@en .
+    pred:linkName "Young reporters will find their sources outside the journalism bubble"@en ;
+    pred:summary "As AI absorbs entry-level tasks and newsrooms cut internships, travel and conferences, the apprenticeship path for young reporters is collapsing. Johns predicts early-career journalists will instead learn sourcing at issue-specific gatherings, community meetings and legislatures, and argues funders and outlets should deliberately pay for this, since trusted human source networks cannot be automated."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/> .
 
 <https://promptugal.news/id/pred/person/mallory-johns> a pred:Person ;
     rdfs:label "Mallory Johns"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Leads Rewire News Group as president."@en .
 
 <https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/#claim> a pred:Claim ;
     rdfs:label "Lowe argues that AI now completes routine tasks like archive and records searches in…"@en ;

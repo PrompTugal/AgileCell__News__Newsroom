@@ -31,6 +31,8 @@ one short quote, tags, themes, verification status) from the lead's per-page ext
 PrompTugal.news as proposed entries for cl-6.editor (`publish: false`). Shown by `schema/record.schema.json`,
 `tools/import_extracts.py`, `tools/validate_records.py`, `tools/build_corpus.py`,
 `tools/package_promptugal.py`, `promptugal/HANDOFF.md`.
+Since 12 Dec 2026 (cl-6.rights' conditions, T-0003) the records keep no quote and no copied bio: the
+importer drops quotes and writes `author.note`, our own one-line note, from `corpus/author-notes.json`.
 
 ## predictions.fact-checker
 
@@ -69,6 +71,7 @@ an SRT, no AI voice, checked for caption length, dashes and banned words; put in
 
 ## The lead
 
-The brief (`brief.md`) and the first-pass digest (`digest.md`) are the lead's, copied unchanged from the
-newsroom repository at the brief commit; the extracts the records were built from are pinned at the
+The brief (`brief.md`) is the lead's, copied unchanged from the newsroom repository at the brief commit;
+the first-pass digest stays in that repository and is not copied here (`digest-note.md`; cl-6.rights,
+12 Dec 2026); the extracts the records were built from are pinned at the
 extracts commit (see `README.md`).

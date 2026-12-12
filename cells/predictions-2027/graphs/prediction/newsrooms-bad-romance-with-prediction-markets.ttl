@@ -15,10 +15,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim> .
 
 <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#piece> a pred:Piece ;
-    rdfs:label "Newsrooms' bad romance with prediction markets"@en ;
+    rdfs:label "Nik Usher's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/nik-usher> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Newsrooms' bad romance with prediction markets"@en ;
     pred:states <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim>,
         <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim-1>,
         <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim-2>,
@@ -32,13 +33,13 @@
         <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#recommendation-3> ;
-    pred:summary "Usher argues that news organisations' 2026 partnerships with prediction markets such as Kalshi and Polymarket repeat a familiar pattern of courting tech firms for reach and revenue, then being discarded once those firms have gained legitimacy. The deals lend credibility to companies with questionable ties and practices while giving newsrooms modest income, and they risk eroding public trust further. Quote: \"People lie with money all the time, and news organizations should stop being duped.\""@en ;
+    pred:summary "Usher argues that news organisations' 2026 partnerships with prediction markets such as Kalshi and Polymarket repeat a familiar pattern of courting tech firms for reach and revenue, then being discarded once those firms have gained legitimacy. The deals lend credibility to companies with questionable ties and practices while giving newsrooms modest income, and they risk eroding public trust further."@en ;
     schema:url <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/> .
 
 <https://promptugal.news/id/pred/person/nik-usher> a pred:Person ;
     rdfs:label "Nik Usher"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Teaches at the University of San Diego."@en .
 
 <https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/#claim-1> a pred:Claim ;
     rdfs:label "Prediction markets gained prominence in 2026 through deals with major outlets and the AP"@en ;

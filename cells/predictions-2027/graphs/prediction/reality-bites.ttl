@@ -3,10 +3,11 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/reality-bites/#piece> a pred:Piece ;
-    rdfs:label "Reality bites"@en ;
+    rdfs:label "Ole Reißmann's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ole-reimann> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Reality bites"@en ;
     pred:states <https://www.niemanlab.org/2026/12/reality-bites/#claim>,
         <https://www.niemanlab.org/2026/12/reality-bites/#claim-1>,
         <https://www.niemanlab.org/2026/12/reality-bites/#claim-2>,
@@ -18,13 +19,13 @@
         <https://www.niemanlab.org/2026/12/reality-bites/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/reality-bites/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/reality-bites/#recommendation-3> ;
-    pred:summary "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly. Quote: \"AI has become pretty good at some of the things journalists do.\""@en ;
+    pred:summary "Newsrooms that think they have AI figured out with summary buttons and guidelines underestimate how capable current models have become at core journalistic tasks. Reißmann predicts AI will start proactively serving users via personal agents with tailored briefings, so publishers must either get into the AI layer where users now are or excel at what AI does poorly."@en ;
     schema:url <https://www.niemanlab.org/2026/12/reality-bites/> .
 
 <https://promptugal.news/id/pred/person/ole-reimann> a pred:Person ;
     rdfs:label "Ole Reißmann"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Leads AI work at Spiegel Group; writes a newsletter."@en .
 
 <https://www.niemanlab.org/2026/12/reality-bites/#claim-1> a pred:Claim ;
     rdfs:label "Many newsrooms complacently treat AI as limited text prediction with errors and weak…"@en ;

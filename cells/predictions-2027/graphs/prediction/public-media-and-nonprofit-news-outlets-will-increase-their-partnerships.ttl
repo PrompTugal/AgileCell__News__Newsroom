@@ -27,10 +27,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim> .
 
 <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#piece> a pred:Piece ;
-    rdfs:label "Public media and nonprofit news outlets will increase their partnerships"@en ;
+    rdfs:label "Karen Rundlet's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/karen-rundlet> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Public media and nonprofit news outlets will increase their partnerships"@en ;
     pred:states <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim>,
         <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim-1>,
         <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim-2>,
@@ -44,13 +45,13 @@
         <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#recommendation-4> ;
-    pred:summary "Nonprofit newsrooms and public media already collaborate heavily on editorial work, sharing a strong mission alignment. Rundlet predicts that 2027 will bring a broader definition of public media and deeper strategic partnerships beyond editorial, including mergers, joint fundraising and policy coalitions, with legacy public media treating nonprofits as equals. Quote: \"2027 is the year we’ll see a more expansive definition of who counts as public media.\""@en ;
+    pred:summary "Nonprofit newsrooms and public media already collaborate heavily on editorial work, sharing a strong mission alignment. Rundlet predicts that 2027 will bring a broader definition of public media and deeper strategic partnerships beyond editorial, including mergers, joint fundraising and policy coalitions, with legacy public media treating nonprofits as equals."@en ;
     schema:url <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/> .
 
 <https://promptugal.news/id/pred/person/karen-rundlet> a pred:Person ;
     rdfs:label "Karen Rundlet"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Leads the Institute for Nonprofit News."@en .
 
 <https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/#claim-1> a pred:Claim ;
     rdfs:label "A majority of INN members have worked with public media, even though few are public media…"@en ;

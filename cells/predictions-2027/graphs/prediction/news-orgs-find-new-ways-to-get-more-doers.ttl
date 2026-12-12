@@ -3,10 +3,11 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#piece> a pred:Piece ;
-    rdfs:label "News orgs find new ways to get more doers"@en ;
+    rdfs:label "Kate Myers's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/kate-myers> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "News orgs find new ways to get more doers"@en ;
     pred:states <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#claim>,
         <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#claim-1>,
         <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#claim-2>,
@@ -20,13 +21,13 @@
         <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#recommendation-5> ;
-    pred:summary "Good ideas in news organisations stall because stretched staff lack capacity to test them. Myers predicts that in 2027 newsrooms will bring in embedded, hands-on doers, fractional, temporary or shared across organisations, who build systems and test products before permanent commitment, supported by new forms of catalytic capital. Quote: \"Coaching imparts a method; consultants advise on a project.\""@en ;
+    pred:summary "Good ideas in news organisations stall because stretched staff lack capacity to test them. Myers predicts that in 2027 newsrooms will bring in embedded, hands-on doers, fractional, temporary or shared across organisations, who build systems and test products before permanent commitment, supported by new forms of catalytic capital."@en ;
     schema:url <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/> .
 
 <https://promptugal.news/id/pred/person/kate-myers> a pred:Person ;
     rdfs:label "Kate Myers"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Founded Purple Pen Labs and leads it."@en .
 
 <https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/#claim-1> a pred:Claim ;
     rdfs:label "Innovative leaders are overloaded, leading to burnout and stalled ideas"@en ;

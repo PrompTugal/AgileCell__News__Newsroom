@@ -7,15 +7,17 @@
   "nodes": [
     {
       "id": "now-we-will-all-build/piece",
-      "label": "Now we will all build",
+      "label": "Burt Herman's prediction",
       "kind": "piece",
-      "summary": "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight. Quote: \"Coding agents are generally good at helping people think of potential edge cases\""
+      "summary": "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight.",
+      "link": "https://www.niemanlab.org/2026/12/now-we-will-all-build/",
+      "link_name": "Now we will all build"
     },
     {
       "id": "person:burt-herman",
       "label": "Burt Herman",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Co-founded Hacks/Hackers and remains a principal."
     },
     {
       "id": "now-we-will-all-build/claim",
@@ -127,63 +129,73 @@
     },
     {
       "id": "journalism-escapes-the-ai-subsidy-trap/piece",
-      "label": "Journalism escapes the AI subsidy trap",
+      "label": "Ståle Grut's prediction",
       "kind": "piece",
-      "summary": "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. Grut predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration. Quote: \"Running open models on hardware inside the newsroom is key to journalistic independence.\""
+      "summary": "Grut argues that newsrooms' AI use is currently subsidised by AI companies through flat-rate plans, donated credits and partnerships on the companies' own terms, echoing the platform era when free reach later vanished. Shifting incentives after IPOs and government export controls make this dependence risky. Grut predicts 2027 is when journalism starts to escape, chiefly by running open-weight models on its own hardware and rebuilding open-source collaboration.",
+      "link": "https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/",
+      "link_name": "Journalism escapes the AI subsidy trap"
     },
     {
       "id": "person:stale-grut",
       "label": "Ståle Grut",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Leads technology and free expression work at the Fritt Ord Foundation."
     },
     {
       "id": "the-builder-journalist-is-the-new-creator-journalist/piece",
-      "label": "The builder-journalist is the new creator-journalist",
+      "label": "Jaemark Tordecilla's prediction",
       "kind": "piece",
-      "summary": "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators. Quote: \"We’ve always had builders inside the newsroom.\""
+      "summary": "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators.",
+      "link": "https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/",
+      "link_name": "The builder-journalist is the new creator-journalist"
     },
     {
       "id": "person:jaemark-tordecilla",
       "label": "Jaemark Tordecilla",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Journalist, technologist and media adviser."
     },
     {
       "id": "behold-a-new-cottage-industry-of-journalism-entrepreneurs/piece",
-      "label": "Behold, a new cottage industry of journalism entrepreneurs",
+      "label": "Ashley Woods Branch's prediction",
       "kind": "piece",
-      "summary": "Branch argues that newsrooms always had the expertise and ideas to build problem-solving products for their communities but lacked the money. AI has cut the cost of building, so small newsrooms can now create and license specialised tools to peers, turning journalists into small product developers by 2027. Quote: \"It was never our imagination that was the problem. It was the bottom line.\""
+      "summary": "Branch argues that newsrooms always had the expertise and ideas to build problem-solving products for their communities but lacked the money. AI has cut the cost of building, so small newsrooms can now create and license specialised tools to peers, turning journalists into small product developers by 2027.",
+      "link": "https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/",
+      "link_name": "Behold, a new cottage industry of journalism entrepreneurs"
     },
     {
       "id": "person:ashley-woods-branch",
       "label": "Ashley Woods Branch",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Leads partnerships and revenue at Planet Detroit."
     },
     {
       "id": "journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/piece",
-      "label": "Journalists team up with responsible AI talent to co-author AI's next chapter",
+      "label": "Emi Kolawole's prediction",
       "kind": "piece",
-      "summary": "Kolawole predicts that by December 2027 former journalists will partner with laid-off responsible AI engineers to found a new wave of user-centred AI companies focused on safety, usefulness, user control and sustainable profit. Both newsrooms and tech firms are shedding trust experts, and pairing journalists' content trust skills with engineers' product trust skills creates value, though funding will be hard. Quote: \"An unaffordable luxury in one segment of an industry spells opportunity in another.\""
+      "summary": "Kolawole predicts that by December 2027 former journalists will partner with laid-off responsible AI engineers to found a new wave of user-centred AI companies focused on safety, usefulness, user control and sustainable profit. Both newsrooms and tech firms are shedding trust experts, and pairing journalists' content trust skills with engineers' product trust skills creates value, though funding will be hard.",
+      "link": "https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/",
+      "link_name": "Journalists team up with responsible AI talent to co-author AI's next chapter"
     },
     {
       "id": "person:emi-kolawole",
       "label": "Emi Kolawole",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Co-founded Sublimate and leads it as chief executive."
     },
     {
       "id": "bet-on-the-builders-your-future-depends-on-it/piece",
-      "label": "Bet on the builders. Your future depends on it.",
+      "label": "Ryan Restivo's prediction",
       "kind": "piece",
-      "summary": "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. Restivo criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things. Quote: \"Innovation in journalism comes from understanding the jobs people face and optimizing for that.\""
+      "summary": "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. Restivo criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things.",
+      "link": "https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/",
+      "link_name": "Bet on the builders. Your future depends on it."
     },
     {
       "id": "person:ryan-restivo",
       "label": "Ryan Restivo",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Built the YESEO tool during a Reynolds Journalism Institute fellowship."
     }
   ],
   "edges": [

@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#claim-1> a pred:Claim ;
     rdfs:label "Audiences overwhelmed by AI content will value authenticity and identifiable human voices"@en ;
@@ -55,16 +56,18 @@
     pred:summary "Where appropriate, disclose personal views clearly rather than hiding them."@en .
 
 <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#piece> a pred:Piece ;
-    rdfs:label "The Covid-cautious lesbian bar story shows where local news is headed"@en ;
+    rdfs:label "Julia Wick's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/julia-wick> ;
     pred:kind "piece" ;
-    pred:summary "Wick holds up a Boston Globe feature about a western Massachusetts bar's pandemic masking dispute as proof that delightful, specific local storytelling can pay off commercially. Wick predicts more local outlets in 2027 will pair accountability reporting with vivid storytelling and humour. Quote: \"Still, it can sometimes feel like all vegetables and no dessert.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#piece> .
+    pred:linkName "The Covid-cautious lesbian bar story shows where local news is headed"@en ;
+    pred:summary "Wick holds up a Boston Globe feature about a western Massachusetts bar's pandemic masking dispute as proof that delightful, specific local storytelling can pay off commercially. Wick predicts more local outlets in 2027 will pair accountability reporting with vivid storytelling and humour."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/> .
 
 <https://promptugal.news/id/pred/person/julia-wick> a pred:Person ;
     rdfs:label "Julia Wick"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Co-founded L.A. Material and directs its editorial work."@en ;
     pred:supports <https://promptugal.news/id/pred/person/emily-sweeney> .
 
 <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#prediction-1> a pred:Prediction ;
@@ -83,20 +86,23 @@
     pred:summary "Being genuine and rooted in place will be treated as an advantage."@en .
 
 <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> a pred:Piece ;
-    rdfs:label "Journalists will have to prove they're human"@en ;
+    rdfs:label "Gretel Kahn's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/gretel-kahn> ;
     pred:kind "piece" ;
-    pred:summary "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story. Quote: \"Audiences will want to know that there is an actual person behind the words.\""@en .
+    pred:linkName "Journalists will have to prove they're human"@en ;
+    pred:summary "Kahn argues that as bots and AI-generated writing spread into every corner of the internet, audiences will gravitate to content that visibly comes from a real person. Because AI can imitate style, sounding human will not suffice, so journalists will need to show and perhaps verify their humanity, which pulls against the norm of keeping reporters out of the story."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/> .
 
 <https://promptugal.news/id/pred/person/gretel-kahn> a pred:Person ;
     rdfs:label "Gretel Kahn"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Journalist at the Reuters Institute for the Study of Journalism."@en .
 
 <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#piece> a pred:Piece ;
-    rdfs:label "Amid the AI slop, newsrooms will embrace the weird and authentically local"@en ;
+    rdfs:label "Emily Sweeney's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/emily-sweeney> ;
     pred:kind "piece" ;
+    pred:linkName "Amid the AI slop, newsrooms will embrace the weird and authentically local"@en ;
     pred:states <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#claim>,
         <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#claim-1>,
         <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#claim-2>,
@@ -108,13 +114,14 @@
         <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#recommendation-3> ;
-    pred:summary "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on Sweeney's own path to becoming the Globe's first social video journalist after a viral video, Sweeney predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards. Quote: \"It also lets viewers know that you’re human.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> .
+    pred:summary "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on Sweeney's own path to becoming the Globe's first social video journalist after a viral video, Sweeney predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/> .
 
 <https://promptugal.news/id/pred/person/emily-sweeney> a pred:Person ;
     rdfs:label "Emily Sweeney"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Makes social video for The Boston Globe."@en ;
     pred:supports <https://promptugal.news/id/pred/person/gretel-kahn> .
 
 <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#claim> a pred:Claim ;

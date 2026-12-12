@@ -36,6 +36,7 @@ ANNOTATIONS = {
     "reason": "The analyst's one-line reason for an incompatible, tension or complementary edge; attached to an rdf:Statement.",
     "previousLabel": "Provenance: the edge type an edge had before it was re-labelled (for example contradicts); attached to an rdf:Statement.",
     "relabelledOn": "Provenance: the date an edge was re-labelled (xsd:date); attached to an rdf:Statement.",
+    "linkName": "On a piece: the original's headline, used only as the text of the link to it (schema:url); never a label (cl-6.rights, 12 Dec 2026).",
 }
 
 
@@ -144,6 +145,9 @@ def graph_to_rdf(graph, vocab, iri, pred, rdf):
         rdf.add((s, RDFS.label, Literal(n["label"], lang="en")))
         rdf.add((s, pred.summary, Literal(n["summary"], lang="en")))
         rdf.add((s, pred.kind, Literal(n["kind"])))
+        if n.get("link_name"):
+            rdf.add((s, pred.linkName, Literal(n["link_name"], lang="en")))
+            rdf.add((s, SCHEMA_ORG.url, URIRef(n["link"])))
         if graph["kind"] == "prediction":
             if n["kind"] == "piece":
                 rdf.add((s, pred["built-from"], Literal(graph["built_from"])))

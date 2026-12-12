@@ -1,13 +1,16 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/#piece> a pred:Piece ;
-    rdfs:label "Journalism and mass communication degrees morph into content creation and product management programs"@en ;
+    rdfs:label "Cindy Royal's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/cindy-royal> ;
     pred:kind "piece" ;
-    pred:summary "Royal predicts that media-related degrees will shift towards content creation and product management, though slowly. Content creation is a natural fit already reflected in new courses, while product management is harder, requiring coding, AI and product strategy skills. Royal argues for one integrated, flexible curriculum rather than new degrees for every technological shift. Quote: \"We need to craft programs that are current, flexible and adaptable.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#piece> .
+    pred:linkName "Journalism and mass communication degrees morph into content creation and product management programs"@en ;
+    pred:summary "Royal predicts that media-related degrees will shift towards content creation and product management, though slowly. Content creation is a natural fit already reflected in new courses, while product management is harder, requiring coding, AI and product strategy skills. Royal argues for one integrated, flexible curriculum rather than new degrees for every technological shift."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/> .
 
 <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim-1> a pred:Claim ;
     rdfs:label "A growing share of journalism students already operate their own content channels"@en ;
@@ -80,14 +83,16 @@
 <https://promptugal.news/id/pred/person/cindy-royal> a pred:Person ;
     rdfs:label "Cindy Royal"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Teaches journalism at Texas State University."@en ;
     pred:supports <https://promptugal.news/id/pred/person/tristan-werkmeister> .
 
 <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> a pred:Piece ;
-    rdfs:label "Creator journalism will become just journalism"@en ;
+    rdfs:label "Joy Mayer's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/joy-mayer> ;
     pred:kind "piece" ;
-    pred:summary "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. Mayer hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks. Quote: \"Let's stop pretending creators are a different species of communicators.\""@en .
+    pred:linkName "Creator journalism will become just journalism"@en ;
+    pred:summary "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. Mayer hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/> .
 
 <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#prediction-1> a pred:Prediction ;
     rdfs:label "Journalism school cohorts in 2027 will have a combined following far larger than previous…"@en ;
@@ -102,12 +107,13 @@
 <https://promptugal.news/id/pred/person/joy-mayer> a pred:Person ;
     rdfs:label "Joy Mayer"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Leads Trusting News as executive director."@en .
 
 <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#piece> a pred:Piece ;
-    rdfs:label "The next j-school class already has millions of followers"@en ;
+    rdfs:label "Tristan Werkmeister's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/tristan-werkmeister> ;
     pred:kind "piece" ;
+    pred:linkName "The next j-school class already has millions of followers"@en ;
     pred:states <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim>,
         <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim-1>,
         <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim-2>,
@@ -119,13 +125,14 @@
         <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#recommendation-3> ;
-    pred:summary "Werkmeister observes that more journalism students already run their own content channels, so 2027 cohorts will collectively command far bigger followings than before. Werkmeister argues schools should build one-to-one creator coaching into traditional degrees rather than spin off separate programmes, since journalism training still offers story skills, ethics and a trust signal. The line between content and journalism now depends on the individual post, not on credentials. Quote: \"Creators can cross that journalism line from one post to the next.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> .
+    pred:summary "Werkmeister observes that more journalism students already run their own content channels, so 2027 cohorts will collectively command far bigger followings than before. Werkmeister argues schools should build one-to-one creator coaching into traditional degrees rather than spin off separate programmes, since journalism training still offers story skills, ethics and a trust signal. The line between content and journalism now depends on the individual post, not on credentials."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/> .
 
 <https://promptugal.news/id/pred/person/tristan-werkmeister> a pred:Person ;
     rdfs:label "Tristan Werkmeister"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Producer at CNN; visiting lecturer at City St George's, University of London."@en ;
     pred:supports <https://promptugal.news/id/pred/person/joy-mayer> .
 
 <https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/#claim> a pred:Claim ;

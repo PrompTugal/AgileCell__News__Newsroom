@@ -17,10 +17,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim> .
 
 <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#piece> a pred:Piece ;
-    rdfs:label "Journalism’s class divides will become harder to ignore"@en ;
+    rdfs:label "Kirsten Eddy's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/kirsten-eddy> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Journalism’s class divides will become harder to ignore"@en ;
     pred:states <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim>,
         <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim-1>,
         <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim-2>,
@@ -31,13 +32,13 @@
         <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#recommendation-3> ;
-    pred:summary "Eddy argues that income and education shape who uses news, which sources they use and how, and that newsrooms face tension between serving the affluent audiences who pay and reaching the wider public. The divide is not simply engaged rich versus disengaged poor; local news use complicates that, and different groups have different needs and resources. Quote: \"The challenge is not to simply persuade more people to follow the news.\""@en ;
+    pred:summary "Eddy argues that income and education shape who uses news, which sources they use and how, and that newsrooms face tension between serving the affluent audiences who pay and reaching the wider public. The divide is not simply engaged rich versus disengaged poor; local news use complicates that, and different groups have different needs and resources."@en ;
     schema:url <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/> .
 
 <https://promptugal.news/id/pred/person/kirsten-eddy> a pred:Person ;
     rdfs:label "Kirsten Eddy"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Researches news and information at Pew Research Center."@en .
 
 <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim-1> a pred:Claim ;
     rdfs:label "Economic and educational differences shape news habits and sources"@en ;

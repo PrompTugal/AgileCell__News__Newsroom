@@ -6,7 +6,7 @@
     "id": "ariel-zirulnick",
     "role": null,
     "organisation": null,
-    "role_as_stated": "founder of The Bell, a newsroom launching in 2027 to give Miami parents school news they can act on"
+    "note": "Founded The Bell, a school news outlet for Miami parents."
   },
   "headline": "Newsrooms bridge the gap between “good enough” and an answer users can trust",
   "thesis": "People increasingly start with LLMs or social feeds, getting answers that are good enough for straightforward questions but unreliable for high-stakes local decisions. Zirulnick predicts some local newsrooms in 2027 will stop acting as the first stop for information and become the trusted second stop, where people verify what they have heard.",
@@ -52,8 +52,8 @@
       "said": "released a schools under-review list that caused confusion"
     }
   ],
-  "quote": "Notice where they didn’t go: to a journalist.",
-  "quote_status": "as-extracted",
+  "quote": null,
+  "quote_status": null,
   "recommendations": [
     "Start from what people have already heard.",
     "Answer questions simply enough to spread through group chats.",
@@ -89,6 +89,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust.json",
-    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
   }
 }

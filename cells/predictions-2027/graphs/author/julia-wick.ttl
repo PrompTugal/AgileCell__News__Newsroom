@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#evidence-1> a pred:Evidence ;
     rdfs:label "at least a thousand"@en ;
@@ -55,15 +56,18 @@
     pred:summary "Portray specific communities in detail."@en .
 
 <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#piece> a pred:Piece ;
-    rdfs:label "Amid the AI slop, newsrooms will embrace the weird and authentically local"@en ;
+    rdfs:label "Emily Sweeney's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/emily-sweeney> ;
     pred:kind "piece" ;
-    pred:summary "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on Sweeney's own path to becoming the Globe's first social video journalist after a viral video, Sweeney predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards. Quote: \"It also lets viewers know that you’re human.\""@en .
+    pred:linkName "Amid the AI slop, newsrooms will embrace the weird and authentically local"@en ;
+    pred:summary "Sweeney argues that as AI-generated content floods feeds, audiences will crave real human voices, regional quirks and personality. Drawing on Sweeney's own path to becoming the Globe's first social video journalist after a viral video, Sweeney predicts newsrooms will loosen video formats and let journalists show who they are, without lowering editorial standards."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/> .
 
 <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#piece> a pred:Piece ;
-    rdfs:label "The Covid-cautious lesbian bar story shows where local news is headed"@en ;
+    rdfs:label "Julia Wick's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/julia-wick> ;
     pred:kind "piece" ;
+    pred:linkName "The Covid-cautious lesbian bar story shows where local news is headed"@en ;
     pred:states <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#claim>,
         <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#claim-1>,
         <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#claim-2>,
@@ -72,9 +76,10 @@
         <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#prediction-1>,
         <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#recommendation-2> ;
-    pred:summary "Wick holds up a Boston Globe feature about a western Massachusetts bar's pandemic masking dispute as proof that delightful, specific local storytelling can pay off commercially. Wick predicts more local outlets in 2027 will pair accountability reporting with vivid storytelling and humour. Quote: \"Still, it can sometimes feel like all vegetables and no dessert.\""@en ;
+    pred:summary "Wick holds up a Boston Globe feature about a western Massachusetts bar's pandemic masking dispute as proof that delightful, specific local storytelling can pay off commercially. Wick predicts more local outlets in 2027 will pair accountability reporting with vivid storytelling and humour."@en ;
     pred:supports <https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/#piece>,
-        <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#piece> .
+        <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/> .
 
 <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#prediction-1> a pred:Prediction ;
     rdfs:label "More local outlets in 2027 will combine accountability reporting with vivid storytelling…"@en ;
@@ -82,27 +87,29 @@
     pred:summary "More local outlets in 2027 will combine accountability reporting with vivid storytelling and humour."@en .
 
 <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/#piece> a pred:Piece ;
-    rdfs:label "The future of news is funnier"@en ;
+    rdfs:label "TyLisa C. Johnson's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/tylisa-c-johnson> ;
     pred:kind "piece" ;
-    pred:summary "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must rethink delivery, and predicts that in 2027 more will use humour deliberately to build readership and loyalty. Drawing on satire's long history and Poynter's own meme experience, Johnson says humour attracts people who would scroll past news and can speak truth to power. Quote: \"Humor offers audiences and journalists catharsis, and also connection.\""@en .
+    pred:linkName "The future of news is funnier"@en ;
+    pred:summary "With AI-driven search and shrinking social reach for news, Johnson argues newsrooms must rethink delivery, and predicts that in 2027 more will use humour deliberately to build readership and loyalty. Drawing on satire's long history and Poynter's own meme experience, Johnson says humour attracts people who would scroll past news and can speak truth to power."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/> .
 
 <https://promptugal.news/id/pred/person/emily-sweeney> a pred:Person ;
     rdfs:label "Emily Sweeney"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Makes social video for The Boston Globe."@en .
 
 <https://promptugal.news/id/pred/person/julia-wick> a pred:Person ;
     rdfs:label "Julia Wick"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Co-founded L.A. Material and directs its editorial work."@en ;
     pred:supports <https://promptugal.news/id/pred/person/emily-sweeney>,
         <https://promptugal.news/id/pred/person/tylisa-c-johnson> .
 
 <https://promptugal.news/id/pred/person/tylisa-c-johnson> a pred:Person ;
     rdfs:label "TyLisa C. Johnson"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Produces audience engagement work at the Poynter Institute."@en .
 
 <https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/#claim> a pred:Claim ;
     rdfs:label "Wick holds up a Boston Globe feature about a western Massachusetts bar's pandemic masking…"@en ;

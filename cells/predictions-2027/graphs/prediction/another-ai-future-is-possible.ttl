@@ -17,10 +17,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim> .
 
 <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> a pred:Piece ;
-    rdfs:label "Another AI future is possible"@en ;
+    rdfs:label "Scott Klein's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/scott-klein> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Another AI future is possible"@en ;
     pred:states <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim>,
         <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim-1>,
         <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim-2>,
@@ -34,13 +35,13 @@
         <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#recommendation-4> ;
-    pred:summary "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it. Quote: \"The real crisis is the power asymmetry with AI companies.\""@en ;
+    pred:summary "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it."@en ;
     schema:url <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/> .
 
 <https://promptugal.news/id/pred/person/scott-klein> a pred:Person ;
     rdfs:label "Scott Klein"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Former ProPublica editor building Envoy, an AI agent project for newsrooms."@en .
 
 <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#claim-1> a pred:Claim ;
     rdfs:label "Agent-to-agent protocols such as Google's A2A, now governed by an independent foundation…"@en ;

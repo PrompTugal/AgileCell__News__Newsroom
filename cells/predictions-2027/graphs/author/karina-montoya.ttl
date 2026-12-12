@@ -1,20 +1,25 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> a pred:Piece ;
-    rdfs:label "Another AI future is possible"@en ;
+    rdfs:label "Scott Klein's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/scott-klein> ;
     pred:kind "piece" ;
-    pred:summary "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it. Quote: \"The real crisis is the power asymmetry with AI companies.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> .
+    pred:linkName "Another AI future is possible"@en ;
+    pred:summary "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/> .
 
 <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/#piece> a pred:Piece ;
-    rdfs:label "Cooperation is the new competition"@en ;
+    rdfs:label "Alexandra Borchardt's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/alexandra-borchardt> ;
     pred:kind "piece" ;
-    pred:summary "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, Borchardt expects cooperation with peers and the public to flourish. Quote: \"In the AI age, connection will likely be the new reach.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> .
+    pred:linkName "Cooperation is the new competition"@en ;
+    pred:summary "Borchardt argues that political, technological and capability pressures are making it unworkable for the majority of media organisations to go it alone, so solidarity and collaboration are returning. Press freedom is low, AI firms deal only with big players, and AI agents demand machine-readable journalism that few can build alone. Outside the winner-take-all English-language market, Borchardt expects cooperation with peers and the public to flourish."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/> .
 
 <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim-1> a pred:Claim ;
     rdfs:label "AI products such as Google's AI Overviews reduce clicks to publishers, hitting…"@en ;
@@ -112,28 +117,30 @@
     pred:summary "Stay clear-eyed about Big Tech's interests and resist being divided."@en .
 
 <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/#piece> a pred:Piece ;
-    rdfs:label "Stronger together with a people-first internet"@en ;
+    rdfs:label "Bernadette Meehan's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/bernadette-meehan> ;
     pred:kind "piece" ;
-    pred:summary "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. Meehan predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one. Quote: \"The promise of artificial intelligence should be to make human-produced knowledge more valuable, not less.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> .
+    pred:linkName "Stronger together with a people-first internet"@en ;
+    pred:summary "Meehan argues that AI condenses the open web into single answers, shifting value to AI platforms while knowledge producers lose visibility and funding, and that defensive paywalls and blocking shrink the open web. Meehan predicts that in 2027 journalism, Wikimedia, libraries and other knowledge creators will act together to make the agentic internet serve the human one."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/stronger-together-with-a-people-first-internet/> .
 
 <https://promptugal.news/id/pred/person/alexandra-borchardt> a pred:Person ;
     rdfs:label "Alexandra Borchardt"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Independent media researcher and honorary professor at TUM School of Management."@en ;
     pred:supports <https://promptugal.news/id/pred/person/karina-montoya> .
 
 <https://promptugal.news/id/pred/person/bernadette-meehan> a pred:Person ;
     rdfs:label "Bernadette Meehan"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Leads the Wikimedia Foundation as chief executive."@en ;
     pred:supports <https://promptugal.news/id/pred/person/karina-montoya> .
 
 <https://promptugal.news/id/pred/person/scott-klein> a pred:Person ;
     rdfs:label "Scott Klein"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Former ProPublica editor building Envoy, an AI agent project for newsrooms."@en ;
     pred:supports <https://promptugal.news/id/pred/person/karina-montoya> .
 
 <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#prediction-1> a pred:Prediction ;
@@ -147,9 +154,10 @@
     pred:summary "Regulatory processes such as the CMA's review of the Google remedy and Brazil's CADE reforms will remain key battlegrounds  (checkable)."@en .
 
 <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#piece> a pred:Piece ;
-    rdfs:label "News orgs steer AI development away from Big Tech's capture"@en ;
+    rdfs:label "Karina Montoya's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/karina-montoya> ;
     pred:kind "piece" ;
+    pred:linkName "News orgs steer AI development away from Big Tech's capture"@en ;
     pred:states <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim>,
         <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim-1>,
         <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim-2>,
@@ -163,12 +171,13 @@
         <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#recommendation-4> ;
-    pred:summary "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and Montoya urges the industry not to be divided by Big Tech's familiar tactics. Quote: \"Its recipe is to sow discord and exploit rivalries.\""@en .
+    pred:summary "Montoya argues that in 2027 news organisations face a choice between collectively shaping AI policy and accelerating the collapse of the open web. AI products are cutting clicks and revenue while dominant firms can rewrite the rules at will. Recent regulatory wins in Norway, the UK and Brazil show that collective pressure from publishers and civil society works, and Montoya urges the industry not to be divided by Big Tech's familiar tactics."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/> .
 
 <https://promptugal.news/id/pred/person/karina-montoya> a pred:Person ;
     rdfs:label "Karina Montoya"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Journalist and programme manager at the Open Markets Institute."@en .
 
 <https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/#claim> a pred:Claim ;
     rdfs:label "Montoya argues that in 2027 news organisations face a choice between collectively shaping…"@en ;

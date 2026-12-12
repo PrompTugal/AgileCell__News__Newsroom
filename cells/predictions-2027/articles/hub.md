@@ -80,7 +80,7 @@ These are counts of our records, not of the Nieman Lab pages. Figures from the p
 
 ## What this does not claim
 
-- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages. Agents paraphrased them into our records. Quotes are as extracted.
+- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages. Agents paraphrased them into our records. We quote none of the pieces here; their words are paraphrased.
 - **The fact-check is the cell's own assessment:** an agent checking our records against the lead's extracts, not an independent review and not a check against the pages. Where it asks for page confirmation, the articles say "as cited by" and link the piece.
 - **The themes, ratings, stakes and disagreements, with their types, are the analyst's judgement.** Nieman Lab and the authors did not take part, and nothing here speaks for them.
 - **The collection is still growing;** pieces published after 11 December are not in this map yet.

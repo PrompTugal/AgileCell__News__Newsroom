@@ -30,10 +30,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim> .
 
 <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#piece> a pred:Piece ;
-    rdfs:label "Small newsrooms will redefine what AI literacy means for them"@en ;
+    rdfs:label "Pamposh Raina's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/pamposh-raina> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Small newsrooms will redefine what AI literacy means for them"@en ;
     pred:states <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim>,
         <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim-1>,
         <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim-2>,
@@ -49,13 +50,13 @@
         <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#recommendation-5>,
         <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#recommendation-6> ;
-    pred:summary "Raina argues that cheap, realistic synthetic media makes AI literacy essential, and small newsrooms and fact-checkers without verification teams must define it for themselves. Detection tools are often short-lived and trained on Global North data, so newsrooms should test multiple tools, collaborate with researchers, and help close gaps in underserved languages. Quote: \"This becomes particularly challenging in a breaking news scenario.\""@en ;
+    pred:summary "Raina argues that cheap, realistic synthetic media makes AI literacy essential, and small newsrooms and fact-checkers without verification teams must define it for themselves. Detection tools are often short-lived and trained on Global North data, so newsrooms should test multiple tools, collaborate with researchers, and help close gaps in underserved languages."@en ;
     schema:url <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/> .
 
 <https://promptugal.news/id/pred/person/pamposh-raina> a pred:Person ;
     rdfs:label "Pamposh Raina"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Leads a deepfake analysis unit at the Trusted Information Alliance."@en .
 
 <https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them/#claim-1> a pred:Claim ;
     rdfs:label "Realistic AI content is cheap to make, making breaking-news verification especially hard"@en ;

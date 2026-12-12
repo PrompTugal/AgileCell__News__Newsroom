@@ -6,7 +6,7 @@
     "id": "aimee-rinehart",
     "role": null,
     "organisation": null,
-    "role_as_stated": "Aimee Rinehart works with organizations on AI strategy, policy, and adoption through Frontier Collective."
+    "note": "Advises news organisations on AI through Frontier Collective."
   },
   "headline": "Newsrooms will choose open AI models that do less",
   "thesis": "Rinehart predicts that by 2027 even small newsrooms will test open-source models, some running them locally, driven chiefly by cost pressure from finance departments. Narrower, customised models stabilise output and spending, keep data in-house and avoid vendor lock-in, and newsrooms are already favouring tools with fewer, approved functions.",
@@ -77,8 +77,8 @@
       "said": "Author's organisation and community."
     }
   ],
-  "quote": "If you’re running a model locally, your information never has to leave the building.",
-  "quote_status": "as-extracted",
+  "quote": null,
+  "quote_status": null,
   "recommendations": [
     "Build data portability, for example an Obsidian vault connected through MCP.",
     "Try running models locally with Ollama on a machine with ample memory.",
@@ -114,6 +114,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/newsrooms-will-choose-open-ai-models-that-do-less.json",
-    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
   }
 }

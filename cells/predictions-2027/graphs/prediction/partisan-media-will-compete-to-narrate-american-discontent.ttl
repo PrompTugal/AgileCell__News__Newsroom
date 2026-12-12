@@ -16,10 +16,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim> .
 
 <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#piece> a pred:Piece ;
-    rdfs:label "Partisan media will compete to narrate American discontent"@en ;
+    rdfs:label "Anthony Nadler's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/anthony-nadler> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Partisan media will compete to narrate American discontent"@en ;
     pred:states <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim>,
         <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim-1>,
         <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim-2>,
@@ -31,13 +32,13 @@
         <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-3>,
         <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-4>,
         <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#prediction-5> ;
-    pred:summary "Nadler argues that after the 2026 midterms American discontent is widespread but politically unformed, and voters are dealigning rather than simply polarising. As traditional political homes such as local news, unions and churches erode, online political voices fill the gap, and partisan media on both sides will fight to give that discontent meaning. Progressives have momentum, but the Right's media power is underestimated. Quote: \"Trust in institutions will remain low and cynicism high.\""@en ;
+    pred:summary "Nadler argues that after the 2026 midterms American discontent is widespread but politically unformed, and voters are dealigning rather than simply polarising. As traditional political homes such as local news, unions and churches erode, online political voices fill the gap, and partisan media on both sides will fight to give that discontent meaning. Progressives have momentum, but the Right's media power is underestimated."@en ;
     schema:url <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/> .
 
 <https://promptugal.news/id/pred/person/anthony-nadler> a pred:Person ;
     rdfs:label "Anthony Nadler"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Teaches media and communication at Ursinus College."@en .
 
 <https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/#claim-1> a pred:Claim ;
     rdfs:label "Right-wing media quickly reframed the midterm losses for their audiences rather than…"@en ;

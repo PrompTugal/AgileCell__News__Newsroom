@@ -7,15 +7,17 @@
   "nodes": [
     {
       "id": "our-journalism-should-outlive-us/piece",
-      "label": "Our journalism should outlive us",
+      "label": "Dana Lacey's prediction",
       "kind": "piece",
-      "summary": "Having seen much of Lacey's own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. Lacey urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content. Quote: \"We should start having these conversations now.\""
+      "summary": "Having seen much of Lacey's own reporting vanish through CMS migrations, acquisitions and closures, Lacey predicts newsrooms will routinely ask how their journalism can outlive the businesses that make it. Lacey urges publishers to partner with librarians and plan archives deliberately, including 'estate plans' for their content.",
+      "link": "https://www.niemanlab.org/2026/12/our-journalism-should-outlive-us/",
+      "link_name": "Our journalism should outlive us"
     },
     {
       "id": "person:dana-lacey",
       "label": "Dana Lacey",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Handles subscription partnerships at The Atlantic."
     },
     {
       "id": "our-journalism-should-outlive-us/claim",
@@ -121,27 +123,31 @@
     },
     {
       "id": "newsrooms-will-choose-open-ai-models-that-do-less/piece",
-      "label": "Newsrooms will choose open AI models that do less",
+      "label": "Aimee Rinehart's prediction",
       "kind": "piece",
-      "summary": "Rinehart predicts that by 2027 even small newsrooms will test open-source models, some running them locally, driven chiefly by cost pressure from finance departments. Narrower, customised models stabilise output and spending, keep data in-house and avoid vendor lock-in, and newsrooms are already favouring tools with fewer, approved functions. Quote: \"If you’re running a model locally, your information never has to leave the building.\""
+      "summary": "Rinehart predicts that by 2027 even small newsrooms will test open-source models, some running them locally, driven chiefly by cost pressure from finance departments. Narrower, customised models stabilise output and spending, keep data in-house and avoid vendor lock-in, and newsrooms are already favouring tools with fewer, approved functions.",
+      "link": "https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/",
+      "link_name": "Newsrooms will choose open AI models that do less"
     },
     {
       "id": "person:aimee-rinehart",
       "label": "Aimee Rinehart",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Advises news organisations on AI through Frontier Collective."
     },
     {
       "id": "own-the-immaculate-bit/piece",
-      "label": "Own the immaculate bit",
+      "label": "Matt Karolian's prediction",
       "kind": "piece",
-      "summary": "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. Karolian predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs. Quote: \"Nobody else makes immaculate bits at our scale.\""
+      "summary": "Karolian argues that the first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy, and news organisations produce it at unmatched scale. Publishers have historically sold only finished articles while search, social and AI developers profited from the underlying facts. Karolian predicts a small group of strong publishers will reorganise as information companies that build and license continuously updated knowledge graphs.",
+      "link": "https://www.niemanlab.org/2026/12/own-the-immaculate-bit/",
+      "link_name": "Own the immaculate bit"
     },
     {
       "id": "person:matt-karolian",
       "label": "Matt Karolian",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Leads platforms and AI work at Boston Globe Media."
     }
   ],
   "edges": [

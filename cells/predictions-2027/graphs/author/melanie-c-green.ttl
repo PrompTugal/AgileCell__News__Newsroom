@@ -1,21 +1,26 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/#piece> a pred:Piece ;
-    rdfs:label "A year of scrappy innovations and experiments"@en ;
+    rdfs:label "Meredith Artley's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/meredith-artley> ;
     pred:kind "piece" ;
-    pred:summary "Public media stations without federal funding, along with commercial media, face instability from consolidation, AI-generated content and deteriorating platforms. Artley argues this turbulence is also a catalyst, predicting 2027 will be full of scrappy experiments, and that strong demand for trusted human-made local journalism gives cause for hope. Quote: \"But this instability is also a terrific catalyst for change.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> .
+    pred:linkName "A year of scrappy innovations and experiments"@en ;
+    pred:summary "Public media stations without federal funding, along with commercial media, face instability from consolidation, AI-generated content and deteriorating platforms. Artley argues this turbulence is also a catalyst, predicting 2027 will be full of scrappy experiments, and that strong demand for trusted human-made local journalism gives cause for hope."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/> .
 
 <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#piece> a pred:Piece ;
-    rdfs:label "Nostalgic consumption of magazines"@en ;
+    rdfs:label "Joanne McNeil's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/joanne-mcneil> ;
     pred:kind "piece" ;
-    pred:summary "McNeil argues physical media is enduring, valued now for quality and durability rather than trendiness. As online content becomes more formulaic and AI-generated, McNeil expects renewed interest in print magazines, including vintage issues, and in the cohesive vision of well-edited titles, particularly among younger readers used to consuming media piecemeal. Quote: \"Physical media hasn't gone away.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> .
+    pred:linkName "Nostalgic consumption of magazines"@en ;
+    pred:summary "McNeil argues physical media is enduring, valued now for quality and durability rather than trendiness. As online content becomes more formulaic and AI-generated, McNeil expects renewed interest in print magazines, including vintage issues, and in the cohesive vision of well-edited titles, particularly among younger readers used to consuming media piecemeal."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/> .
 
 <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim-1> a pred:Claim ;
     rdfs:label "Tech companies push AI into products regardless of user demand"@en ;
@@ -75,41 +80,45 @@
     pred:summary "Rethink college and newsroom collaboration on a sustainable footing, including covering campus work."@en .
 
 <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/#piece> a pred:Piece ;
-    rdfs:label "The future of data visualization is hand-drawn"@en ;
+    rdfs:label "Annie Rudd's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/annie-rudd> ;
     pred:kind "piece" ;
-    pred:summary "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially oriented form, as audiences tire of misleading AI visuals and distrust claims of objectivity. Pointing to Mona Chalabi's appointment as New York City's first public artist-in-residence and to W.E.B. Du Bois's hand-drawn data portraits, Rudd frames this as a return to earlier practice. Quote: \"Most infographics we encounter today feel a bit like the place where humanness and truth go to die.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> .
+    pred:linkName "The future of data visualization is hand-drawn"@en ;
+    pred:summary "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially oriented form, as audiences tire of misleading AI visuals and distrust claims of objectivity. Pointing to Mona Chalabi's appointment as New York City's first public artist-in-residence and to W.E.B. Du Bois's hand-drawn data portraits, Rudd frames this as a return to earlier practice."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/> .
 
 <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/#piece> a pred:Piece ;
-    rdfs:label "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it"@en ;
+    rdfs:label "Charlie Beckett's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/charlie-beckett> ;
     pred:kind "piece" ;
-    pred:summary "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI. Quote: \"The real battle is not to keep the AI tech out of newsrooms.\""@en ;
-    pred:tension <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> .
+    pred:linkName "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it"@en ;
+    pred:summary "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI."@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it/> .
 
 <https://promptugal.news/id/pred/person/annie-rudd> a pred:Person ;
     rdfs:label "Annie Rudd"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Teaches at the University of Calgary; writes on photography's history."@en ;
     pred:supports <https://promptugal.news/id/pred/person/melanie-c-green> .
 
 <https://promptugal.news/id/pred/person/charlie-beckett> a pred:Person ;
     rdfs:label "Charlie Beckett"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Directs JournalismAI at the London School of Economics."@en ;
     pred:tension <https://promptugal.news/id/pred/person/melanie-c-green> .
 
 <https://promptugal.news/id/pred/person/joanne-mcneil> a pred:Person ;
     rdfs:label "Joanne McNeil"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Writer and author of books on the internet."@en ;
     pred:supports <https://promptugal.news/id/pred/person/melanie-c-green> .
 
 <https://promptugal.news/id/pred/person/meredith-artley> a pred:Person ;
     rdfs:label "Meredith Artley"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Heads Hawaiʻi Public Radio as president and chief executive."@en ;
     pred:supports <https://promptugal.news/id/pred/person/melanie-c-green> .
 
 <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#prediction-1> a pred:Prediction ;
@@ -139,9 +148,10 @@
         <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#prediction-3> .
 
 <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> a pred:Piece ;
-    rdfs:label "The backlash against AI slop is just getting started"@en ;
+    rdfs:label "Melanie C. Green's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/melanie-c-green> ;
     pred:kind "piece" ;
+    pred:linkName "The backlash against AI slop is just getting started"@en ;
     pred:states <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim>,
         <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim-1>,
         <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#claim-2>,
@@ -153,12 +163,13 @@
         <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#recommendation-3> ;
-    pred:summary "Green makes two predictions: public backlash against low-quality AI content will persist even as the technology improves, creating demand for authentic, community-building local journalism; and journalism, higher education and funders will form new partnerships supporting local reporting and young people. Both rest on people's enduring need for human connection and meaning. Quote: \"Even amid the tidal wave of AI-generated content, people still value the human element.\""@en .
+    pred:summary "Green makes two predictions: public backlash against low-quality AI content will persist even as the technology improves, creating demand for authentic, community-building local journalism; and journalism, higher education and funders will form new partnerships supporting local reporting and young people. Both rest on people's enduring need for human connection and meaning."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/> .
 
 <https://promptugal.news/id/pred/person/melanie-c-green> a pred:Person ;
     rdfs:label "Melanie C. Green"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Professor and head of communication at the University at Buffalo."@en .
 
 [] a rdf:Statement ;
     rdf:object <https://www.niemanlab.org/2026/12/the-backlash-against-ai-slop-is-just-getting-started/#piece> ;

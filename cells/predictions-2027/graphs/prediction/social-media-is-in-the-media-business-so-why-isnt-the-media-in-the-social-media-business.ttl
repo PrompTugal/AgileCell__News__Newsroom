@@ -21,10 +21,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim> .
 
 <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#piece> a pred:Piece ;
-    rdfs:label "Social media is in the media business, so why isn't the media in the social media business?"@en ;
+    rdfs:label "Danielle C. Belton's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/danielle-c-belton> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Social media is in the media business, so why isn't the media in the social media business?"@en ;
     pred:states <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim>,
         <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim-1>,
         <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim-2>,
@@ -36,13 +37,13 @@
         <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#recommendation-4> ;
-    pred:summary "News organisations surrendered distribution to platforms that later turned against them, while AI search answers now drain traffic. Belton argues publishers should stop waiting for platforms or government and jointly build a link-friendly, news-centred social network run by an independent nonprofit, giving the industry back control over how audiences find its work. Quote: \"No one is coming to save us.\""@en ;
+    pred:summary "News organisations surrendered distribution to platforms that later turned against them, while AI search answers now drain traffic. Belton argues publishers should stop waiting for platforms or government and jointly build a link-friendly, news-centred social network run by an independent nonprofit, giving the industry back control over how audiences find its work."@en ;
     schema:url <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/> .
 
 <https://promptugal.news/id/pred/person/danielle-c-belton> a pred:Person ;
     rdfs:label "Danielle C. Belton"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Former editor of HuffPost and The Root; writes a newsletter."@en .
 
 <https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/#claim-1> a pred:Claim ;
     rdfs:label "Publishers gave away control of distribution and content, relying on ads, SEO and social…"@en ;

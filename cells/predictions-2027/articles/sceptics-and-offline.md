@@ -22,7 +22,7 @@ date: 2026-12-11
 
 [James Salanga](https://www.niemanlab.org/2026/12/newsrooms-stop-accepting-generative-ai-as-the-solution-to-the-industrys-problems/), co-director of The Objective, draws on science and technology studies to question the idea that innovation equals progress. Salanga expects newsroom leaders to meet ethical limits on AI experiments from unionising journalists and scrutiny of tech ties, and asks for transparency over AI grants and deals. For context, Salanga cites a Fast Company report that compares journalist unionisation today with the 1930s (as cited by James Salanga).
 
-[Ståle Grut](https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/) supplies the economic version: cheap AI is a subsidy on the AI companies' terms, as free reach was, and can end. Grut's answer is open models in-house, covered in [Builders and open models](builders-and-open-models.md). [Christiaan Mader](https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/), editor-in-chief of The Current in Lafayette, expects a flood of pitches for AI products that boost output, solving problems that general agents will soon commoditise: "Instead of chasing scale, smart publishers will prioritize deepening relationships with their communities and audiences." [David Sleight](https://www.niemanlab.org/2026/12/shattered-is-a-choice/) expects AI overinvestment to head towards a reckoning, timing uncertain.
+[Ståle Grut](https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/) supplies the economic version: cheap AI is a subsidy on the AI companies' terms, as free reach was, and can end. Grut's answer is open models in-house, covered in [Builders and open models](builders-and-open-models.md). [Christiaan Mader](https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/), editor-in-chief of The Current in Lafayette, expects a flood of pitches for AI products that boost output, solving problems that general agents will soon commoditise, and expects smart publishers to put deeper relationships with their communities and audiences ahead of scale. [David Sleight](https://www.niemanlab.org/2026/12/shattered-is-a-choice/) expects AI overinvestment to head towards a reckoning, timing uncertain.
 
 ## The backlash
 
@@ -30,7 +30,7 @@ date: 2026-12-11
 
 ## Going offline
 
-[Rachel Glickhouse](https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/), partnerships director at Grist, surveys ways around the web: printed guides, messaging apps, direct mail, live events, community partners. Glickhouse concludes in-person outreach is worth the effort though it is no single fix: "Sometimes, all it takes is an experiment."
+[Rachel Glickhouse](https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/), partnerships director at Grist, surveys ways around the web: printed guides, messaging apps, direct mail, live events, community partners. Glickhouse concludes in-person outreach is worth the effort though it is no single fix, and that an experiment is sometimes all it takes.
 
 [Larry Ryckman](https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/), publisher of The Colorado Sun, predicts its journalists will be far more visible in person across Colorado in 2027, focused on what AI cannot do: explaining why and how, taking readers to the scene, meeting face to face. [Sipho Kings](https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/), publisher of The Continent, describes a worker-led wave of experiments moving editorial power back to direct relationships, and gives an example of Capital B distributing a $2 printed newspaper in a community where a fifth of people lack internet access (the author's figures).
 
@@ -38,7 +38,7 @@ date: 2026-12-11
 
 ## Fewer screens, more paper
 
-[Nisha Chittal](https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/) of Vox sees growing use of app blockers, dumbphones and phone-free events, a risk for outlets that depend on screens, and asks that every minute of consumption feel worthwhile. [Joanne McNeil](https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/) expects renewed interest in print magazines, including vintage issues, as online content grows formulaic: "Physical media hasn't gone away."
+[Nisha Chittal](https://www.niemanlab.org/2026/12/news-orgs-will-think-about-how-to-not-get-bricked/) of Vox sees growing use of app blockers, dumbphones and phone-free events, a risk for outlets that depend on screens, and asks that every minute of consumption feel worthwhile. [Joanne McNeil](https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/) expects renewed interest in print magazines, including vintage issues, as online content grows formulaic, noting that physical media never went away.
 
 ## Where they disagree
 
@@ -65,7 +65,7 @@ Our evidence rating for the fifteen: none data, three mixed, four anecdote, eigh
 
 ## What this does not claim
 
-- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages; we paraphrased them into our records. Quotes are as extracted.
+- **The summaries come from extracts of each page, made by the lead,** not from reading the full pages; we paraphrased them into our records. We quote none of the pieces here; their words are paraphrased.
 - **Scepticism about AI is the authors' position,** reported here, not ours.
 - **Stakes come from stated roles only,** not motive.
 - **The services named here are beta,** ours included: the vault, sgit and SG/Send.

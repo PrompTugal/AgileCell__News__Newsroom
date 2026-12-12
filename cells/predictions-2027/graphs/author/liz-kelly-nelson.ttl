@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#evidence-1> a pred:Evidence ;
@@ -18,18 +19,22 @@
     pred:supports <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim> .
 
 <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> a pred:Piece ;
-    rdfs:label "Creator journalism will become just journalism"@en ;
+    rdfs:label "Joy Mayer's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/joy-mayer> ;
     pred:kind "piece" ;
-    pred:summary "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. Mayer hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks. Quote: \"Let's stop pretending creators are a different species of communicators.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> .
+    pred:linkName "Creator journalism will become just journalism"@en ;
+    pred:summary "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. Mayer hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/> .
 
 <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#piece> a pred:Piece ;
-    rdfs:label "Creators will write their own rules"@en ;
+    rdfs:label "Julia Angwin's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/julia-angwin> ;
     pred:extends <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
     pred:kind "piece" ;
-    pred:summary "Platforms have long decided what content is amplified, but news creators now want to define their own standards of quality. Angwin describes creator-led efforts, including a working group of evidence-informed creators, a proposed Creator Constitution and funding disclosure experiments, aimed at distinguishing them from a wave of undisclosed paid influencer scandals. Quote: \"Today, creators are looking to own their own ethics and the narratives around them.\""@en .
+    pred:linkName "Creators will write their own rules"@en ;
+    pred:summary "Platforms have long decided what content is amplified, but news creators now want to define their own standards of quality. Angwin describes creator-led efforts, including a working group of evidence-informed creators, a proposed Creator Constitution and funding disclosure experiments, aimed at distinguishing them from a wave of undisclosed paid influencer scandals."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/> .
 
 <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim-1> a pred:Claim ;
     rdfs:label "The real question is who decides whether someone produces credible information, not who…"@en ;
@@ -117,54 +122,60 @@
     pred:summary "Use the four filters as guideposts, not credentials."@en .
 
 <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/#piece> a pred:Piece ;
-    rdfs:label "Influencers are not one thing"@en ;
+    rdfs:label "Angèle Christin's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/angele-christin> ;
     pred:kind "piece" ;
-    pred:summary "Christin argues that 'influencer' lumps together very different careers, and that a creator's revenue model shapes what they publish. From seven years of research Christin identifies hucksters (sponsorship), entertainers (platform ad shares) and gurus (direct audience payments), each with distinct content incentives that AI is amplifying. Quote: \"In 2027, we need to change how we talk about social media influencers.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> .
+    pred:linkName "Influencers are not one thing"@en ;
+    pred:summary "Christin argues that 'influencer' lumps together very different careers, and that a creator's revenue model shapes what they publish. From seven years of research Christin identifies hucksters (sponsorship), entertainers (platform ad shares) and gurus (direct audience payments), each with distinct content incentives that AI is amplifying."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/influencers-are-not-one-thing/> .
 
 <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/#piece> a pred:Piece ;
-    rdfs:label "Journalism exits the safe zone"@en ;
+    rdfs:label "Tracy L. Brown's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/tracy-l-brown> ;
     pred:kind "piece" ;
-    pred:summary "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. Brown calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027. Quote: \"It means no longer staying in the safe zone.\""@en ;
-    pred:tension <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> .
+    pred:linkName "Journalism exits the safe zone"@en ;
+    pred:summary "Brown argues that while journalism's core purpose of independent, fact-based reporting is unchanged, the loss of federal public media funding and pressure from AI and tech giants mean newsrooms can no longer stay in a cautious safe zone. Brown calls on outlets to stand together, help creators set credibility standards and collaborate widely, and expects the majority to do so in 2027."@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/> .
 
 <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/#piece> a pred:Piece ;
-    rdfs:label "Transparency goes mainstream"@en ;
+    rdfs:label "Rachel Lobdell's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/rachel-lobdell> ;
     pred:kind "piece" ;
-    pred:summary "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. Lobdell sees creator standards moving from neutrality towards transparency about bias. Quote: \"Creators have an audience that decides, post by post, whether to keep believing them.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> .
+    pred:linkName "Transparency goes mainstream"@en ;
+    pred:summary "Using Nathan Fielder's documentary as a model, Lobdell argues that trust comes from showing the process behind a story rather than centring the storyteller. News creators earn trust by translating news for specific communities, tying reporting to lived experience and briefly explaining how they know what they know. Lobdell sees creator standards moving from neutrality towards transparency about bias."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/transparency-goes-mainstream/> .
 
 <https://promptugal.news/id/pred/person/angele-christin> a pred:Person ;
     rdfs:label "Angèle Christin"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Teaches communication at Stanford University."@en ;
     pred:supports <https://promptugal.news/id/pred/person/liz-kelly-nelson> .
 
 <https://promptugal.news/id/pred/person/joy-mayer> a pred:Person ;
     rdfs:label "Joy Mayer"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Leads Trusting News as executive director."@en ;
     pred:supports <https://promptugal.news/id/pred/person/liz-kelly-nelson> .
 
 <https://promptugal.news/id/pred/person/julia-angwin> a pred:Person ;
     rdfs:label "Julia Angwin"@en ;
     pred:extends <https://promptugal.news/id/pred/person/liz-kelly-nelson> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Holds an audience engagement chair at Arizona State's Cronkite School."@en .
 
 <https://promptugal.news/id/pred/person/rachel-lobdell> a pred:Person ;
     rdfs:label "Rachel Lobdell"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Founding head of News Creator Corps."@en ;
     pred:supports <https://promptugal.news/id/pred/person/liz-kelly-nelson> .
 
 <https://promptugal.news/id/pred/person/tracy-l-brown> a pred:Person ;
     rdfs:label "Tracy L. Brown"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Heads partnerships at Chicago Public Media."@en ;
     pred:tension <https://promptugal.news/id/pred/person/liz-kelly-nelson> .
 
 <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#org-democratic-national-committee> a pred:Organisation ;
@@ -188,9 +199,10 @@
     pred:summary "The DNC will need to decide how it selects creators for its 2028 debates  (checkable)."@en .
 
 <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#piece> a pred:Piece ;
-    rdfs:label "Everyone will try to credential news creators in 2027. Nobody should."@en ;
+    rdfs:label "Liz Kelly Nelson's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/liz-kelly-nelson> ;
     pred:kind "piece" ;
+    pred:linkName "Everyone will try to credential news creators in 2027. Nobody should."@en ;
     pred:states <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim>,
         <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim-1>,
         <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim-2>,
@@ -204,12 +216,13 @@
         <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#recommendation-5> ;
-    pred:summary "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. Nelson argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges. Quote: \"Bias is allowed, but hiding it is not.\""@en .
+    pred:summary "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will try to define and credential news creators. Nelson argues governments, parties, platforms and the legacy journalism industry should all be denied that power. Instead, audiences should apply four filters equally to creators and institutions: money, worldview, sourcing and mistakes, as guideposts rather than badges."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/> .
 
 <https://promptugal.news/id/pred/person/liz-kelly-nelson> a pred:Person ;
     rdfs:label "Liz Kelly Nelson"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Founded Project C; co-founded the Independent Journalism Atlas."@en .
 
 <https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/#claim> a pred:Claim ;
     rdfs:label "Nelson predicts that in the run-up to the 2028 presidential cycle multiple bodies will…"@en ;

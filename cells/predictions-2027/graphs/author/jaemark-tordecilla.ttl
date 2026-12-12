@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#evidence-1> a pred:Evidence ;
     rdfs:label "thousands"@en ;
@@ -9,11 +10,13 @@
     pred:supports <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> .
 
 <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/#piece> a pred:Piece ;
-    rdfs:label "Bet on the builders. Your future depends on it."@en ;
+    rdfs:label "Ryan Restivo's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ryan-restivo> ;
     pred:kind "piece" ;
-    pred:summary "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. Restivo criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things. Quote: \"Innovation in journalism comes from understanding the jobs people face and optimizing for that.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#piece> .
+    pred:linkName "Bet on the builders. Your future depends on it."@en ;
+    pred:summary "Restivo argues newsroom leaders should back individuals with bold ideas and room to build, since people are more capable than organisations assume. Restivo criticises rigid structures and industry 'herding' around shared good practice, and says progress needs more people trying new things."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/bet-on-the-builders-your-future-depends-on-it/> .
 
 <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim-1> a pred:Claim ;
     rdfs:label "Journalists have always adopted new tools, from personal computers to data journalism and…"@en ;
@@ -98,20 +101,24 @@
 <https://promptugal.news/id/pred/person/ryan-restivo> a pred:Person ;
     rdfs:label "Ryan Restivo"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Built the YESEO tool during a Reynolds Journalism Institute fellowship."@en ;
     pred:supports <https://promptugal.news/id/pred/person/jaemark-tordecilla> .
 
 <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> a pred:Piece ;
-    rdfs:label "Creator journalism will become just journalism"@en ;
+    rdfs:label "Joy Mayer's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/joy-mayer> ;
     pred:kind "piece" ;
-    pred:summary "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. Mayer hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks. Quote: \"Let's stop pretending creators are a different species of communicators.\""@en .
+    pred:linkName "Creator journalism will become just journalism"@en ;
+    pred:summary "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. Mayer hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/> .
 
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> a pred:Piece ;
-    rdfs:label "Now we will all build"@en ;
+    rdfs:label "Burt Herman's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/burt-herman> ;
     pred:kind "piece" ;
-    pred:summary "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight. Quote: \"Coding agents are generally good at helping people think of potential edge cases\""@en .
+    pred:linkName "Now we will all build"@en ;
+    pred:summary "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/now-we-will-all-build/> .
 
 <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#prediction-1> a pred:Prediction ;
     rdfs:label "The number of independent builder-journalists will rise in 2027"@en ;
@@ -131,18 +138,19 @@
 <https://promptugal.news/id/pred/person/burt-herman> a pred:Person ;
     rdfs:label "Burt Herman"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Co-founded Hacks/Hackers and remains a principal."@en .
 
 <https://promptugal.news/id/pred/person/joy-mayer> a pred:Person ;
     rdfs:label "Joy Mayer"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Leads Trusting News as executive director."@en .
 
 <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#piece> a pred:Piece ;
-    rdfs:label "The builder-journalist is the new creator-journalist"@en ;
+    rdfs:label "Jaemark Tordecilla's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/jaemark-tordecilla> ;
     pred:extends <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
     pred:kind "piece" ;
+    pred:linkName "The builder-journalist is the new creator-journalist"@en ;
     pred:states <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim>,
         <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim-1>,
         <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim-2>,
@@ -157,14 +165,15 @@
         <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#recommendation-5> ;
-    pred:summary "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators. Quote: \"We’ve always had builders inside the newsroom.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> .
+    pred:summary "Coding agents let individual journalists build and ship products that once required whole teams, but newsroom systems and tech teams resist integrating them. Tordecilla predicts a rise in independent builder-journalists in 2027, paralleling creator-journalists, and urges outlets to nurture builders internally and collaborate with independents rather than repeat the condescension shown to creators."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/> .
 
 <https://promptugal.news/id/pred/person/jaemark-tordecilla> a pred:Person ;
     rdfs:label "Jaemark Tordecilla"@en ;
     pred:extends <https://promptugal.news/id/pred/person/burt-herman> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Journalist, technologist and media adviser."@en ;
     pred:supports <https://promptugal.news/id/pred/person/joy-mayer> .
 
 <https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/#claim> a pred:Claim ;

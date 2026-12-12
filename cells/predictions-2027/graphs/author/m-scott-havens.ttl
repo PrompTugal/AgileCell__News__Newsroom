@@ -1,14 +1,17 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/#piece> a pred:Piece ;
-    rdfs:label "Publishers will start seeing bots as customers"@en ;
+    rdfs:label "Pete Pachal's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/pete-pachal> ;
     pred:kind "piece" ;
-    pred:summary "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms. Quote: \"AI isn’t a threat. It’s simply how people consume information today.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> .
+    pred:linkName "Publishers will start seeing bots as customers"@en ;
+    pred:summary "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/> .
 
 <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim-1> a pred:Claim ;
     rdfs:label "The model of readers finding publishers through search and converting to subscribers is…"@en ;
@@ -93,26 +96,32 @@
 <https://promptugal.news/id/pred/person/pete-pachal> a pred:Person ;
     rdfs:label "Pete Pachal"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Founded The Media Copilot."@en ;
     pred:supports <https://promptugal.news/id/pred/person/m-scott-havens> .
 
 <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece> a pred:Piece ;
-    rdfs:label "Another AI future is possible"@en ;
+    rdfs:label "Scott Klein's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/scott-klein> ;
     pred:kind "piece" ;
-    pred:summary "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it. Quote: \"The real crisis is the power asymmetry with AI companies.\""@en .
+    pred:linkName "Another AI future is possible"@en ;
+    pred:summary "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/> .
 
 <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> a pred:Piece ;
-    rdfs:label "Artisanal, organic, all-natural news"@en ;
+    rdfs:label "Benjamin Toff's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/benjamin-toff> ;
     pred:kind "piece" ;
-    pred:summary "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. Toff acknowledges this is expensive and unproven as a business. Quote: \"It is not enough to merely meet audiences where they are.\""@en .
+    pred:linkName "Artisanal, organic, all-natural news"@en ;
+    pred:summary "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. Toff acknowledges this is expensive and unproven as a business."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/> .
 
 <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece> a pred:Piece ;
-    rdfs:label "Humans will wrest editorial power from platforms"@en ;
+    rdfs:label "Sipho Kings's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/sipho-kings> ;
     pred:kind "piece" ;
-    pred:summary "Kings argues that new extractive technologies have historically concentrated wealth and power and provoked uprisings, and that the AI boom is such a moment. Media owners repeating the social media playbook with AI firms will produce algorithm-pleasing products that audiences neither trust nor pay for. Against this, a worker-led wave of largely nonprofit, storytelling-driven experiments is moving editorial power back to direct human relationships. Quote: \"This is a worker-led revolution, accountable to communities across the world.\""@en .
+    pred:linkName "Humans will wrest editorial power from platforms"@en ;
+    pred:summary "Kings argues that new extractive technologies have historically concentrated wealth and power and provoked uprisings, and that the AI boom is such a moment. Media owners repeating the social media playbook with AI firms will produce algorithm-pleasing products that audiences neither trust nor pay for. Against this, a worker-led wave of largely nonprofit, storytelling-driven experiments is moving editorial power back to direct human relationships."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/> .
 
 <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#prediction-1> a pred:Prediction ;
     rdfs:label "AI will materially affect news subscription acquisition in 2027"@en ;
@@ -127,23 +136,24 @@
 <https://promptugal.news/id/pred/person/benjamin-toff> a pred:Person ;
     rdfs:label "Benjamin Toff"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Academic at the University of Minnesota; runs its journalism centre."@en .
 
 <https://promptugal.news/id/pred/person/scott-klein> a pred:Person ;
     rdfs:label "Scott Klein"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Former ProPublica editor building Envoy, an AI agent project for newsrooms."@en .
 
 <https://promptugal.news/id/pred/person/sipho-kings> a pred:Person ;
     rdfs:label "Sipho Kings"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Publishes The Continent."@en .
 
 <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#piece> a pred:Piece ;
-    rdfs:label "Subscriptions in a world of agents"@en ;
+    rdfs:label "M. Scott Havens's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/m-scott-havens> ;
     pred:complementary <https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/#piece> ;
     pred:kind "piece" ;
+    pred:linkName "Subscriptions in a world of agents"@en ;
     pred:states <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim>,
         <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim-1>,
         <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#claim-2>,
@@ -157,15 +167,16 @@
         <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/#recommendation-5> ;
-    pred:summary "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""@en ;
+    pred:summary "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships."@en ;
     pred:tension <https://www.niemanlab.org/2026/12/another-ai-future-is-possible/#piece>,
-        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece> .
+        <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/> .
 
 <https://promptugal.news/id/pred/person/m-scott-havens> a pred:Person ;
     rdfs:label "M. Scott Havens"@en ;
     pred:complementary <https://promptugal.news/id/pred/person/benjamin-toff> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Leads growth and consumer business at Dow Jones."@en ;
     pred:tension <https://promptugal.news/id/pred/person/scott-klein>,
         <https://promptugal.news/id/pred/person/sipho-kings> .
 

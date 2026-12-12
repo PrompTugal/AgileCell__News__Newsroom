@@ -1,10 +1,12 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/#piece> a pred:Piece ;
-    rdfs:label "Regional AI powers on the rise"@en ;
+    rdfs:label "Ernest Kung's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ernest-kung> ;
     pred:kind "piece" ;
+    pred:linkName "Regional AI powers on the rise"@en ;
     pred:states <https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/#claim>,
         <https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/#claim-1>,
         <https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/#claim-2>,
@@ -13,12 +15,13 @@
         <https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/#prediction-1>,
         <https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/#recommendation-2> ;
-    pred:summary "Kung argues that AI is becoming a political and economic weapon, pushing nations towards domestic technologies. Kung predicts this regional tribalism will slow journalists' adoption of useful AI tools and hinder cross-border sharing, and calls for an equitable global approach to AI adoption in news. Quote: \"AI is being positioned as a political and economic weapon.\""@en .
+    pred:summary "Kung argues that AI is becoming a political and economic weapon, pushing nations towards domestic technologies. Kung predicts this regional tribalism will slow journalists' adoption of useful AI tools and hinder cross-border sharing, and calls for an equitable global approach to AI adoption in news."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/> .
 
 <https://promptugal.news/id/pred/person/ernest-kung> a pred:Person ;
     rdfs:label "Ernest Kung"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "AI product manager at the Associated Press."@en .
 
 <https://www.niemanlab.org/2026/12/regional-ai-powers-on-the-rise/#claim-1> a pred:Claim ;
     rdfs:label "2026 saw rising regionalism, with AI increasingly used as a political and economic tool"@en ;

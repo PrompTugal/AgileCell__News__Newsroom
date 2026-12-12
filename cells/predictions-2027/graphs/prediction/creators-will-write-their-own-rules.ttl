@@ -28,10 +28,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim> .
 
 <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#piece> a pred:Piece ;
-    rdfs:label "Creators will write their own rules"@en ;
+    rdfs:label "Julia Angwin's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/julia-angwin> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Creators will write their own rules"@en ;
     pred:states <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim>,
         <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim-1>,
         <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim-2>,
@@ -42,13 +43,13 @@
         <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#recommendation-3> ;
-    pred:summary "Platforms have long decided what content is amplified, but news creators now want to define their own standards of quality. Angwin describes creator-led efforts, including a working group of evidence-informed creators, a proposed Creator Constitution and funding disclosure experiments, aimed at distinguishing them from a wave of undisclosed paid influencer scandals. Quote: \"Today, creators are looking to own their own ethics and the narratives around them.\""@en ;
+    pred:summary "Platforms have long decided what content is amplified, but news creators now want to define their own standards of quality. Angwin describes creator-led efforts, including a working group of evidence-informed creators, a proposed Creator Constitution and funding disclosure experiments, aimed at distinguishing them from a wave of undisclosed paid influencer scandals."@en ;
     schema:url <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/> .
 
 <https://promptugal.news/id/pred/person/julia-angwin> a pred:Person ;
     rdfs:label "Julia Angwin"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Holds an audience engagement chair at Arizona State's Cronkite School."@en .
 
 <https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/#claim-1> a pred:Claim ;
     rdfs:label "Tech platforms have decided what content is promoted, affecting journalism and especially…"@en ;

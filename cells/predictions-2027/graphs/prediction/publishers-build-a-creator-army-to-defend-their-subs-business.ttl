@@ -27,10 +27,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim> .
 
 <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> a pred:Piece ;
-    rdfs:label "Publishers build a creator army to defend their subs business"@en ;
+    rdfs:label "Ryan Kellett's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ryan-kellett> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Publishers build a creator army to defend their subs business"@en ;
     pred:states <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim>,
         <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim-1>,
         <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim-2>,
@@ -43,13 +44,13 @@
         <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#recommendation-4> ;
-    pred:summary "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition. Quote: \"The reality is that the days of free attention are waning\""@en ;
+    pred:summary "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition."@en ;
     schema:url <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/> .
 
 <https://promptugal.news/id/pred/person/ryan-kellett> a pred:Person ;
     rdfs:label "Ryan Kellett"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Co-founded the Independent Journalism Atlas; AI adviser at American Public Media Group."@en .
 
 <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#claim-1> a pred:Claim ;
     rdfs:label "Free attention is disappearing even for news sites that once had plenty"@en ;

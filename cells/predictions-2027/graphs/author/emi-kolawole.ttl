@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#evidence-1> a pred:Evidence ;
     rdfs:label "roughly a third"@en ;
@@ -82,10 +83,11 @@
     pred:summary "Founded by journalist Eli Rosenberg without a technical cofounder."@en .
 
 <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#piece> a pred:Piece ;
-    rdfs:label "Journalists team up with responsible AI talent to co-author AI's next chapter"@en ;
+    rdfs:label "Emi Kolawole's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/emi-kolawole> ;
     pred:extends <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> ;
     pred:kind "piece" ;
+    pred:linkName "Journalists team up with responsible AI talent to co-author AI's next chapter"@en ;
     pred:states <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim>,
         <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim-1>,
         <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim-2>,
@@ -94,13 +96,14 @@
         <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim-5>,
         <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#prediction-1>,
         <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#prediction-2> ;
-    pred:summary "Kolawole predicts that by December 2027 former journalists will partner with laid-off responsible AI engineers to found a new wave of user-centred AI companies focused on safety, usefulness, user control and sustainable profit. Both newsrooms and tech firms are shedding trust experts, and pairing journalists' content trust skills with engineers' product trust skills creates value, though funding will be hard. Quote: \"An unaffordable luxury in one segment of an industry spells opportunity in another.\""@en .
+    pred:summary "Kolawole predicts that by December 2027 former journalists will partner with laid-off responsible AI engineers to found a new wave of user-centred AI companies focused on safety, usefulness, user control and sustainable profit. Both newsrooms and tech firms are shedding trust experts, and pairing journalists' content trust skills with engineers' product trust skills creates value, though funding will be hard."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/> .
 
 <https://promptugal.news/id/pred/person/emi-kolawole> a pred:Person ;
     rdfs:label "Emi Kolawole"@en ;
     pred:extends <https://promptugal.news/id/pred/person/burt-herman> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Co-founded Sublimate and leads it as chief executive."@en .
 
 <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#org-anthropic> a pred:Organisation ;
     rdfs:label "Anthropic"@en ;
@@ -118,15 +121,17 @@
     pred:summary "Three to five announced partnerships between notable journalists and former big-tech responsible AI specialists will appear within a year  (checkable)."@en .
 
 <https://www.niemanlab.org/2026/12/now-we-will-all-build/#piece> a pred:Piece ;
-    rdfs:label "Now we will all build"@en ;
+    rdfs:label "Burt Herman's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/burt-herman> ;
     pred:kind "piece" ;
-    pred:summary "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight. Quote: \"Coding agents are generally good at helping people think of potential edge cases\""@en .
+    pred:linkName "Now we will all build"@en ;
+    pred:summary "Herman argues that AI-assisted coding is turning journalists without technical backgrounds into builders, and that staff at small newsrooms, free of large-organisation bureaucracy, will drive news innovation from 2027. Such tools are far cheaper than engineers but still need testing, security and oversight."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/now-we-will-all-build/> .
 
 <https://promptugal.news/id/pred/person/burt-herman> a pred:Person ;
     rdfs:label "Burt Herman"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Co-founded Hacks/Hackers and remains a principal."@en .
 
 <https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/#claim> a pred:Claim ;
     rdfs:label "Kolawole predicts that by December 2027 former journalists will partner with laid-off…"@en ;

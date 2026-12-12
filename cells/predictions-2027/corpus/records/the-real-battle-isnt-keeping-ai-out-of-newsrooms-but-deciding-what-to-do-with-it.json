@@ -6,7 +6,7 @@
     "id": "charlie-beckett",
     "role": null,
     "organisation": null,
-    "role_as_stated": "Charlie Beckett is the director of JournalismAI at the London School of Economics and the author of Reimagining Journalism in the AI Era."
+    "note": "Directs JournalismAI at the London School of Economics."
   },
   "headline": "The real battle isn’t keeping AI out of newsrooms, but deciding what to do with it",
   "thesis": "Beckett argues that the 2026 debate wrongly framed AI as a choice between adoption and rejection. In 2027 AI will be embedded throughout news discovery, production, distribution and revenue, so the real question is how journalists use it to strengthen human reporting and build human-centred services that can compete with agentic AI.",
@@ -24,8 +24,8 @@
       "said": "Author's institution and initiative, mentioned in Beckett's bio."
     }
   ],
-  "quote": "The real battle is not to keep the AI tech out of newsrooms.",
-  "quote_status": "as-extracted",
+  "quote": null,
+  "quote_status": null,
   "recommendations": [
     "Use AI to support strong human journalism rather than trying to keep it out.",
     "Build human-centred services able to compete with agentic AI."
@@ -54,6 +54,6 @@
     "read_at": "2026-12-11",
     "checked_at": null,
     "extract": "SGit-AI/SGit-AI__Website__Newsroom@28892c9f32f:admin/notes/2026-12-11__predictions-2027/extracts/the-real-battle-isnt-keeping-ai-out-of-newsrooms-but-deciding-what-to-do-with-it.json",
-    "notes": "Built from the lead's per-page extract. Quote as extracted (near-verbatim); figures the page does not link are marked author, unsourced."
+    "notes": "Built from the lead's per-page extract. Figures the page does not link are marked author, unsourced. Quote removed at cl-6.rights' condition, 12 Dec 2026."
   }
 }

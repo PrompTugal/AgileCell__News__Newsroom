@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#evidence-1> a pred:Evidence ;
     rdfs:label "more than 270"@en ;
@@ -41,11 +42,13 @@
     pred:supports <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim> .
 
 <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/#piece> a pred:Piece ;
-    rdfs:label "Publishers unbundle their newsletters"@en ;
+    rdfs:label "Lior Kodner's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/lior-kodner> ;
     pred:kind "piece" ;
-    pred:summary "Kodner argues that unbundling, selling smaller products separately, is a proven revenue route, citing the New York Times' non-news subscriptions and Substack. Kodner predicts established publishers will sell standalone, lower-priced newsletters in 2027 as a cheap way to build paid relationships with readers not ready for full subscriptions, using Haaretz's early results as evidence. Quote: \"Email delivery is probably the best way to find audience segments and communicate with them.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#piece> .
+    pred:linkName "Publishers unbundle their newsletters"@en ;
+    pred:summary "Kodner argues that unbundling, selling smaller products separately, is a proven revenue route, citing the New York Times' non-news subscriptions and Substack. Kodner predicts established publishers will sell standalone, lower-priced newsletters in 2027 as a cheap way to build paid relationships with readers not ready for full subscriptions, using Haaretz's early results as evidence."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/> .
 
 <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim-1> a pred:Claim ;
     rdfs:label "The majority of paywalls frame the reader's choice around access, typically a prompt to…"@en ;
@@ -108,14 +111,16 @@
 <https://promptugal.news/id/pred/person/lior-kodner> a pred:Person ;
     rdfs:label "Lior Kodner"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Leads Haaretz Digital as chief executive."@en ;
     pred:supports <https://promptugal.news/id/pred/person/madeleine-white> .
 
 <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> a pred:Piece ;
-    rdfs:label "Publishers build a creator army to defend their subs business"@en ;
+    rdfs:label "Ryan Kellett's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/ryan-kellett> ;
     pred:kind "piece" ;
-    pred:summary "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition. Quote: \"The reality is that the days of free attention are waning\""@en .
+    pred:linkName "Publishers build a creator army to defend their subs business"@en ;
+    pred:summary "Kellett argues that as free attention wanes, publishers should borrow from consumer brands such as Unilever and build large networks of ordinary, trusted creators paid through revenue-sharing affiliate programmes. In an AI-driven landscape these creators should first help retain subscribers by affirming the subscription's value, then help with acquisition."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/> .
 
 <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-washington-post> a pred:Organisation ;
     rdfs:label "The Washington Post"@en ;
@@ -135,7 +140,7 @@
 <https://promptugal.news/id/pred/person/ryan-kellett> a pred:Person ;
     rdfs:label "Ryan Kellett"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Co-founded the Independent Journalism Atlas; AI adviser at American Public Media Group."@en .
 
 <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-conde-nast> a pred:Organisation ;
     rdfs:label "Condé Nast"@en ;
@@ -143,9 +148,10 @@
     pred:summary "Building a membership tier above subscriptions."@en .
 
 <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#piece> a pred:Piece ;
-    rdfs:label "Subscriptions stop being about access"@en ;
+    rdfs:label "Madeleine White's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/madeleine-white> ;
     pred:kind "piece" ;
+    pred:linkName "Subscriptions stop being about access"@en ;
     pred:states <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim>,
         <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim-1>,
         <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#claim-2>,
@@ -157,13 +163,14 @@
         <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#recommendation-3> ;
-    pred:summary "White argues that news subscriptions have been sold nearly entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. White expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers. Quote: \"Subscription is one-way and built for volume, while membership is two-way\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> .
+    pred:summary "White argues that news subscriptions have been sold nearly entirely as access to content, and that falling traffic, AI and news avoidance are forcing a rethink. White expects 2027's notable launches to be products layered below, above or beside the core subscription, such as micropayments, memberships, premium apps and format-based tiers."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/> .
 
 <https://promptugal.news/id/pred/person/madeleine-white> a pred:Person ;
     rdfs:label "Madeleine White"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Co-founded Audiencers."@en ;
     pred:supports <https://promptugal.news/id/pred/person/ryan-kellett> .
 
 <https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/#org-audiencers> a pred:Organisation ;

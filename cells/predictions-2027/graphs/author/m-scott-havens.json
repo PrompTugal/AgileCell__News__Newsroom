@@ -7,15 +7,17 @@
   "nodes": [
     {
       "id": "subscriptions-in-a-world-of-agents/piece",
-      "label": "Subscriptions in a world of agents",
+      "label": "M. Scott Havens's prediction",
       "kind": "piece",
-      "summary": "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships. Quote: \"To no one’s surprise in media, that model has been dying fast.\""
+      "summary": "The search-to-subscription funnel is collapsing, and Havens predicts AI will materially affect subscription acquisition in 2027. The bigger shift is AI agents acting for readers and using publishers' products, for instance via MCP, which offers new distribution but also risks platforms disintermediating publishers and their direct customer relationships.",
+      "link": "https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/",
+      "link_name": "Subscriptions in a world of agents"
     },
     {
       "id": "person:m-scott-havens",
       "label": "M. Scott Havens",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Leads growth and consumer business at Dow Jones."
     },
     {
       "id": "subscriptions-in-a-world-of-agents/claim",
@@ -121,51 +123,59 @@
     },
     {
       "id": "artisanal-organic-all-natural-news/piece",
-      "label": "Artisanal, organic, all-natural news",
+      "label": "Benjamin Toff's prediction",
       "kind": "piece",
-      "summary": "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. Toff acknowledges this is expensive and unproven as a business. Quote: \"It is not enough to merely meet audiences where they are.\""
+      "summary": "Toff expects social feeds to keep sliding into synthetic, outrage-driven slop, with some publishers joining in by replacing newsrooms with AI. Others will differentiate by visibly human, original reporting that is harder to commoditise, using social channels as showcases and moving audiences to owned spaces. Toff acknowledges this is expensive and unproven as a business.",
+      "link": "https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/",
+      "link_name": "Artisanal, organic, all-natural news"
     },
     {
       "id": "person:benjamin-toff",
       "label": "Benjamin Toff",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Academic at the University of Minnesota; runs its journalism centre."
     },
     {
       "id": "humans-will-wrest-editorial-power-from-platforms/piece",
-      "label": "Humans will wrest editorial power from platforms",
+      "label": "Sipho Kings's prediction",
       "kind": "piece",
-      "summary": "Kings argues that new extractive technologies have historically concentrated wealth and power and provoked uprisings, and that the AI boom is such a moment. Media owners repeating the social media playbook with AI firms will produce algorithm-pleasing products that audiences neither trust nor pay for. Against this, a worker-led wave of largely nonprofit, storytelling-driven experiments is moving editorial power back to direct human relationships. Quote: \"This is a worker-led revolution, accountable to communities across the world.\""
+      "summary": "Kings argues that new extractive technologies have historically concentrated wealth and power and provoked uprisings, and that the AI boom is such a moment. Media owners repeating the social media playbook with AI firms will produce algorithm-pleasing products that audiences neither trust nor pay for. Against this, a worker-led wave of largely nonprofit, storytelling-driven experiments is moving editorial power back to direct human relationships.",
+      "link": "https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/",
+      "link_name": "Humans will wrest editorial power from platforms"
     },
     {
       "id": "person:sipho-kings",
       "label": "Sipho Kings",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Publishes The Continent."
     },
     {
       "id": "publishers-will-start-seeing-bots-as-customers/piece",
-      "label": "Publishers will start seeing bots as customers",
+      "label": "Pete Pachal's prediction",
       "kind": "piece",
-      "summary": "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms. Quote: \"AI isn’t a threat. It’s simply how people consume information today.\""
+      "summary": "Pachal argues that AI has become how people consume information, with bots reading and summarising content so users no longer visit websites. Rather than judging AI by its meagre referral traffic, publishers in 2027 will measure their visibility in AI answers, use it as negotiating leverage and treat bots as paying customers through emerging payment mechanisms.",
+      "link": "https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/",
+      "link_name": "Publishers will start seeing bots as customers"
     },
     {
       "id": "person:pete-pachal",
       "label": "Pete Pachal",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Founded The Media Copilot."
     },
     {
       "id": "another-ai-future-is-possible/piece",
-      "label": "Another AI future is possible",
+      "label": "Scott Klein's prediction",
       "kind": "piece",
-      "summary": "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it. Quote: \"The real crisis is the power asymmetry with AI companies.\""
+      "summary": "Klein contrasts two AI futures: one where general chatbots answer local questions from scraped data and newsrooms lose sight of their audience and revenue, and one where personal assistants hand off to trusted newsroom agents that return context, feedback and money to local outlets. The open protocols for the second future already exist, but AI companies will not adopt them unprompted, so newsrooms must use their current leverage to push for it.",
+      "link": "https://www.niemanlab.org/2026/12/another-ai-future-is-possible/",
+      "link_name": "Another AI future is possible"
     },
     {
       "id": "person:scott-klein",
       "label": "Scott Klein",
       "kind": "person",
-      "summary": "Author of the piece."
+      "summary": "Former ProPublica editor building Envoy, an AI agent project for newsrooms."
     }
   ],
   "edges": [

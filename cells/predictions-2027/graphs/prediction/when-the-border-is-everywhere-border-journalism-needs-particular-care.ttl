@@ -33,10 +33,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim> .
 
 <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#piece> a pred:Piece ;
-    rdfs:label "When the border is everywhere, border journalism needs particular care"@en ;
+    rdfs:label "Kavitha Rajagopalan's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/kavitha-rajagopalan> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "When the border is everywhere, border journalism needs particular care"@en ;
     pred:states <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim>,
         <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim-1>,
         <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim-2>,
@@ -47,13 +48,13 @@
         <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#prediction-2>,
         <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#recommendation-2> ;
-    pred:summary "Immigration enforcement has spread well beyond the border zone, putting immigrant, exiled and in-language journalists under surveillance and threat nationwide. Rajagopalan argues that border journalists, long overlooked by a national crisis narrative, have built resilient hyperlocal and cross-border networks, and the wider news ecosystem should learn from and invest in them. Quote: \"The country as a whole has zoomed out from the border itself.\""@en ;
+    pred:summary "Immigration enforcement has spread well beyond the border zone, putting immigrant, exiled and in-language journalists under surveillance and threat nationwide. Rajagopalan argues that border journalists, long overlooked by a national crisis narrative, have built resilient hyperlocal and cross-border networks, and the wider news ecosystem should learn from and invest in them."@en ;
     schema:url <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/> .
 
 <https://promptugal.news/id/pred/person/kavitha-rajagopalan> a pred:Person ;
     rdfs:label "Kavitha Rajagopalan"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Leads research at the Center for Community Media."@en .
 
 <https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/#claim-1> a pred:Claim ;
     rdfs:label "Immigration enforcement now reaches cities far from the 100-mile border zone, and…"@en ;

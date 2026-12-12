@@ -15,10 +15,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#claim> .
 
 <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#piece> a pred:Piece ;
-    rdfs:label "Establishment media will court the right"@en ;
+    rdfs:label "Jesse Holcomb's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/jesse-holcomb> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Establishment media will court the right"@en ;
     pred:states <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#claim>,
         <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#claim-1>,
         <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#claim-2>,
@@ -29,13 +30,13 @@
         <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#prediction-2>,
         <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#recommendation-2> ;
-    pred:summary "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, Holcomb wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed. Quote: \"Much distrust of media is downstream of partisanship\""@en ;
+    pred:summary "Holcomb notes a rare 2026 uptick in trust in news, including among Republicans, but treats long-term decline as driven largely by forces outside the industry, especially partisanship. Since newsroom trust-building practices have not clearly reversed mistrust, Holcomb wonders whether well-funded national outlets will reach out directly to conservative opinion leaders, while doubting it will succeed."@en ;
     schema:url <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/> .
 
 <https://promptugal.news/id/pred/person/jesse-holcomb> a pred:Person ;
     rdfs:label "Jesse Holcomb"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Teaches journalism and communication at Calvin University."@en .
 
 <https://www.niemanlab.org/2026/12/establishment-media-will-court-the-right/#claim-1> a pred:Claim ;
     rdfs:label "At least two 2026 national surveys showed trust in news media rising, including among…"@en ;

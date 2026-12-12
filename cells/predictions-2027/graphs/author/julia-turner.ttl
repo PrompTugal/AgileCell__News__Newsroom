@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#evidence-1> a pred:Evidence ;
@@ -16,11 +17,13 @@
     pred:supports <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#claim> .
 
 <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/#piece> a pred:Piece ;
-    rdfs:label "The year that local news becomes an investable asset"@en ;
+    rdfs:label "Amalie Nash's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/amalie-nash> ;
     pred:kind "piece" ;
-    pred:summary "Local news is widely seen as a poor investment after decades of decline, leaving outlets with few ways to raise growth capital. Nash argues that impact investment tools beyond grants, such as Knight's forgivable loan to Indiegraf, its stake in Village Media and the Local News Impact Investment Fund, are beginning to reframe local news as worth investing in, with returns recycled into more newsrooms. Quote: \"Philanthropy alone can’t address the local news crisis.\""@en ;
-    pred:supports <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> .
+    pred:linkName "The year that local news becomes an investable asset"@en ;
+    pred:summary "Local news is widely seen as a poor investment after decades of decline, leaving outlets with few ways to raise growth capital. Nash argues that impact investment tools beyond grants, such as Knight's forgivable loan to Indiegraf, its stake in Village Media and the Local News Impact Investment Fund, are beginning to reframe local news as worth investing in, with returns recycled into more newsrooms."@en ;
+    pred:supports <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/> .
 
 <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#claim-1> a pred:Claim ;
     rdfs:label "Local news has been in crisis for decades"@en ;
@@ -91,22 +94,24 @@
     pred:summary "Experiment with business structures, including for-profit ones."@en .
 
 <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/#piece> a pred:Piece ;
-    rdfs:label "We're going to tackle the proximity paradox"@en ;
+    rdfs:label "Lance Knobel's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/lance-knobel> ;
     pred:kind "piece" ;
-    pred:summary "A Cityside survey in Marin County found people overwhelmingly value local news yet find it harder to get information the closer to home it is, a pattern called the proximity paradox. Knobel argues local newsrooms, which will never return to past staffing levels, must be ruthlessly selective, exploit their physical closeness to communities and invest as much in audience development as in reporting. Quote: \"The closer to home, the tougher it is to find news and information.\""@en ;
-    pred:tension <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> .
+    pred:linkName "We're going to tackle the proximity paradox"@en ;
+    pred:summary "A Cityside survey in Marin County found people overwhelmingly value local news yet find it harder to get information the closer to home it is, a pattern called the proximity paradox. Knobel argues local newsrooms, which will never return to past staffing levels, must be ruthlessly selective, exploit their physical closeness to communities and invest as much in audience development as in reporting."@en ;
+    pred:tension <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> ;
+    schema:url <https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/> .
 
 <https://promptugal.news/id/pred/person/amalie-nash> a pred:Person ;
     rdfs:label "Amalie Nash"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Leads journalism grant-making at the Knight Foundation."@en ;
     pred:supports <https://promptugal.news/id/pred/person/julia-turner> .
 
 <https://promptugal.news/id/pred/person/lance-knobel> a pred:Person ;
     rdfs:label "Lance Knobel"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en ;
+    pred:summary "Leads Cityside Journalism Initiative as chief executive."@en ;
     pred:tension <https://promptugal.news/id/pred/person/julia-turner> .
 
 <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#prediction-1> a pred:Prediction ;
@@ -115,9 +120,10 @@
     pred:summary "More local outlets will experiment with for-profit and hybrid models in 2027  (checkable)."@en .
 
 <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#piece> a pred:Piece ;
-    rdfs:label "We'll see a for-profit boom in local news"@en ;
+    rdfs:label "Julia Turner's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/julia-turner> ;
     pred:kind "piece" ;
+    pred:linkName "We'll see a for-profit boom in local news"@en ;
     pred:states <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#claim>,
         <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#claim-1>,
         <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#claim-2>,
@@ -128,12 +134,13 @@
         <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#recommendation-3> ;
-    pred:summary "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, Turner rejects the resignation Turner heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants. Quote: \"Local news remains in crisis, as it has been now for decades.\""@en .
+    pred:summary "Turner predicts more local outlets will try for-profit and hybrid models in 2027. Drawing on the founding of L.A. Material, Turner rejects the resignation Turner heard from nonprofit leaders that no self-sustaining model exists, and points to funders such as Knight and MacArthur moving towards investment rather than grants."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/> .
 
 <https://promptugal.news/id/pred/person/julia-turner> a pred:Person ;
     rdfs:label "Julia Turner"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Co-founded L.A. Material and edits it."@en .
 
 <https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/#claim> a pred:Claim ;
     rdfs:label "Turner predicts more local outlets will try for-profit and hybrid models in 2027"@en ;

@@ -16,7 +16,7 @@ Layout written:
   analysis/*               the analyst's files, as written
   visuals/infographics/<slug>.png  visuals/charts/*.svg
   build/                   how the vault was built: vault/build/* (README, metadata.json with the cell commit
-                           added, brief, digest, prompts) plus the cell's tools/*.py, analysis/build.py,
+                           added, brief, digest-note, prompts) plus the cell's tools/*.py, analysis/build.py,
                            analysis/judgement/, articles/check.py and promptugal/check.mjs, copied now
   reviews/                 vault/reviews/: the external review records and the newsroom's answers (copied
                            there by tools/fetch_reviews.py), with a README on how the cell answered
@@ -37,6 +37,7 @@ import sys
 import tempfile
 
 PLACEHOLDER = "const FALLBACK = /*__DATA__*/{};"
+NOT_IN_VAULT = ["digest.md"]  # build/ files kept out of the vault (cl-6.rights, 12 Dec 2026)
 MANAGED = ["index.html", "app.json", "README.md", "RECOUNT.md", "data", "analysis", "visuals", "articles", "video", "promptugal",
            "build", "reviews"]
 
@@ -76,6 +77,14 @@ def write_build(cell, src_vault, out, written):
     """build/: the files in vault/build/, plus the tools and judgement the data was built with."""
     b = os.path.join(out, "build")
     n = copy_glob(os.path.join(src_vault, "build", "*"), b, written)
+    # cl-6.rights (T-0003, 12 Dec 2026): the lead's digest holds short quoted phrases and never goes into the
+    # vault; build/digest-note.md says where it is kept.
+    for name in NOT_IN_VAULT:
+        p = os.path.join(b, name)
+        if os.path.exists(p):
+            os.remove(p)
+            written.remove(p)
+            n -= 1
     n += copy_glob(os.path.join(cell, "tools", "*.py"), os.path.join(b, "tools"), written)
     n += copy_glob(os.path.join(cell, "analysis", "build.py"), os.path.join(b, "analysis"), written)
     n += copy_glob(os.path.join(cell, "analysis", "judgement", "*.json"), os.path.join(b, "analysis", "judgement"), written)

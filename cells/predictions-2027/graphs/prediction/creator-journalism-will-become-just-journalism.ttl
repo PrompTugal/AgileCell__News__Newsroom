@@ -9,10 +9,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim> .
 
 <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#piece> a pred:Piece ;
-    rdfs:label "Creator journalism will become just journalism"@en ;
+    rdfs:label "Joy Mayer's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/joy-mayer> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Creator journalism will become just journalism"@en ;
     pred:states <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim>,
         <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim-1>,
         <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim-2>,
@@ -24,13 +25,13 @@
         <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#recommendation-4> ;
-    pred:summary "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. Mayer hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks. Quote: \"Let's stop pretending creators are a different species of communicators.\""@en ;
+    pred:summary "Mayer argues that today's debates over whether creators count as journalists repeat tired arguments once aimed at bloggers and science communicators. Credibility should be judged by the work, including goals, ethics, fact-checking and funding, not by whether the industry takes the messenger seriously. Mayer hopes 2027 is when journalists stop dismissing the creator ecosystem and instead help it with updated ethical frameworks."@en ;
     schema:url <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/> .
 
 <https://promptugal.news/id/pred/person/joy-mayer> a pred:Person ;
     rdfs:label "Joy Mayer"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Leads Trusting News as executive director."@en .
 
 <https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/#claim-1> a pred:Claim ;
     rdfs:label "Arguments over who counts as a journalist echo earlier debates about bloggers and figures…"@en ;

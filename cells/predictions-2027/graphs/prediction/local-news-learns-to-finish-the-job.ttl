@@ -9,10 +9,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#claim> .
 
 <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#piece> a pred:Piece ;
-    rdfs:label "Local news learns to finish the job"@en ;
+    rdfs:label "Nina Ignaczak's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/nina-ignaczak> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Local news learns to finish the job"@en ;
     pred:states <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#claim>,
         <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#claim-1>,
         <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#claim-2>,
@@ -26,13 +27,13 @@
         <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#recommendation-4>,
         <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#recommendation-5> ;
-    pred:summary "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on Ignaczak's planning background and Tom Rosenstiel's argument that journalism should help people improve communities, Ignaczak predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox. Quote: \"Journalism has a last-mile problem.\""@en ;
+    pred:summary "Ignaczak argues journalism has a last-mile problem: stories explain important local decisions but rarely tell readers how to take part. Drawing on Ignaczak's planning background and Tom Rosenstiel's argument that journalism should help people improve communities, Ignaczak predicts more local newsrooms in 2027 will become civic pathway providers, pairing strong reporting with neutral, practical participation information like Planet Detroit's Civic Action Toolbox."@en ;
     schema:url <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/> .
 
 <https://promptugal.news/id/pred/person/nina-ignaczak> a pred:Person ;
     rdfs:label "Nina Ignaczak"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Founded Planet Detroit."@en .
 
 <https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/#claim-1> a pred:Claim ;
     rdfs:label "Stories often describe decisions without telling readers when meetings are, how to…"@en ;

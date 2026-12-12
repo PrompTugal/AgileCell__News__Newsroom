@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#evidence-1> a pred:Evidence ;
     rdfs:label "62%"@en ;
@@ -56,10 +57,11 @@
     pred:summary "Publisher of 'News for the Rich, White, and Blue', cited on journalism reinforcing inequality"@en .
 
 <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#piece> a pred:Piece ;
-    rdfs:label "Journalism’s class divides will become harder to ignore"@en ;
+    rdfs:label "Kirsten Eddy's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/kirsten-eddy> ;
     pred:extends <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#piece> ;
     pred:kind "piece" ;
+    pred:linkName "Journalism’s class divides will become harder to ignore"@en ;
     pred:states <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim>,
         <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim-1>,
         <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#claim-2>,
@@ -70,7 +72,8 @@
         <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#recommendation-3> ;
-    pred:summary "Eddy argues that income and education shape who uses news, which sources they use and how, and that newsrooms face tension between serving the affluent audiences who pay and reaching the wider public. The divide is not simply engaged rich versus disengaged poor; local news use complicates that, and different groups have different needs and resources. Quote: \"The challenge is not to simply persuade more people to follow the news.\""@en .
+    pred:summary "Eddy argues that income and education shape who uses news, which sources they use and how, and that newsrooms face tension between serving the affluent audiences who pay and reaching the wider public. The divide is not simply engaged rich versus disengaged poor; local news use complicates that, and different groups have different needs and resources."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/> .
 
 <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Make news useful and accessible across income and education groups"@en ;
@@ -94,7 +97,7 @@
     rdfs:label "Kirsten Eddy"@en ;
     pred:extends <https://promptugal.news/id/pred/person/matthew-pressman> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Researches news and information at Pew Research Center."@en .
 
 <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#prediction-1> a pred:Prediction ;
     rdfs:label "In 2027 class divides in news will become harder to ignore"@en ;
@@ -107,15 +110,17 @@
     pred:summary "Scrutiny will grow, inside and outside the industry, over whose information needs journalism serves."@en .
 
 <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/#piece> a pred:Piece ;
-    rdfs:label "The year we learn to stop worrying and love audience capture"@en ;
+    rdfs:label "Matthew Pressman's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/matthew-pressman> ;
     pred:kind "piece" ;
-    pred:summary "Journalists have long feared that pandering to audiences undermines independent news judgment, a worry now labelled audience capture. Pressman argues the concern is old, that subscription fatigue and niche media make audience responsiveness unavoidable, and that knowing and serving the audience should be seen as adaptation rather than capitulation. Quote: \"Knowing what your audience wants and trying to give it to them isn't a bad thing.\""@en .
+    pred:linkName "The year we learn to stop worrying and love audience capture"@en ;
+    pred:summary "Journalists have long feared that pandering to audiences undermines independent news judgment, a worry now labelled audience capture. Pressman argues the concern is old, that subscription fatigue and niche media make audience responsiveness unavoidable, and that knowing and serving the audience should be seen as adaptation rather than capitulation."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/> .
 
 <https://promptugal.news/id/pred/person/matthew-pressman> a pred:Person ;
     rdfs:label "Matthew Pressman"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Teaches journalism at Seton Hall University; media historian."@en .
 
 <https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/#org-pew-research-center> a pred:Organisation ;
     rdfs:label "Pew Research Center"@en ;

@@ -3,10 +3,11 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#piece> a pred:Piece ;
-    rdfs:label "Creator collaborations will price out most of news media"@en ;
+    rdfs:label "Sophia Smith Galer's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/sophia-smith-galer> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Creator collaborations will price out most of news media"@en ;
     pred:states <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim>,
         <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim-1>,
         <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim-2>,
@@ -19,13 +20,13 @@
         <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#recommendation-3> ;
-    pred:summary "Smith Galer argues that newsrooms which held back from working with creators missed the moment when top talent was affordable, as leading creators have since professionalised and scaled. In 2027 the majority of newsrooms will only afford small deals with smaller creators, while deeper partnerships like co-owned IP will be out of reach, and even smaller creators may decline if they can earn similar sums independently. Quote: \"Those working at the top of their game have professionalized and scaled.\""@en ;
+    pred:summary "Smith Galer argues that newsrooms which held back from working with creators missed the moment when top talent was affordable, as leading creators have since professionalised and scaled. In 2027 the majority of newsrooms will only afford small deals with smaller creators, while deeper partnerships like co-owned IP will be out of reach, and even smaller creators may decline if they can earn similar sums independently."@en ;
     schema:url <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/> .
 
 <https://promptugal.news/id/pred/person/sophia-smith-galer> a pred:Person ;
     rdfs:label "Sophia Smith Galer"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Creator and journalist; founded the consultancy Viralect."@en .
 
 <https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/#claim-1> a pred:Claim ;
     rdfs:label "Top creators have professionalised and scaled, raising their price"@en ;

@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#evidence-1> a pred:Evidence ;
     rdfs:label "three in four people"@en ;
@@ -72,22 +73,25 @@
     pred:summary "Make journalism more visual and accessible without reducing rigour."@en .
 
 <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/#piece> a pred:Piece ;
-    rdfs:label "The future of data visualization is hand-drawn"@en ;
+    rdfs:label "Annie Rudd's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/annie-rudd> ;
     pred:extends <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#piece> ;
     pred:kind "piece" ;
-    pred:summary "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially oriented form, as audiences tire of misleading AI visuals and distrust claims of objectivity. Pointing to Mona Chalabi's appointment as New York City's first public artist-in-residence and to W.E.B. Du Bois's hand-drawn data portraits, Rudd frames this as a return to earlier practice. Quote: \"Most infographics we encounter today feel a bit like the place where humanness and truth go to die.\""@en .
+    pred:linkName "The future of data visualization is hand-drawn"@en ;
+    pred:summary "Rudd predicts that in 2027 infographics will regain value as a distinctly human, socially oriented form, as audiences tire of misleading AI visuals and distrust claims of objectivity. Pointing to Mona Chalabi's appointment as New York City's first public artist-in-residence and to W.E.B. Du Bois's hand-drawn data portraits, Rudd frames this as a return to earlier practice."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/> .
 
 <https://promptugal.news/id/pred/person/annie-rudd> a pred:Person ;
     rdfs:label "Annie Rudd"@en ;
     pred:extends <https://promptugal.news/id/pred/person/yinka-adegoke> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Teaches at the University of Calgary; writes on photography's history."@en .
 
 <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#piece> a pred:Piece ;
-    rdfs:label "Make another bet on visual journalism"@en ;
+    rdfs:label "Yinka Adegoke's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/yinka-adegoke> ;
     pred:kind "piece" ;
+    pred:linkName "Make another bet on visual journalism"@en ;
     pred:states <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim>,
         <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim-1>,
         <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim-2>,
@@ -98,7 +102,8 @@
         <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#recommendation-3> ;
-    pred:summary "Adegoke argues that visual journalism has grown more slowly than expected, but audiences are now there and AI-made cheap content makes credibility and memorability more valuable. Visuals built on original reporting and proprietary data should be central to reporting, helping explain what text cannot and rebuild trust by showing how journalists know what they report. Quote: \"Visual journalism is not just about making journalism easier to consume.\""@en .
+    pred:summary "Adegoke argues that visual journalism has grown more slowly than expected, but audiences are now there and AI-made cheap content makes credibility and memorability more valuable. Visuals built on original reporting and proprietary data should be central to reporting, helping explain what text cannot and rebuild trust by showing how journalists know what they report."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/> .
 
 <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#prediction-1> a pred:Prediction ;
     rdfs:label "In 2027 visuals will become more central to reporting rather than decoration"@en ;
@@ -108,7 +113,7 @@
 <https://promptugal.news/id/pred/person/yinka-adegoke> a pred:Person ;
     rdfs:label "Yinka Adegoke"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Edits Africa coverage at Semafor."@en .
 
 <https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/#claim> a pred:Claim ;
     rdfs:label "Adegoke argues that visual journalism has grown more slowly than expected, but audiences…"@en ;

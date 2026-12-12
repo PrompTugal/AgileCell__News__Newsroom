@@ -15,10 +15,11 @@
     pred:supports <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim> .
 
 <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#piece> a pred:Piece ;
-    rdfs:label "Humans will wrest editorial power from platforms"@en ;
+    rdfs:label "Sipho Kings's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/sipho-kings> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Humans will wrest editorial power from platforms"@en ;
     pred:states <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim>,
         <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim-1>,
         <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim-2>,
@@ -30,13 +31,13 @@
         <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#recommendation-1>,
         <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#recommendation-3> ;
-    pred:summary "Kings argues that new extractive technologies have historically concentrated wealth and power and provoked uprisings, and that the AI boom is such a moment. Media owners repeating the social media playbook with AI firms will produce algorithm-pleasing products that audiences neither trust nor pay for. Against this, a worker-led wave of largely nonprofit, storytelling-driven experiments is moving editorial power back to direct human relationships. Quote: \"This is a worker-led revolution, accountable to communities across the world.\""@en ;
+    pred:summary "Kings argues that new extractive technologies have historically concentrated wealth and power and provoked uprisings, and that the AI boom is such a moment. Media owners repeating the social media playbook with AI firms will produce algorithm-pleasing products that audiences neither trust nor pay for. Against this, a worker-led wave of largely nonprofit, storytelling-driven experiments is moving editorial power back to direct human relationships."@en ;
     schema:url <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/> .
 
 <https://promptugal.news/id/pred/person/sipho-kings> a pred:Person ;
     rdfs:label "Sipho Kings"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Publishes The Continent."@en .
 
 <https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/#claim-1> a pred:Claim ;
     rdfs:label "Waves of resistance tend to follow technologies that concentrate wealth and power, and AI…"@en ;

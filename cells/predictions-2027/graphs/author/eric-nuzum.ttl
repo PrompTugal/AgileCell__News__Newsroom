@@ -1,6 +1,7 @@
 @prefix pred: <https://promptugal.news/ns/pred#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#evidence-1> a pred:Evidence ;
@@ -50,10 +51,11 @@
     pred:summary "production company co-founded by the author"@en .
 
 <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#piece> a pred:Piece ;
-    rdfs:label "Media companies will realize podcasting's purpose is still to get people to listen"@en ;
+    rdfs:label "Eric Nuzum's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/eric-nuzum> ;
     pred:complementary <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#piece> ;
     pred:kind "piece" ;
+    pred:linkName "Media companies will realize podcasting's purpose is still to get people to listen"@en ;
     pred:states <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#claim>,
         <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#claim-1>,
         <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#claim-2>,
@@ -65,7 +67,8 @@
         <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#recommendation-2>,
         <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#recommendation-3>,
         <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#recommendation-4> ;
-    pred:summary "As podcasting has shifted towards video, the industry has split between video advocates and audio purists. Nuzum argues both miss the point: the purpose is to get people to listen, which Nuzum frames as an attentive state of mind rather than a medium, and video is useful only when it deepens that connection. Quote: \"Listening isn’t an audio experience; listening is a state of mind.\""@en .
+    pred:summary "As podcasting has shifted towards video, the industry has split between video advocates and audio purists. Nuzum argues both miss the point: the purpose is to get people to listen, which Nuzum frames as an attentive state of mind rather than a medium, and video is useful only when it deepens that connection."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/> .
 
 <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#recommendation-1> a pred:Recommendation ;
     rdfs:label "Decide what the work is meant to achieve before choosing a format"@en ;
@@ -95,7 +98,7 @@
     rdfs:label "Eric Nuzum"@en ;
     pred:complementary <https://promptugal.news/id/pred/person/joni-deutsch> ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Co-founded Magnificent Noise; writes an audio industry newsletter."@en .
 
 <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#prediction-1> a pred:Prediction ;
     rdfs:label "Podcasters who succeed in 2027 will understand the difference between getting people to…"@en ;
@@ -103,15 +106,17 @@
     pred:summary "Podcasters who succeed in 2027 will understand the difference between getting people to look and getting them to listen."@en .
 
 <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/#piece> a pred:Piece ;
-    rdfs:label "The podcast industry stops arguing with the future"@en ;
+    rdfs:label "Joni Deutsch's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/joni-deutsch> ;
     pred:kind "piece" ;
-    pred:summary "Reflecting on the 2026 Resonate Podcast Festival, Deutsch argues that fears about AI, video and clips need not make podcasting less human or less audio-centred. Video improves accessibility and reach, AI recommendations and video metadata aid discovery, and ethically used AI tools free time for creativity, so podcasters who embrace these changes will succeed in 2027. Quote: \"So long as editorial guardrails are enacted, AI won’t replace human creativity.\""@en .
+    pred:linkName "The podcast industry stops arguing with the future"@en ;
+    pred:summary "Reflecting on the 2026 Resonate Podcast Festival, Deutsch argues that fears about AI, video and clips need not make podcasting less human or less audio-centred. Video improves accessibility and reach, AI recommendations and video metadata aid discovery, and ethically used AI tools free time for creativity, so podcasters who embrace these changes will succeed in 2027."@en ;
+    schema:url <https://www.niemanlab.org/2026/12/the-podcast-industry-stops-arguing-with-the-future/> .
 
 <https://promptugal.news/id/pred/person/joni-deutsch> a pred:Person ;
     rdfs:label "Joni Deutsch"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Leads podcast marketing and audience work at The Podglomerate."@en .
 
 <https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/#claim> a pred:Claim ;
     rdfs:label "As podcasting has shifted towards video, the industry has split between video advocates…"@en ;

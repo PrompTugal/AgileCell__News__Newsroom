@@ -3,10 +3,11 @@
 @prefix schema: <https://schema.org/> .
 
 <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#piece> a pred:Piece ;
-    rdfs:label "Nostalgic consumption of magazines"@en ;
+    rdfs:label "Joanne McNeil's prediction"@en ;
     pred:authored-by <https://promptugal.news/id/pred/person/joanne-mcneil> ;
     pred:built-from "extracted" ;
     pred:kind "piece" ;
+    pred:linkName "Nostalgic consumption of magazines"@en ;
     pred:states <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim>,
         <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim-1>,
         <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim-2>,
@@ -18,13 +19,13 @@
         <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#prediction-3>,
         <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#prediction-4>,
         <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#recommendation-1> ;
-    pred:summary "McNeil argues physical media is enduring, valued now for quality and durability rather than trendiness. As online content becomes more formulaic and AI-generated, McNeil expects renewed interest in print magazines, including vintage issues, and in the cohesive vision of well-edited titles, particularly among younger readers used to consuming media piecemeal. Quote: \"Physical media hasn't gone away.\""@en ;
+    pred:summary "McNeil argues physical media is enduring, valued now for quality and durability rather than trendiness. As online content becomes more formulaic and AI-generated, McNeil expects renewed interest in print magazines, including vintage issues, and in the cohesive vision of well-edited titles, particularly among younger readers used to consuming media piecemeal."@en ;
     schema:url <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/> .
 
 <https://promptugal.news/id/pred/person/joanne-mcneil> a pred:Person ;
     rdfs:label "Joanne McNeil"@en ;
     pred:kind "person" ;
-    pred:summary "Author of the piece."@en .
+    pred:summary "Writer and author of books on the internet."@en .
 
 <https://www.niemanlab.org/2026/12/nostalgic-consumption-of-magazines/#claim-1> a pred:Claim ;
     rdfs:label "Video rental shops, record buying and clothing resale show physical and second-hand goods…"@en ;
