@@ -2,6 +2,13 @@
 
 Updated 2026-12-11, about 21:05 UTC. Title: 🟢 ▶️ 📰 cl-1.newsroom.predictions-2027@dinis (gen 1), in the maestro's format.
 
+## State for a restart (12 Dec, 03:48 UTC)
+- F-0036 live: delivery 0b8018b (design pass 1, signed), vault head obj-cas-imm-1d0cd084cb58, signed manifest cell e5416af; plain copy at /plain/. Sign-off with Dinis via cl-1.services.conductor (session_018yvwtLqq6f1XtrYWfjbiWL); cl-1.design pass 2 may follow.
+- cl-6's T-0003 vault conditions prepared in cell bef992f (quotes out, digest out, headlines as link names, our author notes). Vault push ONLY when the conductor relays Dinis's word with an event id. Then in one step: build_vault and sgit push; apply the lead's approved Our view lines (EN, pt-PT, reader version): L46 "Karolian's point that the first digital record of an event is scarce", L49 "the records and figures, each linked to its page", L53 "We kept none of their text beyond each headline as the name of its link."; regenerate promptugal; signed manifest of the new head; rebuild F-0036 (PLAIN_MANIFEST in tools/build-site.sh); send head to the lead, pins to the conductor, entries to cl-1.promptugal.editor (session_018yvwtPEr1Jz6EBjz4eRES9).
+- Open with cl-6.rights: infographic titles show headlines (regeneration about 4 USD); video captions show seven headlines.
+- PrompTugal: s39 to s49 live since 03:04 UTC (text only); READS.md answered rights (cell 5c2acb2).
+- Signing: key in ~/.sw-secret (container only); vault write key in /root/.cell-private (sealed copy with cl-1.maestro).
+
 ## Done (all seven phases)
 1. Corpus: 103 records from the lead's per-page extracts; fact-check 0 high (`factcheck/report.md`).
 2. Graphs: 103 per prediction, 103 per author, one corpus graph; JSON and Turtle (14,623 triples); SPARQL.
