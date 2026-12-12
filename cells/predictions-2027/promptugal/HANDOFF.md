@@ -97,9 +97,13 @@ including this package; until then, Dinis's answers above stand.
 - **Style check:** the eleven English reader versions and the entries' headlines, standfirsts and bodies have no banned words,
   no em or en dashes, no quotation marks and no he or she; teasers are 160 characters or fewer; every image exists.
 
+## Decision
+
+Dinis decided on 12 Dec 2026, 01:07 UTC, in cl-1.promptugal.editor's session, to publish the package on PrompTugal.news (T-0003 to cl-6.editor: the 11 English entries; pt-PT held). Model he named: infographic, material, links to the vault, data and charts from the vault, the vault pointing to the originals.
+
 ## Still open (for you to decide or route)
 
-- **Page checks we cannot do from the cell** (niemanlab.org cannot be read from its session; the lead, 11 Dec): the spelling Jorgensen or Jorgenson in the Angwin record (`creators-will-write-their-own-rules`, marked "spelling unverified"; other records say Jorgenson), and Georgia Fort's role in the Belton record. Records are otherwise left as the extracts have them.
+- **Page checks (settled for publishing, 12 Dec 01:10 UTC):** neither name is in any of the 13 entries or the reader versions, so nothing needs dropping for PrompTugal.news. The spelling Jorgensen or Jorgenson appears only in the vault records (the Angwin record is marked "spelling unverified"), and Georgia Fort appears only in the Belton record, without a role. Both stay as the extracts have them in the vault until someone checks the pages.
 - **Related pages already live:** the newsroom's [Nieman Lab's 2027 predictions, mapped](https://newsroom.sgit.ai/articles/predictions-2027-mapped.html) and [Inside the Predictions 2027 vault](https://newsroom.sgit.ai/articles/inside-the-predictions-2027-vault.html) (newsroom v0.14.300), and the delivery site https://sovereignweb-site.github.io/Site__Delivery__F-0036__Predictions-2027/ (F-0036, awaiting Dinis's sign-off).
 
 1. **Verification is level 1** (one drafted step by predictions cell, ref `pending`). Publishing needs edited and
