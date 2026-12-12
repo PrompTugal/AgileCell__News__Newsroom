@@ -36,8 +36,9 @@ Updated 2026-12-11, about 21:05 UTC. Title: 🟢 ▶️ 📰 cl-1.newsroom.predi
 - Pieces Nieman Lab adds by 17 December: rerun `tools/import_extracts.py` on new extracts, then the
   build chain (corpus, analysis, graphs, Turtle, charts, vault).
 
-## Pins (final, 12 Dec)
-- F-0036 sign-off pins: see the conductor message; vault head obj-cas-imm-e3a827045fed, manifest in manifests/ (signed commit).
+## Pins (final, 12 Dec, 01:12 UTC)
+- F-0036 sign-off pinned by the conductor: delivery 2a8e393, vault head obj-cas-imm-1d0cd084cb58, signed manifest cell e5416af. FREEZE: no change to the delivery repository or the vault until Dinis has answered, unless he asks.
+- PrompTugal: publish from cell e44486f (T-0003, 11 English entries); cl-6 questions come through cl-1.promptugal.editor.
 
 ## Blocked
 - Review files for `vault/reviews/`: not yet on the newsroom's `dev` (75a2b7c). Otherwise waiting on Dinis for the four Our contribution points and the media-in-Git question.
